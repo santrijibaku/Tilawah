@@ -79,6 +79,8 @@ const data = {
   nomor,
   namaArab: bersihkan(arab.name),
   namaLatin: arab.englishName,
+  jenis: arab.revelationType === 'Meccan' ? 'Makkiyah' : 'Madaniyah',
+  jumlahAyat: arab.numberOfAyahs,
   ayat: daftar,
 };
 await fs.writeFile(path.join(folder, 'data.json'), JSON.stringify(data, null, 2));

@@ -10,6 +10,8 @@ export type DataSurah = {
   nomor: number;
   namaArab: string;
   namaLatin: string;
+  jenis?: string; // Makkiyah / Madaniyah
+  jumlahAyat?: number;
   ayat: Ayat[];
 };
 

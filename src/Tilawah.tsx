@@ -9,9 +9,11 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import { LatarGua } from './latar/LatarGua';
+import { ambilInfo } from './infoSurah';
+import { KartuPembuka } from './KartuPembuka';
+import { KartuPenutup } from './KartuPenutup';
+import { Latar } from './latar/Latar';
 import { LatarPolos } from './latar/LatarPolos';
-import { LatarVideo } from './latar/LatarVideo';
 import { Ayat, DataSurah, PropsTilawah } from './types';
 
 // ====== Pengaturan tampilan (boleh diubah) ======
@@ -112,34 +114,32 @@ const Judul: React.FC<{ data: DataSurah }> = ({ data }) => {
         fontSize: 34,
         letterSpacing: 1,
         opacity,
+        textShadow: '0 2px 10px rgba(0,0,0,0.8)',
       }}
     >
       <span style={{ fontFamily: "'Amiri Quran', serif", fontSize: 40 }}>{data.namaArab}</span>
       {'  ·  '}
-      Surah {data.namaLatin} ({data.nomor})
+      Surah {ambilInfo(data).nama} ({data.nomor})
     </div>
   );
 };
 
-export const Tilawah: React.FC<PropsTilawah> = ({
-  nomorSurah,
-  data,
-  latar,
-  durasiVideoLatar,
-}) => {
+// Lama kartu pembuka & penutup (detik)
+export const DETIK_PEMBUKA = 8;
+export const DETIK_PENUTUP = 10;
+
+export const Tilawah: React.FC<PropsTilawah> = (props) => {
+  const { nomorSurah, data } = props;
+  const { fps } = useVideoConfig();
   const folder = `surah/${String(nomorSurah).padStart(3, '0')}`;
   if (!data) return <LatarPolos />;
 
-  let mulai = 0;
+  const pembuka = DETIK_PEMBUKA * fps;
+  const penutup = DETIK_PENUTUP * fps;
+  let mulai = pembuka;
   return (
     <AbsoluteFill>
-      {latar === 'gua' ? (
-        <LatarGua />
-      ) : latar === 'video' && durasiVideoLatar ? (
-        <LatarVideo src={`${folder}/latar.mp4`} durasiFrame={durasiVideoLatar} />
-      ) : (
-        <LatarPolos />
-      )}
+      <Latar {...props} />
       {/* Bingkai emas tipis */}
       <AbsoluteFill
         style={{
@@ -151,7 +151,9 @@ export const Tilawah: React.FC<PropsTilawah> = ({
           opacity: 0.45,
         }}
       />
-      <Judul data={data} />
+      <Sequence durationInFrames={pembuka}>
+        <KartuPembuka data={data} durasi={pembuka} />
+      </Sequence>
       {data.ayat.map((ayat) => {
         const dari = mulai;
         const durasi = ayat.durasiFrame ?? 1;
@@ -163,6 +165,12 @@ export const Tilawah: React.FC<PropsTilawah> = ({
           </Sequence>
         );
       })}
+      <Sequence from={pembuka} durationInFrames={mulai - pembuka}>
+        <Judul data={data} />
+      </Sequence>
+      <Sequence from={mulai} durationInFrames={penutup}>
+        <KartuPenutup durasi={penutup} />
+      </Sequence>
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,484 @@
+{
+  "_penjelasan": "Nama Indonesia, arti, ringkasan isi (untuk kartu pembuka & deskripsi YouTube), dan bagian kisah (untuk bab YouTube). Boleh diubah/ditambah.",
+  "1": {
+    "nama": "Al-Fatihah",
+    "arti": "Pembukaan",
+    "ringkasan": "Induk Al-Quran (Ummul Kitab) yang dibaca di setiap rakaat shalat. Berisi pujian kepada Allah, ikrar hanya kepada-Nya kita menyembah dan memohon pertolongan, serta doa memohon jalan yang lurus."
+  },
+  "2": {
+    "nama": "Al-Baqarah",
+    "arti": "Sapi Betina"
+  },
+  "3": {
+    "nama": "Ali 'Imran",
+    "arti": "Keluarga Imran"
+  },
+  "4": {
+    "nama": "An-Nisa'",
+    "arti": "Wanita"
+  },
+  "5": {
+    "nama": "Al-Ma'idah",
+    "arti": "Hidangan"
+  },
+  "6": {
+    "nama": "Al-An'am",
+    "arti": "Binatang Ternak"
+  },
+  "7": {
+    "nama": "Al-A'raf",
+    "arti": "Tempat Tertinggi"
+  },
+  "8": {
+    "nama": "Al-Anfal",
+    "arti": "Rampasan Perang"
+  },
+  "9": {
+    "nama": "At-Taubah",
+    "arti": "Pengampunan"
+  },
+  "10": {
+    "nama": "Yunus",
+    "arti": "Nabi Yunus"
+  },
+  "11": {
+    "nama": "Hud",
+    "arti": "Nabi Hud"
+  },
+  "12": {
+    "nama": "Yusuf",
+    "arti": "Nabi Yusuf"
+  },
+  "13": {
+    "nama": "Ar-Ra'd",
+    "arti": "Guruh"
+  },
+  "14": {
+    "nama": "Ibrahim",
+    "arti": "Nabi Ibrahim"
+  },
+  "15": {
+    "nama": "Al-Hijr",
+    "arti": "Al-Hijr"
+  },
+  "16": {
+    "nama": "An-Nahl",
+    "arti": "Lebah"
+  },
+  "17": {
+    "nama": "Al-Isra'",
+    "arti": "Perjalanan Malam"
+  },
+  "18": {
+    "nama": "Al-Kahfi",
+    "arti": "Gua",
+    "ringkasan": "Berisi empat kisah penuh hikmah: para pemuda penghuni gua (Ashabul Kahfi), pemilik dua kebun, Nabi Musa dan Khidir, serta Dzulqarnain. Dianjurkan dibaca pada hari Jumat.",
+    "bagian": [
+      {
+        "dari": 9,
+        "sampai": 26,
+        "judul": "Kisah Ashabul Kahfi"
+      },
+      {
+        "dari": 32,
+        "sampai": 44,
+        "judul": "Kisah Pemilik Dua Kebun"
+      },
+      {
+        "dari": 60,
+        "sampai": 82,
+        "judul": "Kisah Nabi Musa dan Khidir"
+      },
+      {
+        "dari": 83,
+        "sampai": 98,
+        "judul": "Kisah Dzulqarnain"
+      }
+    ]
+  },
+  "19": {
+    "nama": "Maryam",
+    "arti": "Maryam"
+  },
+  "20": {
+    "nama": "Taha",
+    "arti": "Taha"
+  },
+  "21": {
+    "nama": "Al-Anbiya'",
+    "arti": "Para Nabi"
+  },
+  "22": {
+    "nama": "Al-Hajj",
+    "arti": "Haji"
+  },
+  "23": {
+    "nama": "Al-Mu'minun",
+    "arti": "Orang-Orang Mukmin"
+  },
+  "24": {
+    "nama": "An-Nur",
+    "arti": "Cahaya"
+  },
+  "25": {
+    "nama": "Al-Furqan",
+    "arti": "Pembeda"
+  },
+  "26": {
+    "nama": "Asy-Syu'ara'",
+    "arti": "Para Penyair"
+  },
+  "27": {
+    "nama": "An-Naml",
+    "arti": "Semut"
+  },
+  "28": {
+    "nama": "Al-Qasas",
+    "arti": "Kisah-Kisah"
+  },
+  "29": {
+    "nama": "Al-'Ankabut",
+    "arti": "Laba-Laba"
+  },
+  "30": {
+    "nama": "Ar-Rum",
+    "arti": "Bangsa Romawi"
+  },
+  "31": {
+    "nama": "Luqman",
+    "arti": "Luqman"
+  },
+  "32": {
+    "nama": "As-Sajdah",
+    "arti": "Sujud"
+  },
+  "33": {
+    "nama": "Al-Ahzab",
+    "arti": "Golongan yang Bersekutu"
+  },
+  "34": {
+    "nama": "Saba'",
+    "arti": "Kaum Saba'"
+  },
+  "35": {
+    "nama": "Fatir",
+    "arti": "Pencipta"
+  },
+  "36": {
+    "nama": "Yasin",
+    "arti": "Yasin"
+  },
+  "37": {
+    "nama": "As-Saffat",
+    "arti": "Barisan-Barisan"
+  },
+  "38": {
+    "nama": "Sad",
+    "arti": "Sad"
+  },
+  "39": {
+    "nama": "Az-Zumar",
+    "arti": "Rombongan-Rombongan"
+  },
+  "40": {
+    "nama": "Gafir",
+    "arti": "Maha Pengampun"
+  },
+  "41": {
+    "nama": "Fussilat",
+    "arti": "Yang Dijelaskan"
+  },
+  "42": {
+    "nama": "Asy-Syura",
+    "arti": "Musyawarah"
+  },
+  "43": {
+    "nama": "Az-Zukhruf",
+    "arti": "Perhiasan"
+  },
+  "44": {
+    "nama": "Ad-Dukhan",
+    "arti": "Kabut"
+  },
+  "45": {
+    "nama": "Al-Jasiyah",
+    "arti": "Yang Berlutut"
+  },
+  "46": {
+    "nama": "Al-Ahqaf",
+    "arti": "Bukit-Bukit Pasir"
+  },
+  "47": {
+    "nama": "Muhammad",
+    "arti": "Nabi Muhammad"
+  },
+  "48": {
+    "nama": "Al-Fath",
+    "arti": "Kemenangan"
+  },
+  "49": {
+    "nama": "Al-Hujurat",
+    "arti": "Kamar-Kamar"
+  },
+  "50": {
+    "nama": "Qaf",
+    "arti": "Qaf"
+  },
+  "51": {
+    "nama": "Az-Zariyat",
+    "arti": "Angin yang Menerbangkan"
+  },
+  "52": {
+    "nama": "At-Tur",
+    "arti": "Bukit Tursina"
+  },
+  "53": {
+    "nama": "An-Najm",
+    "arti": "Bintang"
+  },
+  "54": {
+    "nama": "Al-Qamar",
+    "arti": "Bulan"
+  },
+  "55": {
+    "nama": "Ar-Rahman",
+    "arti": "Yang Maha Pengasih"
+  },
+  "56": {
+    "nama": "Al-Waqi'ah",
+    "arti": "Hari Kiamat",
+    "ringkasan": "Menggambarkan dahsyatnya hari kiamat dan tiga golongan manusia sesudahnya: orang-orang yang paling dahulu beriman, golongan kanan, dan golongan kiri, serta tanda-tanda kekuasaan Allah dalam penciptaan."
+  },
+  "57": {
+    "nama": "Al-Hadid",
+    "arti": "Besi"
+  },
+  "58": {
+    "nama": "Al-Mujadalah",
+    "arti": "Gugatan"
+  },
+  "59": {
+    "nama": "Al-Hasyr",
+    "arti": "Pengusiran"
+  },
+  "60": {
+    "nama": "Al-Mumtahanah",
+    "arti": "Wanita yang Diuji"
+  },
+  "61": {
+    "nama": "As-Saff",
+    "arti": "Barisan"
+  },
+  "62": {
+    "nama": "Al-Jumu'ah",
+    "arti": "Hari Jumat"
+  },
+  "63": {
+    "nama": "Al-Munafiqun",
+    "arti": "Orang-Orang Munafik"
+  },
+  "64": {
+    "nama": "At-Tagabun",
+    "arti": "Hari Ditampakkan Kesalahan"
+  },
+  "65": {
+    "nama": "At-Talaq",
+    "arti": "Talak"
+  },
+  "66": {
+    "nama": "At-Tahrim",
+    "arti": "Mengharamkan"
+  },
+  "67": {
+    "nama": "Al-Mulk",
+    "arti": "Kerajaan"
+  },
+  "68": {
+    "nama": "Al-Qalam",
+    "arti": "Pena"
+  },
+  "69": {
+    "nama": "Al-Haqqah",
+    "arti": "Hari Kiamat"
+  },
+  "70": {
+    "nama": "Al-Ma'arij",
+    "arti": "Tempat Naik"
+  },
+  "71": {
+    "nama": "Nuh",
+    "arti": "Nabi Nuh"
+  },
+  "72": {
+    "nama": "Al-Jinn",
+    "arti": "Jin"
+  },
+  "73": {
+    "nama": "Al-Muzzammil",
+    "arti": "Orang yang Berselimut"
+  },
+  "74": {
+    "nama": "Al-Muddassir",
+    "arti": "Orang yang Berkemul"
+  },
+  "75": {
+    "nama": "Al-Qiyamah",
+    "arti": "Hari Kiamat"
+  },
+  "76": {
+    "nama": "Al-Insan",
+    "arti": "Manusia"
+  },
+  "77": {
+    "nama": "Al-Mursalat",
+    "arti": "Malaikat yang Diutus"
+  },
+  "78": {
+    "nama": "An-Naba'",
+    "arti": "Berita Besar"
+  },
+  "79": {
+    "nama": "An-Nazi'at",
+    "arti": "Malaikat yang Mencabut"
+  },
+  "80": {
+    "nama": "'Abasa",
+    "arti": "Bermuka Masam"
+  },
+  "81": {
+    "nama": "At-Takwir",
+    "arti": "Menggulung"
+  },
+  "82": {
+    "nama": "Al-Infitar",
+    "arti": "Terbelah"
+  },
+  "83": {
+    "nama": "Al-Mutaffifin",
+    "arti": "Orang-Orang Curang"
+  },
+  "84": {
+    "nama": "Al-Insyiqaq",
+    "arti": "Terbelah"
+  },
+  "85": {
+    "nama": "Al-Buruj",
+    "arti": "Gugusan Bintang"
+  },
+  "86": {
+    "nama": "At-Tariq",
+    "arti": "Yang Datang di Malam Hari"
+  },
+  "87": {
+    "nama": "Al-A'la",
+    "arti": "Yang Paling Tinggi"
+  },
+  "88": {
+    "nama": "Al-Gasyiyah",
+    "arti": "Hari Pembalasan"
+  },
+  "89": {
+    "nama": "Al-Fajr",
+    "arti": "Fajar"
+  },
+  "90": {
+    "nama": "Al-Balad",
+    "arti": "Negeri"
+  },
+  "91": {
+    "nama": "Asy-Syams",
+    "arti": "Matahari"
+  },
+  "92": {
+    "nama": "Al-Lail",
+    "arti": "Malam"
+  },
+  "93": {
+    "nama": "Ad-Duha",
+    "arti": "Waktu Duha"
+  },
+  "94": {
+    "nama": "Asy-Syarh",
+    "arti": "Lapang"
+  },
+  "95": {
+    "nama": "At-Tin",
+    "arti": "Buah Tin"
+  },
+  "96": {
+    "nama": "Al-'Alaq",
+    "arti": "Segumpal Darah"
+  },
+  "97": {
+    "nama": "Al-Qadr",
+    "arti": "Kemuliaan"
+  },
+  "98": {
+    "nama": "Al-Bayyinah",
+    "arti": "Bukti Nyata"
+  },
+  "99": {
+    "nama": "Az-Zalzalah",
+    "arti": "Guncangan"
+  },
+  "100": {
+    "nama": "Al-'Adiyat",
+    "arti": "Kuda Perang yang Berlari Kencang"
+  },
+  "101": {
+    "nama": "Al-Qari'ah",
+    "arti": "Hari Kiamat"
+  },
+  "102": {
+    "nama": "At-Takasur",
+    "arti": "Bermegah-megahan"
+  },
+  "103": {
+    "nama": "Al-'Asr",
+    "arti": "Masa"
+  },
+  "104": {
+    "nama": "Al-Humazah",
+    "arti": "Pengumpat"
+  },
+  "105": {
+    "nama": "Al-Fil",
+    "arti": "Gajah"
+  },
+  "106": {
+    "nama": "Quraisy",
+    "arti": "Suku Quraisy"
+  },
+  "107": {
+    "nama": "Al-Ma'un",
+    "arti": "Barang-Barang yang Berguna"
+  },
+  "108": {
+    "nama": "Al-Kausar",
+    "arti": "Nikmat yang Berlimpah"
+  },
+  "109": {
+    "nama": "Al-Kafirun",
+    "arti": "Orang-Orang Kafir"
+  },
+  "110": {
+    "nama": "An-Nasr",
+    "arti": "Pertolongan"
+  },
+  "111": {
+    "nama": "Al-Lahab",
+    "arti": "Gejolak Api"
+  },
+  "112": {
+    "nama": "Al-Ikhlas",
+    "arti": "Ikhlas"
+  },
+  "113": {
+    "nama": "Al-Falaq",
+    "arti": "Waktu Subuh"
+  },
+  "114": {
+    "nama": "An-Nas",
+    "arti": "Manusia"
+  }
+}

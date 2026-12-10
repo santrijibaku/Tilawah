@@ -2,7 +2,8 @@
   "nomor": 1,
   "namaArab": "سُورَةُ ٱلْفَاتِحَةِ",
   "namaLatin": "Al-Faatiha",
-  "arti": "The Opening",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 7,
   "ayat": [
     {
       "nomorAyat": 1,

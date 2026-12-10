@@ -27,6 +27,16 @@ npm run render -- 36     # buat videonya → hasilnya di folder out/
 Ganti `36` dengan nomor surah yang diinginkan (1 sampai 114).
 Untuk melihat pratinjau sebelum membuat video: `npm run studio`.
 
+Selain video, `npm run render` juga membuat di folder `out/`:
+- `...-sampul.jpg` — gambar sampul (thumbnail) YouTube 1280×720
+- `...-youtube.txt` — judul, deskripsi, sumber, dan **daftar bab** (waktu tiap ayat/kisah) untuk YouTube
+
+Setiap video diawali **kartu pembuka** (nama surah, arti, jumlah ayat, ringkasan isi) dan
+diakhiri **kartu penutup** (Shadaqallahul 'azhim, sumber, ajakan berlangganan).
+
+- Nama channel & nama qari: ubah di `pengaturan.json`
+- Nama Indonesia, arti, ringkasan, dan bagian kisah tiap surah: ubah di `src/info-surah.json`
+
 ## Mengganti latar (background)
 
 Ada tiga jenis latar:
@@ -63,7 +73,8 @@ npm run render -- 18                  # buat videonya dengan latar baru
 | File | Gunanya |
 |------|---------|
 | `scripts/siapkan-surah.mjs` | Mengunduh teks Arab, terjemah, dan audio tiap ayat |
-| `scripts/render.mjs` | Menyuruh Remotion membuat file MP4 |
+| `scripts/render.mjs` | Membuat video MP4, gambar sampul, dan deskripsi YouTube |
+| `scripts/cari-latar.mjs` | Mencari video latar di Pexels (butuh kunci API) |
 | `src/Root.tsx` | Mengukur panjang audio tiap ayat → menentukan durasi video |
 | `src/Tilawah.tsx` | Tampilan video: warna, huruf, posisi teks |
 | `src/latar/` | Pilihan latar: polos, gua, dan video sendiri |

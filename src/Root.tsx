@@ -1,6 +1,7 @@
 import { getAudioDurationInSeconds, getVideoMetadata } from '@remotion/media-utils';
 import { CalculateMetadataFunction, Composition, staticFile } from 'remotion';
-import { Tilawah } from './Tilawah';
+import { Sampul } from './Sampul';
+import { DETIK_PEMBUKA, DETIK_PENUTUP, Tilawah } from './Tilawah';
 import { DataSurah, JenisLatar, PropsTilawah } from './types';
 
 // Tema latar bawaan per surah. Surah yang tidak ada di sini memakai latar hijau polos.
@@ -44,12 +45,13 @@ const hitungDurasi: CalculateMetadataFunction<PropsTilawah> = async ({ props }) 
 
   const total = data.ayat.reduce((s, a) => s + (a.durasiFrame ?? 0), 0);
   return {
-    durationInFrames: Math.max(1, total),
+    durationInFrames: total + (DETIK_PEMBUKA + DETIK_PENUTUP) * FPS,
     props: { ...props, data, latar, durasiVideoLatar },
   };
 };
 
 export const RemotionRoot: React.FC = () => (
+  <>
   <Composition
     id="Tilawah"
     component={Tilawah}
@@ -60,4 +62,15 @@ export const RemotionRoot: React.FC = () => (
     defaultProps={{ nomorSurah: 1 } as PropsTilawah}
     calculateMetadata={hitungDurasi}
   />
+  <Composition
+    id="Sampul"
+    component={Sampul}
+    width={1920}
+    height={1080}
+    fps={FPS}
+    durationInFrames={1}
+    defaultProps={{ nomorSurah: 1 } as PropsTilawah}
+    calculateMetadata={async (arg) => ({ ...(await hitungDurasi(arg)), durationInFrames: 1 })}
+  />
+  </>
 );
