@@ -87,6 +87,13 @@ const pecah = (isi: string) => {
   return kata;
 };
 
+// Warna hex -> rgba, supaya teks redup tanpa 'opacity' (opacity per kata bikin kedip saat render)
+const alfa = (hex: string, a: number) => {
+  const h = hex.replace('#', '').slice(0, 6);
+  const n = parseInt(h, 16);
+  return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a.toFixed(3)})`;
+};
+
 const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({isi, durasi, lamaUcap}) => {
   const f = useCurrentFrame();
   const kata = pecah(isi);
@@ -98,7 +105,6 @@ const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({is
       style={{
         position: 'absolute',
         top: 1420,
-        textShadow: '0 3px 18px rgba(0,0,0,0.85), 0 1px 3px rgba(0,0,0,0.9)',
         left: 110,
         right: 110,
         textAlign: 'center',
@@ -116,14 +122,15 @@ const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({is
           <span
             key={i}
             style={{
-              opacity: 0.18 + 0.82 * nyala,
               display: 'inline-block',
-              transform: `translateY(${(1 - nyala) * 8}px)`,
+              position: 'relative',
+              top: Math.round((1 - nyala) * 8),
               marginRight: '0.25em',
+              textShadow: `0 3px 18px rgba(0,0,0,${(0.85 * (0.18 + 0.82 * nyala)).toFixed(3)}), 0 1px 3px rgba(0,0,0,${(0.9 * (0.18 + 0.82 * nyala)).toFixed(3)})`,
             }}
           >
             {k.map((p, j) => (
-              <span key={j} style={{color: p.emas ? EMAS : KRIM}}>
+              <span key={j} style={{color: alfa(p.emas ? EMAS : KRIM, 0.18 + 0.82 * nyala)}}>
                 {p.teks}
               </span>
             ))}
@@ -423,9 +430,7 @@ const TeksArabBerbunyi: React.FC<{teks: string; arab?: {mulai: number; selesai: 
           <span
             key={i}
             style={{
-              color: sedang ? '#B5791C' : HIJAU,
-              opacity: sebelumBaca ? 1 : sudah ? 1 : 0.32,
-              transition: 'none',
+              color: sedang ? '#B5791C' : alfa(HIJAU, sebelumBaca || sudah ? 1 : 0.32),
             }}
           >
             {k}
