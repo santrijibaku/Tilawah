@@ -1,0 +1,25 @@
+{
+  "name": "tilawah",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video tilawah Al-Quran per surah dengan Remotion",
+  "type": "module",
+  "scripts": {
+    "siapkan": "node scripts/siapkan-surah.mjs",
+    "studio": "remotion studio",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@fontsource/amiri": "5.3.1",
+    "@fontsource/amiri-quran": "5.3.1",
+    "@remotion/cli": "4.0.549",
+    "@remotion/media-utils": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}
