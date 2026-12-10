@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, CalculateMetadataFunction, Easing, interpolate, Sequence, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, CalculateMetadataFunction, staticFile, Easing, interpolate, Sequence, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import data from './hadist.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
@@ -32,7 +32,18 @@ type Adegan = {
 };
 type Teks = {mulai: number; selesai: number; isi: string};
 type Label = {mulai: number; selesai: number; isi: string; x: number; y: number; warna?: string; silang?: boolean};
-type Video = {durasi: number; adegan: Adegan[]; teks: Teks[]; label: Label[]};
+type Video = {
+  durasi: number;
+  adegan: Adegan[];
+  teks: Teks[];
+  label: Label[];
+  // Folder suara per kalimat (dibuat oleh scripts/narasi.py): public/<narasi>/<urutan>.wav
+  narasi?: string;
+  // ATAU satu rekaman suara utuh, misalnya "narasi/rekaman-hadist-1.m4a"
+  rekaman?: string;
+  // Musik latar pelan (opsional)
+  musik?: string;
+};
 type Hadist = (typeof data.hadist)[number] & {video?: Video; sabda_arab?: string; sabda_arti?: string; pelajaran?: string[]};
 
 export type HadistProps = {index: number};
@@ -514,8 +525,11 @@ export const HadistShorts: React.FC<HadistProps> = ({index}) => {
       {v.teks.map((t, i) => (
         <Sequence key={`t${i}`} from={s(t.mulai)} durationInFrames={s(t.selesai - t.mulai)}>
           <Kalimat isi={t.isi} durasi={s(t.selesai - t.mulai)} />
+          {v.narasi && <Audio src={staticFile(`${v.narasi}/${i}.wav`)} />}
         </Sequence>
       ))}
+      {v.rekaman && <Audio src={staticFile(v.rekaman)} />}
+      {v.musik && <Audio src={staticFile(v.musik)} volume={0.12} />}
       <Merek />
     </AbsoluteFill>
   );
