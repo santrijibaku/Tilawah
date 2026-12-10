@@ -154,7 +154,7 @@ export const Tokoh: React.FC<{
   tinggi?: number;
   kainKepala?: string;
   menunduk?: boolean;
-  gerak?: 'tegur' | 'diam';
+  gerak?: 'tegur' | 'angkat' | 'diam';
   balik?: boolean;
 }> = ({x, warna, tinggi = 330, kainKepala, menunduk, gerak = 'diam', balik}) => {
   const f = useCurrentFrame();
@@ -163,7 +163,7 @@ export const Tokoh: React.FC<{
   const kepalaR = tinggi * 0.11;
   const badanAtas = y0 - tinggi + kepalaR * 2.2;
   const condong = menunduk ? 10 : 0;
-  const tangan = gerak === 'tegur' ? -25 + Math.sin(f / 6) * 12 : 0;
+  const tangan = gerak === 'tegur' ? -25 + Math.sin(f / 6) * 12 : gerak === 'angkat' ? -55 + Math.sin(f / 15) * 6 : 0;
   return (
     <g transform={`translate(${x} 0) scale(${balik ? -1 : 1} 1)`}>
       <ellipse cx={0} cy={y0 + 4} rx={tinggi * 0.22} ry={14} fill="#000" opacity={0.18} />
@@ -223,3 +223,60 @@ export const Sumur: React.FC<{x: number}> = ({x}) => (
     <rect x={-80} y={-140} width={160} height={14} rx={6} fill="#6E4B2E" />
   </g>
 );
+
+// Batu yang disingkirkan dari jalan (hadist no. 3: "menyingkirkan gangguan dari jalan")
+export const Batu: React.FC<{dariX: number; keX: number; mulai?: number; lama?: number}> = ({dariX, keX, mulai = 20, lama = 60}) => {
+  const f = useCurrentFrame();
+  const t = interpolate(f, [mulai, mulai + lama], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const x = dariX + (keX - dariX) * t;
+  const angkat = Math.sin(t * Math.PI) * 60;
+  const y = HORIZON + 135 - angkat;
+  return (
+    <g>
+      <ellipse cx={x} cy={HORIZON + 150} rx={50} ry={10} fill="#000" opacity={0.15} />
+      <path d={`M ${x - 48} ${y + 14} Q ${x - 50} ${y - 22} ${x - 12} ${y - 30} Q ${x + 40} ${y - 32} ${x + 48} ${y + 4} Q ${x + 44} ${y + 18} ${x} ${y + 18} Z`} fill="#8D8479" />
+      <path d={`M ${x - 26} ${y - 18} Q ${x} ${y - 28} ${x + 22} ${y - 20}`} stroke="#B3AA9E" strokeWidth={6} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+
+// Kemah bertirai (perumpamaan "gadis di balik tirainya", hadist no. 4)
+export const Kemah: React.FC<{x: number}> = ({x}) => {
+  const f = useCurrentFrame();
+  const goyang = Math.sin(f / 25) * 6;
+  const y0 = HORIZON + 60;
+  return (
+    <g transform={`translate(${x} 0)`}>
+      <ellipse cx={0} cy={y0 + 6} rx={300} ry={22} fill="#000" opacity={0.15} />
+      <path d={`M -290 ${y0} L -40 ${y0 - 330} L 40 ${y0 - 330} L 290 ${y0} Z`} fill="#8E5F3B" />
+      <path d={`M -290 ${y0} L -40 ${y0 - 330} L -10 ${y0 - 330} L -200 ${y0} Z`} fill="#A3704A" />
+      <path d={`M -40 ${y0 - 330} L 40 ${y0 - 330}`} stroke="#5E3D24" strokeWidth={10} />
+      {/* pintu bertirai, sedikit bergoyang */}
+      <path d={`M -95 ${y0} L -12 ${y0 - 240} L 12 ${y0 - 240} L 95 ${y0} Z`} fill="#3B2616" />
+      <path d={`M -12 ${y0 - 240} Q ${-60 + goyang} ${y0 - 120} -95 ${y0} L -30 ${y0} Q ${-20 + goyang} ${y0 - 120} 0 ${y0 - 240} Z`} fill="#C9A06A" />
+      <path d={`M 12 ${y0 - 240} Q ${60 + goyang} ${y0 - 120} 95 ${y0} L 30 ${y0} Q ${20 + goyang} ${y0 - 120} 0 ${y0 - 240} Z`} fill="#BC925D" />
+      <path d={`M -290 ${y0 - 20} H 290`} stroke="#6E4A2C" strokeWidth={6} opacity={0.5} />
+    </g>
+  );
+};
+
+// Lentera bercahaya di depan rumah (hadist no. 5)
+export const Lentera: React.FC<{x: number; y: number}> = ({x, y}) => {
+  const f = useCurrentFrame();
+  const kedip = 0.85 + Math.sin(f / 7) * 0.08 + Math.sin(f / 3.1) * 0.04;
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <defs>
+        <radialGradient id="lentera" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stopColor="#FFD98A" stopOpacity={0.7 * kedip} />
+          <stop offset="1" stopColor="#FFD98A" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <circle cx={0} cy={0} r={170} fill="url(#lentera)" />
+      <path d="M -6 -60 V -36" stroke="#2C2232" strokeWidth={4} />
+      <path d="M -22 -36 H 22 L 16 24 H -16 Z" fill="#3A2C22" />
+      <rect x={-12} y={-28} width={24} height={44} rx={6} fill="#FFDB8E" opacity={kedip} />
+      <path d="M -26 24 H 26" stroke="#3A2C22" strokeWidth={6} />
+    </g>
+  );
+};

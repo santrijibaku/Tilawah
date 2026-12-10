@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, CalculateMetadataFunction, staticFile, Easing, inte
 import data from './hadist.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
-  AlasGelap, Cahaya, H, Kambing, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
+  AlasGelap, Batu, Cahaya, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 
 loadFonts();
@@ -25,6 +25,7 @@ type Adegan = {
   mulai: number;
   selesai: number;
   badge?: string;
+  latar?: string;
   label_kartu?: string;
   gelembung?: {mulai: number; selesai: number; isi: string; oleh: string; kecil?: boolean}[];
   cahaya_mulai?: number;
@@ -44,7 +45,15 @@ type Video = {
   // Musik latar pelan (opsional)
   musik?: string;
 };
-type Hadist = (typeof data.hadist)[number] & {video?: Video; sabda_arab?: string; sabda_arti?: string; pelajaran?: string[]};
+type Hadist = (typeof data.hadist)[number] & {
+  video?: Video;
+  sabda_arab?: string;
+  sabda_arti?: string;
+  sabda_sumber?: string;
+  sabda_label_perawi?: string;
+  sabda_penutup?: string;
+  pelajaran?: string[];
+};
 
 export type HadistProps = {index: number};
 export const hadistDefaults: HadistProps = {index: 0};
@@ -229,9 +238,13 @@ const PemandanganPembuka: React.FC<{durasi: number}> = ({durasi}) => (
   </Kamera>
 );
 
-const PemandanganJalan: React.FC<{durasi: number; cahayaMulai?: number; suasana?: Suasana; redup?: boolean}> = ({
-  durasi, cahayaMulai, suasana = 'siang', redup,
-}) => (
+const PemandanganJalan: React.FC<{
+  durasi: number;
+  cahayaMulai?: number;
+  suasana?: Suasana;
+  redup?: boolean;
+  tokoh?: 'dua' | 'satu' | 'batu' | 'tidak';
+}> = ({durasi, cahayaMulai, suasana = 'siang', redup, tokoh = 'dua'}) => (
   <Kamera durasi={durasi}>
     <Langit suasana={suasana} />
     <Tanah suasana={suasana} />
@@ -239,18 +252,72 @@ const PemandanganJalan: React.FC<{durasi: number; cahayaMulai?: number; suasana?
     <Rumah x={270} w={160} h={220} warna="#B8905C" />
     <Rumah x={790} w={240} h={330} warna="#BE9662" />
     <PohonKurma x={700} tinggi={460} />
-    <Sumur x={560} />
+    {(tokoh === 'dua' || tokoh === 'tidak') && <Sumur x={560} />}
     <Kambing x={140} y={1150} />
     <Kambing x={940} y={1140} balik />
-    {/* laki-laki Anshar yang menegur */}
-    <Tokoh x={360} warna="#5C4434" kainKepala="#EDE3D0" gerak="tegur" tinggi={350} />
-    {/* saudaranya yang pemalu, sedikit menunduk */}
-    <Tokoh x={780} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk balik tinggi={320} />
+    {tokoh === 'dua' && (
+      <>
+        {/* laki-laki Anshar yang menegur */}
+        <Tokoh x={360} warna="#5C4434" kainKepala="#EDE3D0" gerak="tegur" tinggi={350} />
+        {/* saudaranya yang pemalu, sedikit menunduk */}
+        <Tokoh x={780} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk balik tinggi={320} />
+      </>
+    )}
+    {tokoh === 'satu' && <Tokoh x={500} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk tinggi={330} />}
+    {tokoh === 'batu' && (
+      <>
+        <Tokoh x={400} warna="#5C4434" kainKepala="#EDE3D0" menunduk gerak="angkat" tinggi={340} />
+        <Batu dariX={520} keX={980} mulai={25} lama={Math.min(90, durasi * 0.5)} />
+      </>
+    )}
     {cahayaMulai !== undefined && <Cahaya mulai={cahayaMulai} />}
     {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.45} />}
     <AlasGelap />
   </Kamera>
 );
+
+const PemandanganKemah: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1} ke={1.08}>
+    <Langit suasana="senja" />
+    <Matahari />
+    <Tanah suasana="senja" />
+    <PohonKurma x={150} tinggi={430} />
+    <PohonKurma x={950} tinggi={360} skala={-1} />
+    <Kemah x={540} />
+    <Kambing x={860} y={1150} balik />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.35} />}
+    <AlasGelap />
+  </Kamera>
+);
+
+const PemandanganRumahMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1.06} ke={1}>
+    <Langit suasana="malam" />
+    <Tanah suasana="malam" />
+    <Rumah x={40} w={180} h={250} warna="#3E3448" />
+    <Rumah x={330} w={420} h={430} warna="#5A4A5E" />
+    <Rumah x={860} w={200} h={290} warna="#3E3448" />
+    <Lentera x={300} y={HORIZON - 260} />
+    <PohonKurma x={800} tinggi={380} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#0E0B14" opacity={0.3} />}
+    <AlasGelap />
+  </Kamera>
+);
+
+const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
+  switch (latar) {
+    case 'senja':
+      return <PemandanganPembuka durasi={durasi} />;
+    case 'kemah':
+      return <PemandanganKemah durasi={durasi} redup={redup} />;
+    case 'rumah':
+      return <PemandanganRumahMalam durasi={durasi} redup={redup} />;
+    case 'jalan_kosong':
+      return <PemandanganJalan durasi={durasi} tokoh="tidak" redup={redup} />;
+    default:
+      return <PemandanganJalan durasi={durasi} cahayaMulai={-60} redup={redup} />;
+  }
+};
 
 const PemandanganMalam: React.FC<{durasi: number}> = ({durasi}) => (
   <Kamera durasi={durasi} ke={1.04}>
@@ -264,6 +331,9 @@ const PemandanganMalam: React.FC<{durasi: number}> = ({durasi}) => (
 );
 
 /* ---------- Kartu ---------- */
+
+// Teks Arab panjang diperkecil supaya kartu tetap muat
+const ukuranArab = (panjang: number) => (panjang <= 45 ? 92 : panjang <= 90 ? 74 : panjang <= 140 ? 60 : 52);
 
 const munculKartu = (f: number, fps: number) => spring({frame: f - 4, fps, config: {damping: 16}});
 
@@ -336,9 +406,9 @@ const Badge: React.FC<{isi: string}> = ({isi}) => {
     <div
       style={{
         position: 'absolute', top: 70, left: 60, opacity: o,
-        background: isi.startsWith('KISAH') ? '#5B2C3E' : '#1C1A22', color: KRIM,
+        background: isi === isi.toUpperCase() ? '#5B2C3E' : '#1C1A22', color: KRIM,
         borderRadius: 999, padding: '10px 26px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 28,
-        letterSpacing: isi.startsWith('KISAH') ? 2 : 0.5,
+        letterSpacing: isi === isi.toUpperCase() ? 2 : 0.5,
       }}
     >
       {isi}
@@ -373,7 +443,13 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
 
   switch (a.jenis) {
     case 'pembuka':
-      return <PemandanganPembuka durasi={durasi} />;
+      return a.latar === 'rumah' ? <PemandanganRumahMalam durasi={durasi} /> : <PemandanganPembuka durasi={durasi} />;
+
+    case 'renung':
+      return <PemandanganJalan durasi={durasi} tokoh="satu" />;
+
+    case 'batu':
+      return <PemandanganJalan durasi={durasi} tokoh="batu" />;
 
     case 'jalan':
       return (
@@ -397,21 +473,26 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
     case 'sabda':
       return (
         <>
-          <PemandanganJalan durasi={durasi} cahayaMulai={-60} redup />
+          <Latar latar={a.latar} durasi={durasi} redup />
           <Kartu label={a.label_kartu ?? 'SABDA'} top={190}>
-            <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 92, color: HIJAU, direction: 'rtl', lineHeight: 1.7}}>
+            <div
+              style={{
+                fontFamily: ARABIC_FONT, fontWeight: 700, color: HIJAU, direction: 'rtl', lineHeight: 1.7,
+                fontSize: ukuranArab((h.sabda_arab ?? '').length),
+              }}
+            >
               {h.sabda_arab}
             </div>
             <div
               style={{
-                fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 34, color: COKLAT, marginTop: 8,
+                fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: (h.sabda_arti ?? '').length > 110 ? 30 : 34, color: COKLAT, marginTop: 8,
                 opacity: interpolate(f, [s(3), s(3.6)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}),
               }}
             >
               {h.sabda_arti}
             </div>
             <div style={{fontFamily: SERIF_FONT, fontSize: 28, color: '#9C8466', marginTop: 14}}>
-              HR. Bukhari & Muslim · dari {h.perawi}
+              {h.sabda_sumber ?? h.sumber} · {h.sabda_label_perawi ?? `dari ${h.perawi}`}
             </div>
           </Kartu>
         </>
@@ -439,7 +520,9 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
           <AbsoluteFill style={{opacity: redup}}>
             <Kartu label={`RIYADUS SHALIHIN · BAB ADAB · NO. ${h.nomor}`} top={230}>
               <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 80, color: HIJAU, direction: 'rtl'}}>رياض الصالحين</div>
-              <div style={{fontFamily: ARABIC_FONT, fontSize: 58, color: HIJAU, direction: 'rtl', marginTop: 6}}>{h.sabda_arab}</div>
+              {h.sabda_penutup && (
+                <div style={{fontFamily: ARABIC_FONT, fontSize: 56, color: HIJAU, direction: 'rtl', marginTop: 6}}>{h.sabda_penutup}</div>
+              )}
               <div style={{fontFamily: SERIF_FONT, fontSize: 32, color: COKLAT, marginTop: 18}}>Diriwayatkan oleh</div>
               <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 40, color: '#3B2A1A', marginTop: 6}}>{h.perawi}</div>
               <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 30, color: '#9C8466', marginTop: 6}}>{h.sumber}</div>
