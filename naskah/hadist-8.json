@@ -1,0 +1,67 @@
+{
+ "nomor": 8,
+ "bab_file": 1,
+ "id_dataset": 13,
+ "perawi": "'Adi bin Hatim radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "terjemah_id": "Rasulullah ﷺ bersabda: \"Jagalah diri kalian dari api neraka walaupun hanya dengan (bersedekah) separuh butir kurma. Barang siapa tidak mendapatkannya, maka dengan kata-kata yang baik.\"",
+ "makna": "Sedekah sekecil apa pun bisa menjadi pelindung dari api neraka. Jika tidak punya harta, kata-kata yang baik pun bernilai sedekah.",
+ "sabda_arab": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ، فَمَنْ لَمْ يَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ",
+ "sabda_arti": "\"Jagalah dirimu dari neraka, walau dengan separuh kurma. Jika tak punya, dengan kata yang baik.\"",
+ "sabda_penutup": "وَلَوْ بِشِقِّ تَمْرَةٍ",
+ "pelajaran": [
+  "Sedekah tak harus besar",
+  "Yang kecil pun bisa menyelamatkan",
+  "Tak punya? Beri kata yang baik"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "kebun_kurma",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Merasa tidak punya apa-apa untuk *bersedekah?*",
+    "Ternyata, *separuh kurma* pun berharga."
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "separuh kurma",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "kebun_kurma_kosong",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ *bersabda*:",
+    "\"Jagalah dirimu dari *api neraka*,\"",
+    "\"walau hanya dengan *separuh kurma.*\"",
+    "\"Siapa yang tidak punya, maka dengan *kata yang baik.*\""
+   ],
+   "label": [
+    {
+     "k": 3,
+     "isi": "kata yang baik",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "kebun_kurma_kosong",
+   "badge": "Riyadus Shalihin No. 8",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Sedekah tidak harus *besar.*",
+    "Yang kecil pun bisa *menyelamatkan.*",
+    "Tidak punya harta? Beri *kata yang baik.*"
+   ]
+  }
+ ]
+}

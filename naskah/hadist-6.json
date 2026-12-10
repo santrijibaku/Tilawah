@@ -1,0 +1,79 @@
+{
+ "nomor": 6,
+ "bab_file": 1,
+ "id_dataset": 9,
+ "perawi": "Abu Hurairah radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "terjemah_id": "Rasulullah ﷺ bersabda: \"Tanda orang munafik ada tiga: jika berbicara ia berdusta, jika berjanji ia mengingkari, dan jika dipercaya ia berkhianat.\" Dalam riwayat Muslim ada tambahan: \"Walaupun ia berpuasa, shalat, dan mengaku dirinya muslim.\"",
+ "makna": "Dusta, ingkar janji, dan khianat adalah sifat orang munafik. Seorang muslim harus menjauhinya walaupun rajin ibadah.",
+ "sabda_arab": "آيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ",
+ "sabda_arti": "\"Tanda munafik ada tiga: bila bicara ia dusta, bila berjanji ia ingkar, bila dipercaya ia khianat.\"",
+ "sabda_penutup": "آيَةُ الْمُنَافِقِ ثَلَاثٌ",
+ "pelajaran": [
+  "Jujur saat bicara",
+  "Tepati janji, sekecil apa pun",
+  "Jaga amanah yang dititipkan"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "pasar",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Ada tiga sifat yang *diam-diam* merusak iman.",
+    "Kadang kita tidak sadar *melakukannya.*"
+   ],
+   "label": [
+    {
+     "k": 0,
+     "isi": "tiga sifat",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "pasar",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ *bersabda*:",
+    "\"Tanda orang *munafik* ada tiga:\"",
+    "\"jika berbicara ia *berdusta*,\"",
+    "\"jika berjanji ia *mengingkari*,\"",
+    "\"dan jika dipercaya ia *berkhianat.*\"",
+    "Dalam riwayat Muslim: \"walaupun ia *puasa*, *shalat*, dan mengaku muslim.\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "dusta",
+     "silang": true
+    },
+    {
+     "k": 3,
+     "isi": "ingkar janji",
+     "silang": true
+    },
+    {
+     "k": 4,
+     "isi": "khianat",
+     "silang": true
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "pasar_kosong",
+   "badge": "Riyadus Shalihin No. 6",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Jujur saat *bicara.*",
+    "Tepati *janji*, sekecil apa pun.",
+    "Jaga *amanah* yang dititipkan."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "nomor": 9,
+ "bab_file": 1,
+ "id_dataset": 14,
+ "perawi": "Abu Hurairah radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "terjemah_id": "Nabi ﷺ bersabda: \"Dan kata-kata yang baik adalah sedekah.\" (Ini bagian dari hadist yang lebih panjang yang telah disebutkan sebelumnya.)",
+ "makna": "Setiap kata yang baik bernilai sedekah. Sedekah tidak selalu berupa harta; lisan yang baik pun berpahala.",
+ "sabda_arab": "وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
+ "sabda_arti": "\"Dan kata yang baik adalah sedekah.\"",
+ "sabda_penutup": "الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
+ "pelajaran": [
+  "Sapa dengan salam",
+  "Ucapkan terima kasih & maaf",
+  "Tahan kata yang menyakiti"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "sapa",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Ada sedekah yang paling *mudah*, tapi sering *dilupakan.*",
+    "Tidak perlu uang, cukup *lisan.*"
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "lisan",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "sapa",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ *bersabda*:",
+    "\"Dan *kata yang baik* adalah *sedekah.*\"",
+    "Satu kalimat yang baik, *berpahala* seperti sedekah."
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "sapa",
+   "badge": "Riyadus Shalihin No. 9",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Sapa dengan *salam.*",
+    "Ucapkan *terima kasih* dan *maaf.*",
+    "Tahan kata yang *menyakiti.*"
+   ]
+  }
+ ]
+}

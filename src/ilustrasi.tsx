@@ -545,3 +545,145 @@ export const Jendela: React.FC<{x: number; y: number; w?: number; h?: number}> =
     </g>
   );
 };
+
+// ---------- Komponen tema batch 2 (hadist 6–10) ----------
+
+// Kios pasar dengan atap kain bergaris yang bergoyang (hadist no. 6)
+export const Kios: React.FC<{x: number; w?: number; warna?: [string, string]; barang?: string}> = ({
+  x, w = 220, warna = ['#B5533C', '#EAD9B8'], barang = '#C9873E',
+}) => {
+  const f = useCurrentFrame();
+  const goyang = Math.sin(f / 18 + x) * 4;
+  const y = HORIZON + 40;
+  const garis = 6;
+  return (
+    <g>
+      <rect x={x + 8} y={y - 250} width={10} height={250} fill="#5B3A22" />
+      <rect x={x + w - 18} y={y - 250} width={10} height={250} fill="#5B3A22" />
+      {/* atap kain */}
+      {Array.from({length: garis}).map((_, i) => (
+        <path
+          key={i}
+          d={`M ${x + (i * w) / garis} ${y - 260} H ${x + ((i + 1) * w) / garis} L ${x + ((i + 1) * w) / garis + 4} ${y - 200 + goyang} Q ${x + ((i + 0.5) * w) / garis} ${y - 185 + goyang} ${x + (i * w) / garis + 4} ${y - 200 + goyang} Z`}
+          fill={warna[i % 2]}
+        />
+      ))}
+      {/* meja dan barang dagangan */}
+      <rect x={x - 6} y={y - 80} width={w + 12} height={18} rx={4} fill="#7A5634" />
+      <rect x={x + 6} y={y - 62} width={w - 12} height={62} fill="#8E6640" />
+      {[0.2, 0.42, 0.64, 0.84].map((p, i) => (
+        <g key={i}>
+          <ellipse cx={x + w * p} cy={y - 96} rx={22} ry={18} fill={i % 2 ? barang : '#E2B65A'} />
+          <ellipse cx={x + w * p - 6} cy={y - 102} rx={7} ry={4} fill="#FFFFFF" opacity={0.35} />
+        </g>
+      ))}
+    </g>
+  );
+};
+
+// Piring kurma; satu kurma terbelah dua dan separuhnya bergeser (hadist no. 8)
+export const PiringKurma: React.FC<{x: number; y: number; belahMulai?: number; skala?: number}> = ({x, y, belahMulai = 40, skala = 1}) => {
+  const f = useCurrentFrame();
+  const b = interpolate(f - belahMulai, [0, 25], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.quad)});
+  const kurma = (cx: number, cy: number, r = 0, k = 0) => (
+    <g key={k} transform={`translate(${cx} ${cy}) rotate(${r})`}>
+      <ellipse cx={0} cy={0} rx={26} ry={15} fill="#6B3420" />
+      <ellipse cx={-6} cy={-5} rx={10} ry={4} fill="#A2593A" opacity={0.6} />
+    </g>
+  );
+  return (
+    <g transform={`translate(${x} ${y}) scale(${skala})`}>
+      <ellipse cx={0} cy={18} rx={150} ry={34} fill="#000" opacity={0.15} />
+      <ellipse cx={0} cy={0} rx={140} ry={36} fill="#D9C39A" />
+      <ellipse cx={0} cy={-4} rx={110} ry={24} fill="#E9D7B0" />
+      {kurma(-60, -14, -10, 1)}
+      {kurma(-15, -20, 15, 2)}
+      {kurma(30, -12, -5, 3)}
+      {kurma(-30, 0, 5, 4)}
+      {/* kurma yang dibelah: dua separuh */}
+      <g transform={`translate(${95 + b * 20} ${-40 - b * 30}) rotate(${-20 - b * 25})`}>
+        <path d="M -26 0 A 26 15 0 0 1 0 -15 L 0 15 A 26 15 0 0 1 -26 0 Z" fill="#6B3420" />
+        <rect x={-3} y={-12} width={4} height={24} fill="#E4C08A" />
+      </g>
+      <g transform={`translate(${95 + b * 70} ${-40 - b * 70}) rotate(${-20 + b * 35})`}>
+        <path d="M 0 -15 A 26 15 0 0 1 26 0 A 26 15 0 0 1 0 15 Z" fill="#6B3420" />
+        <rect x={0} y={-12} width={4} height={24} fill="#E4C08A" />
+      </g>
+      {b > 0 && <circle cx={95 + 70} cy={-110} r={40 * b} fill="#FFE39A" opacity={0.25 * b} />}
+    </g>
+  );
+};
+
+// Hati kecil yang melayang naik dari antara dua orang (hadist no. 9)
+export const HatiTerbang: React.FC<{x: number; y: number; mulai?: number}> = ({x, y, mulai = 30}) => {
+  const f = useCurrentFrame();
+  return (
+    <g>
+      {[0, 1, 2, 3, 4, 5].map((i) => {
+        const t = ((f - mulai - i * 22) % 130) / 130;
+        if (f - mulai - i * 22 < 0) return null;
+        const hx = x + Math.sin(t * 6 + i * 2) * 50 + (i % 2 ? 30 : -30);
+        const hy = y - t * 420;
+        const s = 0.6 + (i % 3) * 0.25;
+        return (
+          <path
+            key={i}
+            d="M 0 8 C -18 -6 -14 -24 0 -14 C 14 -24 18 -6 0 8 Z"
+            transform={`translate(${hx} ${hy}) scale(${s * 1.6})`}
+            fill={i % 2 ? '#F28FA0' : '#F6C35C'}
+            opacity={Math.sin(t * Math.PI) * 0.9}
+          />
+        );
+      })}
+    </g>
+  );
+};
+
+// Matahari terbit dengan sinar yang berputar pelan (hadist no. 10)
+export const SinarPagi: React.FC<{cx?: number; cy?: number}> = ({cx = 540, cy = HORIZON - 40}) => {
+  const f = useCurrentFrame();
+  const naik = interpolate(f, [0, 90], [80, 0], {extrapolateRight: 'clamp', easing: Easing.out(Easing.quad)});
+  return (
+    <g transform={`translate(${cx} ${cy + naik})`}>
+      <g transform={`rotate(${f / 6})`} opacity={0.22}>
+        {Array.from({length: 14}).map((_, i) => (
+          <path key={i} d="M -30 0 L 30 0 L 0 -900 Z" fill="#FFF1C9" transform={`rotate(${(i * 360) / 14})`} />
+        ))}
+      </g>
+      <circle cx={0} cy={0} r={190} fill="#FFE6A6" opacity={0.35} />
+      <circle cx={0} cy={0} r={120} fill="#FFE9B5" />
+    </g>
+  );
+};
+
+// Lilin yang menyala lalu pelan-pelan padam (hadist no. 7)
+export const Lilin: React.FC<{x: number; y: number; padamMulai?: number}> = ({x, y, padamMulai}) => {
+  const f = useCurrentFrame();
+  const padam = padamMulai === undefined ? 0 : interpolate(f - padamMulai, [0, 60], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const k = 1 + Math.sin(f / 4) * 0.1 + Math.sin(f / 9.3) * 0.06;
+  const nyala = 1 - padam;
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <defs>
+        <radialGradient id="cahayaLilin" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stopColor="#FFD98A" stopOpacity={0.6} />
+          <stop offset="1" stopColor="#FFD98A" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      <circle cx={0} cy={-90} r={230 * k} fill="url(#cahayaLilin)" opacity={nyala} />
+      <rect x={-22} y={-70} width={44} height={110} rx={8} fill="#F3E6CF" />
+      <path d="M -22 -60 Q -10 -50 0 -62 Q 12 -50 22 -60" stroke="#E1CFAE" strokeWidth={5} fill="none" />
+      <path d="M 0 -70 V -84" stroke="#3A2C22" strokeWidth={4} />
+      <g opacity={nyala}>
+        <path d={`M -12 -84 Q -14 ${-110 * k} 0 ${-136 * k} Q 14 ${-110 * k} 12 -84 Z`} fill="#FFB347" />
+        <path d={`M -6 -86 Q -6 ${-104 * k} 0 ${-118 * k} Q 6 ${-104 * k} 6 -86 Z`} fill="#FFF1B0" />
+      </g>
+      {/* asap setelah padam */}
+      {padam > 0.6 &&
+        [0, 1, 2].map((i) => {
+          const t = ((f + i * 20) % 60) / 60;
+          return <circle key={i} cx={Math.sin(t * 5 + i) * 12} cy={-90 - t * 140} r={8 + t * 14} fill="#C9C2D6" opacity={(1 - t) * 0.35 * padam} />;
+        })}
+    </g>
+  );
+};

@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Img, CalculateMetadataFunction, staticFile, Easing,
 import data from './hadist.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
-  AlasGelap, ApiUnggun, Batu, Bunga, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
+  AlasGelap, ApiUnggun, Batu, Bunga, HatiTerbang, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 
 loadFonts();
@@ -371,8 +371,159 @@ const PemandanganPerkemahan: React.FC<{durasi: number; redup?: boolean}> = ({dur
   </Kamera>
 );
 
+// Pasar Madinah: kios-kios beratap kain (hadist no. 6)
+const PemandanganPasar: React.FC<{durasi: number; redup?: boolean; tokoh?: boolean; suasana?: Suasana}> = ({durasi, redup, tokoh = true, suasana = 'siang'}) => (
+  <Kamera durasi={durasi} dari={1.08} ke={1}>
+    <Langit suasana={suasana} />
+    <Tanah suasana={suasana} />
+    <Rumah x={0} w={180} h={330} warna="#B98A55" />
+    <Rumah x={880} w={200} h={360} warna="#BE9662" />
+    <PohonKurma x={540} tinggi={520} />
+    <Kios x={60} w={250} warna={['#A8483A', '#EBDDBF']} />
+    <Kios x={420} w={230} warna={['#3F6A6A', '#E6DCC2']} barang="#9AA84A" />
+    <Kios x={770} w={250} warna={['#8C5A2E', '#EFE1C2']} />
+    {tokoh && (
+      <>
+        <Tokoh x={300} masukDari={-140} warna="#5C4434" kainKepala="#EDE3D0" tinggi={360} />
+        <Tokoh x={760} warna="#6B5A3A" kainKepala="#E4D7BC" balik gerak="tegur" tinggi={340} />
+      </>
+    )}
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.4} />}
+    <Partikel suasana={suasana} />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Kamar di malam hari: jendela bulan, sajadah, lilin (hadist no. 7)
+const PemandanganKamar: React.FC<{durasi: number; redup?: boolean; padamMulai?: number}> = ({durasi, redup, padamMulai}) => {
+  const f = useCurrentFrame();
+  return (
+    <Kamera durasi={durasi} dari={1.1} ke={1}>
+      <defs>
+        <linearGradient id="dinding" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#2A2340" />
+          <stop offset="1" stopColor="#3B2F45" />
+        </linearGradient>
+        <linearGradient id="langitJendela" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#0F1530" />
+          <stop offset="1" stopColor="#2A3361" />
+        </linearGradient>
+      </defs>
+      <rect x={-100} y={-100} width={W + 200} height={H + 200} fill="url(#dinding)" />
+      {/* jendela lengkung */}
+      <path d="M 340 1000 V 560 A 200 200 0 0 1 740 560 V 1000 Z" fill="url(#langitJendela)" stroke="#5A4A5E" strokeWidth={18} />
+      {[[420, 560], [650, 500], [560, 700], [690, 820], [400, 860]].map(([x, y], i) => (
+        <circle key={i} cx={x} cy={y} r={3} fill="#FFF3D0" opacity={0.5 + 0.4 * Math.sin(f / 15 + i)} />
+      ))}
+      <circle cx={600} cy={600} r={60} fill="#F4E6B8" />
+      <circle cx={625} cy={585} r={56} fill="#141A38" />
+      <path d="M 540 1000 V 380 M 340 760 H 740" stroke="#5A4A5E" strokeWidth={10} />
+      {/* cahaya bulan di lantai */}
+      <path d="M 340 1000 L 740 1000 L 900 1500 L 180 1500 Z" fill="#B9C3F0" opacity={0.08} />
+      {/* lantai */}
+      <rect x={-100} y={1150} width={W + 200} height={900} fill="#2B2130" />
+      {/* sajadah */}
+      <g transform="translate(540 1400) skewX(-8)">
+        <rect x={-150} y={-260} width={300} height={420} rx={10} fill="#7A2E38" />
+        <rect x={-125} y={-235} width={250} height={370} rx={6} fill="none" stroke="#D9B26A" strokeWidth={6} />
+        <path d="M -70 -150 V -200 A 70 70 0 0 1 70 -200 V -150 Z" fill="#D9B26A" opacity={0.85} />
+        {[-80, 0, 80].map((x) => (
+          <rect key={x} x={x - 4} y={150} width={8} height={30} fill="#D9B26A" />
+        ))}
+      </g>
+      <Lilin x={860} y={1240} padamMulai={padamMulai} />
+      {redup && <rect x={0} y={0} width={W} height={H} fill="#0E0B14" opacity={0.3} />}
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
+// Kebun kurma: piring kurma, satu kurma dibelah dan diberikan (hadist no. 8)
+const PemandanganKebunKurma: React.FC<{durasi: number; redup?: boolean; tokoh?: boolean}> = ({durasi, redup, tokoh = true}) => (
+  <Kamera durasi={durasi} dari={1.06} ke={1}>
+    <Langit suasana="senja" />
+    <Matahari />
+    <Tanah suasana="senja" />
+    <PohonKurma x={90} tinggi={560} />
+    <PohonKurma x={260} tinggi={430} skala={-1} />
+    <PohonKurma x={820} tinggi={520} skala={-1} />
+    <PohonKurma x={1000} tinggi={420} />
+    {tokoh && (
+      <>
+        <Tokoh x={330} warna="#5C4434" kainKepala="#EDE3D0" gerak="angkat" tinggi={370} />
+        <Tokoh x={760} masukDari={1200} warna="#7A6A55" kainKepala="#D8CDB8" menunduk balik tinggi={330} />
+      </>
+    )}
+    <PiringKurma x={545} y={HORIZON + 130} skala={1.5} belahMulai={tokoh ? 50 : 20} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.4} />}
+    <Partikel suasana="senja" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Taman pagi: dua orang bertemu, hati melayang = kata yang baik (hadist no. 9)
+const PemandanganSapa: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1.08} ke={1}>
+    <Langit suasana="pagi" />
+    <Tanah suasana="pagi" />
+    <Rumah x={30} w={190} h={280} warna="#C9A271" />
+    <Rumah x={860} w={200} h={310} warna="#C29766" />
+    <PohonKurma x={250} tinggi={440} />
+    <PohonKurma x={840} tinggi={400} skala={-1} />
+    <Tokoh x={380} masukDari={-140} warna="#3F6A6A" kainKepala="#E9E2D0" gerak="tegur" tinggi={360} />
+    <Tokoh x={700} masukDari={1220} warna="#6B4F7A" kainKepala="#E4DAC8" balik tinggi={350} />
+    <HatiTerbang x={540} y={HORIZON - 120} mulai={50} />
+    {[[200, 0, '#F28FA0'], [300, 14, '#F6C35C'], [800, 8, '#B98CE0'], [900, 22, '#F28FA0']].map(([x, t, w], i) => (
+      <Bunga key={i} x={x as number} y={HORIZON + 330 + (i % 2) * 30} warna={w as string} tunda={(t as number) + 20} />
+    ))}
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#0F1A18" opacity={0.3} />}
+    <Partikel suasana="pagi" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Fajar: matahari terbit, dua saudara saling menyapa dengan wajah berseri (hadist no. 10)
+const PemandanganFajar: React.FC<{durasi: number; redup?: boolean; tokoh?: boolean}> = ({durasi, redup, tokoh = true}) => (
+  <Kamera durasi={durasi} dari={1} ke={1.08}>
+    <Langit suasana="pagi" />
+    <SinarPagi />
+    <Tanah suasana="pagi" />
+    <Rumah x={20} w={200} h={300} warna="#C9A271" />
+    <Rumah x={240} w={150} h={210} warna="#BF9563" />
+    <Rumah x={850} w={210} h={320} warna="#C29766" />
+    <PohonKurma x={760} tinggi={420} />
+    {tokoh && (
+      <>
+        <Tokoh x={420} masukDari={-140} warna="#5C4434" kainKepala="#EDE3D0" gerak="tegur" tinggi={360} />
+        <Tokoh x={660} masukDari={1220} warna="#3F6A6A" kainKepala="#E9E2D0" balik gerak="tegur" tinggi={355} />
+      </>
+    )}
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#0F1A18" opacity={0.3} />}
+    <Partikel suasana="pagi" />
+    <AlasGelap />
+  </Kamera>
+);
+
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   switch (latar) {
+    case 'pasar':
+      return <PemandanganPasar durasi={durasi} redup={redup} />;
+    case 'pasar_kosong':
+      return <PemandanganPasar durasi={durasi} redup={redup} tokoh={false} suasana="magrib" />;
+    case 'kamar':
+      return <PemandanganKamar durasi={durasi} redup={redup} />;
+    case 'kamar_padam':
+      return <PemandanganKamar durasi={durasi} redup={redup} padamMulai={Math.round(durasi * 0.35)} />;
+    case 'kebun_kurma':
+      return <PemandanganKebunKurma durasi={durasi} redup={redup} />;
+    case 'kebun_kurma_kosong':
+      return <PemandanganKebunKurma durasi={durasi} redup={redup} tokoh={false} />;
+    case 'sapa':
+      return <PemandanganSapa durasi={durasi} redup={redup} />;
+    case 'fajar':
+      return <PemandanganFajar durasi={durasi} redup={redup} />;
+    case 'fajar_kosong':
+      return <PemandanganFajar durasi={durasi} redup={redup} tokoh={false} />;
     case 'oasis':
       return <PemandanganOasis durasi={durasi} redup={redup} />;
     case 'oasis_kosong':

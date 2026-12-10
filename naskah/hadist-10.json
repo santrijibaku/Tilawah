@@ -1,0 +1,67 @@
+{
+ "nomor": 10,
+ "bab_file": 1,
+ "id_dataset": 15,
+ "perawi": "Abu Dzar radhiyallahu 'anhu",
+ "sumber": "HR. Muslim",
+ "terjemah_id": "Abu Dzar radhiyallahu 'anhu berkata: Rasulullah ﷺ bersabda kepadaku: \"Janganlah engkau meremehkan kebaikan sedikit pun, walaupun hanya dengan bertemu saudaramu dengan wajah yang berseri.\"",
+ "makna": "Tidak ada kebaikan yang terlalu kecil. Wajah yang ramah dan berseri saat bertemu saudara pun termasuk kebaikan.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Pesan ini disampaikan langsung kepada Abu Dzar, sebagaimana disebut dalam teks hadist (قال لي). Tidak ada tambahan cerita."
+ },
+ "sabda_arab": "لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا، وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ",
+ "sabda_arti": "\"Jangan remehkan kebaikan sedikit pun, walau bertemu saudaramu dengan wajah berseri.\"",
+ "sabda_penutup": "بِوَجْهٍ طَلْقٍ",
+ "pelajaran": [
+  "Senyum itu kebaikan",
+  "Tak ada kebaikan yang terlalu kecil",
+  "Mulai dari wajah yang ramah"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "fajar",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Kebaikan apa yang bisa kamu lakukan *pagi ini?*",
+    "Jawabannya, mungkin *lebih mudah* dari yang kamu kira."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "fajar_kosong",
+   "badge": "HR. Muslim",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ berpesan kepada *Abu Dzar*:",
+    "\"Jangan *meremehkan* kebaikan sedikit pun,\"",
+    "\"walau hanya bertemu saudaramu dengan *wajah berseri.*\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "meremehkan",
+     "silang": true
+    },
+    {
+     "k": 2,
+     "isi": "wajah berseri",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "fajar_kosong",
+   "badge": "Riyadus Shalihin No. 10",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "*Senyum* itu kebaikan.",
+    "Tidak ada kebaikan yang *terlalu kecil.*",
+    "Mulai dari *wajah* yang ramah."
+   ]
+  }
+ ]
+}

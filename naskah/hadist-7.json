@@ -1,0 +1,68 @@
+{
+ "nomor": 7,
+ "bab_file": 1,
+ "id_dataset": 12,
+ "perawi": "'Abdullah bin 'Amr radhiyallahu 'anhuma",
+ "sumber": "Muttafaq 'alaih",
+ "terjemah_id": "'Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma berkata: Rasulullah ﷺ bersabda kepadaku: \"Wahai 'Abdullah, janganlah engkau seperti si fulan. Dahulu ia biasa shalat malam, lalu ia meninggalkan shalat malam.\"",
+ "makna": "Kebaikan yang sudah dimulai sebaiknya dijaga terus. Lebih baik amal sedikit tapi rutin daripada banyak lalu ditinggalkan.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Nasihat ini disampaikan Rasulullah ﷺ langsung kepada 'Abdullah bin 'Amr, sebagaimana disebut dalam teks hadist (قال لي). Tidak ada tambahan cerita."
+ },
+ "sabda_arab": "يَا عَبْدَ اللَّهِ، لَا تَكُنْ مِثْلَ فُلَانٍ، كَانَ يَقُومُ اللَّيْلَ فَتَرَكَ قِيَامَ اللَّيْلِ",
+ "sabda_arti": "\"Wahai Abdullah, jangan seperti si fulan: dulu ia shalat malam, lalu meninggalkannya.\"",
+ "sabda_penutup": "لَا تَكُنْ مِثْلَ فُلَانٍ",
+ "pelajaran": [
+  "Sedikit asal rutin",
+  "Jaga kebaikan yang sudah dimulai",
+  "Mulai lagi, walau dua rakaat"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "kamar",
+   "badge": "NASIHAT UNTUK KITA",
+   "kalimat": [
+    "Pernah semangat *ibadah*, lalu pelan-pelan *berhenti?*",
+    "Rasulullah ﷺ pernah menasihati *Abdullah bin 'Amr* tentang hal ini."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "kamar_padam",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Beliau *bersabda*:",
+    "\"Wahai Abdullah, *jangan seperti si fulan.*\"",
+    "\"Dulu ia biasa *shalat malam*,\"",
+    "\"lalu ia *meninggalkannya.*\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "shalat malam",
+     "warna": "emas"
+    },
+    {
+     "k": 3,
+     "isi": "ditinggalkan",
+     "silang": true
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "kamar",
+   "badge": "Riyadus Shalihin No. 7",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Lebih baik *sedikit*, asal *rutin.*",
+    "Kebaikan yang sudah dimulai, *jaga* sampai akhir.",
+    "Mulai lagi malam ini, walau *dua rakaat.*"
+   ]
+  }
+ ]
+}

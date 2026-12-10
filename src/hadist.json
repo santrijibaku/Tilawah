@@ -979,6 +979,830 @@
         }
       },
       "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 6,
+      "id_dataset": 9,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي هريرة رضي الله عنه ، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏آية المنافق ثلاث‏:‏ إذا حدث كذب، وإذا وعد أخلف، وإذا اؤتمن خان‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏ \nزاد في ‏(‏‏(‏رواية لمسلم‏)‏‏)‏‏:‏ ‏\"‏وإن صام وصلى وزعم أنه مسلم‏\"‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"Three are the signs of a hypocrite: When he speaks, he lies; when he makes a promise, he breaks it; and when he is trusted, he betrays his trust.\".Another narration adds the words: \"Even if he observes Saum (fasts), performs Salat (prayer) and claims to be a Muslim.\"",
+      "terjemah_id": "Rasulullah ﷺ bersabda: \"Tanda orang munafik ada tiga: jika berbicara ia berdusta, jika berjanji ia mengingkari, dan jika dipercaya ia berkhianat.\" Dalam riwayat Muslim ada tambahan: \"Walaupun ia berpuasa, shalat, dan mengaku dirinya muslim.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Dusta, ingkar janji, dan khianat adalah sifat orang munafik. Seorang muslim harus menjauhinya walaupun rajin ibadah.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "آيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ",
+      "sabda_arti": "\"Tanda munafik ada tiga: bila bicara ia dusta, bila berjanji ia ingkar, bila dipercaya ia khianat.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "آيَةُ الْمُنَافِقِ ثَلَاثٌ",
+      "pelajaran": [
+        "Jujur saat bicara",
+        "Tepati janji, sekecil apa pun",
+        "Jaga amanah yang dititipkan"
+      ],
+      "video": {
+        "durasi": 39.0,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.0,
+            "latar": "pasar",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 6.0,
+            "selesai": 24.0,
+            "latar": "pasar",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 24.0,
+            "selesai": 33.0,
+            "latar": "pasar_kosong",
+            "badge": "Riyadus Shalihin No. 6",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 33.0,
+            "selesai": 39.0,
+            "latar": "pasar_kosong",
+            "follow_mulai": 36.0
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.0,
+            "isi": "Ada tiga sifat yang *diam-diam* merusak iman."
+          },
+          {
+            "mulai": 3.0,
+            "selesai": 6.0,
+            "isi": "Kadang kita tidak sadar *melakukannya.*"
+          },
+          {
+            "mulai": 6.0,
+            "selesai": 9.0,
+            "isi": "Rasulullah ﷺ *bersabda*:"
+          },
+          {
+            "mulai": 9.0,
+            "selesai": 12.0,
+            "isi": "\"Tanda orang *munafik* ada tiga:\""
+          },
+          {
+            "mulai": 12.0,
+            "selesai": 15.0,
+            "isi": "\"jika berbicara ia *berdusta*,\""
+          },
+          {
+            "mulai": 15.0,
+            "selesai": 18.0,
+            "isi": "\"jika berjanji ia *mengingkari*,\""
+          },
+          {
+            "mulai": 18.0,
+            "selesai": 21.0,
+            "isi": "\"dan jika dipercaya ia *berkhianat.*\""
+          },
+          {
+            "mulai": 21.0,
+            "selesai": 24.0,
+            "isi": "Dalam riwayat Muslim: \"walaupun ia *puasa*, *shalat*, dan mengaku muslim.\""
+          },
+          {
+            "mulai": 24.0,
+            "selesai": 27.0,
+            "isi": "Jujur saat *bicara.*"
+          },
+          {
+            "mulai": 27.0,
+            "selesai": 30.0,
+            "isi": "Tepati *janji*, sekecil apa pun."
+          },
+          {
+            "mulai": 30.0,
+            "selesai": 33.0,
+            "isi": "Jaga *amanah* yang dititipkan."
+          },
+          {
+            "mulai": 33.0,
+            "selesai": 36.0,
+            "isi": "*Simpan* video ini,"
+          },
+          {
+            "mulai": 36.0,
+            "selesai": 39.0,
+            "isi": "dan *bagikan* ke orang yang kamu sayang."
+          }
+        ],
+        "label": [
+          {
+            "mulai": 0.6,
+            "selesai": 3.0,
+            "isi": "tiga sifat",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          },
+          {
+            "mulai": 12.6,
+            "selesai": 15.0,
+            "isi": "dusta",
+            "x": 540,
+            "y": 1140,
+            "silang": true
+          },
+          {
+            "mulai": 15.6,
+            "selesai": 18.0,
+            "isi": "ingkar janji",
+            "x": 540,
+            "y": 1140,
+            "silang": true
+          },
+          {
+            "mulai": 18.6,
+            "selesai": 21.0,
+            "isi": "khianat",
+            "x": 540,
+            "y": 1140,
+            "silang": true
+          }
+        ]
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 7,
+      "id_dataset": 12,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Abdullah bin 'Amr radhiyallahu 'anhuma",
+      "perawi_en": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما قال‏:‏ قال لي رسول الله صلى الله عليه وسلم‏:‏ يا عبد الله ، لا تكن مثل فلان، كان يقوم الليل فترك قيام الليل ‏!‏‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said to me, \"O 'Abdullah! Do not be like so-and-so; he used to get up at night for optional prayer but abandoned it later.\".",
+      "terjemah_id": "'Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma berkata: Rasulullah ﷺ bersabda kepadaku: \"Wahai 'Abdullah, janganlah engkau seperti si fulan. Dahulu ia biasa shalat malam, lalu ia meninggalkan shalat malam.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Kebaikan yang sudah dimulai sebaiknya dijaga terus. Lebih baik amal sedikit tapi rutin daripada banyak lalu ditinggalkan.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Nasihat ini disampaikan Rasulullah ﷺ langsung kepada 'Abdullah bin 'Amr, sebagaimana disebut dalam teks hadist (قال لي). Tidak ada tambahan cerita."
+      },
+      "sabda_arab": "يَا عَبْدَ اللَّهِ، لَا تَكُنْ مِثْلَ فُلَانٍ، كَانَ يَقُومُ اللَّيْلَ فَتَرَكَ قِيَامَ اللَّيْلِ",
+      "sabda_arti": "\"Wahai Abdullah, jangan seperti si fulan: dulu ia shalat malam, lalu meninggalkannya.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "لَا تَكُنْ مِثْلَ فُلَانٍ",
+      "pelajaran": [
+        "Sedikit asal rutin",
+        "Jaga kebaikan yang sudah dimulai",
+        "Mulai lagi, walau dua rakaat"
+      ],
+      "video": {
+        "durasi": 46.72,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 10.94,
+            "latar": "kamar",
+            "badge": "NASIHAT UNTUK KITA"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 10.94,
+            "selesai": 30.26,
+            "latar": "kamar_padam",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 30.26,
+            "selesai": 41.03,
+            "latar": "kamar",
+            "badge": "Riyadus Shalihin No. 7",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 41.03,
+            "selesai": 46.72,
+            "latar": "kamar",
+            "follow_mulai": 42.72
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.78,
+            "isi": "Pernah semangat *ibadah*, lalu pelan-pelan *berhenti?*",
+            "lama_ucap": 3.24
+          },
+          {
+            "mulai": 4.78,
+            "selesai": 10.94,
+            "isi": "Rasulullah ﷺ pernah menasihati *Abdullah bin 'Amr* tentang hal ini.",
+            "lama_ucap": 5.26
+          },
+          {
+            "mulai": 10.94,
+            "selesai": 12.94,
+            "isi": "Beliau *bersabda*:",
+            "lama_ucap": 1.0
+          },
+          {
+            "mulai": 12.94,
+            "selesai": 20.5,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 20.5,
+            "selesai": 24.5,
+            "isi": "\"Wahai Abdullah, *jangan seperti si fulan.*\"",
+            "lama_ucap": 2.92
+          },
+          {
+            "mulai": 24.5,
+            "selesai": 27.37,
+            "isi": "\"Dulu ia biasa *shalat malam*,\"",
+            "lama_ucap": 2.08
+          },
+          {
+            "mulai": 27.37,
+            "selesai": 30.26,
+            "isi": "\"lalu ia *meninggalkannya.*\"",
+            "lama_ucap": 2.33
+          },
+          {
+            "mulai": 30.26,
+            "selesai": 33.54,
+            "isi": "Lebih baik *sedikit*, asal *rutin.*",
+            "lama_ucap": 2.76
+          },
+          {
+            "mulai": 33.54,
+            "selesai": 37.46,
+            "isi": "Kebaikan yang sudah dimulai, *jaga* sampai akhir.",
+            "lama_ucap": 3.4
+          },
+          {
+            "mulai": 37.46,
+            "selesai": 41.03,
+            "isi": "Mulai lagi malam ini, walau *dua rakaat.*",
+            "lama_ucap": 2.92
+          },
+          {
+            "mulai": 41.03,
+            "selesai": 42.72,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.23
+          },
+          {
+            "mulai": 42.72,
+            "selesai": 46.72,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.1
+          }
+        ],
+        "label": [
+          {
+            "mulai": 25.07,
+            "selesai": 27.37,
+            "isi": "shalat malam",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          },
+          {
+            "mulai": 27.95,
+            "selesai": 30.26,
+            "isi": "ditinggalkan",
+            "x": 540,
+            "y": 1140,
+            "silang": true
+          }
+        ],
+        "rekaman": "narasi/hadist-7-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 13.34,
+          "selesai": 19.98,
+          "kata": [
+            13.5,
+            13.74,
+            14.06,
+            15.1,
+            15.26,
+            15.74,
+            15.98,
+            16.98,
+            17.18,
+            17.66,
+            18.26,
+            18.98,
+            19.26
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 8,
+      "id_dataset": 13,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Adi bin Hatim radhiyallahu 'anhu",
+      "perawi_en": "'Adi bin Hatim (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "عن عدي بن حاتم رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏\n\"‏اتقوا النار ولو بشق تمرة فمن لم يجد فبكلمة طيبة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"Guard yourselves against the Fire (of Hell) even if it be only with half a date-fruit (given in charity); and if you cannot afford even that, you should at least say a good word.\".",
+      "terjemah_id": "Rasulullah ﷺ bersabda: \"Jagalah diri kalian dari api neraka walaupun hanya dengan (bersedekah) separuh butir kurma. Barang siapa tidak mendapatkannya, maka dengan kata-kata yang baik.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Sedekah sekecil apa pun bisa menjadi pelindung dari api neraka. Jika tidak punya harta, kata-kata yang baik pun bernilai sedekah.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ، فَمَنْ لَمْ يَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ",
+      "sabda_arti": "\"Jagalah dirimu dari neraka, walau dengan separuh kurma. Jika tak punya, dengan kata yang baik.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "وَلَوْ بِشِقِّ تَمْرَةٍ",
+      "pelajaran": [
+        "Sedekah tak harus besar",
+        "Yang kecil pun bisa menyelamatkan",
+        "Tak punya? Beri kata yang baik"
+      ],
+      "video": {
+        "durasi": 42.48,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 7.62,
+            "latar": "kebun_kurma",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 7.62,
+            "selesai": 28.74,
+            "latar": "kebun_kurma_kosong",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 28.74,
+            "selesai": 36.87,
+            "latar": "kebun_kurma_kosong",
+            "badge": "Riyadus Shalihin No. 8",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 36.87,
+            "selesai": 42.48,
+            "latar": "kebun_kurma_kosong",
+            "follow_mulai": 38.4
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.42,
+            "isi": "Merasa tidak punya apa-apa untuk *bersedekah?*",
+            "lama_ucap": 2.32
+          },
+          {
+            "mulai": 3.42,
+            "selesai": 7.62,
+            "isi": "Ternyata, *separuh kurma* pun berharga.",
+            "lama_ucap": 3.08
+          },
+          {
+            "mulai": 7.62,
+            "selesai": 11.33,
+            "isi": "Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 3.08
+          },
+          {
+            "mulai": 11.33,
+            "selesai": 19.05,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 19.05,
+            "selesai": 21.96,
+            "isi": "\"Jagalah dirimu dari *api neraka*,\"",
+            "lama_ucap": 2.17
+          },
+          {
+            "mulai": 21.96,
+            "selesai": 24.95,
+            "isi": "\"walau hanya dengan *separuh kurma.*\"",
+            "lama_ucap": 2.14
+          },
+          {
+            "mulai": 24.95,
+            "selesai": 28.74,
+            "isi": "\"Siapa yang tidak punya, maka dengan *kata yang baik.*\"",
+            "lama_ucap": 3.23
+          },
+          {
+            "mulai": 28.74,
+            "selesai": 31.04,
+            "isi": "Sedekah tidak harus *besar.*",
+            "lama_ucap": 1.68
+          },
+          {
+            "mulai": 31.04,
+            "selesai": 33.61,
+            "isi": "Yang kecil pun bisa *menyelamatkan.*",
+            "lama_ucap": 2.02
+          },
+          {
+            "mulai": 33.61,
+            "selesai": 36.87,
+            "isi": "Tidak punya harta? Beri *kata yang baik.*",
+            "lama_ucap": 2.57
+          },
+          {
+            "mulai": 36.87,
+            "selesai": 38.4,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.99
+          },
+          {
+            "mulai": 38.4,
+            "selesai": 42.48,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.18
+          }
+        ],
+        "label": [
+          {
+            "mulai": 4.26,
+            "selesai": 7.62,
+            "isi": "separuh kurma",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          },
+          {
+            "mulai": 25.71,
+            "selesai": 28.74,
+            "isi": "kata yang baik",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-8-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 11.73,
+          "selesai": 18.53,
+          "kata": [
+            11.81,
+            12.45,
+            13.17,
+            13.65,
+            14.21,
+            15.33,
+            15.65,
+            15.89,
+            16.69,
+            17.73
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 9,
+      "id_dataset": 14,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي هريرة أن النبي صلى الله عليه وسلم قال‏:‏ ‏\n\"‏والكلمة الطيبة صدقة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ وهو بعض حديث تقدم بطوله‏.‏",
+      "terjemah_en": "The Prophet (ﷺ) said, \"It is also charity to utter a good word.\".\nIt is part of a narration that has preceded in its entirety.",
+      "terjemah_id": "Nabi ﷺ bersabda: \"Dan kata-kata yang baik adalah sedekah.\" (Ini bagian dari hadist yang lebih panjang yang telah disebutkan sebelumnya.)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Setiap kata yang baik bernilai sedekah. Sedekah tidak selalu berupa harta; lisan yang baik pun berpahala.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
+      "sabda_arti": "\"Dan kata yang baik adalah sedekah.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
+      "pelajaran": [
+        "Sapa dengan salam",
+        "Ucapkan terima kasih & maaf",
+        "Tahan kata yang menyakiti"
+      ],
+      "video": {
+        "durasi": 36.15,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 8.3,
+            "latar": "sapa",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 8.3,
+            "selesai": 23.49,
+            "latar": "sapa",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 23.49,
+            "selesai": 30.45,
+            "latar": "sapa",
+            "badge": "Riyadus Shalihin No. 9",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 30.45,
+            "selesai": 36.15,
+            "latar": "sapa",
+            "follow_mulai": 31.93
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.98,
+            "isi": "Ada sedekah yang paling *mudah*, tapi sering *dilupakan.*",
+            "lama_ucap": 3.94
+          },
+          {
+            "mulai": 4.98,
+            "selesai": 8.3,
+            "isi": "Tidak perlu uang, cukup *lisan.*",
+            "lama_ucap": 2.2
+          },
+          {
+            "mulai": 8.3,
+            "selesai": 11.87,
+            "isi": "Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 2.88
+          },
+          {
+            "mulai": 11.87,
+            "selesai": 15.98,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 15.98,
+            "selesai": 19.49,
+            "isi": "\"Dan *kata yang baik* adalah *sedekah.*\"",
+            "lama_ucap": 2.43
+          },
+          {
+            "mulai": 19.49,
+            "selesai": 23.49,
+            "isi": "Satu kalimat yang baik, *berpahala* seperti sedekah.",
+            "lama_ucap": 3.16
+          },
+          {
+            "mulai": 23.49,
+            "selesai": 25.53,
+            "isi": "Sapa dengan *salam.*",
+            "lama_ucap": 1.4
+          },
+          {
+            "mulai": 25.53,
+            "selesai": 28.21,
+            "isi": "Ucapkan *terima kasih* dan *maaf.*",
+            "lama_ucap": 2.08
+          },
+          {
+            "mulai": 28.21,
+            "selesai": 30.45,
+            "isi": "Tahan kata yang *menyakiti.*",
+            "lama_ucap": 1.48
+          },
+          {
+            "mulai": 30.45,
+            "selesai": 31.93,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.06
+          },
+          {
+            "mulai": 31.93,
+            "selesai": 36.15,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 5.64,
+            "selesai": 8.3,
+            "isi": "lisan",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-9-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 12.27,
+          "selesai": 15.39,
+          "kata": [
+            12.43,
+            13.31,
+            14.43
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 10,
+      "id_dataset": 15,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Abu Dzar radhiyallahu 'anhu",
+      "perawi_en": "Abu Dharr (May Allah be pleased with him) reported:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن أبي ذر رضي الله عنه قال‏:‏ قال لي رسول الله صلى الله عليه وسلم ‏:‏ ‏\n\"‏لا تحقرن من المعروف شيئاً، ولو أن تلقى أخاك بوجه طلق‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"Do not disdain a good deed, (no matter how small it may seem) even if it is your meeting with your (Muslim) brother with a cheerful face.\".",
+      "terjemah_id": "Abu Dzar radhiyallahu 'anhu berkata: Rasulullah ﷺ bersabda kepadaku: \"Janganlah engkau meremehkan kebaikan sedikit pun, walaupun hanya dengan bertemu saudaramu dengan wajah yang berseri.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Tidak ada kebaikan yang terlalu kecil. Wajah yang ramah dan berseri saat bertemu saudara pun termasuk kebaikan.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Pesan ini disampaikan langsung kepada Abu Dzar, sebagaimana disebut dalam teks hadist (قال لي). Tidak ada tambahan cerita."
+      },
+      "sabda_arab": "لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا، وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ",
+      "sabda_arti": "\"Jangan remehkan kebaikan sedikit pun, walau bertemu saudaramu dengan wajah berseri.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "بِوَجْهٍ طَلْقٍ",
+      "pelajaran": [
+        "Senyum itu kebaikan",
+        "Tak ada kebaikan yang terlalu kecil",
+        "Mulai dari wajah yang ramah"
+      ],
+      "video": {
+        "durasi": 42.32,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 8.54,
+            "latar": "fajar",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 8.54,
+            "selesai": 28.18,
+            "latar": "fajar_kosong",
+            "badge": "HR. Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 28.18,
+            "selesai": 36.42,
+            "latar": "fajar_kosong",
+            "badge": "Riyadus Shalihin No. 10",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 36.42,
+            "selesai": 42.32,
+            "latar": "fajar_kosong",
+            "follow_mulai": 38.02
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.82,
+            "isi": "Kebaikan apa yang bisa kamu lakukan *pagi ini?*",
+            "lama_ucap": 2.44
+          },
+          {
+            "mulai": 3.82,
+            "selesai": 8.54,
+            "isi": "Jawabannya, mungkin *lebih mudah* dari yang kamu kira.",
+            "lama_ucap": 3.24
+          },
+          {
+            "mulai": 8.54,
+            "selesai": 13.17,
+            "isi": "Rasulullah ﷺ berpesan kepada *Abu Dzar*:",
+            "lama_ucap": 4.12
+          },
+          {
+            "mulai": 13.17,
+            "selesai": 20.81,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 20.81,
+            "selesai": 24.22,
+            "isi": "\"Jangan *meremehkan* kebaikan sedikit pun,\"",
+            "lama_ucap": 2.85
+          },
+          {
+            "mulai": 24.22,
+            "selesai": 28.18,
+            "isi": "\"walau hanya bertemu saudaramu dengan *wajah berseri.*\"",
+            "lama_ucap": 3.4
+          },
+          {
+            "mulai": 28.18,
+            "selesai": 30.74,
+            "isi": "*Senyum* itu kebaikan.",
+            "lama_ucap": 2.35
+          },
+          {
+            "mulai": 30.74,
+            "selesai": 33.7,
+            "isi": "Tidak ada kebaikan yang *terlalu kecil.*",
+            "lama_ucap": 2.82
+          },
+          {
+            "mulai": 33.7,
+            "selesai": 36.42,
+            "isi": "Mulai dari *wajah* yang ramah.",
+            "lama_ucap": 2.44
+          },
+          {
+            "mulai": 36.42,
+            "selesai": 38.02,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.53
+          },
+          {
+            "mulai": 38.02,
+            "selesai": 42.32,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.4
+          }
+        ],
+        "label": [
+          {
+            "mulai": 21.49,
+            "selesai": 24.22,
+            "isi": "meremehkan",
+            "x": 540,
+            "y": 1140,
+            "silang": true
+          },
+          {
+            "mulai": 25.01,
+            "selesai": 28.18,
+            "isi": "wajah berseri",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-10-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 13.57,
+          "selesai": 20.29,
+          "kata": [
+            13.73,
+            13.97,
+            14.93,
+            15.09,
+            15.97,
+            17.09,
+            17.49,
+            17.65,
+            18.33,
+            18.85,
+            19.57
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
     }
   ],
   "brand": {

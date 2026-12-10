@@ -62,6 +62,8 @@ def main():
         for g in ad.get("gelembung", []):
             ubah(g, ["mulai", "selesai"])
     # kalimat sebelum sabda berakhir di t0; slot kosong diisi bacaan Arab (tanpa teks bawah)
+    # terjemah sabda baru muncul setelah bacaan Arab, bersamaan dengan suara narator
+    v["teks"][q]["mulai"] = round(t0 + sisip, 2)
     v["teks"].insert(q, {"mulai": t0, "selesai": round(t0 + sisip, 2), "isi": "", "bacaan_arab": True})
     mulai_arab = round(potong + JEDA_AWAL, 2)
     v["arab"] = {
