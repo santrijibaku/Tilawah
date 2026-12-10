@@ -1,15 +1,30 @@
 import React from 'react';
 import {Composition} from 'remotion';
-import {HadistShorts, hadistSchemaDefaults, TOTAL_FRAMES} from './HadistShorts';
+import {HadistShorts, hadistDefaults, hitungDurasi} from './HadistShorts';
+import {HadistSederhana, hadistSchemaDefaults, TOTAL_FRAMES_SEDERHANA} from './HadistSederhana';
 
 export const RemotionRoot: React.FC = () => (
-  <Composition
-    id="HadistShorts"
-    component={HadistShorts}
-    durationInFrames={TOTAL_FRAMES}
-    fps={30}
-    width={1080}
-    height={1920}
-    defaultProps={hadistSchemaDefaults}
-  />
+  <>
+    {/* Gaya kisah bergambar (seperti video contoh). Durasi mengikuti naskah di hadist.json */}
+    <Composition
+      id="HadistShorts"
+      component={HadistShorts}
+      durationInFrames={1500}
+      calculateMetadata={hitungDurasi}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={hadistDefaults}
+    />
+    {/* Versi sederhana 30 detik, untuk hadist yang belum punya naskah kisah */}
+    <Composition
+      id="HadistSederhana"
+      component={HadistSederhana}
+      durationInFrames={TOTAL_FRAMES_SEDERHANA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={hadistSchemaDefaults}
+    />
+  </>
 );

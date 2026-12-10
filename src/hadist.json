@@ -1,5 +1,5 @@
 {
-  "_catatan": "PERHATIAN: terjemah Indonesia (terjemah_id) dan makna ditulis oleh AI (Claude), BUKAN dari sumber resmi. Wajib diperiksa oleh ustadz/ahli sebelum dipublikasikan.",
+  "_catatan": "PERHATIAN: terjemah Indonesia (terjemah_id), makna, kisah, dan naskah video ditulis oleh AI (Claude), BUKAN dari sumber resmi. Wajib diperiksa oleh ustadz/ahli sebelum dipublikasikan.",
   "kitab": "Riyadus Shalihin (Imam An-Nawawi)",
   "sumber_data": "github.com/AhmedBaset/hadith-json — db/by_chapter/other_books/riyad_assalihin/1.json",
   "kriteria": "5 hadist pertama di bab 1 yang teks Arabnya <= 250 karakter",
@@ -15,7 +15,182 @@
       "terjemah_en": "Messenger of Allah (ﷺ) passed by a man of the Ansar who was admonishing his brother regarding shyness. Messenger of Allah (ﷺ) said, \"Leave him alone, for modesty is a part of Iman.\"",
       "terjemah_id": "Rasulullah ﷺ melewati seorang laki-laki Anshar yang sedang menasihati saudaranya tentang rasa malu. Rasulullah ﷺ bersabda: \"Biarkan dia, karena malu itu sebagian dari iman.\"",
       "terjemah_id_perlu_diperiksa": true,
-      "makna": "Rasa malu untuk berbuat buruk adalah bagian dari iman. Jadi, jangan mencela orang yang punya rasa malu."
+      "makna": "Rasa malu untuk berbuat buruk adalah bagian dari iman. Jadi, jangan mencela orang yang punya rasa malu.",
+      "sabda_arab": "دَعْهُ، فَإِنَّ الْحَيَاءَ مِنَ الْإِيمَانِ",
+      "sabda_arti": "\"Biarkan dia, karena malu itu sebagian dari iman.\"",
+      "kisah": {
+        "ada": true,
+        "ringkas": "Seorang laki-laki Anshar menegur saudaranya karena terlalu pemalu, seakan berkata bahwa rasa malu itu merugikannya. Rasulullah ﷺ yang lewat lalu bersabda: biarkan dia, karena malu itu sebagian dari iman.",
+        "sumber": "Kejadiannya disebut di dalam hadist ini sendiri. Rincian 'seolah berkata: malu itu merugikanmu' dari lafaz Shahih Al-Bukhari, Kitab Al-Adab (no. 6118).",
+        "perlu_diperiksa": true
+      },
+      "pelajaran": [
+        "Malu itu bagian dari iman",
+        "Malu menjaga dari perbuatan buruk",
+        "Jangan mencela orang yang pemalu"
+      ],
+      "video": {
+        "durasi": 50,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0,
+            "selesai": 5,
+            "badge": "KISAH HADIST"
+          },
+          {
+            "jenis": "jalan",
+            "mulai": 5,
+            "selesai": 21,
+            "badge": "HR. Bukhari & Muslim",
+            "gelembung": [
+              {
+                "mulai": 12,
+                "selesai": 18.5,
+                "isi": "Kamu ini terlalu pemalu!",
+                "oleh": "kiri"
+              },
+              {
+                "mulai": 13.2,
+                "selesai": 18.5,
+                "isi": "malu-malu",
+                "oleh": "kanan",
+                "kecil": true
+              }
+            ],
+            "cahaya_mulai": 18.5
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 21,
+            "selesai": 33,
+            "badge": "HR. Bukhari & Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 33,
+            "selesai": 43,
+            "badge": "Riyadus Shalihin No. 1",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 43,
+            "selesai": 50,
+            "follow_mulai": 46.5
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.3,
+            "selesai": 2.6,
+            "isi": "Pernah *ditegur* karena *terlalu pemalu?*"
+          },
+          {
+            "mulai": 2.6,
+            "selesai": 5,
+            "isi": "Ternyata ini pernah *terjadi* di *zaman Nabi* ﷺ."
+          },
+          {
+            "mulai": 5.2,
+            "selesai": 8.5,
+            "isi": "Di sebuah jalan di *Madinah*,"
+          },
+          {
+            "mulai": 8.5,
+            "selesai": 12,
+            "isi": "seorang laki-laki *Anshar* sedang *menegur* saudaranya."
+          },
+          {
+            "mulai": 12,
+            "selesai": 15.3,
+            "isi": "\"Kamu ini *terlalu pemalu!*\""
+          },
+          {
+            "mulai": 15.3,
+            "selesai": 18.5,
+            "isi": "Seolah ia berkata: *malu itu merugikanmu.*"
+          },
+          {
+            "mulai": 18.5,
+            "selesai": 21,
+            "isi": "Lalu *Rasulullah* ﷺ *lewat* dan mendengarnya."
+          },
+          {
+            "mulai": 21.3,
+            "selesai": 24,
+            "isi": "Beliau ﷺ *bersabda*:"
+          },
+          {
+            "mulai": 24,
+            "selesai": 29,
+            "isi": "\"*Biarkan dia*, karena malu itu *sebagian dari iman.*\""
+          },
+          {
+            "mulai": 29,
+            "selesai": 33,
+            "isi": "Malu bukan *kelemahan*. Malu adalah *tanda iman.*"
+          },
+          {
+            "mulai": 33.3,
+            "selesai": 36.5,
+            "isi": "Dari *satu* hadist ini,"
+          },
+          {
+            "mulai": 36.5,
+            "selesai": 40,
+            "isi": "kita belajar *menjaga* rasa malu,"
+          },
+          {
+            "mulai": 40,
+            "selesai": 43,
+            "isi": "dan *tidak mencela* orang yang pemalu."
+          },
+          {
+            "mulai": 43.3,
+            "selesai": 46.5,
+            "isi": "*Simpan* video ini,"
+          },
+          {
+            "mulai": 46.5,
+            "selesai": 50,
+            "isi": "dan *bagikan* ke orang yang kamu sayang."
+          }
+        ],
+        "label": [
+          {
+            "mulai": 6,
+            "selesai": 8.5,
+            "isi": "Madinah",
+            "x": 540,
+            "y": 330
+          },
+          {
+            "mulai": 9.3,
+            "selesai": 12,
+            "isi": "laki-laki Anshar",
+            "x": 330,
+            "y": 560
+          },
+          {
+            "mulai": 10.2,
+            "selesai": 12,
+            "isi": "saudaranya",
+            "x": 760,
+            "y": 610,
+            "warna": "emas"
+          },
+          {
+            "mulai": 16,
+            "selesai": 18.5,
+            "isi": "malu = rugi?",
+            "x": 540,
+            "y": 400,
+            "silang": true
+          }
+        ]
+      }
     },
     {
       "nomor": 2,
@@ -28,7 +203,11 @@
       "terjemah_en": "Messenger of Allah (ﷺ) said, \"Shyness does not bring anything except good.\".In a narration of Muslim: Messenger of Allah (ﷺ) said, \"All of shyness is good.\"",
       "terjemah_id": "Rasulullah ﷺ bersabda: \"Malu itu tidak mendatangkan apa pun kecuali kebaikan.\" Dalam riwayat Muslim: \"Malu itu seluruhnya baik.\"",
       "terjemah_id_perlu_diperiksa": true,
-      "makna": "Rasa malu selalu membawa kebaikan. Malu menjaga kita dari perbuatan yang tidak pantas."
+      "makna": "Rasa malu selalu membawa kebaikan. Malu menjaga kita dari perbuatan yang tidak pantas.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      }
     },
     {
       "nomor": 3,
@@ -41,7 +220,11 @@
       "terjemah_en": "Messenger of Allah (ﷺ) said, \"Iman has sixty odd or seventy odd branches. The uppermost of all these is the Testimony of Faith: 'La ilaha illallah' (there is no true god except Allah) while the least of them is the removal of harmful object from the road. And shyness is a branch of Iman.\"",
       "terjemah_id": "Rasulullah ﷺ bersabda: \"Iman itu tujuh puluh lebih atau enam puluh lebih cabang. Yang paling utama adalah ucapan Laa ilaaha illallah, dan yang paling rendah adalah menyingkirkan gangguan dari jalan. Dan malu adalah salah satu cabang iman.\"",
       "terjemah_id_perlu_diperiksa": true,
-      "makna": "Iman punya banyak cabang, dari kalimat tauhid sampai menyingkirkan gangguan di jalan. Rasa malu juga termasuk salah satu cabangnya."
+      "makna": "Iman punya banyak cabang, dari kalimat tauhid sampai menyingkirkan gangguan di jalan. Rasa malu juga termasuk salah satu cabangnya.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      }
     },
     {
       "nomor": 4,
@@ -54,7 +237,11 @@
       "terjemah_en": "Messenger of Allah (ﷺ) was even shier than a virgin behind her veil. When he saw something which he disliked, we could perceive it on his face.",
       "terjemah_id": "Rasulullah ﷺ lebih pemalu daripada seorang gadis di balik tirainya. Jika beliau melihat sesuatu yang tidak beliau sukai, kami bisa mengetahuinya dari wajah beliau.",
       "terjemah_id_perlu_diperiksa": true,
-      "makna": "Nabi ﷺ adalah orang yang sangat pemalu dan lembut. Kita bisa meneladani beliau dengan menjaga sikap dan perasaan."
+      "makna": "Nabi ﷺ adalah orang yang sangat pemalu dan lembut. Kita bisa meneladani beliau dengan menjaga sikap dan perasaan.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Hadist ini adalah gambaran sifat Nabi ﷺ dari sahabat Abu Sa'id, bukan kisah satu kejadian. Bisa dibuat video tentang sifat beliau tanpa mengarang peristiwa."
+      }
     },
     {
       "nomor": 5,
@@ -67,7 +254,15 @@
       "terjemah_en": "Messenger of Allah (ﷺ) said, \"The most evil of the people to Allah on the Day of Resurrection will be the man who consorts with his wife and then publicizes her secret.\"",
       "terjemah_id": "Rasulullah ﷺ bersabda: \"Sesungguhnya di antara manusia yang paling buruk kedudukannya di sisi Allah pada hari kiamat adalah seorang suami yang bergaul dengan istrinya dan istrinya bergaul dengannya, lalu ia menyebarkan rahasia istrinya.\"",
       "terjemah_id_perlu_diperiksa": true,
-      "makna": "Suami dan istri wajib saling menjaga rahasia. Menyebarkan rahasia pasangan adalah perbuatan yang sangat buruk di sisi Allah."
+      "makna": "Suami dan istri wajib saling menjaga rahasia. Menyebarkan rahasia pasangan adalah perbuatan yang sangat buruk di sisi Allah.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      }
     }
-  ]
+  ],
+  "brand": {
+    "nama": "Tilawah",
+    "ajakan": "Satu hadist, setiap hari."
+  }
 }

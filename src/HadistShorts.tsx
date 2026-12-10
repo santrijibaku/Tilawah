@@ -1,175 +1,522 @@
 import React from 'react';
-import {AbsoluteFill, Easing, interpolate, Sequence, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, CalculateMetadataFunction, Easing, interpolate, Sequence, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import data from './hadist.json';
-import {ARABIC_FONT, loadFonts, TEXT_FONT} from './fonts';
+import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
+import {
+  AlasGelap, Cahaya, H, Kambing, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
+} from './ilustrasi';
 
 loadFonts();
 
-// Durasi tiap bagian (30 fps). Total 900 frame = 30 detik.
+// Video gaya "kisah": ilustrasi + teks muncul kata per kata.
+// Seluruh naskah diambil dari src/hadist.json -> hadist[index].video
+
 const FPS = 30;
-const SCENES = {
-  judul: 3 * FPS, // 0–3 dtk
-  arab: 9 * FPS, // 3–12 dtk
-  terjemah: 8 * FPS, // 12–20 dtk
-  makna: 6 * FPS, // 20–26 dtk
-  penutup: 4 * FPS, // 26–30 dtk
+const s = (detik: number) => Math.round(detik * FPS);
+
+const EMAS = '#F2C46D';
+const KRIM = '#FBF3E2';
+const KARTU = '#F7F0E1';
+const HIJAU = '#2F5D3A';
+const COKLAT = '#7A5A3A';
+
+type Adegan = {
+  jenis: string;
+  mulai: number;
+  selesai: number;
+  badge?: string;
+  label_kartu?: string;
+  gelembung?: {mulai: number; selesai: number; isi: string; oleh: string; kecil?: boolean}[];
+  cahaya_mulai?: number;
+  follow_mulai?: number;
 };
-export const TOTAL_FRAMES = Object.values(SCENES).reduce((a, b) => a + b, 0);
+type Teks = {mulai: number; selesai: number; isi: string};
+type Label = {mulai: number; selesai: number; isi: string; x: number; y: number; warna?: string; silang?: boolean};
+type Video = {durasi: number; adegan: Adegan[]; teks: Teks[]; label: Label[]};
+type Hadist = (typeof data.hadist)[number] & {video?: Video; sabda_arab?: string; sabda_arti?: string; pelajaran?: string[]};
 
 export type HadistProps = {index: number};
-// index = urutan hadist di src/hadist.json (0 = hadist pertama)
-export const hadistSchemaDefaults: HadistProps = {index: 0};
+export const hadistDefaults: HadistProps = {index: 0};
 
-const GOLD = '#E8C56B';
-const CREAM = '#FBF6EA';
+const ambil = (index: number): Hadist => (data.hadist[index] ?? data.hadist[0]) as Hadist;
 
-// Fade masuk & keluar untuk tiap adegan
-const useFade = (duration: number) => {
-  const f = useCurrentFrame();
-  const fadeIn = interpolate(f, [0, 15], [0, 1], {extrapolateRight: 'clamp'});
-  const fadeOut = interpolate(f, [duration - 12, duration], [1, 0], {extrapolateLeft: 'clamp'});
-  const rise = interpolate(f, [0, 20], [40, 0], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
-  return {opacity: Math.min(fadeIn, fadeOut), transform: `translateY(${rise}px)`};
+export const hitungDurasi: CalculateMetadataFunction<HadistProps> = ({props}) => {
+  const v = ambil(props.index).video;
+  return {durationInFrames: s(v?.durasi ?? 30)};
 };
 
-const Label: React.FC<{children: React.ReactNode}> = ({children}) => (
-  <div
-    style={{
-      fontFamily: TEXT_FONT,
-      fontWeight: 600,
-      fontSize: 34,
-      letterSpacing: 6,
-      textTransform: 'uppercase',
-      color: GOLD,
-      marginBottom: 48,
-    }}
-  >
-    {children}
-  </div>
-);
+/* ---------- Teks kata per kata ---------- */
 
-const Scene: React.FC<{duration: number; children: React.ReactNode}> = ({duration, children}) => {
-  const style = useFade(duration);
-  return (
-    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', padding: '0 90px', textAlign: 'center'}}>
-      <div style={{...style, width: '100%'}}>{children}</div>
-    </AbsoluteFill>
-  );
+type Potong = {teks: string; emas: boolean};
+const pecah = (isi: string) => {
+  // Setiap kata (dipisah spasi) bisa berisi bagian emas: "*kata emas*" -> warna emas.
+  // Tanda baca tetap menempel pada kata, tanpa spasi tambahan.
+  const kata: Potong[][] = [];
+  let emas = false;
+  for (const token of isi.split(/\s+/).filter(Boolean)) {
+    const potong: Potong[] = [];
+    for (const bagian of token.split(/(\*)/)) {
+      if (bagian === '*') emas = !emas;
+      else if (bagian) potong.push({teks: bagian, emas});
+    }
+    if (potong.length) kata.push(potong);
+  }
+  return kata;
 };
 
-// Ukuran huruf menyesuaikan panjang teks supaya tetap muat
-const fitSize = (text: string, base: number, min: number, perChar: number, threshold: number) =>
-  Math.max(min, Math.round(base - Math.max(0, text.length - threshold) * perChar));
-
-const Background: React.FC = () => {
+const Kalimat: React.FC<{isi: string; durasi: number}> = ({isi, durasi}) => {
   const f = useCurrentFrame();
-  const angle = interpolate(f, [0, TOTAL_FRAMES], [160, 200]);
+  const kata = pecah(isi);
+  const lamaMuncul = Math.min(durasi * 0.65, kata.length * 7);
+  const keluar = interpolate(f, [durasi - 8, durasi], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
-    <AbsoluteFill style={{background: `linear-gradient(${angle}deg, #0B3D2E 0%, #072A20 55%, #041A14 100%)`}}>
-      {/* bingkai tipis */}
-      <AbsoluteFill style={{margin: 40, border: `2px solid ${GOLD}55`, borderRadius: 36}} />
-      <AbsoluteFill style={{margin: 56, border: `1px solid ${GOLD}22`, borderRadius: 28}} />
-    </AbsoluteFill>
-  );
-};
-
-const ProgressBar: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <div style={{position: 'absolute', left: 90, right: 90, bottom: 110, height: 6, background: '#ffffff22', borderRadius: 3}}>
-      <div style={{width: `${(f / TOTAL_FRAMES) * 100}%`, height: '100%', background: GOLD, borderRadius: 3}} />
+    <div
+      style={{
+        position: 'absolute',
+        top: 1290,
+        left: 110,
+        right: 110,
+        textAlign: 'center',
+        fontFamily: SERIF_FONT,
+        fontWeight: 700,
+        fontSize: 58,
+        lineHeight: 1.35,
+        opacity: keluar,
+      }}
+    >
+      {kata.map((k, i) => {
+        const t = (i / Math.max(1, kata.length)) * lamaMuncul;
+        const nyala = interpolate(f, [t, t + 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        return (
+          <span
+            key={i}
+            style={{
+              opacity: 0.18 + 0.82 * nyala,
+              display: 'inline-block',
+              transform: `translateY(${(1 - nyala) * 8}px)`,
+              marginRight: '0.25em',
+            }}
+          >
+            {k.map((p, j) => (
+              <span key={j} style={{color: p.emas ? EMAS : KRIM}}>
+                {p.teks}
+              </span>
+            ))}
+          </span>
+        );
+      })}
     </div>
   );
 };
 
-export const HadistShorts: React.FC<HadistProps> = ({index}) => {
-  const h = data.hadist[index] ?? data.hadist[0];
-  let from = 0;
-  const at = (d: number) => {
-    const start = from;
-    from += d;
-    return start;
-  };
+/* ---------- Label kecil (pil) ---------- */
 
+const Pil: React.FC<{isi: string; durasi: number; x: number; y: number; warna?: string; silang?: boolean; kecil?: boolean}> = ({
+  isi, durasi, x, y, warna, silang, kecil,
+}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const pop = spring({frame: f, fps, config: {damping: 12, stiffness: 160}});
+  const keluar = interpolate(f, [durasi - 8, durasi], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const latar = silang ? '#6B2430' : warna === 'emas' ? '#3A2A14' : '#1E2440';
   return (
-    <AbsoluteFill style={{color: CREAM}}>
-      <Background />
+    <div
+      style={{
+        position: 'absolute',
+        left: x,
+        top: y,
+        transform: `translate(-50%, -50%) scale(${pop})`,
+        opacity: keluar,
+        background: latar,
+        color: warna === 'emas' ? EMAS : KRIM,
+        border: `3px solid ${warna === 'emas' ? EMAS : '#ffffff40'}`,
+        borderRadius: 999,
+        padding: kecil ? '8px 26px' : '12px 34px',
+        fontFamily: SERIF_FONT,
+        fontWeight: 700,
+        fontSize: kecil ? 30 : 38,
+        whiteSpace: 'nowrap',
+        boxShadow: '0 8px 24px #00000040',
+      }}
+    >
+      {silang ? '✗ ' : ''}
+      {isi}
+    </div>
+  );
+};
 
-      <Sequence from={at(SCENES.judul)} durationInFrames={SCENES.judul}>
-        <Scene duration={SCENES.judul}>
-          <div style={{fontFamily: ARABIC_FONT, fontSize: 120, color: GOLD, direction: 'rtl', marginBottom: 30}}>
-            حديث
-          </div>
-          <div style={{fontFamily: TEXT_FONT, fontWeight: 800, fontSize: 96, lineHeight: 1.1}}>Hadist Hari Ini</div>
-          <div style={{fontFamily: TEXT_FONT, fontSize: 44, marginTop: 36, opacity: 0.85}}>
-            Bab Adab · Hadist No. {h.nomor}
-          </div>
-        </Scene>
-      </Sequence>
+/* ---------- Gelembung ucapan ---------- */
 
-      <Sequence from={at(SCENES.arab)} durationInFrames={SCENES.arab}>
-        <Scene duration={SCENES.arab}>
-          <Label>Teks Arab</Label>
-          <div
-            style={{
-              fontFamily: ARABIC_FONT,
-              direction: 'rtl',
-              fontSize: fitSize(h.arab, 78, 54, 0.22, 120),
-              lineHeight: 1.9,
-            }}
-          >
-            {h.arab}
-          </div>
-        </Scene>
-      </Sequence>
+const Gelembung: React.FC<{isi: string; durasi: number; x: number; y: number; ekorKe: 'kiri' | 'kanan'; kecil?: boolean}> = ({
+  isi, durasi, x, y, ekorKe, kecil,
+}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const pop = spring({frame: f, fps, config: {damping: 13}});
+  const keluar = interpolate(f, [durasi - 8, durasi], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%, -100%) scale(${pop})`, opacity: keluar}}>
+      <div
+        style={{
+          background: kecil ? '#5E5A6E' : KARTU,
+          color: kecil ? KRIM : '#2E2418',
+          border: kecil ? 'none' : `4px solid ${HIJAU}`,
+          borderRadius: kecil ? 999 : 26,
+          padding: kecil ? '8px 24px' : '22px 34px',
+          fontFamily: SERIF_FONT,
+          fontWeight: 700,
+          fontSize: kecil ? 30 : 42,
+          whiteSpace: 'nowrap',
+          boxShadow: '0 10px 30px #00000035',
+        }}
+      >
+        {isi}
+      </div>
+      {!kecil && (
+        <div
+          style={{
+            position: 'absolute',
+            bottom: -26,
+            [ekorKe === 'kiri' ? 'left' : 'right']: 120,
+            width: 0,
+            height: 0,
+            borderLeft: '18px solid transparent',
+            borderRight: '18px solid transparent',
+            borderTop: `28px solid ${HIJAU}`,
+          }}
+        />
+      )}
+    </div>
+  );
+};
 
-      <Sequence from={at(SCENES.terjemah)} durationInFrames={SCENES.terjemah}>
-        <Scene duration={SCENES.terjemah}>
-          <Label>Terjemah</Label>
-          <div
-            style={{
-              fontFamily: TEXT_FONT,
-              fontSize: fitSize(h.terjemah_id, 60, 44, 0.12, 150),
-              lineHeight: 1.45,
-            }}
-          >
-            {h.terjemah_id}
-          </div>
-        </Scene>
-      </Sequence>
+/* ---------- Pemandangan (SVG) ---------- */
 
-      <Sequence from={at(SCENES.makna)} durationInFrames={SCENES.makna}>
-        <Scene duration={SCENES.makna}>
-          <Label>Makna Singkat</Label>
-          <div
-            style={{
-              fontFamily: TEXT_FONT,
-              fontWeight: 600,
-              fontSize: 62,
-              lineHeight: 1.4,
-              background: '#ffffff10',
-              border: `2px solid ${GOLD}66`,
-              borderRadius: 32,
-              padding: '56px 48px',
-            }}
-          >
-            {h.makna}
-          </div>
-        </Scene>
-      </Sequence>
+const Kamera: React.FC<{durasi: number; children: React.ReactNode; dari?: number; ke?: number}> = ({durasi, children, dari = 1, ke = 1.07}) => {
+  const f = useCurrentFrame();
+  const z = interpolate(f, [0, durasi], [dari, ke], {easing: Easing.inOut(Easing.quad)});
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+      <g transform={`translate(540 900) scale(${z}) translate(-540 -900)`}>{children}</g>
+    </svg>
+  );
+};
 
-      <Sequence from={at(SCENES.penutup)} durationInFrames={SCENES.penutup}>
-        <Scene duration={SCENES.penutup + 12 /* tidak fade-out di akhir */}>
-          <div style={{fontFamily: ARABIC_FONT, fontSize: 110, color: GOLD, direction: 'rtl'}}>رياض الصالحين</div>
-          <div style={{fontFamily: TEXT_FONT, fontWeight: 800, fontSize: 80, marginTop: 10}}>Riyadus Shalihin</div>
-          <div style={{width: 160, height: 3, background: GOLD, margin: '50px auto'}} />
-          <div style={{fontFamily: TEXT_FONT, fontSize: 40, opacity: 0.8}}>Diriwayatkan oleh</div>
-          <div style={{fontFamily: TEXT_FONT, fontWeight: 600, fontSize: 54, marginTop: 14}}>{h.perawi}</div>
-          <div style={{fontFamily: TEXT_FONT, fontSize: 38, marginTop: 18, opacity: 0.75}}>{h.sumber}</div>
-        </Scene>
-      </Sequence>
+const PemandanganPembuka: React.FC<{durasi: number}> = ({durasi}) => (
+  <Kamera durasi={durasi} dari={1.12} ke={1}>
+    <Langit suasana="senja" />
+    <Matahari />
+    <Tanah suasana="senja" />
+    <PohonKurma x={160} tinggi={420} />
+    <PohonKurma x={930} tinggi={340} skala={-1} />
+    <Rumah x={330} w={170} h={230} warna="#C08E55" />
+    <Rumah x={560} w={200} h={280} warna="#B98449" />
+    <Tokoh x={540} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk tinggi={300} />
+    <Kambing x={820} y={1150} balik />
+    <AlasGelap />
+  </Kamera>
+);
 
-      <ProgressBar />
+const PemandanganJalan: React.FC<{durasi: number; cahayaMulai?: number; suasana?: Suasana; redup?: boolean}> = ({
+  durasi, cahayaMulai, suasana = 'siang', redup,
+}) => (
+  <Kamera durasi={durasi}>
+    <Langit suasana={suasana} />
+    <Tanah suasana={suasana} />
+    <Rumah x={40} w={200} h={300} />
+    <Rumah x={270} w={160} h={220} warna="#B8905C" />
+    <Rumah x={790} w={240} h={330} warna="#BE9662" />
+    <PohonKurma x={700} tinggi={460} />
+    <Sumur x={560} />
+    <Kambing x={140} y={1150} />
+    <Kambing x={940} y={1140} balik />
+    {/* laki-laki Anshar yang menegur */}
+    <Tokoh x={360} warna="#5C4434" kainKepala="#EDE3D0" gerak="tegur" tinggi={350} />
+    {/* saudaranya yang pemalu, sedikit menunduk */}
+    <Tokoh x={780} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk balik tinggi={320} />
+    {cahayaMulai !== undefined && <Cahaya mulai={cahayaMulai} />}
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.45} />}
+    <AlasGelap />
+  </Kamera>
+);
+
+const PemandanganMalam: React.FC<{durasi: number}> = ({durasi}) => (
+  <Kamera durasi={durasi} ke={1.04}>
+    <Langit suasana="malam" />
+    <Tanah suasana="malam" />
+    <Rumah x={60} w={220} h={300} warna="#4A3F55" />
+    <Rumah x={800} w={220} h={340} warna="#463B52" />
+    <PohonKurma x={620} tinggi={420} />
+    <AlasGelap />
+  </Kamera>
+);
+
+/* ---------- Kartu ---------- */
+
+const munculKartu = (f: number, fps: number) => spring({frame: f - 4, fps, config: {damping: 16}});
+
+const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> = ({label, children, top = 200}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const m = munculKartu(f, fps);
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top,
+        left: 80,
+        right: 80,
+        background: KARTU,
+        borderRadius: 28,
+        padding: '34px 44px 44px',
+        boxShadow: '0 24px 60px #00000055',
+        opacity: m,
+        transform: `translateY(${(1 - m) * 60}px)`,
+        textAlign: 'center',
+      }}
+    >
+      <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 28, letterSpacing: 3, color: COKLAT, marginBottom: 18}}>
+        {label}
+      </div>
+      {children}
+    </div>
+  );
+};
+
+const Ceklis: React.FC<{isi: string; muncul: number}> = ({isi, muncul}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const m = spring({frame: f - muncul, fps, config: {damping: 14}});
+  return (
+    <div
+      style={{
+        display: 'flex',
+        alignItems: 'center',
+        gap: 22,
+        background: '#F6E3B8',
+        borderRadius: 16,
+        padding: '18px 24px',
+        marginTop: 16,
+        opacity: m,
+        transform: `translateX(${(1 - m) * -40}px)`,
+        textAlign: 'left',
+      }}
+    >
+      <div
+        style={{
+          width: 48, height: 48, borderRadius: 24, background: '#D9A63E', color: 'white', fontSize: 30,
+          display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, fontFamily: 'sans-serif',
+        }}
+      >
+        ✓
+      </div>
+      <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 40, color: '#4A3420'}}>{isi}</div>
+    </div>
+  );
+};
+
+/* ---------- Hiasan atas: badge & merek ---------- */
+
+const Badge: React.FC<{isi: string}> = ({isi}) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
+  return (
+    <div
+      style={{
+        position: 'absolute', top: 70, left: 60, opacity: o,
+        background: isi.startsWith('KISAH') ? '#5B2C3E' : '#1C1A22', color: KRIM,
+        borderRadius: 999, padding: '10px 26px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 28,
+        letterSpacing: isi.startsWith('KISAH') ? 2 : 0.5,
+      }}
+    >
+      {isi}
+    </div>
+  );
+};
+
+const Merek: React.FC = () => (
+  <div
+    style={{
+      position: 'absolute', top: 58, right: 64, fontFamily: SERIF_FONT, fontStyle: 'italic',
+      fontSize: 44, color: '#FFFFFFCC', textShadow: '0 2px 10px #00000055',
+    }}
+  >
+    {data.brand.nama}
+  </div>
+);
+
+const Masuk: React.FC<{children: React.ReactNode}> = ({children}) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
+  return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
+};
+
+/* ---------- Isi tiap adegan ---------- */
+
+const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
+  const durasi = s(a.selesai - a.mulai);
+  const rel = (detik: number) => s(detik - a.mulai);
+  const {fps} = useVideoConfig();
+  const f = useCurrentFrame();
+
+  switch (a.jenis) {
+    case 'pembuka':
+      return <PemandanganPembuka durasi={durasi} />;
+
+    case 'jalan':
+      return (
+        <>
+          <PemandanganJalan durasi={durasi} cahayaMulai={a.cahaya_mulai !== undefined ? rel(a.cahaya_mulai) : undefined} />
+          {a.gelembung?.map((g, i) => (
+            <Sequence key={i} from={rel(g.mulai)} durationInFrames={s(g.selesai - g.mulai)} layout="none">
+              <Gelembung
+                isi={g.isi}
+                durasi={s(g.selesai - g.mulai)}
+                x={g.oleh === 'kiri' ? 400 : 800}
+                y={g.oleh === 'kiri' ? 760 : 850}
+                ekorKe="kiri"
+                kecil={g.kecil}
+              />
+            </Sequence>
+          ))}
+        </>
+      );
+
+    case 'sabda':
+      return (
+        <>
+          <PemandanganJalan durasi={durasi} cahayaMulai={-60} redup />
+          <Kartu label={a.label_kartu ?? 'SABDA'} top={190}>
+            <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 92, color: HIJAU, direction: 'rtl', lineHeight: 1.7}}>
+              {h.sabda_arab}
+            </div>
+            <div
+              style={{
+                fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 34, color: COKLAT, marginTop: 8,
+                opacity: interpolate(f, [s(3), s(3.6)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}),
+              }}
+            >
+              {h.sabda_arti}
+            </div>
+            <div style={{fontFamily: SERIF_FONT, fontSize: 28, color: '#9C8466', marginTop: 14}}>
+              HR. Bukhari & Muslim · dari {h.perawi}
+            </div>
+          </Kartu>
+        </>
+      );
+
+    case 'pelajaran':
+      return (
+        <>
+          <PemandanganMalam durasi={durasi} />
+          <Kartu label={a.label_kartu ?? 'PELAJARAN'} top={230}>
+            {(h.pelajaran ?? []).map((p, i) => (
+              <Ceklis key={i} isi={p} muncul={s(1.2 + i * 2.6)} />
+            ))}
+          </Kartu>
+        </>
+      );
+
+    case 'penutup': {
+      const followMulai = a.follow_mulai !== undefined ? rel(a.follow_mulai) : durasi;
+      const pop = spring({frame: f - followMulai, fps, config: {damping: 13}});
+      const redup = interpolate(f, [followMulai, followMulai + 12], [1, 0.25], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+      return (
+        <>
+          <PemandanganMalam durasi={durasi} />
+          <AbsoluteFill style={{opacity: redup}}>
+            <Kartu label={`RIYADUS SHALIHIN · BAB ADAB · NO. ${h.nomor}`} top={230}>
+              <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 80, color: HIJAU, direction: 'rtl'}}>رياض الصالحين</div>
+              <div style={{fontFamily: ARABIC_FONT, fontSize: 58, color: HIJAU, direction: 'rtl', marginTop: 6}}>{h.sabda_arab}</div>
+              <div style={{fontFamily: SERIF_FONT, fontSize: 32, color: COKLAT, marginTop: 18}}>Diriwayatkan oleh</div>
+              <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 40, color: '#3B2A1A', marginTop: 6}}>{h.perawi}</div>
+              <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 30, color: '#9C8466', marginTop: 6}}>{h.sumber}</div>
+              <div
+                style={{
+                  display: 'inline-block', marginTop: 26, background: HIJAU, color: KRIM, borderRadius: 999,
+                  padding: '10px 30px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 30,
+                }}
+              >
+                ★ Simpan hadist ini
+              </div>
+            </Kartu>
+          </AbsoluteFill>
+          {f >= followMulai && (
+            <div
+              style={{
+                position: 'absolute', left: '50%', top: 640, width: 560, background: 'white', borderRadius: 34,
+                padding: '50px 40px', textAlign: 'center', boxShadow: '0 30px 80px #00000080',
+                transform: `translateX(-50%) scale(${pop})`,
+              }}
+            >
+              <div
+                style={{
+                  width: 190, height: 190, borderRadius: 95, background: HIJAU, margin: '0 auto',
+                  border: `10px solid #DDE8DC`, display: 'flex', alignItems: 'center', justifyContent: 'center',
+                  fontFamily: ARABIC_FONT, fontSize: 110, color: KRIM, direction: 'rtl',
+                }}
+              >
+                تلاوة
+              </div>
+              <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 56, color: '#2A2A2A', marginTop: 22}}>{data.brand.nama}</div>
+              <div
+                style={{
+                  display: 'inline-block', marginTop: 14, background: HIJAU, color: 'white', borderRadius: 999,
+                  padding: '8px 30px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 32,
+                }}
+              >
+                follow
+              </div>
+              <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 34, color: HIJAU, marginTop: 18}}>
+                {data.brand.ajakan}
+              </div>
+            </div>
+          )}
+        </>
+      );
+    }
+    default:
+      return null;
+  }
+};
+
+/* ---------- Komposisi utama ---------- */
+
+export const HadistShorts: React.FC<HadistProps> = ({index}) => {
+  const h = ambil(index);
+  const v = h.video;
+  if (!v) {
+    return (
+      <AbsoluteFill style={{background: '#1A140F', color: KRIM, justifyContent: 'center', alignItems: 'center', padding: 80, textAlign: 'center'}}>
+        <div style={{fontFamily: SERIF_FONT, fontSize: 48}}>
+          Hadist no. {h.nomor} belum punya naskah video.
+          <br />
+          Pakai komposisi "HadistSederhana" untuk hadist ini.
+        </div>
+      </AbsoluteFill>
+    );
+  }
+  return (
+    <AbsoluteFill style={{background: '#140F0B'}}>
+      {v.adegan.map((a, i) => (
+        <Sequence key={`a${i}`} from={s(a.mulai)} durationInFrames={s(a.selesai - a.mulai)}>
+          <Masuk>
+            <IsiAdegan a={a} h={h} />
+            {a.badge && <Badge isi={a.badge} />}
+          </Masuk>
+        </Sequence>
+      ))}
+      {v.label.map((l, i) => (
+        <Sequence key={`l${i}`} from={s(l.mulai)} durationInFrames={s(l.selesai - l.mulai)}>
+          <Pil isi={l.isi} durasi={s(l.selesai - l.mulai)} x={l.x} y={l.y} warna={l.warna} silang={l.silang} />
+        </Sequence>
+      ))}
+      {v.teks.map((t, i) => (
+        <Sequence key={`t${i}`} from={s(t.mulai)} durationInFrames={s(t.selesai - t.mulai)}>
+          <Kalimat isi={t.isi} durasi={s(t.selesai - t.mulai)} />
+        </Sequence>
+      ))}
+      <Merek />
     </AbsoluteFill>
   );
 };
