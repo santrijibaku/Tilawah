@@ -687,3 +687,191 @@ export const Lilin: React.FC<{x: number; y: number; padamMulai?: number}> = ({x,
     </g>
   );
 };
+
+// ---------- Komponen tema batch 3 (hadist 11–15) ----------
+
+// Tokoh duduk bersila (tanpa wajah), bisa menunduk
+export const TokohDuduk: React.FC<{x: number; y?: number; warna: string; kainKepala?: string; skala?: number; menunduk?: boolean; balik?: boolean}> = ({
+  x, y = HORIZON + 170, warna, kainKepala = '#E9E2D0', skala = 1, menunduk, balik,
+}) => {
+  const f = useCurrentFrame();
+  const napas = Math.sin(f / 22 + x) * 2;
+  const tunduk = menunduk ? 8 : 0;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${skala * (balik ? -1 : 1)} ${skala})`}>
+      <ellipse cx={0} cy={6} rx={78} ry={12} fill="#000" opacity={0.16} />
+      <path d={`M -80 0 Q -70 -40 -30 -46 L 30 -46 Q 70 -40 80 0 Z`} fill={warna} style={{filter: 'brightness(0.85)'}} />
+      <path d={`M -42 -40 Q -46 -120 ${-20 + tunduk} ${-150 + napas} L ${20 + tunduk} ${-150 + napas} Q 46 -120 42 -40 Z`} fill={warna} />
+      <circle cx={tunduk * 1.6} cy={-176 + napas + tunduk} r={28} fill="#E9D3B4" />
+      <path
+        d={`M ${-32 + tunduk * 1.6} ${-176 + napas + tunduk} A 32 34 0 0 1 ${32 + tunduk * 1.6} ${-176 + napas + tunduk} L ${36 + tunduk} ${-136 + napas} L ${-36 + tunduk} ${-136 + napas} Z`}
+        fill={kainKepala}
+      />
+    </g>
+  );
+};
+
+// Masjid awal Madinah: tiang batang kurma, atap pelepah, dinding bata lumpur
+export const MasjidSederhana: React.FC = () => {
+  const y = HORIZON + 40;
+  return (
+    <g>
+      <rect x={40} y={y - 420} width={1000} height={420} fill="#B88D5C" />
+      <rect x={40} y={y - 420} width={1000} height={420} fill="url(#bayangMasjid)" />
+      <defs>
+        <linearGradient id="bayangMasjid" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#3A2A1C" stopOpacity={0.55} />
+          <stop offset="1" stopColor="#3A2A1C" stopOpacity={0.1} />
+        </linearGradient>
+      </defs>
+      {/* atap pelepah kurma */}
+      <path d={`M 10 ${y - 430} H 1070 L 1050 ${y - 470} H 30 Z`} fill="#6E7B3C" />
+      {Array.from({length: 26}).map((_, i) => (
+        <path key={i} d={`M ${20 + i * 41} ${y - 432} l 18 -34`} stroke="#55602C" strokeWidth={6} />
+      ))}
+      {/* tiang batang kurma */}
+      {[90, 290, 490, 690, 890, 990].map((x) => (
+        <g key={x}>
+          <rect x={x - 14} y={y - 430} width={28} height={430} fill="#7A5634" />
+          {[0, 1, 2, 3, 4, 5, 6].map((k) => (
+            <path key={k} d={`M ${x - 14} ${y - 400 + k * 60} l 28 -14`} stroke="#5E4026" strokeWidth={4} />
+          ))}
+        </g>
+      ))}
+    </g>
+  );
+};
+
+// Gelombang suara lembut yang keluar dari cahaya (ucapan yang jelas)
+export const GelombangSuara: React.FC<{x: number; y: number; mulai?: number}> = ({x, y, mulai = 20}) => {
+  const f = useCurrentFrame();
+  if (f < mulai) return null;
+  return (
+    <g>
+      {[0, 1, 2, 3].map((i) => {
+        const t = ((f - mulai + i * 25) % 100) / 100;
+        return (
+          <path
+            key={i}
+            d={`M ${x + 40 + t * 520} ${y - 60 - t * 90} Q ${x + 80 + t * 600} ${y} ${x + 40 + t * 520} ${y + 60 + t * 90}`}
+            fill="none"
+            stroke="#FFF1C9"
+            strokeWidth={6}
+            strokeLinecap="round"
+            opacity={(1 - t) * 0.7}
+          />
+        );
+      })}
+    </g>
+  );
+};
+
+// Bukit Arafah dengan lautan jamaah berihram (hadist no. 13)
+export const BukitArafah: React.FC = () => {
+  const f = useCurrentFrame();
+  const jamaah: [number, number][] = [];
+  for (let r = 0; r < 7; r++) {
+    for (let c = 0; c < 22; c++) {
+      jamaah.push([c * 52 + (r % 2) * 26 - 20, HORIZON + 20 + r * 34]);
+    }
+  }
+  return (
+    <g>
+      <path d={`M 250 ${HORIZON + 10} Q 420 ${HORIZON - 330} 560 ${HORIZON - 340} Q 700 ${HORIZON - 330} 860 ${HORIZON + 10} Z`} fill="#A07A50" />
+      <path d={`M 470 ${HORIZON - 250} Q 560 ${HORIZON - 360} 640 ${HORIZON - 250} Z`} fill="#B8905C" opacity={0.7} />
+      {/* tugu di puncak */}
+      <rect x={552} y={HORIZON - 420} width={16} height={84} fill="#EDE3D0" />
+      {jamaah.map(([x, y], i) => {
+        const goyang = Math.sin(f / 15 + i * 0.7) * 2;
+        return (
+          <g key={i} transform={`translate(${x} ${y + goyang})`}>
+            <path d="M -14 22 Q -12 -6 0 -10 Q 12 -6 14 22 Z" fill={i % 5 === 0 ? '#E8E2D6' : '#F6F2EA'} />
+            <circle cx={0} cy={-16} r={8} fill={i % 3 ? '#C9A27E' : '#A9805C'} />
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+// ---------- Komponen tema batch 4 (hadist 16–20) ----------
+
+// Kupu-kupu yang terbang berkelok
+export const KupuKupu: React.FC<{x: number; y: number; warna?: string; tunda?: number}> = ({x, y, warna = '#F6C35C', tunda = 0}) => {
+  const f = useCurrentFrame() + tunda;
+  const kepak = Math.abs(Math.sin(f / 3)) * 0.8 + 0.2;
+  const px = x + Math.sin(f / 40) * 120 + f * 0.6;
+  const py = y + Math.sin(f / 17) * 40;
+  return (
+    <g transform={`translate(${((px % 1300) + 1300) % 1300 - 100} ${py})`}>
+      <ellipse cx={-12} cy={-6} rx={16 * kepak} ry={12} fill={warna} opacity={0.9} />
+      <ellipse cx={12} cy={-6} rx={16 * kepak} ry={12} fill={warna} opacity={0.9} />
+      <ellipse cx={-9} cy={8} rx={10 * kepak} ry={8} fill={warna} opacity={0.75} />
+      <ellipse cx={9} cy={8} rx={10 * kepak} ry={8} fill={warna} opacity={0.75} />
+      <rect x={-2} y={-12} width={4} height={24} rx={2} fill="#4A3426" />
+    </g>
+  );
+};
+
+// Unta (untuk kafilah)
+export const Unta: React.FC<{x: number; y?: number; skala?: number; muatan?: string; jalan?: number}> = ({x, y = HORIZON + 120, skala = 1, muatan = '#A8483A', jalan = 0}) => {
+  const f = useCurrentFrame();
+  const langkah = Math.sin(f / 6) * 8;
+  const px = x + f * jalan;
+  return (
+    <g transform={`translate(${px} ${y}) scale(${skala})`}>
+      <ellipse cx={0} cy={110} rx={90} ry={12} fill="#000" opacity={0.15} />
+      {/* kaki */}
+      {[-50, -30, 30, 50].map((k, i) => (
+        <rect key={i} x={k - 6} y={20} width={12} height={90} rx={6} fill="#A07A50" transform={`rotate(${(i % 2 ? 1 : -1) * langkah} ${k} 20)`} />
+      ))}
+      {/* badan & punuk */}
+      <ellipse cx={0} cy={10} rx={80} ry={40} fill="#B8905C" />
+      <path d="M -40 -10 Q -10 -80 30 -10 Z" fill="#B8905C" />
+      {/* muatan */}
+      <rect x={-46} y={-40} width={80} height={36} rx={10} fill={muatan} />
+      <rect x={-46} y={-26} width={80} height={8} fill="#EBDDBF" opacity={0.8} />
+      {/* leher & kepala */}
+      <path d="M 70 0 Q 110 -20 110 -90 L 128 -90 Q 132 -20 84 20 Z" fill="#B8905C" />
+      <ellipse cx={134} cy={-92} rx={26} ry={14} fill="#B8905C" />
+      <circle cx={128} cy={-98} r={3} fill="#3A2A1C" />
+    </g>
+  );
+};
+
+// Jalan bercabang dua (pergi lewat satu jalan, pulang lewat jalan lain)
+export const JalanBercabang: React.FC<{mulai?: number}> = ({mulai = 10}) => {
+  const f = useCurrentFrame();
+  const p = interpolate(f - mulai, [0, 60], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <g>
+      <path d={`M 540 ${H} C 540 1600 300 1400 240 ${HORIZON}`} stroke="#E9D7B0" strokeWidth={90} fill="none" opacity={0.8} />
+      <path d={`M 540 ${H} C 540 1600 780 1400 840 ${HORIZON}`} stroke="#E9D7B0" strokeWidth={90} fill="none" opacity={0.8} />
+      {/* panah: pergi (kiri, naik) & pulang (kanan, turun) */}
+      <path d={`M 540 ${H} C 540 1600 300 1400 240 ${HORIZON}`} stroke="#F6C35C" strokeWidth={10} fill="none" strokeDasharray="30 30" strokeDashoffset={-f * 2} opacity={p} />
+      <path d={`M 840 ${HORIZON} C 780 1400 540 1600 540 ${H}`} stroke="#9ED3D0" strokeWidth={10} fill="none" strokeDasharray="30 30" strokeDashoffset={-f * 2} opacity={p} />
+    </g>
+  );
+};
+
+// Butiran mutiara bercahaya yang melayang naik (hadist no. 18)
+export const MutiaraNaik: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <g>
+      {Array.from({length: 14}).map((_, i) => {
+        const t = ((f + i * 37) % 240) / 240;
+        const x = 120 + ((i * 173) % 840) + Math.sin(t * 6 + i) * 30;
+        const y = HORIZON - 40 - t * 900;
+        const r = 8 + (i % 4) * 4;
+        return (
+          <g key={i} opacity={Math.sin(t * Math.PI)}>
+            <circle cx={x} cy={y} r={r * 2.4} fill="#FFF3D0" opacity={0.18} />
+            <circle cx={x} cy={y} r={r} fill="#FBF6EA" />
+            <circle cx={x - r * 0.3} cy={y - r * 0.3} r={r * 0.35} fill="#FFFFFF" />
+          </g>
+        );
+      })}
+    </g>
+  );
+};

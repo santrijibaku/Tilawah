@@ -1,0 +1,64 @@
+{
+ "nomor": 15,
+ "bab_file": 1,
+ "id_dataset": 22,
+ "perawi": "Al-'Irbadh bin Sariyah radhiyallahu 'anhu",
+ "sumber": "HR. Abu Dawud & At-Tirmidzi",
+ "terjemah_id": "Al-'Irbadh bin Sariyah radhiyallahu 'anhu berkata: Rasulullah ﷺ memberi kami nasihat yang membuat hati bergetar dan mata berlinang. Seseorang berkata, \"Wahai Rasulullah, seakan-akan ini nasihat perpisahan, maka berilah kami wasiat.\" Beliau bersabda, \"Aku wasiatkan kalian untuk bertakwa kepada Allah, mendengar dan taat... Berpegang teguhlah kalian pada sunnahku dan sunnah para khulafaur rasyidin yang mendapat petunjuk...\" (At-Tirmidzi: hasan shahih)",
+ "makna": "Nasihat yang tulus bisa menggetarkan hati. Wasiat Rasulullah ﷺ adalah bertakwa dan berpegang teguh pada sunnah beliau serta sunnah khulafaur rasyidin.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Disebut dalam teks hadist: nasihat yang menggetarkan hati dan membuat mata berlinang, lalu seorang sahabat meminta wasiat. Tidak ada tambahan cerita."
+ },
+ "sabda_arab": "فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيِّينَ",
+ "sabda_arti": "\"Berpegang teguhlah pada sunnahku dan sunnah khulafaur rasyidin yang mendapat petunjuk.\"",
+ "sabda_penutup": "فَعَلَيْكُمْ بِسُنَّتِي",
+ "pelajaran": [
+  "Nasihat tulus menyentuh hati",
+  "Sunnah adalah pegangan hidup",
+  "Ikuti jalan para sahabat"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "majelis_fajar",
+   "badge": "KISAH HADIST",
+   "kalimat": [
+    "Suatu hari, Rasulullah ﷺ memberi nasihat yang *menggetarkan hati.*",
+    "*Air mata* para sahabat pun mengalir.",
+    "Seseorang berkata: \"Seakan ini nasihat *perpisahan*. Berilah kami *wasiat.*\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "air mata",
+     "warna": "emas",
+     "y": 480
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "majelis_fajar",
+   "badge": "HR. Abu Dawud & Tirmidzi",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Di antara wasiat beliau:",
+    "\"Berpegang teguhlah pada *sunnahku*,\"",
+    "\"dan sunnah para *khulafaur rasyidin* yang mendapat petunjuk.\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "majelis_fajar",
+   "badge": "Riyadus Shalihin No. 15",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Nasihat yang tulus *menyentuh hati.*",
+    "*Sunnah* adalah pegangan hidup.",
+    "Ikuti jalan para *sahabat* yang lurus."
+   ]
+  }
+ ]
+}

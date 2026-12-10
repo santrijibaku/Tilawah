@@ -1,0 +1,59 @@
+{
+ "nomor": 12,
+ "bab_file": 1,
+ "id_dataset": 17,
+ "perawi": "'Aisyah radhiyallahu 'anha",
+ "sumber": "HR. Abu Dawud",
+ "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha",
+ "terjemah_id": "'Aisyah radhiyallahu 'anha berkata: \"Ucapan Rasulullah ﷺ adalah ucapan yang jelas dan terang, dipahami oleh setiap orang yang mendengarnya.\"",
+ "makna": "Rasulullah ﷺ berbicara dengan jelas, tidak tergesa-gesa dan tidak berbelit. Kita dianjurkan meniru cara beliau agar ucapan kita mudah dipahami.",
+ "sabda_arab": "كَانَ كَلَامُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَلَامًا فَصْلًا يَفْهَمُهُ كُلُّ مَنْ يَسْمَعُهُ",
+ "sabda_arti": "\"Ucapan Rasulullah ﷺ jelas dan terang, dipahami setiap orang yang mendengarnya.\"",
+ "sabda_penutup": "كَلَامًا فَصْلًا",
+ "pelajaran": [
+  "Bicara jelas & tenang",
+  "Pilih kata yang mudah dipahami",
+  "Sampaikan, jangan membingungkan"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "masjid",
+   "badge": "AKHLAK NABI ﷺ",
+   "kalimat": [
+    "Bicara *cepat* dan *berbelit*, apakah orang paham?",
+    "'Aisyah menggambarkan cara Rasulullah ﷺ *berbicara.*"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "masjid_suara",
+   "badge": "HR. Abu Dawud",
+   "label_kartu": "SIFAT RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Beliau *berkata*:",
+    "\"Ucapan Rasulullah ﷺ itu *jelas* dan *terang*,\"",
+    "\"*dipahami* oleh setiap orang yang mendengarnya.\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "jelas",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "masjid",
+   "badge": "Riyadus Shalihin No. 12",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Bicaralah dengan *jelas* dan *tenang.*",
+    "Pilih kata yang *mudah dipahami.*",
+    "Sampaikan, jangan *membingungkan.*"
+   ]
+  }
+ ]
+}

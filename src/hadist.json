@@ -1006,140 +1006,178 @@
         "Jaga amanah yang dititipkan"
       ],
       "video": {
-        "durasi": 39.0,
+        "durasi": 53.27,
         "adegan": [
           {
             "jenis": "pembuka",
             "mulai": 0.0,
-            "selesai": 6.0,
+            "selesai": 7.94,
             "latar": "pasar",
             "badge": "HADIST HARI INI"
           },
           {
             "jenis": "sabda",
-            "mulai": 6.0,
-            "selesai": 24.0,
+            "mulai": 7.94,
+            "selesai": 39.44,
             "latar": "pasar",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
           {
             "jenis": "pelajaran",
-            "mulai": 24.0,
-            "selesai": 33.0,
+            "mulai": 39.44,
+            "selesai": 47.66,
             "latar": "pasar_kosong",
             "badge": "Riyadus Shalihin No. 6",
             "label_kartu": "DARI SATU HADIST"
           },
           {
             "jenis": "penutup",
-            "mulai": 33.0,
-            "selesai": 39.0,
+            "mulai": 47.66,
+            "selesai": 53.27,
             "latar": "pasar_kosong",
-            "follow_mulai": 36.0
+            "follow_mulai": 49.27
           }
         ],
         "teks": [
           {
             "mulai": 0.0,
-            "selesai": 3.0,
-            "isi": "Ada tiga sifat yang *diam-diam* merusak iman."
+            "selesai": 4.1,
+            "isi": "Ada tiga sifat yang *diam-diam* merusak iman.",
+            "lama_ucap": 2.92
           },
           {
-            "mulai": 3.0,
-            "selesai": 6.0,
-            "isi": "Kadang kita tidak sadar *melakukannya.*"
+            "mulai": 4.1,
+            "selesai": 7.94,
+            "isi": "Kadang kita tidak sadar *melakukannya.*",
+            "lama_ucap": 2.48
           },
           {
-            "mulai": 6.0,
-            "selesai": 9.0,
-            "isi": "Rasulullah ﷺ *bersabda*:"
+            "mulai": 7.94,
+            "selesai": 11.49,
+            "isi": "Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 2.84
           },
           {
-            "mulai": 9.0,
-            "selesai": 12.0,
-            "isi": "\"Tanda orang *munafik* ada tiga:\""
+            "mulai": 11.49,
+            "selesai": 20.96,
+            "isi": "",
+            "bacaan_arab": true
           },
           {
-            "mulai": 12.0,
-            "selesai": 15.0,
-            "isi": "\"jika berbicara ia *berdusta*,\""
+            "mulai": 20.96,
+            "selesai": 23.92,
+            "isi": "\"Tanda orang *munafik* ada tiga:\"",
+            "lama_ucap": 2.01
           },
           {
-            "mulai": 15.0,
-            "selesai": 18.0,
-            "isi": "\"jika berjanji ia *mengingkari*,\""
+            "mulai": 23.92,
+            "selesai": 26.95,
+            "isi": "\"jika berbicara ia *berdusta*,\"",
+            "lama_ucap": 2.17
           },
           {
-            "mulai": 18.0,
-            "selesai": 21.0,
-            "isi": "\"dan jika dipercaya ia *berkhianat.*\""
+            "mulai": 26.95,
+            "selesai": 29.89,
+            "isi": "\"jika berjanji ia *mengingkari*,\"",
+            "lama_ucap": 2.74
           },
           {
-            "mulai": 21.0,
-            "selesai": 24.0,
-            "isi": "Dalam riwayat Muslim: \"walaupun ia *puasa*, *shalat*, dan mengaku muslim.\""
+            "mulai": 29.89,
+            "selesai": 33.36,
+            "isi": "\"dan jika dipercaya ia *berkhianat.*\"",
+            "lama_ucap": 2.52
           },
           {
-            "mulai": 24.0,
-            "selesai": 27.0,
-            "isi": "Jujur saat *bicara.*"
+            "mulai": 33.36,
+            "selesai": 39.44,
+            "isi": "Dalam riwayat Muslim: \"walaupun ia *puasa*, *shalat*, dan mengaku muslim.\"",
+            "lama_ucap": 5.05
           },
           {
-            "mulai": 27.0,
-            "selesai": 30.0,
-            "isi": "Tepati *janji*, sekecil apa pun."
+            "mulai": 39.44,
+            "selesai": 41.73,
+            "isi": "Jujur saat *bicara.*",
+            "lama_ucap": 1.29
           },
           {
-            "mulai": 30.0,
-            "selesai": 33.0,
-            "isi": "Jaga *amanah* yang dititipkan."
+            "mulai": 41.73,
+            "selesai": 44.81,
+            "isi": "Tepati *janji*, sekecil apa pun.",
+            "lama_ucap": 2.2
           },
           {
-            "mulai": 33.0,
-            "selesai": 36.0,
-            "isi": "*Simpan* video ini,"
+            "mulai": 44.81,
+            "selesai": 47.66,
+            "isi": "Jaga *amanah* yang dititipkan.",
+            "lama_ucap": 1.76
           },
           {
-            "mulai": 36.0,
-            "selesai": 39.0,
-            "isi": "dan *bagikan* ke orang yang kamu sayang."
+            "mulai": 47.66,
+            "selesai": 49.27,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.19
+          },
+          {
+            "mulai": 49.27,
+            "selesai": 53.27,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.1
           }
         ],
         "label": [
           {
-            "mulai": 0.6,
-            "selesai": 3.0,
+            "mulai": 0.82,
+            "selesai": 4.1,
             "isi": "tiga sifat",
             "x": 540,
             "y": 560,
             "warna": "emas"
           },
           {
-            "mulai": 12.6,
-            "selesai": 15.0,
+            "mulai": 24.53,
+            "selesai": 26.95,
             "isi": "dusta",
             "x": 540,
             "y": 1140,
             "silang": true
           },
           {
-            "mulai": 15.6,
-            "selesai": 18.0,
+            "mulai": 27.54,
+            "selesai": 29.89,
             "isi": "ingkar janji",
             "x": 540,
             "y": 1140,
             "silang": true
           },
           {
-            "mulai": 18.6,
-            "selesai": 21.0,
+            "mulai": 30.58,
+            "selesai": 33.36,
             "isi": "khianat",
             "x": 540,
             "y": 1140,
             "silang": true
           }
-        ]
+        ],
+        "rekaman": "narasi/hadist-6-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 11.89,
+          "selesai": 20.45,
+          "kata": [
+            12.05,
+            12.53,
+            13.61,
+            14.53,
+            14.93,
+            15.57,
+            16.49,
+            17.09,
+            17.57,
+            18.61,
+            18.97,
+            19.65
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true
     },
@@ -1799,6 +1837,836 @@
             18.33,
             18.85,
             19.57
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 11,
+      "id_dataset": 16,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Anas bin Malik radhiyallahu 'anhu",
+      "perawi_en": "Anas (May Allah be pleased with him) reported:",
+      "sumber": "HR. Bukhari",
+      "arab": "عن أنس رضي الله عنه أن النبى صلى الله عليه وسلم كان إذا تكلم بكلمة أعادها ثلاثاً حتى تفهم عنه، وإذا أتى على قومٍ فسلم عليهم سلم عليهم ثلاثاً‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+      "terjemah_en": "Whenever the Prophet (ﷺ) said something, he would repeat his words thrice so that the meanings would be understood fully; and whenever he came upon a group of people, he would greet them, and he would repeat salutation thrice.\n\n.",
+      "terjemah_id": "Anas radhiyallahu 'anhu meriwayatkan bahwa Nabi ﷺ apabila mengucapkan suatu kalimat, beliau mengulanginya tiga kali hingga dapat dipahami. Dan apabila beliau mendatangi suatu kaum lalu memberi salam kepada mereka, beliau memberi salam tiga kali.",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Rasulullah ﷺ berbicara dengan cara yang mudah dipahami dan sabar mengulang hal penting. Beliau juga menyebarkan salam dengan sungguh-sungguh.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ، وَإِذَا أَتَى عَلَى قَوْمٍ فَسَلَّمَ عَلَيْهِمْ سَلَّمَ عَلَيْهِمْ ثَلَاثًا",
+      "sabda_arti": "\"Bila beliau berbicara, beliau ulangi tiga kali agar dipahami; bila memberi salam, tiga kali.\"",
+      "sabda_sumber": "HR. Bukhari",
+      "sabda_penutup": "أَعَادَهَا ثَلَاثًا",
+      "pelajaran": [
+        "Bicara agar dipahami",
+        "Ulangi hal penting dengan sabar",
+        "Sebarkan salam dengan hangat"
+      ],
+      "video": {
+        "durasi": 53.59,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.66,
+            "latar": "majelis",
+            "badge": "AKHLAK NABI ﷺ"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 9.66,
+            "selesai": 37.37,
+            "latar": "majelis",
+            "badge": "HR. Bukhari",
+            "label_kartu": "SIFAT RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 37.37,
+            "selesai": 47.45,
+            "latar": "majelis_sore",
+            "badge": "Riyadus Shalihin No. 11",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 47.45,
+            "selesai": 53.59,
+            "latar": "majelis_sore",
+            "follow_mulai": 49.21
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.54,
+            "isi": "Pernah bicara, tapi orang lain *salah paham?*",
+            "lama_ucap": 3.17
+          },
+          {
+            "mulai": 4.54,
+            "selesai": 9.66,
+            "isi": "Lihat bagaimana Rasulullah ﷺ *berbicara.*",
+            "lama_ucap": 3.8
+          },
+          {
+            "mulai": 9.66,
+            "selesai": 12.3,
+            "isi": "Anas bin Malik *bercerita*:",
+            "lama_ucap": 1.48
+          },
+          {
+            "mulai": 12.3,
+            "selesai": 24.01,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 24.01,
+            "selesai": 30.48,
+            "isi": "\"Jika Nabi ﷺ mengucapkan satu kalimat, beliau *mengulanginya tiga kali*,\"",
+            "lama_ucap": 6.12
+          },
+          {
+            "mulai": 30.48,
+            "selesai": 32.46,
+            "isi": "\"agar *dipahami.*\"",
+            "lama_ucap": 1.2
+          },
+          {
+            "mulai": 32.46,
+            "selesai": 37.37,
+            "isi": "\"Dan jika mendatangi suatu kaum, beliau memberi *salam tiga kali.*\"",
+            "lama_ucap": 4.39
+          },
+          {
+            "mulai": 37.37,
+            "selesai": 41.85,
+            "isi": "Bicara itu untuk *dipahami*, bukan sekadar didengar.",
+            "lama_ucap": 3.92
+          },
+          {
+            "mulai": 41.85,
+            "selesai": 44.65,
+            "isi": "*Ulangi* hal penting dengan sabar.",
+            "lama_ucap": 2.36
+          },
+          {
+            "mulai": 44.65,
+            "selesai": 47.45,
+            "isi": "Sebarkan *salam* dengan hangat.",
+            "lama_ucap": 2.11
+          },
+          {
+            "mulai": 47.45,
+            "selesai": 49.21,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.69
+          },
+          {
+            "mulai": 49.21,
+            "selesai": 53.59,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.48
+          }
+        ],
+        "label": [
+          {
+            "mulai": 25.3,
+            "selesai": 30.48,
+            "isi": "tiga kali",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          },
+          {
+            "mulai": 33.44,
+            "selesai": 37.37,
+            "isi": "salam",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-11-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 12.7,
+          "selesai": 23.5,
+          "kata": [
+            12.78,
+            13.22,
+            13.5,
+            14.14,
+            15.1,
+            15.82,
+            16.54,
+            17.02,
+            17.5,
+            18.38,
+            18.78,
+            19.26,
+            19.5,
+            19.98,
+            20.62,
+            21.58,
+            22.06,
+            22.62
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata Anas bin Malik radhiyallahu 'anhu"
+    },
+    {
+      "nomor": 12,
+      "id_dataset": 17,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Aisyah radhiyallahu 'anha",
+      "perawi_en": "'Aishah (May Allah be pleased with her) reported:",
+      "sumber": "HR. Abu Dawud",
+      "arab": "وعن عائشة رضي الله عنها قالت‏:‏ كان كلام رسول الله صلى الله عليه وسلم كلاماً فصلاً يفهمه كل من يسمعه‏.‏ ‏(‏‏(‏رواه أبو داود‏)‏‏)‏‏.‏",
+      "terjemah_en": "the speech of Messenger of Allah (ﷺ) was so clear that all those who listened to it would understand it..",
+      "terjemah_id": "'Aisyah radhiyallahu 'anha berkata: \"Ucapan Rasulullah ﷺ adalah ucapan yang jelas dan terang, dipahami oleh setiap orang yang mendengarnya.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Rasulullah ﷺ berbicara dengan jelas, tidak tergesa-gesa dan tidak berbelit. Kita dianjurkan meniru cara beliau agar ucapan kita mudah dipahami.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "كَانَ كَلَامُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَلَامًا فَصْلًا يَفْهَمُهُ كُلُّ مَنْ يَسْمَعُهُ",
+      "sabda_arti": "\"Ucapan Rasulullah ﷺ jelas dan terang, dipahami setiap orang yang mendengarnya.\"",
+      "sabda_sumber": "HR. Abu Dawud",
+      "sabda_penutup": "كَلَامًا فَصْلًا",
+      "pelajaran": [
+        "Bicara jelas & tenang",
+        "Pilih kata yang mudah dipahami",
+        "Sampaikan, jangan membingungkan"
+      ],
+      "video": {
+        "durasi": 43.76,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.5,
+            "latar": "masjid",
+            "badge": "AKHLAK NABI ﷺ"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 9.5,
+            "selesai": 28.74,
+            "latar": "masjid_suara",
+            "badge": "HR. Abu Dawud",
+            "label_kartu": "SIFAT RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 28.74,
+            "selesai": 37.7,
+            "latar": "masjid",
+            "badge": "Riyadus Shalihin No. 12",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 37.7,
+            "selesai": 43.76,
+            "latar": "masjid",
+            "follow_mulai": 39.54
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.14,
+            "isi": "Bicara *cepat* dan *berbelit*, apakah orang paham?",
+            "lama_ucap": 2.84
+          },
+          {
+            "mulai": 4.14,
+            "selesai": 9.5,
+            "isi": "'Aisyah menggambarkan cara Rasulullah ﷺ *berbicara.*",
+            "lama_ucap": 4.36
+          },
+          {
+            "mulai": 9.5,
+            "selesai": 11.5,
+            "isi": "Beliau *berkata*:",
+            "lama_ucap": 0.92
+          },
+          {
+            "mulai": 11.5,
+            "selesai": 20.26,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 20.26,
+            "selesai": 25.22,
+            "isi": "\"Ucapan Rasulullah ﷺ itu *jelas* dan *terang*,\"",
+            "lama_ucap": 4.12
+          },
+          {
+            "mulai": 25.22,
+            "selesai": 28.74,
+            "isi": "\"*dipahami* oleh setiap orang yang mendengarnya.\"",
+            "lama_ucap": 2.96
+          },
+          {
+            "mulai": 28.74,
+            "selesai": 31.77,
+            "isi": "Bicaralah dengan *jelas* dan *tenang.*",
+            "lama_ucap": 2.52
+          },
+          {
+            "mulai": 31.77,
+            "selesai": 34.58,
+            "isi": "Pilih kata yang *mudah dipahami.*",
+            "lama_ucap": 2.05
+          },
+          {
+            "mulai": 34.58,
+            "selesai": 37.7,
+            "isi": "Sampaikan, jangan *membingungkan.*",
+            "lama_ucap": 2.6
+          },
+          {
+            "mulai": 37.7,
+            "selesai": 39.54,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.21
+          },
+          {
+            "mulai": 39.54,
+            "selesai": 43.76,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 21.25,
+            "selesai": 25.22,
+            "isi": "jelas",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-12-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 11.9,
+          "selesai": 19.74,
+          "kata": [
+            11.98,
+            12.38,
+            12.86,
+            13.34,
+            13.82,
+            14.18,
+            14.62,
+            15.1,
+            15.82,
+            16.62,
+            17.5,
+            18.38,
+            18.78,
+            18.94
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha"
+    },
+    {
+      "nomor": 13,
+      "id_dataset": 18,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Jarir bin 'Abdillah radhiyallahu 'anhu",
+      "perawi_en": "Jarir bin 'Abdullah (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "عن جرير بن عبد الله رضي الله عنه قال‏:‏ قال لي رسول الله صلى الله عليه وسلم في حجة الوداع‏:‏ ‏\"‏استنصت الناس‏\"‏  ثم قال‏:‏ لا ترجعوا بعدي كفاراً يضرب بعضكم رقاب بعض‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) asked me on the occasion of the Farewell Pilgrimage to tell the people to keep silent, then he (ﷺ) said, \"Do not revert to disbelief after me, chopping the heads of one another.\"\n\n.",
+      "terjemah_id": "Jarir bin 'Abdillah radhiyallahu 'anhu berkata: Pada Haji Wada', Rasulullah ﷺ berkata kepadaku, \"Mintalah orang-orang untuk diam (menyimak).\" Kemudian beliau bersabda, \"Janganlah kalian kembali menjadi kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Rasulullah ﷺ berpesan agar kaum muslimin tidak saling bermusuhan dan saling membunuh. Menjaga darah dan persaudaraan sesama muslim adalah kewajiban.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Disebut dalam teks hadist: terjadi pada Haji Wada'; Rasulullah ﷺ meminta Jarir menenangkan orang-orang agar menyimak. Tidak ada tambahan cerita."
+      },
+      "sabda_arab": "لَا تَرْجِعُوا بَعْدِي كُفَّارًا يَضْرِبُ بَعْضُكُمْ رِقَابَ بَعْضٍ",
+      "sabda_arti": "\"Jangan kembali kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "لَا تَرْجِعُوا بَعْدِي كُفَّارًا",
+      "pelajaran": [
+        "Darah sesama muslim itu mulia",
+        "Selisih jangan jadi permusuhan",
+        "Jaga persaudaraan"
+      ],
+      "video": {
+        "durasi": 42.71,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 10.06,
+            "latar": "arafah",
+            "badge": "HAJI WADA'"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 10.06,
+            "selesai": 26.49,
+            "latar": "arafah",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 26.49,
+            "selesai": 36.94,
+            "latar": "arafah",
+            "badge": "Riyadus Shalihin No. 13",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 36.94,
+            "selesai": 42.71,
+            "latar": "arafah",
+            "follow_mulai": 38.55
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 5.58,
+            "isi": "Haji *Wada'*, haji terakhir Rasulullah ﷺ.",
+            "lama_ucap": 4.32
+          },
+          {
+            "mulai": 5.58,
+            "selesai": 10.06,
+            "isi": "Beliau meminta *Jarir* agar orang-orang *diam dan menyimak.*",
+            "lama_ucap": 3.52
+          },
+          {
+            "mulai": 10.06,
+            "selesai": 12.37,
+            "isi": "Lalu beliau *bersabda*:",
+            "lama_ucap": 1.6
+          },
+          {
+            "mulai": 12.37,
+            "selesai": 19.04,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 19.04,
+            "selesai": 22.53,
+            "isi": "\"Janganlah kalian kembali *kafir* sepeninggalku,\"",
+            "lama_ucap": 2.65
+          },
+          {
+            "mulai": 22.53,
+            "selesai": 26.49,
+            "isi": "\"sebagian kalian *memenggal leher* sebagian yang lain.\"",
+            "lama_ucap": 3.0
+          },
+          {
+            "mulai": 26.49,
+            "selesai": 29.29,
+            "isi": "Darah sesama muslim itu *mulia.*",
+            "lama_ucap": 2.4
+          },
+          {
+            "mulai": 29.29,
+            "selesai": 32.64,
+            "isi": "Jangan biarkan *perselisihan* jadi permusuhan.",
+            "lama_ucap": 2.92
+          },
+          {
+            "mulai": 32.64,
+            "selesai": 36.94,
+            "isi": "Jaga *persaudaraan*, itu pesan beliau di Haji Wada'.",
+            "lama_ucap": 3.45
+          },
+          {
+            "mulai": 36.94,
+            "selesai": 38.55,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.19
+          },
+          {
+            "mulai": 38.55,
+            "selesai": 42.71,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.26
+          }
+        ],
+        "label": [
+          {
+            "mulai": 1.12,
+            "selesai": 5.58,
+            "isi": "Haji Wada'",
+            "x": 540,
+            "y": 480,
+            "warna": "emas"
+          },
+          {
+            "mulai": 23.32,
+            "selesai": 26.49,
+            "isi": "saling bunuh",
+            "x": 540,
+            "y": 1140,
+            "silang": true
+          }
+        ],
+        "rekaman": "narasi/hadist-13-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 12.77,
+          "selesai": 18.53,
+          "kata": [
+            12.93,
+            13.25,
+            14.05,
+            14.61,
+            15.73,
+            16.45,
+            17.17,
+            17.89
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 14,
+      "id_dataset": 20,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Ammar bin Yasir radhiyallahu 'anhuma",
+      "perawi_en": "'Ammar bin Yasir (May Allah be pleased with them) reported:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن أبى اليقظان عمار بن ياسر رضي الله عنهما قال‏:‏  سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\n\"‏إن طول صلاة الرجل، وقصر خطبته، مئنة من فقهه، فأطيلوا الصلاة، وأقصروا الخطبة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "I heard Messenger of Allah (ﷺ) saying, \"Prolonging Salat (prayer) and shortening the Khutbah (religious talk) indicate the religious knowledge of the person. Make your Salat long and your sermon short.\".",
+      "terjemah_id": "'Ammar bin Yasir radhiyallahu 'anhuma berkata: Aku mendengar Rasulullah ﷺ bersabda, \"Sesungguhnya panjangnya shalat seseorang dan pendeknya khutbahnya adalah tanda kefahamannya (dalam agama). Maka panjangkanlah shalat dan pendekkanlah khutbah.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Orang yang faham agama memanjangkan shalatnya dan menyingkat khutbahnya. Nasihat yang ringkas lebih mudah diterima, sedangkan shalat adalah inti ibadah.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "إِنَّ طُولَ صَلَاةِ الرَّجُلِ وَقِصَرَ خُطْبَتِهِ مَئِنَّةٌ مِنْ فِقْهِهِ، فَأَطِيلُوا الصَّلَاةَ وَأَقْصِرُوا الْخُطْبَةَ",
+      "sabda_arti": "\"...maka panjangkanlah shalat dan pendekkanlah khutbah.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "فَأَطِيلُوا الصَّلَاةَ",
+      "pelajaran": [
+        "Shalat itu inti, jangan terburu-buru",
+        "Nasihat singkat lebih mudah diingat",
+        "Faham agama tampak dari amal"
+      ],
+      "video": {
+        "durasi": 49.19,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 8.46,
+            "latar": "masjid_shaf",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 8.46,
+            "selesai": 32.64,
+            "latar": "masjid",
+            "badge": "HR. Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 32.64,
+            "selesai": 43.21,
+            "latar": "masjid_shaf",
+            "badge": "Riyadus Shalihin No. 14",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 43.21,
+            "selesai": 49.19,
+            "latar": "masjid_shaf",
+            "follow_mulai": 44.97
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.62,
+            "isi": "Khutbah *panjang*, shalat *terburu-buru?*",
+            "lama_ucap": 2.36
+          },
+          {
+            "mulai": 3.62,
+            "selesai": 8.46,
+            "isi": "Rasulullah ﷺ mengajarkan *sebaliknya.*",
+            "lama_ucap": 3.52
+          },
+          {
+            "mulai": 8.46,
+            "selesai": 11.87,
+            "isi": "'Ammar bin Yasir mendengar beliau *bersabda*:",
+            "lama_ucap": 2.36
+          },
+          {
+            "mulai": 11.87,
+            "selesai": 21.1,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 21.1,
+            "selesai": 25.18,
+            "isi": "\"Panjangnya shalat dan pendeknya khutbah seseorang,\"",
+            "lama_ucap": 3.31
+          },
+          {
+            "mulai": 25.18,
+            "selesai": 27.96,
+            "isi": "\"adalah tanda *kefahamannya.*\"",
+            "lama_ucap": 1.73
+          },
+          {
+            "mulai": 27.96,
+            "selesai": 32.64,
+            "isi": "\"Maka *panjangkanlah shalat*, dan *pendekkanlah khutbah.*\"",
+            "lama_ucap": 4.01
+          },
+          {
+            "mulai": 32.64,
+            "selesai": 36.41,
+            "isi": "Shalat itu *inti*, nikmati dengan tenang.",
+            "lama_ucap": 3.21
+          },
+          {
+            "mulai": 36.41,
+            "selesai": 39.76,
+            "isi": "Nasihat yang *singkat* lebih mudah diingat.",
+            "lama_ucap": 2.84
+          },
+          {
+            "mulai": 39.76,
+            "selesai": 43.21,
+            "isi": "Faham agama, tampak dari *amalnya.*",
+            "lama_ucap": 2.93
+          },
+          {
+            "mulai": 43.21,
+            "selesai": 44.97,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.46
+          },
+          {
+            "mulai": 44.97,
+            "selesai": 49.19,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 25.74,
+            "selesai": 27.96,
+            "isi": "tanda faham",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-14-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 12.27,
+          "selesai": 20.59,
+          "kata": [
+            12.35,
+            12.75,
+            13.07,
+            13.55,
+            14.19,
+            14.87,
+            15.63,
+            16.27,
+            16.51,
+            17.63,
+            18.23,
+            19.15,
+            19.83
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 15,
+      "id_dataset": 22,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Al-'Irbadh bin Sariyah radhiyallahu 'anhu",
+      "perawi_en": "'Irbad bin Sariyah (May Allah be pleased with him) reported:",
+      "sumber": "HR. Abu Dawud & At-Tirmidzi",
+      "arab": "وعن العرباض بن سارية رضي الله عنه قال‏:‏ وعظنا رسول الله موعظة وجلت منها القلوب، وذرفت منها العيون وذكر الحديث وقد سبق بكماله في باب الأمر بالمحافظة على السنة، وذكرنا أن الترمذي قال‏:‏ ‏(‏‏(‏إنه حديث حسن صحيح‏)‏‏)‏‏.‏",
+      "terjemah_en": "One day, Messenger of Allah (ﷺ) delivered a very effective speech, as a result, eyes shed tears and hearts became softened. A man said: \"O Prophet of Allah! It sounds as if this is a farewell speech, so advise us.\" He (ﷺ) said, \"I admonish you to fear Allah, and to listen and obey even if a black slave has been appointed as your leader. For whoever among you lives after me will see much discord. So hold fast to my Sunnah and the Sunnah of the Rightly-Guided Caliphs who will come after me. Adhere to them and hold fast to them. Beware of Bid'ah (in religion) because every Bid'ah is a misguidance.\".",
+      "terjemah_id": "Al-'Irbadh bin Sariyah radhiyallahu 'anhu berkata: Rasulullah ﷺ memberi kami nasihat yang membuat hati bergetar dan mata berlinang. Seseorang berkata, \"Wahai Rasulullah, seakan-akan ini nasihat perpisahan, maka berilah kami wasiat.\" Beliau bersabda, \"Aku wasiatkan kalian untuk bertakwa kepada Allah, mendengar dan taat... Berpegang teguhlah kalian pada sunnahku dan sunnah para khulafaur rasyidin yang mendapat petunjuk...\" (At-Tirmidzi: hasan shahih)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Nasihat yang tulus bisa menggetarkan hati. Wasiat Rasulullah ﷺ adalah bertakwa dan berpegang teguh pada sunnah beliau serta sunnah khulafaur rasyidin.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Disebut dalam teks hadist: nasihat yang menggetarkan hati dan membuat mata berlinang, lalu seorang sahabat meminta wasiat. Tidak ada tambahan cerita."
+      },
+      "sabda_arab": "فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيِّينَ",
+      "sabda_arti": "\"Berpegang teguhlah pada sunnahku dan sunnah khulafaur rasyidin yang mendapat petunjuk.\"",
+      "sabda_sumber": "HR. Abu Dawud & At-Tirmidzi",
+      "sabda_penutup": "فَعَلَيْكُمْ بِسُنَّتِي",
+      "pelajaran": [
+        "Nasihat tulus menyentuh hati",
+        "Sunnah adalah pegangan hidup",
+        "Ikuti jalan para sahabat"
+      ],
+      "video": {
+        "durasi": 48.38,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.04,
+            "selesai": 16.94,
+            "latar": "majelis_fajar",
+            "badge": "KISAH HADIST"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 16.94,
+            "selesai": 33.84,
+            "latar": "majelis_fajar",
+            "badge": "HR. Abu Dawud & Tirmidzi",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 33.84,
+            "selesai": 42.48,
+            "latar": "majelis_fajar",
+            "badge": "Riyadus Shalihin No. 15",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 42.48,
+            "selesai": 48.38,
+            "latar": "majelis_fajar",
+            "follow_mulai": 44.16
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.04,
+            "selesai": 7.34,
+            "isi": "Suatu hari, Rasulullah ﷺ memberi nasihat yang *menggetarkan hati.*",
+            "lama_ucap": 5.78
+          },
+          {
+            "mulai": 7.34,
+            "selesai": 10.54,
+            "isi": "*Air mata* para sahabat pun mengalir.",
+            "lama_ucap": 2.24
+          },
+          {
+            "mulai": 10.54,
+            "selesai": 16.94,
+            "isi": "Seseorang berkata: \"Seakan ini nasihat *perpisahan*. Berilah kami *wasiat.*\"",
+            "lama_ucap": 5.52
+          },
+          {
+            "mulai": 16.94,
+            "selesai": 19.02,
+            "isi": "Di antara wasiat beliau:",
+            "lama_ucap": 1.44
+          },
+          {
+            "mulai": 19.02,
+            "selesai": 26.32,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 26.32,
+            "selesai": 29.04,
+            "isi": "\"Berpegang teguhlah pada *sunnahku*,\"",
+            "lama_ucap": 2.08
+          },
+          {
+            "mulai": 29.04,
+            "selesai": 33.84,
+            "isi": "\"dan sunnah para *khulafaur rasyidin* yang mendapat petunjuk.\"",
+            "lama_ucap": 3.68
+          },
+          {
+            "mulai": 33.84,
+            "selesai": 36.88,
+            "isi": "Nasihat yang tulus *menyentuh hati.*",
+            "lama_ucap": 2.24
+          },
+          {
+            "mulai": 36.88,
+            "selesai": 39.65,
+            "isi": "*Sunnah* adalah pegangan hidup.",
+            "lama_ucap": 2.08
+          },
+          {
+            "mulai": 39.65,
+            "selesai": 42.48,
+            "isi": "Ikuti jalan para *sahabat* yang lurus.",
+            "lama_ucap": 2.11
+          },
+          {
+            "mulai": 42.48,
+            "selesai": 44.16,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.12
+          },
+          {
+            "mulai": 44.16,
+            "selesai": 48.38,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 7.98,
+            "selesai": 10.54,
+            "isi": "air mata",
+            "x": 540,
+            "y": 480,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-15-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 19.42,
+          "selesai": 25.74,
+          "kata": [
+            19.58,
+            20.54,
+            21.58,
+            22.38,
+            23.26,
+            24.22
           ]
         }
       },

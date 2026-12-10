@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Img, CalculateMetadataFunction, staticFile, Easing,
 import data from './hadist.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
-  AlasGelap, ApiUnggun, Batu, Bunga, HatiTerbang, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
+  AlasGelap, ApiUnggun, Batu, BukitArafah, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 
 loadFonts();
@@ -504,8 +504,85 @@ const PemandanganFajar: React.FC<{durasi: number; redup?: boolean; tokoh?: boole
   </Kamera>
 );
 
+// Majelis di bawah naungan kurma; Rasulullah ﷺ hanya ditandai cahaya (hadist no. 11 & 15)
+const PemandanganMajelis: React.FC<{durasi: number; redup?: boolean; suasana?: Suasana; menunduk?: boolean; cahaya?: boolean}> = ({
+  durasi, redup, suasana = 'siang', menunduk, cahaya = true,
+}) => (
+  <Kamera durasi={durasi} dari={1.08} ke={1}>
+    <Langit suasana={suasana} />
+    <Tanah suasana={suasana} />
+    <Rumah x={760} w={260} h={320} warna="#BE9662" />
+    <PohonKurma x={180} tinggi={560} />
+    <PohonKurma x={330} tinggi={480} skala={-1} />
+    <PohonKurma x={700} tinggi={520} skala={-1} />
+    {cahaya && <Cahaya mulai={-60} />}
+    {[
+      [400, 1.0, '#5C4434'], [560, 0.95, '#3F6A6A'], [720, 1.0, '#6B5A3A'], [880, 0.95, '#4E5B7A'],
+      [470, 1.15, '#7A4A4A'], [650, 1.15, '#5C6B3A'], [830, 1.15, '#5C4434'],
+    ].map(([x, sk, w], i) => (
+      <TokohDuduk key={i} x={x as number} y={HORIZON + (i < 4 ? 140 : 250)} skala={sk as number} warna={w as string} menunduk={menunduk} balik />
+    ))}
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.4} />}
+    <Partikel suasana={suasana} />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Masjid sederhana Madinah: jamaah duduk mendengar, atau berdiri dalam shaf (hadist no. 12 & 14)
+const PemandanganMasjid: React.FC<{durasi: number; redup?: boolean; shaf?: boolean; suara?: boolean}> = ({durasi, redup, shaf, suara}) => (
+  <Kamera durasi={durasi} dari={1.06} ke={1}>
+    <Langit suasana="siang" />
+    <Tanah suasana="siang" />
+    <MasjidSederhana />
+    <Cahaya mulai={-60} />
+    {suara && <GelombangSuara x={60} y={HORIZON - 160} />}
+    {shaf
+      ? [260, 380, 500, 620, 740, 860].map((x, i) => (
+          <Tokoh key={i} x={x} warna={['#5C4434', '#3F6A6A', '#6B5A3A', '#4E5B7A', '#7A4A4A', '#5C6B3A'][i]} kainKepala="#EDE6D8" menunduk tinggi={300} balik />
+        ))
+      : [
+          [380, 1.0, '#5C4434'], [560, 1.0, '#3F6A6A'], [740, 1.0, '#6B5A3A'], [920, 1.0, '#4E5B7A'],
+          [470, 1.12, '#7A4A4A'], [660, 1.12, '#5C6B3A'], [850, 1.12, '#5C4434'],
+        ].map(([x, sk, w], i) => (
+          <TokohDuduk key={i} x={x as number} y={HORIZON + (i < 4 ? 140 : 250)} skala={sk as number} warna={w as string} balik />
+        ))}
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.4} />}
+    <Partikel suasana="siang" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Padang Arafah saat Haji Wada' (hadist no. 13)
+const PemandanganArafah: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1.1} ke={1}>
+    <Langit suasana="senja" />
+    <Matahari />
+    <Tanah suasana="senja" />
+    <BukitArafah />
+    <Kemah x={110} skala={0.4} warna={['#EDE3D0', '#D9CDB4']} />
+    <Kemah x={980} skala={0.45} warna={['#EDE3D0', '#D9CDB4']} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.4} />}
+    <Partikel suasana="senja" />
+    <AlasGelap />
+  </Kamera>
+);
+
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   switch (latar) {
+    case 'majelis':
+      return <PemandanganMajelis durasi={durasi} redup={redup} />;
+    case 'majelis_fajar':
+      return <PemandanganMajelis durasi={durasi} redup={redup} suasana="pagi" menunduk />;
+    case 'majelis_sore':
+      return <PemandanganMajelis durasi={durasi} redup={redup} suasana="senja" cahaya={false} />;
+    case 'masjid':
+      return <PemandanganMasjid durasi={durasi} redup={redup} />;
+    case 'masjid_suara':
+      return <PemandanganMasjid durasi={durasi} redup={redup} suara />;
+    case 'masjid_shaf':
+      return <PemandanganMasjid durasi={durasi} redup={redup} shaf />;
+    case 'arafah':
+      return <PemandanganArafah durasi={durasi} redup={redup} />;
     case 'pasar':
       return <PemandanganPasar durasi={durasi} redup={redup} />;
     case 'pasar_kosong':

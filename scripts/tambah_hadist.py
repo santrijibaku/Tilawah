@@ -71,8 +71,9 @@ def buat(spec):
         "video": {"durasi": len(teks) * DT, "adegan": adegan, "teks": teks, "label": label},
         "naskah_perlu_diperiksa": True,
     }
-    if "bab_singkat" in spec:
-        h["bab_singkat"] = spec["bab_singkat"]
+    for kunci in ("bab_singkat", "sabda_label_perawi"):
+        if kunci in spec:
+            h[kunci] = spec[kunci]
     prompt = "[warmly] " + " [long pause] ".join(ucapan(t["isi"]) for t in teks)
     return h, sisip, prompt
 

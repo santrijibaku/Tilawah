@@ -1,0 +1,70 @@
+{
+ "nomor": 13,
+ "bab_file": 1,
+ "id_dataset": 18,
+ "perawi": "Jarir bin 'Abdillah radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "terjemah_id": "Jarir bin 'Abdillah radhiyallahu 'anhu berkata: Pada Haji Wada', Rasulullah ﷺ berkata kepadaku, \"Mintalah orang-orang untuk diam (menyimak).\" Kemudian beliau bersabda, \"Janganlah kalian kembali menjadi kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain.\"",
+ "makna": "Rasulullah ﷺ berpesan agar kaum muslimin tidak saling bermusuhan dan saling membunuh. Menjaga darah dan persaudaraan sesama muslim adalah kewajiban.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Disebut dalam teks hadist: terjadi pada Haji Wada'; Rasulullah ﷺ meminta Jarir menenangkan orang-orang agar menyimak. Tidak ada tambahan cerita."
+ },
+ "sabda_arab": "لَا تَرْجِعُوا بَعْدِي كُفَّارًا يَضْرِبُ بَعْضُكُمْ رِقَابَ بَعْضٍ",
+ "sabda_arti": "\"Jangan kembali kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain.\"",
+ "sabda_penutup": "لَا تَرْجِعُوا بَعْدِي كُفَّارًا",
+ "pelajaran": [
+  "Darah sesama muslim itu mulia",
+  "Selisih jangan jadi permusuhan",
+  "Jaga persaudaraan"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "arafah",
+   "badge": "HAJI WADA'",
+   "kalimat": [
+    "Haji *Wada'*, haji terakhir Rasulullah ﷺ.",
+    "Beliau meminta *Jarir* agar orang-orang *diam dan menyimak.*"
+   ],
+   "label": [
+    {
+     "k": 0,
+     "isi": "Haji Wada'",
+     "warna": "emas",
+     "y": 480
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "arafah",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Lalu beliau *bersabda*:",
+    "\"Janganlah kalian kembali *kafir* sepeninggalku,\"",
+    "\"sebagian kalian *memenggal leher* sebagian yang lain.\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "saling bunuh",
+     "silang": true
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "arafah",
+   "badge": "Riyadus Shalihin No. 13",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Darah sesama muslim itu *mulia.*",
+    "Jangan biarkan *perselisihan* jadi permusuhan.",
+    "Jaga *persaudaraan*, itu pesan beliau di Haji Wada'."
+   ]
+  }
+ ]
+}

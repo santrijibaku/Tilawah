@@ -1,0 +1,59 @@
+{
+ "nomor": 14,
+ "bab_file": 1,
+ "id_dataset": 20,
+ "perawi": "'Ammar bin Yasir radhiyallahu 'anhuma",
+ "sumber": "HR. Muslim",
+ "terjemah_id": "'Ammar bin Yasir radhiyallahu 'anhuma berkata: Aku mendengar Rasulullah ﷺ bersabda, \"Sesungguhnya panjangnya shalat seseorang dan pendeknya khutbahnya adalah tanda kefahamannya (dalam agama). Maka panjangkanlah shalat dan pendekkanlah khutbah.\"",
+ "makna": "Orang yang faham agama memanjangkan shalatnya dan menyingkat khutbahnya. Nasihat yang ringkas lebih mudah diterima, sedangkan shalat adalah inti ibadah.",
+ "sabda_arab": "إِنَّ طُولَ صَلَاةِ الرَّجُلِ وَقِصَرَ خُطْبَتِهِ مَئِنَّةٌ مِنْ فِقْهِهِ، فَأَطِيلُوا الصَّلَاةَ وَأَقْصِرُوا الْخُطْبَةَ",
+ "sabda_arti": "\"...maka panjangkanlah shalat dan pendekkanlah khutbah.\"",
+ "sabda_penutup": "فَأَطِيلُوا الصَّلَاةَ",
+ "pelajaran": [
+  "Shalat itu inti, jangan terburu-buru",
+  "Nasihat singkat lebih mudah diingat",
+  "Faham agama tampak dari amal"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "masjid_shaf",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Khutbah *panjang*, shalat *terburu-buru?*",
+    "Rasulullah ﷺ mengajarkan *sebaliknya.*"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "masjid",
+   "badge": "HR. Muslim",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "'Ammar bin Yasir mendengar beliau *bersabda*:",
+    "\"Panjangnya shalat dan pendeknya khutbah seseorang,\"",
+    "\"adalah tanda *kefahamannya.*\"",
+    "\"Maka *panjangkanlah shalat*, dan *pendekkanlah khutbah.*\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "tanda faham",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "masjid_shaf",
+   "badge": "Riyadus Shalihin No. 14",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Shalat itu *inti*, nikmati dengan tenang.",
+    "Nasihat yang *singkat* lebih mudah diingat.",
+    "Faham agama, tampak dari *amalnya.*"
+   ]
+  }
+ ]
+}

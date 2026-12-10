@@ -1,0 +1,65 @@
+{
+ "nomor": 11,
+ "bab_file": 1,
+ "id_dataset": 16,
+ "perawi": "Anas bin Malik radhiyallahu 'anhu",
+ "sumber": "HR. Bukhari",
+ "sabda_label_perawi": "kata Anas bin Malik radhiyallahu 'anhu",
+ "terjemah_id": "Anas radhiyallahu 'anhu meriwayatkan bahwa Nabi ﷺ apabila mengucapkan suatu kalimat, beliau mengulanginya tiga kali hingga dapat dipahami. Dan apabila beliau mendatangi suatu kaum lalu memberi salam kepada mereka, beliau memberi salam tiga kali.",
+ "makna": "Rasulullah ﷺ berbicara dengan cara yang mudah dipahami dan sabar mengulang hal penting. Beliau juga menyebarkan salam dengan sungguh-sungguh.",
+ "sabda_arab": "كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ، وَإِذَا أَتَى عَلَى قَوْمٍ فَسَلَّمَ عَلَيْهِمْ سَلَّمَ عَلَيْهِمْ ثَلَاثًا",
+ "sabda_arti": "\"Bila beliau berbicara, beliau ulangi tiga kali agar dipahami; bila memberi salam, tiga kali.\"",
+ "sabda_penutup": "أَعَادَهَا ثَلَاثًا",
+ "pelajaran": [
+  "Bicara agar dipahami",
+  "Ulangi hal penting dengan sabar",
+  "Sebarkan salam dengan hangat"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "majelis",
+   "badge": "AKHLAK NABI ﷺ",
+   "kalimat": [
+    "Pernah bicara, tapi orang lain *salah paham?*",
+    "Lihat bagaimana Rasulullah ﷺ *berbicara.*"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "majelis",
+   "badge": "HR. Bukhari",
+   "label_kartu": "SIFAT RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Anas bin Malik *bercerita*:",
+    "\"Jika Nabi ﷺ mengucapkan satu kalimat, beliau *mengulanginya tiga kali*,\"",
+    "\"agar *dipahami.*\"",
+    "\"Dan jika mendatangi suatu kaum, beliau memberi *salam tiga kali.*\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "tiga kali",
+     "warna": "emas"
+    },
+    {
+     "k": 3,
+     "isi": "salam",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "majelis_sore",
+   "badge": "Riyadus Shalihin No. 11",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Bicara itu untuk *dipahami*, bukan sekadar didengar.",
+    "*Ulangi* hal penting dengan sabar.",
+    "Sebarkan *salam* dengan hangat."
+   ]
+  }
+ ]
+}
