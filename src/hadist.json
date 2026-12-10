@@ -30,167 +30,182 @@
         "Jangan mencela orang yang pemalu"
       ],
       "video": {
-        "durasi": 56.65,
+        "durasi": 50.52,
         "adegan": [
           {
             "jenis": "pembuka",
             "mulai": 0.0,
-            "selesai": 7.93,
+            "selesai": 8.1,
             "badge": "KISAH HADIST"
           },
           {
             "jenis": "jalan",
-            "mulai": 7.93,
-            "selesai": 26.9,
+            "mulai": 8.1,
+            "selesai": 25.2,
             "badge": "HR. Bukhari & Muslim",
             "gelembung": [
               {
-                "mulai": 15.3,
-                "selesai": 22.3,
+                "mulai": 14.14,
+                "selesai": 20.62,
                 "isi": "Kamu ini terlalu pemalu!",
                 "oleh": "kiri"
               },
               {
-                "mulai": 16.5,
-                "selesai": 22.3,
+                "mulai": 14.98,
+                "selesai": 20.62,
                 "isi": "malu-malu",
                 "oleh": "kanan",
                 "kecil": true
               }
             ],
-            "cahaya_mulai": 22.3
+            "cahaya_mulai": 20.62
           },
           {
             "jenis": "sabda",
-            "mulai": 26.9,
-            "selesai": 39.65,
+            "mulai": 25.2,
+            "selesai": 37.89,
             "badge": "HR. Bukhari & Muslim",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
           {
             "jenis": "pelajaran",
-            "mulai": 39.65,
-            "selesai": 49.65,
+            "mulai": 37.89,
+            "selesai": 44.61,
             "badge": "Riyadus Shalihin No. 1",
             "label_kartu": "DARI SATU HADIST"
           },
           {
             "jenis": "penutup",
-            "mulai": 49.65,
-            "selesai": 56.65,
-            "follow_mulai": 53.15
+            "mulai": 44.61,
+            "selesai": 50.52,
+            "follow_mulai": 46.3
           }
         ],
         "teks": [
           {
-            "mulai": 0.3,
-            "selesai": 3.1,
-            "isi": "Pernah *ditegur* karena *terlalu pemalu?*"
+            "mulai": 0.0,
+            "selesai": 3.18,
+            "isi": "Pernah *ditegur* karena *terlalu pemalu?*",
+            "lama_ucap": 1.96
           },
           {
-            "mulai": 3.1,
-            "selesai": 7.93,
-            "isi": "Ternyata ini pernah *terjadi* di *zaman Nabi* ﷺ."
+            "mulai": 3.18,
+            "selesai": 8.3,
+            "isi": "Ternyata ini pernah *terjadi* di *zaman Nabi* ﷺ.",
+            "lama_ucap": 4.04
           },
           {
-            "mulai": 8.13,
-            "selesai": 11.43,
-            "isi": "Di sebuah jalan di *Madinah*,"
+            "mulai": 8.3,
+            "selesai": 10.54,
+            "isi": "Di sebuah jalan di *Madinah*,",
+            "lama_ucap": 1.61
           },
           {
-            "mulai": 11.43,
-            "selesai": 15.3,
-            "isi": "seorang laki-laki *Anshar* sedang *menegur* saudaranya."
+            "mulai": 10.54,
+            "selesai": 14.14,
+            "isi": "seorang laki-laki *Anshar* sedang *menegur* saudaranya.",
+            "lama_ucap": 2.84
           },
           {
-            "mulai": 15.3,
-            "selesai": 18.6,
-            "isi": "\"Kamu ini *terlalu pemalu!*\""
+            "mulai": 14.14,
+            "selesai": 16.46,
+            "isi": "\"Kamu ini *terlalu pemalu!*\"",
+            "lama_ucap": 1.56
           },
           {
-            "mulai": 18.6,
-            "selesai": 22.3,
-            "isi": "Seolah ia berkata: *malu itu merugikanmu.*"
+            "mulai": 16.46,
+            "selesai": 20.62,
+            "isi": "Seolah ia berkata: *malu itu merugikanmu.*",
+            "lama_ucap": 3.38
           },
           {
-            "mulai": 22.3,
-            "selesai": 26.9,
-            "isi": "Lalu *Rasulullah* ﷺ *lewat* dan mendengarnya."
+            "mulai": 20.62,
+            "selesai": 25.5,
+            "isi": "Lalu *Rasulullah* ﷺ *lewat* dan mendengarnya.",
+            "lama_ucap": 4.27
           },
           {
-            "mulai": 27.2,
-            "selesai": 30.65,
-            "isi": "Beliau ﷺ *bersabda*:"
+            "mulai": 25.5,
+            "selesai": 28.78,
+            "isi": "Beliau ﷺ *bersabda*:",
+            "lama_ucap": 2.52
           },
           {
-            "mulai": 30.65,
-            "selesai": 35.65,
-            "isi": "\"*Biarkan dia*, karena malu itu *sebagian dari iman.*\""
+            "mulai": 28.78,
+            "selesai": 33.55,
+            "isi": "\"*Biarkan dia*, karena malu itu *sebagian dari iman.*\"",
+            "lama_ucap": 3.84
           },
           {
-            "mulai": 35.65,
-            "selesai": 39.65,
-            "isi": "Malu bukan *kelemahan*. Malu adalah *tanda iman.*"
+            "mulai": 33.55,
+            "selesai": 38.22,
+            "isi": "Malu bukan *kelemahan*. Malu adalah *tanda iman.*",
+            "lama_ucap": 3.75
           },
           {
-            "mulai": 39.95,
-            "selesai": 43.15,
-            "isi": "Dari *satu* hadist ini,"
+            "mulai": 38.22,
+            "selesai": 39.9,
+            "isi": "Dari *satu* hadist ini,",
+            "lama_ucap": 1.53
           },
           {
-            "mulai": 43.15,
-            "selesai": 46.65,
-            "isi": "kita belajar *menjaga* rasa malu,"
+            "mulai": 39.9,
+            "selesai": 42.14,
+            "isi": "kita belajar *menjaga* rasa malu,",
+            "lama_ucap": 2.17
           },
           {
-            "mulai": 46.65,
-            "selesai": 49.65,
-            "isi": "dan *tidak mencela* orang yang pemalu."
+            "mulai": 42.14,
+            "selesai": 44.86,
+            "isi": "dan *tidak mencela* orang yang pemalu.",
+            "lama_ucap": 2.65
           },
           {
-            "mulai": 49.95,
-            "selesai": 53.15,
-            "isi": "*Simpan* video ini,"
+            "mulai": 44.86,
+            "selesai": 46.3,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.37
           },
           {
-            "mulai": 53.15,
-            "selesai": 56.65,
-            "isi": "dan *bagikan* ke orang yang kamu sayang."
+            "mulai": 46.3,
+            "selesai": 50.52,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
           }
         ],
         "label": [
           {
-            "mulai": 8.93,
-            "selesai": 11.43,
+            "mulai": 8.84,
+            "selesai": 10.54,
             "isi": "Madinah",
             "x": 540,
             "y": 330
           },
           {
-            "mulai": 12.31,
-            "selesai": 15.3,
+            "mulai": 11.36,
+            "selesai": 14.14,
             "isi": "laki-laki Anshar",
             "x": 330,
             "y": 560
           },
           {
-            "mulai": 13.31,
-            "selesai": 15.3,
+            "mulai": 12.29,
+            "selesai": 14.14,
             "isi": "saudaranya",
             "x": 760,
             "y": 610,
             "warna": "emas"
           },
           {
-            "mulai": 19.41,
-            "selesai": 22.3,
+            "mulai": 17.37,
+            "selesai": 20.62,
             "isi": "malu = rugi?",
             "x": 540,
             "y": 400,
             "silang": true
           }
         ],
-        "narasi": "narasi/hadist-1"
+        "rekaman": "narasi/hadist-1-elevenlabs/narasi.mp3"
       }
     },
     {

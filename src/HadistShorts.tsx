@@ -30,7 +30,7 @@ type Adegan = {
   cahaya_mulai?: number;
   follow_mulai?: number;
 };
-type Teks = {mulai: number; selesai: number; isi: string};
+type Teks = {mulai: number; selesai: number; isi: string; lama_ucap?: number};
 type Label = {mulai: number; selesai: number; isi: string; x: number; y: number; warna?: string; silang?: boolean};
 type Video = {
   durasi: number;
@@ -75,10 +75,11 @@ const pecah = (isi: string) => {
   return kata;
 };
 
-const Kalimat: React.FC<{isi: string; durasi: number}> = ({isi, durasi}) => {
+const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({isi, durasi, lamaUcap}) => {
   const f = useCurrentFrame();
   const kata = pecah(isi);
-  const lamaMuncul = Math.min(durasi * 0.65, kata.length * 7);
+  // Ikuti kecepatan ucapan narator bila diketahui
+  const lamaMuncul = lamaUcap !== undefined ? s(lamaUcap) * 0.9 : Math.min(durasi * 0.65, kata.length * 7);
   const keluar = interpolate(f, [durasi - 8, durasi], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
     <div
@@ -422,7 +423,7 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
           <PemandanganMalam durasi={durasi} />
           <Kartu label={a.label_kartu ?? 'PELAJARAN'} top={230}>
             {(h.pelajaran ?? []).map((p, i) => (
-              <Ceklis key={i} isi={p} muncul={s(1.2 + i * 2.6)} />
+              <Ceklis key={i} isi={p} muncul={Math.round(durasi * (0.08 + i * 0.25))} />
             ))}
           </Kartu>
         </>
@@ -524,7 +525,7 @@ export const HadistShorts: React.FC<HadistProps> = ({index}) => {
       ))}
       {v.teks.map((t, i) => (
         <Sequence key={`t${i}`} from={s(t.mulai)} durationInFrames={s(t.selesai - t.mulai)}>
-          <Kalimat isi={t.isi} durasi={s(t.selesai - t.mulai)} />
+          <Kalimat isi={t.isi} durasi={s(t.selesai - t.mulai)} lamaUcap={t.lama_ucap} />
           {v.narasi && <Audio src={staticFile(`${v.narasi}/${i}.wav`)} />}
         </Sequence>
       ))}
