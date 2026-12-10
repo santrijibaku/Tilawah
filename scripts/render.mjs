@@ -116,7 +116,7 @@ bab.push({ mulai: total - DETIK_PENUTUP, judul: 'Penutup' });
 if (DETIK_PENUTUP < 10) bab.pop();
 
 const qari = data.qari ?? pengaturan.qari;
-const judulVideo = `Surah ${info.nama} (${info.arti}) – ${qari} | Teks Arab & Terjemah Indonesia`;
+const judulVideo = `Surah ${info.nama}${info.arti !== info.nama ? ` (${info.arti})` : ""} – ${qari} | Teks Arab & Terjemah Indonesia`;
 const deskripsi = [
   `Tilawah Surah ${info.nama} (${data.namaArab}) – surah ke-${data.nomor}, ${data.jumlahAyat} ayat, ${data.jenis}.`,
   info.ringkasan ? `\n${info.ringkasan}` : '',
