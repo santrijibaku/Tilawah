@@ -9,7 +9,9 @@ Proyek ini membuat video tilawah Al-Quran secara otomatis:
 
 Sumber data: teks dari [api.alquran.cloud](https://alquran.cloud), audio dari [everyayah.com](https://everyayah.com).
 
-Video yang sudah jadi: [`video/surah-001-al-faatiha.mp4`](video/surah-001-al-faatiha.mp4)
+Video yang sudah jadi (folder `video/`):
+- [`surah-001-al-faatiha.mp4`](video/surah-001-al-faatiha.mp4) — Al-Fatihah
+- [`surah-056-al-waaqia.mp4`](video/surah-056-al-waaqia.mp4) — Al-Waqi'ah
 
 ## Cara membuat video surah lain (di komputer)
 
