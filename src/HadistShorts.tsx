@@ -828,7 +828,7 @@ const PemandanganHidangan: React.FC<{durasi: number; redup?: boolean; malam?: bo
         </>
       )}
       <Sufrah x={540} y={1250} skala={0.95} />
-      {malam && (
+      {malam && !redup && (
         <text x={540} y={500} textAnchor="middle" fontFamily={ARABIC_FONT} fontSize={110} fontWeight={700} fill="#F2C46D" opacity={bis} style={{filter: 'drop-shadow(0 0 18px rgba(242,196,109,0.6))'}}>
           بِسْمِ اللَّهِ
         </text>
