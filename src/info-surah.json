@@ -1,5 +1,4 @@
 {
-  "_penjelasan": "Nama Indonesia, arti, ringkasan isi (untuk kartu pembuka & deskripsi YouTube), dan bagian kisah (untuk bab YouTube). Boleh diubah/ditambah.",
   "1": {
     "nama": "Al-Fatihah",
     "arti": "Pembukaan",
@@ -166,7 +165,25 @@
   },
   "36": {
     "nama": "Yasin",
-    "arti": "Yasin"
+    "arti": "Yasin",
+    "ringkasan": "Menegaskan kebenaran Al-Qur'an dan kerasulan Nabi Muhammad ﷺ, mengisahkan penduduk negeri yang mendustakan para utusan, memaparkan tanda-tanda kekuasaan Allah di alam semesta, serta menggambarkan hari kebangkitan dan balasan di akhirat.",
+    "bagian": [
+      {
+        "dari": 13,
+        "sampai": 32,
+        "judul": "Kisah Penduduk Negeri dan Para Utusan"
+      },
+      {
+        "dari": 33,
+        "sampai": 44,
+        "judul": "Tanda-tanda Kekuasaan Allah"
+      },
+      {
+        "dari": 48,
+        "sampai": 83,
+        "judul": "Hari Kebangkitan dan Balasan"
+      }
+    ]
   },
   "37": {
     "nama": "As-Saffat",
@@ -480,5 +497,6 @@
   "114": {
     "nama": "An-Nas",
     "arti": "Manusia"
-  }
+  },
+  "_penjelasan": "Nama Indonesia, arti, ringkasan isi (untuk kartu pembuka & deskripsi YouTube), dan bagian kisah (untuk bab YouTube). Boleh diubah/ditambah."
 }
