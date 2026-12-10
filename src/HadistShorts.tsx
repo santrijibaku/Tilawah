@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, CalculateMetadataFunction, staticFile, Easing, inte
 import data from './hadist.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
-  AlasGelap, Batu, Cahaya, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
+  AlasGelap, Batu, Cahaya, Partikel, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 
 loadFonts();
@@ -94,7 +94,8 @@ const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({is
     <div
       style={{
         position: 'absolute',
-        top: 1290,
+        top: 1420,
+        textShadow: '0 3px 18px rgba(0,0,0,0.85), 0 1px 3px rgba(0,0,0,0.9)',
         left: 110,
         right: 110,
         textAlign: 'center',
@@ -216,9 +217,10 @@ const Gelembung: React.FC<{isi: string; durasi: number; x: number; y: number; ek
 const Kamera: React.FC<{durasi: number; children: React.ReactNode; dari?: number; ke?: number}> = ({durasi, children, dari = 1, ke = 1.07}) => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, durasi], [dari, ke], {easing: Easing.inOut(Easing.quad)});
+  const geser = interpolate(f, [0, durasi], [-18, 18]);
   return (
     <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
-      <g transform={`translate(540 900) scale(${z}) translate(-540 -900)`}>{children}</g>
+      <g transform={`translate(${540 + geser} 1050) scale(${z}) translate(-540 -1050)`}>{children}</g>
     </svg>
   );
 };
@@ -232,8 +234,9 @@ const PemandanganPembuka: React.FC<{durasi: number}> = ({durasi}) => (
     <PohonKurma x={930} tinggi={340} skala={-1} />
     <Rumah x={330} w={170} h={230} warna="#C08E55" />
     <Rumah x={560} w={200} h={280} warna="#B98449" />
-    <Tokoh x={540} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk tinggi={300} />
-    <Kambing x={820} y={1150} balik />
+    <Tokoh x={540} masukDari={-120} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk tinggi={330} />
+    <Kambing x={820} y={HORIZON + 140} balik />
+    <Partikel suasana="senja" />
     <AlasGelap />
   </Kamera>
 );
@@ -244,7 +247,8 @@ const PemandanganJalan: React.FC<{
   suasana?: Suasana;
   redup?: boolean;
   tokoh?: 'dua' | 'satu' | 'batu' | 'tidak';
-}> = ({durasi, cahayaMulai, suasana = 'siang', redup, tokoh = 'dua'}) => (
+  jalanMasuk?: boolean;
+}> = ({durasi, cahayaMulai, suasana = 'siang', redup, tokoh = 'dua', jalanMasuk = true}) => (
   <Kamera durasi={durasi}>
     <Langit suasana={suasana} />
     <Tanah suasana={suasana} />
@@ -253,25 +257,26 @@ const PemandanganJalan: React.FC<{
     <Rumah x={790} w={240} h={330} warna="#BE9662" />
     <PohonKurma x={700} tinggi={460} />
     {(tokoh === 'dua' || tokoh === 'tidak') && <Sumur x={560} />}
-    <Kambing x={140} y={1150} />
-    <Kambing x={940} y={1140} balik />
+    <Kambing x={140} y={HORIZON + 140} />
+    <Kambing x={940} y={HORIZON + 130} balik />
     {tokoh === 'dua' && (
       <>
         {/* laki-laki Anshar yang menegur */}
-        <Tokoh x={360} warna="#5C4434" kainKepala="#EDE3D0" gerak="tegur" tinggi={350} />
+        <Tokoh x={360} masukDari={jalanMasuk ? -150 : undefined} warna="#5C4434" kainKepala="#EDE3D0" gerak="tegur" tinggi={380} />
         {/* saudaranya yang pemalu, sedikit menunduk */}
-        <Tokoh x={780} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk balik tinggi={320} />
+        <Tokoh x={780} masukDari={jalanMasuk ? 1230 : undefined} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk balik tinggi={350} />
       </>
     )}
-    {tokoh === 'satu' && <Tokoh x={500} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk tinggi={330} />}
+    {tokoh === 'satu' && <Tokoh x={500} masukDari={jalanMasuk ? 1200 : undefined} warna="#3F6A6A" kainKepala="#D8CDB8" menunduk tinggi={360} />}
     {tokoh === 'batu' && (
       <>
-        <Tokoh x={400} warna="#5C4434" kainKepala="#EDE3D0" menunduk gerak="angkat" tinggi={340} />
+        <Tokoh x={400} warna="#5C4434" kainKepala="#EDE3D0" menunduk gerak="angkat" tinggi={370} />
         <Batu dariX={520} keX={980} mulai={25} lama={Math.min(90, durasi * 0.5)} />
       </>
     )}
     {cahayaMulai !== undefined && <Cahaya mulai={cahayaMulai} />}
     {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.45} />}
+    <Partikel suasana={suasana} />
     <AlasGelap />
   </Kamera>
 );
@@ -284,8 +289,9 @@ const PemandanganKemah: React.FC<{durasi: number; redup?: boolean}> = ({durasi, 
     <PohonKurma x={150} tinggi={430} />
     <PohonKurma x={950} tinggi={360} skala={-1} />
     <Kemah x={540} />
-    <Kambing x={860} y={1150} balik />
+    <Kambing x={860} y={HORIZON + 140} balik />
     {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.35} />}
+    <Partikel suasana="senja" />
     <AlasGelap />
   </Kamera>
 );
@@ -300,6 +306,7 @@ const PemandanganRumahMalam: React.FC<{durasi: number; redup?: boolean}> = ({dur
     <Lentera x={300} y={HORIZON - 260} />
     <PohonKurma x={800} tinggi={380} />
     {redup && <rect x={0} y={0} width={W} height={H} fill="#0E0B14" opacity={0.3} />}
+    <Partikel suasana="malam" />
     <AlasGelap />
   </Kamera>
 );
@@ -313,9 +320,9 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
     case 'rumah':
       return <PemandanganRumahMalam durasi={durasi} redup={redup} />;
     case 'jalan_kosong':
-      return <PemandanganJalan durasi={durasi} tokoh="tidak" redup={redup} />;
+      return <PemandanganJalan durasi={durasi} tokoh="tidak" redup={redup} jalanMasuk={false} />;
     default:
-      return <PemandanganJalan durasi={durasi} cahayaMulai={-60} redup={redup} />;
+      return <PemandanganJalan durasi={durasi} cahayaMulai={-60} redup={redup} jalanMasuk={false} />;
   }
 };
 
@@ -326,6 +333,7 @@ const PemandanganMalam: React.FC<{durasi: number}> = ({durasi}) => (
     <Rumah x={60} w={220} h={300} warna="#4A3F55" />
     <Rumah x={800} w={220} h={340} warna="#463B52" />
     <PohonKurma x={620} tinggi={420} />
+    <Partikel suasana="malam" />
     <AlasGelap />
   </Kamera>
 );
@@ -397,6 +405,44 @@ const Ceklis: React.FC<{isi: string; muncul: number}> = ({isi, muncul}) => {
   );
 };
 
+/* ---------- Logo santri_langit: langit malam, bulan sabit & bintang ---------- */
+
+export const LogoLangit: React.FC<{ukuran?: number}> = ({ukuran = 200}) => {
+  const f = useCurrentFrame();
+  const kerlip = (i: number) => 0.55 + 0.45 * Math.abs(Math.sin(f / 9 + i * 1.7));
+  const bintang = (x: number, y: number, r: number, i: number) => (
+    <path
+      key={i}
+      d={`M ${x} ${y - r} L ${x + r * 0.28} ${y - r * 0.28} L ${x + r} ${y} L ${x + r * 0.28} ${y + r * 0.28} L ${x} ${y + r} L ${x - r * 0.28} ${y + r * 0.28} L ${x - r} ${y} L ${x - r * 0.28} ${y - r * 0.28} Z`}
+      fill="#F6D98B"
+      opacity={kerlip(i)}
+    />
+  );
+  return (
+    <svg width={ukuran} height={ukuran} viewBox="0 0 200 200" style={{display: 'block', margin: '0 auto'}}>
+      <defs>
+        <linearGradient id="langitLogo" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#0F1638" />
+          <stop offset="1" stopColor="#2B3A7A" />
+        </linearGradient>
+      </defs>
+      <circle cx={100} cy={100} r={96} fill="#E4E8F4" />
+      <circle cx={100} cy={100} r={86} fill="url(#langitLogo)" />
+      {/* bulan sabit */}
+      <circle cx={92} cy={92} r={44} fill="#F6D98B" />
+      <circle cx={112} cy={78} r={40} fill="#16204A" />
+      {bintang(146, 62, 11, 0)}
+      {bintang(134, 120, 7, 1)}
+      {bintang(60, 140, 6, 2)}
+      {bintang(150, 148, 5, 3)}
+      {/* kubah kecil di bawah */}
+      <path d="M 52 172 Q 100 150 148 172 Z" fill="#0B1029" opacity={0.85} />
+      <path d="M 84 162 Q 100 136 116 162 Z" fill="#0B1029" />
+      <path d="M 100 136 V 128" stroke="#F6D98B" strokeWidth={2.5} />
+    </svg>
+  );
+};
+
 /* ---------- Hiasan atas: badge & merek ---------- */
 
 const Badge: React.FC<{isi: string}> = ({isi}) => {
@@ -461,7 +507,7 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
                 isi={g.isi}
                 durasi={s(g.selesai - g.mulai)}
                 x={g.oleh === 'kiri' ? 400 : 800}
-                y={g.oleh === 'kiri' ? 760 : 850}
+                y={g.oleh === 'kiri' ? 900 : 990}
                 ekorKe="kiri"
                 kecil={g.kecil}
               />
@@ -539,30 +585,23 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
           {f >= followMulai && (
             <div
               style={{
-                position: 'absolute', left: '50%', top: 640, width: 560, background: 'white', borderRadius: 34,
+                position: 'absolute', left: '50%', top: 600, width: 640, background: 'white', borderRadius: 34,
                 padding: '50px 40px', textAlign: 'center', boxShadow: '0 30px 80px #00000080',
                 transform: `translateX(-50%) scale(${pop})`,
               }}
             >
+              <LogoLangit ukuran={200} />
+              <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 52, color: '#2A2A2A', marginTop: 22}}>{data.brand.akun}</div>
+              <div style={{fontFamily: SERIF_FONT, fontSize: 28, color: '#8A8A8A', marginTop: 6}}>{data.brand.platform}</div>
               <div
                 style={{
-                  width: 190, height: 190, borderRadius: 95, background: HIJAU, margin: '0 auto',
-                  border: `10px solid #DDE8DC`, display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  fontFamily: ARABIC_FONT, fontSize: 110, color: KRIM, direction: 'rtl',
-                }}
-              >
-                تلاوة
-              </div>
-              <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 56, color: '#2A2A2A', marginTop: 22}}>{data.brand.nama}</div>
-              <div
-                style={{
-                  display: 'inline-block', marginTop: 14, background: HIJAU, color: 'white', borderRadius: 999,
-                  padding: '8px 30px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 32,
+                  display: 'inline-block', marginTop: 16, background: '#1E2A5A', color: 'white', borderRadius: 999,
+                  padding: '8px 34px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 32,
                 }}
               >
                 follow
               </div>
-              <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 34, color: HIJAU, marginTop: 18}}>
+              <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 34, color: '#1E2A5A', marginTop: 18}}>
                 {data.brand.ajakan}
               </div>
             </div>

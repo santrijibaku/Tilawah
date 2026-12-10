@@ -179,21 +179,21 @@
             "selesai": 10.54,
             "isi": "Madinah",
             "x": 540,
-            "y": 330
+            "y": 470
           },
           {
             "mulai": 11.36,
             "selesai": 14.14,
             "isi": "laki-laki Anshar",
             "x": 330,
-            "y": 560
+            "y": 700
           },
           {
             "mulai": 12.29,
             "selesai": 14.14,
             "isi": "saudaranya",
             "x": 760,
-            "y": 610,
+            "y": 750,
             "warna": "emas"
           },
           {
@@ -201,7 +201,7 @@
             "selesai": 20.62,
             "isi": "malu = rugi?",
             "x": 540,
-            "y": 400,
+            "y": 540,
             "silang": true
           }
         ],
@@ -346,7 +346,7 @@
             "selesai": 8.17,
             "isi": "pemalu = lemah?",
             "x": 540,
-            "y": 420,
+            "y": 560,
             "silang": true
           },
           {
@@ -354,7 +354,7 @@
             "selesai": 24.38,
             "isi": "menahan diri",
             "x": 540,
-            "y": 900,
+            "y": 1040,
             "warna": "emas"
           }
         ],
@@ -504,7 +504,7 @@
             "selesai": 12.67,
             "isi": "60-70+ cabang",
             "x": 540,
-            "y": 1000,
+            "y": 1140,
             "warna": "emas"
           },
           {
@@ -512,7 +512,7 @@
             "selesai": 17.71,
             "isi": "paling utama",
             "x": 540,
-            "y": 1000,
+            "y": 1140,
             "warna": "emas"
           },
           {
@@ -520,14 +520,14 @@
             "selesai": 22.03,
             "isi": "paling rendah",
             "x": 540,
-            "y": 1000
+            "y": 1140
           },
           {
             "mulai": 22.69,
             "selesai": 25.88,
             "isi": "malu = cabang iman",
             "x": 540,
-            "y": 1000,
+            "y": 1140,
             "warna": "emas"
           },
           {
@@ -535,7 +535,7 @@
             "selesai": 29.08,
             "isi": "singkirkan gangguan",
             "x": 540,
-            "y": 420,
+            "y": 560,
             "warna": "emas"
           }
         ],
@@ -668,7 +668,7 @@
             "selesai": 17.9,
             "isi": "di balik tirai",
             "x": 540,
-            "y": 1000,
+            "y": 1140,
             "warna": "emas"
           },
           {
@@ -676,7 +676,7 @@
             "selesai": 25.02,
             "isi": "tampak di wajah",
             "x": 540,
-            "y": 1000
+            "y": 1140
           }
         ],
         "rekaman": "narasi/hadist-4-elevenlabs/narasi.mp3"
@@ -814,7 +814,7 @@
             "selesai": 3.82,
             "isi": "amanah",
             "x": 540,
-            "y": 420,
+            "y": 560,
             "warna": "emas"
           },
           {
@@ -822,14 +822,14 @@
             "selesai": 8.38,
             "isi": "rahasia",
             "x": 540,
-            "y": 520
+            "y": 660
           },
           {
             "mulai": 24.1,
             "selesai": 27.1,
             "isi": "menyebarkan rahasia",
             "x": 540,
-            "y": 1000,
+            "y": 1140,
             "silang": true
           },
           {
@@ -837,7 +837,7 @@
             "selesai": 33.98,
             "isi": "diumbar",
             "x": 540,
-            "y": 1000,
+            "y": 1140,
             "silang": true
           }
         ],
@@ -847,7 +847,9 @@
     }
   ],
   "brand": {
-    "nama": "Tilawah",
+    "nama": "santri_langit",
+    "akun": "@santri_langit",
+    "platform": "Instagram · TikTok · Threads",
     "ajakan": "Satu hadist, setiap hari."
   }
 }
