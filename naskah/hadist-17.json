@@ -1,0 +1,69 @@
+{
+ "nomor": 17,
+ "bab_file": 1,
+ "id_dataset": 26,
+ "perawi": "Abu Hurairah radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "terjemah_id": "Nabi ﷺ bersabda: \"Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya. Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia menyambung tali silaturahim. Dan barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.\"",
+ "makna": "Iman kepada Allah dan hari akhir tampak dalam pergaulan: memuliakan tamu, menyambung silaturahim, dan menjaga lisan. Jika tidak bisa berkata baik, lebih baik diam.",
+ "sabda_arab": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَصِلْ رَحِمَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+ "sabda_arti": "\"...hendaklah memuliakan tamu, menyambung silaturahim, dan berkata baik atau diam.\"",
+ "sabda_penutup": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+ "pelajaran": [
+  "Muliakan tamu",
+  "Sambung silaturahim",
+  "Berkata baik atau diam"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "tamu",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Tiga tanda orang yang *beriman* kepada Allah dan hari akhir.",
+    "Semuanya ada dalam *pergaulan* sehari-hari."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "tamu_kosong",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ *bersabda*:",
+    "\"Siapa yang beriman kepada Allah dan hari akhir, hendaklah ia *memuliakan tamunya*,\"",
+    "\"hendaklah ia *menyambung silaturahim*,\"",
+    "\"dan hendaklah ia *berkata baik, atau diam.*\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "muliakan tamu",
+     "warna": "emas"
+    },
+    {
+     "k": 2,
+     "isi": "silaturahim",
+     "warna": "emas"
+    },
+    {
+     "k": 3,
+     "isi": "berkata baik / diam",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "tamu_kosong",
+   "badge": "Riyadus Shalihin No. 17",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Sambut *tamu* dengan hangat.",
+    "Jaga hubungan dengan *keluarga.*",
+    "Kalau tidak baik, lebih baik *diam.*"
+   ]
+  }
+ ]
+}

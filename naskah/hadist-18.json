@@ -1,0 +1,60 @@
+{
+ "nomor": 18,
+ "bab_file": 1,
+ "id_dataset": 28,
+ "perawi": "'Abdullah bin Abi Aufa radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "sabda_label_perawi": "kata 'Abdullah bin Abi Aufa radhiyallahu 'anhu",
+ "terjemah_id": "'Abdullah bin Abi Aufa radhiyallahu 'anhu meriwayatkan bahwa Rasulullah ﷺ memberi kabar gembira kepada Khadijah radhiyallahu 'anha dengan sebuah rumah di surga dari mutiara (berongga), tidak ada keributan di dalamnya dan tidak ada kelelahan.",
+ "makna": "Khadijah radhiyallahu 'anha mendapat kabar gembira berupa rumah di surga. Kesetiaan dan pengorbanan yang tulus dibalas Allah dengan balasan terbaik.",
+ "sabda_arab": "بَشَّرَ خَدِيجَةَ بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لَا صَخَبَ فِيهِ وَلَا نَصَبَ",
+ "sabda_arti": "\"...rumah di surga dari mutiara, tanpa keributan dan tanpa kelelahan.\"",
+ "sabda_penutup": "لَا صَخَبَ فِيهِ وَلَا نَصَبَ",
+ "pelajaran": [
+  "Setia di masa sulit",
+  "Pengorbanan tulus dibalas Allah",
+  "Rumah yang tenang & damai"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "mutiara",
+   "badge": "KABAR GEMBIRA",
+   "kalimat": [
+    "Ada seorang wanita yang dijanjikan *rumah di surga.*",
+    "Beliau adalah *Khadijah*, istri Rasulullah ﷺ."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "mutiara",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "KABAR GEMBIRA",
+   "sisip": 1,
+   "kalimat": [
+    "'Abdullah bin Abi Aufa *meriwayatkan*:",
+    "\"Rasulullah ﷺ memberi *kabar gembira* kepada Khadijah,\"",
+    "\"dengan sebuah rumah di surga dari *mutiara*,\"",
+    "\"tanpa *keributan* dan tanpa *kelelahan.*\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "mutiara",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "mutiara",
+   "badge": "Riyadus Shalihin No. 18",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Khadijah *setia* mendampingi di masa sulit.",
+    "Pengorbanan yang tulus, *dibalas* Allah.",
+    "Rumah yang *tenang*, impian di dunia dan akhirat."
+   ]
+  }
+ ]
+}

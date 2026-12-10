@@ -1,0 +1,60 @@
+{
+ "nomor": 16,
+ "bab_file": 1,
+ "id_dataset": 23,
+ "perawi": "'Aisyah radhiyallahu 'anha",
+ "sumber": "Muttafaq 'alaih",
+ "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha",
+ "terjemah_id": "'Aisyah radhiyallahu 'anha berkata: \"Aku tidak pernah melihat Rasulullah ﷺ tertawa terbahak-bahak hingga terlihat langit-langit mulutnya. Beliau hanya tersenyum.\"",
+ "makna": "Rasulullah ﷺ lebih banyak tersenyum daripada tertawa terbahak-bahak. Keceriaan beliau tenang dan menjaga wibawa.",
+ "sabda_arab": "مَا رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُسْتَجْمِعًا قَطُّ ضَاحِكًا حَتَّى أَرَى مِنْهُ لَهَوَاتِهِ، إِنَّمَا كَانَ يَتَبَسَّمُ",
+ "sabda_arti": "\"Aku tak pernah melihat beliau tertawa terbahak-bahak; beliau hanya tersenyum.\"",
+ "sabda_penutup": "إِنَّمَا كَانَ يَتَبَسَّمُ",
+ "pelajaran": [
+  "Senyum itu sunnah",
+  "Tertawa secukupnya",
+  "Ceria yang menenangkan"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "kebun_bunga",
+   "badge": "AKHLAK NABI ﷺ",
+   "kalimat": [
+    "Tertawa *terbahak-bahak*, apakah itu akhlak yang baik?",
+    "'Aisyah menceritakan bagaimana Rasulullah ﷺ *tertawa.*"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "kebun_bunga",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SIFAT RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Beliau *berkata*:",
+    "\"Aku tidak pernah melihat Rasulullah ﷺ tertawa *terbahak-bahak*,\"",
+    "\"hingga terlihat langit-langit mulutnya.\"",
+    "\"Beliau hanya *tersenyum.*\""
+   ],
+   "label": [
+    {
+     "k": 3,
+     "isi": "tersenyum",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "kebun_bunga",
+   "badge": "Riyadus Shalihin No. 16",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "*Senyum* itu sunnah.",
+    "Tertawa secukupnya, jaga *wibawa.*",
+    "Hadirkan *keceriaan* yang menenangkan."
+   ]
+  }
+ ]
+}

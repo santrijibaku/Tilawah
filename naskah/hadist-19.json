@@ -1,0 +1,57 @@
+{
+ "nomor": 19,
+ "bab_file": 1,
+ "id_dataset": 36,
+ "perawi": "'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu",
+ "sumber": "HR. Abu Dawud",
+ "sabda_label_perawi": "dari 'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu",
+ "terjemah_id": "'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu berkata: Apabila Rasulullah ﷺ hendak melepas pasukan, beliau mengucapkan: \"Aku titipkan kepada Allah agama kalian, amanah kalian, dan akhir amal-amal kalian.\"",
+ "makna": "Saat melepas orang yang bepergian, kita dianjurkan mendoakannya dan menitipkannya kepada Allah. Yang paling penting dijaga adalah agama, amanah, dan akhir amal.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Disebut dalam teks hadist: doa ini diucapkan saat Rasulullah ﷺ melepas pasukan. Tidak ada tambahan cerita."
+ },
+ "sabda_arab": "أَسْتَوْدِعُ اللَّهَ دِينَكُمْ، وَأَمَانَتَكُمْ، وَخَوَاتِيمَ أَعْمَالِكُمْ",
+ "sabda_arti": "\"Aku titipkan kepada Allah agamamu, amanahmu, dan akhir amalmu.\"",
+ "sabda_penutup": "أَسْتَوْدِعُ اللَّهَ دِينَكُمْ",
+ "pelajaran": [
+  "Lepas dengan doa",
+  "Titipkan pada Allah",
+  "Semoga akhirnya baik"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "kafilah",
+   "badge": "DOA HARIAN",
+   "kalimat": [
+    "Mau melepas *keluarga* atau *sahabat* yang bepergian?",
+    "Rasulullah ﷺ punya *doa* khusus untuk itu."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "kafilah",
+   "badge": "HR. Abu Dawud",
+   "label_kartu": "DOA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Saat melepas pasukan, beliau *berdoa*:",
+    "\"Aku titipkan kepada Allah *agama kalian*,\"",
+    "\"*amanah* kalian,\"",
+    "\"dan *akhir amal* kalian.\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "kafilah",
+   "badge": "Riyadus Shalihin No. 19",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Lepas orang tercinta dengan *doa.*",
+    "Titipkan pada *Allah*, sebaik-baik penjaga.",
+    "Yang paling penting: *akhir* yang baik."
+   ]
+  }
+ ]
+}

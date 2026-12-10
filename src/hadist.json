@@ -2671,6 +2671,850 @@
         }
       },
       "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 16,
+      "id_dataset": 23,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Aisyah radhiyallahu 'anha",
+      "perawi_en": "'Aishah (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "عن عائشة رضي الله عنها قالت‏:‏ ما رأيت رسول الله صلى الله عليه وسلم  مستجمعا قط ضاحكاً حتى ترى منه لهواته، إنما كان يتبسم ‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "I have never seen Messenger of Allah (ﷺ) laughing so heartily that his uvula could be seen. He used to smile only..",
+      "terjemah_id": "'Aisyah radhiyallahu 'anha berkata: \"Aku tidak pernah melihat Rasulullah ﷺ tertawa terbahak-bahak hingga terlihat langit-langit mulutnya. Beliau hanya tersenyum.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Rasulullah ﷺ lebih banyak tersenyum daripada tertawa terbahak-bahak. Keceriaan beliau tenang dan menjaga wibawa.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "مَا رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُسْتَجْمِعًا قَطُّ ضَاحِكًا حَتَّى أَرَى مِنْهُ لَهَوَاتِهِ، إِنَّمَا كَانَ يَتَبَسَّمُ",
+      "sabda_arti": "\"Aku tak pernah melihat beliau tertawa terbahak-bahak; beliau hanya tersenyum.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "إِنَّمَا كَانَ يَتَبَسَّمُ",
+      "pelajaran": [
+        "Senyum itu sunnah",
+        "Tertawa secukupnya",
+        "Ceria yang menenangkan"
+      ],
+      "video": {
+        "durasi": 53.44,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 12.62,
+            "latar": "kebun_bunga",
+            "badge": "AKHLAK NABI ﷺ"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 12.62,
+            "selesai": 38.5,
+            "latar": "kebun_bunga",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SIFAT RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 38.5,
+            "selesai": 47.67,
+            "latar": "kebun_bunga",
+            "badge": "Riyadus Shalihin No. 16",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 47.67,
+            "selesai": 53.44,
+            "latar": "kebun_bunga",
+            "follow_mulai": 49.22
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 5.98,
+            "isi": "Tertawa *terbahak-bahak*, apakah itu akhlak yang baik?",
+            "lama_ucap": 4.4
+          },
+          {
+            "mulai": 5.98,
+            "selesai": 12.62,
+            "isi": "'Aisyah menceritakan bagaimana Rasulullah ﷺ *tertawa.*",
+            "lama_ucap": 5.36
+          },
+          {
+            "mulai": 12.62,
+            "selesai": 14.52,
+            "isi": "Beliau *berkata*:",
+            "lama_ucap": 0.96
+          },
+          {
+            "mulai": 14.52,
+            "selesai": 25.84,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 25.84,
+            "selesai": 32.09,
+            "isi": "\"Aku tidak pernah melihat Rasulullah ﷺ tertawa *terbahak-bahak*,\"",
+            "lama_ucap": 5.54
+          },
+          {
+            "mulai": 32.09,
+            "selesai": 35.45,
+            "isi": "\"hingga terlihat langit-langit mulutnya.\"",
+            "lama_ucap": 2.81
+          },
+          {
+            "mulai": 35.45,
+            "selesai": 38.5,
+            "isi": "\"Beliau hanya *tersenyum.*\"",
+            "lama_ucap": 1.85
+          },
+          {
+            "mulai": 38.5,
+            "selesai": 41.16,
+            "isi": "*Senyum* itu sunnah.",
+            "lama_ucap": 1.6
+          },
+          {
+            "mulai": 41.16,
+            "selesai": 44.42,
+            "isi": "Tertawa secukupnya, jaga *wibawa.*",
+            "lama_ucap": 2.82
+          },
+          {
+            "mulai": 44.42,
+            "selesai": 47.67,
+            "isi": "Hadirkan *keceriaan* yang menenangkan.",
+            "lama_ucap": 2.6
+          },
+          {
+            "mulai": 47.67,
+            "selesai": 49.22,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.19
+          },
+          {
+            "mulai": 49.22,
+            "selesai": 53.44,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 36.06,
+            "selesai": 38.5,
+            "isi": "tersenyum",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-16-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 14.92,
+          "selesai": 25.32,
+          "kata": [
+            15.08,
+            15.36,
+            15.8,
+            16.2,
+            16.68,
+            17.04,
+            17.48,
+            18.0,
+            18.76,
+            19.56,
+            20.04,
+            21.0,
+            21.48,
+            21.8,
+            22.24,
+            23.48,
+            23.96,
+            24.28
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha"
+    },
+    {
+      "nomor": 17,
+      "id_dataset": 26,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "عن أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ من كان يؤمن بالله واليوم الآخر فليكرم ضيفه، ومن كان يؤمن بالله واليوم الآخر فليصل رحمه، ومن كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "The Prophet (ﷺ) said, \"He who believes in Allah and the Last Day, let him show hospitality to his guest; and he who believes in Allah and the Last Day, let him maintain good relation with kins; and he who believes in Allah and the Last Day, let him speak good or remain silent.\".",
+      "terjemah_id": "Nabi ﷺ bersabda: \"Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya. Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia menyambung tali silaturahim. Dan barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Iman kepada Allah dan hari akhir tampak dalam pergaulan: memuliakan tamu, menyambung silaturahim, dan menjaga lisan. Jika tidak bisa berkata baik, lebih baik diam.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَصِلْ رَحِمَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "sabda_arti": "\"...hendaklah memuliakan tamu, menyambung silaturahim, dan berkata baik atau diam.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "pelajaran": [
+        "Muliakan tamu",
+        "Sambung silaturahim",
+        "Berkata baik atau diam"
+      ],
+      "video": {
+        "durasi": 61.35,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.18,
+            "latar": "tamu",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 9.18,
+            "selesai": 46.81,
+            "latar": "tamu_kosong",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 46.81,
+            "selesai": 55.37,
+            "latar": "tamu_kosong",
+            "badge": "Riyadus Shalihin No. 17",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 55.37,
+            "selesai": 61.35,
+            "latar": "tamu_kosong",
+            "follow_mulai": 57.13
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 5.02,
+            "isi": "Tiga tanda orang yang *beriman* kepada Allah dan hari akhir.",
+            "lama_ucap": 3.49
+          },
+          {
+            "mulai": 5.02,
+            "selesai": 9.18,
+            "isi": "Semuanya ada dalam *pergaulan* sehari-hari.",
+            "lama_ucap": 2.52
+          },
+          {
+            "mulai": 9.18,
+            "selesai": 13.26,
+            "isi": "Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 2.76
+          },
+          {
+            "mulai": 13.26,
+            "selesai": 32.57,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 32.57,
+            "selesai": 39.04,
+            "isi": "\"Siapa yang beriman kepada Allah dan hari akhir, hendaklah ia *memuliakan tamunya*,\"",
+            "lama_ucap": 5.8
+          },
+          {
+            "mulai": 39.04,
+            "selesai": 42.37,
+            "isi": "\"hendaklah ia *menyambung silaturahim*,\"",
+            "lama_ucap": 2.69
+          },
+          {
+            "mulai": 42.37,
+            "selesai": 46.81,
+            "isi": "\"dan hendaklah ia *berkata baik, atau diam.*\"",
+            "lama_ucap": 3.56
+          },
+          {
+            "mulai": 46.81,
+            "selesai": 49.45,
+            "isi": "Sambut *tamu* dengan hangat.",
+            "lama_ucap": 2.04
+          },
+          {
+            "mulai": 49.45,
+            "selesai": 52.31,
+            "isi": "Jaga hubungan dengan *keluarga.*",
+            "lama_ucap": 2.2
+          },
+          {
+            "mulai": 52.31,
+            "selesai": 55.37,
+            "isi": "Kalau tidak baik, lebih baik *diam.*",
+            "lama_ucap": 2.5
+          },
+          {
+            "mulai": 55.37,
+            "selesai": 57.13,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.36
+          },
+          {
+            "mulai": 57.13,
+            "selesai": 61.35,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 33.86,
+            "selesai": 39.04,
+            "isi": "muliakan tamu",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          },
+          {
+            "mulai": 39.71,
+            "selesai": 42.37,
+            "isi": "silaturahim",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          },
+          {
+            "mulai": 43.26,
+            "selesai": 46.81,
+            "isi": "berkata baik / diam",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-17-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 13.66,
+          "selesai": 32.06,
+          "kata": [
+            13.9,
+            14.38,
+            14.86,
+            15.5,
+            16.3,
+            17.1,
+            17.98,
+            18.94,
+            20.34,
+            20.74,
+            21.1,
+            21.66,
+            22.38,
+            23.1,
+            23.9,
+            24.66,
+            25.87,
+            26.27,
+            26.62,
+            27.1,
+            27.82,
+            28.54,
+            29.26,
+            30.06,
+            30.82,
+            31.02
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 18,
+      "id_dataset": 28,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Abdullah bin Abi Aufa radhiyallahu 'anhu",
+      "perawi_en": "'Abdullah bin Abu Aufa (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "عن أبي إبراهيم- ويقال أبو محمد، ويقال أبو معاوية- عبد الله بن أبي أوفى رضي الله عنه أن رسول الله صلى الله عليه وسلم  بشر خديجة، رضي الله عنها، ببيت في الجنة من قصب ، لا صخب فيه ولا نصب‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) gave glad tidings to Khadijah (May Allah be pleased with her) about a palace of hollowed pearls in Jannah, free from noise and toil..",
+      "terjemah_id": "'Abdullah bin Abi Aufa radhiyallahu 'anhu meriwayatkan bahwa Rasulullah ﷺ memberi kabar gembira kepada Khadijah radhiyallahu 'anha dengan sebuah rumah di surga dari mutiara (berongga), tidak ada keributan di dalamnya dan tidak ada kelelahan.",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Khadijah radhiyallahu 'anha mendapat kabar gembira berupa rumah di surga. Kesetiaan dan pengorbanan yang tulus dibalas Allah dengan balasan terbaik.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "بَشَّرَ خَدِيجَةَ بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لَا صَخَبَ فِيهِ وَلَا نَصَبَ",
+      "sabda_arti": "\"...rumah di surga dari mutiara, tanpa keributan dan tanpa kelelahan.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "لَا صَخَبَ فِيهِ وَلَا نَصَبَ",
+      "pelajaran": [
+        "Setia di masa sulit",
+        "Pengorbanan tulus dibalas Allah",
+        "Rumah yang tenang & damai"
+      ],
+      "video": {
+        "durasi": 50.31,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 10.19,
+            "latar": "mutiara",
+            "badge": "KABAR GEMBIRA"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 10.19,
+            "selesai": 33.6,
+            "latar": "mutiara",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "KABAR GEMBIRA"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 33.6,
+            "selesai": 44.54,
+            "latar": "mutiara",
+            "badge": "Riyadus Shalihin No. 18",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 44.54,
+            "selesai": 50.31,
+            "latar": "mutiara",
+            "follow_mulai": 46.15
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.62,
+            "isi": "Ada seorang wanita yang dijanjikan *rumah di surga.*",
+            "lama_ucap": 3.2
+          },
+          {
+            "mulai": 4.62,
+            "selesai": 10.19,
+            "isi": "Beliau adalah *Khadijah*, istri Rasulullah ﷺ.",
+            "lama_ucap": 4.64
+          },
+          {
+            "mulai": 10.19,
+            "selesai": 13.13,
+            "isi": "'Abdullah bin Abi Aufa *meriwayatkan*:",
+            "lama_ucap": 2.19
+          },
+          {
+            "mulai": 13.13,
+            "selesai": 21.0,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 21.0,
+            "selesai": 26.33,
+            "isi": "\"Rasulullah ﷺ memberi *kabar gembira* kepada Khadijah,\"",
+            "lama_ucap": 4.53
+          },
+          {
+            "mulai": 26.33,
+            "selesai": 29.97,
+            "isi": "\"dengan sebuah rumah di surga dari *mutiara*,\"",
+            "lama_ucap": 2.88
+          },
+          {
+            "mulai": 29.97,
+            "selesai": 33.6,
+            "isi": "\"tanpa *keributan* dan tanpa *kelelahan.*\"",
+            "lama_ucap": 2.6
+          },
+          {
+            "mulai": 33.6,
+            "selesai": 36.93,
+            "isi": "Khadijah *setia* mendampingi di masa sulit.",
+            "lama_ucap": 2.57
+          },
+          {
+            "mulai": 36.93,
+            "selesai": 40.41,
+            "isi": "Pengorbanan yang tulus, *dibalas* Allah.",
+            "lama_ucap": 2.68
+          },
+          {
+            "mulai": 40.41,
+            "selesai": 44.54,
+            "isi": "Rumah yang *tenang*, impian di dunia dan akhirat.",
+            "lama_ucap": 3.36
+          },
+          {
+            "mulai": 44.54,
+            "selesai": 46.15,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.91
+          },
+          {
+            "mulai": 46.15,
+            "selesai": 50.31,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.26
+          }
+        ],
+        "label": [
+          {
+            "mulai": 27.06,
+            "selesai": 29.97,
+            "isi": "mutiara",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-18-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 13.53,
+          "selesai": 20.49,
+          "kata": [
+            13.77,
+            14.25,
+            14.97,
+            15.69,
+            15.85,
+            16.57,
+            16.89,
+            18.01,
+            18.33,
+            18.89,
+            19.37,
+            19.77
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata 'Abdullah bin Abi Aufa radhiyallahu 'anhu"
+    },
+    {
+      "nomor": 19,
+      "id_dataset": 36,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu",
+      "perawi_en": "'Abdullah bin Yazid Al-Khatmi (May Allah be pleased with him) reported:",
+      "sumber": "HR. Abu Dawud",
+      "arab": "وعن عبد الله بن يزيد الخطمي الصحبي رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم  إذا أراد أن يودع الجيش قال‏:‏ ‏\n\"‏أستودع الله دينكم، وأماناتكم،وخواتيم أعمالكم‏\"‏‏.‏ \nحديث صحيح، ‏(‏‏(‏رواه أبو داود وغيره بإسناد صحيح‏)‏‏)‏‏.‏",
+      "terjemah_en": "When Messenger of Allah (ﷺ) intended to bid farewell to his army he would say: \"Astau-di'ullaha dinakaum, wa amanatakum, wa khawatima 'amalikum (I entrust Allah with your Deen, your trust and your last deeds).\".",
+      "terjemah_id": "'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu berkata: Apabila Rasulullah ﷺ hendak melepas pasukan, beliau mengucapkan: \"Aku titipkan kepada Allah agama kalian, amanah kalian, dan akhir amal-amal kalian.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Saat melepas orang yang bepergian, kita dianjurkan mendoakannya dan menitipkannya kepada Allah. Yang paling penting dijaga adalah agama, amanah, dan akhir amal.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Disebut dalam teks hadist: doa ini diucapkan saat Rasulullah ﷺ melepas pasukan. Tidak ada tambahan cerita."
+      },
+      "sabda_arab": "أَسْتَوْدِعُ اللَّهَ دِينَكُمْ، وَأَمَانَتَكُمْ، وَخَوَاتِيمَ أَعْمَالِكُمْ",
+      "sabda_arti": "\"Aku titipkan kepada Allah agamamu, amanahmu, dan akhir amalmu.\"",
+      "sabda_sumber": "HR. Abu Dawud",
+      "sabda_penutup": "أَسْتَوْدِعُ اللَّهَ دِينَكُمْ",
+      "pelajaran": [
+        "Lepas dengan doa",
+        "Titipkan pada Allah",
+        "Semoga akhirnya baik"
+      ],
+      "video": {
+        "durasi": 45.34,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.58,
+            "latar": "kafilah",
+            "badge": "DOA HARIAN"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 9.58,
+            "selesai": 28.56,
+            "latar": "kafilah",
+            "badge": "HR. Abu Dawud",
+            "label_kartu": "DOA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 28.56,
+            "selesai": 39.28,
+            "latar": "kafilah",
+            "badge": "Riyadus Shalihin No. 19",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 39.28,
+            "selesai": 45.34,
+            "latar": "kafilah",
+            "follow_mulai": 41.04
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.22,
+            "isi": "Mau melepas *keluarga* atau *sahabat* yang bepergian?",
+            "lama_ucap": 2.76
+          },
+          {
+            "mulai": 4.22,
+            "selesai": 9.58,
+            "isi": "Rasulullah ﷺ punya *doa* khusus untuk itu.",
+            "lama_ucap": 4.04
+          },
+          {
+            "mulai": 9.58,
+            "selesai": 13.16,
+            "isi": "Saat melepas pasukan, beliau *berdoa*:",
+            "lama_ucap": 2.48
+          },
+          {
+            "mulai": 13.16,
+            "selesai": 20.3,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 20.3,
+            "selesai": 24.14,
+            "isi": "\"Aku titipkan kepada Allah *agama kalian*,\"",
+            "lama_ucap": 2.58
+          },
+          {
+            "mulai": 24.14,
+            "selesai": 25.96,
+            "isi": "\"*amanah* kalian,\"",
+            "lama_ucap": 0.9
+          },
+          {
+            "mulai": 25.96,
+            "selesai": 28.56,
+            "isi": "\"dan *akhir amal* kalian.\"",
+            "lama_ucap": 2.0
+          },
+          {
+            "mulai": 28.56,
+            "selesai": 31.9,
+            "isi": "Lepas orang tercinta dengan *doa.*",
+            "lama_ucap": 2.24
+          },
+          {
+            "mulai": 31.9,
+            "selesai": 35.9,
+            "isi": "Titipkan pada *Allah*, sebaik-baik penjaga.",
+            "lama_ucap": 3.38
+          },
+          {
+            "mulai": 35.9,
+            "selesai": 39.28,
+            "isi": "Yang paling penting: *akhir* yang baik.",
+            "lama_ucap": 2.82
+          },
+          {
+            "mulai": 39.28,
+            "selesai": 41.04,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.36
+          },
+          {
+            "mulai": 41.04,
+            "selesai": 45.34,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.4
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-19-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 13.56,
+          "selesai": 19.8,
+          "kata": [
+            13.64,
+            14.36,
+            14.92,
+            16.12,
+            17.8,
+            18.68
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "dari 'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu"
+    },
+    {
+      "nomor": 20,
+      "id_dataset": 39,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Jabir bin 'Abdillah radhiyallahu 'anhuma",
+      "perawi_en": "Jabir (May Allah be pleased with him) reported:",
+      "sumber": "HR. Bukhari",
+      "arab": "عن جابر رضي الله عنه ‏:‏ كان النبي صلى الله عليه وسلم الله عليه وسلم إذا كان يوم عيد خالف الطريق‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+      "terjemah_en": "On the occasion of the 'Eid, the Prophet (ﷺ) would proceed to the prayer place taking one route and returning from another.\n\n.",
+      "terjemah_id": "Jabir radhiyallahu 'anhu berkata: \"Nabi ﷺ apabila pada hari raya, beliau mengambil jalan yang berbeda (saat pergi dan pulang).\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Pada hari raya, Rasulullah ﷺ pergi ke tempat shalat lewat satu jalan dan pulang lewat jalan lain. Di antara hikmahnya, lebih banyak orang yang disapa dan syiar Islam makin tampak.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا كَانَ يَوْمُ عِيدٍ خَالَفَ الطَّرِيقَ",
+      "sabda_arti": "\"Pada hari raya, Nabi ﷺ pergi dan pulang lewat jalan yang berbeda.\"",
+      "sabda_sumber": "HR. Bukhari",
+      "sabda_penutup": "خَالَفَ الطَّرِيقَ",
+      "pelajaran": [
+        "Pergi & pulang beda jalan",
+        "Sapa lebih banyak saudara",
+        "Syiar hari raya terasa"
+      ],
+      "video": {
+        "durasi": 41.26,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 7.74,
+            "latar": "ied",
+            "badge": "SUNNAH HARI RAYA"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 7.74,
+            "selesai": 25.11,
+            "latar": "ied",
+            "badge": "HR. Bukhari",
+            "label_kartu": "KEBIASAAN RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 25.11,
+            "selesai": 35.6,
+            "latar": "ied",
+            "badge": "Riyadus Shalihin No. 20",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 35.6,
+            "selesai": 41.26,
+            "latar": "ied",
+            "follow_mulai": 37.04
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.67,
+            "isi": "Hari raya, ada satu *sunnah* yang sering terlupa.",
+            "lama_ucap": 3.56
+          },
+          {
+            "mulai": 4.67,
+            "selesai": 7.74,
+            "isi": "Tentang *jalan* yang kita lewati.",
+            "lama_ucap": 1.75
+          },
+          {
+            "mulai": 7.74,
+            "selesai": 9.66,
+            "isi": "Jabir *menceritakan*:",
+            "lama_ucap": 1.16
+          },
+          {
+            "mulai": 9.66,
+            "selesai": 16.96,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 16.96,
+            "selesai": 22.69,
+            "isi": "\"Jika hari raya tiba, Nabi ﷺ *pergi dan pulang*,\"",
+            "lama_ucap": 5.2
+          },
+          {
+            "mulai": 22.69,
+            "selesai": 25.11,
+            "isi": "\"lewat *jalan yang berbeda.*\"",
+            "lama_ucap": 1.87
+          },
+          {
+            "mulai": 25.11,
+            "selesai": 28.64,
+            "isi": "Pergi lewat satu jalan, pulang lewat *jalan lain.*",
+            "lama_ucap": 2.92
+          },
+          {
+            "mulai": 28.64,
+            "selesai": 32.72,
+            "isi": "Di antara hikmahnya: lebih banyak *saudara* yang disapa.",
+            "lama_ucap": 3.68
+          },
+          {
+            "mulai": 32.72,
+            "selesai": 35.6,
+            "isi": "Dan syiar hari raya *makin terasa.*",
+            "lama_ucap": 2.48
+          },
+          {
+            "mulai": 35.6,
+            "selesai": 37.04,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.37
+          },
+          {
+            "mulai": 37.04,
+            "selesai": 41.26,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 23.17,
+            "selesai": 25.11,
+            "isi": "jalan berbeda",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-20-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 10.06,
+          "selesai": 16.46,
+          "kata": [
+            10.14,
+            10.5,
+            11.02,
+            11.34,
+            11.82,
+            12.34,
+            13.26,
+            13.66,
+            13.98,
+            14.54,
+            15.18,
+            15.7
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata Jabir radhiyallahu 'anhu"
     }
   ],
   "brand": {

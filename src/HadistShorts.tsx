@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Img, CalculateMetadataFunction, staticFile, Easing,
 import data from './hadist.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
-  AlasGelap, ApiUnggun, Batu, BukitArafah, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
+  AlasGelap, ApiUnggun, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 
 loadFonts();
@@ -54,6 +54,7 @@ type Hadist = (typeof data.hadist)[number] & {
   sabda_arti?: string;
   sabda_sumber?: string;
   sabda_label_perawi?: string;
+  bab_singkat?: string;
   sabda_penutup?: string;
   pelajaran?: string[];
 };
@@ -567,8 +568,123 @@ const PemandanganArafah: React.FC<{durasi: number; redup?: boolean}> = ({durasi,
   </Kamera>
 );
 
+// Kebun bunga dengan kupu-kupu: senyum Rasulullah ﷺ (hadist no. 16)
+const PemandanganKebunBunga: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1.1} ke={1}>
+    <Langit suasana="pagi" />
+    <Tanah suasana="pagi" />
+    <PohonKurma x={120} tinggi={470} />
+    <PohonKurma x={960} tinggi={430} skala={-1} />
+    <Rumah x={380} w={320} h={260} warna="#C9A271" />
+    {Array.from({length: 16}).map((_, i) => (
+      <Bunga
+        key={i}
+        x={70 + i * 62}
+        y={HORIZON + 200 + (i % 3) * 45}
+        warna={['#F28FA0', '#F6C35C', '#B98CE0', '#F7A07A'][i % 4]}
+        tunda={10 + i * 4}
+        skala={0.9 + (i % 3) * 0.15}
+      />
+    ))}
+    <KupuKupu x={200} y={HORIZON - 200} />
+    <KupuKupu x={600} y={HORIZON - 320} warna="#F28FA0" tunda={60} />
+    <KupuKupu x={900} y={HORIZON - 150} warna="#9ED3D0" tunda={120} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#0F1A18" opacity={0.3} />}
+    <Partikel suasana="pagi" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Menyambut tamu di depan rumah saat magrib (hadist no. 17)
+const PemandanganTamu: React.FC<{durasi: number; redup?: boolean; tokoh?: boolean}> = ({durasi, redup, tokoh = true}) => (
+  <Kamera durasi={durasi} dari={1.08} ke={1}>
+    <Langit suasana="magrib" />
+    <Tanah suasana="magrib" />
+    <Rumah x={300} w={480} h={420} warna="#8C6A58" />
+    <Jendela x={340} y={HORIZON - 300} w={80} h={100} />
+    <Jendela x={660} y={HORIZON - 300} w={80} h={100} />
+    <Lentera x={250} y={HORIZON - 240} />
+    <PohonKurma x={110} tinggi={430} />
+    <PohonKurma x={960} tinggi={380} skala={-1} />
+    {tokoh && (
+      <>
+        <Tokoh x={460} warna="#5C4434" kainKepala="#EDE3D0" gerak="angkat" tinggi={360} />
+        <Tokoh x={760} masukDari={1220} warna="#6B5A3A" kainKepala="#D8CDB8" balik tinggi={350} />
+      </>
+    )}
+    <PiringKurma x={600} y={HORIZON + 250} skala={1.1} belahMulai={100000} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A0F14" opacity={0.3} />}
+    <Partikel suasana="magrib" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Rumah di Makkah malam hari, mutiara bercahaya melayang (hadist no. 18)
+const PemandanganMutiara: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1.06} ke={1}>
+    <Langit suasana="malam" />
+    <Tanah suasana="malam" />
+    <path d={`M -50 ${HORIZON + 20} L 200 ${HORIZON - 260} L 420 ${HORIZON + 20} Z`} fill="#2B2742" />
+    <path d={`M 640 ${HORIZON + 20} L 900 ${HORIZON - 300} L 1130 ${HORIZON + 20} Z`} fill="#2B2742" />
+    <Rumah x={330} w={420} h={330} warna="#5A4A5E" />
+    <Jendela x={380} y={HORIZON - 230} w={80} h={100} />
+    <Jendela x={620} y={HORIZON - 230} w={80} h={100} />
+    <MutiaraNaik />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#0E0B14" opacity={0.3} />}
+    <Partikel suasana="malam" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Kafilah unta berangkat saat fajar (hadist no. 19)
+const PemandanganKafilah: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1} ke={1.06}>
+    <Langit suasana="pagi" />
+    <SinarPagi cx={820} cy={HORIZON - 20} />
+    <Tanah suasana="pagi" />
+    <Rumah x={20} w={180} h={260} warna="#C9A271" />
+    <PohonKurma x={230} tinggi={420} />
+    <Unta x={300} y={HORIZON + 40} skala={0.8} muatan="#A8483A" jalan={1.2} />
+    <Unta x={560} y={HORIZON + 60} skala={0.9} muatan="#3F6A6A" jalan={1.2} />
+    <Tokoh x={160} warna="#5C4434" kainKepala="#EDE3D0" gerak="angkat" tinggi={360} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#0F1A18" opacity={0.3} />}
+    <Partikel suasana="pagi" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Pagi hari raya: jalan bercabang, pergi lewat satu jalan, pulang lewat jalan lain (hadist no. 20)
+const PemandanganIed: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1.06} ke={1}>
+    <Langit suasana="pagi" />
+    <SinarPagi cx={540} cy={HORIZON - 60} />
+    <Tanah suasana="pagi" />
+    <Rumah x={0} w={200} h={300} warna="#C9A271" />
+    <Rumah x={880} w={200} h={320} warna="#C29766" />
+    <PohonKurma x={540} tinggi={360} />
+    <JalanBercabang />
+    <Tokoh x={300} masukDari={460} warna="#3F6A6A" kainKepala="#F6F2EA" tinggi={300} />
+    <Tokoh x={790} masukDari={640} warna="#7A4A4A" kainKepala="#F6F2EA" balik tinggi={290} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#0F1A18" opacity={0.3} />}
+    <Partikel suasana="pagi" />
+    <AlasGelap />
+  </Kamera>
+);
+
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   switch (latar) {
+    case 'kebun_bunga':
+      return <PemandanganKebunBunga durasi={durasi} redup={redup} />;
+    case 'tamu':
+      return <PemandanganTamu durasi={durasi} redup={redup} />;
+    case 'tamu_kosong':
+      return <PemandanganTamu durasi={durasi} redup={redup} tokoh={false} />;
+    case 'mutiara':
+      return <PemandanganMutiara durasi={durasi} redup={redup} />;
+    case 'kafilah':
+      return <PemandanganKafilah durasi={durasi} redup={redup} />;
+    case 'ied':
+      return <PemandanganIed durasi={durasi} redup={redup} />;
     case 'majelis':
       return <PemandanganMajelis durasi={durasi} redup={redup} />;
     case 'majelis_fajar':
@@ -901,7 +1017,7 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
         <>
           {a.latar ? <Latar latar={a.latar} durasi={durasi} redup /> : <PemandanganMalam durasi={durasi} />}
           <AbsoluteFill style={{opacity: redup}}>
-            <Kartu label={`RIYADUS SHALIHIN · BAB ADAB · NO. ${h.nomor}`} top={230}>
+            <Kartu label={`RIYADUS SHALIHIN · ${h.bab_singkat ?? 'BAB ADAB'} · NO. ${h.nomor}`} top={230}>
               <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 80, color: HIJAU, direction: 'rtl'}}>رياض الصالحين</div>
               {h.sabda_penutup && (
                 <div style={{fontFamily: ARABIC_FONT, fontSize: 56, color: HIJAU, direction: 'rtl', marginTop: 6}}>{h.sabda_penutup}</div>

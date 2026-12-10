@@ -1,0 +1,59 @@
+{
+ "nomor": 20,
+ "bab_file": 1,
+ "id_dataset": 39,
+ "perawi": "Jabir bin 'Abdillah radhiyallahu 'anhuma",
+ "sumber": "HR. Bukhari",
+ "sabda_label_perawi": "kata Jabir radhiyallahu 'anhu",
+ "terjemah_id": "Jabir radhiyallahu 'anhu berkata: \"Nabi ﷺ apabila pada hari raya, beliau mengambil jalan yang berbeda (saat pergi dan pulang).\"",
+ "makna": "Pada hari raya, Rasulullah ﷺ pergi ke tempat shalat lewat satu jalan dan pulang lewat jalan lain. Di antara hikmahnya, lebih banyak orang yang disapa dan syiar Islam makin tampak.",
+ "sabda_arab": "كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا كَانَ يَوْمُ عِيدٍ خَالَفَ الطَّرِيقَ",
+ "sabda_arti": "\"Pada hari raya, Nabi ﷺ pergi dan pulang lewat jalan yang berbeda.\"",
+ "sabda_penutup": "خَالَفَ الطَّرِيقَ",
+ "pelajaran": [
+  "Pergi & pulang beda jalan",
+  "Sapa lebih banyak saudara",
+  "Syiar hari raya terasa"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "ied",
+   "badge": "SUNNAH HARI RAYA",
+   "kalimat": [
+    "Hari raya, ada satu *sunnah* yang sering terlupa.",
+    "Tentang *jalan* yang kita lewati."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "ied",
+   "badge": "HR. Bukhari",
+   "label_kartu": "KEBIASAAN RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Jabir *menceritakan*:",
+    "\"Jika hari raya tiba, Nabi ﷺ *pergi dan pulang*,\"",
+    "\"lewat *jalan yang berbeda.*\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "jalan berbeda",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "ied",
+   "badge": "Riyadus Shalihin No. 20",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Pergi lewat satu jalan, pulang lewat *jalan lain.*",
+    "Di antara hikmahnya: lebih banyak *saudara* yang disapa.",
+    "Dan syiar hari raya *makin terasa.*"
+   ]
+  }
+ ]
+}
