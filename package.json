@@ -7,7 +7,8 @@
   "scripts": {
     "siapkan": "node scripts/siapkan-surah.mjs",
     "studio": "remotion studio",
-    "render": "node scripts/render.mjs"
+    "render": "node scripts/render.mjs",
+    "cari-latar": "node scripts/cari-latar.mjs"
   },
   "dependencies": {
     "@fontsource/amiri": "5.3.1",

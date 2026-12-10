@@ -40,6 +40,24 @@ Ada tiga jenis latar:
    sampai surah selesai, tanpa suara, dan sedikit digelapkan agar tulisan terbaca.
    Video alam gratis bisa dicari di pexels.com atau pixabay.com (pilih yang landscape).
 
+### Mencari video latar otomatis dari Pexels
+
+Pexels memberi video gratis yang boleh dipakai tanpa masalah hak cipta
+([lisensi Pexels](https://www.pexels.com/license/)). Butuh kunci API gratis dari pexels.com/api.
+
+```bash
+npm run cari-latar -- 18              # cari sesuai tema surah (lihat tema-latar.json)
+npm run cari-latar -- 18 2            # kurang cocok? ambil pilihan ke-2, ke-3, dst.
+npm run cari-latar -- 18 "waterfall"  # cari dengan kata kunci sendiri (bahasa Inggris)
+npm run render -- 18                  # buat videonya dengan latar baru
+```
+
+- Video yang judulnya menunjukkan ada orang otomatis dilewati.
+- Sumber video (link & nama pembuat) dicatat di `latar-sumber.json` di folder surahnya.
+- Tema tiap surah bisa diubah di file `tema-latar.json`.
+- Di komputer sendiri, simpan kuncinya di variabel `PEXELS_API_KEY`.
+- Tidak ingin memakai video lagi? Hapus file `latar.mp4` di folder surahnya.
+
 ## Isi folder
 
 | File | Gunanya |
