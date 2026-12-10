@@ -55,6 +55,7 @@ type Hadist = (typeof data.hadist)[number] & {
   sabda_sumber?: string;
   sabda_label_perawi?: string;
   bab_singkat?: string;
+  nomor_kitab?: number;
   sabda_penutup?: string;
   pelajaran?: string[];
 };
@@ -1208,7 +1209,7 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
         <>
           {a.latar ? <Latar latar={a.latar} durasi={durasi} redup /> : <PemandanganMalam durasi={durasi} />}
           <AbsoluteFill style={{opacity: redup}}>
-            <Kartu label={`RIYADUS SHALIHIN · ${h.bab_singkat ?? 'BAB ADAB'} · NO. ${h.nomor}`} top={230}>
+            <Kartu label={`RIYADUS SHALIHIN · ${h.bab_singkat ?? 'BAB ADAB'} · NO. ${h.nomor_kitab ?? h.nomor}`} top={230}>
               <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 80, color: HIJAU, direction: 'rtl'}}>رياض الصالحين</div>
               {h.sabda_penutup && (
                 <div style={{fontFamily: ARABIC_FONT, fontSize: 56, color: HIJAU, direction: 'rtl', marginTop: 6}}>{h.sabda_penutup}</div>

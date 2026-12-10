@@ -20,7 +20,15 @@ def ucapan(isi):
     t = isi.replace("*", "").replace("ﷺ", "shallallahu 'alaihi wasallam")
     return re.sub(r"\s+", " ", t).strip()
 
+def nomor_kitab(bab_file, id_dataset):
+    """Nomor hadist di kitab Riyadus Shalihin (1-1896): jumlah hadist semua bab sebelumnya + nomor di bab ini."""
+    tot = len(json.loads((DATASET / "introduction.json").read_text(encoding="utf-8"))["hadiths"])
+    for k in range(1, bab_file):
+        tot += len(json.loads((DATASET / f"{k}.json").read_text(encoding="utf-8"))["hadiths"])
+    return tot + id_dataset
+
 def buat(spec):
+    nk = nomor_kitab(spec["bab_file"], spec["id_dataset"])
     d_bab = json.loads((DATASET / f"{spec['bab_file']}.json").read_text(encoding="utf-8"))
     asli = next(h for h in d_bab["hadiths"] if h["id"] == spec["id_dataset"])
     adegan, teks, label = [], [], []
@@ -43,6 +51,8 @@ def buat(spec):
         for kunci in ("latar", "badge", "label_kartu", "suasana"):
             if kunci in a:
                 ad[kunci] = a[kunci]
+        if ad.get("badge", "").startswith("Riyadus Shalihin No."):
+            ad["badge"] = f"Riyadus Shalihin No. {nk}"
         if a["jenis"] == "penutup":
             ad["follow_mulai"] = mulai + DT
         adegan.append(ad)
@@ -50,6 +60,7 @@ def buat(spec):
     h = {
         "nomor": spec["nomor"],
         "id_dataset": spec["id_dataset"],
+        "nomor_kitab": nk,
         "bab": f"{d_bab['chapter']['english']} ({d_bab['chapter']['arabic']})",
         "perawi": spec["perawi"],
         "perawi_en": asli["english"]["narrator"],

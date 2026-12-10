@@ -71,7 +71,7 @@
             "jenis": "pelajaran",
             "mulai": 43.12,
             "selesai": 49.84,
-            "badge": "Riyadus Shalihin No. 1",
+            "badge": "Riyadus Shalihin No. 680",
             "label_kartu": "DARI SATU HADIST",
             "latar": "malam"
           },
@@ -227,7 +227,8 @@
         }
       },
       "sabda_sumber": "HR. Bukhari & Muslim",
-      "sabda_penutup": "دَعْهُ، فَإِنَّ الْحَيَاءَ مِنَ الْإِيمَانِ"
+      "sabda_penutup": "دَعْهُ، فَإِنَّ الْحَيَاءَ مِنَ الْإِيمَانِ",
+      "nomor_kitab": 680
     },
     {
       "nomor": 2,
@@ -266,7 +267,7 @@
           },
           {
             "jenis": "ilustrasi",
-            "badge": "Riyadus Shalihin No. 2",
+            "badge": "Riyadus Shalihin No. 681",
             "mulai": 3.82,
             "selesai": 12.83,
             "latar": "oasis"
@@ -281,7 +282,7 @@
           },
           {
             "jenis": "pelajaran",
-            "badge": "Riyadus Shalihin No. 2",
+            "badge": "Riyadus Shalihin No. 681",
             "label_kartu": "DARI SATU HADIST",
             "mulai": 26.68,
             "selesai": 38.13,
@@ -400,7 +401,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 681
     },
     {
       "nomor": 3,
@@ -447,14 +449,14 @@
           },
           {
             "jenis": "batu",
-            "badge": "Riyadus Shalihin No. 3",
+            "badge": "Riyadus Shalihin No. 682",
             "mulai": 40.7,
             "selesai": 46.55,
             "suasana": "pagi"
           },
           {
             "jenis": "pelajaran",
-            "badge": "Riyadus Shalihin No. 3",
+            "badge": "Riyadus Shalihin No. 682",
             "label_kartu": "CABANG-CABANG IMAN",
             "mulai": 46.55,
             "selesai": 53.89,
@@ -619,7 +621,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 682
     },
     {
       "nomor": 4,
@@ -667,7 +670,7 @@
           },
           {
             "jenis": "pelajaran",
-            "badge": "Riyadus Shalihin No. 4",
+            "badge": "Riyadus Shalihin No. 683",
             "label_kartu": "DARI SATU HADIST",
             "mulai": 32.66,
             "selesai": 41.83,
@@ -784,7 +787,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 683
     },
     {
       "nomor": 5,
@@ -831,7 +835,7 @@
           },
           {
             "jenis": "pelajaran",
-            "badge": "Riyadus Shalihin No. 5",
+            "badge": "Riyadus Shalihin No. 684",
             "label_kartu": "DARI SATU HADIST",
             "mulai": 38.32,
             "selesai": 48.44,
@@ -978,7 +982,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 684
     },
     {
       "nomor": 6,
@@ -1028,7 +1033,7 @@
             "mulai": 39.44,
             "selesai": 47.66,
             "latar": "pasar_kosong",
-            "badge": "Riyadus Shalihin No. 6",
+            "badge": "Riyadus Shalihin No. 688",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -1179,7 +1184,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 688
     },
     {
       "nomor": 7,
@@ -1229,7 +1235,7 @@
             "mulai": 30.26,
             "selesai": 41.03,
             "latar": "kamar",
-            "badge": "Riyadus Shalihin No. 7",
+            "badge": "Riyadus Shalihin No. 691",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -1353,7 +1359,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 691
     },
     {
       "nomor": 8,
@@ -1403,7 +1410,7 @@
             "mulai": 28.74,
             "selesai": 36.87,
             "latar": "kebun_kurma_kosong",
-            "badge": "Riyadus Shalihin No. 8",
+            "badge": "Riyadus Shalihin No. 692",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -1524,7 +1531,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 692
     },
     {
       "nomor": 9,
@@ -1574,7 +1582,7 @@
             "mulai": 23.49,
             "selesai": 30.45,
             "latar": "sapa",
-            "badge": "Riyadus Shalihin No. 9",
+            "badge": "Riyadus Shalihin No. 693",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -1674,7 +1682,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 693
     },
     {
       "nomor": 10,
@@ -1724,7 +1733,7 @@
             "mulai": 28.18,
             "selesai": 36.42,
             "latar": "fajar_kosong",
-            "badge": "Riyadus Shalihin No. 10",
+            "badge": "Riyadus Shalihin No. 694",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -1840,7 +1849,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 694
     },
     {
       "nomor": 11,
@@ -1890,7 +1900,7 @@
             "mulai": 37.37,
             "selesai": 47.45,
             "latar": "majelis_sore",
-            "badge": "Riyadus Shalihin No. 11",
+            "badge": "Riyadus Shalihin No. 695",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -2020,7 +2030,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata Anas bin Malik radhiyallahu 'anhu"
+      "sabda_label_perawi": "kata Anas bin Malik radhiyallahu 'anhu",
+      "nomor_kitab": 695
     },
     {
       "nomor": 12,
@@ -2070,7 +2081,7 @@
             "mulai": 28.74,
             "selesai": 37.7,
             "latar": "masjid",
-            "badge": "Riyadus Shalihin No. 12",
+            "badge": "Riyadus Shalihin No. 696",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -2182,7 +2193,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha"
+      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha",
+      "nomor_kitab": 696
     },
     {
       "nomor": 13,
@@ -2232,7 +2244,7 @@
             "mulai": 26.49,
             "selesai": 36.94,
             "latar": "arafah",
-            "badge": "Riyadus Shalihin No. 13",
+            "badge": "Riyadus Shalihin No. 697",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -2345,7 +2357,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 697
     },
     {
       "nomor": 14,
@@ -2395,7 +2408,7 @@
             "mulai": 32.64,
             "selesai": 43.21,
             "latar": "masjid_shaf",
-            "badge": "Riyadus Shalihin No. 14",
+            "badge": "Riyadus Shalihin No. 699",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -2511,7 +2524,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 699
     },
     {
       "nomor": 15,
@@ -2561,7 +2575,7 @@
             "mulai": 33.84,
             "selesai": 42.48,
             "latar": "majelis_fajar",
-            "badge": "Riyadus Shalihin No. 15",
+            "badge": "Riyadus Shalihin No. 701",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -2670,7 +2684,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 701
     },
     {
       "nomor": 16,
@@ -2720,7 +2735,7 @@
             "mulai": 38.5,
             "selesai": 47.67,
             "latar": "kebun_bunga",
-            "badge": "Riyadus Shalihin No. 16",
+            "badge": "Riyadus Shalihin No. 702",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -2842,7 +2857,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha"
+      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha",
+      "nomor_kitab": 702
     },
     {
       "nomor": 17,
@@ -2892,7 +2908,7 @@
             "mulai": 46.81,
             "selesai": 55.37,
             "latar": "tamu_kosong",
-            "badge": "Riyadus Shalihin No. 17",
+            "badge": "Riyadus Shalihin No. 705",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -3037,7 +3053,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 705
     },
     {
       "nomor": 18,
@@ -3087,7 +3104,7 @@
             "mulai": 33.6,
             "selesai": 44.54,
             "latar": "mutiara",
-            "badge": "Riyadus Shalihin No. 18",
+            "badge": "Riyadus Shalihin No. 707",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -3203,7 +3220,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata 'Abdullah bin Abi Aufa radhiyallahu 'anhu"
+      "sabda_label_perawi": "kata 'Abdullah bin Abi Aufa radhiyallahu 'anhu",
+      "nomor_kitab": 707
     },
     {
       "nomor": 19,
@@ -3253,7 +3271,7 @@
             "mulai": 28.56,
             "selesai": 39.28,
             "latar": "kafilah",
-            "badge": "Riyadus Shalihin No. 19",
+            "badge": "Riyadus Shalihin No. 715",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -3354,7 +3372,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "dari 'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu"
+      "sabda_label_perawi": "dari 'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu",
+      "nomor_kitab": 715
     },
     {
       "nomor": 20,
@@ -3404,7 +3423,7 @@
             "mulai": 25.11,
             "selesai": 35.6,
             "latar": "ied",
-            "badge": "Riyadus Shalihin No. 20",
+            "badge": "Riyadus Shalihin No. 718",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -3514,7 +3533,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata Jabir radhiyallahu 'anhu"
+      "sabda_label_perawi": "kata Jabir radhiyallahu 'anhu",
+      "nomor_kitab": 718
     },
     {
       "nomor": 21,
@@ -3564,7 +3584,7 @@
             "mulai": 36.0,
             "selesai": 47.92,
             "latar": "lembah_senja",
-            "badge": "Riyadus Shalihin No. 21",
+            "badge": "Riyadus Shalihin No. 719",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -3682,7 +3702,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata Ibnu 'Umar radhiyallahu 'anhuma"
+      "sabda_label_perawi": "kata Ibnu 'Umar radhiyallahu 'anhuma",
+      "nomor_kitab": 719
     },
     {
       "nomor": 22,
@@ -3732,7 +3753,7 @@
             "mulai": 32.48,
             "selesai": 43.17,
             "latar": "ruang_sisir",
-            "badge": "Riyadus Shalihin No. 22",
+            "badge": "Riyadus Shalihin No. 720",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -3846,7 +3867,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha"
+      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha",
+      "nomor_kitab": 720
     },
     {
       "nomor": 23,
@@ -3896,7 +3918,7 @@
             "mulai": 32.21,
             "selesai": 42.45,
             "latar": "ruang_wudhu",
-            "badge": "Riyadus Shalihin No. 23",
+            "badge": "Riyadus Shalihin No. 721",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -4012,7 +4034,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha"
+      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha",
+      "nomor_kitab": 721
     },
     {
       "nomor": 24,
@@ -4062,7 +4085,7 @@
             "mulai": 26.45,
             "selesai": 35.57,
             "latar": "ruang_kain",
-            "badge": "Riyadus Shalihin No. 24",
+            "badge": "Riyadus Shalihin No. 722",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -4165,7 +4188,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata Ummu 'Athiyyah radhiyallahu 'anha"
+      "sabda_label_perawi": "kata Ummu 'Athiyyah radhiyallahu 'anha",
+      "nomor_kitab": 722
     },
     {
       "nomor": 25,
@@ -4215,7 +4239,7 @@
             "mulai": 29.93,
             "selesai": 37.3,
             "latar": "teras_masjid_lepas",
-            "badge": "Riyadus Shalihin No. 25",
+            "badge": "Riyadus Shalihin No. 723",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -4335,7 +4359,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 723
     },
     {
       "nomor": 26,
@@ -4385,7 +4410,7 @@
             "mulai": 30.69,
             "selesai": 40.06,
             "latar": "ruang_pakaian",
-            "badge": "Riyadus Shalihin No. 26",
+            "badge": "Riyadus Shalihin No. 724",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -4494,7 +4519,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata Hafshah radhiyallahu 'anha"
+      "sabda_label_perawi": "kata Hafshah radhiyallahu 'anha",
+      "nomor_kitab": 724
     },
     {
       "nomor": 27,
@@ -4544,7 +4570,7 @@
             "mulai": 28.72,
             "selesai": 38.32,
             "latar": "tempat_wudhu",
-            "badge": "Riyadus Shalihin No. 27",
+            "badge": "Riyadus Shalihin No. 725",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -4647,7 +4673,8 @@
           ]
         }
       },
-      "naskah_perlu_diperiksa": true
+      "naskah_perlu_diperiksa": true,
+      "nomor_kitab": 725
     },
     {
       "nomor": 28,
@@ -4697,7 +4724,7 @@
             "mulai": 32.44,
             "selesai": 43.52,
             "latar": "mina",
-            "badge": "Riyadus Shalihin No. 28",
+            "badge": "Riyadus Shalihin No. 726",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -4813,7 +4840,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "kata Anas radhiyallahu 'anhu"
+      "sabda_label_perawi": "kata Anas radhiyallahu 'anhu",
+      "nomor_kitab": 726
     },
     {
       "nomor": 29,
@@ -4863,7 +4891,7 @@
             "mulai": 27.94,
             "selesai": 36.47,
             "latar": "hidangan",
-            "badge": "Riyadus Shalihin No. 29",
+            "badge": "Riyadus Shalihin No. 727",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -4976,7 +5004,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "bab_singkat": "ADAB MAKAN"
+      "bab_singkat": "ADAB MAKAN",
+      "nomor_kitab": 727
     },
     {
       "nomor": 30,
@@ -5026,7 +5055,7 @@
             "mulai": 33.3,
             "selesai": 43.34,
             "latar": "hidangan_malam",
-            "badge": "Riyadus Shalihin No. 30",
+            "badge": "Riyadus Shalihin No. 728",
             "label_kartu": "DARI SATU HADIST"
           },
           {
@@ -5145,7 +5174,8 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "bab_singkat": "ADAB MAKAN"
+      "bab_singkat": "ADAB MAKAN",
+      "nomor_kitab": 728
     }
   ],
   "brand": {

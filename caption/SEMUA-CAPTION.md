@@ -23,7 +23,7 @@ Pelajaran:
 ✅ Jangan mencela orang yang pemalu
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #1
+📖 Riyadus Shalihin no. 680
 
 #malu #rasamalu #imanislam #akhlakmulia #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -43,7 +43,7 @@ Pelajaran:
 ✅ Jangan mencela orang yang pemalu
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #1
+📖 Riyadus Shalihin no. 680
 
 #malu #rasamalu #hadist #riyadusshalihin #santrilangit
 ```
@@ -53,6 +53,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Jangan remehkan orang yang pemalu 🌿
 "Biarkan dia, karena malu itu sebagian dari iman."
 (Ibnu 'Umar radhiyallahu 'anhuma · Muttafaq 'alaih (Bukhari & Muslim))
+📖 Riyadus Shalihin no. 680
 
 ✅ Malu itu bagian dari iman
 ✅ Malu menjaga dari perbuatan buruk
@@ -68,7 +69,7 @@ Simpan & bagikan 🤍
 Jangan remehkan orang yang pemalu 🌿
 
 "Biarkan dia, karena malu itu sebagian dari iman."
-(Ibnu 'Umar radhiyallahu 'anhuma · Muttafaq 'alaih (Bukhari & Muslim))
+(Ibnu 'Umar radhiyallahu 'anhuma · Muttafaq 'alaih (Bukhari & Muslim)) · Riyadus Shalihin no. 680
 
 ✅ Malu itu bagian dari iman
 ✅ Malu menjaga dari perbuatan buruk
@@ -96,7 +97,7 @@ Pelajaran:
 ✅ Jaga rasa malu, jangan dibuang
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #2
+📖 Riyadus Shalihin no. 681
 
 #malu #rasamalu #akhlakmulia #kebaikan #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -116,7 +117,7 @@ Pelajaran:
 ✅ Jaga rasa malu, jangan dibuang
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #2
+📖 Riyadus Shalihin no. 681
 
 #malu #rasamalu #hadist #riyadusshalihin #santrilangit
 ```
@@ -126,6 +127,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Malu itu tidak pernah membawa keburukan 🤍
 "Malu itu tidak datang kecuali dengan kebaikan."
 ('Imran bin Hushain radhiyallahu 'anhuma · Muttafaq 'alaih; tambahan riwayat Muslim)
+📖 Riyadus Shalihin no. 681
 
 ✅ Malu selalu membawa kebaikan
 ✅ Malu menahan dari yang tidak pantas
@@ -141,7 +143,7 @@ Simpan & bagikan 🤍
 Malu itu tidak pernah membawa keburukan 🤍
 
 "Malu itu tidak datang kecuali dengan kebaikan."
-('Imran bin Hushain radhiyallahu 'anhuma · Muttafaq 'alaih; tambahan riwayat Muslim)
+('Imran bin Hushain radhiyallahu 'anhuma · Muttafaq 'alaih; tambahan riwayat Muslim) · Riyadus Shalihin no. 681
 
 ✅ Malu selalu membawa kebaikan
 ✅ Malu menahan dari yang tidak pantas
@@ -169,7 +171,7 @@ Pelajaran:
 ✅ Malu juga cabang iman
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #3
+📖 Riyadus Shalihin no. 682
 
 #cabangiman #iman #tauhid #lailahaillallah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -189,7 +191,7 @@ Pelajaran:
 ✅ Malu juga cabang iman
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #3
+📖 Riyadus Shalihin no. 682
 
 #cabangiman #iman #hadist #riyadusshalihin #santrilangit
 ```
@@ -199,6 +201,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳
 "Iman itu 70-an atau 60-an cabang. Yang paling utama: Laa ilaaha illallah. Yang paling rendah: menyingkirkan gangguan dari jalan. Dan malu adalah cabang iman."
 (Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+📖 Riyadus Shalihin no. 682
 
 ✅ Tertinggi: Laa ilaaha illallah
 ✅ Singkirkan gangguan dari jalan
@@ -214,7 +217,7 @@ Simpan & bagikan 🤍
 Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳
 
 "Iman itu 70-an atau 60-an cabang. Yang paling utama: Laa ilaaha illallah. Yang paling rendah: menyingkirkan gangguan dari jalan. Dan malu adalah cabang iman."
-(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim)) · Riyadus Shalihin no. 682
 
 ✅ Tertinggi: Laa ilaaha illallah
 ✅ Singkirkan gangguan dari jalan
@@ -242,7 +245,7 @@ Pelajaran:
 ✅ Teladani: jaga sikap & perasaan
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #4
+📖 Riyadus Shalihin no. 683
 
 #akhlaknabi #malu #teladanrasulullah #sirahnabawiyah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -262,7 +265,7 @@ Pelajaran:
 ✅ Teladani: jaga sikap & perasaan
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #4
+📖 Riyadus Shalihin no. 683
 
 #akhlaknabi #malu #hadist #riyadusshalihin #santrilangit
 ```
@@ -272,6 +275,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸
 "Rasulullah ﷺ lebih pemalu daripada seorang gadis di balik tirainya."
 (Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+📖 Riyadus Shalihin no. 683
 
 ✅ Nabi ﷺ sangat pemalu
 ✅ Malu membuat beliau lembut
@@ -287,7 +291,7 @@ Simpan & bagikan 🤍
 Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸
 
 "Rasulullah ﷺ lebih pemalu daripada seorang gadis di balik tirainya."
-(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim)) · Riyadus Shalihin no. 683
 
 ✅ Nabi ﷺ sangat pemalu
 ✅ Malu membuat beliau lembut
@@ -315,7 +319,7 @@ Pelajaran:
 ✅ Suami istri saling menjaga
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #5
+📖 Riyadus Shalihin no. 684
 
 #rumahtangga #suamiistri #rahasiapasangan #keluargasakinah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -335,7 +339,7 @@ Pelajaran:
 ✅ Suami istri saling menjaga
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #5
+📖 Riyadus Shalihin no. 684
 
 #rumahtangga #suamiistri #hadist #riyadusshalihin #santrilangit
 ```
@@ -345,6 +349,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Rahasia rumah tangga itu amanah, bukan konten 🏠
 "...lalu ia menyebarkan rahasia istrinya."
 (Abu Sa'id Al-Khudri radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 684
 
 ✅ Rahasia rumah tangga = amanah
 ✅ Jangan diumbar, termasuk di medsos
@@ -360,7 +365,7 @@ Simpan & bagikan 🤍
 Rahasia rumah tangga itu amanah, bukan konten 🏠
 
 "...lalu ia menyebarkan rahasia istrinya."
-(Abu Sa'id Al-Khudri radhiyallahu 'anhu · HR. Muslim)
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 684
 
 ✅ Rahasia rumah tangga = amanah
 ✅ Jangan diumbar, termasuk di medsos
@@ -388,7 +393,7 @@ Pelajaran:
 ✅ Jaga amanah yang dititipkan
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #6
+📖 Riyadus Shalihin no. 688
 
 #tandamunafik #jujur #amanah #tepatijanji #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -408,7 +413,7 @@ Pelajaran:
 ✅ Jaga amanah yang dititipkan
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #6
+📖 Riyadus Shalihin no. 688
 
 #tandamunafik #jujur #hadist #riyadusshalihin #santrilangit
 ```
@@ -418,6 +423,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Tiga tanda munafik, semoga kita dijauhkan 🕯️
 "Tanda munafik ada tiga: bila bicara ia dusta, bila berjanji ia ingkar, bila dipercaya ia khianat."
 (Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 688
 
 ✅ Jujur saat bicara
 ✅ Tepati janji, sekecil apa pun
@@ -433,7 +439,7 @@ Simpan & bagikan 🤍
 Tiga tanda munafik, semoga kita dijauhkan 🕯️
 
 "Tanda munafik ada tiga: bila bicara ia dusta, bila berjanji ia ingkar, bila dipercaya ia khianat."
-(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 688
 
 ✅ Jujur saat bicara
 ✅ Tepati janji, sekecil apa pun
@@ -461,7 +467,7 @@ Pelajaran:
 ✅ Mulai lagi, walau dua rakaat
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #7
+📖 Riyadus Shalihin no. 691
 
 #qiyamullail #shalatmalam #istiqomah #amalrutin #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -481,7 +487,7 @@ Pelajaran:
 ✅ Mulai lagi, walau dua rakaat
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #7
+📖 Riyadus Shalihin no. 691
 
 #qiyamullail #shalatmalam #hadist #riyadusshalihin #santrilangit
 ```
@@ -491,6 +497,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙
 "Wahai Abdullah, jangan seperti si fulan: dulu ia shalat malam, lalu meninggalkannya."
 ('Abdullah bin 'Amr radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 691
 
 ✅ Sedikit asal rutin
 ✅ Jaga kebaikan yang sudah dimulai
@@ -506,7 +513,7 @@ Simpan & bagikan 🤍
 Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙
 
 "Wahai Abdullah, jangan seperti si fulan: dulu ia shalat malam, lalu meninggalkannya."
-('Abdullah bin 'Amr radhiyallahu 'anhuma · Muttafaq 'alaih)
+('Abdullah bin 'Amr radhiyallahu 'anhuma · Muttafaq 'alaih) · Riyadus Shalihin no. 691
 
 ✅ Sedikit asal rutin
 ✅ Jaga kebaikan yang sudah dimulai
@@ -534,7 +541,7 @@ Pelajaran:
 ✅ Tak punya? Beri kata yang baik
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #8
+📖 Riyadus Shalihin no. 692
 
 #sedekah #sedekahsubuh #berbagi #kurma #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -554,7 +561,7 @@ Pelajaran:
 ✅ Tak punya? Beri kata yang baik
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #8
+📖 Riyadus Shalihin no. 692
 
 #sedekah #sedekahsubuh #hadist #riyadusshalihin #santrilangit
 ```
@@ -564,6 +571,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Separuh kurma pun bisa menyelamatkan 🌴
 "Jagalah dirimu dari neraka, walau dengan separuh kurma. Jika tak punya, dengan kata yang baik."
 ('Adi bin Hatim radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 692
 
 ✅ Sedekah tak harus besar
 ✅ Yang kecil pun bisa menyelamatkan
@@ -579,7 +587,7 @@ Simpan & bagikan 🤍
 Separuh kurma pun bisa menyelamatkan 🌴
 
 "Jagalah dirimu dari neraka, walau dengan separuh kurma. Jika tak punya, dengan kata yang baik."
-('Adi bin Hatim radhiyallahu 'anhu · Muttafaq 'alaih)
+('Adi bin Hatim radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 692
 
 ✅ Sedekah tak harus besar
 ✅ Yang kecil pun bisa menyelamatkan
@@ -607,7 +615,7 @@ Pelajaran:
 ✅ Tahan kata yang menyakiti
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #9
+📖 Riyadus Shalihin no. 693
 
 #kalimatthayyibah #sedekah #jagalisan #katakatabaik #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -627,7 +635,7 @@ Pelajaran:
 ✅ Tahan kata yang menyakiti
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #9
+📖 Riyadus Shalihin no. 693
 
 #kalimatthayyibah #sedekah #hadist #riyadusshalihin #santrilangit
 ```
@@ -637,6 +645,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Sedekah yang tidak butuh uang 💬
 "Dan kata yang baik adalah sedekah."
 (Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 693
 
 ✅ Sapa dengan salam
 ✅ Ucapkan terima kasih & maaf
@@ -652,7 +661,7 @@ Simpan & bagikan 🤍
 Sedekah yang tidak butuh uang 💬
 
 "Dan kata yang baik adalah sedekah."
-(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 693
 
 ✅ Sapa dengan salam
 ✅ Ucapkan terima kasih & maaf
@@ -680,7 +689,7 @@ Pelajaran:
 ✅ Mulai dari wajah yang ramah
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #10
+📖 Riyadus Shalihin no. 694
 
 #senyum #senyumitusedekah #kebaikankecil #ukhuwah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -700,7 +709,7 @@ Pelajaran:
 ✅ Mulai dari wajah yang ramah
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #10
+📖 Riyadus Shalihin no. 694
 
 #senyum #senyumitusedekah #hadist #riyadusshalihin #santrilangit
 ```
@@ -710,6 +719,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Kebaikan paling ringan: wajah yang berseri ☀️
 "Jangan remehkan kebaikan sedikit pun, walau bertemu saudaramu dengan wajah berseri."
 (Abu Dzar radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 694
 
 ✅ Senyum itu kebaikan
 ✅ Tak ada kebaikan yang terlalu kecil
@@ -725,7 +735,7 @@ Simpan & bagikan 🤍
 Kebaikan paling ringan: wajah yang berseri ☀️
 
 "Jangan remehkan kebaikan sedikit pun, walau bertemu saudaramu dengan wajah berseri."
-(Abu Dzar radhiyallahu 'anhu · HR. Muslim)
+(Abu Dzar radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 694
 
 ✅ Senyum itu kebaikan
 ✅ Tak ada kebaikan yang terlalu kecil
@@ -753,7 +763,7 @@ Pelajaran:
 ✅ Sebarkan salam dengan hangat
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #11
+📖 Riyadus Shalihin no. 695
 
 #caraberbicara #komunikasi #salam #akhlaknabi #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -773,7 +783,7 @@ Pelajaran:
 ✅ Sebarkan salam dengan hangat
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #11
+📖 Riyadus Shalihin no. 695
 
 #caraberbicara #komunikasi #hadist #riyadusshalihin #santrilangit
 ```
@@ -783,6 +793,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Cara Rasulullah ﷺ bicara agar dipahami 🗣️
 "Bila beliau berbicara, beliau ulangi tiga kali agar dipahami; bila memberi salam, tiga kali."
 (Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+📖 Riyadus Shalihin no. 695
 
 ✅ Bicara agar dipahami
 ✅ Ulangi hal penting dengan sabar
@@ -798,7 +809,7 @@ Simpan & bagikan 🤍
 Cara Rasulullah ﷺ bicara agar dipahami 🗣️
 
 "Bila beliau berbicara, beliau ulangi tiga kali agar dipahami; bila memberi salam, tiga kali."
-(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari) · Riyadus Shalihin no. 695
 
 ✅ Bicara agar dipahami
 ✅ Ulangi hal penting dengan sabar
@@ -826,7 +837,7 @@ Pelajaran:
 ✅ Sampaikan, jangan membingungkan
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #12
+📖 Riyadus Shalihin no. 696
 
 #caraberbicara #komunikasi #adabbicara #akhlaknabi #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -846,7 +857,7 @@ Pelajaran:
 ✅ Sampaikan, jangan membingungkan
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #12
+📖 Riyadus Shalihin no. 696
 
 #caraberbicara #komunikasi #hadist #riyadusshalihin #santrilangit
 ```
@@ -856,6 +867,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
 "Ucapan Rasulullah ﷺ jelas dan terang, dipahami setiap orang yang mendengarnya."
 ('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+📖 Riyadus Shalihin no. 696
 
 ✅ Bicara jelas & tenang
 ✅ Pilih kata yang mudah dipahami
@@ -871,7 +883,7 @@ Simpan & bagikan 🤍
 Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
 
 "Ucapan Rasulullah ﷺ jelas dan terang, dipahami setiap orang yang mendengarnya."
-('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud) · Riyadus Shalihin no. 696
 
 ✅ Bicara jelas & tenang
 ✅ Pilih kata yang mudah dipahami
@@ -899,7 +911,7 @@ Pelajaran:
 ✅ Jaga persaudaraan
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #13
+📖 Riyadus Shalihin no. 697
 
 #hajiwada #persaudaraan #ukhuwahislamiyah #persatuanumat #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -919,7 +931,7 @@ Pelajaran:
 ✅ Jaga persaudaraan
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #13
+📖 Riyadus Shalihin no. 697
 
 #hajiwada #persaudaraan #hadist #riyadusshalihin #santrilangit
 ```
@@ -929,6 +941,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Pesan Rasulullah ﷺ di Haji Wada' 🕋
 "Jangan kembali kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain."
 (Jarir bin 'Abdillah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 697
 
 ✅ Darah sesama muslim itu mulia
 ✅ Selisih jangan jadi permusuhan
@@ -944,7 +957,7 @@ Simpan & bagikan 🤍
 Pesan Rasulullah ﷺ di Haji Wada' 🕋
 
 "Jangan kembali kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain."
-(Jarir bin 'Abdillah radhiyallahu 'anhu · Muttafaq 'alaih)
+(Jarir bin 'Abdillah radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 697
 
 ✅ Darah sesama muslim itu mulia
 ✅ Selisih jangan jadi permusuhan
@@ -972,7 +985,7 @@ Pelajaran:
 ✅ Faham agama tampak dari amal
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #14
+📖 Riyadus Shalihin no. 699
 
 #shalat #khutbahjumat #khusyuk #faqih #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -992,7 +1005,7 @@ Pelajaran:
 ✅ Faham agama tampak dari amal
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #14
+📖 Riyadus Shalihin no. 699
 
 #shalat #khutbahjumat #hadist #riyadusshalihin #santrilangit
 ```
@@ -1002,6 +1015,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
 "...maka panjangkanlah shalat dan pendekkanlah khutbah."
 ('Ammar bin Yasir radhiyallahu 'anhuma · HR. Muslim)
+📖 Riyadus Shalihin no. 699
 
 ✅ Shalat itu inti, jangan terburu-buru
 ✅ Nasihat singkat lebih mudah diingat
@@ -1017,7 +1031,7 @@ Simpan & bagikan 🤍
 Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
 
 "...maka panjangkanlah shalat dan pendekkanlah khutbah."
-('Ammar bin Yasir radhiyallahu 'anhuma · HR. Muslim)
+('Ammar bin Yasir radhiyallahu 'anhuma · HR. Muslim) · Riyadus Shalihin no. 699
 
 ✅ Shalat itu inti, jangan terburu-buru
 ✅ Nasihat singkat lebih mudah diingat
@@ -1045,7 +1059,7 @@ Pelajaran:
 ✅ Ikuti jalan para sahabat
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #15
+📖 Riyadus Shalihin no. 701
 
 #sunnah #khulafaurrasyidin #nasihat #takwa #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1065,7 +1079,7 @@ Pelajaran:
 ✅ Ikuti jalan para sahabat
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #15
+📖 Riyadus Shalihin no. 701
 
 #sunnah #khulafaurrasyidin #hadist #riyadusshalihin #santrilangit
 ```
@@ -1075,6 +1089,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Nasihat yang membuat mata menangis 💧
 "Berpegang teguhlah pada sunnahku dan sunnah khulafaur rasyidin yang mendapat petunjuk."
 (Al-'Irbadh bin Sariyah radhiyallahu 'anhu · HR. Abu Dawud & At-Tirmidzi)
+📖 Riyadus Shalihin no. 701
 
 ✅ Nasihat tulus menyentuh hati
 ✅ Sunnah adalah pegangan hidup
@@ -1090,7 +1105,7 @@ Simpan & bagikan 🤍
 Nasihat yang membuat mata menangis 💧
 
 "Berpegang teguhlah pada sunnahku dan sunnah khulafaur rasyidin yang mendapat petunjuk."
-(Al-'Irbadh bin Sariyah radhiyallahu 'anhu · HR. Abu Dawud & At-Tirmidzi)
+(Al-'Irbadh bin Sariyah radhiyallahu 'anhu · HR. Abu Dawud & At-Tirmidzi) · Riyadus Shalihin no. 701
 
 ✅ Nasihat tulus menyentuh hati
 ✅ Sunnah adalah pegangan hidup
@@ -1118,7 +1133,7 @@ Pelajaran:
 ✅ Ceria yang menenangkan
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #16
+📖 Riyadus Shalihin no. 702
 
 #senyum #akhlaknabi #sunnahsenyum #ceria #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1138,7 +1153,7 @@ Pelajaran:
 ✅ Ceria yang menenangkan
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #16
+📖 Riyadus Shalihin no. 702
 
 #senyum #akhlaknabi #hadist #riyadusshalihin #santrilangit
 ```
@@ -1148,6 +1163,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Rasulullah ﷺ lebih banyak tersenyum 😊
 "Aku tak pernah melihat beliau tertawa terbahak-bahak; beliau hanya tersenyum."
 ('Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 702
 
 ✅ Senyum itu sunnah
 ✅ Tertawa secukupnya
@@ -1163,7 +1179,7 @@ Simpan & bagikan 🤍
 Rasulullah ﷺ lebih banyak tersenyum 😊
 
 "Aku tak pernah melihat beliau tertawa terbahak-bahak; beliau hanya tersenyum."
-('Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih) · Riyadus Shalihin no. 702
 
 ✅ Senyum itu sunnah
 ✅ Tertawa secukupnya
@@ -1191,7 +1207,7 @@ Pelajaran:
 ✅ Berkata baik atau diam
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #17
+📖 Riyadus Shalihin no. 705
 
 #memuliakantamu #silaturahim #jagalisan #diamituemas #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1211,7 +1227,7 @@ Pelajaran:
 ✅ Berkata baik atau diam
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #17
+📖 Riyadus Shalihin no. 705
 
 #memuliakantamu #silaturahim #hadist #riyadusshalihin #santrilangit
 ```
@@ -1221,6 +1237,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Tiga tanda orang beriman dalam pergaulan 🤝
 "...hendaklah memuliakan tamu, menyambung silaturahim, dan berkata baik atau diam."
 (Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 705
 
 ✅ Muliakan tamu
 ✅ Sambung silaturahim
@@ -1236,7 +1253,7 @@ Simpan & bagikan 🤍
 Tiga tanda orang beriman dalam pergaulan 🤝
 
 "...hendaklah memuliakan tamu, menyambung silaturahim, dan berkata baik atau diam."
-(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 705
 
 ✅ Muliakan tamu
 ✅ Sambung silaturahim
@@ -1264,7 +1281,7 @@ Pelajaran:
 ✅ Rumah yang tenang & damai
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #18
+📖 Riyadus Shalihin no. 707
 
 #khadijah #ummulmukminin #wanitasurga #istrisalehah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1284,7 +1301,7 @@ Pelajaran:
 ✅ Rumah yang tenang & damai
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #18
+📖 Riyadus Shalihin no. 707
 
 #khadijah #ummulmukminin #hadist #riyadusshalihin #santrilangit
 ```
@@ -1294,6 +1311,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Wanita yang dijanjikan rumah mutiara di surga 💎
 "...rumah di surga dari mutiara, tanpa keributan dan tanpa kelelahan."
 ('Abdullah bin Abi Aufa radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 707
 
 ✅ Setia di masa sulit
 ✅ Pengorbanan tulus dibalas Allah
@@ -1309,7 +1327,7 @@ Simpan & bagikan 🤍
 Wanita yang dijanjikan rumah mutiara di surga 💎
 
 "...rumah di surga dari mutiara, tanpa keributan dan tanpa kelelahan."
-('Abdullah bin Abi Aufa radhiyallahu 'anhu · Muttafaq 'alaih)
+('Abdullah bin Abi Aufa radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 707
 
 ✅ Setia di masa sulit
 ✅ Pengorbanan tulus dibalas Allah
@@ -1337,7 +1355,7 @@ Pelajaran:
 ✅ Semoga akhirnya baik
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #19
+📖 Riyadus Shalihin no. 715
 
 #doasafar #doamusafir #doaharian #safar #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1357,7 +1375,7 @@ Pelajaran:
 ✅ Semoga akhirnya baik
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #19
+📖 Riyadus Shalihin no. 715
 
 #doasafar #doamusafir #hadist #riyadusshalihin #santrilangit
 ```
@@ -1367,6 +1385,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Doa melepas orang yang bepergian 🐪
 "Aku titipkan kepada Allah agamamu, amanahmu, dan akhir amalmu."
 ('Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu · HR. Abu Dawud)
+📖 Riyadus Shalihin no. 715
 
 ✅ Lepas dengan doa
 ✅ Titipkan pada Allah
@@ -1382,7 +1401,7 @@ Simpan & bagikan 🤍
 Doa melepas orang yang bepergian 🐪
 
 "Aku titipkan kepada Allah agamamu, amanahmu, dan akhir amalmu."
-('Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu · HR. Abu Dawud)
+('Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu · HR. Abu Dawud) · Riyadus Shalihin no. 715
 
 ✅ Lepas dengan doa
 ✅ Titipkan pada Allah
@@ -1410,7 +1429,7 @@ Pelajaran:
 ✅ Syiar hari raya terasa
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #20
+📖 Riyadus Shalihin no. 718
 
 #idulfitri #iduladha #sunnahhariraya #lebaran #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1430,7 +1449,7 @@ Pelajaran:
 ✅ Syiar hari raya terasa
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #20
+📖 Riyadus Shalihin no. 718
 
 #idulfitri #iduladha #hadist #riyadusshalihin #santrilangit
 ```
@@ -1440,6 +1459,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Sunnah hari raya yang sering terlupa 🌙
 "Pada hari raya, Nabi ﷺ pergi dan pulang lewat jalan yang berbeda."
 (Jabir bin 'Abdillah radhiyallahu 'anhuma · HR. Bukhari)
+📖 Riyadus Shalihin no. 718
 
 ✅ Pergi & pulang beda jalan
 ✅ Sapa lebih banyak saudara
@@ -1455,7 +1475,7 @@ Simpan & bagikan 🤍
 Sunnah hari raya yang sering terlupa 🌙
 
 "Pada hari raya, Nabi ﷺ pergi dan pulang lewat jalan yang berbeda."
-(Jabir bin 'Abdillah radhiyallahu 'anhuma · HR. Bukhari)
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · HR. Bukhari) · Riyadus Shalihin no. 718
 
 ✅ Pergi & pulang beda jalan
 ✅ Sapa lebih banyak saudara
@@ -1483,7 +1503,7 @@ Pelajaran:
 ✅ Sunnah juga dalam safar
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #21
+📖 Riyadus Shalihin no. 719
 
 #sunnahsafar #makkah #safar #sirahnabawiyah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1503,7 +1523,7 @@ Pelajaran:
 ✅ Sunnah juga dalam safar
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #21
+📖 Riyadus Shalihin no. 719
 
 #sunnahsafar #makkah #hadist #riyadusshalihin #santrilangit
 ```
@@ -1513,6 +1533,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Masuk lewat satu jalan, keluar lewat jalan lain 🏔️
 "Beliau keluar lewat jalan Syajarah dan masuk lewat jalan Mu'arras. Masuk Makkah dari celah atas, keluar dari celah bawah."
 ('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 719
 
 ✅ Pergi & pulang beda jalan
 ✅ Ikuti langkah Nabi ﷺ
@@ -1528,7 +1549,7 @@ Simpan & bagikan 🤍
 Masuk lewat satu jalan, keluar lewat jalan lain 🏔️
 
 "Beliau keluar lewat jalan Syajarah dan masuk lewat jalan Mu'arras. Masuk Makkah dari celah atas, keluar dari celah bawah."
-('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari dan Muslim) · Riyadus Shalihin no. 719
 
 ✅ Pergi & pulang beda jalan
 ✅ Ikuti langkah Nabi ﷺ
@@ -1556,7 +1577,7 @@ Pelajaran:
 ✅ Biasakan sejak hari ini
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #22
+📖 Riyadus Shalihin no. 720
 
 #dahulukankanan #tayammun #sunnahharian #adabharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1576,7 +1597,7 @@ Pelajaran:
 ✅ Biasakan sejak hari ini
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #22
+📖 Riyadus Shalihin no. 720
 
 #dahulukankanan #tayammun #hadist #riyadusshalihin #santrilangit
 ```
@@ -1586,6 +1607,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Kanan atau kiri, apa bedanya? 👣
 "Rasulullah ﷺ suka mendahulukan kanan dalam semua urusannya: saat bersuci, bersisir, dan memakai sandal."
 ('Aisyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 720
 
 ✅ Dahulukan yang kanan
 ✅ Hal kecil bernilai sunnah
@@ -1601,7 +1623,7 @@ Simpan & bagikan 🤍
 Kanan atau kiri, apa bedanya? 👣
 
 "Rasulullah ﷺ suka mendahulukan kanan dalam semua urusannya: saat bersuci, bersisir, dan memakai sandal."
-('Aisyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+('Aisyah radhiyallahu 'anha · HR. Bukhari dan Muslim) · Riyadus Shalihin no. 720
 
 ✅ Dahulukan yang kanan
 ✅ Hal kecil bernilai sunnah
@@ -1629,7 +1651,7 @@ Pelajaran:
 ✅ Adab menjaga kebersihan
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #23
+📖 Riyadus Shalihin no. 721
 
 #tangankanan #adabmakan #kebersihan #sunnahharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1649,7 +1671,7 @@ Pelajaran:
 ✅ Adab menjaga kebersihan
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #23
+📖 Riyadus Shalihin no. 721
 
 #tangankanan #adabmakan #hadist #riyadusshalihin #santrilangit
 ```
@@ -1659,6 +1681,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Tangan kanan dan kiri punya tugasnya masing-masing ✋
 "Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, tangan kiri untuk buang hajat dan kotoran."
 ('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+📖 Riyadus Shalihin no. 721
 
 ✅ Makan dengan tangan kanan
 ✅ Kotoran dengan tangan kiri
@@ -1674,7 +1697,7 @@ Simpan & bagikan 🤍
 Tangan kanan dan kiri punya tugasnya masing-masing ✋
 
 "Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, tangan kiri untuk buang hajat dan kotoran."
-('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud) · Riyadus Shalihin no. 721
 
 ✅ Makan dengan tangan kanan
 ✅ Kotoran dengan tangan kiri
@@ -1702,7 +1725,7 @@ Pelajaran:
 ✅ Muliakan saudara yang wafat
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #24
+📖 Riyadus Shalihin no. 722
 
 #jenazah #memandikanjenazah #fikihjenazah #zainab #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1722,7 +1745,7 @@ Pelajaran:
 ✅ Muliakan saudara yang wafat
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #24
+📖 Riyadus Shalihin no. 722
 
 #jenazah #memandikanjenazah #hadist #riyadusshalihin #santrilangit
 ```
@@ -1732,6 +1755,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Mendahulukan kanan, bahkan sampai akhir hayat 🤍
 "Mulailah dari bagian kanannya dan anggota-anggota wudhunya."
 (Ummu 'Athiyyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 722
 
 ✅ Kanan dijaga sampai akhir
 ✅ Mulai dari anggota wudhu
@@ -1747,7 +1771,7 @@ Simpan & bagikan 🤍
 Mendahulukan kanan, bahkan sampai akhir hayat 🤍
 
 "Mulailah dari bagian kanannya dan anggota-anggota wudhunya."
-(Ummu 'Athiyyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+(Ummu 'Athiyyah radhiyallahu 'anha · HR. Bukhari dan Muslim) · Riyadus Shalihin no. 722
 
 ✅ Kanan dijaga sampai akhir
 ✅ Mulai dari anggota wudhu
@@ -1775,7 +1799,7 @@ Pelajaran:
 ✅ Sunnah setiap hari
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #25
+📖 Riyadus Shalihin no. 723
 
 #adabmemakaisandal #dahulukankanan #sunnahharian #sunnahkecil #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1795,7 +1819,7 @@ Pelajaran:
 ✅ Sunnah setiap hari
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #25
+📖 Riyadus Shalihin no. 723
 
 #adabmemakaisandal #dahulukankanan #hadist #riyadusshalihin #santrilangit
 ```
@@ -1805,6 +1829,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Pakai sandal: kanan dulu atau kiri dulu? 🩴
 "Jika memakai sandal, mulailah dengan yang kanan. Jika melepas, mulailah dengan yang kiri."
 (Abu Hurairah radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 723
 
 ✅ Pakai: kanan dulu
 ✅ Lepas: kiri dulu
@@ -1820,7 +1845,7 @@ Simpan & bagikan 🤍
 Pakai sandal: kanan dulu atau kiri dulu? 🩴
 
 "Jika memakai sandal, mulailah dengan yang kanan. Jika melepas, mulailah dengan yang kiri."
-(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari dan Muslim) · Riyadus Shalihin no. 723
 
 ✅ Pakai: kanan dulu
 ✅ Lepas: kiri dulu
@@ -1848,7 +1873,7 @@ Pelajaran:
 ✅ Kiri untuk selainnya
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #26
+📖 Riyadus Shalihin no. 724
 
 #tangankanan #adabmakan #adabberpakaian #sunnahharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1868,7 +1893,7 @@ Pelajaran:
 ✅ Kiri untuk selainnya
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #26
+📖 Riyadus Shalihin no. 724
 
 #tangankanan #adabmakan #hadist #riyadusshalihin #santrilangit
 ```
@@ -1878,6 +1903,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Makan, minum, berpakaian: pakai tangan yang mana? 🥛
 "Beliau menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan tangan kiri untuk selain itu."
 (Hafshah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+📖 Riyadus Shalihin no. 724
 
 ✅ Makan & minum dengan kanan
 ✅ Berpakaian mulai dari kanan
@@ -1893,7 +1919,7 @@ Simpan & bagikan 🤍
 Makan, minum, berpakaian: pakai tangan yang mana? 🥛
 
 "Beliau menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan tangan kiri untuk selain itu."
-(Hafshah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+(Hafshah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi) · Riyadus Shalihin no. 724
 
 ✅ Makan & minum dengan kanan
 ✅ Berpakaian mulai dari kanan
@@ -1921,7 +1947,7 @@ Pelajaran:
 ✅ Sunnah setiap hari
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #27
+📖 Riyadus Shalihin no. 725
 
 #wudhu #tatacarawudhu #dahulukankanan #thaharah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -1941,7 +1967,7 @@ Pelajaran:
 ✅ Sunnah setiap hari
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #27
+📖 Riyadus Shalihin no. 725
 
 #wudhu #tatacarawudhu #hadist #riyadusshalihin #santrilangit
 ```
@@ -1951,6 +1977,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Saat wudhu, mana yang dibasuh dulu? 💦
 "Jika kalian berpakaian dan berwudhu, mulailah dari bagian kanan."
 (Abu Hurairah radhiyallahu 'anhu · HR. Abu Dawud dan Tirmidzi)
+📖 Riyadus Shalihin no. 725
 
 ✅ Wudhu: kanan dulu
 ✅ Berpakaian: kanan dulu
@@ -1966,7 +1993,7 @@ Simpan & bagikan 🤍
 Saat wudhu, mana yang dibasuh dulu? 💦
 
 "Jika kalian berpakaian dan berwudhu, mulailah dari bagian kanan."
-(Abu Hurairah radhiyallahu 'anhu · HR. Abu Dawud dan Tirmidzi)
+(Abu Hurairah radhiyallahu 'anhu · HR. Abu Dawud dan Tirmidzi) · Riyadus Shalihin no. 725
 
 ✅ Wudhu: kanan dulu
 ✅ Berpakaian: kanan dulu
@@ -1994,7 +2021,7 @@ Pelajaran:
 ✅ Ikuti Nabi ﷺ dalam ibadah
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #28
+📖 Riyadus Shalihin no. 726
 
 #haji #mina #manasikhaji #tahallul #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -2014,7 +2041,7 @@ Pelajaran:
 ✅ Ikuti Nabi ﷺ dalam ibadah
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #28
+📖 Riyadus Shalihin no. 726
 
 #haji #mina #hadist #riyadusshalihin #santrilangit
 ```
@@ -2024,6 +2051,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
 "Beliau melempar jamrah, lalu menyembelih kurban, lalu berkata kepada tukang cukur: 'Ambillah,' sambil menunjuk sisi kanan, lalu kiri."
 (Anas bin Malik radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 726
 
 ✅ Cukur mulai dari kanan
 ✅ Sunnah kanan juga saat haji
@@ -2039,7 +2067,7 @@ Simpan & bagikan 🤍
 Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
 
 "Beliau melempar jamrah, lalu menyembelih kurban, lalu berkata kepada tukang cukur: 'Ambillah,' sambil menunjuk sisi kanan, lalu kiri."
-(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari dan Muslim) · Riyadus Shalihin no. 726
 
 ✅ Cukur mulai dari kanan
 ✅ Sunnah kanan juga saat haji
@@ -2067,7 +2095,7 @@ Pelajaran:
 ✅ Ambil yang terdekat
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #29
+📖 Riyadus Shalihin no. 727
 
 #adabmakan #bismillah #makantangankanan #adabanak #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -2087,7 +2115,7 @@ Pelajaran:
 ✅ Ambil yang terdekat
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #29
+📖 Riyadus Shalihin no. 727
 
 #adabmakan #bismillah #hadist #riyadusshalihin #santrilangit
 ```
@@ -2097,6 +2125,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Tiga adab makan dalam satu nasihat 🍽️
 "Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu."
 ('Umar bin Abi Salamah radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 727
 
 ✅ Baca bismillah
 ✅ Makan dengan tangan kanan
@@ -2112,7 +2141,7 @@ Simpan & bagikan 🤍
 Tiga adab makan dalam satu nasihat 🍽️
 
 "Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu."
-('Umar bin Abi Salamah radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+('Umar bin Abi Salamah radhiyallahu 'anhuma · HR. Bukhari dan Muslim) · Riyadus Shalihin no. 727
 
 ✅ Baca bismillah
 ✅ Makan dengan tangan kanan
@@ -2140,7 +2169,7 @@ Pelajaran:
 ✅ Bismillahi awwalahu wa akhirahu
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-📖 Seri Riyadus Shalihin #30
+📖 Riyadus Shalihin no. 728
 
 #doamakan #bismillah #adabmakan #doaharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
@@ -2160,7 +2189,7 @@ Pelajaran:
 ✅ Bismillahi awwalahu wa akhirahu
 
 Bagikan, semoga jadi amal jariyah 🤍
-📖 Seri Riyadus Shalihin #30
+📖 Riyadus Shalihin no. 728
 
 #doamakan #bismillah #hadist #riyadusshalihin #santrilangit
 ```
@@ -2170,6 +2199,7 @@ Bagikan, semoga jadi amal jariyah 🤍
 Lupa baca bismillah sebelum makan? Ini doanya 🤲
 "Jika makan, sebutlah nama Allah. Jika lupa di awal, ucapkan: Bismillahi awwalahu wa akhirahu."
 ('Aisyah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+📖 Riyadus Shalihin no. 728
 
 ✅ Bismillah sebelum makan
 ✅ Lupa? Tetap bisa diganti
@@ -2185,7 +2215,7 @@ Simpan & bagikan 🤍
 Lupa baca bismillah sebelum makan? Ini doanya 🤲
 
 "Jika makan, sebutlah nama Allah. Jika lupa di awal, ucapkan: Bismillahi awwalahu wa akhirahu."
-('Aisyah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi) · Riyadus Shalihin no. 728
 
 ✅ Bismillah sebelum makan
 ✅ Lupa? Tetap bisa diganti
