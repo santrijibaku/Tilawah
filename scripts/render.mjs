@@ -33,7 +33,7 @@ const concurrency = opsi.concurrency ? Number(opsi.concurrency) : null;
 
 const info = JSON.parse(fs.readFileSync('src/info-surah.json', 'utf8'))[String(nomor)];
 const pengaturan = JSON.parse(fs.readFileSync('pengaturan.json', 'utf8'));
-const slug = info.nama.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slug = info.nama.toLowerCase().replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const dasar = `out/surah-${pad3}-${slug}${akhiran}`;
 fs.mkdirSync('out', { recursive: true });
 
