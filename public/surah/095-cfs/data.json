@@ -1,0 +1,60 @@
+{
+  "nomor": 95,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ التِّينِ",
+  "namaLatin": "At-Tin",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 8,
+  "ayat": [
+    {
+      "nomorAyat": 1,
+      "arab": "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلتِّينِ وَٱلزَّيْتُونِ",
+      "terjemah": "Demi (buah) Tin dan (buah) Zaitun,",
+      "audio": "095001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "وَطُورِ سِينِينَ",
+      "terjemah": "dan demi bukit Sinai,",
+      "audio": "095002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "وَهَٰذَا ٱلْبَلَدِ ٱلْأَمِينِ",
+      "terjemah": "dan demi kota (Mekah) ini yang aman,",
+      "audio": "095003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍۢ",
+      "terjemah": "sesungguhnya Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya.",
+      "audio": "095004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "ثُمَّ رَدَدْنَٰهُ أَسْفَلَ سَٰفِلِينَ",
+      "terjemah": "Kemudian Kami kembalikan dia ke tempat yang serendah-rendahnya (neraka),",
+      "audio": "095005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍۢ",
+      "terjemah": "kecuali orang-orang yang beriman dan mengerjakan amal saleh; maka bagi mereka pahala yang tiada putus-putusnya.",
+      "audio": "095006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ",
+      "terjemah": "Maka apakah yang menyebabkan kamu mendustakan (hari) pembalasan sesudah (adanya keterangan-keterangan) itu?",
+      "audio": "095007.mp3"
+    },
+    {
+      "nomorAyat": 8,
+      "arab": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ",
+      "terjemah": "Bukankah Allah Hakim yang seadil-adilnya?",
+      "audio": "095008.mp3"
+    }
+  ]
+}

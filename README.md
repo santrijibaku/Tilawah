@@ -37,6 +37,24 @@ diakhiri **kartu penutup** (Shadaqallahul 'azhim, sumber, ajakan berlangganan).
 - Nama channel & nama qari: ubah di `pengaturan.json`
 - Nama Indonesia, arti, ringkasan, dan bagian kisah tiap surah: ubah di `src/info-surah.json`
 
+## Memilih suara qari
+
+| Sumber | Perintah | Surah tersedia | Monetisasi YouTube |
+|---|---|---|---|
+| Mishary Alafasy (everyayah.com) | `npm run siapkan -- 18` | 1–114 | ⚠️ Berisiko kena klaim hak cipta |
+| Copyright Free Sadaqah (CC0) | `npm run siapkan -- 112 --sumber=cfs` | 1 dan 93–114 (kecuali 96) | ✅ Diizinkan tertulis oleh pembuatnya |
+
+Untuk membuat videonya, tambahkan pilihan yang sama: `npm run render -- 112 --sumber=cfs`.
+
+Rekaman Copyright Free Sadaqah berupa satu file per surah, jadi program **memotongnya per ayat
+secara otomatis** dengan mencari jeda diam antar-ayat. Program memeriksa sendiri hasilnya dan
+menampilkan ⚠️ jika ada potongan yang mencurigakan. Tetap tonton hasilnya sebelum diunggah
+untuk memastikan teks dan suara pas.
+
+Lisensi (dari situs mereka): *"These original Quran recitation audio recordings were recorded by
+Copyright Free Sadaqah and are dedicated to the public domain under the Creative Commons CC0 1.0
+Universal dedication... You may also monetize videos that use these recordings on YouTube."*
+
 ## Mengganti latar (background)
 
 Ada tiga jenis latar:
@@ -78,6 +96,7 @@ npm run render -- 18                  # buat videonya dengan latar baru
 | `src/Root.tsx` | Mengukur panjang audio tiap ayat → menentukan durasi video |
 | `src/Tilawah.tsx` | Tampilan video: warna, huruf, posisi teks |
 | `src/latar/` | Pilihan latar: polos, gua, dan video sendiri |
+| `scripts/potong-ayat.mjs` | Memotong rekaman satu surah menjadi per ayat |
 | `public/surah/` | Bahan yang sudah diunduh (teks dan audio) |
 
 Ingin mengubah warna? Buka `src/Tilawah.tsx`, cari bagian **Pengaturan tampilan** di atas.

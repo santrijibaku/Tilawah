@@ -1,9 +1,10 @@
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
 import { BAYANGAN, HURUF_ARAB, HURUF_LATIN, WARNA_EMAS, WARNA_TERJEMAH } from './gaya';
 import { PENGATURAN } from './infoSurah';
+import { DataSurah } from './types';
 
 // (C) Kartu penutup: shadaqallahul 'azhim, sumber, dan ajakan berlangganan
-export const KartuPenutup: React.FC<{ durasi: number }> = ({ durasi }) => {
+export const KartuPenutup: React.FC<{ data: DataSurah; durasi: number }> = ({ data, durasi }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const muncul = (mulai: number) =>
@@ -64,7 +65,7 @@ export const KartuPenutup: React.FC<{ durasi: number }> = ({ durasi }) => {
           textShadow: '0 2px 10px rgba(0,0,0,0.8)',
         }}
       >
-        Qari: {PENGATURAN.qari} (everyayah.com)
+        Tilawah: {data.qari ?? PENGATURAN.qari} ({data.sumberAudio ?? 'everyayah.com'})
         <br />
         Teks Arab: alquran.cloud · Terjemah: Kementerian Agama RI
       </div>

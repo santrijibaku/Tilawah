@@ -1,0 +1,48 @@
+{
+  "nomor": 105,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ الفِيلِ",
+  "namaLatin": "Al-Fil",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 5,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَٰبِ ٱلْفِيلِ",
+      "terjemah": "Apakah kamu tidak memperhatikan bagaimana Tuhanmu telah bertindak terhadap tentara bergajah?",
+      "audio": "105001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍۢ",
+      "terjemah": "Bukankah Dia telah menjadikan tipu daya mereka (untuk menghancurkan Ka'bah) itu sia-sia?",
+      "audio": "105002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+      "terjemah": "dan Dia mengirimkan kapada mereka burung yang berbondong-bondong,",
+      "audio": "105003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+      "terjemah": "yang melempari mereka dengan batu (berasal) dari tanah yang terbakar,",
+      "audio": "105004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "فَجَعَلَهُمْ كَعَصْفٍۢ مَّأْكُولٍۭ",
+      "terjemah": "lalu Dia menjadikan mereka seperti daun-daun yang dimakan (ulat).",
+      "audio": "105005.mp3"
+    }
+  ]
+}

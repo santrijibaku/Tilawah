@@ -1,0 +1,36 @@
+{
+  "nomor": 110,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ النَّصۡرِ",
+  "namaLatin": "An-Nasr",
+  "jenis": "Madaniyah",
+  "jumlahAyat": 3,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+      "terjemah": "Apabila telah datang pertolongan Allah dan kemenangan,",
+      "audio": "110001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًۭا",
+      "terjemah": "dan kamu lihat manusia masuk agama Allah dengan berbondong-bondong,",
+      "audio": "110002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+      "terjemah": "maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampun kepada-Nya. Sesungguhnya Dia adalah Maha Penerima taubat.",
+      "audio": "110003.mp3"
+    }
+  ]
+}

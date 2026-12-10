@@ -1,0 +1,36 @@
+{
+  "nomor": 106,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ قُرَيۡشٍ",
+  "namaLatin": "Quraish",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 4,
+  "ayat": [
+    {
+      "nomorAyat": 1,
+      "arab": "لِإِيلَٰفِ قُرَيْشٍ",
+      "terjemah": "Karena kebiasaan orang-orang Quraisy,",
+      "audio": "106001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
+      "terjemah": "(yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas.",
+      "audio": "106002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ",
+      "terjemah": "Maka hendaklah mereka menyembah Tuhan Pemilik rumah ini (Ka'bah).",
+      "audio": "106003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍۢ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+      "terjemah": "Yang telah memberi makanan kepada mereka untuk menghilangkan lapar dan mengamankan mereka dari ketakutan.",
+      "audio": "106004.mp3"
+    }
+  ]
+}

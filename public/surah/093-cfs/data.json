@@ -1,0 +1,84 @@
+{
+  "nomor": 93,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ الضُّحَىٰ",
+  "namaLatin": "Ad-Dhuhaa",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 11,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "وَٱلضُّحَىٰ",
+      "terjemah": "Demi waktu matahari sepenggalahan naik,",
+      "audio": "093001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "وَٱلَّيْلِ إِذَا سَجَىٰ",
+      "terjemah": "dan demi malam apabila telah sunyi (gelap),",
+      "audio": "093002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+      "terjemah": "Tuhanmu tiada meninggalkan kamu dan tiada (pula) benci kepadamu.",
+      "audio": "093003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "وَلَلْءَاخِرَةُ خَيْرٌۭ لَّكَ مِنَ ٱلْأُولَىٰ",
+      "terjemah": "Dan sesungguhnya hari kemudian itu lebih baik bagimu daripada yang sekarang (permulaan).",
+      "audio": "093004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ",
+      "terjemah": "Dan kelak Tuhanmu pasti memberikan karunia-Nya kepadamu, lalu (hati) kamu menjadi puas.",
+      "audio": "093005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "أَلَمْ يَجِدْكَ يَتِيمًۭا فَـَٔاوَىٰ",
+      "terjemah": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungimu?",
+      "audio": "093006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "وَوَجَدَكَ ضَآلًّۭا فَهَدَىٰ",
+      "terjemah": "Dan Dia mendapatimu sebagai seorang yang bingung, lalu Dia memberikan petunjuk.",
+      "audio": "093007.mp3"
+    },
+    {
+      "nomorAyat": 8,
+      "arab": "وَوَجَدَكَ عَآئِلًۭا فَأَغْنَىٰ",
+      "terjemah": "Dan Dia mendapatimu sebagai seorang yang kekurangan, lalu Dia memberikan kecukupan.",
+      "audio": "093008.mp3"
+    },
+    {
+      "nomorAyat": 9,
+      "arab": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+      "terjemah": "Sebab itu, terhadap anak yatim janganlah kamu berlaku sewenang-wenang.",
+      "audio": "093009.mp3"
+    },
+    {
+      "nomorAyat": 10,
+      "arab": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ",
+      "terjemah": "Dan terhadap orang yang minta-minta, janganlah kamu menghardiknya.",
+      "audio": "093010.mp3"
+    },
+    {
+      "nomorAyat": 11,
+      "arab": "وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ",
+      "terjemah": "Dan terhadap nikmat Tuhanmu, maka hendaklah kamu siarkan.",
+      "audio": "093011.mp3"
+    }
+  ]
+}

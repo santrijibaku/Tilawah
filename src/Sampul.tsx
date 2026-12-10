@@ -54,7 +54,7 @@ export const Sampul: React.FC<PropsTilawah> = (props) => {
             border: `2px solid ${WARNA_EMAS}`,
           }}
         >
-          {PENGATURAN.qari} · Arab & Terjemah
+          {data.qari ?? PENGATURAN.qari} · Arab & Terjemah
         </div>
       </AbsoluteFill>
     </AbsoluteFill>

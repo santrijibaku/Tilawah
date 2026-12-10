@@ -1,0 +1,48 @@
+{
+  "nomor": 97,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ القَدۡرِ",
+  "namaLatin": "Al-Qadr",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 5,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيْطَٰنِ ٱلرَّجِيمِ",
+      "terjemah": "Aku berlindung kepada Allah dari godaan setan yang terkutuk.",
+      "audio": "taawudz.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+      "terjemah": "Sesungguhnya Kami telah menurunkannya (Al Quran) pada malam kemuliaan.",
+      "audio": "097001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+      "terjemah": "Dan tahukah kamu apakah malam kemuliaan itu?",
+      "audio": "097002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌۭ مِّنْ أَلْفِ شَهْرٍۢ",
+      "terjemah": "Malam kemuliaan itu lebih baik dari seribu bulan.",
+      "audio": "097003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍۢ",
+      "terjemah": "Pada malam itu turun malaikat-malaikat dan malaikat Jibril dengan izin Tuhannya untuk mengatur segala urusan.",
+      "audio": "097004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+      "terjemah": "Malam itu (penuh) kesejahteraan sampai terbit fajar.",
+      "audio": "097005.mp3"
+    }
+  ]
+}

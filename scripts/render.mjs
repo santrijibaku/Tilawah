@@ -12,8 +12,12 @@ import path from 'node:path';
 
 const nomor = Number(process.argv[2] ?? 1);
 const pad3 = String(nomor).padStart(3, '0');
-if (!fs.existsSync(`public/surah/${pad3}/data.json`)) {
-  console.error(`Bahan surah ${nomor} belum ada. Jalankan dulu: npm run siapkan -- ${nomor}`);
+const sumber = process.argv.find((a) => a.startsWith('--sumber='))?.split('=')[1] ?? 'alafasy';
+const akhiran = sumber === 'alafasy' ? '' : `-${sumber}`;
+if (!fs.existsSync(`public/surah/${pad3}${akhiran}/data.json`)) {
+  console.error(
+    `Bahan surah ${nomor} belum ada. Jalankan dulu: npm run siapkan -- ${nomor}${akhiran ? ` --sumber=${sumber}` : ''}`,
+  );
   process.exit(1);
 }
 
@@ -30,12 +34,12 @@ const concurrency = opsi.concurrency ? Number(opsi.concurrency) : null;
 const info = JSON.parse(fs.readFileSync('src/info-surah.json', 'utf8'))[String(nomor)];
 const pengaturan = JSON.parse(fs.readFileSync('pengaturan.json', 'utf8'));
 const slug = info.nama.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const dasar = `out/surah-${pad3}-${slug}`;
+const dasar = `out/surah-${pad3}-${slug}${akhiran}`;
 fs.mkdirSync('out', { recursive: true });
 
 console.log('Menyiapkan...');
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts') });
-const inputProps = { nomorSurah: nomor };
+const inputProps = { nomorSurah: nomor, sumber };
 const komposisi = await selectComposition({ serveUrl, id: 'Tilawah', inputProps, browserExecutable });
 const { data } = komposisi.props;
 const fps = komposisi.fps;
@@ -111,14 +115,15 @@ for (let i = bab.length - 1; i > 0; i--) {
 bab.push({ mulai: total - DETIK_PENUTUP, judul: 'Penutup' });
 if (DETIK_PENUTUP < 10) bab.pop();
 
-const judulVideo = `Surah ${info.nama} (${info.arti}) – ${pengaturan.qari} | Teks Arab & Terjemah Indonesia`;
+const qari = data.qari ?? pengaturan.qari;
+const judulVideo = `Surah ${info.nama} (${info.arti}) – ${qari} | Teks Arab & Terjemah Indonesia`;
 const deskripsi = [
   `Tilawah Surah ${info.nama} (${data.namaArab}) – surah ke-${data.nomor}, ${data.jumlahAyat} ayat, ${data.jenis}.`,
   info.ringkasan ? `\n${info.ringkasan}` : '',
   `\nDilengkapi teks Arab dan terjemah bahasa Indonesia di setiap ayat.`,
   `\n📖 Daftar isi:`,
   ...bab.map((b) => `${jam(b.mulai)} ${b.judul}`),
-  `\n🎙️ Qari: ${pengaturan.qari} (audio: everyayah.com)`,
+  `\n🎙️ Tilawah: ${qari} (audio: ${data.sumberAudio ?? 'everyayah.com'})`,
   `📜 Teks Arab: alquran.cloud`,
   `🇮🇩 Terjemah: Kementerian Agama RI (melalui alquran.cloud)`,
   pengaturan.namaChannel ? `\nBerlangganan ${pengaturan.namaChannel} untuk tilawah surah lainnya.` : '',

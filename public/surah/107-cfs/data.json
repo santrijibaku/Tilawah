@@ -1,0 +1,60 @@
+{
+  "nomor": 107,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ المَاعُونِ",
+  "namaLatin": "Al-Maa'un",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 7,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
+      "terjemah": "Tahukah kamu (orang) yang mendustakan agama?",
+      "audio": "107001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+      "terjemah": "Itulah orang yang menghardik anak yatim,",
+      "audio": "107002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+      "terjemah": "dan tidak menganjurkan memberi makan orang miskin.",
+      "audio": "107003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "فَوَيْلٌۭ لِّلْمُصَلِّينَ",
+      "terjemah": "Maka kecelakaanlah bagi orang-orang yang shalat,",
+      "audio": "107004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+      "terjemah": "(yaitu) orang-orang yang lalai dari shalatnya,",
+      "audio": "107005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "ٱلَّذِينَ هُمْ يُرَآءُونَ",
+      "terjemah": "orang-orang yang berbuat riya,",
+      "audio": "107006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "وَيَمْنَعُونَ ٱلْمَاعُونَ",
+      "terjemah": "dan enggan (menolong dengan) barang berguna.",
+      "audio": "107007.mp3"
+    }
+  ]
+}

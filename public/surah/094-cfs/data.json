@@ -1,0 +1,66 @@
+{
+  "nomor": 94,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ الشَّرۡحِ",
+  "namaLatin": "Ash-Sharh",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 8,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "terjemah": "Bukankah Kami telah melapangkan untukmu dadamu?,",
+      "audio": "094001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+      "terjemah": "dan Kami telah menghilangkan daripadamu bebanmu,",
+      "audio": "094002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ",
+      "terjemah": "yang memberatkan punggungmu?",
+      "audio": "094003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+      "terjemah": "Dan Kami tinggikan bagimu sebutan (nama)mu,",
+      "audio": "094004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "terjemah": "Karena sesungguhnya sesudah kesulitan itu ada kemudahan,",
+      "audio": "094005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا",
+      "terjemah": "sesungguhnya sesudah kesulitan itu ada kemudahan.",
+      "audio": "094006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "فَإِذَا فَرَغْتَ فَٱنصَبْ",
+      "terjemah": "Maka apabila kamu telah selesai (dari sesuatu urusan), kerjakanlah dengan sungguh-sungguh (urusan) yang lain,",
+      "audio": "094007.mp3"
+    },
+    {
+      "nomorAyat": 8,
+      "arab": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+      "terjemah": "dan hanya kepada Tuhanmulah hendaknya kamu berharap.",
+      "audio": "094008.mp3"
+    }
+  ]
+}

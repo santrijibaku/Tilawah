@@ -1,0 +1,54 @@
+{
+  "nomor": 1,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ ٱلْفَاتِحَةِ",
+  "namaLatin": "Al-Faatiha",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 7,
+  "ayat": [
+    {
+      "nomorAyat": 1,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "001001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "terjemah": "Segala puji bagi Allah, Tuhan semesta alam.",
+      "audio": "001002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Maha Pemurah lagi Maha Penyayang.",
+      "audio": "001003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "terjemah": "Yang menguasai di Hari Pembalasan.",
+      "audio": "001004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "terjemah": "Hanya Engkaulah yang kami sembah, dan hanya kepada Engkaulah kami meminta pertolongan.",
+      "audio": "001005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "terjemah": "Tunjukilah kami jalan yang lurus,",
+      "audio": "001006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "terjemah": "(yaitu) Jalan orang-orang yang telah Engkau beri nikmat kepada mereka; bukan (jalan) mereka yang dimurkai dan bukan (pula jalan) mereka yang sesat.",
+      "audio": "001007.mp3"
+    }
+  ]
+}

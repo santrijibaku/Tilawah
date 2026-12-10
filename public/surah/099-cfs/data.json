@@ -1,0 +1,66 @@
+{
+  "nomor": 99,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ الزَّلۡزَلَةِ",
+  "namaLatin": "Az-Zalzala",
+  "jenis": "Madaniyah",
+  "jumlahAyat": 8,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+      "terjemah": "Apabila bumi digoncangkan dengan goncangan (yang dahsyat),",
+      "audio": "099001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا",
+      "terjemah": "dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,",
+      "audio": "099002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "وَقَالَ ٱلْإِنسَٰنُ مَا لَهَا",
+      "terjemah": "dan manusia bertanya: \"Mengapa bumi (menjadi begini)?\",",
+      "audio": "099003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "يَوْمَئِذٍۢ تُحَدِّثُ أَخْبَارَهَا",
+      "terjemah": "pada hari itu bumi menceritakan beritanya,",
+      "audio": "099004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا",
+      "terjemah": "karena sesungguhnya Tuhanmu telah memerintahkan (yang sedemikian itu) kepadanya.",
+      "audio": "099005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "يَوْمَئِذٍۢ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًۭا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+      "terjemah": "Pada hari itu manusia ke luar dari kuburnya dalam keadaan bermacam-macam, supaya diperlihatkan kepada mereka (balasan) pekerjaan mereka,",
+      "audio": "099006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+      "terjemah": "Barangsiapa yang mengerjakan kebaikan seberat dzarrahpun, niscaya dia akan melihat (balasan)nya.",
+      "audio": "099007.mp3"
+    },
+    {
+      "nomorAyat": 8,
+      "arab": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ",
+      "terjemah": "Dan barangsiapa yang mengerjakan kejahatan sebesar dzarrahpun, niscaya dia akan melihat (balasan)nya pula.",
+      "audio": "099008.mp3"
+    }
+  ]
+}

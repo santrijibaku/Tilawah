@@ -9,6 +9,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
+import { folderSurah } from './folder';
 import { ambilInfo } from './infoSurah';
 import { KartuPembuka } from './KartuPembuka';
 import { KartuPenutup } from './KartuPenutup';
@@ -131,7 +132,7 @@ export const DETIK_PENUTUP = 10;
 export const Tilawah: React.FC<PropsTilawah> = (props) => {
   const { nomorSurah, data } = props;
   const { fps } = useVideoConfig();
-  const folder = `surah/${String(nomorSurah).padStart(3, '0')}`;
+  const folder = folderSurah(nomorSurah, props.sumber);
   if (!data) return <LatarPolos />;
 
   const pembuka = DETIK_PEMBUKA * fps;
@@ -169,7 +170,7 @@ export const Tilawah: React.FC<PropsTilawah> = (props) => {
         <Judul data={data} />
       </Sequence>
       <Sequence from={mulai} durationInFrames={penutup}>
-        <KartuPenutup durasi={penutup} />
+        <KartuPenutup data={data} durasi={penutup} />
       </Sequence>
     </AbsoluteFill>
   );

@@ -1,0 +1,84 @@
+{
+  "nomor": 101,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ القَارِعَةِ",
+  "namaLatin": "Al-Qaari'a",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 11,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "ٱلْقَارِعَةُ",
+      "terjemah": "Hari Kiamat,",
+      "audio": "101001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "مَا ٱلْقَارِعَةُ",
+      "terjemah": "apakah hari Kiamat itu?",
+      "audio": "101002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ",
+      "terjemah": "Tahukah kamu apakah hari Kiamat itu?",
+      "audio": "101003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+      "terjemah": "Pada hari itu manusia adalah seperti anai-anai yang bertebaran,",
+      "audio": "101004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
+      "terjemah": "dan gunung-gunung adalah seperti bulu yang dihambur-hamburkan.",
+      "audio": "101005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ",
+      "terjemah": "Dan adapun orang-orang yang berat timbangan (kebaikan)nya,",
+      "audio": "101006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "فَهُوَ فِى عِيشَةٍۢ رَّاضِيَةٍۢ",
+      "terjemah": "maka dia berada dalam kehidupan yang memuaskan.",
+      "audio": "101007.mp3"
+    },
+    {
+      "nomorAyat": 8,
+      "arab": "وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ",
+      "terjemah": "Dan adapun orang-orang yang ringan timbangan (kebaikan)nya,",
+      "audio": "101008.mp3"
+    },
+    {
+      "nomorAyat": 9,
+      "arab": "فَأُمُّهُۥ هَاوِيَةٌۭ",
+      "terjemah": "maka tempat kembalinya adalah neraka Hawiyah.",
+      "audio": "101009.mp3"
+    },
+    {
+      "nomorAyat": 10,
+      "arab": "وَمَآ أَدْرَىٰكَ مَا هِيَهْ",
+      "terjemah": "Tahukah kamu apakah neraka Hawiyah itu?",
+      "audio": "101010.mp3"
+    },
+    {
+      "nomorAyat": 11,
+      "arab": "نَارٌ حَامِيَةٌۢ",
+      "terjemah": "(Yaitu) api yang sangat panas.",
+      "audio": "101011.mp3"
+    }
+  ]
+}

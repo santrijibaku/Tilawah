@@ -1,0 +1,54 @@
+{
+  "nomor": 114,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ النَّاسِ",
+  "namaLatin": "An-Naas",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 6,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+      "terjemah": "Katakanlah: \"Aku berlindung kepada Tuhan (yang memelihara dan menguasai) manusia.",
+      "audio": "114001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "مَلِكِ ٱلنَّاسِ",
+      "terjemah": "Raja manusia.",
+      "audio": "114002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "إِلَٰهِ ٱلنَّاسِ",
+      "terjemah": "Sembahan manusia.",
+      "audio": "114003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+      "terjemah": "Dari kejahatan (bisikan) syaitan yang biasa bersembunyi,",
+      "audio": "114004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+      "terjemah": "yang membisikkan (kejahatan) ke dalam dada manusia,",
+      "audio": "114005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "terjemah": "dari (golongan) jin dan manusia.",
+      "audio": "114006.mp3"
+    }
+  ]
+}

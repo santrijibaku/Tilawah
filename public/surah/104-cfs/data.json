@@ -1,0 +1,72 @@
+{
+  "nomor": 104,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": false,
+  "namaArab": "سُورَةُ الهُمَزَةِ",
+  "namaLatin": "Al-Humaza",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 9,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "وَيْلٌۭ لِّكُلِّ هُمَزَةٍۢ لُّمَزَةٍ",
+      "terjemah": "Kecelakaanlah bagi setiap pengumpat lagi pencela,",
+      "audio": "104001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "ٱلَّذِى جَمَعَ مَالًۭا وَعَدَّدَهُۥ",
+      "terjemah": "yang mengumpulkan harta dan menghitung-hitung,",
+      "audio": "104002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+      "terjemah": "dia mengira bahwa hartanya itu dapat mengkekalkannya,",
+      "audio": "104003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+      "terjemah": "sekali-kali tidak! Sesungguhnya dia benar-benar akan dilemparkan ke dalam Huthamah.",
+      "audio": "104004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "وَمَآ أَدْرَىٰكَ مَا ٱلْحُطَمَةُ",
+      "terjemah": "Dan tahukah kamu apa Huthamah itu?",
+      "audio": "104005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "نَارُ ٱللَّهِ ٱلْمُوقَدَةُ",
+      "terjemah": "(yaitu) api (yang disediakan) Allah yang dinyalakan,",
+      "audio": "104006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "ٱلَّتِى تَطَّلِعُ عَلَى ٱلْأَفْـِٔدَةِ",
+      "terjemah": "yang (membakar) sampai ke hati.",
+      "audio": "104007.mp3"
+    },
+    {
+      "nomorAyat": 8,
+      "arab": "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌۭ",
+      "terjemah": "Sesungguhnya api itu ditutup rapat atas mereka,",
+      "audio": "104008.mp3"
+    },
+    {
+      "nomorAyat": 9,
+      "arab": "فِى عَمَدٍۢ مُّمَدَّدَةٍۭ",
+      "terjemah": "(sedang mereka itu) diikat pada tiang-tiang yang panjang.",
+      "audio": "104009.mp3"
+    }
+  ]
+}

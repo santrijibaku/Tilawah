@@ -1,0 +1,60 @@
+{
+  "nomor": 102,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ التَّكَاثُرِ",
+  "namaLatin": "At-Takaathur",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 8,
+  "ayat": [
+    {
+      "nomorAyat": 1,
+      "arab": "أَلْهَىٰكُمُ ٱلتَّكَاثُرُ",
+      "terjemah": "Bermegah-megahan telah melalaikan kamu,",
+      "audio": "102001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ",
+      "terjemah": "sampai kamu masuk ke dalam kubur.",
+      "audio": "102002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "كَلَّا سَوْفَ تَعْلَمُونَ",
+      "terjemah": "Janganlah begitu, kelak kamu akan mengetahui (akibat perbuatanmu itu),",
+      "audio": "102003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+      "terjemah": "dan janganlah begitu, kelak kamu akan mengetahui.",
+      "audio": "102004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ",
+      "terjemah": "Janganlah begitu, jika kamu mengetahui dengan pengetahuan yang yakin,",
+      "audio": "102005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "لَتَرَوُنَّ ٱلْجَحِيمَ",
+      "terjemah": "niscaya kamu benar-benar akan melihat neraka Jahiim,",
+      "audio": "102006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ",
+      "terjemah": "dan sesungguhnya kamu benar-benar akan melihatnya dengan 'ainul yaqin.",
+      "audio": "102007.mp3"
+    },
+    {
+      "nomorAyat": 8,
+      "arab": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+      "terjemah": "kemudian kamu pasti akan ditanyai pada hari itu tentang kenikmatan (yang kamu megah-megahkan di dunia itu).",
+      "audio": "102008.mp3"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "nomor": 112,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ الإِخۡلَاصِ",
+  "namaLatin": "Al-Ikhlaas",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 4,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "terjemah": "Katakanlah: \"Dialah Allah, Yang Maha Esa.",
+      "audio": "112001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "ٱللَّهُ ٱلصَّمَدُ",
+      "terjemah": "Allah adalah Tuhan yang bergantung kepada-Nya segala sesuatu.",
+      "audio": "112002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "terjemah": "Dia tiada beranak dan tidak pula diperanakkan,",
+      "audio": "112003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+      "terjemah": "dan tidak ada seorangpun yang setara dengan Dia\".",
+      "audio": "112004.mp3"
+    }
+  ]
+}

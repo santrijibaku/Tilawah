@@ -1,0 +1,42 @@
+{
+  "nomor": 113,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ الفَلَقِ",
+  "namaLatin": "Al-Falaq",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 5,
+  "ayat": [
+    {
+      "nomorAyat": 1,
+      "arab": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "terjemah": "Katakanlah: \"Aku berlindung kepada Tuhan Yang Menguasai subuh,",
+      "audio": "113001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "مِن شَرِّ مَا خَلَقَ",
+      "terjemah": "dari kejahatan makhluk-Nya,",
+      "audio": "113002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+      "terjemah": "dan dari kejahatan malam apabila telah gelap gulita,",
+      "audio": "113003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ",
+      "terjemah": "dan dari kejahatan wanita-wanita tukang sihir yang menghembus pada buhul-buhul,",
+      "audio": "113004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "terjemah": "dan dari kejahatan pendengki bila ia dengki\".",
+      "audio": "113005.mp3"
+    }
+  ]
+}

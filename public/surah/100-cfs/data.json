@@ -1,0 +1,78 @@
+{
+  "nomor": 100,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ العَادِيَاتِ",
+  "namaLatin": "Al-Aadiyaat",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 11,
+  "ayat": [
+    {
+      "nomorAyat": 1,
+      "arab": "وَٱلْعَٰدِيَٰتِ ضَبْحًۭا",
+      "terjemah": "Demi kuda perang yang berlari kencang dengan terengah-engah,",
+      "audio": "100001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "فَٱلْمُورِيَٰتِ قَدْحًۭا",
+      "terjemah": "dan kuda yang mencetuskan api dengan pukulan (kuku kakinya),",
+      "audio": "100002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "فَٱلْمُغِيرَٰتِ صُبْحًۭا",
+      "terjemah": "dan kuda yang menyerang dengan tiba-tiba di waktu pagi,",
+      "audio": "100003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "فَأَثَرْنَ بِهِۦ نَقْعًۭا",
+      "terjemah": "maka ia menerbangkan debu,",
+      "audio": "100004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "فَوَسَطْنَ بِهِۦ جَمْعًا",
+      "terjemah": "dan menyerbu ke tengah-tengah kumpulan musuh,",
+      "audio": "100005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "إِنَّ ٱلْإِنسَٰنَ لِرَبِّهِۦ لَكَنُودٌۭ",
+      "terjemah": "sesungguhnya manusia itu sangat ingkar, tidak berterima kasih kepada Tuhannya,",
+      "audio": "100006.mp3"
+    },
+    {
+      "nomorAyat": 7,
+      "arab": "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌۭ",
+      "terjemah": "dan sesungguhnya manusia itu menyaksikan (sendiri) keingkarannya,",
+      "audio": "100007.mp3"
+    },
+    {
+      "nomorAyat": 8,
+      "arab": "وَإِنَّهُۥ لِحُبِّ ٱلْخَيْرِ لَشَدِيدٌ",
+      "terjemah": "dan sesungguhnya dia sangat bakhil karena cintanya kepada harta.",
+      "audio": "100008.mp3"
+    },
+    {
+      "nomorAyat": 9,
+      "arab": "۞ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ",
+      "terjemah": "Maka apakah dia tidak mengetahui apabila dibangkitkan apa yang ada di dalam kubur,",
+      "audio": "100009.mp3"
+    },
+    {
+      "nomorAyat": 10,
+      "arab": "وَحُصِّلَ مَا فِى ٱلصُّدُورِ",
+      "terjemah": "dan dilahirkan apa yang ada di dalam dada,",
+      "audio": "100010.mp3"
+    },
+    {
+      "nomorAyat": 11,
+      "arab": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍۢ لَّخَبِيرٌۢ",
+      "terjemah": "sesungguhnya Tuhan mereka pada hari itu Maha Mengetahui keadaan mereka.",
+      "audio": "100011.mp3"
+    }
+  ]
+}

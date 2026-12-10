@@ -1,5 +1,6 @@
 import { getAudioDurationInSeconds, getVideoMetadata } from '@remotion/media-utils';
 import { CalculateMetadataFunction, Composition, staticFile } from 'remotion';
+import { folderSurah } from './folder';
 import { Sampul } from './Sampul';
 import { DETIK_PEMBUKA, DETIK_PENUTUP, Tilawah } from './Tilawah';
 import { DataSurah, JenisLatar, PropsTilawah } from './types';
@@ -12,12 +13,11 @@ export const TEMA_SURAH: Record<number, JenisLatar> = {
 
 export const FPS = 30;
 
-const folderSurah = (n: number) => `surah/${String(n).padStart(3, '0')}`;
 
 // Sebelum video dibuat: baca data surah, lalu ukur panjang tiap audio ayat.
 // Durasi tampilan tiap ayat = panjang audionya.
 const hitungDurasi: CalculateMetadataFunction<PropsTilawah> = async ({ props }) => {
-  const folder = folderSurah(props.nomorSurah);
+  const folder = folderSurah(props.nomorSurah, props.sumber);
   const res = await fetch(staticFile(`${folder}/data.json`));
   if (!res.ok) {
     throw new Error(
@@ -34,7 +34,7 @@ const hitungDurasi: CalculateMetadataFunction<PropsTilawah> = async ({ props }) 
   // Pilih latar
   let latar = props.latar;
   let durasiVideoLatar: number | undefined;
-  const fileLatar = staticFile(`${folder}/latar.mp4`);
+  const fileLatar = staticFile(`${folderSurah(props.nomorSurah)}/latar.mp4`);
   const adaVideo = await fetch(fileLatar, { method: 'HEAD' }).then((r) => r.ok, () => false);
   if (!latar) latar = adaVideo ? 'video' : (TEMA_SURAH[props.nomorSurah] ?? 'polos');
   if (latar === 'video') {

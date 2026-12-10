@@ -1,0 +1,48 @@
+{
+  "nomor": 111,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ المَسَدِ",
+  "namaLatin": "Al-Masad",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 5,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+      "terjemah": "Binasalah kedua tangan Abu Lahab dan sesungguhnya dia akan binasa.",
+      "audio": "111001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+      "terjemah": "Tidaklah berfaedah kepadanya harta bendanya dan apa yang ia usahakan.",
+      "audio": "111002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "سَيَصْلَىٰ نَارًۭا ذَاتَ لَهَبٍۢ",
+      "terjemah": "Kelak dia akan masuk ke dalam api yang bergejolak.",
+      "audio": "111003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
+      "terjemah": "Dan (begitu pula) istrinya, pembawa kayu bakar.",
+      "audio": "111004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "فِى جِيدِهَا حَبْلٌۭ مِّن مَّسَدٍۭ",
+      "terjemah": "Yang di lehernya ada tali dari sabut.",
+      "audio": "111005.mp3"
+    }
+  ]
+}

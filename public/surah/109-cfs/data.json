@@ -1,0 +1,54 @@
+{
+  "nomor": 109,
+  "qari": "Copyright Free Sadaqah",
+  "sumberAudio": "copyright-free-sadaqah.github.io · lisensi CC0",
+  "potonganOtomatisWajar": true,
+  "namaArab": "سُورَةُ الكَافِرُونَ",
+  "namaLatin": "Al-Kaafiroon",
+  "jenis": "Makkiyah",
+  "jumlahAyat": 6,
+  "ayat": [
+    {
+      "nomorAyat": 0,
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "terjemah": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+      "audio": "basmalah.mp3"
+    },
+    {
+      "nomorAyat": 1,
+      "arab": "قُلْ يَٰٓأَيُّهَا ٱلْكَٰفِرُونَ",
+      "terjemah": "Katakanlah: \"Hai orang-orang kafir,",
+      "audio": "109001.mp3"
+    },
+    {
+      "nomorAyat": 2,
+      "arab": "لَآ أَعْبُدُ مَا تَعْبُدُونَ",
+      "terjemah": "Aku tidak akan menyembah apa yang kamu sembah.",
+      "audio": "109002.mp3"
+    },
+    {
+      "nomorAyat": 3,
+      "arab": "وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ",
+      "terjemah": "Dan kamu bukan penyembah Tuhan yang aku sembah.",
+      "audio": "109003.mp3"
+    },
+    {
+      "nomorAyat": 4,
+      "arab": "وَلَآ أَنَا۠ عَابِدٌۭ مَّا عَبَدتُّمْ",
+      "terjemah": "Dan aku tidak pernah menjadi penyembah apa yang kamu sembah,",
+      "audio": "109004.mp3"
+    },
+    {
+      "nomorAyat": 5,
+      "arab": "وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ",
+      "terjemah": "dan kamu tidak pernah (pula) menjadi penyembah Tuhan yang aku sembah.",
+      "audio": "109005.mp3"
+    },
+    {
+      "nomorAyat": 6,
+      "arab": "لَكُمْ دِينُكُمْ وَلِىَ دِينِ",
+      "terjemah": "Untukmu agamamu, dan untukkulah, agamaku\".",
+      "audio": "109006.mp3"
+    }
+  ]
+}
