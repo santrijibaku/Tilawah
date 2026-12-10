@@ -1,0 +1,63 @@
+{
+ "nomor": 24,
+ "bab_file": 1,
+ "id_dataset": 43,
+ "perawi": "Ummu 'Athiyyah radhiyallahu 'anha",
+ "sumber": "HR. Bukhari dan Muslim",
+ "sabda_label_perawi": "kata Ummu 'Athiyyah radhiyallahu 'anha",
+ "terjemah_id": "Dari Ummu 'Athiyyah radhiyallahu 'anha: Nabi ﷺ berkata kepada para wanita yang memandikan jenazah putri beliau, Zainab radhiyallahu 'anha: \"Mulailah dari bagian kanannya dan anggota-anggota wudhunya.\"",
+ "makna": "Saat memandikan jenazah, dimulai dari bagian kanan dan anggota wudhu. Mendahulukan kanan tetap dijaga, bahkan untuk orang yang sudah wafat.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Disebut dalam teks hadist: Nabi ﷺ memberi arahan kepada para wanita yang memandikan jenazah putri beliau, Zainab. Tidak ada tambahan cerita."
+ },
+ "sabda_arab": "ابْدَأْنَ بِمَيَامِنِهَا وَمَوَاضِعِ الْوُضُوءِ مِنْهَا",
+ "sabda_arti": "\"Mulailah dari bagian kanannya dan anggota-anggota wudhunya.\"",
+ "sabda_penutup": "ابْدَأْنَ بِمَيَامِنِهَا",
+ "pelajaran": [
+  "Kanan dijaga sampai akhir",
+  "Mulai dari anggota wudhu",
+  "Muliakan saudara yang wafat"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "ruang_kain",
+   "badge": "ADAB MENGURUS JENAZAH",
+   "kalimat": [
+    "Mendahulukan kanan, bahkan *sampai akhir hayat*.",
+    "Saat putri Rasulullah ﷺ, *Zainab*, wafat."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "ruang_kain",
+   "badge": "HR. Bukhari & Muslim",
+   "label_kartu": "PESAN RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Kepada para wanita yang *memandikannya*, beliau bersabda:",
+    "\"Mulailah dari *bagian kanannya*,\"",
+    "\"dan dari *anggota wudhunya*.\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "mulai dari kanan",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "ruang_kain",
+   "badge": "Riyadus Shalihin No. 24",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Adab mendahulukan kanan, *tetap dijaga*.",
+    "Mulai dari *anggota wudhu*.",
+    "Muliakan saudara kita, *sampai akhir.*"
+   ]
+  }
+ ]
+}

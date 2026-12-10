@@ -3515,6 +3515,827 @@
       },
       "naskah_perlu_diperiksa": true,
       "sabda_label_perawi": "kata Jabir radhiyallahu 'anhu"
+    },
+    {
+      "nomor": 21,
+      "id_dataset": 40,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Abdullah bin 'Umar radhiyallahu 'anhuma",
+      "perawi_en": "Ibn 'Umar (May Allah be pleased with them) reported:",
+      "sumber": "HR. Bukhari dan Muslim",
+      "arab": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم  كان يخرج من طريق الشجرة، ويدخل من طريق المعرس، وإذا دخل مكة دخل من الثنية العليا ويخرج من الثنية السفلى‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) used to go by way of Ash-Shajarah and return by way of Al-Mu'arras. He would also enter Makkah through the Higher Pass and would leave it through the Lower Pass..",
+      "terjemah_id": "Dari Ibnu 'Umar radhiyallahu 'anhuma: Rasulullah ﷺ biasa keluar (dari Madinah) melalui jalan Syajarah dan masuk melalui jalan Mu'arras. Apabila masuk Makkah, beliau masuk dari Tsaniyah 'Ulya (celah atas) dan keluar dari Tsaniyah Sufla (celah bawah).",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Dalam perjalanan, Rasulullah ﷺ biasa menempuh jalan berbeda saat pergi dan saat kembali. Para ulama menyebut ini termasuk sunnah membedakan jalan, seperti pada hari raya.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "كَانَ يَخْرُجُ مِنْ طَرِيقِ الشَّجَرَةِ، وَيَدْخُلُ مِنْ طَرِيقِ الْمُعَرَّسِ، وَإِذَا دَخَلَ مَكَّةَ دَخَلَ مِنَ الثَّنِيَّةِ الْعُلْيَا، وَيَخْرُجُ مِنَ الثَّنِيَّةِ السُّفْلَى",
+      "sabda_arti": "\"Beliau keluar lewat jalan Syajarah dan masuk lewat jalan Mu'arras. Masuk Makkah dari celah atas, keluar dari celah bawah.\"",
+      "sabda_sumber": "HR. Bukhari dan Muslim",
+      "sabda_penutup": "دَخَلَ مِنَ الثَّنِيَّةِ الْعُلْيَا",
+      "pelajaran": [
+        "Pergi & pulang beda jalan",
+        "Ikuti langkah Nabi ﷺ",
+        "Sunnah juga dalam safar"
+      ],
+      "video": {
+        "durasi": 54.06,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.5,
+            "latar": "lembah",
+            "badge": "SUNNAH SAFAR"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 9.5,
+            "selesai": 36.0,
+            "latar": "lembah",
+            "badge": "HR. Bukhari & Muslim",
+            "label_kartu": "KEBIASAAN RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 36.0,
+            "selesai": 47.92,
+            "latar": "lembah_senja",
+            "badge": "Riyadus Shalihin No. 21",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 47.92,
+            "selesai": 54.06,
+            "latar": "lembah_senja",
+            "follow_mulai": 49.76
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.46,
+            "isi": "Masuk lewat satu jalan, *keluar lewat jalan lain.*",
+            "lama_ucap": 3.24
+          },
+          {
+            "mulai": 4.46,
+            "selesai": 9.5,
+            "isi": "Ini kebiasaan Rasulullah ﷺ saat *bepergian*.",
+            "lama_ucap": 3.87
+          },
+          {
+            "mulai": 9.5,
+            "selesai": 11.82,
+            "isi": "Ibnu 'Umar *menceritakan*:",
+            "lama_ucap": 1.4
+          },
+          {
+            "mulai": 11.82,
+            "selesai": 23.92,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 23.92,
+            "selesai": 31.41,
+            "isi": "\"Rasulullah ﷺ keluar lewat jalan *Syajarah*, dan masuk lewat jalan *Mu'arras*.\"",
+            "lama_ucap": 6.44
+          },
+          {
+            "mulai": 31.41,
+            "selesai": 36.0,
+            "isi": "\"Masuk Makkah dari *celah atas*, keluar dari *celah bawah*.\"",
+            "lama_ucap": 3.57
+          },
+          {
+            "mulai": 36.0,
+            "selesai": 39.52,
+            "isi": "Pergi dan pulang, lewat *jalan berbeda*.",
+            "lama_ucap": 2.68
+          },
+          {
+            "mulai": 39.52,
+            "selesai": 42.32,
+            "isi": "Sama seperti sunnah di *hari raya*.",
+            "lama_ucap": 1.99
+          },
+          {
+            "mulai": 42.32,
+            "selesai": 47.92,
+            "isi": "Ikuti Nabi ﷺ, bahkan dalam *langkah perjalanan.*",
+            "lama_ucap": 4.71
+          },
+          {
+            "mulai": 47.92,
+            "selesai": 49.76,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.7
+          },
+          {
+            "mulai": 49.76,
+            "selesai": 54.06,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.4
+          }
+        ],
+        "label": [
+          {
+            "mulai": 32.33,
+            "selesai": 36.0,
+            "isi": "celah atas & bawah",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-21-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 12.22,
+          "selesai": 23.42,
+          "kata": [
+            12.3,
+            12.7,
+            13.26,
+            13.5,
+            13.9,
+            14.94,
+            15.58,
+            15.82,
+            16.22,
+            17.42,
+            17.82,
+            18.22,
+            19.02,
+            19.42,
+            19.58,
+            20.3,
+            21.26,
+            21.82,
+            21.98,
+            22.62
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata Ibnu 'Umar radhiyallahu 'anhuma"
+    },
+    {
+      "nomor": 22,
+      "id_dataset": 41,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Aisyah radhiyallahu 'anha",
+      "perawi_en": "'Aishah (May Allah be pleased with her) reported:",
+      "sumber": "HR. Bukhari dan Muslim",
+      "arab": "وعن عائشة رضي الله عنها قالت‏:‏ كان رسول الله صلى الله عليه وسلم  يعجبه التيمن في شأنه كله‏:‏ في طهوره، وترجله، وتنعله‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) liked to use his right hand in all matters: in combing his hair and wearing his shoes..",
+      "terjemah_id": "'Aisyah radhiyallahu 'anha berkata: \"Rasulullah ﷺ menyukai mendahulukan yang kanan dalam semua urusannya: dalam bersuci, bersisir, dan memakai sandal.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Rasulullah ﷺ suka memulai dengan bagian kanan untuk hal-hal yang baik dan mulia, seperti bersuci, bersisir, dan memakai alas kaki.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُعْجِبُهُ التَّيَمُّنُ فِي شَأْنِهِ كُلِّهِ: فِي طُهُورِهِ، وَتَرَجُّلِهِ، وَتَنَعُّلِهِ",
+      "sabda_arti": "\"Rasulullah ﷺ suka mendahulukan kanan dalam semua urusannya: saat bersuci, bersisir, dan memakai sandal.\"",
+      "sabda_sumber": "HR. Bukhari dan Muslim",
+      "sabda_penutup": "يُعْجِبُهُ التَّيَمُّنُ",
+      "pelajaran": [
+        "Dahulukan yang kanan",
+        "Hal kecil bernilai sunnah",
+        "Biasakan sejak hari ini"
+      ],
+      "video": {
+        "durasi": 48.94,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 8.86,
+            "latar": "ruang_sisir",
+            "badge": "SUNNAH SEHARI-HARI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 8.86,
+            "selesai": 32.48,
+            "latar": "ruang_sisir",
+            "badge": "HR. Bukhari & Muslim",
+            "label_kartu": "KESUKAAN RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 32.48,
+            "selesai": 43.17,
+            "latar": "ruang_sisir",
+            "badge": "Riyadus Shalihin No. 22",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 43.17,
+            "selesai": 48.94,
+            "latar": "ruang_sisir",
+            "follow_mulai": 44.64
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.58,
+            "isi": "Kanan atau kiri, *apa bedanya?*",
+            "lama_ucap": 2.36
+          },
+          {
+            "mulai": 3.58,
+            "selesai": 8.86,
+            "isi": "Ternyata Rasulullah ﷺ punya *kesukaan*.",
+            "lama_ucap": 4.12
+          },
+          {
+            "mulai": 8.86,
+            "selesai": 11.15,
+            "isi": "'Aisyah *menceritakan*:",
+            "lama_ucap": 1.3
+          },
+          {
+            "mulai": 11.15,
+            "selesai": 22.13,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 22.13,
+            "selesai": 28.15,
+            "isi": "\"Rasulullah ﷺ suka *mendahulukan kanan* dalam semua urusannya:\"",
+            "lama_ucap": 5.63
+          },
+          {
+            "mulai": 28.15,
+            "selesai": 32.48,
+            "isi": "\"saat bersuci, bersisir, dan *memakai sandal*.\"",
+            "lama_ucap": 3.77
+          },
+          {
+            "mulai": 32.48,
+            "selesai": 36.06,
+            "isi": "Mulai dari *kanan*, untuk hal-hal yang baik.",
+            "lama_ucap": 3.24
+          },
+          {
+            "mulai": 36.06,
+            "selesai": 39.41,
+            "isi": "Hal kecil, tapi bernilai *sunnah*.",
+            "lama_ucap": 2.98
+          },
+          {
+            "mulai": 39.41,
+            "selesai": 43.17,
+            "isi": "Biasakan sejak hari ini: *mulai dari kanan.*",
+            "lama_ucap": 3.07
+          },
+          {
+            "mulai": 43.17,
+            "selesai": 44.64,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.4
+          },
+          {
+            "mulai": 44.64,
+            "selesai": 48.94,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.4
+          }
+        ],
+        "label": [
+          {
+            "mulai": 23.33,
+            "selesai": 28.15,
+            "isi": "mulai dari kanan",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-22-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 11.55,
+          "selesai": 21.63,
+          "kata": [
+            11.63,
+            12.03,
+            12.51,
+            12.99,
+            13.31,
+            13.79,
+            14.31,
+            15.03,
+            15.63,
+            16.35,
+            16.51,
+            17.15,
+            18.19,
+            18.35,
+            19.51,
+            20.67
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha"
+    },
+    {
+      "nomor": 23,
+      "id_dataset": 42,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Aisyah radhiyallahu 'anha",
+      "perawi_en": "'Aishah (May Allah be pleased with her) reported:",
+      "sumber": "HR. Abu Dawud",
+      "arab": "وعنها قالت‏:‏ كانت يد رسول الله صلى الله عليه وسلم ، اليمنى لطهوره وطعامه، وكان اليسرى لخلائه وما كان من أذى‏.‏ حديث صحيح، ‏(‏‏(‏رواه أبو داود وغيره بإسناد صحيح‏)‏‏)‏‏.‏",
+      "terjemah_en": "Messenger of Allah was used to using his right hand for performing Wudu' and for eating his food whereas he was used to using his left hand in his toilet and for other similar purposes.",
+      "terjemah_id": "'Aisyah radhiyallahu 'anha berkata: \"Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, sedangkan tangan kiri untuk buang hajat dan hal-hal yang kotor.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Tangan kanan dipakai untuk hal-hal yang mulia seperti bersuci dan makan. Tangan kiri dipakai untuk membersihkan kotoran.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "كَانَتْ يَدُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْيُمْنَى لِطُهُورِهِ وَطَعَامِهِ، وَكَانَتِ الْيُسْرَى لِخَلَائِهِ وَمَا كَانَ مِنْ أَذًى",
+      "sabda_arti": "\"Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, tangan kiri untuk buang hajat dan kotoran.\"",
+      "sabda_sumber": "HR. Abu Dawud",
+      "sabda_penutup": "الْيُمْنَى لِطُهُورِهِ وَطَعَامِهِ",
+      "pelajaran": [
+        "Makan dengan tangan kanan",
+        "Kotoran dengan tangan kiri",
+        "Adab menjaga kebersihan"
+      ],
+      "video": {
+        "durasi": 48.23,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 8.86,
+            "latar": "ruang_wudhu",
+            "badge": "ADAB TANGAN KANAN"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 8.86,
+            "selesai": 32.21,
+            "latar": "ruang_wudhu",
+            "badge": "HR. Abu Dawud",
+            "label_kartu": "KEBIASAAN RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 32.21,
+            "selesai": 42.45,
+            "latar": "ruang_wudhu",
+            "badge": "Riyadus Shalihin No. 23",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 42.45,
+            "selesai": 48.23,
+            "latar": "ruang_wudhu",
+            "follow_mulai": 44.09
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.22,
+            "isi": "Tangan kanan dan kiri, masing-masing punya *tugas*.",
+            "lama_ucap": 3.14
+          },
+          {
+            "mulai": 4.22,
+            "selesai": 8.86,
+            "isi": "Begini *contoh* dari Rasulullah ﷺ.",
+            "lama_ucap": 3.32
+          },
+          {
+            "mulai": 8.86,
+            "selesai": 11.02,
+            "isi": "'Aisyah *menceritakan*:",
+            "lama_ucap": 1.2
+          },
+          {
+            "mulai": 11.02,
+            "selesai": 22.89,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 22.89,
+            "selesai": 28.47,
+            "isi": "\"Tangan kanan Rasulullah ﷺ untuk *bersuci dan makan*,\"",
+            "lama_ucap": 4.64
+          },
+          {
+            "mulai": 28.47,
+            "selesai": 32.21,
+            "isi": "\"tangan kiri untuk *buang hajat* dan kotoran.\"",
+            "lama_ucap": 2.54
+          },
+          {
+            "mulai": 32.21,
+            "selesai": 35.29,
+            "isi": "Makan dan minum dengan *tangan kanan*.",
+            "lama_ucap": 2.31
+          },
+          {
+            "mulai": 35.29,
+            "selesai": 38.17,
+            "isi": "Yang kotor, pakai *tangan kiri*.",
+            "lama_ucap": 1.94
+          },
+          {
+            "mulai": 38.17,
+            "selesai": 42.45,
+            "isi": "Adab kecil yang menjaga *kebersihan dan kemuliaan.*",
+            "lama_ucap": 3.27
+          },
+          {
+            "mulai": 42.45,
+            "selesai": 44.09,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.09
+          },
+          {
+            "mulai": 44.09,
+            "selesai": 48.23,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.24
+          }
+        ],
+        "label": [
+          {
+            "mulai": 24.01,
+            "selesai": 28.47,
+            "isi": "kanan: bersuci & makan",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-23-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 11.42,
+          "selesai": 22.38,
+          "kata": [
+            11.58,
+            12.06,
+            12.42,
+            12.78,
+            13.26,
+            13.62,
+            14.06,
+            14.54,
+            15.34,
+            16.02,
+            17.06,
+            18.58,
+            19.1,
+            19.74,
+            20.7,
+            21.18,
+            21.5,
+            21.74
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha"
+    },
+    {
+      "nomor": 24,
+      "id_dataset": 43,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Ummu 'Athiyyah radhiyallahu 'anha",
+      "perawi_en": "Umm 'Atiyyah (May Allah be pleased with her) reported:",
+      "sumber": "HR. Bukhari dan Muslim",
+      "arab": "وعن أم عطية رضي الله عنها أن النبي صلى الله عليه وسلمى الله عليه وسلم ، قال لهن في غسل ابنته زينب رضي الله عنها ‏:‏ ‏\n\"‏ابدأن بميامنها ومواضع الوضوء منها‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "The Prophet (ﷺ) instructed us at the time of washing the dead body of his daughter Zainab (May Allah be pleased with her) to begin with her right side, and from the parts that are washed in Wudu'..",
+      "terjemah_id": "Dari Ummu 'Athiyyah radhiyallahu 'anha: Nabi ﷺ berkata kepada para wanita yang memandikan jenazah putri beliau, Zainab radhiyallahu 'anha: \"Mulailah dari bagian kanannya dan anggota-anggota wudhunya.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Saat memandikan jenazah, dimulai dari bagian kanan dan anggota wudhu. Mendahulukan kanan tetap dijaga, bahkan untuk orang yang sudah wafat.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Disebut dalam teks hadist: Nabi ﷺ memberi arahan kepada para wanita yang memandikan jenazah putri beliau, Zainab. Tidak ada tambahan cerita."
+      },
+      "sabda_arab": "ابْدَأْنَ بِمَيَامِنِهَا وَمَوَاضِعِ الْوُضُوءِ مِنْهَا",
+      "sabda_arti": "\"Mulailah dari bagian kanannya dan anggota-anggota wudhunya.\"",
+      "sabda_sumber": "HR. Bukhari dan Muslim",
+      "sabda_penutup": "ابْدَأْنَ بِمَيَامِنِهَا",
+      "pelajaran": [
+        "Kanan dijaga sampai akhir",
+        "Mulai dari anggota wudhu",
+        "Muliakan saudara yang wafat"
+      ],
+      "video": {
+        "durasi": 41.34,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 10.86,
+            "latar": "ruang_kain",
+            "badge": "ADAB MENGURUS JENAZAH"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 10.86,
+            "selesai": 26.45,
+            "latar": "ruang_kain",
+            "badge": "HR. Bukhari & Muslim",
+            "label_kartu": "PESAN RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 26.45,
+            "selesai": 35.57,
+            "latar": "ruang_kain",
+            "badge": "Riyadus Shalihin No. 24",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 35.57,
+            "selesai": 41.34,
+            "latar": "ruang_kain",
+            "follow_mulai": 37.26
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.94,
+            "isi": "Mendahulukan kanan, bahkan *sampai akhir hayat*.",
+            "lama_ucap": 3.64
+          },
+          {
+            "mulai": 4.94,
+            "selesai": 10.86,
+            "isi": "Saat putri Rasulullah ﷺ, *Zainab*, wafat.",
+            "lama_ucap": 4.72
+          },
+          {
+            "mulai": 10.86,
+            "selesai": 15.09,
+            "isi": "Kepada para wanita yang *memandikannya*, beliau bersabda:",
+            "lama_ucap": 3.36
+          },
+          {
+            "mulai": 15.09,
+            "selesai": 20.79,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 20.79,
+            "selesai": 23.52,
+            "isi": "\"Mulailah dari *bagian kanannya*,\"",
+            "lama_ucap": 2.01
+          },
+          {
+            "mulai": 23.52,
+            "selesai": 26.45,
+            "isi": "\"dan dari *anggota wudhunya*.\"",
+            "lama_ucap": 1.76
+          },
+          {
+            "mulai": 26.45,
+            "selesai": 29.89,
+            "isi": "Adab mendahulukan kanan, *tetap dijaga*.",
+            "lama_ucap": 2.51
+          },
+          {
+            "mulai": 29.89,
+            "selesai": 32.07,
+            "isi": "Mulai dari *anggota wudhu*.",
+            "lama_ucap": 1.47
+          },
+          {
+            "mulai": 32.07,
+            "selesai": 35.57,
+            "isi": "Muliakan saudara kita, *sampai akhir.*",
+            "lama_ucap": 2.57
+          },
+          {
+            "mulai": 35.57,
+            "selesai": 37.26,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.99
+          },
+          {
+            "mulai": 37.26,
+            "selesai": 41.34,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.18
+          }
+        ],
+        "label": [
+          {
+            "mulai": 21.34,
+            "selesai": 23.52,
+            "isi": "mulai dari kanan",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-24-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 15.49,
+          "selesai": 20.29,
+          "kata": [
+            15.57,
+            16.21,
+            17.73,
+            18.69,
+            19.49
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata Ummu 'Athiyyah radhiyallahu 'anha"
+    },
+    {
+      "nomor": 25,
+      "id_dataset": 44,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) reported:",
+      "sumber": "HR. Bukhari dan Muslim",
+      "arab": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم  قال‏:‏ “ إذا انتعل أحدكم فليبدأ باليمنى، وإذا نزع فليبدأ بالشمال‏.‏لتكن اليمنى أولهما تنعل، وآخرهما تنزع‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"When any of you puts on his shoes, he should put on the right one first; and when he takes them off, he should begin with the left. Let the right shoe be the first to be put on and the last to be taken off.\".",
+      "terjemah_id": "Dari Abu Hurairah radhiyallahu 'anhu, Rasulullah ﷺ bersabda: \"Apabila salah seorang dari kalian memakai sandal, hendaklah ia mulai dengan yang kanan. Dan apabila melepas, hendaklah mulai dengan yang kiri. Jadikan yang kanan paling awal dipakai dan paling akhir dilepas.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Memakai sandal dimulai dari kaki kanan, melepasnya dimulai dari kaki kiri. Dengan begitu, kaki kanan paling lama memakai alas kaki.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "إِذَا انْتَعَلَ أَحَدُكُمْ فَلْيَبْدَأْ بِالْيُمْنَى، وَإِذَا نَزَعَ فَلْيَبْدَأْ بِالشِّمَالِ، لِتَكُنِ الْيُمْنَى أَوَّلَهُمَا تُنْعَلُ، وَآخِرَهُمَا تُنْزَعُ",
+      "sabda_arti": "\"Jika memakai sandal, mulailah dengan yang kanan. Jika melepas, mulailah dengan yang kiri.\"",
+      "sabda_sumber": "HR. Bukhari dan Muslim",
+      "sabda_penutup": "فَلْيَبْدَأْ بِالْيُمْنَى",
+      "pelajaran": [
+        "Pakai: kanan dulu",
+        "Lepas: kiri dulu",
+        "Sunnah setiap hari"
+      ],
+      "video": {
+        "durasi": 42.96,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.94,
+            "latar": "teras_masjid",
+            "badge": "SUNNAH SEHARI-HARI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 6.94,
+            "selesai": 29.93,
+            "latar": "teras_masjid",
+            "badge": "HR. Bukhari & Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 29.93,
+            "selesai": 37.3,
+            "latar": "teras_masjid_lepas",
+            "badge": "Riyadus Shalihin No. 25",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 37.3,
+            "selesai": 42.96,
+            "latar": "teras_masjid_lepas",
+            "follow_mulai": 38.96
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.7,
+            "isi": "Setiap hari kita *memakai sandal*.",
+            "lama_ucap": 2.48
+          },
+          {
+            "mulai": 3.7,
+            "selesai": 6.94,
+            "isi": "Ada sunnah kecil yang sering *terlewat*.",
+            "lama_ucap": 2.04
+          },
+          {
+            "mulai": 6.94,
+            "selesai": 10.5,
+            "isi": "Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 2.96
+          },
+          {
+            "mulai": 10.5,
+            "selesai": 23.18,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 23.18,
+            "selesai": 26.73,
+            "isi": "\"Jika memakai sandal, mulailah dengan *yang kanan*.\"",
+            "lama_ucap": 3.0
+          },
+          {
+            "mulai": 26.73,
+            "selesai": 29.93,
+            "isi": "\"Jika melepas, mulailah dengan *yang kiri*.\"",
+            "lama_ucap": 2.57
+          },
+          {
+            "mulai": 29.93,
+            "selesai": 32.23,
+            "isi": "Kanan *paling awal* dipakai,",
+            "lama_ucap": 1.69
+          },
+          {
+            "mulai": 32.23,
+            "selesai": 34.42,
+            "isi": "dan *paling akhir* dilepas.",
+            "lama_ucap": 1.71
+          },
+          {
+            "mulai": 34.42,
+            "selesai": 37.3,
+            "isi": "Sunnah kecil, *pahala setiap hari.*",
+            "lama_ucap": 2.32
+          },
+          {
+            "mulai": 37.3,
+            "selesai": 38.96,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.12
+          },
+          {
+            "mulai": 38.96,
+            "selesai": 42.96,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.1
+          }
+        ],
+        "label": [
+          {
+            "mulai": 23.89,
+            "selesai": 26.73,
+            "isi": "pakai: kanan",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          },
+          {
+            "mulai": 27.37,
+            "selesai": 29.93,
+            "isi": "lepas: kiri",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-25-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 10.9,
+          "selesai": 22.66,
+          "kata": [
+            10.98,
+            11.42,
+            12.02,
+            12.9,
+            13.78,
+            15.06,
+            15.54,
+            16.26,
+            16.98,
+            18.18,
+            18.66,
+            19.3,
+            20.1,
+            20.98,
+            21.86
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
     }
   ],
   "brand": {

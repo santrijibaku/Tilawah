@@ -1,0 +1,59 @@
+{
+ "nomor": 21,
+ "bab_file": 1,
+ "id_dataset": 40,
+ "perawi": "'Abdullah bin 'Umar radhiyallahu 'anhuma",
+ "sumber": "HR. Bukhari dan Muslim",
+ "sabda_label_perawi": "kata Ibnu 'Umar radhiyallahu 'anhuma",
+ "terjemah_id": "Dari Ibnu 'Umar radhiyallahu 'anhuma: Rasulullah ﷺ biasa keluar (dari Madinah) melalui jalan Syajarah dan masuk melalui jalan Mu'arras. Apabila masuk Makkah, beliau masuk dari Tsaniyah 'Ulya (celah atas) dan keluar dari Tsaniyah Sufla (celah bawah).",
+ "makna": "Dalam perjalanan, Rasulullah ﷺ biasa menempuh jalan berbeda saat pergi dan saat kembali. Para ulama menyebut ini termasuk sunnah membedakan jalan, seperti pada hari raya.",
+ "sabda_arab": "كَانَ يَخْرُجُ مِنْ طَرِيقِ الشَّجَرَةِ، وَيَدْخُلُ مِنْ طَرِيقِ الْمُعَرَّسِ، وَإِذَا دَخَلَ مَكَّةَ دَخَلَ مِنَ الثَّنِيَّةِ الْعُلْيَا، وَيَخْرُجُ مِنَ الثَّنِيَّةِ السُّفْلَى",
+ "sabda_arti": "\"Beliau keluar lewat jalan Syajarah dan masuk lewat jalan Mu'arras. Masuk Makkah dari celah atas, keluar dari celah bawah.\"",
+ "sabda_penutup": "دَخَلَ مِنَ الثَّنِيَّةِ الْعُلْيَا",
+ "pelajaran": [
+  "Pergi & pulang beda jalan",
+  "Ikuti langkah Nabi ﷺ",
+  "Sunnah juga dalam safar"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "lembah",
+   "badge": "SUNNAH SAFAR",
+   "kalimat": [
+    "Masuk lewat satu jalan, *keluar lewat jalan lain.*",
+    "Ini kebiasaan Rasulullah ﷺ saat *bepergian*."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "lembah",
+   "badge": "HR. Bukhari & Muslim",
+   "label_kartu": "KEBIASAAN RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Ibnu 'Umar *menceritakan*:",
+    "\"Rasulullah ﷺ keluar lewat jalan *Syajarah*, dan masuk lewat jalan *Mu'arras*.\"",
+    "\"Masuk Makkah dari *celah atas*, keluar dari *celah bawah*.\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "celah atas & bawah",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "lembah_senja",
+   "badge": "Riyadus Shalihin No. 21",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Pergi dan pulang, lewat *jalan berbeda*.",
+    "Sama seperti sunnah di *hari raya*.",
+    "Ikuti Nabi ﷺ, bahkan dalam *langkah perjalanan.*"
+   ]
+  }
+ ]
+}

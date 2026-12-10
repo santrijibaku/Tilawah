@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Img, CalculateMetadataFunction, staticFile, Easing,
 import data from './hadist.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
-  AlasGelap, ApiUnggun, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
+  AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 
 loadFonts();
@@ -671,8 +671,106 @@ const PemandanganIed: React.FC<{durasi: number; redup?: boolean}> = ({durasi, re
   </Kamera>
 );
 
+// Lembah dengan celah atas & bawah menuju Makkah (hadist no. 21)
+const PemandanganLembah: React.FC<{durasi: number; redup?: boolean; suasana?: Suasana}> = ({durasi, redup, suasana = 'pagi'}) => (
+  <Kamera durasi={durasi} dari={1.08} ke={1}>
+    <Langit suasana={suasana} />
+    {suasana === 'pagi' && <SinarPagi cx={540} cy={HORIZON - 380} />}
+    <Tanah suasana={suasana} />
+    <CelahBukit />
+    <Unta x={120} y={HORIZON + 150} skala={0.75} muatan="#A8483A" jalan={0.9} />
+    <Unta x={-140} y={HORIZON + 190} skala={0.8} muatan="#3F6A6A" jalan={0.9} />
+    <PohonKurma x={960} tinggi={380} skala={-1} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#0F1A18" opacity={0.3} />}
+    <Partikel suasana={suasana} />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Ruang dalam rumah, cahaya hangat dari jendela; isi berbeda tiap hadist (no. 22, 23, 24)
+const PemandanganRuang: React.FC<{durasi: number; redup?: boolean; isi: 'sisir' | 'wudhu' | 'kain'}> = ({durasi, redup, isi}) => {
+  const sore = isi === 'kain';
+  return (
+    <Kamera durasi={durasi} dari={1.08} ke={1}>
+      <defs>
+        <linearGradient id={`dindingRuang-${isi}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={sore ? '#4A3A44' : '#C9A777'} />
+          <stop offset="1" stopColor={sore ? '#5E4A4E' : '#D9BC8C'} />
+        </linearGradient>
+        <linearGradient id={`langitRuang-${isi}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={sore ? '#E58A5C' : '#9FD0E8'} />
+          <stop offset="1" stopColor={sore ? '#F6C38A' : '#E8F3F0'} />
+        </linearGradient>
+      </defs>
+      <rect x={-100} y={-100} width={W + 200} height={H + 200} fill={`url(#dindingRuang-${isi})`} />
+      <path d="M 340 980 V 560 A 200 200 0 0 1 740 560 V 980 Z" fill={`url(#langitRuang-${isi})`} stroke={sore ? '#3A2C34' : '#8E6A4A'} strokeWidth={18} />
+      <path d="M 540 980 V 380 M 340 740 H 740" stroke={sore ? '#3A2C34' : '#8E6A4A'} strokeWidth={10} />
+      <path d="M 340 980 L 740 980 L 940 1500 L 140 1500 Z" fill="#FFF3D0" opacity={sore ? 0.08 : 0.16} />
+      <rect x={-100} y={1150} width={W + 200} height={900} fill={sore ? '#3A2C30' : '#8E6A4A'} />
+      <rect x={-100} y={1150} width={W + 200} height={14} fill="#000" opacity={0.15} />
+      {isi === 'sisir' && (
+        <>
+          <rect x={100} y={1180} width={360} height={30} rx={8} fill="#6B4A2E" />
+          <rect x={140} y={1210} width={20} height={70} fill="#5A3C24" />
+          <rect x={440} y={1210} width={20} height={70} fill="#5A3C24" />
+          <Sisir x={300} y={1150} />
+          <Kendi x={860} y={1110} skala={0.6} tuang={false} />
+          <Sandal x={700} y={1250} skala={0.85} mulai={40} />
+        </>
+      )}
+      {isi === 'wudhu' && (
+        <>
+          <ellipse cx={240} cy={1260} rx={150} ry={40} fill="#7E8C92" />
+          <ellipse cx={240} cy={1250} rx={120} ry={26} fill="#9ED3E8" opacity={0.7} />
+          <Kendi x={380} y={1010} skala={0.9} mulai={20} />
+          <PiringKurma x={800} y={1250} skala={1.1} belahMulai={100000} />
+          <text x={240} y={1350} textAnchor="middle" fontSize={34} fontWeight={700} fill="#F6C35C" fontFamily="sans-serif">KANAN</text>
+          <text x={800} y={1350} textAnchor="middle" fontSize={34} fontWeight={700} fill="#F6C35C" fontFamily="sans-serif">KANAN</text>
+        </>
+      )}
+      {isi === 'kain' && (
+        <>
+          <KainPutih x={540} y={1290} />
+          <Kendi x={860} y={1180} skala={0.6} tuang={false} />
+          <Lentera x={200} y={900} />
+        </>
+      )}
+      {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.3} />}
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
+// Teras masjid: sandal dipakai kanan dulu / dilepas kiri dulu (hadist no. 25)
+const PemandanganTerasMasjid: React.FC<{durasi: number; redup?: boolean; lepas?: boolean}> = ({durasi, redup, lepas}) => (
+  <Kamera durasi={durasi} dari={1.06} ke={1}>
+    <Langit suasana="siang" />
+    <Tanah suasana="siang" />
+    <MasjidSederhana />
+    <rect x={-100} y={HORIZON + 120} width={W + 200} height={40} fill="#E9D7B0" opacity={0.7} />
+    <Sandal x={540} y={HORIZON + 210} skala={1.1} mulai={40} lepas={lepas} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.35} />}
+    <Partikel suasana="siang" />
+    <AlasGelap />
+  </Kamera>
+);
+
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   switch (latar) {
+    case 'lembah':
+      return <PemandanganLembah durasi={durasi} redup={redup} />;
+    case 'lembah_senja':
+      return <PemandanganLembah durasi={durasi} redup={redup} suasana="senja" />;
+    case 'ruang_sisir':
+      return <PemandanganRuang durasi={durasi} redup={redup} isi="sisir" />;
+    case 'ruang_wudhu':
+      return <PemandanganRuang durasi={durasi} redup={redup} isi="wudhu" />;
+    case 'ruang_kain':
+      return <PemandanganRuang durasi={durasi} redup={redup} isi="kain" />;
+    case 'teras_masjid':
+      return <PemandanganTerasMasjid durasi={durasi} redup={redup} />;
+    case 'teras_masjid_lepas':
+      return <PemandanganTerasMasjid durasi={durasi} redup={redup} lepas />;
     case 'kebun_bunga':
       return <PemandanganKebunBunga durasi={durasi} redup={redup} />;
     case 'tamu':

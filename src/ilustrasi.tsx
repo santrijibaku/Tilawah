@@ -875,3 +875,101 @@ export const MutiaraNaik: React.FC = () => {
     </g>
   );
 };
+
+// Dua bukit dengan celah atas & celah bawah (Tsaniyah 'Ulya / Sufla) menuju Makkah (hadist no. 21)
+export const CelahBukit: React.FC<{mulai?: number}> = ({mulai = 10}) => {
+  const f = useCurrentFrame();
+  const p = interpolate(f - mulai, [0, 60], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <g>
+      <path d={`M -80 ${HORIZON + 30} L 240 ${HORIZON - 420} L 470 ${HORIZON - 250} L 560 ${HORIZON - 300} L 820 ${HORIZON - 480} L 1160 ${HORIZON + 30} Z`} fill="#8E6A4A" />
+      <path d={`M -80 ${HORIZON + 30} L 240 ${HORIZON - 420} L 330 ${HORIZON + 30} Z`} fill="#7A5A3E" />
+      <path d={`M 560 ${HORIZON - 300} L 820 ${HORIZON - 480} L 760 ${HORIZON + 30} Z`} fill="#7A5A3E" opacity={0.7} />
+      {/* celah atas: masuk */}
+      <path d={`M 140 ${HORIZON + 30} Q 350 ${HORIZON - 120} 500 ${HORIZON - 270}`} stroke="#E9D7B0" strokeWidth={26} fill="none" opacity={0.85} />
+      <path d={`M 140 ${HORIZON + 30} Q 350 ${HORIZON - 120} 500 ${HORIZON - 270}`} stroke="#F6C35C" strokeWidth={8} fill="none" strokeDasharray="22 22" strokeDashoffset={-f * 1.5} opacity={p} />
+      {/* celah bawah: keluar */}
+      <path d={`M 640 ${HORIZON + 30} Q 860 ${HORIZON + 10} 1100 ${HORIZON - 40}`} stroke="#E9D7B0" strokeWidth={26} fill="none" opacity={0.85} />
+      <path d={`M 640 ${HORIZON + 30} Q 860 ${HORIZON + 10} 1100 ${HORIZON - 40}`} stroke="#9ED3D0" strokeWidth={8} fill="none" strokeDasharray="22 22" strokeDashoffset={-f * 1.5} opacity={p} />
+    </g>
+  );
+};
+
+// Sepasang sandal; sandal kanan bergerak lebih dulu (hadist no. 22 & 25)
+export const Sandal: React.FC<{x: number; y: number; skala?: number; mulai?: number; lepas?: boolean}> = ({x, y, skala = 1, mulai = 30, lepas}) => {
+  const f = useCurrentFrame();
+  const gerak = (t: number) => interpolate(f - t, [0, 22], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.quad)});
+  // pakai: kanan dulu; lepas: kiri dulu
+  const kanan = gerak(lepas ? mulai + 45 : mulai);
+  const kiri = gerak(lepas ? mulai : mulai + 45);
+  const satu = (dx: number, n: number, warna: string, cermin: boolean, k: string) => (
+    <g key={k} transform={`translate(${dx} ${-n * 50}) scale(${cermin ? -1 : 1} 1)`}>
+      <ellipse cx={0} cy={90} rx={48} ry={10} fill="#000" opacity={0.15 * (1 - n * 0.5)} />
+      <path d="M -40 -70 Q -48 0 -34 70 Q 0 100 34 70 Q 44 0 34 -70 Q 0 -110 -40 -70 Z" fill={warna} />
+      <path d="M -36 -10 Q 0 -50 38 -10" stroke="#6B3E22" strokeWidth={16} fill="none" strokeLinecap="round" />
+      <path d="M -30 -66 Q 0 -96 30 -66" stroke="#E9D7B0" strokeWidth={4} fill="none" opacity={0.5} />
+    </g>
+  );
+  const sorot = lepas ? kiri : kanan;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${skala})`}>
+      {satu(-60, kiri, '#9C6A40', true, 'kiri')}
+      {satu(60, kanan, '#A8743F', false, 'kanan')}
+      <circle cx={lepas ? -60 : 60} cy={-60} r={70} fill="#FFE39A" opacity={0.25 * sorot} />
+      <text x={60} y={-150} textAnchor="middle" fontSize={34} fontWeight={700} fill="#F6C35C" opacity={kanan} fontFamily="sans-serif">KANAN</text>
+    </g>
+  );
+};
+
+// Sisir kayu (hadist no. 22)
+export const Sisir: React.FC<{x: number; y: number; rot?: number}> = ({x, y, rot = -12}) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot})`}>
+    <ellipse cx={0} cy={40} rx={110} ry={10} fill="#000" opacity={0.12} />
+    <rect x={-100} y={-30} width={200} height={34} rx={14} fill="#B98550" />
+    {Array.from({length: 18}).map((_, i) => (
+      <rect key={i} x={-92 + i * 10.5} y={0} width={6} height={36} rx={3} fill="#A8743F" />
+    ))}
+  </g>
+);
+
+// Kendi menuangkan air (wudhu / memandikan) (hadist no. 23 & 24)
+export const Kendi: React.FC<{x: number; y: number; skala?: number; tuang?: boolean; mulai?: number}> = ({x, y, skala = 1, tuang = true, mulai = 20}) => {
+  const f = useCurrentFrame();
+  const m = interpolate(f - mulai, [0, 30], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.quad)});
+  const miring = tuang ? -35 * m : 0;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${skala})`}>
+      <g transform={`rotate(${miring} 0 0)`}>
+        <ellipse cx={0} cy={0} rx={70} ry={80} fill="#B5653A" />
+        <ellipse cx={-22} cy={-20} rx={18} ry={34} fill="#D08A5A" opacity={0.6} />
+        <rect x={-26} y={-120} width={52} height={50} rx={10} fill="#A85A32" />
+        <ellipse cx={0} cy={-120} rx={32} ry={10} fill="#8A4626" />
+        <path d="M -60 -30 Q -120 -60 -110 -120 L -96 -120 Q -100 -70 -50 -50 Z" fill="#A85A32" />
+        <path d="M 64 -20 Q 120 -20 110 40" stroke="#A85A32" strokeWidth={14} fill="none" />
+      </g>
+      {tuang &&
+        Array.from({length: 8}).map((_, i) => {
+          const t = ((f * 2 + i * 18) % 140) / 140;
+          return <ellipse key={i} cx={-130 - t * 20} cy={-100 + t * 300} rx={8} ry={14} fill="#9ED3E8" opacity={m * (1 - t)} />;
+        })}
+    </g>
+  );
+};
+
+// Kain putih terlipat & melati (hadist no. 24)
+export const KainPutih: React.FC<{x: number; y: number}> = ({x, y}) => (
+  <g transform={`translate(${x} ${y})`}>
+    <ellipse cx={0} cy={60} rx={200} ry={20} fill="#000" opacity={0.12} />
+    <rect x={-180} y={-10} width={360} height={60} rx={12} fill="#F4F0E6" />
+    <rect x={-170} y={-50} width={340} height={50} rx={12} fill="#FBF8F1" />
+    <path d="M -170 -25 L 170 -25" stroke="#E2DCCD" strokeWidth={3} />
+    {[-120, -80, 90, 130].map((bx, i) => (
+      <g key={i} transform={`translate(${bx} ${-60 - (i % 2) * 8})`}>
+        {[0, 72, 144, 216, 288].map((a) => (
+          <ellipse key={a} cx={0} cy={-9} rx={6} ry={10} fill="#FFFFFF" transform={`rotate(${a})`} />
+        ))}
+        <circle r={4} fill="#F6C35C" />
+      </g>
+    ))}
+  </g>
+);

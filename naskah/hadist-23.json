@@ -1,0 +1,59 @@
+{
+ "nomor": 23,
+ "bab_file": 1,
+ "id_dataset": 42,
+ "perawi": "'Aisyah radhiyallahu 'anha",
+ "sumber": "HR. Abu Dawud",
+ "sabda_label_perawi": "kata 'Aisyah radhiyallahu 'anha",
+ "terjemah_id": "'Aisyah radhiyallahu 'anha berkata: \"Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, sedangkan tangan kiri untuk buang hajat dan hal-hal yang kotor.\"",
+ "makna": "Tangan kanan dipakai untuk hal-hal yang mulia seperti bersuci dan makan. Tangan kiri dipakai untuk membersihkan kotoran.",
+ "sabda_arab": "كَانَتْ يَدُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْيُمْنَى لِطُهُورِهِ وَطَعَامِهِ، وَكَانَتِ الْيُسْرَى لِخَلَائِهِ وَمَا كَانَ مِنْ أَذًى",
+ "sabda_arti": "\"Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, tangan kiri untuk buang hajat dan kotoran.\"",
+ "sabda_penutup": "الْيُمْنَى لِطُهُورِهِ وَطَعَامِهِ",
+ "pelajaran": [
+  "Makan dengan tangan kanan",
+  "Kotoran dengan tangan kiri",
+  "Adab menjaga kebersihan"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "ruang_wudhu",
+   "badge": "ADAB TANGAN KANAN",
+   "kalimat": [
+    "Tangan kanan dan kiri, masing-masing punya *tugas*.",
+    "Begini *contoh* dari Rasulullah ﷺ."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "ruang_wudhu",
+   "badge": "HR. Abu Dawud",
+   "label_kartu": "KEBIASAAN RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "'Aisyah *menceritakan*:",
+    "\"Tangan kanan Rasulullah ﷺ untuk *bersuci dan makan*,\"",
+    "\"tangan kiri untuk *buang hajat* dan kotoran.\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "kanan: bersuci & makan",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "ruang_wudhu",
+   "badge": "Riyadus Shalihin No. 23",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Makan dan minum dengan *tangan kanan*.",
+    "Yang kotor, pakai *tangan kiri*.",
+    "Adab kecil yang menjaga *kebersihan dan kemuliaan.*"
+   ]
+  }
+ ]
+}

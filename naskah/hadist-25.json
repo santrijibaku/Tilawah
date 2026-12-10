@@ -1,0 +1,63 @@
+{
+ "nomor": 25,
+ "bab_file": 1,
+ "id_dataset": 44,
+ "perawi": "Abu Hurairah radhiyallahu 'anhu",
+ "sumber": "HR. Bukhari dan Muslim",
+ "terjemah_id": "Dari Abu Hurairah radhiyallahu 'anhu, Rasulullah ﷺ bersabda: \"Apabila salah seorang dari kalian memakai sandal, hendaklah ia mulai dengan yang kanan. Dan apabila melepas, hendaklah mulai dengan yang kiri. Jadikan yang kanan paling awal dipakai dan paling akhir dilepas.\"",
+ "makna": "Memakai sandal dimulai dari kaki kanan, melepasnya dimulai dari kaki kiri. Dengan begitu, kaki kanan paling lama memakai alas kaki.",
+ "sabda_arab": "إِذَا انْتَعَلَ أَحَدُكُمْ فَلْيَبْدَأْ بِالْيُمْنَى، وَإِذَا نَزَعَ فَلْيَبْدَأْ بِالشِّمَالِ، لِتَكُنِ الْيُمْنَى أَوَّلَهُمَا تُنْعَلُ، وَآخِرَهُمَا تُنْزَعُ",
+ "sabda_arti": "\"Jika memakai sandal, mulailah dengan yang kanan. Jika melepas, mulailah dengan yang kiri.\"",
+ "sabda_penutup": "فَلْيَبْدَأْ بِالْيُمْنَى",
+ "pelajaran": [
+  "Pakai: kanan dulu",
+  "Lepas: kiri dulu",
+  "Sunnah setiap hari"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "teras_masjid",
+   "badge": "SUNNAH SEHARI-HARI",
+   "kalimat": [
+    "Setiap hari kita *memakai sandal*.",
+    "Ada sunnah kecil yang sering *terlewat*."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "teras_masjid",
+   "badge": "HR. Bukhari & Muslim",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ *bersabda*:",
+    "\"Jika memakai sandal, mulailah dengan *yang kanan*.\"",
+    "\"Jika melepas, mulailah dengan *yang kiri*.\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "pakai: kanan",
+     "warna": "emas"
+    },
+    {
+     "k": 2,
+     "isi": "lepas: kiri",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "teras_masjid_lepas",
+   "badge": "Riyadus Shalihin No. 25",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Kanan *paling awal* dipakai,",
+    "dan *paling akhir* dilepas.",
+    "Sunnah kecil, *pahala setiap hari.*"
+   ]
+  }
+ ]
+}
