@@ -30,7 +30,7 @@
         "Jangan mencela orang yang pemalu"
       ],
       "video": {
-        "durasi": 50.52,
+        "durasi": 55.75,
         "adegan": [
           {
             "jenis": "pembuka",
@@ -63,22 +63,24 @@
           {
             "jenis": "sabda",
             "mulai": 25.2,
-            "selesai": 37.89,
+            "selesai": 43.12,
             "badge": "HR. Bukhari & Muslim",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
           {
             "jenis": "pelajaran",
-            "mulai": 37.89,
-            "selesai": 44.61,
+            "mulai": 43.12,
+            "selesai": 49.84,
             "badge": "Riyadus Shalihin No. 1",
-            "label_kartu": "DARI SATU HADIST"
+            "label_kartu": "DARI SATU HADIST",
+            "latar": "malam"
           },
           {
             "jenis": "penutup",
-            "mulai": 44.61,
-            "selesai": 50.52,
-            "follow_mulai": 46.3
+            "mulai": 49.84,
+            "selesai": 55.75,
+            "follow_mulai": 51.53,
+            "latar": "malam"
           }
         ],
         "teks": [
@@ -132,43 +134,49 @@
           },
           {
             "mulai": 28.78,
-            "selesai": 33.55,
+            "selesai": 34.01,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 28.78,
+            "selesai": 38.78,
             "isi": "\"*Biarkan dia*, karena malu itu *sebagian dari iman.*\"",
             "lama_ucap": 3.84
           },
           {
-            "mulai": 33.55,
-            "selesai": 38.22,
+            "mulai": 38.78,
+            "selesai": 43.45,
             "isi": "Malu bukan *kelemahan*. Malu adalah *tanda iman.*",
             "lama_ucap": 3.75
           },
           {
-            "mulai": 38.22,
-            "selesai": 39.9,
+            "mulai": 43.45,
+            "selesai": 45.13,
             "isi": "Dari *satu* hadist ini,",
             "lama_ucap": 1.53
           },
           {
-            "mulai": 39.9,
-            "selesai": 42.14,
+            "mulai": 45.13,
+            "selesai": 47.37,
             "isi": "kita belajar *menjaga* rasa malu,",
             "lama_ucap": 2.17
           },
           {
-            "mulai": 42.14,
-            "selesai": 44.86,
+            "mulai": 47.37,
+            "selesai": 50.09,
             "isi": "dan *tidak mencela* orang yang pemalu.",
             "lama_ucap": 2.65
           },
           {
-            "mulai": 44.86,
-            "selesai": 46.3,
+            "mulai": 50.09,
+            "selesai": 51.53,
             "isi": "*Simpan* video ini,",
             "lama_ucap": 1.37
           },
           {
-            "mulai": 46.3,
-            "selesai": 50.52,
+            "mulai": 51.53,
+            "selesai": 55.75,
             "isi": "dan *bagikan* ke orang yang kamu sayang.",
             "lama_ucap": 2.32
           }
@@ -205,7 +213,18 @@
             "silang": true
           }
         ],
-        "rekaman": "narasi/hadist-1-elevenlabs/narasi.mp3"
+        "rekaman": "narasi/hadist-1-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 29.18,
+          "selesai": 33.5,
+          "kata": [
+            29.5,
+            30.62,
+            31.3,
+            32.18,
+            32.42
+          ]
+        }
       },
       "sabda_sumber": "HR. Bukhari & Muslim",
       "sabda_penutup": "دَعْهُ، فَإِنَّ الْحَيَاءَ مِنَ الْإِيمَانِ"
@@ -236,40 +255,44 @@
         "Jaga rasa malu, jangan dibuang"
       ],
       "video": {
-        "durasi": 39.08,
+        "durasi": 43.58,
         "adegan": [
           {
             "jenis": "pembuka",
             "badge": "HADIST HARI INI",
             "mulai": 0.0,
-            "selesai": 3.82
+            "selesai": 3.82,
+            "latar": "oasis"
           },
           {
-            "jenis": "renung",
+            "jenis": "ilustrasi",
             "badge": "Riyadus Shalihin No. 2",
             "mulai": 3.82,
-            "selesai": 12.83
+            "selesai": 12.83,
+            "latar": "oasis"
           },
           {
             "jenis": "sabda",
-            "latar": "senja",
+            "latar": "oasis_kosong",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ",
             "mulai": 12.83,
-            "selesai": 22.18
+            "selesai": 26.68
           },
           {
             "jenis": "pelajaran",
             "badge": "Riyadus Shalihin No. 2",
             "label_kartu": "DARI SATU HADIST",
-            "mulai": 22.18,
-            "selesai": 33.63
+            "mulai": 26.68,
+            "selesai": 38.13,
+            "latar": "oasis_kosong"
           },
           {
             "jenis": "penutup",
-            "mulai": 33.63,
-            "selesai": 39.08,
-            "follow_mulai": 35.05
+            "mulai": 38.13,
+            "selesai": 43.58,
+            "follow_mulai": 39.55,
+            "latar": "oasis_kosong"
           }
         ],
         "teks": [
@@ -293,49 +316,55 @@
           },
           {
             "mulai": 12.83,
-            "selesai": 17.22,
+            "selesai": 17.33,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 12.83,
+            "selesai": 21.72,
             "isi": "\"Malu itu tidak datang, *kecuali dengan kebaikan.*\"",
             "lama_ucap": 3.47
           },
           {
-            "mulai": 17.22,
-            "selesai": 22.18,
+            "mulai": 21.72,
+            "selesai": 26.68,
             "isi": "Dalam riwayat Muslim: \"Malu itu *seluruhnya baik.*\"",
             "lama_ucap": 3.59
           },
           {
-            "mulai": 22.18,
-            "selesai": 24.38,
+            "mulai": 26.68,
+            "selesai": 28.88,
             "isi": "Malu membuat kita *menahan diri*",
             "lama_ucap": 1.72
           },
           {
-            "mulai": 24.38,
-            "selesai": 27.71,
+            "mulai": 28.88,
+            "selesai": 32.21,
             "isi": "dari kata dan perbuatan yang *tidak pantas.*",
             "lama_ucap": 2.58
           },
           {
-            "mulai": 27.71,
-            "selesai": 30.54,
+            "mulai": 32.21,
+            "selesai": 35.04,
             "isi": "Jadi, jangan *buang* rasa malumu,",
             "lama_ucap": 2.51
           },
           {
-            "mulai": 30.54,
-            "selesai": 33.63,
+            "mulai": 35.04,
+            "selesai": 38.13,
             "isi": "karena malu *menjaga* kita.",
             "lama_ucap": 2.4
           },
           {
-            "mulai": 33.63,
-            "selesai": 35.05,
+            "mulai": 38.13,
+            "selesai": 39.55,
             "isi": "*Simpan* video ini,",
             "lama_ucap": 0.85
           },
           {
-            "mulai": 35.05,
-            "selesai": 39.08,
+            "mulai": 39.55,
+            "selesai": 43.58,
             "isi": "dan *bagikan* ke orang yang kamu sayang.",
             "lama_ucap": 2.13
           }
@@ -350,15 +379,26 @@
             "silang": true
           },
           {
-            "mulai": 22.56,
-            "selesai": 24.38,
+            "mulai": 27.06,
+            "selesai": 28.88,
             "isi": "menahan diri",
             "x": 540,
             "y": 1040,
             "warna": "emas"
           }
         ],
-        "rekaman": "narasi/hadist-2-elevenlabs/narasi.mp3"
+        "rekaman": "narasi/hadist-2-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 13.23,
+          "selesai": 16.59,
+          "kata": [
+            13.31,
+            14.19,
+            14.51,
+            15.23,
+            15.79
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true
     },
@@ -388,40 +428,44 @@
         "Malu juga cabang iman"
       ],
       "video": {
-        "durasi": 44.68,
+        "durasi": 59.5,
         "adegan": [
           {
             "jenis": "pembuka",
             "badge": "HADIST HARI INI",
             "mulai": 0.17,
-            "selesai": 7.66
+            "selesai": 7.66,
+            "latar": "pohon"
           },
           {
             "jenis": "sabda",
-            "latar": "jalan_kosong",
+            "latar": "pohon",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ",
             "mulai": 7.66,
-            "selesai": 25.88
+            "selesai": 40.7
           },
           {
             "jenis": "batu",
             "badge": "Riyadus Shalihin No. 3",
-            "mulai": 25.88,
-            "selesai": 31.73
+            "mulai": 40.7,
+            "selesai": 46.55,
+            "suasana": "pagi"
           },
           {
             "jenis": "pelajaran",
             "badge": "Riyadus Shalihin No. 3",
             "label_kartu": "CABANG-CABANG IMAN",
-            "mulai": 31.73,
-            "selesai": 39.07
+            "mulai": 46.55,
+            "selesai": 53.89,
+            "latar": "pohon"
           },
           {
             "jenis": "penutup",
-            "mulai": 39.07,
-            "selesai": 44.68,
-            "follow_mulai": 40.46
+            "mulai": 53.89,
+            "selesai": 59.5,
+            "follow_mulai": 55.28,
+            "latar": "pohon"
           }
         ],
         "teks": [
@@ -439,107 +483,141 @@
           },
           {
             "mulai": 7.66,
-            "selesai": 12.67,
+            "selesai": 22.48,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 7.66,
+            "selesai": 27.49,
             "isi": "\"Iman itu *tujuh puluh lebih* atau *enam puluh lebih* cabang.\"",
             "lama_ucap": 4.0
           },
           {
-            "mulai": 12.67,
-            "selesai": 17.71,
+            "mulai": 27.49,
+            "selesai": 32.53,
             "isi": "\"Yang paling utama: ucapan *Laa ilaaha illallah.*\"",
             "lama_ucap": 4.19
           },
           {
-            "mulai": 17.71,
-            "selesai": 22.03,
+            "mulai": 32.53,
+            "selesai": 36.85,
             "isi": "\"Yang paling rendah: *menyingkirkan gangguan* dari jalan.\"",
             "lama_ucap": 3.52
           },
           {
-            "mulai": 22.03,
-            "selesai": 25.88,
+            "mulai": 36.85,
+            "selesai": 40.7,
             "isi": "\"Dan *malu* adalah salah satu *cabang iman.*\"",
             "lama_ucap": 2.67
           },
           {
-            "mulai": 25.88,
-            "selesai": 29.08,
+            "mulai": 40.7,
+            "selesai": 43.9,
             "isi": "Bayangkan, menyingkirkan *batu* di jalan",
             "lama_ucap": 2.66
           },
           {
-            "mulai": 29.08,
-            "selesai": 31.73,
+            "mulai": 43.9,
+            "selesai": 46.55,
             "isi": "pun termasuk *bagian dari iman.*",
             "lama_ucap": 2.1
           },
           {
-            "mulai": 31.73,
-            "selesai": 35.26,
+            "mulai": 46.55,
+            "selesai": 50.08,
             "isi": "Dari yang paling *tinggi*, sampai yang paling *sederhana,*",
             "lama_ucap": 3.45
           },
           {
-            "mulai": 35.26,
-            "selesai": 39.07,
+            "mulai": 50.08,
+            "selesai": 53.89,
             "isi": "semuanya *iman*, termasuk rasa *malu.*",
             "lama_ucap": 2.64
           },
           {
-            "mulai": 39.07,
-            "selesai": 40.46,
+            "mulai": 53.89,
+            "selesai": 55.28,
             "isi": "*Simpan* video ini,",
             "lama_ucap": 1.03
           },
           {
-            "mulai": 40.46,
-            "selesai": 44.68,
+            "mulai": 55.28,
+            "selesai": 59.5,
             "isi": "dan *bagikan* ke orang yang kamu sayang.",
             "lama_ucap": 2.32
           }
         ],
         "label": [
           {
-            "mulai": 8.52,
-            "selesai": 12.67,
+            "mulai": 23.34,
+            "selesai": 27.49,
             "isi": "60-70+ cabang",
             "x": 540,
             "y": 1140,
             "warna": "emas"
           },
           {
-            "mulai": 13.53,
-            "selesai": 17.71,
+            "mulai": 28.35,
+            "selesai": 32.53,
             "isi": "paling utama",
             "x": 540,
             "y": 1140,
             "warna": "emas"
           },
           {
-            "mulai": 18.45,
-            "selesai": 22.03,
+            "mulai": 33.27,
+            "selesai": 36.85,
             "isi": "paling rendah",
             "x": 540,
             "y": 1140
           },
           {
-            "mulai": 22.69,
-            "selesai": 25.88,
+            "mulai": 37.51,
+            "selesai": 40.7,
             "isi": "malu = cabang iman",
             "x": 540,
             "y": 1140,
             "warna": "emas"
           },
           {
-            "mulai": 26.43,
-            "selesai": 29.08,
+            "mulai": 41.25,
+            "selesai": 43.9,
             "isi": "singkirkan gangguan",
             "x": 540,
             "y": 560,
             "warna": "emas"
           }
         ],
-        "rekaman": "narasi/hadist-3-elevenlabs/narasi.mp3"
+        "rekaman": "narasi/hadist-3-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 8.06,
+          "selesai": 21.98,
+          "kata": [
+            8.14,
+            9.02,
+            9.58,
+            10.62,
+            10.94,
+            11.42,
+            12.06,
+            12.98,
+            13.82,
+            14.42,
+            14.7,
+            15.26,
+            15.58,
+            16.38,
+            17.5,
+            18.18,
+            18.54,
+            18.7,
+            19.7,
+            20.3,
+            20.94,
+            21.1
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true
     },
@@ -570,13 +648,14 @@
         "Teladani: jaga sikap & perasaan"
       ],
       "video": {
-        "durasi": 39.8,
+        "durasi": 47.44,
         "adegan": [
           {
             "jenis": "pembuka",
             "badge": "HADIST HARI INI",
             "mulai": 0.0,
-            "selesai": 10.94
+            "selesai": 10.94,
+            "latar": "perkemahan"
           },
           {
             "jenis": "sabda",
@@ -584,20 +663,22 @@
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SIFAT RASULULLAH ﷺ",
             "mulai": 10.94,
-            "selesai": 25.02
+            "selesai": 32.66
           },
           {
             "jenis": "pelajaran",
             "badge": "Riyadus Shalihin No. 4",
             "label_kartu": "DARI SATU HADIST",
-            "mulai": 25.02,
-            "selesai": 34.19
+            "mulai": 32.66,
+            "selesai": 41.83,
+            "latar": "perkemahan"
           },
           {
             "jenis": "penutup",
-            "mulai": 34.19,
-            "selesai": 39.8,
-            "follow_mulai": 35.66
+            "mulai": 41.83,
+            "selesai": 47.44,
+            "follow_mulai": 43.3,
+            "latar": "perkemahan"
           }
         ],
         "teks": [
@@ -615,71 +696,93 @@
           },
           {
             "mulai": 10.94,
-            "selesai": 17.9,
+            "selesai": 18.58,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 10.94,
+            "selesai": 25.54,
             "isi": "\"Rasulullah ﷺ lebih *pemalu* daripada seorang *gadis* di balik *tirainya.*\"",
             "lama_ucap": 5.92
           },
           {
-            "mulai": 17.9,
-            "selesai": 21.66,
+            "mulai": 25.54,
+            "selesai": 29.3,
             "isi": "\"Jika beliau melihat sesuatu yang *tidak beliau sukai,*\"",
             "lama_ucap": 3.04
           },
           {
-            "mulai": 21.66,
-            "selesai": 25.02,
+            "mulai": 29.3,
+            "selesai": 32.66,
             "isi": "\"kami bisa *mengetahuinya* dari *wajah beliau.*\"",
             "lama_ucap": 2.32
           },
           {
-            "mulai": 25.02,
-            "selesai": 28.69,
+            "mulai": 32.66,
+            "selesai": 36.33,
             "isi": "Rasa *malu* membuat beliau *lembut* dalam bersikap.",
             "lama_ucap": 2.96
           },
           {
-            "mulai": 28.69,
-            "selesai": 30.7,
+            "mulai": 36.33,
+            "selesai": 38.34,
             "isi": "Yuk, *teladani* beliau:",
             "lama_ucap": 1.21
           },
           {
-            "mulai": 30.7,
-            "selesai": 34.19,
+            "mulai": 38.34,
+            "selesai": 41.83,
             "isi": "jaga *sikap*, jaga *perasaan* orang lain.",
             "lama_ucap": 2.64
           },
           {
-            "mulai": 34.19,
-            "selesai": 35.66,
+            "mulai": 41.83,
+            "selesai": 43.3,
             "isi": "*Simpan* video ini,",
             "lama_ucap": 1.11
           },
           {
-            "mulai": 35.66,
-            "selesai": 39.8,
+            "mulai": 43.3,
+            "selesai": 47.44,
             "isi": "dan *bagikan* ke orang yang kamu sayang.",
             "lama_ucap": 2.24
           }
         ],
         "label": [
           {
-            "mulai": 12.13,
-            "selesai": 17.9,
+            "mulai": 19.77,
+            "selesai": 25.54,
             "isi": "di balik tirai",
             "x": 540,
             "y": 1140,
             "warna": "emas"
           },
           {
-            "mulai": 22.24,
-            "selesai": 25.02,
+            "mulai": 29.88,
+            "selesai": 32.66,
             "isi": "tampak di wajah",
             "x": 540,
             "y": 1140
           }
         ],
-        "rekaman": "narasi/hadist-4-elevenlabs/narasi.mp3"
+        "rekaman": "narasi/hadist-4-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 11.34,
+          "selesai": 18.06,
+          "kata": [
+            11.42,
+            11.86,
+            12.22,
+            12.7,
+            14.7,
+            15.34,
+            15.98,
+            16.22,
+            17.02,
+            17.18
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true
     },
@@ -709,7 +812,7 @@
         "Suami istri saling menjaga"
       ],
       "video": {
-        "durasi": 42.84,
+        "durasi": 54.06,
         "adegan": [
           {
             "jenis": "pembuka",
@@ -724,20 +827,22 @@
             "badge": "HR. Muslim",
             "label_kartu": "SABDA RASULULLAH ﷺ",
             "mulai": 8.38,
-            "selesai": 27.1
+            "selesai": 38.32
           },
           {
             "jenis": "pelajaran",
             "badge": "Riyadus Shalihin No. 5",
             "label_kartu": "DARI SATU HADIST",
-            "mulai": 27.1,
-            "selesai": 37.22
+            "mulai": 38.32,
+            "selesai": 48.44,
+            "latar": "rumah"
           },
           {
             "jenis": "penutup",
-            "mulai": 37.22,
-            "selesai": 42.84,
-            "follow_mulai": 38.76
+            "mulai": 48.44,
+            "selesai": 54.06,
+            "follow_mulai": 49.98,
+            "latar": "rumah"
           }
         ],
         "teks": [
@@ -761,49 +866,55 @@
           },
           {
             "mulai": 11.78,
-            "selesai": 18.02,
+            "selesai": 23.0,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 11.78,
+            "selesai": 29.24,
             "isi": "\"Sesungguhnya di antara manusia yang *paling buruk* kedudukannya di sisi Allah pada hari kiamat,\"",
             "lama_ucap": 5.48
           },
           {
-            "mulai": 18.02,
-            "selesai": 23.48,
+            "mulai": 29.24,
+            "selesai": 34.7,
             "isi": "\"adalah suami yang bergaul dengan istrinya, dan istrinya bergaul dengannya,\"",
             "lama_ucap": 4.76
           },
           {
-            "mulai": 23.48,
-            "selesai": 27.1,
+            "mulai": 34.7,
+            "selesai": 38.32,
             "isi": "\"lalu ia *menyebarkan rahasia* istrinya.\"",
             "lama_ucap": 2.72
           },
           {
-            "mulai": 27.1,
-            "selesai": 30.26,
+            "mulai": 38.32,
+            "selesai": 41.48,
             "isi": "Rahasia rumah tangga adalah *amanah.*",
             "lama_ucap": 2.42
           },
           {
-            "mulai": 30.26,
-            "selesai": 33.98,
+            "mulai": 41.48,
+            "selesai": 45.2,
             "isi": "Jangan *diumbar*, termasuk di *media sosial.*",
             "lama_ucap": 2.7
           },
           {
-            "mulai": 33.98,
-            "selesai": 37.22,
+            "mulai": 45.2,
+            "selesai": 48.44,
             "isi": "Suami dan istri, *saling menjaga.*",
             "lama_ucap": 2.37
           },
           {
-            "mulai": 37.22,
-            "selesai": 38.76,
+            "mulai": 48.44,
+            "selesai": 49.98,
             "isi": "*Simpan* video ini,",
             "lama_ucap": 1.12
           },
           {
-            "mulai": 38.76,
-            "selesai": 42.84,
+            "mulai": 49.98,
+            "selesai": 54.06,
             "isi": "dan *bagikan* ke orang yang kamu sayang.",
             "lama_ucap": 2.18
           }
@@ -825,31 +936,56 @@
             "y": 660
           },
           {
-            "mulai": 24.1,
-            "selesai": 27.1,
+            "mulai": 35.32,
+            "selesai": 38.32,
             "isi": "menyebarkan rahasia",
             "x": 540,
             "y": 1140,
             "silang": true
           },
           {
-            "mulai": 30.9,
-            "selesai": 33.98,
+            "mulai": 42.12,
+            "selesai": 45.2,
             "isi": "diumbar",
             "x": 540,
             "y": 1140,
             "silang": true
           }
         ],
-        "rekaman": "narasi/hadist-5-elevenlabs/narasi.mp3"
+        "rekaman": "narasi/hadist-5-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 12.18,
+          "selesai": 22.5,
+          "kata": [
+            12.26,
+            12.62,
+            12.9,
+            13.14,
+            13.74,
+            14.1,
+            14.58,
+            15.38,
+            15.78,
+            16.9,
+            17.58,
+            18.1,
+            18.34,
+            18.98,
+            19.7,
+            20.66,
+            21.06,
+            21.62
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true
     }
   ],
   "brand": {
-    "nama": "santri_langit",
-    "akun": "@santri_langit",
-    "platform": "Instagram · TikTok · Threads",
-    "ajakan": "Satu hadist, setiap hari."
+    "nama": "santri_langit.id",
+    "akun": "@santri_langit.id",
+    "platform": "Tersedia di Instagram · Threads · TikTok",
+    "ajakan": "Satu hadist, setiap hari.",
+    "logo": "brand/logo-santri-langit.jpg"
   }
 }

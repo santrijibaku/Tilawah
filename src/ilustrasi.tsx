@@ -1,5 +1,5 @@
 import React from 'react';
-import {interpolate, useCurrentFrame} from 'remotion';
+import {Easing, interpolate, useCurrentFrame} from 'remotion';
 
 // Ilustrasi datar (flat) gaya "kisah": langit, cahaya lengkung, tanah, rumah Madinah,
 // pohon kurma, kambing, dan tokoh tanpa wajah. Semua digambar dengan SVG.
@@ -11,12 +11,14 @@ export const H = 1920;
 export const HORIZON = 1150;
 export const GROUND_BOTTOM = H;
 
-export type Suasana = 'senja' | 'siang' | 'malam';
+export type Suasana = 'senja' | 'siang' | 'malam' | 'pagi' | 'magrib';
 
 const LANGIT: Record<Suasana, [string, string, string]> = {
   senja: ['#E7B567', '#F2C982', '#C98B45'],
   siang: ['#AFC0C6', '#E6E0CC', '#CDB58A'],
   malam: ['#121733', '#1E2347', '#2A2A47'],
+  pagi: ['#9ED3D0', '#F6E2C4', '#F2C9A0'],
+  magrib: ['#3B2A5C', '#B5577A', '#F0A167'],
 };
 
 export const Langit: React.FC<{suasana: Suasana}> = ({suasana}) => {
@@ -81,8 +83,12 @@ export const Tanah: React.FC<{suasana: Suasana}> = ({suasana}) => {
       ? ['#3A3346', '#2B2534', '#221D2A', '#1A1620']
       : suasana === 'senja'
         ? ['#D7A564', '#B98546', '#9C6C38', '#7C552C']
-        : ['#D9C08F', '#C4A56F', '#A88A57', '#8A6F45'];
-  const rumput = suasana === 'malam' ? '#2E3A2E' : '#6F7F43';
+        : suasana === 'pagi'
+          ? ['#B9C98A', '#9CB574', '#7E9A5C', '#5F7A45']
+          : suasana === 'magrib'
+            ? ['#9A5A5E', '#7E4652', '#633745', '#4A2A38']
+            : ['#D9C08F', '#C4A56F', '#A88A57', '#8A6F45'];
+  const rumput = suasana === 'malam' || suasana === 'magrib' ? '#3A3A3A' : suasana === 'pagi' ? '#4E7A3A' : '#6F7F43';
   return (
     <g>
       <path d={`M0 ${HORIZON} Q 270 ${HORIZON - 30} 540 ${HORIZON} T 1080 ${HORIZON - 10} V ${H} H 0 Z`} fill={warna[0]} />
@@ -115,7 +121,7 @@ export const Tanah: React.FC<{suasana: Suasana}> = ({suasana}) => {
 export const Awan: React.FC<{suasana: Suasana}> = ({suasana}) => {
   const f = useCurrentFrame();
   if (suasana === 'malam') return null;
-  const warna = suasana === 'senja' ? '#FFE9C2' : '#FFFFFF';
+  const warna = suasana === 'senja' ? '#FFE9C2' : suasana === 'magrib' ? '#F5B8A8' : '#FFFFFF';
   const awan = [
     {x: 120, y: 330, s: 1.1, v: 0.35},
     {x: 640, y: 210, s: 0.8, v: 0.22},
@@ -373,15 +379,15 @@ export const Batu: React.FC<{dariX: number; keX: number; mulai?: number; lama?: 
 };
 
 // Kemah bertirai (perumpamaan "gadis di balik tirainya", hadist no. 4)
-export const Kemah: React.FC<{x: number}> = ({x}) => {
+export const Kemah: React.FC<{x: number; skala?: number; warna?: [string, string]}> = ({x, skala = 1, warna = ['#8E5F3B', '#A3704A']}) => {
   const f = useCurrentFrame();
   const goyang = Math.sin(f / 25) * 6;
   const y0 = HORIZON + 60;
   return (
-    <g transform={`translate(${x} 0)`}>
+    <g transform={`translate(${x} ${y0}) scale(${skala}) translate(0 ${-y0})`}>
       <ellipse cx={0} cy={y0 + 6} rx={300} ry={22} fill="#000" opacity={0.15} />
-      <path d={`M -290 ${y0} L -40 ${y0 - 330} L 40 ${y0 - 330} L 290 ${y0} Z`} fill="#8E5F3B" />
-      <path d={`M -290 ${y0} L -40 ${y0 - 330} L -10 ${y0 - 330} L -200 ${y0} Z`} fill="#A3704A" />
+      <path d={`M -290 ${y0} L -40 ${y0 - 330} L 40 ${y0 - 330} L 290 ${y0} Z`} fill={warna[0]} />
+      <path d={`M -290 ${y0} L -40 ${y0 - 330} L -10 ${y0 - 330} L -200 ${y0} Z`} fill={warna[1]} />
       <path d={`M -40 ${y0 - 330} L 40 ${y0 - 330}`} stroke="#5E3D24" strokeWidth={10} />
       {/* pintu bertirai, sedikit bergoyang */}
       <path d={`M -95 ${y0} L -12 ${y0 - 240} L 12 ${y0 - 240} L 95 ${y0} Z`} fill="#3B2616" />
@@ -409,6 +415,133 @@ export const Lentera: React.FC<{x: number; y: number}> = ({x, y}) => {
       <path d="M -22 -36 H 22 L 16 24 H -16 Z" fill="#3A2C22" />
       <rect x={-12} y={-28} width={24} height={44} rx={6} fill="#FFDB8E" opacity={kedip} />
       <path d="M -26 24 H 26" stroke="#3A2C22" strokeWidth={6} />
+    </g>
+  );
+};
+
+// ---------- Komponen tema ----------
+
+// Kolam oasis dengan riak air (hadist no. 2)
+export const Kolam: React.FC<{cx: number; cy: number; rx: number; ry: number}> = ({cx, cy, rx, ry}) => {
+  const f = useCurrentFrame();
+  return (
+    <g>
+      <ellipse cx={cx} cy={cy} rx={rx + 26} ry={ry + 14} fill="#C9B07A" opacity={0.7} />
+      <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="#5FA9B4" />
+      <ellipse cx={cx - rx * 0.2} cy={cy - ry * 0.25} rx={rx * 0.55} ry={ry * 0.35} fill="#9FD6DA" opacity={0.45} />
+      {[0, 1, 2].map((i) => {
+        const t = ((f + i * 40) % 120) / 120;
+        return (
+          <ellipse key={i} cx={cx + 60} cy={cy + 6} rx={20 + t * rx * 0.6} ry={6 + t * ry * 0.5} fill="none" stroke="#E8F7F7" strokeWidth={3} opacity={(1 - t) * 0.7} />
+        );
+      })}
+      {/* kilau air */}
+      {[[-120, -10], [80, -30], [150, 20]].map(([dx, dy], i) => (
+        <path key={i} d={`M ${cx + dx - 18} ${cy + dy} H ${cx + dx + 18}`} stroke="#FFFFFF" strokeWidth={3} strokeLinecap="round" opacity={0.3 + 0.5 * Math.abs(Math.sin(f / 14 + i))} />
+      ))}
+    </g>
+  );
+};
+
+// Bunga yang tumbuh lalu bergoyang
+export const Bunga: React.FC<{x: number; y: number; warna?: string; tunda?: number; skala?: number}> = ({x, y, warna = '#F28FA0', tunda = 0, skala = 1}) => {
+  const f = useCurrentFrame();
+  const tumbuh = interpolate(f - tunda, [0, 40], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.6))});
+  const g = Math.sin(f / 20 + x) * 5;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${skala * tumbuh}) rotate(${g})`}>
+      <path d="M 0 0 Q -4 -30 0 -60" stroke="#4E7A3A" strokeWidth={5} fill="none" />
+      <path d="M 0 -26 Q 18 -40 26 -26 Q 12 -20 0 -26 Z" fill="#5E8E46" />
+      {[0, 72, 144, 216, 288].map((r) => (
+        <ellipse key={r} cx={0} cy={-74} rx={9} ry={15} fill={warna} transform={`rotate(${r} 0 -60)`} />
+      ))}
+      <circle cx={0} cy={-60} r={8} fill="#F7D36B" />
+    </g>
+  );
+};
+
+// Pohon iman: batang dan cabang tumbuh, ujung cabang menyala (hadist no. 3)
+const CABANG: [number, number, number, number, number][] = [
+  // x1, y1, x2, y2, tunda
+  [540, 1260, 540, 820, 0],
+  [540, 960, 380, 800, 25], [540, 960, 700, 800, 28],
+  [540, 880, 430, 700, 40], [540, 880, 650, 690, 42],
+  [380, 800, 260, 700, 55], [380, 800, 330, 640, 58],
+  [700, 800, 820, 700, 56], [700, 800, 760, 630, 60],
+  [430, 700, 380, 560, 70], [650, 690, 700, 550, 72],
+  [540, 820, 540, 560, 50], [540, 640, 450, 520, 80], [540, 640, 630, 520, 82],
+  [260, 700, 190, 640, 85], [820, 700, 900, 640, 86],
+];
+
+export const PohonIman: React.FC<{nyala?: number}> = ({nyala = 0}) => {
+  const f = useCurrentFrame();
+  const goyang = Math.sin(f / 40) * 2;
+  return (
+    <g transform={`rotate(${goyang} 540 1260)`}>
+      <ellipse cx={540} cy={1270} rx={260} ry={26} fill="#000" opacity={0.15} />
+      {CABANG.map(([x1, y1, x2, y2, tunda], i) => {
+        const p = interpolate(f - tunda, [0, 30], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.quad)});
+        const lebar = i === 0 ? 46 : i < 5 ? 22 : 13;
+        return (
+          <line key={i} x1={x1} y1={y1} x2={x1 + (x2 - x1) * p} y2={y1 + (y2 - y1) * p} stroke="#6B4A2F" strokeWidth={lebar} strokeLinecap="round" />
+        );
+      })}
+      {/* rimbun daun */}
+      {[[300, 650, 90], [460, 560, 110], [620, 560, 110], [790, 640, 95], [540, 470, 100], [220, 620, 60], [880, 620, 60], [380, 520, 70], [710, 510, 70]].map(([x, y, r], i) => {
+        const p = interpolate(f - 70 - i * 6, [0, 25], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.4))});
+        return <circle key={i} cx={x} cy={y} r={r * p} fill={i % 2 ? '#5E9A4E' : '#4F8A45'} opacity={0.92} />;
+      })}
+      {/* buah cahaya di ujung cabang = cabang-cabang iman */}
+      {CABANG.slice(5).map(([, , x2, y2], i) => {
+        const muncul = interpolate(f - 110 - i * 5, [0, 15], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        const kedip = 0.6 + 0.4 * Math.sin(f / 10 + i);
+        const kuat = Math.max(muncul * kedip, nyala);
+        return (
+          <g key={i} opacity={kuat}>
+            <circle cx={x2} cy={y2 - 20} r={26} fill="#FFE39A" opacity={0.35} />
+            <circle cx={x2} cy={y2 - 20} r={11} fill="#FFF3C8" />
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+// Api unggun berkobar (hadist no. 4)
+export const ApiUnggun: React.FC<{x: number; y: number}> = ({x, y}) => {
+  const f = useCurrentFrame();
+  const k = (i: number) => 1 + Math.sin(f / 3 + i) * 0.12 + Math.sin(f / 7.3 + i * 2) * 0.08;
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <defs>
+        <radialGradient id="cahayaApi" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stopColor="#FFB45C" stopOpacity={0.55} />
+          <stop offset="1" stopColor="#FFB45C" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      <circle cx={0} cy={-40} r={260 * k(0)} fill="url(#cahayaApi)" />
+      <path d="M -60 10 L 60 -10 M -60 -10 L 60 10" stroke="#5B3A22" strokeWidth={16} strokeLinecap="round" />
+      <path d={`M -40 0 Q -50 ${-60 * k(1)} 0 ${-120 * k(2)} Q 50 ${-60 * k(3)} 40 0 Z`} fill="#F07A2B" />
+      <path d={`M -24 0 Q -30 ${-40 * k(4)} 0 ${-80 * k(5)} Q 30 ${-40 * k(6)} 24 0 Z`} fill="#FFC145" />
+      <path d={`M -10 0 Q -12 ${-20 * k(7)} 0 ${-40 * k(8)} Q 12 ${-20 * k(9)} 10 0 Z`} fill="#FFF1B0" />
+      {/* percikan api */}
+      {[0, 1, 2, 3, 4].map((i) => {
+        const t = ((f + i * 17) % 60) / 60;
+        return <circle key={i} cx={Math.sin(i * 3 + t * 4) * 30} cy={-60 - t * 200} r={4} fill="#FFD27A" opacity={1 - t} />;
+      })}
+    </g>
+  );
+};
+
+// Jendela bercahaya hangat (hadist no. 5)
+export const Jendela: React.FC<{x: number; y: number; w?: number; h?: number}> = ({x, y, w = 90, h = 110}) => {
+  const f = useCurrentFrame();
+  const kedip = 0.85 + Math.sin(f / 9) * 0.07;
+  return (
+    <g>
+      <rect x={x - 30} y={y - 30} width={w + 60} height={h + 60} rx={30} fill="#FFCF7A" opacity={0.18 * kedip} />
+      <rect x={x} y={y} width={w} height={h} rx={w / 2} fill="#FFD98E" opacity={kedip} />
+      <path d={`M ${x + w / 2} ${y + 6} V ${y + h} M ${x} ${y + h * 0.55} H ${x + w}`} stroke="#5A4A5E" strokeWidth={6} />
     </g>
   );
 };
