@@ -1,0 +1,73 @@
+{
+  "_catatan": "PERHATIAN: terjemah Indonesia (terjemah_id) dan makna ditulis oleh AI (Claude), BUKAN dari sumber resmi. Wajib diperiksa oleh ustadz/ahli sebelum dipublikasikan.",
+  "kitab": "Riyadus Shalihin (Imam An-Nawawi)",
+  "sumber_data": "github.com/AhmedBaset/hadith-json — db/by_chapter/other_books/riyad_assalihin/1.json",
+  "kriteria": "5 hadist pertama di bab 1 yang teks Arabnya <= 250 karakter",
+  "hadist": [
+    {
+      "nomor": 1,
+      "id_dataset": 1,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Ibnu 'Umar radhiyallahu 'anhuma",
+      "perawi_en": "Ibn 'Umar (May Allah be pleased with them) reported:",
+      "sumber": "Muttafaq 'alaih (Bukhari & Muslim)",
+      "arab": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم مر على رجل من الأنصار وهو يعظ أخاه في الحياء، فقال رسول الله صلى الله عليه وسلم: \"دعه فإن الحياء من الإيمان\" ((متفق عليه)).",
+      "terjemah_en": "Messenger of Allah (ﷺ) passed by a man of the Ansar who was admonishing his brother regarding shyness. Messenger of Allah (ﷺ) said, \"Leave him alone, for modesty is a part of Iman.\"",
+      "terjemah_id": "Rasulullah ﷺ melewati seorang laki-laki Anshar yang sedang menasihati saudaranya tentang rasa malu. Rasulullah ﷺ bersabda: \"Biarkan dia, karena malu itu sebagian dari iman.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Rasa malu untuk berbuat buruk adalah bagian dari iman. Jadi, jangan mencela orang yang punya rasa malu."
+    },
+    {
+      "nomor": 2,
+      "id_dataset": 2,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Imran bin Hushain radhiyallahu 'anhuma",
+      "perawi_en": "'Imran bin Husain (May Allah be pleased with them) reported:",
+      "sumber": "Muttafaq 'alaih; tambahan riwayat Muslim",
+      "arab": "وعن عمران بن حصين، رضي الله عنهما، قال: قال رسول الله صلى الله عليه وسلم: “ الحياء لا يأتى إلا بخير” ((متفق عليه)). وفي رواية لمسلم” \"الحياءه خير كله”أوقال: “الحياء كله خير\".",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"Shyness does not bring anything except good.\".In a narration of Muslim: Messenger of Allah (ﷺ) said, \"All of shyness is good.\"",
+      "terjemah_id": "Rasulullah ﷺ bersabda: \"Malu itu tidak mendatangkan apa pun kecuali kebaikan.\" Dalam riwayat Muslim: \"Malu itu seluruhnya baik.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Rasa malu selalu membawa kebaikan. Malu menjaga kita dari perbuatan yang tidak pantas."
+    },
+    {
+      "nomor": 3,
+      "id_dataset": 3,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih (Bukhari & Muslim)",
+      "arab": "وعن أبى هريرة رضي الله عنه، أن رسول الله صلى الله عليه وسلم قال: “الإيمان بضع وسبعون، أو بضع وستون شعبة، فأفضلها قول لا إله إلا الله، وأدناها إماطة الأذى عن الطريق، والحياء شعبة من الإيمان” ((متفق عليه)).",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"Iman has sixty odd or seventy odd branches. The uppermost of all these is the Testimony of Faith: 'La ilaha illallah' (there is no true god except Allah) while the least of them is the removal of harmful object from the road. And shyness is a branch of Iman.\"",
+      "terjemah_id": "Rasulullah ﷺ bersabda: \"Iman itu tujuh puluh lebih atau enam puluh lebih cabang. Yang paling utama adalah ucapan Laa ilaaha illallah, dan yang paling rendah adalah menyingkirkan gangguan dari jalan. Dan malu adalah salah satu cabang iman.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Iman punya banyak cabang, dari kalimat tauhid sampai menyingkirkan gangguan di jalan. Rasa malu juga termasuk salah satu cabangnya."
+    },
+    {
+      "nomor": 4,
+      "id_dataset": 4,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Abu Sa'id Al-Khudri radhiyallahu 'anhu",
+      "perawi_en": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih (Bukhari & Muslim)",
+      "arab": "وعن أبي سعيد الخدري رضي الله عنه، قال: كان رسول الله صلى الله عليه وسلم أشد حياء من العذراء في خدرها، فإذا رأى شيئياً يكرهه عرفناه في وجهه. ((متفق عليه)).",
+      "terjemah_en": "Messenger of Allah (ﷺ) was even shier than a virgin behind her veil. When he saw something which he disliked, we could perceive it on his face.",
+      "terjemah_id": "Rasulullah ﷺ lebih pemalu daripada seorang gadis di balik tirainya. Jika beliau melihat sesuatu yang tidak beliau sukai, kami bisa mengetahuinya dari wajah beliau.",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Nabi ﷺ adalah orang yang sangat pemalu dan lembut. Kita bisa meneladani beliau dengan menjaga sikap dan perasaan."
+    },
+    {
+      "nomor": 5,
+      "id_dataset": 5,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Abu Sa'id Al-Khudri radhiyallahu 'anhu",
+      "perawi_en": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:",
+      "sumber": "HR. Muslim",
+      "arab": "عن أبى سعيد الخدرى رضي الله عنه قال: قال رسول الله صلى الله عليه وسلم: \"إن من شر الناس عند الله منزلة يوم القيامة الرجل يفضي إلى المرأة وتفضي إليه ثم ينشر سرها\" ((رواه مسلم)).",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"The most evil of the people to Allah on the Day of Resurrection will be the man who consorts with his wife and then publicizes her secret.\"",
+      "terjemah_id": "Rasulullah ﷺ bersabda: \"Sesungguhnya di antara manusia yang paling buruk kedudukannya di sisi Allah pada hari kiamat adalah seorang suami yang bergaul dengan istrinya dan istrinya bergaul dengannya, lalu ia menyebarkan rahasia istrinya.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Suami dan istri wajib saling menjaga rahasia. Menyebarkan rahasia pasangan adalah perbuatan yang sangat buruk di sisi Allah."
+    }
+  ]
+}

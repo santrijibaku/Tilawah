@@ -1,0 +1,38 @@
+import {continueRender, delayRender, staticFile} from 'remotion';
+
+// Font disimpan lokal di public/fonts agar render tidak butuh internet.
+const ARABIC_RANGE = 'U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFC, U+200C-200F';
+const LATIN_RANGE = 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122';
+
+const faces: Array<[string, string, string, string]> = [
+  ['Amiri', 'fonts/amiri-arabic-400-normal.woff2', '400', ARABIC_RANGE],
+  ['Amiri', 'fonts/amiri-arabic-700-normal.woff2', '700', ARABIC_RANGE],
+  ['Amiri', 'fonts/amiri-latin-400-normal.woff2', '400', LATIN_RANGE],
+  ['Amiri', 'fonts/amiri-latin-700-normal.woff2', '700', LATIN_RANGE],
+  ['Inter', 'fonts/inter-latin-400-normal.woff2', '400', LATIN_RANGE],
+  ['Inter', 'fonts/inter-latin-600-normal.woff2', '600', LATIN_RANGE],
+  ['Inter', 'fonts/inter-latin-800-normal.woff2', '800', LATIN_RANGE],
+];
+
+let started = false;
+export const loadFonts = () => {
+  if (started || typeof document === 'undefined') return;
+  started = true;
+  const handle = delayRender('Memuat font Amiri & Inter');
+  Promise.all(
+    faces.map(([family, file, weight, unicodeRange]) => {
+      const face = new FontFace(family, `url(${staticFile(file)}) format('woff2')`, {weight, unicodeRange});
+      document.fonts.add(face);
+      return face.load();
+    }),
+  )
+    .then(() => continueRender(handle))
+    .catch((err) => {
+      console.error(err);
+      continueRender(handle);
+    });
+};
+
+export const ARABIC_FONT = 'Amiri, serif';
+// ﷺ tidak ada di Inter, jadi jatuh ke Amiri.
+export const TEXT_FONT = 'Inter, Amiri, sans-serif';
