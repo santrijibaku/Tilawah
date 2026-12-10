@@ -44,12 +44,15 @@ const daftar = arab.ayahs.map((a, i) => ({
 // Di semua surah selain Al-Fatihah (1) dan At-Taubah (9), teks ayat 1 diawali
 // basmalah, tapi audionya tidak. Jadi basmalah dijadikan bagian tersendiri
 // di awal video dengan audio basmalah milik Al-Fatihah ayat 1.
-if (nomor !== 1 && nomor !== 9 && daftar[0].arab.startsWith(BASMALAH)) {
+// (Dibandingkan setelah dinormalkan, karena urutan tanda harakat seperti
+// syaddah + fathah bisa berbeda walau tampilannya sama.)
+const awalBasmalah = (t) => t.normalize('NFC').startsWith(BASMALAH.normalize('NFC'));
+if (nomor !== 1 && nomor !== 9 && awalBasmalah(daftar[0].arab)) {
   daftar[0].arab = daftar[0].arab.slice(BASMALAH.length).trim();
   daftar.unshift({
     nomorAyat: 0,
     arab: BASMALAH,
-    terjemah: 'Dengan nama Allah Yang Maha Pengasih, Maha Penyayang.',
+    terjemah: 'Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang.',
     audio: 'basmalah.mp3',
     urlAudio: urlAudio(1, 1),
   });
