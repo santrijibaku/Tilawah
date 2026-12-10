@@ -1,0 +1,96 @@
+"""Buat caption & tagar untuk setiap video (Instagram, Facebook, TikTok, Threads).
+Data diambil dari src/hadist.json; judul pembuka & tagar topik di bawah."""
+import json, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+data = json.load(open(f"{ROOT}/src/hadist.json", encoding="utf-8"))["hadist"]
+
+# nomor: (judul pembuka, [tagar topik])
+TOPIK = {
+    1: ("Jangan remehkan orang yang pemalu 🌿", ["malu", "rasamalu", "imanislam", "akhlakmulia"]),
+    2: ("Malu itu tidak pernah membawa keburukan 🤍", ["malu", "rasamalu", "akhlakmulia", "kebaikan"]),
+    3: ("Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳", ["cabangiman", "iman", "tauhid", "lailahaillallah"]),
+    4: ("Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸", ["akhlaknabi", "malu", "teladanrasulullah", "sirahnabawiyah"]),
+    5: ("Rahasia rumah tangga itu amanah, bukan konten 🏠", ["rumahtangga", "suamiistri", "rahasiapasangan", "keluargasakinah"]),
+    6: ("Tiga tanda munafik, semoga kita dijauhkan 🕯️", ["tandamunafik", "jujur", "amanah", "tepatijanji"]),
+    7: ("Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙", ["qiyamullail", "shalatmalam", "istiqomah", "amalrutin"]),
+    8: ("Separuh kurma pun bisa menyelamatkan 🌴", ["sedekah", "sedekahsubuh", "berbagi", "kurma"]),
+    9: ("Sedekah yang tidak butuh uang 💬", ["kalimatthayyibah", "sedekah", "jagalisan", "katakatabaik"]),
+    10: ("Kebaikan paling ringan: wajah yang berseri ☀️", ["senyum", "senyumitusedekah", "kebaikankecil", "ukhuwah"]),
+    11: ("Cara Rasulullah ﷺ bicara agar dipahami 🗣️", ["caraberbicara", "komunikasi", "salam", "akhlaknabi"]),
+    12: ("Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨", ["caraberbicara", "komunikasi", "adabbicara", "akhlaknabi"]),
+    13: ("Pesan Rasulullah ﷺ di Haji Wada' 🕋", ["hajiwada", "persaudaraan", "ukhuwahislamiyah", "persatuanumat"]),
+    14: ("Tanda orang faham agama: shalat panjang, khutbah singkat 🕌", ["shalat", "khutbahjumat", "khusyuk", "faqih"]),
+    15: ("Nasihat yang membuat mata menangis 💧", ["sunnah", "khulafaurrasyidin", "nasihat", "takwa"]),
+    16: ("Rasulullah ﷺ lebih banyak tersenyum 😊", ["senyum", "akhlaknabi", "sunnahsenyum", "ceria"]),
+    17: ("Tiga tanda orang beriman dalam pergaulan 🤝", ["memuliakantamu", "silaturahim", "jagalisan", "diamituemas"]),
+    18: ("Wanita yang dijanjikan rumah mutiara di surga 💎", ["khadijah", "ummulmukminin", "wanitasurga", "istrisalehah"]),
+    19: ("Doa melepas orang yang bepergian 🐪", ["doasafar", "doamusafir", "doaharian", "safar"]),
+    20: ("Sunnah hari raya yang sering terlupa 🌙", ["idulfitri", "iduladha", "sunnahhariraya", "lebaran"]),
+    21: ("Masuk lewat satu jalan, keluar lewat jalan lain 🏔️", ["sunnahsafar", "makkah", "safar", "sirahnabawiyah"]),
+    22: ("Kanan atau kiri, apa bedanya? 👣", ["dahulukankanan", "tayammun", "sunnahharian", "adabharian"]),
+    23: ("Tangan kanan dan kiri punya tugasnya masing-masing ✋", ["tangankanan", "adabmakan", "kebersihan", "sunnahharian"]),
+    24: ("Mendahulukan kanan, bahkan sampai akhir hayat 🤍", ["jenazah", "memandikanjenazah", "fikihjenazah", "zainab"]),
+    25: ("Pakai sandal: kanan dulu atau kiri dulu? 🩴", ["adabmemakaisandal", "dahulukankanan", "sunnahharian", "sunnahkecil"]),
+    26: ("Makan, minum, berpakaian: pakai tangan yang mana? 🥛", ["tangankanan", "adabmakan", "adabberpakaian", "sunnahharian"]),
+    27: ("Saat wudhu, mana yang dibasuh dulu? 💦", ["wudhu", "tatacarawudhu", "dahulukankanan", "thaharah"]),
+    28: ("Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋", ["haji", "mina", "manasikhaji", "tahallul"]),
+    29: ("Tiga adab makan dalam satu nasihat 🍽️", ["adabmakan", "bismillah", "makantangankanan", "adabanak"]),
+    30: ("Lupa baca bismillah sebelum makan? Ini doanya 🤲", ["doamakan", "bismillah", "adabmakan", "doaharian"]),
+}
+UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
+        "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]
+
+def tagar(daftar):
+    return " ".join("#" + t for t in daftar)
+
+def rapi(t):
+    return re.sub(r"\s+", " ", t).strip()
+
+def sumber(h):
+    return rapi(h["sumber"].replace("Muttafaq 'alaih", "Muttafaq 'alaih"))
+
+semua = ["# Caption & Tagar Video Hadist (santri_langit.id)\n",
+         "Satu bagian per video. Salin blok yang sesuai platform.\n",
+         "Catatan: teks dibuat dengan bantuan AI. Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.\n"]
+
+for h in data:
+    n = h["nomor"]
+    judul, topik = TOPIK[n]
+    arti = rapi(h["sabda_arti"])
+    if not arti.startswith('"'):
+        arti = f'"{arti}"'
+    rujukan = f"({rapi(h['perawi'])} · {sumber(h)})"
+    poin = "\n".join("✅ " + p for p in h["pelajaran"])
+    arab = rapi(h["sabda_arab"])
+
+    ig = (f"{judul}\n\n{arab}\n\n{arti}\n{rujukan}\n\n{rapi(h['makna'])}\n\n"
+          f"Pelajaran:\n{poin}\n\n"
+          f"Simpan video ini & bagikan ke orang yang kamu sayang 🤍\n"
+          f"📖 Seri Riyadus Shalihin #{n}\n\n"
+          f"{tagar(topik + UMUM)}")
+    fb = (f"{judul}\n\n{arti}\n{rujukan}\n\n{rapi(h['makna'])}\n\n"
+          f"Pelajaran:\n{poin}\n\n"
+          f"Bagikan, semoga jadi amal jariyah 🤍\n📖 Seri Riyadus Shalihin #{n}\n\n"
+          f"{tagar(topik[:2] + ['hadist', 'riyadusshalihin', 'santrilangit'])}")
+    tt = (f"{judul}\n{arti}\n{rujukan}\n\n{poin}\n\n"
+          f"Simpan & bagikan 🤍\n\n"
+          f"{tagar(topik[:3] + ['hadist', 'hadistnabi', 'islam', 'fyp', 'dakwahislam'])}")
+    th = f"{judul}\n\n{arti}\n{rujukan}\n\n{poin}\n\n#{topik[0]}"
+    if len(th) > 500:
+        th = f"{judul}\n\n{arti}\n{rujukan}\n\n#{topik[0]}"
+
+    blok = (f"## Video {n}: {judul}\n\n"
+            f"### Instagram\n```\n{ig}\n```\n\n"
+            f"### Facebook\n```\n{fb}\n```\n\n"
+            f"### TikTok\n```\n{tt}\n```\n\n"
+            f"### Threads (maks. 500 huruf, 1 tagar)\n```\n{th}\n```\n")
+    semua.append(blok)
+    with open(f"{ROOT}/caption/video-{n:02d}.txt", "w", encoding="utf-8") as f:
+        f.write(f"VIDEO {n}: {judul}\nFile video: out/hadist-{n}-kisah.mp4\n\n"
+                f"===== INSTAGRAM =====\n{ig}\n\n===== FACEBOOK =====\n{fb}\n\n"
+                f"===== TIKTOK =====\n{tt}\n\n===== THREADS =====\n{th}\n")
+
+with open(f"{ROOT}/caption/SEMUA-CAPTION.md", "w", encoding="utf-8") as f:
+    f.write("\n".join(semua))
+print(f"{len(data)} video selesai")

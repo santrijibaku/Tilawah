@@ -1,0 +1,2195 @@
+# Caption & Tagar Video Hadist (santri_langit.id)
+
+Satu bagian per video. Salin blok yang sesuai platform.
+
+Catatan: teks dibuat dengan bantuan AI. Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.
+
+## Video 1: Jangan remehkan orang yang pemalu 🌿
+
+### Instagram
+```
+Jangan remehkan orang yang pemalu 🌿
+
+دَعْهُ، فَإِنَّ الْحَيَاءَ مِنَ الْإِيمَانِ
+
+"Biarkan dia, karena malu itu sebagian dari iman."
+(Ibnu 'Umar radhiyallahu 'anhuma · Muttafaq 'alaih (Bukhari & Muslim))
+
+Rasa malu untuk berbuat buruk adalah bagian dari iman. Jadi, jangan mencela orang yang punya rasa malu.
+
+Pelajaran:
+✅ Malu itu bagian dari iman
+✅ Malu menjaga dari perbuatan buruk
+✅ Jangan mencela orang yang pemalu
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #1
+
+#malu #rasamalu #imanislam #akhlakmulia #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Jangan remehkan orang yang pemalu 🌿
+
+"Biarkan dia, karena malu itu sebagian dari iman."
+(Ibnu 'Umar radhiyallahu 'anhuma · Muttafaq 'alaih (Bukhari & Muslim))
+
+Rasa malu untuk berbuat buruk adalah bagian dari iman. Jadi, jangan mencela orang yang punya rasa malu.
+
+Pelajaran:
+✅ Malu itu bagian dari iman
+✅ Malu menjaga dari perbuatan buruk
+✅ Jangan mencela orang yang pemalu
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #1
+
+#malu #rasamalu #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Jangan remehkan orang yang pemalu 🌿
+"Biarkan dia, karena malu itu sebagian dari iman."
+(Ibnu 'Umar radhiyallahu 'anhuma · Muttafaq 'alaih (Bukhari & Muslim))
+
+✅ Malu itu bagian dari iman
+✅ Malu menjaga dari perbuatan buruk
+✅ Jangan mencela orang yang pemalu
+
+Simpan & bagikan 🤍
+
+#malu #rasamalu #imanislam #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Jangan remehkan orang yang pemalu 🌿
+
+"Biarkan dia, karena malu itu sebagian dari iman."
+(Ibnu 'Umar radhiyallahu 'anhuma · Muttafaq 'alaih (Bukhari & Muslim))
+
+✅ Malu itu bagian dari iman
+✅ Malu menjaga dari perbuatan buruk
+✅ Jangan mencela orang yang pemalu
+
+#malu
+```
+
+## Video 2: Malu itu tidak pernah membawa keburukan 🤍
+
+### Instagram
+```
+Malu itu tidak pernah membawa keburukan 🤍
+
+الْحَيَاءُ لَا يَأْتِي إِلَّا بِخَيْرٍ
+
+"Malu itu tidak datang kecuali dengan kebaikan."
+('Imran bin Hushain radhiyallahu 'anhuma · Muttafaq 'alaih; tambahan riwayat Muslim)
+
+Rasa malu selalu membawa kebaikan. Malu menjaga kita dari perbuatan yang tidak pantas.
+
+Pelajaran:
+✅ Malu selalu membawa kebaikan
+✅ Malu menahan dari yang tidak pantas
+✅ Jaga rasa malu, jangan dibuang
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #2
+
+#malu #rasamalu #akhlakmulia #kebaikan #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Malu itu tidak pernah membawa keburukan 🤍
+
+"Malu itu tidak datang kecuali dengan kebaikan."
+('Imran bin Hushain radhiyallahu 'anhuma · Muttafaq 'alaih; tambahan riwayat Muslim)
+
+Rasa malu selalu membawa kebaikan. Malu menjaga kita dari perbuatan yang tidak pantas.
+
+Pelajaran:
+✅ Malu selalu membawa kebaikan
+✅ Malu menahan dari yang tidak pantas
+✅ Jaga rasa malu, jangan dibuang
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #2
+
+#malu #rasamalu #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Malu itu tidak pernah membawa keburukan 🤍
+"Malu itu tidak datang kecuali dengan kebaikan."
+('Imran bin Hushain radhiyallahu 'anhuma · Muttafaq 'alaih; tambahan riwayat Muslim)
+
+✅ Malu selalu membawa kebaikan
+✅ Malu menahan dari yang tidak pantas
+✅ Jaga rasa malu, jangan dibuang
+
+Simpan & bagikan 🤍
+
+#malu #rasamalu #akhlakmulia #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Malu itu tidak pernah membawa keburukan 🤍
+
+"Malu itu tidak datang kecuali dengan kebaikan."
+('Imran bin Hushain radhiyallahu 'anhuma · Muttafaq 'alaih; tambahan riwayat Muslim)
+
+✅ Malu selalu membawa kebaikan
+✅ Malu menahan dari yang tidak pantas
+✅ Jaga rasa malu, jangan dibuang
+
+#malu
+```
+
+## Video 3: Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳
+
+### Instagram
+```
+Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳
+
+الْإِيمَانُ بِضْعٌ وَسَبْعُونَ أَوْ بِضْعٌ وَسِتُّونَ شُعْبَةً، فَأَفْضَلُهَا قَوْلُ لَا إِلَهَ إِلَّا اللَّهُ، وَأَدْنَاهَا إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ، وَالْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ
+
+"Iman itu 70-an atau 60-an cabang. Yang paling utama: Laa ilaaha illallah. Yang paling rendah: menyingkirkan gangguan dari jalan. Dan malu adalah cabang iman."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+
+Iman punya banyak cabang, dari kalimat tauhid sampai menyingkirkan gangguan di jalan. Rasa malu juga termasuk salah satu cabangnya.
+
+Pelajaran:
+✅ Tertinggi: Laa ilaaha illallah
+✅ Singkirkan gangguan dari jalan
+✅ Malu juga cabang iman
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #3
+
+#cabangiman #iman #tauhid #lailahaillallah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳
+
+"Iman itu 70-an atau 60-an cabang. Yang paling utama: Laa ilaaha illallah. Yang paling rendah: menyingkirkan gangguan dari jalan. Dan malu adalah cabang iman."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+
+Iman punya banyak cabang, dari kalimat tauhid sampai menyingkirkan gangguan di jalan. Rasa malu juga termasuk salah satu cabangnya.
+
+Pelajaran:
+✅ Tertinggi: Laa ilaaha illallah
+✅ Singkirkan gangguan dari jalan
+✅ Malu juga cabang iman
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #3
+
+#cabangiman #iman #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳
+"Iman itu 70-an atau 60-an cabang. Yang paling utama: Laa ilaaha illallah. Yang paling rendah: menyingkirkan gangguan dari jalan. Dan malu adalah cabang iman."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+
+✅ Tertinggi: Laa ilaaha illallah
+✅ Singkirkan gangguan dari jalan
+✅ Malu juga cabang iman
+
+Simpan & bagikan 🤍
+
+#cabangiman #iman #tauhid #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳
+
+"Iman itu 70-an atau 60-an cabang. Yang paling utama: Laa ilaaha illallah. Yang paling rendah: menyingkirkan gangguan dari jalan. Dan malu adalah cabang iman."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+
+✅ Tertinggi: Laa ilaaha illallah
+✅ Singkirkan gangguan dari jalan
+✅ Malu juga cabang iman
+
+#cabangiman
+```
+
+## Video 4: Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸
+
+### Instagram
+```
+Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸
+
+كَانَ رَسُولُ اللَّهِ ﷺ أَشَدَّ حَيَاءً مِنَ الْعَذْرَاءِ فِي خِدْرِهَا
+
+"Rasulullah ﷺ lebih pemalu daripada seorang gadis di balik tirainya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+
+Nabi ﷺ adalah orang yang sangat pemalu dan lembut. Kita bisa meneladani beliau dengan menjaga sikap dan perasaan.
+
+Pelajaran:
+✅ Nabi ﷺ sangat pemalu
+✅ Malu membuat beliau lembut
+✅ Teladani: jaga sikap & perasaan
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #4
+
+#akhlaknabi #malu #teladanrasulullah #sirahnabawiyah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸
+
+"Rasulullah ﷺ lebih pemalu daripada seorang gadis di balik tirainya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+
+Nabi ﷺ adalah orang yang sangat pemalu dan lembut. Kita bisa meneladani beliau dengan menjaga sikap dan perasaan.
+
+Pelajaran:
+✅ Nabi ﷺ sangat pemalu
+✅ Malu membuat beliau lembut
+✅ Teladani: jaga sikap & perasaan
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #4
+
+#akhlaknabi #malu #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸
+"Rasulullah ﷺ lebih pemalu daripada seorang gadis di balik tirainya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+
+✅ Nabi ﷺ sangat pemalu
+✅ Malu membuat beliau lembut
+✅ Teladani: jaga sikap & perasaan
+
+Simpan & bagikan 🤍
+
+#akhlaknabi #malu #teladanrasulullah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸
+
+"Rasulullah ﷺ lebih pemalu daripada seorang gadis di balik tirainya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+
+✅ Nabi ﷺ sangat pemalu
+✅ Malu membuat beliau lembut
+✅ Teladani: jaga sikap & perasaan
+
+#akhlaknabi
+```
+
+## Video 5: Rahasia rumah tangga itu amanah, bukan konten 🏠
+
+### Instagram
+```
+Rahasia rumah tangga itu amanah, bukan konten 🏠
+
+إِنَّ مِنْ شَرِّ النَّاسِ عِنْدَ اللَّهِ مَنْزِلَةً يَوْمَ الْقِيَامَةِ الرَّجُلَ يُفْضِي إِلَى الْمَرْأَةِ وَتُفْضِي إِلَيْهِ ثُمَّ يَنْشُرُ سِرَّهَا
+
+"...lalu ia menyebarkan rahasia istrinya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · HR. Muslim)
+
+Suami dan istri wajib saling menjaga rahasia. Menyebarkan rahasia pasangan adalah perbuatan yang sangat buruk di sisi Allah.
+
+Pelajaran:
+✅ Rahasia rumah tangga = amanah
+✅ Jangan diumbar, termasuk di medsos
+✅ Suami istri saling menjaga
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #5
+
+#rumahtangga #suamiistri #rahasiapasangan #keluargasakinah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rahasia rumah tangga itu amanah, bukan konten 🏠
+
+"...lalu ia menyebarkan rahasia istrinya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · HR. Muslim)
+
+Suami dan istri wajib saling menjaga rahasia. Menyebarkan rahasia pasangan adalah perbuatan yang sangat buruk di sisi Allah.
+
+Pelajaran:
+✅ Rahasia rumah tangga = amanah
+✅ Jangan diumbar, termasuk di medsos
+✅ Suami istri saling menjaga
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #5
+
+#rumahtangga #suamiistri #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Rahasia rumah tangga itu amanah, bukan konten 🏠
+"...lalu ia menyebarkan rahasia istrinya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · HR. Muslim)
+
+✅ Rahasia rumah tangga = amanah
+✅ Jangan diumbar, termasuk di medsos
+✅ Suami istri saling menjaga
+
+Simpan & bagikan 🤍
+
+#rumahtangga #suamiistri #rahasiapasangan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Rahasia rumah tangga itu amanah, bukan konten 🏠
+
+"...lalu ia menyebarkan rahasia istrinya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · HR. Muslim)
+
+✅ Rahasia rumah tangga = amanah
+✅ Jangan diumbar, termasuk di medsos
+✅ Suami istri saling menjaga
+
+#rumahtangga
+```
+
+## Video 6: Tiga tanda munafik, semoga kita dijauhkan 🕯️
+
+### Instagram
+```
+Tiga tanda munafik, semoga kita dijauhkan 🕯️
+
+آيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ
+
+"Tanda munafik ada tiga: bila bicara ia dusta, bila berjanji ia ingkar, bila dipercaya ia khianat."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Dusta, ingkar janji, dan khianat adalah sifat orang munafik. Seorang muslim harus menjauhinya walaupun rajin ibadah.
+
+Pelajaran:
+✅ Jujur saat bicara
+✅ Tepati janji, sekecil apa pun
+✅ Jaga amanah yang dititipkan
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #6
+
+#tandamunafik #jujur #amanah #tepatijanji #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tiga tanda munafik, semoga kita dijauhkan 🕯️
+
+"Tanda munafik ada tiga: bila bicara ia dusta, bila berjanji ia ingkar, bila dipercaya ia khianat."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Dusta, ingkar janji, dan khianat adalah sifat orang munafik. Seorang muslim harus menjauhinya walaupun rajin ibadah.
+
+Pelajaran:
+✅ Jujur saat bicara
+✅ Tepati janji, sekecil apa pun
+✅ Jaga amanah yang dititipkan
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #6
+
+#tandamunafik #jujur #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Tiga tanda munafik, semoga kita dijauhkan 🕯️
+"Tanda munafik ada tiga: bila bicara ia dusta, bila berjanji ia ingkar, bila dipercaya ia khianat."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Jujur saat bicara
+✅ Tepati janji, sekecil apa pun
+✅ Jaga amanah yang dititipkan
+
+Simpan & bagikan 🤍
+
+#tandamunafik #jujur #amanah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Tiga tanda munafik, semoga kita dijauhkan 🕯️
+
+"Tanda munafik ada tiga: bila bicara ia dusta, bila berjanji ia ingkar, bila dipercaya ia khianat."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Jujur saat bicara
+✅ Tepati janji, sekecil apa pun
+✅ Jaga amanah yang dititipkan
+
+#tandamunafik
+```
+
+## Video 7: Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙
+
+### Instagram
+```
+Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙
+
+يَا عَبْدَ اللَّهِ، لَا تَكُنْ مِثْلَ فُلَانٍ، كَانَ يَقُومُ اللَّيْلَ فَتَرَكَ قِيَامَ اللَّيْلِ
+
+"Wahai Abdullah, jangan seperti si fulan: dulu ia shalat malam, lalu meninggalkannya."
+('Abdullah bin 'Amr radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Kebaikan yang sudah dimulai sebaiknya dijaga terus. Lebih baik amal sedikit tapi rutin daripada banyak lalu ditinggalkan.
+
+Pelajaran:
+✅ Sedikit asal rutin
+✅ Jaga kebaikan yang sudah dimulai
+✅ Mulai lagi, walau dua rakaat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #7
+
+#qiyamullail #shalatmalam #istiqomah #amalrutin #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙
+
+"Wahai Abdullah, jangan seperti si fulan: dulu ia shalat malam, lalu meninggalkannya."
+('Abdullah bin 'Amr radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Kebaikan yang sudah dimulai sebaiknya dijaga terus. Lebih baik amal sedikit tapi rutin daripada banyak lalu ditinggalkan.
+
+Pelajaran:
+✅ Sedikit asal rutin
+✅ Jaga kebaikan yang sudah dimulai
+✅ Mulai lagi, walau dua rakaat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #7
+
+#qiyamullail #shalatmalam #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙
+"Wahai Abdullah, jangan seperti si fulan: dulu ia shalat malam, lalu meninggalkannya."
+('Abdullah bin 'Amr radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+✅ Sedikit asal rutin
+✅ Jaga kebaikan yang sudah dimulai
+✅ Mulai lagi, walau dua rakaat
+
+Simpan & bagikan 🤍
+
+#qiyamullail #shalatmalam #istiqomah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙
+
+"Wahai Abdullah, jangan seperti si fulan: dulu ia shalat malam, lalu meninggalkannya."
+('Abdullah bin 'Amr radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+✅ Sedikit asal rutin
+✅ Jaga kebaikan yang sudah dimulai
+✅ Mulai lagi, walau dua rakaat
+
+#qiyamullail
+```
+
+## Video 8: Separuh kurma pun bisa menyelamatkan 🌴
+
+### Instagram
+```
+Separuh kurma pun bisa menyelamatkan 🌴
+
+اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ، فَمَنْ لَمْ يَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ
+
+"Jagalah dirimu dari neraka, walau dengan separuh kurma. Jika tak punya, dengan kata yang baik."
+('Adi bin Hatim radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Sedekah sekecil apa pun bisa menjadi pelindung dari api neraka. Jika tidak punya harta, kata-kata yang baik pun bernilai sedekah.
+
+Pelajaran:
+✅ Sedekah tak harus besar
+✅ Yang kecil pun bisa menyelamatkan
+✅ Tak punya? Beri kata yang baik
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #8
+
+#sedekah #sedekahsubuh #berbagi #kurma #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Separuh kurma pun bisa menyelamatkan 🌴
+
+"Jagalah dirimu dari neraka, walau dengan separuh kurma. Jika tak punya, dengan kata yang baik."
+('Adi bin Hatim radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Sedekah sekecil apa pun bisa menjadi pelindung dari api neraka. Jika tidak punya harta, kata-kata yang baik pun bernilai sedekah.
+
+Pelajaran:
+✅ Sedekah tak harus besar
+✅ Yang kecil pun bisa menyelamatkan
+✅ Tak punya? Beri kata yang baik
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #8
+
+#sedekah #sedekahsubuh #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Separuh kurma pun bisa menyelamatkan 🌴
+"Jagalah dirimu dari neraka, walau dengan separuh kurma. Jika tak punya, dengan kata yang baik."
+('Adi bin Hatim radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Sedekah tak harus besar
+✅ Yang kecil pun bisa menyelamatkan
+✅ Tak punya? Beri kata yang baik
+
+Simpan & bagikan 🤍
+
+#sedekah #sedekahsubuh #berbagi #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Separuh kurma pun bisa menyelamatkan 🌴
+
+"Jagalah dirimu dari neraka, walau dengan separuh kurma. Jika tak punya, dengan kata yang baik."
+('Adi bin Hatim radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Sedekah tak harus besar
+✅ Yang kecil pun bisa menyelamatkan
+✅ Tak punya? Beri kata yang baik
+
+#sedekah
+```
+
+## Video 9: Sedekah yang tidak butuh uang 💬
+
+### Instagram
+```
+Sedekah yang tidak butuh uang 💬
+
+وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ
+
+"Dan kata yang baik adalah sedekah."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Setiap kata yang baik bernilai sedekah. Sedekah tidak selalu berupa harta; lisan yang baik pun berpahala.
+
+Pelajaran:
+✅ Sapa dengan salam
+✅ Ucapkan terima kasih & maaf
+✅ Tahan kata yang menyakiti
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #9
+
+#kalimatthayyibah #sedekah #jagalisan #katakatabaik #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Sedekah yang tidak butuh uang 💬
+
+"Dan kata yang baik adalah sedekah."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Setiap kata yang baik bernilai sedekah. Sedekah tidak selalu berupa harta; lisan yang baik pun berpahala.
+
+Pelajaran:
+✅ Sapa dengan salam
+✅ Ucapkan terima kasih & maaf
+✅ Tahan kata yang menyakiti
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #9
+
+#kalimatthayyibah #sedekah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Sedekah yang tidak butuh uang 💬
+"Dan kata yang baik adalah sedekah."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Sapa dengan salam
+✅ Ucapkan terima kasih & maaf
+✅ Tahan kata yang menyakiti
+
+Simpan & bagikan 🤍
+
+#kalimatthayyibah #sedekah #jagalisan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Sedekah yang tidak butuh uang 💬
+
+"Dan kata yang baik adalah sedekah."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Sapa dengan salam
+✅ Ucapkan terima kasih & maaf
+✅ Tahan kata yang menyakiti
+
+#kalimatthayyibah
+```
+
+## Video 10: Kebaikan paling ringan: wajah yang berseri ☀️
+
+### Instagram
+```
+Kebaikan paling ringan: wajah yang berseri ☀️
+
+لَا تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا، وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ
+
+"Jangan remehkan kebaikan sedikit pun, walau bertemu saudaramu dengan wajah berseri."
+(Abu Dzar radhiyallahu 'anhu · HR. Muslim)
+
+Tidak ada kebaikan yang terlalu kecil. Wajah yang ramah dan berseri saat bertemu saudara pun termasuk kebaikan.
+
+Pelajaran:
+✅ Senyum itu kebaikan
+✅ Tak ada kebaikan yang terlalu kecil
+✅ Mulai dari wajah yang ramah
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #10
+
+#senyum #senyumitusedekah #kebaikankecil #ukhuwah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Kebaikan paling ringan: wajah yang berseri ☀️
+
+"Jangan remehkan kebaikan sedikit pun, walau bertemu saudaramu dengan wajah berseri."
+(Abu Dzar radhiyallahu 'anhu · HR. Muslim)
+
+Tidak ada kebaikan yang terlalu kecil. Wajah yang ramah dan berseri saat bertemu saudara pun termasuk kebaikan.
+
+Pelajaran:
+✅ Senyum itu kebaikan
+✅ Tak ada kebaikan yang terlalu kecil
+✅ Mulai dari wajah yang ramah
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #10
+
+#senyum #senyumitusedekah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Kebaikan paling ringan: wajah yang berseri ☀️
+"Jangan remehkan kebaikan sedikit pun, walau bertemu saudaramu dengan wajah berseri."
+(Abu Dzar radhiyallahu 'anhu · HR. Muslim)
+
+✅ Senyum itu kebaikan
+✅ Tak ada kebaikan yang terlalu kecil
+✅ Mulai dari wajah yang ramah
+
+Simpan & bagikan 🤍
+
+#senyum #senyumitusedekah #kebaikankecil #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Kebaikan paling ringan: wajah yang berseri ☀️
+
+"Jangan remehkan kebaikan sedikit pun, walau bertemu saudaramu dengan wajah berseri."
+(Abu Dzar radhiyallahu 'anhu · HR. Muslim)
+
+✅ Senyum itu kebaikan
+✅ Tak ada kebaikan yang terlalu kecil
+✅ Mulai dari wajah yang ramah
+
+#senyum
+```
+
+## Video 11: Cara Rasulullah ﷺ bicara agar dipahami 🗣️
+
+### Instagram
+```
+Cara Rasulullah ﷺ bicara agar dipahami 🗣️
+
+كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ، وَإِذَا أَتَى عَلَى قَوْمٍ فَسَلَّمَ عَلَيْهِمْ سَلَّمَ عَلَيْهِمْ ثَلَاثًا
+
+"Bila beliau berbicara, beliau ulangi tiga kali agar dipahami; bila memberi salam, tiga kali."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+
+Rasulullah ﷺ berbicara dengan cara yang mudah dipahami dan sabar mengulang hal penting. Beliau juga menyebarkan salam dengan sungguh-sungguh.
+
+Pelajaran:
+✅ Bicara agar dipahami
+✅ Ulangi hal penting dengan sabar
+✅ Sebarkan salam dengan hangat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #11
+
+#caraberbicara #komunikasi #salam #akhlaknabi #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Cara Rasulullah ﷺ bicara agar dipahami 🗣️
+
+"Bila beliau berbicara, beliau ulangi tiga kali agar dipahami; bila memberi salam, tiga kali."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+
+Rasulullah ﷺ berbicara dengan cara yang mudah dipahami dan sabar mengulang hal penting. Beliau juga menyebarkan salam dengan sungguh-sungguh.
+
+Pelajaran:
+✅ Bicara agar dipahami
+✅ Ulangi hal penting dengan sabar
+✅ Sebarkan salam dengan hangat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #11
+
+#caraberbicara #komunikasi #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Cara Rasulullah ﷺ bicara agar dipahami 🗣️
+"Bila beliau berbicara, beliau ulangi tiga kali agar dipahami; bila memberi salam, tiga kali."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+
+✅ Bicara agar dipahami
+✅ Ulangi hal penting dengan sabar
+✅ Sebarkan salam dengan hangat
+
+Simpan & bagikan 🤍
+
+#caraberbicara #komunikasi #salam #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Cara Rasulullah ﷺ bicara agar dipahami 🗣️
+
+"Bila beliau berbicara, beliau ulangi tiga kali agar dipahami; bila memberi salam, tiga kali."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+
+✅ Bicara agar dipahami
+✅ Ulangi hal penting dengan sabar
+✅ Sebarkan salam dengan hangat
+
+#caraberbicara
+```
+
+## Video 12: Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
+
+### Instagram
+```
+Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
+
+كَانَ كَلَامُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَلَامًا فَصْلًا يَفْهَمُهُ كُلُّ مَنْ يَسْمَعُهُ
+
+"Ucapan Rasulullah ﷺ jelas dan terang, dipahami setiap orang yang mendengarnya."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+
+Rasulullah ﷺ berbicara dengan jelas, tidak tergesa-gesa dan tidak berbelit. Kita dianjurkan meniru cara beliau agar ucapan kita mudah dipahami.
+
+Pelajaran:
+✅ Bicara jelas & tenang
+✅ Pilih kata yang mudah dipahami
+✅ Sampaikan, jangan membingungkan
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #12
+
+#caraberbicara #komunikasi #adabbicara #akhlaknabi #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
+
+"Ucapan Rasulullah ﷺ jelas dan terang, dipahami setiap orang yang mendengarnya."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+
+Rasulullah ﷺ berbicara dengan jelas, tidak tergesa-gesa dan tidak berbelit. Kita dianjurkan meniru cara beliau agar ucapan kita mudah dipahami.
+
+Pelajaran:
+✅ Bicara jelas & tenang
+✅ Pilih kata yang mudah dipahami
+✅ Sampaikan, jangan membingungkan
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #12
+
+#caraberbicara #komunikasi #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
+"Ucapan Rasulullah ﷺ jelas dan terang, dipahami setiap orang yang mendengarnya."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+
+✅ Bicara jelas & tenang
+✅ Pilih kata yang mudah dipahami
+✅ Sampaikan, jangan membingungkan
+
+Simpan & bagikan 🤍
+
+#caraberbicara #komunikasi #adabbicara #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
+
+"Ucapan Rasulullah ﷺ jelas dan terang, dipahami setiap orang yang mendengarnya."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+
+✅ Bicara jelas & tenang
+✅ Pilih kata yang mudah dipahami
+✅ Sampaikan, jangan membingungkan
+
+#caraberbicara
+```
+
+## Video 13: Pesan Rasulullah ﷺ di Haji Wada' 🕋
+
+### Instagram
+```
+Pesan Rasulullah ﷺ di Haji Wada' 🕋
+
+لَا تَرْجِعُوا بَعْدِي كُفَّارًا يَضْرِبُ بَعْضُكُمْ رِقَابَ بَعْضٍ
+
+"Jangan kembali kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain."
+(Jarir bin 'Abdillah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Rasulullah ﷺ berpesan agar kaum muslimin tidak saling bermusuhan dan saling membunuh. Menjaga darah dan persaudaraan sesama muslim adalah kewajiban.
+
+Pelajaran:
+✅ Darah sesama muslim itu mulia
+✅ Selisih jangan jadi permusuhan
+✅ Jaga persaudaraan
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #13
+
+#hajiwada #persaudaraan #ukhuwahislamiyah #persatuanumat #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Pesan Rasulullah ﷺ di Haji Wada' 🕋
+
+"Jangan kembali kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain."
+(Jarir bin 'Abdillah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Rasulullah ﷺ berpesan agar kaum muslimin tidak saling bermusuhan dan saling membunuh. Menjaga darah dan persaudaraan sesama muslim adalah kewajiban.
+
+Pelajaran:
+✅ Darah sesama muslim itu mulia
+✅ Selisih jangan jadi permusuhan
+✅ Jaga persaudaraan
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #13
+
+#hajiwada #persaudaraan #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Pesan Rasulullah ﷺ di Haji Wada' 🕋
+"Jangan kembali kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain."
+(Jarir bin 'Abdillah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Darah sesama muslim itu mulia
+✅ Selisih jangan jadi permusuhan
+✅ Jaga persaudaraan
+
+Simpan & bagikan 🤍
+
+#hajiwada #persaudaraan #ukhuwahislamiyah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Pesan Rasulullah ﷺ di Haji Wada' 🕋
+
+"Jangan kembali kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain."
+(Jarir bin 'Abdillah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Darah sesama muslim itu mulia
+✅ Selisih jangan jadi permusuhan
+✅ Jaga persaudaraan
+
+#hajiwada
+```
+
+## Video 14: Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
+
+### Instagram
+```
+Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
+
+إِنَّ طُولَ صَلَاةِ الرَّجُلِ وَقِصَرَ خُطْبَتِهِ مَئِنَّةٌ مِنْ فِقْهِهِ، فَأَطِيلُوا الصَّلَاةَ وَأَقْصِرُوا الْخُطْبَةَ
+
+"...maka panjangkanlah shalat dan pendekkanlah khutbah."
+('Ammar bin Yasir radhiyallahu 'anhuma · HR. Muslim)
+
+Orang yang faham agama memanjangkan shalatnya dan menyingkat khutbahnya. Nasihat yang ringkas lebih mudah diterima, sedangkan shalat adalah inti ibadah.
+
+Pelajaran:
+✅ Shalat itu inti, jangan terburu-buru
+✅ Nasihat singkat lebih mudah diingat
+✅ Faham agama tampak dari amal
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #14
+
+#shalat #khutbahjumat #khusyuk #faqih #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
+
+"...maka panjangkanlah shalat dan pendekkanlah khutbah."
+('Ammar bin Yasir radhiyallahu 'anhuma · HR. Muslim)
+
+Orang yang faham agama memanjangkan shalatnya dan menyingkat khutbahnya. Nasihat yang ringkas lebih mudah diterima, sedangkan shalat adalah inti ibadah.
+
+Pelajaran:
+✅ Shalat itu inti, jangan terburu-buru
+✅ Nasihat singkat lebih mudah diingat
+✅ Faham agama tampak dari amal
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #14
+
+#shalat #khutbahjumat #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
+"...maka panjangkanlah shalat dan pendekkanlah khutbah."
+('Ammar bin Yasir radhiyallahu 'anhuma · HR. Muslim)
+
+✅ Shalat itu inti, jangan terburu-buru
+✅ Nasihat singkat lebih mudah diingat
+✅ Faham agama tampak dari amal
+
+Simpan & bagikan 🤍
+
+#shalat #khutbahjumat #khusyuk #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
+
+"...maka panjangkanlah shalat dan pendekkanlah khutbah."
+('Ammar bin Yasir radhiyallahu 'anhuma · HR. Muslim)
+
+✅ Shalat itu inti, jangan terburu-buru
+✅ Nasihat singkat lebih mudah diingat
+✅ Faham agama tampak dari amal
+
+#shalat
+```
+
+## Video 15: Nasihat yang membuat mata menangis 💧
+
+### Instagram
+```
+Nasihat yang membuat mata menangis 💧
+
+فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيِّينَ
+
+"Berpegang teguhlah pada sunnahku dan sunnah khulafaur rasyidin yang mendapat petunjuk."
+(Al-'Irbadh bin Sariyah radhiyallahu 'anhu · HR. Abu Dawud & At-Tirmidzi)
+
+Nasihat yang tulus bisa menggetarkan hati. Wasiat Rasulullah ﷺ adalah bertakwa dan berpegang teguh pada sunnah beliau serta sunnah khulafaur rasyidin.
+
+Pelajaran:
+✅ Nasihat tulus menyentuh hati
+✅ Sunnah adalah pegangan hidup
+✅ Ikuti jalan para sahabat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #15
+
+#sunnah #khulafaurrasyidin #nasihat #takwa #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Nasihat yang membuat mata menangis 💧
+
+"Berpegang teguhlah pada sunnahku dan sunnah khulafaur rasyidin yang mendapat petunjuk."
+(Al-'Irbadh bin Sariyah radhiyallahu 'anhu · HR. Abu Dawud & At-Tirmidzi)
+
+Nasihat yang tulus bisa menggetarkan hati. Wasiat Rasulullah ﷺ adalah bertakwa dan berpegang teguh pada sunnah beliau serta sunnah khulafaur rasyidin.
+
+Pelajaran:
+✅ Nasihat tulus menyentuh hati
+✅ Sunnah adalah pegangan hidup
+✅ Ikuti jalan para sahabat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #15
+
+#sunnah #khulafaurrasyidin #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Nasihat yang membuat mata menangis 💧
+"Berpegang teguhlah pada sunnahku dan sunnah khulafaur rasyidin yang mendapat petunjuk."
+(Al-'Irbadh bin Sariyah radhiyallahu 'anhu · HR. Abu Dawud & At-Tirmidzi)
+
+✅ Nasihat tulus menyentuh hati
+✅ Sunnah adalah pegangan hidup
+✅ Ikuti jalan para sahabat
+
+Simpan & bagikan 🤍
+
+#sunnah #khulafaurrasyidin #nasihat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Nasihat yang membuat mata menangis 💧
+
+"Berpegang teguhlah pada sunnahku dan sunnah khulafaur rasyidin yang mendapat petunjuk."
+(Al-'Irbadh bin Sariyah radhiyallahu 'anhu · HR. Abu Dawud & At-Tirmidzi)
+
+✅ Nasihat tulus menyentuh hati
+✅ Sunnah adalah pegangan hidup
+✅ Ikuti jalan para sahabat
+
+#sunnah
+```
+
+## Video 16: Rasulullah ﷺ lebih banyak tersenyum 😊
+
+### Instagram
+```
+Rasulullah ﷺ lebih banyak tersenyum 😊
+
+مَا رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُسْتَجْمِعًا قَطُّ ضَاحِكًا حَتَّى أَرَى مِنْهُ لَهَوَاتِهِ، إِنَّمَا كَانَ يَتَبَسَّمُ
+
+"Aku tak pernah melihat beliau tertawa terbahak-bahak; beliau hanya tersenyum."
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+
+Rasulullah ﷺ lebih banyak tersenyum daripada tertawa terbahak-bahak. Keceriaan beliau tenang dan menjaga wibawa.
+
+Pelajaran:
+✅ Senyum itu sunnah
+✅ Tertawa secukupnya
+✅ Ceria yang menenangkan
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #16
+
+#senyum #akhlaknabi #sunnahsenyum #ceria #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rasulullah ﷺ lebih banyak tersenyum 😊
+
+"Aku tak pernah melihat beliau tertawa terbahak-bahak; beliau hanya tersenyum."
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+
+Rasulullah ﷺ lebih banyak tersenyum daripada tertawa terbahak-bahak. Keceriaan beliau tenang dan menjaga wibawa.
+
+Pelajaran:
+✅ Senyum itu sunnah
+✅ Tertawa secukupnya
+✅ Ceria yang menenangkan
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #16
+
+#senyum #akhlaknabi #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Rasulullah ﷺ lebih banyak tersenyum 😊
+"Aku tak pernah melihat beliau tertawa terbahak-bahak; beliau hanya tersenyum."
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+
+✅ Senyum itu sunnah
+✅ Tertawa secukupnya
+✅ Ceria yang menenangkan
+
+Simpan & bagikan 🤍
+
+#senyum #akhlaknabi #sunnahsenyum #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Rasulullah ﷺ lebih banyak tersenyum 😊
+
+"Aku tak pernah melihat beliau tertawa terbahak-bahak; beliau hanya tersenyum."
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+
+✅ Senyum itu sunnah
+✅ Tertawa secukupnya
+✅ Ceria yang menenangkan
+
+#senyum
+```
+
+## Video 17: Tiga tanda orang beriman dalam pergaulan 🤝
+
+### Instagram
+```
+Tiga tanda orang beriman dalam pergaulan 🤝
+
+مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَصِلْ رَحِمَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ
+
+"...hendaklah memuliakan tamu, menyambung silaturahim, dan berkata baik atau diam."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Iman kepada Allah dan hari akhir tampak dalam pergaulan: memuliakan tamu, menyambung silaturahim, dan menjaga lisan. Jika tidak bisa berkata baik, lebih baik diam.
+
+Pelajaran:
+✅ Muliakan tamu
+✅ Sambung silaturahim
+✅ Berkata baik atau diam
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #17
+
+#memuliakantamu #silaturahim #jagalisan #diamituemas #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tiga tanda orang beriman dalam pergaulan 🤝
+
+"...hendaklah memuliakan tamu, menyambung silaturahim, dan berkata baik atau diam."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Iman kepada Allah dan hari akhir tampak dalam pergaulan: memuliakan tamu, menyambung silaturahim, dan menjaga lisan. Jika tidak bisa berkata baik, lebih baik diam.
+
+Pelajaran:
+✅ Muliakan tamu
+✅ Sambung silaturahim
+✅ Berkata baik atau diam
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #17
+
+#memuliakantamu #silaturahim #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Tiga tanda orang beriman dalam pergaulan 🤝
+"...hendaklah memuliakan tamu, menyambung silaturahim, dan berkata baik atau diam."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Muliakan tamu
+✅ Sambung silaturahim
+✅ Berkata baik atau diam
+
+Simpan & bagikan 🤍
+
+#memuliakantamu #silaturahim #jagalisan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Tiga tanda orang beriman dalam pergaulan 🤝
+
+"...hendaklah memuliakan tamu, menyambung silaturahim, dan berkata baik atau diam."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Muliakan tamu
+✅ Sambung silaturahim
+✅ Berkata baik atau diam
+
+#memuliakantamu
+```
+
+## Video 18: Wanita yang dijanjikan rumah mutiara di surga 💎
+
+### Instagram
+```
+Wanita yang dijanjikan rumah mutiara di surga 💎
+
+بَشَّرَ خَدِيجَةَ بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لَا صَخَبَ فِيهِ وَلَا نَصَبَ
+
+"...rumah di surga dari mutiara, tanpa keributan dan tanpa kelelahan."
+('Abdullah bin Abi Aufa radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Khadijah radhiyallahu 'anha mendapat kabar gembira berupa rumah di surga. Kesetiaan dan pengorbanan yang tulus dibalas Allah dengan balasan terbaik.
+
+Pelajaran:
+✅ Setia di masa sulit
+✅ Pengorbanan tulus dibalas Allah
+✅ Rumah yang tenang & damai
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #18
+
+#khadijah #ummulmukminin #wanitasurga #istrisalehah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Wanita yang dijanjikan rumah mutiara di surga 💎
+
+"...rumah di surga dari mutiara, tanpa keributan dan tanpa kelelahan."
+('Abdullah bin Abi Aufa radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Khadijah radhiyallahu 'anha mendapat kabar gembira berupa rumah di surga. Kesetiaan dan pengorbanan yang tulus dibalas Allah dengan balasan terbaik.
+
+Pelajaran:
+✅ Setia di masa sulit
+✅ Pengorbanan tulus dibalas Allah
+✅ Rumah yang tenang & damai
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #18
+
+#khadijah #ummulmukminin #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Wanita yang dijanjikan rumah mutiara di surga 💎
+"...rumah di surga dari mutiara, tanpa keributan dan tanpa kelelahan."
+('Abdullah bin Abi Aufa radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Setia di masa sulit
+✅ Pengorbanan tulus dibalas Allah
+✅ Rumah yang tenang & damai
+
+Simpan & bagikan 🤍
+
+#khadijah #ummulmukminin #wanitasurga #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Wanita yang dijanjikan rumah mutiara di surga 💎
+
+"...rumah di surga dari mutiara, tanpa keributan dan tanpa kelelahan."
+('Abdullah bin Abi Aufa radhiyallahu 'anhu · Muttafaq 'alaih)
+
+✅ Setia di masa sulit
+✅ Pengorbanan tulus dibalas Allah
+✅ Rumah yang tenang & damai
+
+#khadijah
+```
+
+## Video 19: Doa melepas orang yang bepergian 🐪
+
+### Instagram
+```
+Doa melepas orang yang bepergian 🐪
+
+أَسْتَوْدِعُ اللَّهَ دِينَكُمْ، وَأَمَانَتَكُمْ، وَخَوَاتِيمَ أَعْمَالِكُمْ
+
+"Aku titipkan kepada Allah agamamu, amanahmu, dan akhir amalmu."
+('Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu · HR. Abu Dawud)
+
+Saat melepas orang yang bepergian, kita dianjurkan mendoakannya dan menitipkannya kepada Allah. Yang paling penting dijaga adalah agama, amanah, dan akhir amal.
+
+Pelajaran:
+✅ Lepas dengan doa
+✅ Titipkan pada Allah
+✅ Semoga akhirnya baik
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #19
+
+#doasafar #doamusafir #doaharian #safar #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Doa melepas orang yang bepergian 🐪
+
+"Aku titipkan kepada Allah agamamu, amanahmu, dan akhir amalmu."
+('Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu · HR. Abu Dawud)
+
+Saat melepas orang yang bepergian, kita dianjurkan mendoakannya dan menitipkannya kepada Allah. Yang paling penting dijaga adalah agama, amanah, dan akhir amal.
+
+Pelajaran:
+✅ Lepas dengan doa
+✅ Titipkan pada Allah
+✅ Semoga akhirnya baik
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #19
+
+#doasafar #doamusafir #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Doa melepas orang yang bepergian 🐪
+"Aku titipkan kepada Allah agamamu, amanahmu, dan akhir amalmu."
+('Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu · HR. Abu Dawud)
+
+✅ Lepas dengan doa
+✅ Titipkan pada Allah
+✅ Semoga akhirnya baik
+
+Simpan & bagikan 🤍
+
+#doasafar #doamusafir #doaharian #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Doa melepas orang yang bepergian 🐪
+
+"Aku titipkan kepada Allah agamamu, amanahmu, dan akhir amalmu."
+('Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu · HR. Abu Dawud)
+
+✅ Lepas dengan doa
+✅ Titipkan pada Allah
+✅ Semoga akhirnya baik
+
+#doasafar
+```
+
+## Video 20: Sunnah hari raya yang sering terlupa 🌙
+
+### Instagram
+```
+Sunnah hari raya yang sering terlupa 🌙
+
+كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا كَانَ يَوْمُ عِيدٍ خَالَفَ الطَّرِيقَ
+
+"Pada hari raya, Nabi ﷺ pergi dan pulang lewat jalan yang berbeda."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · HR. Bukhari)
+
+Pada hari raya, Rasulullah ﷺ pergi ke tempat shalat lewat satu jalan dan pulang lewat jalan lain. Di antara hikmahnya, lebih banyak orang yang disapa dan syiar Islam makin tampak.
+
+Pelajaran:
+✅ Pergi & pulang beda jalan
+✅ Sapa lebih banyak saudara
+✅ Syiar hari raya terasa
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #20
+
+#idulfitri #iduladha #sunnahhariraya #lebaran #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Sunnah hari raya yang sering terlupa 🌙
+
+"Pada hari raya, Nabi ﷺ pergi dan pulang lewat jalan yang berbeda."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · HR. Bukhari)
+
+Pada hari raya, Rasulullah ﷺ pergi ke tempat shalat lewat satu jalan dan pulang lewat jalan lain. Di antara hikmahnya, lebih banyak orang yang disapa dan syiar Islam makin tampak.
+
+Pelajaran:
+✅ Pergi & pulang beda jalan
+✅ Sapa lebih banyak saudara
+✅ Syiar hari raya terasa
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #20
+
+#idulfitri #iduladha #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Sunnah hari raya yang sering terlupa 🌙
+"Pada hari raya, Nabi ﷺ pergi dan pulang lewat jalan yang berbeda."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · HR. Bukhari)
+
+✅ Pergi & pulang beda jalan
+✅ Sapa lebih banyak saudara
+✅ Syiar hari raya terasa
+
+Simpan & bagikan 🤍
+
+#idulfitri #iduladha #sunnahhariraya #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Sunnah hari raya yang sering terlupa 🌙
+
+"Pada hari raya, Nabi ﷺ pergi dan pulang lewat jalan yang berbeda."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · HR. Bukhari)
+
+✅ Pergi & pulang beda jalan
+✅ Sapa lebih banyak saudara
+✅ Syiar hari raya terasa
+
+#idulfitri
+```
+
+## Video 21: Masuk lewat satu jalan, keluar lewat jalan lain 🏔️
+
+### Instagram
+```
+Masuk lewat satu jalan, keluar lewat jalan lain 🏔️
+
+كَانَ يَخْرُجُ مِنْ طَرِيقِ الشَّجَرَةِ، وَيَدْخُلُ مِنْ طَرِيقِ الْمُعَرَّسِ، وَإِذَا دَخَلَ مَكَّةَ دَخَلَ مِنَ الثَّنِيَّةِ الْعُلْيَا، وَيَخْرُجُ مِنَ الثَّنِيَّةِ السُّفْلَى
+
+"Beliau keluar lewat jalan Syajarah dan masuk lewat jalan Mu'arras. Masuk Makkah dari celah atas, keluar dari celah bawah."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+
+Dalam perjalanan, Rasulullah ﷺ biasa menempuh jalan berbeda saat pergi dan saat kembali. Para ulama menyebut ini termasuk sunnah membedakan jalan, seperti pada hari raya.
+
+Pelajaran:
+✅ Pergi & pulang beda jalan
+✅ Ikuti langkah Nabi ﷺ
+✅ Sunnah juga dalam safar
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #21
+
+#sunnahsafar #makkah #safar #sirahnabawiyah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Masuk lewat satu jalan, keluar lewat jalan lain 🏔️
+
+"Beliau keluar lewat jalan Syajarah dan masuk lewat jalan Mu'arras. Masuk Makkah dari celah atas, keluar dari celah bawah."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+
+Dalam perjalanan, Rasulullah ﷺ biasa menempuh jalan berbeda saat pergi dan saat kembali. Para ulama menyebut ini termasuk sunnah membedakan jalan, seperti pada hari raya.
+
+Pelajaran:
+✅ Pergi & pulang beda jalan
+✅ Ikuti langkah Nabi ﷺ
+✅ Sunnah juga dalam safar
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #21
+
+#sunnahsafar #makkah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Masuk lewat satu jalan, keluar lewat jalan lain 🏔️
+"Beliau keluar lewat jalan Syajarah dan masuk lewat jalan Mu'arras. Masuk Makkah dari celah atas, keluar dari celah bawah."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+
+✅ Pergi & pulang beda jalan
+✅ Ikuti langkah Nabi ﷺ
+✅ Sunnah juga dalam safar
+
+Simpan & bagikan 🤍
+
+#sunnahsafar #makkah #safar #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Masuk lewat satu jalan, keluar lewat jalan lain 🏔️
+
+"Beliau keluar lewat jalan Syajarah dan masuk lewat jalan Mu'arras. Masuk Makkah dari celah atas, keluar dari celah bawah."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+
+✅ Pergi & pulang beda jalan
+✅ Ikuti langkah Nabi ﷺ
+✅ Sunnah juga dalam safar
+
+#sunnahsafar
+```
+
+## Video 22: Kanan atau kiri, apa bedanya? 👣
+
+### Instagram
+```
+Kanan atau kiri, apa bedanya? 👣
+
+كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُعْجِبُهُ التَّيَمُّنُ فِي شَأْنِهِ كُلِّهِ: فِي طُهُورِهِ، وَتَرَجُّلِهِ، وَتَنَعُّلِهِ
+
+"Rasulullah ﷺ suka mendahulukan kanan dalam semua urusannya: saat bersuci, bersisir, dan memakai sandal."
+('Aisyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+
+Rasulullah ﷺ suka memulai dengan bagian kanan untuk hal-hal yang baik dan mulia, seperti bersuci, bersisir, dan memakai alas kaki.
+
+Pelajaran:
+✅ Dahulukan yang kanan
+✅ Hal kecil bernilai sunnah
+✅ Biasakan sejak hari ini
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #22
+
+#dahulukankanan #tayammun #sunnahharian #adabharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Kanan atau kiri, apa bedanya? 👣
+
+"Rasulullah ﷺ suka mendahulukan kanan dalam semua urusannya: saat bersuci, bersisir, dan memakai sandal."
+('Aisyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+
+Rasulullah ﷺ suka memulai dengan bagian kanan untuk hal-hal yang baik dan mulia, seperti bersuci, bersisir, dan memakai alas kaki.
+
+Pelajaran:
+✅ Dahulukan yang kanan
+✅ Hal kecil bernilai sunnah
+✅ Biasakan sejak hari ini
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #22
+
+#dahulukankanan #tayammun #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Kanan atau kiri, apa bedanya? 👣
+"Rasulullah ﷺ suka mendahulukan kanan dalam semua urusannya: saat bersuci, bersisir, dan memakai sandal."
+('Aisyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+
+✅ Dahulukan yang kanan
+✅ Hal kecil bernilai sunnah
+✅ Biasakan sejak hari ini
+
+Simpan & bagikan 🤍
+
+#dahulukankanan #tayammun #sunnahharian #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Kanan atau kiri, apa bedanya? 👣
+
+"Rasulullah ﷺ suka mendahulukan kanan dalam semua urusannya: saat bersuci, bersisir, dan memakai sandal."
+('Aisyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+
+✅ Dahulukan yang kanan
+✅ Hal kecil bernilai sunnah
+✅ Biasakan sejak hari ini
+
+#dahulukankanan
+```
+
+## Video 23: Tangan kanan dan kiri punya tugasnya masing-masing ✋
+
+### Instagram
+```
+Tangan kanan dan kiri punya tugasnya masing-masing ✋
+
+كَانَتْ يَدُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْيُمْنَى لِطُهُورِهِ وَطَعَامِهِ، وَكَانَتِ الْيُسْرَى لِخَلَائِهِ وَمَا كَانَ مِنْ أَذًى
+
+"Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, tangan kiri untuk buang hajat dan kotoran."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+
+Tangan kanan dipakai untuk hal-hal yang mulia seperti bersuci dan makan. Tangan kiri dipakai untuk membersihkan kotoran.
+
+Pelajaran:
+✅ Makan dengan tangan kanan
+✅ Kotoran dengan tangan kiri
+✅ Adab menjaga kebersihan
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #23
+
+#tangankanan #adabmakan #kebersihan #sunnahharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tangan kanan dan kiri punya tugasnya masing-masing ✋
+
+"Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, tangan kiri untuk buang hajat dan kotoran."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+
+Tangan kanan dipakai untuk hal-hal yang mulia seperti bersuci dan makan. Tangan kiri dipakai untuk membersihkan kotoran.
+
+Pelajaran:
+✅ Makan dengan tangan kanan
+✅ Kotoran dengan tangan kiri
+✅ Adab menjaga kebersihan
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #23
+
+#tangankanan #adabmakan #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Tangan kanan dan kiri punya tugasnya masing-masing ✋
+"Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, tangan kiri untuk buang hajat dan kotoran."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+
+✅ Makan dengan tangan kanan
+✅ Kotoran dengan tangan kiri
+✅ Adab menjaga kebersihan
+
+Simpan & bagikan 🤍
+
+#tangankanan #adabmakan #kebersihan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Tangan kanan dan kiri punya tugasnya masing-masing ✋
+
+"Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, tangan kiri untuk buang hajat dan kotoran."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+
+✅ Makan dengan tangan kanan
+✅ Kotoran dengan tangan kiri
+✅ Adab menjaga kebersihan
+
+#tangankanan
+```
+
+## Video 24: Mendahulukan kanan, bahkan sampai akhir hayat 🤍
+
+### Instagram
+```
+Mendahulukan kanan, bahkan sampai akhir hayat 🤍
+
+ابْدَأْنَ بِمَيَامِنِهَا وَمَوَاضِعِ الْوُضُوءِ مِنْهَا
+
+"Mulailah dari bagian kanannya dan anggota-anggota wudhunya."
+(Ummu 'Athiyyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+
+Saat memandikan jenazah, dimulai dari bagian kanan dan anggota wudhu. Mendahulukan kanan tetap dijaga, bahkan untuk orang yang sudah wafat.
+
+Pelajaran:
+✅ Kanan dijaga sampai akhir
+✅ Mulai dari anggota wudhu
+✅ Muliakan saudara yang wafat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #24
+
+#jenazah #memandikanjenazah #fikihjenazah #zainab #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Mendahulukan kanan, bahkan sampai akhir hayat 🤍
+
+"Mulailah dari bagian kanannya dan anggota-anggota wudhunya."
+(Ummu 'Athiyyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+
+Saat memandikan jenazah, dimulai dari bagian kanan dan anggota wudhu. Mendahulukan kanan tetap dijaga, bahkan untuk orang yang sudah wafat.
+
+Pelajaran:
+✅ Kanan dijaga sampai akhir
+✅ Mulai dari anggota wudhu
+✅ Muliakan saudara yang wafat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #24
+
+#jenazah #memandikanjenazah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Mendahulukan kanan, bahkan sampai akhir hayat 🤍
+"Mulailah dari bagian kanannya dan anggota-anggota wudhunya."
+(Ummu 'Athiyyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+
+✅ Kanan dijaga sampai akhir
+✅ Mulai dari anggota wudhu
+✅ Muliakan saudara yang wafat
+
+Simpan & bagikan 🤍
+
+#jenazah #memandikanjenazah #fikihjenazah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Mendahulukan kanan, bahkan sampai akhir hayat 🤍
+
+"Mulailah dari bagian kanannya dan anggota-anggota wudhunya."
+(Ummu 'Athiyyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+
+✅ Kanan dijaga sampai akhir
+✅ Mulai dari anggota wudhu
+✅ Muliakan saudara yang wafat
+
+#jenazah
+```
+
+## Video 25: Pakai sandal: kanan dulu atau kiri dulu? 🩴
+
+### Instagram
+```
+Pakai sandal: kanan dulu atau kiri dulu? 🩴
+
+إِذَا انْتَعَلَ أَحَدُكُمْ فَلْيَبْدَأْ بِالْيُمْنَى، وَإِذَا نَزَعَ فَلْيَبْدَأْ بِالشِّمَالِ، لِتَكُنِ الْيُمْنَى أَوَّلَهُمَا تُنْعَلُ، وَآخِرَهُمَا تُنْزَعُ
+
+"Jika memakai sandal, mulailah dengan yang kanan. Jika melepas, mulailah dengan yang kiri."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+
+Memakai sandal dimulai dari kaki kanan, melepasnya dimulai dari kaki kiri. Dengan begitu, kaki kanan paling lama memakai alas kaki.
+
+Pelajaran:
+✅ Pakai: kanan dulu
+✅ Lepas: kiri dulu
+✅ Sunnah setiap hari
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #25
+
+#adabmemakaisandal #dahulukankanan #sunnahharian #sunnahkecil #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Pakai sandal: kanan dulu atau kiri dulu? 🩴
+
+"Jika memakai sandal, mulailah dengan yang kanan. Jika melepas, mulailah dengan yang kiri."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+
+Memakai sandal dimulai dari kaki kanan, melepasnya dimulai dari kaki kiri. Dengan begitu, kaki kanan paling lama memakai alas kaki.
+
+Pelajaran:
+✅ Pakai: kanan dulu
+✅ Lepas: kiri dulu
+✅ Sunnah setiap hari
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #25
+
+#adabmemakaisandal #dahulukankanan #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Pakai sandal: kanan dulu atau kiri dulu? 🩴
+"Jika memakai sandal, mulailah dengan yang kanan. Jika melepas, mulailah dengan yang kiri."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+
+✅ Pakai: kanan dulu
+✅ Lepas: kiri dulu
+✅ Sunnah setiap hari
+
+Simpan & bagikan 🤍
+
+#adabmemakaisandal #dahulukankanan #sunnahharian #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Pakai sandal: kanan dulu atau kiri dulu? 🩴
+
+"Jika memakai sandal, mulailah dengan yang kanan. Jika melepas, mulailah dengan yang kiri."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+
+✅ Pakai: kanan dulu
+✅ Lepas: kiri dulu
+✅ Sunnah setiap hari
+
+#adabmemakaisandal
+```
+
+## Video 26: Makan, minum, berpakaian: pakai tangan yang mana? 🥛
+
+### Instagram
+```
+Makan, minum, berpakaian: pakai tangan yang mana? 🥛
+
+كَانَ يَجْعَلُ يَمِينَهُ لِطَعَامِهِ وَشَرَابِهِ وَثِيَابِهِ، وَيَجْعَلُ يَسَارَهُ لِمَا سِوَى ذَلِكَ
+
+"Beliau menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan tangan kiri untuk selain itu."
+(Hafshah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+
+Tangan kanan Rasulullah ﷺ dipakai untuk makan, minum, dan memakai pakaian. Tangan kiri untuk keperluan lainnya.
+
+Pelajaran:
+✅ Makan & minum dengan kanan
+✅ Berpakaian mulai dari kanan
+✅ Kiri untuk selainnya
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #26
+
+#tangankanan #adabmakan #adabberpakaian #sunnahharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Makan, minum, berpakaian: pakai tangan yang mana? 🥛
+
+"Beliau menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan tangan kiri untuk selain itu."
+(Hafshah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+
+Tangan kanan Rasulullah ﷺ dipakai untuk makan, minum, dan memakai pakaian. Tangan kiri untuk keperluan lainnya.
+
+Pelajaran:
+✅ Makan & minum dengan kanan
+✅ Berpakaian mulai dari kanan
+✅ Kiri untuk selainnya
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #26
+
+#tangankanan #adabmakan #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Makan, minum, berpakaian: pakai tangan yang mana? 🥛
+"Beliau menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan tangan kiri untuk selain itu."
+(Hafshah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+
+✅ Makan & minum dengan kanan
+✅ Berpakaian mulai dari kanan
+✅ Kiri untuk selainnya
+
+Simpan & bagikan 🤍
+
+#tangankanan #adabmakan #adabberpakaian #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Makan, minum, berpakaian: pakai tangan yang mana? 🥛
+
+"Beliau menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan tangan kiri untuk selain itu."
+(Hafshah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+
+✅ Makan & minum dengan kanan
+✅ Berpakaian mulai dari kanan
+✅ Kiri untuk selainnya
+
+#tangankanan
+```
+
+## Video 27: Saat wudhu, mana yang dibasuh dulu? 💦
+
+### Instagram
+```
+Saat wudhu, mana yang dibasuh dulu? 💦
+
+إِذَا لَبِسْتُمْ، وَإِذَا تَوَضَّأْتُمْ، فَابْدَءُوا بِأَيَامِنِكُمْ
+
+"Jika kalian berpakaian dan berwudhu, mulailah dari bagian kanan."
+(Abu Hurairah radhiyallahu 'anhu · HR. Abu Dawud dan Tirmidzi)
+
+Saat memakai pakaian dan saat berwudhu, dahulukan anggota tubuh bagian kanan.
+
+Pelajaran:
+✅ Wudhu: kanan dulu
+✅ Berpakaian: kanan dulu
+✅ Sunnah setiap hari
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #27
+
+#wudhu #tatacarawudhu #dahulukankanan #thaharah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Saat wudhu, mana yang dibasuh dulu? 💦
+
+"Jika kalian berpakaian dan berwudhu, mulailah dari bagian kanan."
+(Abu Hurairah radhiyallahu 'anhu · HR. Abu Dawud dan Tirmidzi)
+
+Saat memakai pakaian dan saat berwudhu, dahulukan anggota tubuh bagian kanan.
+
+Pelajaran:
+✅ Wudhu: kanan dulu
+✅ Berpakaian: kanan dulu
+✅ Sunnah setiap hari
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #27
+
+#wudhu #tatacarawudhu #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Saat wudhu, mana yang dibasuh dulu? 💦
+"Jika kalian berpakaian dan berwudhu, mulailah dari bagian kanan."
+(Abu Hurairah radhiyallahu 'anhu · HR. Abu Dawud dan Tirmidzi)
+
+✅ Wudhu: kanan dulu
+✅ Berpakaian: kanan dulu
+✅ Sunnah setiap hari
+
+Simpan & bagikan 🤍
+
+#wudhu #tatacarawudhu #dahulukankanan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Saat wudhu, mana yang dibasuh dulu? 💦
+
+"Jika kalian berpakaian dan berwudhu, mulailah dari bagian kanan."
+(Abu Hurairah radhiyallahu 'anhu · HR. Abu Dawud dan Tirmidzi)
+
+✅ Wudhu: kanan dulu
+✅ Berpakaian: kanan dulu
+✅ Sunnah setiap hari
+
+#wudhu
+```
+
+## Video 28: Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
+
+### Instagram
+```
+Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
+
+فَأَتَى الْجَمْرَةَ فَرَمَاهَا، ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ، ثُمَّ قَالَ لِلْحَلَّاقِ: خُذْ، وَأَشَارَ إِلَى جَانِبِهِ الْأَيْمَنِ، ثُمَّ الْأَيْسَرِ
+
+"Beliau melempar jamrah, lalu menyembelih kurban, lalu berkata kepada tukang cukur: 'Ambillah,' sambil menunjuk sisi kanan, lalu kiri."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+
+Saat mencukur rambut setelah melempar jamrah dan berkurban di Mina, Rasulullah ﷺ meminta sisi kanan kepala dicukur lebih dulu, baru sisi kiri.
+
+Pelajaran:
+✅ Cukur mulai dari kanan
+✅ Sunnah kanan juga saat haji
+✅ Ikuti Nabi ﷺ dalam ibadah
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #28
+
+#haji #mina #manasikhaji #tahallul #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
+
+"Beliau melempar jamrah, lalu menyembelih kurban, lalu berkata kepada tukang cukur: 'Ambillah,' sambil menunjuk sisi kanan, lalu kiri."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+
+Saat mencukur rambut setelah melempar jamrah dan berkurban di Mina, Rasulullah ﷺ meminta sisi kanan kepala dicukur lebih dulu, baru sisi kiri.
+
+Pelajaran:
+✅ Cukur mulai dari kanan
+✅ Sunnah kanan juga saat haji
+✅ Ikuti Nabi ﷺ dalam ibadah
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #28
+
+#haji #mina #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
+"Beliau melempar jamrah, lalu menyembelih kurban, lalu berkata kepada tukang cukur: 'Ambillah,' sambil menunjuk sisi kanan, lalu kiri."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+
+✅ Cukur mulai dari kanan
+✅ Sunnah kanan juga saat haji
+✅ Ikuti Nabi ﷺ dalam ibadah
+
+Simpan & bagikan 🤍
+
+#haji #mina #manasikhaji #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
+
+"Beliau melempar jamrah, lalu menyembelih kurban, lalu berkata kepada tukang cukur: 'Ambillah,' sambil menunjuk sisi kanan, lalu kiri."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+
+✅ Cukur mulai dari kanan
+✅ Sunnah kanan juga saat haji
+✅ Ikuti Nabi ﷺ dalam ibadah
+
+#haji
+```
+
+## Video 29: Tiga adab makan dalam satu nasihat 🍽️
+
+### Instagram
+```
+Tiga adab makan dalam satu nasihat 🍽️
+
+سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ
+
+"Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu."
+('Umar bin Abi Salamah radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+
+Tiga adab makan: membaca bismillah, makan dengan tangan kanan, dan mengambil makanan dari bagian yang dekat dengan kita.
+
+Pelajaran:
+✅ Baca bismillah
+✅ Makan dengan tangan kanan
+✅ Ambil yang terdekat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #29
+
+#adabmakan #bismillah #makantangankanan #adabanak #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tiga adab makan dalam satu nasihat 🍽️
+
+"Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu."
+('Umar bin Abi Salamah radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+
+Tiga adab makan: membaca bismillah, makan dengan tangan kanan, dan mengambil makanan dari bagian yang dekat dengan kita.
+
+Pelajaran:
+✅ Baca bismillah
+✅ Makan dengan tangan kanan
+✅ Ambil yang terdekat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #29
+
+#adabmakan #bismillah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Tiga adab makan dalam satu nasihat 🍽️
+"Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu."
+('Umar bin Abi Salamah radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+
+✅ Baca bismillah
+✅ Makan dengan tangan kanan
+✅ Ambil yang terdekat
+
+Simpan & bagikan 🤍
+
+#adabmakan #bismillah #makantangankanan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Tiga adab makan dalam satu nasihat 🍽️
+
+"Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu."
+('Umar bin Abi Salamah radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+
+✅ Baca bismillah
+✅ Makan dengan tangan kanan
+✅ Ambil yang terdekat
+
+#adabmakan
+```
+
+## Video 30: Lupa baca bismillah sebelum makan? Ini doanya 🤲
+
+### Instagram
+```
+Lupa baca bismillah sebelum makan? Ini doanya 🤲
+
+إِذَا أَكَلَ أَحَدُكُمْ فَلْيَذْكُرِ اسْمَ اللَّهِ تَعَالَى، فَإِنْ نَسِيَ أَنْ يَذْكُرَ اسْمَ اللَّهِ تَعَالَى فِي أَوَّلِهِ، فَلْيَقُلْ: بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ
+
+"Jika makan, sebutlah nama Allah. Jika lupa di awal, ucapkan: Bismillahi awwalahu wa akhirahu."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+
+Membaca bismillah sebelum makan. Jika lupa di awal, ucapkan saat ingat: Bismillahi awwalahu wa akhirahu.
+
+Pelajaran:
+✅ Bismillah sebelum makan
+✅ Lupa? Tetap bisa diganti
+✅ Bismillahi awwalahu wa akhirahu
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Seri Riyadus Shalihin #30
+
+#doamakan #bismillah #adabmakan #doaharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Lupa baca bismillah sebelum makan? Ini doanya 🤲
+
+"Jika makan, sebutlah nama Allah. Jika lupa di awal, ucapkan: Bismillahi awwalahu wa akhirahu."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+
+Membaca bismillah sebelum makan. Jika lupa di awal, ucapkan saat ingat: Bismillahi awwalahu wa akhirahu.
+
+Pelajaran:
+✅ Bismillah sebelum makan
+✅ Lupa? Tetap bisa diganti
+✅ Bismillahi awwalahu wa akhirahu
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Seri Riyadus Shalihin #30
+
+#doamakan #bismillah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Lupa baca bismillah sebelum makan? Ini doanya 🤲
+"Jika makan, sebutlah nama Allah. Jika lupa di awal, ucapkan: Bismillahi awwalahu wa akhirahu."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+
+✅ Bismillah sebelum makan
+✅ Lupa? Tetap bisa diganti
+✅ Bismillahi awwalahu wa akhirahu
+
+Simpan & bagikan 🤍
+
+#doamakan #bismillah #adabmakan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Lupa baca bismillah sebelum makan? Ini doanya 🤲
+
+"Jika makan, sebutlah nama Allah. Jika lupa di awal, ucapkan: Bismillahi awwalahu wa akhirahu."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+
+✅ Bismillah sebelum makan
+✅ Lupa? Tetap bisa diganti
+✅ Bismillahi awwalahu wa akhirahu
+
+#doamakan
+```
