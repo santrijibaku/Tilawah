@@ -29,7 +29,7 @@ Untuk melihat pratinjau sebelum membuat video: `npm run studio`.
 
 Selain video, `npm run render` juga membuat di folder `out/`:
 - `...-sampul.jpg` — gambar sampul (thumbnail) YouTube 1280×720
-- `...-youtube.txt` — judul, deskripsi, sumber, dan **daftar bab** (waktu tiap ayat/kisah) untuk YouTube
+- `...-youtube.txt` — judul, deskripsi, **daftar bab**, **tag**, dan **daftar pengaturan upload** (audiens, kategori, playlist, dll.) untuk YouTube. Untuk membuat ulang file ini saja tanpa video: `npm run render -- 18 --hanya-teks`
 
 Setiap video diawali **kartu pembuka** (nama surah, arti, jumlah ayat, ringkasan isi) dan
 diakhiri **kartu penutup** (Shadaqallahul 'azhim, sumber, ajakan berlangganan).

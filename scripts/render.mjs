@@ -3,7 +3,7 @@
 // Hasilnya ada di folder out/:
 //   surah-018-al-kahfi.mp4            → videonya
 //   surah-018-al-kahfi-sampul.jpg     → gambar sampul (thumbnail) YouTube
-//   surah-018-al-kahfi-youtube.txt    → judul + deskripsi + daftar bab, tinggal salin
+//   surah-018-al-kahfi-youtube.txt    → judul + deskripsi + bab + tag + pengaturan upload, tinggal salin
 
 import { bundle } from '@remotion/bundler';
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer';
@@ -21,7 +21,7 @@ if (!fs.existsSync(`public/surah/${pad3}${akhiran}/data.json`)) {
   process.exit(1);
 }
 
-// Pilihan tambahan (opsional): --browser-executable=..., --concurrency=4, --tanpa-video
+// Pilihan tambahan (opsional): --browser-executable=..., --concurrency=4, --tanpa-video, --hanya-teks
 const opsi = Object.fromEntries(
   process.argv.slice(3).map((a) => {
     const [k, v] = a.replace(/^--/, '').split('=');
@@ -127,12 +127,75 @@ const deskripsi = [
   `📜 Teks Arab: alquran.cloud`,
   `🇮🇩 Terjemah: Kementerian Agama RI (melalui alquran.cloud)`,
   pengaturan.namaChannel ? `\nBerlangganan ${pengaturan.namaChannel} untuk tilawah surah lainnya.` : '',
-  `\n#Surah${info.nama.replace(/[^A-Za-z]/g, '')} #Tilawah #AlQuran #MurottalQuran #TerjemahIndonesia`,
+  `\n#Surah${info.nama.replace(/[^A-Za-z]/g, '')} #Tilawah #AlQuran #MurottalQuran #TerjemahIndonesia${nomor >= 78 ? " #JuzAmma" : ""}`,
 ]
   .filter(Boolean)
   .join('\n');
-fs.writeFileSync(`${dasar}-youtube.txt`, `JUDUL:\n${judulVideo}\n\nDESKRIPSI:\n${deskripsi}\n`);
+// ---------- Tag YouTube (maks. 500 karakter) ----------
+const juz30 = nomor >= 78;
+const namaKecil = info.nama.toLowerCase().replace(/[-']/g, ' ').replace(/\s+/g, ' ').trim();
+const namaRapat = namaKecil.replace(/ /g, '');
+const arabPolos = (data.namaArab ?? '')
+  .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, '')
+  .replace(/\u0671/g, '\u0627');
+const calonTag = [
+  `surah ${namaKecil}`,
+  `surat ${namaKecil}`,
+  namaKecil,
+  namaRapat,
+  arabPolos,
+  `murottal ${namaKecil}`,
+  `surah ${namaKecil} terjemahan`,
+  `surah ${namaKecil} ${qari.toLowerCase()}`,
+  `bacaan surah ${namaKecil}`,
+  `surah ${namaKecil} full`,
+  `surah ${info.arti.toLowerCase()}`,
+  juz30 ? 'juz amma' : '',
+  juz30 ? 'juz 30' : '',
+  juz30 ? 'surah pendek' : '',
+  `surah ${namaKecil} merdu`,
+  'murottal quran',
+  'tilawah quran',
+  'al quran terjemahan indonesia',
+  'quran recitation',
+  qari.toLowerCase(),
+  'ngaji',
+  'mengaji',
+  'quran merdu',
+];
+const tag = [];
+for (const t of calonTag) {
+  if (!t || tag.includes(t)) continue;
+  if ([...tag, t].join(', ').length > 480) break;
+  tag.push(t);
+}
+
+const pengaturanUpload = [
+  'Isi bagian ini saat mengunggah video di YouTube Studio:',
+  '• Gambar thumbnail  → unggah file ...-sampul.jpg',
+  `• Playlist          → ${juz30 ? '"Juz 30 (Juz Amma)"' : '"Surah Pilihan"'} (buat sekali, lalu pakai terus)`,
+  '• Audiens           → "Tidak, video ini tidak dibuat untuk anak-anak"',
+  '                      (video "untuk anak-anak" tidak dapat iklan yang dipersonalisasi)',
+  '• Batasan usia      → Tidak',
+  '• Promosi berbayar  → Tidak dicentang',
+  '• Konten yang diubah/sintetis → Tidak',
+  '• Tag               → salin dari bagian TAG di atas',
+  '• Bahasa video      → Arab;  Bahasa judul & deskripsi → Indonesia',
+  '• Lisensi           → Lisensi YouTube Standar',
+  '• Kategori          → Pendidikan',
+  '• Izinkan penyematan (embed) → Ya;  Komentar → Aktif',
+  '• Visibilitas       → Jadwalkan (mis. tiap hari jam 18.00–19.00 WIB, 1 video per hari)',
+  data.sumberAudio?.includes('CC0')
+    ? '• Suara qari berlisensi CC0: simpan screenshot halaman lisensinya sebagai bukti bila ada klaim.'
+    : '• PERHATIAN: suara qari ini bukan berlisensi bebas; bisa kena klaim hak cipta / tidak dimonetisasi.',
+].join('\n');
+
+fs.writeFileSync(
+  `${dasar}-youtube.txt`,
+  `JUDUL:\n${judulVideo}\n\nDESKRIPSI:\n${deskripsi}\n\nTAG:\n${tag.join(', ')}\n\nPENGATURAN UPLOAD:\n${pengaturanUpload}\n`,
+);
 console.log(`Deskripsi YouTube: ${dasar}-youtube.txt`);
+if (opsi['hanya-teks']) process.exit(0);
 
 // ---------- (E) Gambar sampul ----------
 const sampul = await selectComposition({ serveUrl, id: 'Sampul', inputProps, browserExecutable });
