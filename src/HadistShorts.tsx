@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Img, CalculateMetadataFunction, staticFile, Easing,
 import data from './hadist.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
-  AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
+  AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Jubah, Gelas, Pancuran, TiangJamrah, Sufrah, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 
 loadFonts();
@@ -688,7 +688,7 @@ const PemandanganLembah: React.FC<{durasi: number; redup?: boolean; suasana?: Su
 );
 
 // Ruang dalam rumah, cahaya hangat dari jendela; isi berbeda tiap hadist (no. 22, 23, 24)
-const PemandanganRuang: React.FC<{durasi: number; redup?: boolean; isi: 'sisir' | 'wudhu' | 'kain'}> = ({durasi, redup, isi}) => {
+const PemandanganRuang: React.FC<{durasi: number; redup?: boolean; isi: 'sisir' | 'wudhu' | 'kain' | 'pakaian'}> = ({durasi, redup, isi}) => {
   const sore = isi === 'kain';
   return (
     <Kamera durasi={durasi} dari={1.08} ke={1}>
@@ -728,6 +728,16 @@ const PemandanganRuang: React.FC<{durasi: number; redup?: boolean; isi: 'sisir' 
           <text x={800} y={1350} textAnchor="middle" fontSize={34} fontWeight={700} fill="#F6C35C" fontFamily="sans-serif">KANAN</text>
         </>
       )}
+      {isi === 'pakaian' && (
+        <>
+          <Jubah x={190} y={720} skala={1.05} />
+          <rect x={560} y={1170} width={420} height={30} rx={8} fill="#6B4A2E" />
+          <rect x={580} y={1200} width={20} height={70} fill="#5A3C24" />
+          <rect x={940} y={1200} width={20} height={70} fill="#5A3C24" />
+          <PiringKurma x={700} y={1150} skala={0.8} belahMulai={100000} />
+          <Gelas x={890} y={1085} skala={0.9} />
+        </>
+      )}
       {isi === 'kain' && (
         <>
           <KainPutih x={540} y={1290} />
@@ -755,8 +765,91 @@ const PemandanganTerasMasjid: React.FC<{durasi: number; redup?: boolean; lepas?:
   </Kamera>
 );
 
+// Tempat wudhu di halaman masjid (hadist no. 27)
+const PemandanganTempatWudhu: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1.06} ke={1}>
+    <Langit suasana="pagi" />
+    <SinarPagi cx={880} cy={HORIZON - 200} />
+    <Tanah suasana="pagi" />
+    <MasjidSederhana />
+    <Pancuran x={170} y={HORIZON + 40} jumlah={5} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.3} />}
+    <Partikel suasana="pagi" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Mina: perkemahan putih dan tiang jamrah (hadist no. 28)
+const PemandanganMina: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Kamera durasi={durasi} dari={1.08} ke={1}>
+    <Langit suasana="pagi" />
+    <SinarPagi cx={540} cy={HORIZON - 320} />
+    <path d={`M -60 ${HORIZON + 20} L 160 ${HORIZON - 300} L 380 ${HORIZON + 20} Z`} fill="#A07E5C" />
+    <path d={`M 700 ${HORIZON + 20} L 950 ${HORIZON - 340} L 1160 ${HORIZON + 20} Z`} fill="#A07E5C" />
+    <path d={`M 260 ${HORIZON + 20} L 560 ${HORIZON - 200} L 820 ${HORIZON + 20} Z`} fill="#B08C66" />
+    <Tanah suasana="pagi" />
+    {[60, 250, 830, 1020].map((x, i) => (
+      <Kemah key={i} x={x} skala={0.32} warna={['#F4EFE4', '#DCD3C0']} />
+    ))}
+    <Kemah x={150} skala={0.45} warna={['#F4EFE4', '#DCD3C0']} />
+    <Kemah x={930} skala={0.45} warna={['#F4EFE4', '#DCD3C0']} />
+    <TiangJamrah x={540} y={HORIZON + 160} skala={1.2} />
+    {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.3} />}
+    <Partikel suasana="pagi" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// Hidangan bersama di atas sufrah; malam: tulisan basmalah bercahaya (hadist no. 29 & 30)
+const PemandanganHidangan: React.FC<{durasi: number; redup?: boolean; malam?: boolean; tokoh?: boolean}> = ({durasi, redup, malam, tokoh = true}) => {
+  const f = useCurrentFrame();
+  const bis = interpolate(f, [30, 75], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <Kamera durasi={durasi} dari={1.08} ke={1}>
+      <defs>
+        <linearGradient id={`dindingHidangan-${malam ? 'm' : 's'}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={malam ? '#2E2638' : '#C9A777'} />
+          <stop offset="1" stopColor={malam ? '#43354A' : '#D9BC8C'} />
+        </linearGradient>
+      </defs>
+      <rect x={-100} y={-100} width={W + 200} height={H + 200} fill={`url(#dindingHidangan-${malam ? 'm' : 's'})`} />
+      <path d="M 380 900 V 620 A 160 160 0 0 1 700 620 V 900 Z" fill={malam ? '#141A38' : '#9FD0E8'} stroke={malam ? '#5A4A5E' : '#8E6A4A'} strokeWidth={16} />
+      {malam && <circle cx={600} cy={640} r={40} fill="#F4E6B8" />}
+      {malam && <circle cx={618} cy={630} r={36} fill="#141A38" />}
+      <rect x={-100} y={1080} width={W + 200} height={900} fill={malam ? '#2B2130' : '#8E6A4A'} />
+      {malam && <Lentera x={170} y={820} />}
+      {tokoh && (
+        <>
+          <TokohDuduk x={150} y={1200} warna="#5C4434" />
+          <TokohDuduk x={930} y={1200} warna="#3F6A6A" balik />
+          <TokohDuduk x={300} y={1150} warna="#6B5A3A" skala={0.85} />
+          <TokohDuduk x={780} y={1150} warna="#7A4A4A" skala={0.85} balik />
+        </>
+      )}
+      <Sufrah x={540} y={1250} skala={0.95} />
+      {malam && (
+        <text x={540} y={500} textAnchor="middle" fontFamily={ARABIC_FONT} fontSize={110} fontWeight={700} fill="#F2C46D" opacity={bis} style={{filter: 'drop-shadow(0 0 18px rgba(242,196,109,0.6))'}}>
+          بِسْمِ اللَّهِ
+        </text>
+      )}
+      {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.3} />}
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   switch (latar) {
+    case 'ruang_pakaian':
+      return <PemandanganRuang durasi={durasi} redup={redup} isi="pakaian" />;
+    case 'tempat_wudhu':
+      return <PemandanganTempatWudhu durasi={durasi} redup={redup} />;
+    case 'mina':
+      return <PemandanganMina durasi={durasi} redup={redup} />;
+    case 'hidangan':
+      return <PemandanganHidangan durasi={durasi} redup={redup} />;
+    case 'hidangan_malam':
+      return <PemandanganHidangan durasi={durasi} redup={redup} malam />;
     case 'lembah':
       return <PemandanganLembah durasi={durasi} redup={redup} />;
     case 'lembah_senja':

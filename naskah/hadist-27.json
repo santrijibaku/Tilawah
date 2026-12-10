@@ -1,0 +1,58 @@
+{
+ "nomor": 27,
+ "bab_file": 1,
+ "id_dataset": 46,
+ "perawi": "Abu Hurairah radhiyallahu 'anhu",
+ "sumber": "HR. Abu Dawud dan Tirmidzi",
+ "terjemah_id": "Dari Abu Hurairah radhiyallahu 'anhu, Rasulullah ﷺ bersabda: \"Apabila kalian berpakaian dan apabila kalian berwudhu, mulailah dengan bagian kanan kalian.\"",
+ "makna": "Saat memakai pakaian dan saat berwudhu, dahulukan anggota tubuh bagian kanan.",
+ "sabda_arab": "إِذَا لَبِسْتُمْ، وَإِذَا تَوَضَّأْتُمْ، فَابْدَءُوا بِأَيَامِنِكُمْ",
+ "sabda_arti": "\"Jika kalian berpakaian dan berwudhu, mulailah dari bagian kanan.\"",
+ "sabda_penutup": "فَابْدَءُوا بِأَيَامِنِكُمْ",
+ "pelajaran": [
+  "Wudhu: kanan dulu",
+  "Berpakaian: kanan dulu",
+  "Sunnah setiap hari"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "tempat_wudhu",
+   "badge": "SUNNAH WUDHU",
+   "kalimat": [
+    "Saat wudhu, tangan mana yang *dibasuh dulu?*",
+    "Rasulullah ﷺ sudah *mengajarkannya*."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "tempat_wudhu",
+   "badge": "HR. Abu Dawud & Tirmidzi",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ *bersabda*:",
+    "\"Jika kalian *berpakaian*, dan jika kalian *berwudhu*,\"",
+    "\"mulailah dari *bagian kanan*.\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "mulai dari kanan",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "tempat_wudhu",
+   "badge": "Riyadus Shalihin No. 27",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Basuh tangan kanan, *lalu kiri*.",
+    "Kaki kanan, *lalu kiri*.",
+    "Pakai baju pun, *kanan lebih dulu.*"
+   ]
+  }
+ ]
+}

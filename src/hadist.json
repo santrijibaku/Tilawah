@@ -4336,6 +4336,816 @@
         }
       },
       "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 26,
+      "id_dataset": 45,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Hafshah radhiyallahu 'anha",
+      "perawi_en": "Hafsah (May Allah be pleased with her) reported:",
+      "sumber": "HR. Abu Dawud dan Tirmidzi",
+      "arab": "وعن حفصة رضي الله عنها أن رسول الله صلى الله عليه وسلم ، كان يجعل يمينه لطعامه وشرابه وثيابه، ويجعل يساره لما سوى ذلك‏.‏ ‏(‏‏(‏رواه أبو داود والترمذي وغيره‏)‏‏)‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) used to use his right hand for eating, drinking and wearing his clothes and used to use his left hand for other purposes..",
+      "terjemah_id": "Dari Hafshah radhiyallahu 'anha: Rasulullah ﷺ menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan menjadikan tangan kirinya untuk selain itu.",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Tangan kanan Rasulullah ﷺ dipakai untuk makan, minum, dan memakai pakaian. Tangan kiri untuk keperluan lainnya.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "كَانَ يَجْعَلُ يَمِينَهُ لِطَعَامِهِ وَشَرَابِهِ وَثِيَابِهِ، وَيَجْعَلُ يَسَارَهُ لِمَا سِوَى ذَلِكَ",
+      "sabda_arti": "\"Beliau menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan tangan kiri untuk selain itu.\"",
+      "sabda_sumber": "HR. Abu Dawud dan Tirmidzi",
+      "sabda_penutup": "يَجْعَلُ يَمِينَهُ لِطَعَامِهِ",
+      "pelajaran": [
+        "Makan & minum dengan kanan",
+        "Berpakaian mulai dari kanan",
+        "Kiri untuk selainnya"
+      ],
+      "video": {
+        "durasi": 45.84,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.98,
+            "latar": "ruang_pakaian",
+            "badge": "ADAB TANGAN KANAN"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 6.98,
+            "selesai": 30.69,
+            "latar": "ruang_pakaian",
+            "badge": "HR. Abu Dawud & Tirmidzi",
+            "label_kartu": "KEBIASAAN RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 30.69,
+            "selesai": 40.06,
+            "latar": "ruang_pakaian",
+            "badge": "Riyadus Shalihin No. 26",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 40.06,
+            "selesai": 45.84,
+            "latar": "ruang_pakaian",
+            "follow_mulai": 41.62
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.42,
+            "isi": "Makan, minum, dan berpakaian.",
+            "lama_ucap": 2.6
+          },
+          {
+            "mulai": 3.42,
+            "selesai": 6.98,
+            "isi": "Tiga hal yang kita lakukan *setiap hari*.",
+            "lama_ucap": 2.36
+          },
+          {
+            "mulai": 6.98,
+            "selesai": 11.77,
+            "isi": "Hafshah, istri Nabi ﷺ, *menceritakan*:",
+            "lama_ucap": 3.82
+          },
+          {
+            "mulai": 11.77,
+            "selesai": 20.69,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 20.69,
+            "selesai": 27.53,
+            "isi": "\"Rasulullah ﷺ memakai tangan kanan untuk *makan, minum, dan berpakaian*,\"",
+            "lama_ucap": 6.77
+          },
+          {
+            "mulai": 27.53,
+            "selesai": 30.69,
+            "isi": "\"dan tangan kiri untuk *selain itu*.\"",
+            "lama_ucap": 2.01
+          },
+          {
+            "mulai": 30.69,
+            "selesai": 33.54,
+            "isi": "Makan dan minum dengan *tangan kanan*.",
+            "lama_ucap": 2.0
+          },
+          {
+            "mulai": 33.54,
+            "selesai": 36.79,
+            "isi": "Pakai baju, mulai dari *lengan kanan*.",
+            "lama_ucap": 2.47
+          },
+          {
+            "mulai": 36.79,
+            "selesai": 40.06,
+            "isi": "Kebiasaan kecil, *bernilai ibadah.*",
+            "lama_ucap": 2.3
+          },
+          {
+            "mulai": 40.06,
+            "selesai": 41.62,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.95
+          },
+          {
+            "mulai": 41.62,
+            "selesai": 45.84,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 22.06,
+            "selesai": 27.53,
+            "isi": "makan · minum · pakaian",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-26-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 12.17,
+          "selesai": 20.17,
+          "kata": [
+            12.25,
+            12.69,
+            13.13,
+            14.01,
+            14.97,
+            16.01,
+            17.37,
+            17.93,
+            18.73,
+            19.05,
+            19.45
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata Hafshah radhiyallahu 'anha"
+    },
+    {
+      "nomor": 27,
+      "id_dataset": 46,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) reported:",
+      "sumber": "HR. Abu Dawud dan Tirmidzi",
+      "arab": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم  قال‏:‏ “ إذا لبستم،وإذا توضأتم، فابدؤا بأيمانكم” حديث صحيح، ‏(‏‏(‏رواه أبو داود والترمذي بإسناد صحيح‏)‏‏)‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"When you wear your clothes or perform your Wudu', begin with your right side.\".",
+      "terjemah_id": "Dari Abu Hurairah radhiyallahu 'anhu, Rasulullah ﷺ bersabda: \"Apabila kalian berpakaian dan apabila kalian berwudhu, mulailah dengan bagian kanan kalian.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Saat memakai pakaian dan saat berwudhu, dahulukan anggota tubuh bagian kanan.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "إِذَا لَبِسْتُمْ، وَإِذَا تَوَضَّأْتُمْ، فَابْدَءُوا بِأَيَامِنِكُمْ",
+      "sabda_arti": "\"Jika kalian berpakaian dan berwudhu, mulailah dari bagian kanan.\"",
+      "sabda_sumber": "HR. Abu Dawud dan Tirmidzi",
+      "sabda_penutup": "فَابْدَءُوا بِأَيَامِنِكُمْ",
+      "pelajaran": [
+        "Wudhu: kanan dulu",
+        "Berpakaian: kanan dulu",
+        "Sunnah setiap hari"
+      ],
+      "video": {
+        "durasi": 44.54,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.06,
+            "selesai": 9.54,
+            "latar": "tempat_wudhu",
+            "badge": "SUNNAH WUDHU"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 9.54,
+            "selesai": 28.72,
+            "latar": "tempat_wudhu",
+            "badge": "HR. Abu Dawud & Tirmidzi",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 28.72,
+            "selesai": 38.32,
+            "latar": "tempat_wudhu",
+            "badge": "Riyadus Shalihin No. 27",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 38.32,
+            "selesai": 44.54,
+            "latar": "tempat_wudhu",
+            "follow_mulai": 40.64
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.06,
+            "selesai": 4.34,
+            "isi": "Saat wudhu, tangan mana yang *dibasuh dulu?*",
+            "lama_ucap": 2.6
+          },
+          {
+            "mulai": 4.34,
+            "selesai": 9.54,
+            "isi": "Rasulullah ﷺ sudah *mengajarkannya*.",
+            "lama_ucap": 3.6
+          },
+          {
+            "mulai": 9.54,
+            "selesai": 13.93,
+            "isi": "Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 3.08
+          },
+          {
+            "mulai": 13.93,
+            "selesai": 21.31,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 21.31,
+            "selesai": 25.76,
+            "isi": "\"Jika kalian *berpakaian*, dan jika kalian *berwudhu*,\"",
+            "lama_ucap": 3.41
+          },
+          {
+            "mulai": 25.76,
+            "selesai": 28.72,
+            "isi": "\"mulailah dari *bagian kanan*.\"",
+            "lama_ucap": 1.68
+          },
+          {
+            "mulai": 28.72,
+            "selesai": 31.92,
+            "isi": "Basuh tangan kanan, *lalu kiri*.",
+            "lama_ucap": 2.1
+          },
+          {
+            "mulai": 31.92,
+            "selesai": 34.8,
+            "isi": "Kaki kanan, *lalu kiri*.",
+            "lama_ucap": 1.78
+          },
+          {
+            "mulai": 34.8,
+            "selesai": 38.32,
+            "isi": "Pakai baju pun, *kanan lebih dulu.*",
+            "lama_ucap": 2.28
+          },
+          {
+            "mulai": 38.32,
+            "selesai": 40.64,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.36
+          },
+          {
+            "mulai": 40.64,
+            "selesai": 44.54,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.0
+          }
+        ],
+        "label": [
+          {
+            "mulai": 26.35,
+            "selesai": 28.72,
+            "isi": "mulai dari kanan",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-27-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 14.33,
+          "selesai": 20.81,
+          "kata": [
+            14.41,
+            14.81,
+            16.29,
+            16.81,
+            18.49,
+            19.29
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 28,
+      "id_dataset": 47,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Anas bin Malik radhiyallahu 'anhu",
+      "perawi_en": "Anas (May Allah be pleased with him) reported:",
+      "sumber": "HR. Bukhari dan Muslim",
+      "arab": "وعن أنس  رضي الله عنه أن رسول الله صلى الله عليه وسلم  أتى منى‏:‏ فأتى الجمرة فرماها، ثم أتى منزله بمنى، ونحر، ثم قال للحلاق “خذ” وأشار إلى جانبه الأيمن، ثم الأيسر، ثم جعل يعطيه الناس‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏وفي رواية‏:‏ لما رمى الجمرة، ونحر نسكه وحلق‏:‏ ناول الحلاق شقه الأيمن فحلقه، ثم دعا أبا طلحة الأنصارى رضي الله عنه ، فأعطاه إياه،ثم ناوله الشق الأيسر فقال “احلق” فحلقه فأعطاه أبا طلحة فقال‏:‏ ‏\n\"‏اقسمه بين الناس‏\"‏‏.‏",
+      "terjemah_en": "When Messenger of Allah (ﷺ) went to Mina, he came to Jamrat-ul-'Aqabah and threw pebbles at it. After that, he went to his lodge in Mina and sacrificed. Then he called for a barber and pointed his right side to him, said, \"Shave from here.\" Then he pointed his left side and said, \"Take (hair) from here.\" Then he distributed his hair among the people..Another narration is: After the Messenger of Allah (ﷺ) had thrown pebbles at Jamrah and sacrificed an animal, he turned the right side of his head towards the barber who shaved it for him. Then he called Abu Talhah Ansari (May Allah be pleased with him) and gave his hair to him. Then he turned his head to the left side and asked the barber to shave it. He gave the hair to Abu Talhah and told him, \"Distribute it among the people.\"",
+      "terjemah_id": "Dari Anas radhiyallahu 'anhu: Rasulullah ﷺ datang ke Mina, lalu mendatangi jamrah dan melemparnya. Kemudian beliau pergi ke tempat singgahnya di Mina dan menyembelih hewan kurban. Lalu beliau berkata kepada tukang cukur, \"Ambillah,\" sambil menunjuk sisi kepalanya yang kanan, kemudian yang kiri. Lalu beliau membagikan (rambutnya) kepada orang-orang.",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Saat mencukur rambut setelah melempar jamrah dan berkurban di Mina, Rasulullah ﷺ meminta sisi kanan kepala dicukur lebih dulu, baru sisi kiri.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Disebut dalam teks hadist: terjadi di Mina saat haji, setelah melempar jamrah dan menyembelih kurban. Tidak ada tambahan cerita."
+      },
+      "sabda_arab": "فَأَتَى الْجَمْرَةَ فَرَمَاهَا، ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ، ثُمَّ قَالَ لِلْحَلَّاقِ: خُذْ، وَأَشَارَ إِلَى جَانِبِهِ الْأَيْمَنِ، ثُمَّ الْأَيْسَرِ",
+      "sabda_arti": "\"Beliau melempar jamrah, lalu menyembelih kurban, lalu berkata kepada tukang cukur: 'Ambillah,' sambil menunjuk sisi kanan, lalu kiri.\"",
+      "sabda_sumber": "HR. Bukhari dan Muslim",
+      "sabda_penutup": "جَانِبِهِ الْأَيْمَنِ، ثُمَّ الْأَيْسَرِ",
+      "pelajaran": [
+        "Cukur mulai dari kanan",
+        "Sunnah kanan juga saat haji",
+        "Ikuti Nabi ﷺ dalam ibadah"
+      ],
+      "video": {
+        "durasi": 49.66,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.14,
+            "selesai": 8.94,
+            "latar": "mina",
+            "badge": "SUNNAH SAAT HAJI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 8.94,
+            "selesai": 32.44,
+            "latar": "mina",
+            "badge": "HR. Bukhari & Muslim",
+            "label_kartu": "DI MINA"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 32.44,
+            "selesai": 43.52,
+            "latar": "mina",
+            "badge": "Riyadus Shalihin No. 28",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 43.52,
+            "selesai": 49.66,
+            "latar": "mina",
+            "follow_mulai": 45.36
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.14,
+            "selesai": 5.74,
+            "isi": "Saat haji pun, Rasulullah ﷺ *mendahulukan kanan*.",
+            "lama_ucap": 4.6
+          },
+          {
+            "mulai": 5.74,
+            "selesai": 8.94,
+            "isi": "Kisah ini terjadi di *Mina*.",
+            "lama_ucap": 1.95
+          },
+          {
+            "mulai": 8.94,
+            "selesai": 10.94,
+            "isi": "Anas *menceritakan*:",
+            "lama_ucap": 1.16
+          },
+          {
+            "mulai": 10.94,
+            "selesai": 23.44,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 23.44,
+            "selesai": 27.56,
+            "isi": "\"Beliau melempar jamrah, lalu *menyembelih kurban*.\"",
+            "lama_ucap": 3.2
+          },
+          {
+            "mulai": 27.56,
+            "selesai": 32.44,
+            "isi": "\"Lalu meminta tukang cukur mulai dari *sisi kanan*, baru kiri.\"",
+            "lama_ucap": 4.0
+          },
+          {
+            "mulai": 32.44,
+            "selesai": 36.12,
+            "isi": "Bahkan saat mencukur, *kanan lebih dulu*.",
+            "lama_ucap": 2.8
+          },
+          {
+            "mulai": 36.12,
+            "selesai": 40.0,
+            "isi": "Sunnah ini dijaga, *di setiap ibadah*.",
+            "lama_ucap": 3.04
+          },
+          {
+            "mulai": 40.0,
+            "selesai": 43.52,
+            "isi": "Kecil di mata kita, *besar nilainya.*",
+            "lama_ucap": 2.59
+          },
+          {
+            "mulai": 43.52,
+            "selesai": 45.36,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.16
+          },
+          {
+            "mulai": 45.36,
+            "selesai": 49.66,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.4
+          }
+        ],
+        "label": [
+          {
+            "mulai": 28.54,
+            "selesai": 32.44,
+            "isi": "kanan, lalu kiri",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-28-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 11.34,
+          "selesai": 22.94,
+          "kata": [
+            11.5,
+            12.02,
+            12.78,
+            14.14,
+            14.42,
+            14.82,
+            15.5,
+            16.14,
+            17.26,
+            17.5,
+            17.85,
+            19.06,
+            19.66,
+            20.22,
+            20.46,
+            21.14,
+            21.94,
+            22.14
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "kata Anas radhiyallahu 'anhu"
+    },
+    {
+      "nomor": 29,
+      "id_dataset": 1,
+      "bab": "The Book About the Etiquette of Eating (كتـــــاب أدب الطعام)",
+      "perawi": "'Umar bin Abi Salamah radhiyallahu 'anhuma",
+      "perawi_en": "'Umar bin Abu Salamah (May Allah be pleased with him) reported:",
+      "sumber": "HR. Bukhari dan Muslim",
+      "arab": "عن عمر بن أبى سلمة رضى الله عنهما قال‏:‏ قال لي رسول الله صلى الله عليه وسلم‏:‏‏\n\"‏سم الله وكل بيمينك، وكل مما يليك‏\"‏.‏ ((متفق عليه))",
+      "terjemah_en": "Messenger of Allah (ﷺ), said to me, \"Mention Allah's Name (i.e., say Bismillah before starting eating), eat with your right hand, and eat from what is near you.\"\n\n.",
+      "terjemah_id": "'Umar bin Abi Salamah radhiyallahu 'anhuma berkata: Rasulullah ﷺ bersabda kepadaku: \"Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Tiga adab makan: membaca bismillah, makan dengan tangan kanan, dan mengambil makanan dari bagian yang dekat dengan kita.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+      "sabda_arti": "\"Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu.\"",
+      "sabda_sumber": "HR. Bukhari dan Muslim",
+      "sabda_penutup": "سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ",
+      "pelajaran": [
+        "Baca bismillah",
+        "Makan dengan tangan kanan",
+        "Ambil yang terdekat"
+      ],
+      "video": {
+        "durasi": 42.4,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 10.14,
+            "latar": "hidangan",
+            "badge": "ADAB MAKAN"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 10.14,
+            "selesai": 27.94,
+            "latar": "hidangan",
+            "badge": "HR. Bukhari & Muslim",
+            "label_kartu": "NASIHAT RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 27.94,
+            "selesai": 36.47,
+            "latar": "hidangan",
+            "badge": "Riyadus Shalihin No. 29",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 36.47,
+            "selesai": 42.4,
+            "latar": "hidangan",
+            "follow_mulai": 38.1
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.98,
+            "isi": "Tiga adab makan, dalam *satu nasihat*.",
+            "lama_ucap": 2.68
+          },
+          {
+            "mulai": 3.98,
+            "selesai": 10.14,
+            "isi": "Rasulullah ﷺ mengajarkannya kepada *'Umar bin Abi Salamah*.",
+            "lama_ucap": 4.96
+          },
+          {
+            "mulai": 10.14,
+            "selesai": 12.3,
+            "isi": "Beliau *bersabda*:",
+            "lama_ucap": 1.0
+          },
+          {
+            "mulai": 12.3,
+            "selesai": 19.94,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 19.94,
+            "selesai": 24.47,
+            "isi": "\"Sebutlah *nama Allah*, makanlah dengan *tangan kananmu*,\"",
+            "lama_ucap": 3.52
+          },
+          {
+            "mulai": 24.47,
+            "selesai": 27.94,
+            "isi": "\"dan makanlah dari yang *dekat denganmu*.\"",
+            "lama_ucap": 2.31
+          },
+          {
+            "mulai": 27.94,
+            "selesai": 30.58,
+            "isi": "Awali dengan *bismillah*.",
+            "lama_ucap": 1.64
+          },
+          {
+            "mulai": 30.58,
+            "selesai": 33.06,
+            "isi": "Makan dengan *tangan kanan*.",
+            "lama_ucap": 1.92
+          },
+          {
+            "mulai": 33.06,
+            "selesai": 36.47,
+            "isi": "Ambil yang *di depanmu*, jangan berebut.",
+            "lama_ucap": 2.72
+          },
+          {
+            "mulai": 36.47,
+            "selesai": 38.1,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.23
+          },
+          {
+            "mulai": 38.1,
+            "selesai": 42.4,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.4
+          }
+        ],
+        "label": [
+          {
+            "mulai": 20.85,
+            "selesai": 24.47,
+            "isi": "bismillah & tangan kanan",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          },
+          {
+            "mulai": 25.16,
+            "selesai": 27.94,
+            "isi": "yang terdekat",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-29-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 12.7,
+          "selesai": 19.42,
+          "kata": [
+            12.94,
+            13.34,
+            14.7,
+            15.66,
+            17.1,
+            17.9,
+            18.58
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "ADAB MAKAN"
+    },
+    {
+      "nomor": 30,
+      "id_dataset": 2,
+      "bab": "The Book About the Etiquette of Eating (كتـــــاب أدب الطعام)",
+      "perawi": "'Aisyah radhiyallahu 'anha",
+      "perawi_en": "'Aishah (May Allah be pleased with her) reported:",
+      "sumber": "HR. Abu Dawud dan Tirmidzi",
+      "arab": "وعن عائشة رضى الله عنها قالت ‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\n\"‏إذا أكل أحدكم فليذكر اسم الله تعالى، فإذا نسى أن يذكر اسم الله تعالى في أوله، فليقل، بسم الله أوله وآخره‏\"‏‏.‏\n((رواه أبو داود والترمذي))",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"When any of you wants to eat, he should mention the Name of Allah in the begining, (i.e., say Bismillah). If he forgets to do it in the beginning, he should say Bismillah awwalahu wa akhirahu (I begin with the Name of Allah at the beginning and at the end).\".",
+      "terjemah_id": "Dari 'Aisyah radhiyallahu 'anha, Rasulullah ﷺ bersabda: \"Apabila salah seorang dari kalian makan, hendaklah ia menyebut nama Allah Ta'ala. Jika ia lupa menyebut nama Allah Ta'ala di awalnya, hendaklah ia mengucapkan: Bismillahi awwalahu wa akhirahu (dengan nama Allah di awal dan akhirnya).\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Membaca bismillah sebelum makan. Jika lupa di awal, ucapkan saat ingat: Bismillahi awwalahu wa akhirahu.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "إِذَا أَكَلَ أَحَدُكُمْ فَلْيَذْكُرِ اسْمَ اللَّهِ تَعَالَى، فَإِنْ نَسِيَ أَنْ يَذْكُرَ اسْمَ اللَّهِ تَعَالَى فِي أَوَّلِهِ، فَلْيَقُلْ: بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+      "sabda_arti": "\"Jika makan, sebutlah nama Allah. Jika lupa di awal, ucapkan: Bismillahi awwalahu wa akhirahu.\"",
+      "sabda_sumber": "HR. Abu Dawud dan Tirmidzi",
+      "sabda_penutup": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+      "pelajaran": [
+        "Bismillah sebelum makan",
+        "Lupa? Tetap bisa diganti",
+        "Bismillahi awwalahu wa akhirahu"
+      ],
+      "video": {
+        "durasi": 49.04,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.22,
+            "latar": "hidangan_malam",
+            "badge": "ADAB MAKAN"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 6.22,
+            "selesai": 33.3,
+            "latar": "hidangan_malam",
+            "badge": "HR. Abu Dawud & Tirmidzi",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 33.3,
+            "selesai": 43.34,
+            "latar": "hidangan_malam",
+            "badge": "Riyadus Shalihin No. 30",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 43.34,
+            "selesai": 49.04,
+            "latar": "hidangan_malam",
+            "follow_mulai": 44.9
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.1,
+            "isi": "Lupa baca *bismillah* sebelum makan?",
+            "lama_ucap": 2.0
+          },
+          {
+            "mulai": 3.1,
+            "selesai": 6.22,
+            "isi": "Jangan khawatir, ada *doanya*.",
+            "lama_ucap": 2.04
+          },
+          {
+            "mulai": 6.22,
+            "selesai": 9.85,
+            "isi": "Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 2.84
+          },
+          {
+            "mulai": 9.85,
+            "selesai": 23.81,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 23.81,
+            "selesai": 27.17,
+            "isi": "\"Jika makan, sebutlah *nama Allah*.\"",
+            "lama_ucap": 2.52
+          },
+          {
+            "mulai": 27.17,
+            "selesai": 33.3,
+            "isi": "\"Jika lupa di awal, ucapkan: *Bismillahi awwalahu wa akhirahu*.\"",
+            "lama_ucap": 5.17
+          },
+          {
+            "mulai": 33.3,
+            "selesai": 36.5,
+            "isi": "Biasakan *bismillah* sebelum suapan pertama.",
+            "lama_ucap": 2.8
+          },
+          {
+            "mulai": 36.5,
+            "selesai": 39.3,
+            "isi": "Kalau lupa, ucapkan *saat ingat*.",
+            "lama_ucap": 2.16
+          },
+          {
+            "mulai": 39.3,
+            "selesai": 43.34,
+            "isi": "Dengan nama Allah, *di awal dan di akhirnya.*",
+            "lama_ucap": 3.12
+          },
+          {
+            "mulai": 43.34,
+            "selesai": 44.9,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.0
+          },
+          {
+            "mulai": 44.9,
+            "selesai": 49.04,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.24
+          }
+        ],
+        "label": [
+          {
+            "mulai": 28.4,
+            "selesai": 33.3,
+            "isi": "bismillahi awwalahu wa akhirahu",
+            "x": 540,
+            "y": 1140,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-30-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 10.25,
+          "selesai": 23.21,
+          "kata": [
+            10.33,
+            10.81,
+            11.37,
+            12.25,
+            13.17,
+            13.37,
+            13.93,
+            15.21,
+            15.73,
+            16.01,
+            16.17,
+            16.77,
+            16.97,
+            17.45,
+            18.01,
+            18.25,
+            19.29,
+            20.49,
+            20.89,
+            21.53,
+            22.33
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "ADAB MAKAN"
     }
   ],
   "brand": {

@@ -1,0 +1,63 @@
+{
+ "nomor": 28,
+ "bab_file": 1,
+ "id_dataset": 47,
+ "perawi": "Anas bin Malik radhiyallahu 'anhu",
+ "sumber": "HR. Bukhari dan Muslim",
+ "sabda_label_perawi": "kata Anas radhiyallahu 'anhu",
+ "terjemah_id": "Dari Anas radhiyallahu 'anhu: Rasulullah ﷺ datang ke Mina, lalu mendatangi jamrah dan melemparnya. Kemudian beliau pergi ke tempat singgahnya di Mina dan menyembelih hewan kurban. Lalu beliau berkata kepada tukang cukur, \"Ambillah,\" sambil menunjuk sisi kepalanya yang kanan, kemudian yang kiri. Lalu beliau membagikan (rambutnya) kepada orang-orang.",
+ "makna": "Saat mencukur rambut setelah melempar jamrah dan berkurban di Mina, Rasulullah ﷺ meminta sisi kanan kepala dicukur lebih dulu, baru sisi kiri.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Disebut dalam teks hadist: terjadi di Mina saat haji, setelah melempar jamrah dan menyembelih kurban. Tidak ada tambahan cerita."
+ },
+ "sabda_arab": "فَأَتَى الْجَمْرَةَ فَرَمَاهَا، ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ، ثُمَّ قَالَ لِلْحَلَّاقِ: خُذْ، وَأَشَارَ إِلَى جَانِبِهِ الْأَيْمَنِ، ثُمَّ الْأَيْسَرِ",
+ "sabda_arti": "\"Beliau melempar jamrah, lalu menyembelih kurban, lalu berkata kepada tukang cukur: 'Ambillah,' sambil menunjuk sisi kanan, lalu kiri.\"",
+ "sabda_penutup": "جَانِبِهِ الْأَيْمَنِ، ثُمَّ الْأَيْسَرِ",
+ "pelajaran": [
+  "Cukur mulai dari kanan",
+  "Sunnah kanan juga saat haji",
+  "Ikuti Nabi ﷺ dalam ibadah"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "mina",
+   "badge": "SUNNAH SAAT HAJI",
+   "kalimat": [
+    "Saat haji pun, Rasulullah ﷺ *mendahulukan kanan*.",
+    "Kisah ini terjadi di *Mina*."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "mina",
+   "badge": "HR. Bukhari & Muslim",
+   "label_kartu": "DI MINA",
+   "sisip": 1,
+   "kalimat": [
+    "Anas *menceritakan*:",
+    "\"Beliau melempar jamrah, lalu *menyembelih kurban*.\"",
+    "\"Lalu meminta tukang cukur mulai dari *sisi kanan*, baru kiri.\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "kanan, lalu kiri",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "mina",
+   "badge": "Riyadus Shalihin No. 28",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Bahkan saat mencukur, *kanan lebih dulu*.",
+    "Sunnah ini dijaga, *di setiap ibadah*.",
+    "Kecil di mata kita, *besar nilainya.*"
+   ]
+  }
+ ]
+}

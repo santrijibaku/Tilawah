@@ -1,0 +1,59 @@
+{
+ "nomor": 30,
+ "bab_file": 2,
+ "id_dataset": 2,
+ "perawi": "'Aisyah radhiyallahu 'anha",
+ "sumber": "HR. Abu Dawud dan Tirmidzi",
+ "bab_singkat": "ADAB MAKAN",
+ "terjemah_id": "Dari 'Aisyah radhiyallahu 'anha, Rasulullah ﷺ bersabda: \"Apabila salah seorang dari kalian makan, hendaklah ia menyebut nama Allah Ta'ala. Jika ia lupa menyebut nama Allah Ta'ala di awalnya, hendaklah ia mengucapkan: Bismillahi awwalahu wa akhirahu (dengan nama Allah di awal dan akhirnya).\"",
+ "makna": "Membaca bismillah sebelum makan. Jika lupa di awal, ucapkan saat ingat: Bismillahi awwalahu wa akhirahu.",
+ "sabda_arab": "إِذَا أَكَلَ أَحَدُكُمْ فَلْيَذْكُرِ اسْمَ اللَّهِ تَعَالَى، فَإِنْ نَسِيَ أَنْ يَذْكُرَ اسْمَ اللَّهِ تَعَالَى فِي أَوَّلِهِ، فَلْيَقُلْ: بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+ "sabda_arti": "\"Jika makan, sebutlah nama Allah. Jika lupa di awal, ucapkan: Bismillahi awwalahu wa akhirahu.\"",
+ "sabda_penutup": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+ "pelajaran": [
+  "Bismillah sebelum makan",
+  "Lupa? Tetap bisa diganti",
+  "Bismillahi awwalahu wa akhirahu"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "hidangan_malam",
+   "badge": "ADAB MAKAN",
+   "kalimat": [
+    "Lupa baca *bismillah* sebelum makan?",
+    "Jangan khawatir, ada *doanya*."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "hidangan_malam",
+   "badge": "HR. Abu Dawud & Tirmidzi",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ *bersabda*:",
+    "\"Jika makan, sebutlah *nama Allah*.\"",
+    "\"Jika lupa di awal, ucapkan: *Bismillahi awwalahu wa akhirahu*.\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "bismillahi awwalahu wa akhirahu",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "hidangan_malam",
+   "badge": "Riyadus Shalihin No. 30",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Biasakan *bismillah* sebelum suapan pertama.",
+    "Kalau lupa, ucapkan *saat ingat*.",
+    "Dengan nama Allah, *di awal dan di akhirnya.*"
+   ]
+  }
+ ]
+}

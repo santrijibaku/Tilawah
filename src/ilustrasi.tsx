@@ -973,3 +973,86 @@ export const KainPutih: React.FC<{x: number; y: number}> = ({x, y}) => (
     ))}
   </g>
 );
+
+// Jubah tergantung di gantungan (hadist no. 26 & 27)
+export const Jubah: React.FC<{x: number; y: number; warna?: string; skala?: number}> = ({x, y, warna = '#EDE6D8', skala = 1}) => {
+  const f = useCurrentFrame();
+  const ayun = Math.sin(f / 40) * 2;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${skala}) rotate(${ayun} 0 0)`}>
+      <circle cx={0} cy={-10} r={8} fill="#6B4A2E" />
+      <path d="M -70 20 Q 0 -10 70 20 L 0 10 Z" fill="#6B4A2E" />
+      <path d="M -60 24 L -110 110 L -80 124 L -56 80 L -60 330 L 60 330 L 56 80 L 80 124 L 110 110 L 60 24 Q 0 50 -60 24 Z" fill={warna} />
+      <path d="M -18 30 L 0 70 L 18 30" stroke="#C9BFA8" strokeWidth={4} fill="none" />
+      <path d="M 0 70 V 320" stroke="#C9BFA8" strokeWidth={3} />
+    </g>
+  );
+};
+
+// Gelas air (hadist no. 26)
+export const Gelas: React.FC<{x: number; y: number; skala?: number}> = ({x, y, skala = 1}) => (
+  <g transform={`translate(${x} ${y}) scale(${skala})`}>
+    <ellipse cx={0} cy={80} rx={50} ry={10} fill="#000" opacity={0.15} />
+    <path d="M -40 -60 L -32 76 Q 0 86 32 76 L 40 -60 Z" fill="#DDEFF5" opacity={0.75} />
+    <path d="M -36 -10 L -32 76 Q 0 86 32 76 L 36 -10 Z" fill="#8CCBE0" opacity={0.8} />
+    <ellipse cx={0} cy={-60} rx={40} ry={8} fill="#F2FAFC" opacity={0.9} />
+    <path d="M -24 -40 L -20 60" stroke="#FFFFFF" strokeWidth={6} opacity={0.5} strokeLinecap="round" />
+  </g>
+);
+
+// Pancuran tempat wudhu (hadist no. 27)
+export const Pancuran: React.FC<{x: number; y: number; jumlah?: number}> = ({x, y, jumlah = 4}) => {
+  const f = useCurrentFrame();
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <rect x={-20} y={-40} width={jumlah * 150 + 40} height={60} rx={10} fill="#BFA27A" />
+      <rect x={-40} y={160} width={jumlah * 150 + 80} height={50} rx={14} fill="#9C8466" />
+      <rect x={-30} y={150} width={jumlah * 150 + 60} height={20} rx={8} fill="#9ED3E8" opacity={0.7} />
+      {Array.from({length: jumlah}).map((_, i) => (
+        <g key={i} transform={`translate(${60 + i * 150} 20)`}>
+          <rect x={-8} y={0} width={16} height={30} fill="#8A8F96" />
+          <rect x={-14} y={26} width={28} height={10} rx={4} fill="#8A8F96" />
+          {Array.from({length: 5}).map((__, j) => {
+            const t = ((f * 3 + j * 24 + i * 11) % 120) / 120;
+            return <ellipse key={j} cx={0} cy={40 + t * 110} rx={5} ry={10} fill="#BEE6F4" opacity={0.9 * (1 - t * 0.6)} />;
+          })}
+        </g>
+      ))}
+    </g>
+  );
+};
+
+// Tiang jamrah di Mina (hadist no. 28)
+export const TiangJamrah: React.FC<{x: number; y: number; skala?: number}> = ({x, y, skala = 1}) => (
+  <g transform={`translate(${x} ${y}) scale(${skala})`}>
+    <ellipse cx={0} cy={10} rx={110} ry={26} fill="#8E7A5E" />
+    <ellipse cx={0} cy={4} rx={90} ry={18} fill="#A89272" />
+    <rect x={-22} y={-200} width={44} height={206} rx={8} fill="#C9B391" />
+    <rect x={-22} y={-200} width={14} height={206} fill="#B39C78" />
+  </g>
+);
+
+// Sufrah: alas makan di lantai dengan nampan, roti & gelas (hadist no. 29 & 30)
+export const Sufrah: React.FC<{x: number; y: number; skala?: number}> = ({x, y, skala = 1}) => (
+  <g transform={`translate(${x} ${y}) scale(${skala})`}>
+    <ellipse cx={0} cy={20} rx={420} ry={110} fill="#000" opacity={0.15} />
+    <ellipse cx={0} cy={0} rx={400} ry={100} fill="#B8473A" />
+    <ellipse cx={0} cy={0} rx={370} ry={86} fill="none" stroke="#E9C77A" strokeWidth={6} strokeDasharray="18 12" />
+    {/* nampan besar */}
+    <ellipse cx={0} cy={-6} rx={170} ry={44} fill="#C9A15A" />
+    <ellipse cx={0} cy={-12} rx={140} ry={32} fill="#E0B96A" />
+    <ellipse cx={0} cy={-20} rx={110} ry={22} fill="#D9C08A" />
+    {[-60, -20, 25, 65].map((bx, i) => (
+      <ellipse key={i} cx={bx} cy={-26 - (i % 2) * 6} rx={22} ry={11} fill="#A0612F" />
+    ))}
+    {/* roti */}
+    <ellipse cx={-260} cy={10} rx={70} ry={22} fill="#D9A55E" />
+    <ellipse cx={-260} cy={4} rx={56} ry={14} fill="#E8BE7A" />
+    {/* gelas */}
+    <path d="M 240 -40 L 246 30 Q 262 36 278 30 L 284 -40 Z" fill="#DDEFF5" opacity={0.85} />
+    <path d="M 243 -5 L 246 30 Q 262 36 278 30 L 281 -5 Z" fill="#8CCBE0" />
+    {/* piring kecil di depan (bagian terdekat) */}
+    <ellipse cx={0} cy={70} rx={80} ry={18} fill="#EDE3D0" />
+    <ellipse cx={-10} cy={64} rx={14} ry={7} fill="#A0612F" />
+  </g>
+);

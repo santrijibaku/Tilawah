@@ -1,0 +1,59 @@
+{
+ "nomor": 26,
+ "bab_file": 1,
+ "id_dataset": 45,
+ "perawi": "Hafshah radhiyallahu 'anha",
+ "sumber": "HR. Abu Dawud dan Tirmidzi",
+ "sabda_label_perawi": "kata Hafshah radhiyallahu 'anha",
+ "terjemah_id": "Dari Hafshah radhiyallahu 'anha: Rasulullah ﷺ menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan menjadikan tangan kirinya untuk selain itu.",
+ "makna": "Tangan kanan Rasulullah ﷺ dipakai untuk makan, minum, dan memakai pakaian. Tangan kiri untuk keperluan lainnya.",
+ "sabda_arab": "كَانَ يَجْعَلُ يَمِينَهُ لِطَعَامِهِ وَشَرَابِهِ وَثِيَابِهِ، وَيَجْعَلُ يَسَارَهُ لِمَا سِوَى ذَلِكَ",
+ "sabda_arti": "\"Beliau menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan tangan kiri untuk selain itu.\"",
+ "sabda_penutup": "يَجْعَلُ يَمِينَهُ لِطَعَامِهِ",
+ "pelajaran": [
+  "Makan & minum dengan kanan",
+  "Berpakaian mulai dari kanan",
+  "Kiri untuk selainnya"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "ruang_pakaian",
+   "badge": "ADAB TANGAN KANAN",
+   "kalimat": [
+    "Makan, minum, dan berpakaian.",
+    "Tiga hal yang kita lakukan *setiap hari*."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "ruang_pakaian",
+   "badge": "HR. Abu Dawud & Tirmidzi",
+   "label_kartu": "KEBIASAAN RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Hafshah, istri Nabi ﷺ, *menceritakan*:",
+    "\"Rasulullah ﷺ memakai tangan kanan untuk *makan, minum, dan berpakaian*,\"",
+    "\"dan tangan kiri untuk *selain itu*.\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "makan · minum · pakaian",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "ruang_pakaian",
+   "badge": "Riyadus Shalihin No. 26",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Makan dan minum dengan *tangan kanan*.",
+    "Pakai baju, mulai dari *lengan kanan*.",
+    "Kebiasaan kecil, *bernilai ibadah.*"
+   ]
+  }
+ ]
+}

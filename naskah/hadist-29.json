@@ -1,0 +1,64 @@
+{
+ "nomor": 29,
+ "bab_file": 2,
+ "id_dataset": 1,
+ "perawi": "'Umar bin Abi Salamah radhiyallahu 'anhuma",
+ "sumber": "HR. Bukhari dan Muslim",
+ "bab_singkat": "ADAB MAKAN",
+ "terjemah_id": "'Umar bin Abi Salamah radhiyallahu 'anhuma berkata: Rasulullah ﷺ bersabda kepadaku: \"Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu.\"",
+ "makna": "Tiga adab makan: membaca bismillah, makan dengan tangan kanan, dan mengambil makanan dari bagian yang dekat dengan kita.",
+ "sabda_arab": "سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+ "sabda_arti": "\"Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu.\"",
+ "sabda_penutup": "سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ",
+ "pelajaran": [
+  "Baca bismillah",
+  "Makan dengan tangan kanan",
+  "Ambil yang terdekat"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "hidangan",
+   "badge": "ADAB MAKAN",
+   "kalimat": [
+    "Tiga adab makan, dalam *satu nasihat*.",
+    "Rasulullah ﷺ mengajarkannya kepada *'Umar bin Abi Salamah*."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "hidangan",
+   "badge": "HR. Bukhari & Muslim",
+   "label_kartu": "NASIHAT RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Beliau *bersabda*:",
+    "\"Sebutlah *nama Allah*, makanlah dengan *tangan kananmu*,\"",
+    "\"dan makanlah dari yang *dekat denganmu*.\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "bismillah & tangan kanan",
+     "warna": "emas"
+    },
+    {
+     "k": 2,
+     "isi": "yang terdekat",
+     "warna": "emas"
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "hidangan",
+   "badge": "Riyadus Shalihin No. 29",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Awali dengan *bismillah*.",
+    "Makan dengan *tangan kanan*.",
+    "Ambil yang *di depanmu*, jangan berebut."
+   ]
+  }
+ ]
+}
