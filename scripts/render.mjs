@@ -17,7 +17,7 @@ const namaFile = `out/surah-${pad3}-${namaLatin.toLowerCase().replace(/[^a-z0-9]
 
 const hasil = spawnSync(
   'npx',
-  ['remotion', 'render', 'Tilawah', namaFile, `--props={"nomorSurah":${nomor}}`, '--codec=h264', ...process.argv.slice(3)],
+  ['remotion', 'render', 'Tilawah', namaFile, `--props={"nomorSurah":${nomor}}`, '--codec=h264', '--crf=23', '--audio-bitrate=128k', ...process.argv.slice(3)],
   { stdio: 'inherit' },
 );
 if (hasil.status === 0) console.log(`\nVideo siap: ${namaFile}`);

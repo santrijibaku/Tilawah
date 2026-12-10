@@ -1,7 +1,13 @@
-import { getAudioDurationInSeconds } from '@remotion/media-utils';
+import { getAudioDurationInSeconds, getVideoMetadata } from '@remotion/media-utils';
 import { CalculateMetadataFunction, Composition, staticFile } from 'remotion';
 import { Tilawah } from './Tilawah';
-import { DataSurah, PropsTilawah } from './types';
+import { DataSurah, JenisLatar, PropsTilawah } from './types';
+
+// Tema latar bawaan per surah. Surah yang tidak ada di sini memakai latar hijau polos.
+// Jika ada file public/surah/<nomor>/latar.mp4, file video itu yang dipakai.
+export const TEMA_SURAH: Record<number, JenisLatar> = {
+  18: 'gua', // Al-Kahfi (Gua)
+};
 
 export const FPS = 30;
 
@@ -24,8 +30,23 @@ const hitungDurasi: CalculateMetadataFunction<PropsTilawah> = async ({ props }) 
     ayat.durasiFrame = Math.ceil(detik * FPS);
   }
 
+  // Pilih latar
+  let latar = props.latar;
+  let durasiVideoLatar: number | undefined;
+  const fileLatar = staticFile(`${folder}/latar.mp4`);
+  const adaVideo = await fetch(fileLatar, { method: 'HEAD' }).then((r) => r.ok, () => false);
+  if (!latar) latar = adaVideo ? 'video' : (TEMA_SURAH[props.nomorSurah] ?? 'polos');
+  if (latar === 'video') {
+    if (!adaVideo) throw new Error(`File ${folder}/latar.mp4 tidak ditemukan`);
+    const { durationInSeconds } = await getVideoMetadata(fileLatar);
+    durasiVideoLatar = Math.max(1, Math.floor(durationInSeconds * FPS));
+  }
+
   const total = data.ayat.reduce((s, a) => s + (a.durasiFrame ?? 0), 0);
-  return { durationInFrames: Math.max(1, total), props: { ...props, data } };
+  return {
+    durationInFrames: Math.max(1, total),
+    props: { ...props, data, latar, durasiVideoLatar },
+  };
 };
 
 export const RemotionRoot: React.FC = () => (

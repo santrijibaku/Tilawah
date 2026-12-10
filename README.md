@@ -27,6 +27,19 @@ npm run render -- 36     # buat videonya → hasilnya di folder out/
 Ganti `36` dengan nomor surah yang diinginkan (1 sampai 114).
 Untuk melihat pratinjau sebelum membuat video: `npm run studio`.
 
+## Mengganti latar (background)
+
+Ada tiga jenis latar:
+
+1. **Hijau polos** — bawaan untuk semua surah.
+2. **Animasi bertema** — digambar dengan kode, tanpa perlu file video. Saat ini ada
+   tema **gua** (langit malam berbintang dilihat dari dalam gua) untuk Al-Kahfi.
+   Daftar surah dan temanya diatur di `src/Root.tsx`, bagian `TEMA_SURAH`.
+3. **Video alam milik sendiri** — taruh file video bernama `latar.mp4` di folder
+   surahnya, misalnya `public/surah/018/latar.mp4`. Video otomatis dipakai, diulang
+   sampai surah selesai, tanpa suara, dan sedikit digelapkan agar tulisan terbaca.
+   Video alam gratis bisa dicari di pexels.com atau pixabay.com (pilih yang landscape).
+
 ## Isi folder
 
 | File | Gunanya |
@@ -35,6 +48,7 @@ Untuk melihat pratinjau sebelum membuat video: `npm run studio`.
 | `scripts/render.mjs` | Menyuruh Remotion membuat file MP4 |
 | `src/Root.tsx` | Mengukur panjang audio tiap ayat → menentukan durasi video |
 | `src/Tilawah.tsx` | Tampilan video: warna, huruf, posisi teks |
+| `src/latar/` | Pilihan latar: polos, gua, dan video sendiri |
 | `public/surah/` | Bahan yang sudah diunduh (teks dan audio) |
 
 Ingin mengubah warna? Buka `src/Tilawah.tsx`, cari bagian **Pengaturan tampilan** di atas.

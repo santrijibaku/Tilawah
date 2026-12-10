@@ -13,7 +13,11 @@ export type DataSurah = {
   ayat: Ayat[];
 };
 
+export type JenisLatar = 'polos' | 'gua' | 'video';
+
 export type PropsTilawah = {
   nomorSurah: number;
+  latar?: JenisLatar; // kosongkan = dipilih otomatis
   data?: DataSurah;
+  durasiVideoLatar?: number; // dalam frame, untuk latar video sendiri
 };

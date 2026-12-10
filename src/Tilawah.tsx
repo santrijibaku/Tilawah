@@ -9,11 +9,12 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
+import { LatarGua } from './latar/LatarGua';
+import { LatarPolos } from './latar/LatarPolos';
+import { LatarVideo } from './latar/LatarVideo';
 import { Ayat, DataSurah, PropsTilawah } from './types';
 
 // ====== Pengaturan tampilan (boleh diubah) ======
-const WARNA_LATAR = '#0b3d2e'; // hijau tua
-const WARNA_LATAR_TEPI = '#052219'; // hijau lebih gelap di pinggir
 const WARNA_EMAS = '#d4b26a';
 const WARNA_TEKS = '#ffffff';
 const WARNA_TERJEMAH = '#e6efe9';
@@ -61,7 +62,7 @@ const TampilanAyat: React.FC<{ ayat: Ayat }> = ({ ayat }) => {
           lineHeight: 1.9,
           color: WARNA_TEKS,
           textAlign: 'center',
-          textShadow: '0 4px 18px rgba(0,0,0,0.45)',
+          textShadow: '0 4px 18px rgba(0,0,0,0.6), 0 0 40px rgba(0,0,0,0.5)',
         }}
       >
         {ayat.arab}
@@ -85,6 +86,7 @@ const TampilanAyat: React.FC<{ ayat: Ayat }> = ({ ayat }) => {
           color: WARNA_TERJEMAH,
           textAlign: 'center',
           maxWidth: 1500,
+          textShadow: '0 2px 10px rgba(0,0,0,0.8)',
         }}
       >
         {ayat.nomorAyat > 0 ? `${ayat.nomorAyat}. ` : ''}
@@ -119,17 +121,25 @@ const Judul: React.FC<{ data: DataSurah }> = ({ data }) => {
   );
 };
 
-export const Tilawah: React.FC<PropsTilawah> = ({ nomorSurah, data }) => {
+export const Tilawah: React.FC<PropsTilawah> = ({
+  nomorSurah,
+  data,
+  latar,
+  durasiVideoLatar,
+}) => {
   const folder = `surah/${String(nomorSurah).padStart(3, '0')}`;
-  if (!data) return <AbsoluteFill style={{ background: WARNA_LATAR }} />;
+  if (!data) return <LatarPolos />;
 
   let mulai = 0;
   return (
-    <AbsoluteFill
-      style={{
-        background: `radial-gradient(ellipse at center, ${WARNA_LATAR} 0%, ${WARNA_LATAR} 45%, ${WARNA_LATAR_TEPI} 100%)`,
-      }}
-    >
+    <AbsoluteFill>
+      {latar === 'gua' ? (
+        <LatarGua />
+      ) : latar === 'video' && durasiVideoLatar ? (
+        <LatarVideo src={`${folder}/latar.mp4`} durasiFrame={durasiVideoLatar} />
+      ) : (
+        <LatarPolos />
+      )}
       {/* Bingkai emas tipis */}
       <AbsoluteFill
         style={{
