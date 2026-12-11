@@ -6,6 +6,7 @@ import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts-kisah';
 import {
   AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Jubah, Gelas, Pancuran, TiangJamrah, Sufrah, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
+import {latarKiblat} from './ilustrasi-kiblat';
 
 loadFonts();
 
@@ -823,6 +824,9 @@ const PemandanganHidangan: React.FC<{durasi: number; redup?: boolean; malam?: bo
 };
 
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
+  // Ilustrasi khusus kisah kiblat (Ka'bah, Madinah, Baitul Maqdis, wahyu, kompas)
+  const kiblat = latarKiblat(latar, durasi, redup);
+  if (kiblat) return <>{kiblat}</>;
   switch (latar) {
     case 'ruang_pakaian':
       return <PemandanganRuang durasi={durasi} redup={redup} isi="pakaian" />;

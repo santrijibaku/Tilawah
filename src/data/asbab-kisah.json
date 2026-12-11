@@ -48,28 +48,42 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "senja",
+     "latar": "kabah",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
      "selesai": 7.53
     },
     {
      "jenis": "ilustrasi",
-     "latar": "masjid_shaf",
-     "badge": "MADINAH · 16 BULAN",
+     "latar": "hijrah_madinah",
+     "badge": "HIJRAH KE MADINAH",
      "mulai": 7.53,
+     "selesai": 9.77
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "kiblat_baitul_maqdis",
+     "badge": "KIBLAT PERTAMA",
+     "mulai": 9.77,
      "selesai": 18.65
     },
     {
      "jenis": "ilustrasi",
-     "latar": "malam",
-     "badge": "QS AL-BAQARAH : 144",
+     "latar": "harapan_kabah",
+     "badge": "HARAPAN NABI ﷺ",
      "mulai": 18.65,
+     "selesai": 26.01
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "menanti_wahyu",
+     "badge": "MENANTI WAHYU",
+     "mulai": 26.01,
      "selesai": 30.88
     },
     {
      "jenis": "bersambung",
-     "latar": "malam",
+     "latar": "menanti_wahyu",
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Jawaban dari langit",
@@ -194,14 +208,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "fajar_kosong",
+     "latar": "wahyu_turun",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
      "selesai": 3.0
     },
     {
      "jenis": "ayat",
-     "latar": "fajar_kosong",
+     "latar": "kabah",
      "badge": "QS AL-BAQARAH : 144",
      "label_kartu": "QS AL-BAQARAH · AYAT 144",
      "mulai": 3.0,
@@ -209,14 +223,14 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "masjid_shaf",
-     "badge": "KIBLAT: KA'BAH",
+     "latar": "pindah_kiblat",
+     "badge": "KIBLAT BERPINDAH",
      "mulai": 44.58,
      "selesai": 49.06
     },
     {
      "jenis": "bersambung",
-     "latar": "masjid",
+     "latar": "kabah",
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
@@ -295,14 +309,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "masjid",
+     "latar": "kabah",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
      "selesai": 3.37
     },
     {
      "jenis": "pelajaran",
-     "latar": "masjid",
+     "latar": "doa_malam",
      "badge": "QS AL-BAQARAH : 144",
      "label_kartu": "DARI KISAH INI",
      "mulai": 3.37,
@@ -310,7 +324,7 @@
     },
     {
      "jenis": "penutup",
-     "latar": "malam",
+     "latar": "kabah_malam",
      "mulai": 13.29,
      "selesai": 26.04,
      "follow_mulai": 18.73

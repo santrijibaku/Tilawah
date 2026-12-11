@@ -11,12 +11,30 @@
     "waktu_kata": "narasi/asbab-2-144/waktu-kata-alafasy.json"
   },
   "arti": [
-    {"kata": 0, "isi": "\"Sungguh, Kami melihat wajahmu *sering menengadah* ke langit.\""},
-    {"kata": 6, "isi": "\"Maka Kami palingkan engkau ke *kiblat yang engkau sukai*.\""},
-    {"kata": 9, "isi": "\"Hadapkan wajahmu ke arah *Masjidil Haram*.\""},
-    {"kata": 14, "isi": "\"Di mana pun kalian berada, *hadapkan wajah* ke arahnya.\""},
-    {"kata": 20, "isi": "\"Ahli Kitab tahu, itu *kebenaran* dari Tuhan mereka.\""},
-    {"kata": 29, "isi": "\"Allah *tidak lengah* dari apa yang mereka kerjakan.\""}
+    {
+      "kata": 0,
+      "isi": "\"Sungguh, Kami melihat wajahmu *sering menengadah* ke langit.\""
+    },
+    {
+      "kata": 6,
+      "isi": "\"Maka Kami palingkan engkau ke *kiblat yang engkau sukai*.\""
+    },
+    {
+      "kata": 9,
+      "isi": "\"Hadapkan wajahmu ke arah *Masjidil Haram*.\""
+    },
+    {
+      "kata": 14,
+      "isi": "\"Di mana pun kalian berada, *hadapkan wajah* ke arahnya.\""
+    },
+    {
+      "kata": 20,
+      "isi": "\"Ahli Kitab tahu, itu *kebenaran* dari Tuhan mereka.\""
+    },
+    {
+      "kata": 29,
+      "isi": "\"Allah *tidak lengah* dari apa yang mereka kerjakan.\""
+    }
   ],
   "pelajaran": [
     "Allah tahu harapan hati kita",
@@ -43,10 +61,44 @@
         "Simak di *part 2*."
       ],
       "adegan": [
-        {"jenis": "pembuka", "dari": 0, "latar": "senja", "badge": "ASBABUN NUZUL · PART 1"},
-        {"jenis": "ilustrasi", "dari": 2, "latar": "masjid_shaf", "badge": "MADINAH · 16 BULAN"},
-        {"jenis": "ilustrasi", "dari": 5, "latar": "malam", "badge": "QS AL-BAQARAH : 144"},
-        {"jenis": "bersambung", "dari": 9, "latar": "malam", "badge": "ASBABUN NUZUL · PART 1", "judul": "PART 2", "isi": "Jawaban dari langit"}
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "kabah",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "hijrah_madinah",
+          "badge": "HIJRAH KE MADINAH"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "kiblat_baitul_maqdis",
+          "badge": "KIBLAT PERTAMA"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 5,
+          "latar": "harapan_kabah",
+          "badge": "HARAPAN NABI ﷺ"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 7,
+          "latar": "menanti_wahyu",
+          "badge": "MENANTI WAHYU"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 9,
+          "latar": "menanti_wahyu",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Jawaban dari langit"
+        }
       ]
     },
     {
@@ -61,10 +113,33 @@
         "Simak di *part 3*."
       ],
       "adegan": [
-        {"jenis": "pembuka", "dari": 0, "latar": "fajar_kosong", "badge": "ASBABUN NUZUL · PART 2"},
-        {"jenis": "ayat", "dari": "bacaan", "latar": "fajar_kosong", "badge": "QS AL-BAQARAH : 144", "label_kartu": "QS AL-BAQARAH · AYAT 144"},
-        {"jenis": "ilustrasi", "dari": 1, "latar": "masjid_shaf", "badge": "KIBLAT: KA'BAH"},
-        {"jenis": "bersambung", "dari": 2, "latar": "masjid", "badge": "ASBABUN NUZUL · PART 2", "judul": "PART 3", "isi": "Pelajaran untuk kita"}
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "kabah",
+          "badge": "QS AL-BAQARAH : 144",
+          "label_kartu": "QS AL-BAQARAH · AYAT 144"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "pindah_kiblat",
+          "badge": "KIBLAT BERPINDAH"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 2,
+          "latar": "kabah",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Pelajaran untuk kita"
+        }
       ]
     },
     {
@@ -81,9 +156,25 @@
         "dan *bagikan* ke orang yang kamu sayang."
       ],
       "adegan": [
-        {"jenis": "pembuka", "dari": 0, "latar": "masjid", "badge": "ASBABUN NUZUL · PART 3"},
-        {"jenis": "pelajaran", "dari": 1, "latar": "masjid", "badge": "QS AL-BAQARAH : 144", "label_kartu": "DARI KISAH INI"},
-        {"jenis": "penutup", "dari": 4, "latar": "malam", "follow_dari": 5}
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "kabah",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 1,
+          "latar": "doa_malam",
+          "badge": "QS AL-BAQARAH : 144",
+          "label_kartu": "DARI KISAH INI"
+        },
+        {
+          "jenis": "penutup",
+          "dari": 4,
+          "latar": "kabah_malam",
+          "follow_dari": 5
+        }
       ]
     }
   ]
