@@ -1,0 +1,365 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah, arti ayat, dan pelajaran di file ini ditulis oleh AI (Claude) dengan kalimat sendiri, BUKAN terjemah resmi. Wajib diperiksa ustadz/ahli sebelum dipublikasikan.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 144,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "Al-Wahidi, Asbab al-Nuzul",
+ "qari": "Mishary Rashid Alafasy",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "\"Sungguh, Kami melihat wajahmu *sering menengadah* ke langit.\""
+  },
+  {
+   "kata": 6,
+   "isi": "\"Maka Kami palingkan engkau ke *kiblat yang engkau sukai*.\""
+  },
+  {
+   "kata": 9,
+   "isi": "\"Hadapkan wajahmu ke arah *Masjidil Haram*.\""
+  },
+  {
+   "kata": 14,
+   "isi": "\"Di mana pun kalian berada, *hadapkan wajah* ke arahnya.\""
+  },
+  {
+   "kata": 20,
+   "isi": "\"Ahli Kitab tahu, itu *kebenaran* dari Tuhan mereka.\""
+  },
+  {
+   "kata": 29,
+   "isi": "\"Allah *tidak lengah* dari apa yang mereka kerjakan.\""
+  }
+ ],
+ "pelajaran": [
+  "Allah tahu harapan hati kita",
+  "Berdoa dengan sabar",
+  "Taat saat perintah datang"
+ ],
+ "arab_penutup": "فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا",
+ "arab": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 36.28,
+   "rekaman": "narasi/asbab-2-144/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "senja",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 7.53
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "masjid_shaf",
+     "badge": "MADINAH · 16 BULAN",
+     "mulai": 7.53,
+     "selesai": 18.65
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "malam",
+     "badge": "QS AL-BAQARAH : 144",
+     "mulai": 18.65,
+     "selesai": 30.88
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "malam",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Jawaban dari langit",
+     "mulai": 30.88,
+     "selesai": 36.28
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.09,
+     "isi": "Pernah bertanya, kenapa kita shalat menghadap *Ka'bah*?",
+     "lama_ucap": 3.09
+    },
+    {
+     "mulai": 4.09,
+     "selesai": 7.53,
+     "isi": "Ternyata, dulu *tidak begitu*.",
+     "lama_ucap": 2.28
+    },
+    {
+     "mulai": 7.53,
+     "selesai": 9.77,
+     "isi": "Setelah hijrah ke *Madinah*,",
+     "lama_ucap": 1.48
+    },
+    {
+     "mulai": 9.77,
+     "selesai": 15.45,
+     "isi": "Nabi ﷺ dan para sahabat shalat menghadap *Baitul Maqdis*,",
+     "lama_ucap": 5.4
+    },
+    {
+     "mulai": 15.45,
+     "selesai": 18.65,
+     "isi": "sekitar *enam belas bulan* lamanya.",
+     "lama_ucap": 2.31
+    },
+    {
+     "mulai": 18.65,
+     "selesai": 21.85,
+     "isi": "Di dalam hati, beliau *sangat berharap*,",
+     "lama_ucap": 2.92
+    },
+    {
+     "mulai": 21.85,
+     "selesai": 26.01,
+     "isi": "kiblat dipindah ke *Ka'bah*, kiblat *Nabi Ibrahim*.",
+     "lama_ucap": 3.4
+    },
+    {
+     "mulai": 26.01,
+     "selesai": 28.25,
+     "isi": "Beliau sering *menengadah ke langit*,",
+     "lama_ucap": 2.17
+    },
+    {
+     "mulai": 28.25,
+     "selesai": 30.88,
+     "isi": "menanti *wahyu* dari Allah.",
+     "lama_ucap": 2.08
+    },
+    {
+     "mulai": 30.88,
+     "selesai": 33.45,
+     "isi": "Lalu, apa *jawaban Allah*?",
+     "lama_ucap": 2.09
+    },
+    {
+     "mulai": 33.45,
+     "selesai": 36.28,
+     "isi": "Simak di *part 2*.",
+     "lama_ucap": 1.28
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 54.01,
+   "rekaman": "narasi/asbab-2-144/part-2.mp3",
+   "bacaan": {
+    "mulai": 3.35,
+    "selesai": 43.17,
+    "kata": [
+     3.55,
+     3.91,
+     4.55,
+     5.61,
+     6.41,
+     6.59,
+     9.51,
+     11.91,
+     13.67,
+     15.41,
+     16.19,
+     16.97,
+     17.45,
+     18.45,
+     21.65,
+     22.43,
+     22.85,
+     24.29,
+     25.51,
+     26.51,
+     27.77,
+     28.97,
+     30.05,
+     30.59,
+     31.61,
+     33.05,
+     34.47,
+     35.29,
+     35.49,
+     37.07,
+     37.41,
+     38.27,
+     39.47,
+     40.95
+    ],
+    "adegan_mulai": 3.0
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "fajar_kosong",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 3.0
+    },
+    {
+     "jenis": "ayat",
+     "latar": "fajar_kosong",
+     "badge": "QS AL-BAQARAH : 144",
+     "label_kartu": "QS AL-BAQARAH · AYAT 144",
+     "mulai": 3.0,
+     "selesai": 44.58
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "masjid_shaf",
+     "badge": "KIBLAT: KA'BAH",
+     "mulai": 44.58,
+     "selesai": 49.06
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "masjid",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 49.06,
+     "selesai": 54.01
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.0,
+     "isi": "Allah lalu *menurunkan* ayat ini.",
+     "lama_ucap": 2.24
+    },
+    {
+     "mulai": 3.45,
+     "selesai": 9.41,
+     "isi": "\"Sungguh, Kami melihat wajahmu *sering menengadah* ke langit.\"",
+     "lama_ucap": 3.0
+    },
+    {
+     "mulai": 9.41,
+     "selesai": 15.31,
+     "isi": "\"Maka Kami palingkan engkau ke *kiblat yang engkau sukai*.\"",
+     "lama_ucap": 3.0
+    },
+    {
+     "mulai": 15.31,
+     "selesai": 21.55,
+     "isi": "\"Hadapkan wajahmu ke arah *Masjidil Haram*.\"",
+     "lama_ucap": 3.0
+    },
+    {
+     "mulai": 21.55,
+     "selesai": 27.67,
+     "isi": "\"Di mana pun kalian berada, *hadapkan wajah* ke arahnya.\"",
+     "lama_ucap": 3.0
+    },
+    {
+     "mulai": 27.67,
+     "selesai": 36.97,
+     "isi": "\"Ahli Kitab tahu, itu *kebenaran* dari Tuhan mereka.\"",
+     "lama_ucap": 3.0
+    },
+    {
+     "mulai": 36.97,
+     "selesai": 43.57,
+     "isi": "\"Allah *tidak lengah* dari apa yang mereka kerjakan.\"",
+     "lama_ucap": 3.0
+    },
+    {
+     "mulai": 44.58,
+     "selesai": 49.06,
+     "isi": "Sejak itu, kiblat kaum Muslimin adalah *Ka'bah*.",
+     "lama_ucap": 3.36
+    },
+    {
+     "mulai": 49.06,
+     "selesai": 51.14,
+     "isi": "Apa *pelajarannya* untuk kita?",
+     "lama_ucap": 1.37
+    },
+    {
+     "mulai": 51.14,
+     "selesai": 54.01,
+     "isi": "Simak di *part 3*.",
+     "lama_ucap": 1.52
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 26.04,
+   "rekaman": "narasi/asbab-2-144/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "masjid",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 3.37
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "masjid",
+     "badge": "QS AL-BAQARAH : 144",
+     "label_kartu": "DARI KISAH INI",
+     "mulai": 3.37,
+     "selesai": 13.29
+    },
+    {
+     "jenis": "penutup",
+     "latar": "malam",
+     "mulai": 13.29,
+     "selesai": 26.04,
+     "follow_mulai": 18.73
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.37,
+     "isi": "Dari kisah turunnya *ayat ini*,",
+     "lama_ucap": 1.8
+    },
+    {
+     "mulai": 3.37,
+     "selesai": 6.73,
+     "isi": "Allah *tahu* harapan di hati kita.",
+     "lama_ucap": 2.11
+    },
+    {
+     "mulai": 6.73,
+     "selesai": 9.53,
+     "isi": "Teruslah *berdoa* dengan sabar.",
+     "lama_ucap": 1.78
+    },
+    {
+     "mulai": 9.53,
+     "selesai": 13.29,
+     "isi": "Dan *taatlah*, saat perintah-Nya datang.",
+     "lama_ucap": 2.68
+    },
+    {
+     "mulai": 13.29,
+     "selesai": 18.73,
+     "isi": "Kisah ini diriwayatkan *Al-Wahidi*, dalam kitab *Asbabun Nuzul*.",
+     "lama_ucap": 4.34
+    },
+    {
+     "mulai": 18.73,
+     "selesai": 20.76,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.16
+    },
+    {
+     "mulai": 20.76,
+     "selesai": 26.04,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.13
+    }
+   ]
+  }
+ ]
+}

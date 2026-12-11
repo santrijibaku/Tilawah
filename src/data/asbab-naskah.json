@@ -1,0 +1,90 @@
+{
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah, arti ayat, dan pelajaran di file ini ditulis oleh AI (Claude) dengan kalimat sendiri, BUKAN terjemah resmi. Wajib diperiksa ustadz/ahli sebelum dipublikasikan.",
+  "perlu_diperiksa": true,
+  "surah": 2,
+  "ayat": 144,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "Al-Wahidi, Asbab al-Nuzul",
+  "qari": "Mishary Rashid Alafasy",
+  "bacaan": {
+    "audio": "audio/002144.mp3",
+    "waktu_kata": "narasi/asbab-2-144/waktu-kata-alafasy.json"
+  },
+  "arti": [
+    {"kata": 0, "isi": "\"Sungguh, Kami melihat wajahmu *sering menengadah* ke langit.\""},
+    {"kata": 6, "isi": "\"Maka Kami palingkan engkau ke *kiblat yang engkau sukai*.\""},
+    {"kata": 9, "isi": "\"Hadapkan wajahmu ke arah *Masjidil Haram*.\""},
+    {"kata": 14, "isi": "\"Di mana pun kalian berada, *hadapkan wajah* ke arahnya.\""},
+    {"kata": 20, "isi": "\"Ahli Kitab tahu, itu *kebenaran* dari Tuhan mereka.\""},
+    {"kata": 29, "isi": "\"Allah *tidak lengah* dari apa yang mereka kerjakan.\""}
+  ],
+  "pelajaran": [
+    "Allah tahu harapan hati kita",
+    "Berdoa dengan sabar",
+    "Taat saat perintah datang"
+  ],
+  "arab_penutup": "فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-144/part-1.mp3",
+      "ekor": 1.4,
+      "kalimat": [
+        "Pernah bertanya, kenapa kita shalat menghadap *Ka'bah*?",
+        "Ternyata, dulu *tidak begitu*.",
+        "Setelah hijrah ke *Madinah*,",
+        "Nabi ﷺ dan para sahabat shalat menghadap *Baitul Maqdis*,",
+        "sekitar *enam belas bulan* lamanya.",
+        "Di dalam hati, beliau *sangat berharap*,",
+        "kiblat dipindah ke *Ka'bah*, kiblat *Nabi Ibrahim*.",
+        "Beliau sering *menengadah ke langit*,",
+        "menanti *wahyu* dari Allah.",
+        "Lalu, apa *jawaban Allah*?",
+        "Simak di *part 2*."
+      ],
+      "adegan": [
+        {"jenis": "pembuka", "dari": 0, "latar": "senja", "badge": "ASBABUN NUZUL · PART 1"},
+        {"jenis": "ilustrasi", "dari": 2, "latar": "masjid_shaf", "badge": "MADINAH · 16 BULAN"},
+        {"jenis": "ilustrasi", "dari": 5, "latar": "malam", "badge": "QS AL-BAQARAH : 144"},
+        {"jenis": "bersambung", "dari": 9, "latar": "malam", "badge": "ASBABUN NUZUL · PART 1", "judul": "PART 2", "isi": "Jawaban dari langit"}
+      ]
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-144/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 0,
+      "ekor": 1.2,
+      "kalimat": [
+        "Allah lalu *menurunkan* ayat ini.",
+        "Sejak itu, kiblat kaum Muslimin adalah *Ka'bah*.",
+        "Apa *pelajarannya* untuk kita?",
+        "Simak di *part 3*."
+      ],
+      "adegan": [
+        {"jenis": "pembuka", "dari": 0, "latar": "fajar_kosong", "badge": "ASBABUN NUZUL · PART 2"},
+        {"jenis": "ayat", "dari": "bacaan", "latar": "fajar_kosong", "badge": "QS AL-BAQARAH : 144", "label_kartu": "QS AL-BAQARAH · AYAT 144"},
+        {"jenis": "ilustrasi", "dari": 1, "latar": "masjid_shaf", "badge": "KIBLAT: KA'BAH"},
+        {"jenis": "bersambung", "dari": 2, "latar": "masjid", "badge": "ASBABUN NUZUL · PART 2", "judul": "PART 3", "isi": "Pelajaran untuk kita"}
+      ]
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-144/part-3.mp3",
+      "ekor": 3.0,
+      "kalimat": [
+        "Dari kisah turunnya *ayat ini*,",
+        "Allah *tahu* harapan di hati kita.",
+        "Teruslah *berdoa* dengan sabar.",
+        "Dan *taatlah*, saat perintah-Nya datang.",
+        "Kisah ini diriwayatkan *Al-Wahidi*, dalam kitab *Asbabun Nuzul*.",
+        "*Simpan* video ini,",
+        "dan *bagikan* ke orang yang kamu sayang."
+      ],
+      "adegan": [
+        {"jenis": "pembuka", "dari": 0, "latar": "masjid", "badge": "ASBABUN NUZUL · PART 3"},
+        {"jenis": "pelajaran", "dari": 1, "latar": "masjid", "badge": "QS AL-BAQARAH : 144", "label_kartu": "DARI KISAH INI"},
+        {"jenis": "penutup", "dari": 4, "latar": "malam", "follow_dari": 5}
+      ]
+    }
+  ]
+}

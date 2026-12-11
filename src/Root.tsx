@@ -3,6 +3,7 @@ import { getAudioDurationInSeconds } from "@remotion/media-utils";
 import { AsbabNuzul, AsbabNuzulProps, asbabNuzulSchema, hitungDurasi } from "./AsbabNuzul";
 import dataAyat from "./data/ayat.json";
 import { ringkasan } from "./data/ringkasan";
+import { AsbabKisah, asbabKisahDefaults, hitungDurasiAsbab } from "./AsbabKisah";
 
 export const FPS = 30;
 
@@ -14,6 +15,20 @@ export const RemotionRoot: React.FC = () => {
   }
 
   return (
+    <>
+    {/* Gaya kisah bergambar (seperti video hadist Riyadus Shalihin), dibagi beberapa part.
+        Pilih part lewat props, misalnya --props='{"part":2}' */}
+    <Composition
+      id="AsbabNuzulKisah"
+      component={AsbabKisah}
+      durationInFrames={1500}
+      calculateMetadata={hitungDurasiAsbab}
+      fps={FPS}
+      width={1080}
+      height={1920}
+      defaultProps={asbabKisahDefaults}
+    />
+    {/* Versi sederhana (latar hijau polos), satu video */}
     <Composition
       id="AsbabNuzul"
       component={AsbabNuzul}
@@ -41,5 +56,6 @@ export const RemotionRoot: React.FC = () => {
         };
       }}
     />
+    </>
   );
 };

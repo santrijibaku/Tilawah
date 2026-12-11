@@ -1,7 +1,30 @@
 # Tilawah
 Tilawah quran
 
-## Video "AsbabNuzul" (Remotion)
+## Video "AsbabNuzulKisah" — gaya kisah bergambar, 3 part
+
+Gayanya sama dengan video hadist Riyadus Shalihin: ilustrasi, narator (ElevenLabs, suara "Maulana"),
+teks muncul kata per kata, kartu ayat yang menyala mengikuti bacaan Alafasy, ceklis pelajaran,
+dan kartu penutup + follow. Karena bacaan ayat 2:144 saja sudah 40 detik, kisahnya dibagi 3 part
+(masing-masing maksimal 55 detik):
+
+| Part | Isi | Durasi |
+|---|---|---|
+| 1 | Kisah: kiblat ke Baitul Maqdis, harapan Nabi ﷺ | 36 dtk |
+| 2 | Ayat dibacakan Alafasy + arti per potongan | 54 dtk |
+| 3 | Pelajaran + sumber + ajakan follow | 26 dtk |
+
+```bash
+python3 scripts/susun_asbab.py   # susun timeline dari naskah + waktu suara
+node scripts/render-asbab.mjs    # hasil: out/asbab-2-144-part-1.mp4, -2, -3
+```
+
+File penting:
+- `src/data/asbab-naskah.json` — naskah (kalimat, adegan, arti ayat, pelajaran). **Perlu diperiksa.**
+- `public/narasi/asbab-2-144/` — suara narator, waktu tiap kalimat, waktu tiap kata bacaan Alafasy.
+- `src/AsbabKisah.tsx` — tampilan video (ilustrasi dari `src/ilustrasi.tsx`).
+
+## Video "AsbabNuzul" — versi sederhana (Remotion)
 
 Video pendek vertikal 1080x1920, 30 fps, maksimal 55 detik:
 judul → ayat Arab + murattal Alafasy → ringkasan kisah (bertahap) → pelajaran → sumber.

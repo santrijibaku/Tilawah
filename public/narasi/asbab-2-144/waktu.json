@@ -1,0 +1,7 @@
+{
+  "sumber": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+  "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs), urut sama dengan kalimat di src/data/asbab-naskah.json",
+  "part-1.mp3": [[0.07, 3.16], [4.24, 6.52], [7.68, 9.16], [9.92, 15.32], [15.6, 17.91], [18.8, 21.72], [22.0, 25.4], [26.16, 28.33], [28.4, 30.48], [31.03, 33.12], [33.6, 34.88]],
+  "part-2-narasi.mp3": [[0.16, 2.4], [3.6, 6.96], [8.08, 9.45], [10.16, 11.68]],
+  "part-3.mp3": [[0.08, 1.88], [3.52, 5.63], [6.88, 8.66], [9.68, 12.36], [13.44, 17.78], [18.88, 20.04], [20.91, 23.04]]
+}
