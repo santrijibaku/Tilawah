@@ -39,6 +39,7 @@ type Adegan = {
   judul?: string;
   isi?: string;
   follow_mulai?: number;
+  ceklis_mulai?: number[];
 };
 type Teks = {mulai: number; selesai: number; isi: string; lama_ucap?: number};
 type Bacaan = {mulai: number; selesai: number; kata: number[]; adegan_mulai: number};
@@ -1118,7 +1119,17 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part}> = ({a, p}) => {
           <Latar latar={a.latar} durasi={durasi} redup />
           <Kartu label={a.label_kartu ?? 'PELAJARAN'}>
             {data.pelajaran.map((isi, i) => (
-              <Ceklis key={i} isi={isi} muncul={p.teks[awal + i] ? rel(p.teks[awal + i].mulai) + 6 : Math.round(durasi * (0.08 + i * 0.25))} />
+              <Ceklis
+                key={i}
+                isi={isi}
+                muncul={
+                  a.ceklis_mulai?.[i] !== undefined
+                    ? rel(a.ceklis_mulai[i]) + 6
+                    : p.teks[awal + i]
+                      ? rel(p.teks[awal + i].mulai) + 6
+                      : Math.round(durasi * (0.08 + i * 0.25))
+                }
+              />
             ))}
           </Kartu>
         </>

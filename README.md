@@ -10,9 +10,9 @@ dan kartu penutup + follow. Karena bacaan ayat 2:144 saja sudah 40 detik, kisahn
 
 | Part | Isi | Durasi |
 |---|---|---|
-| 1 | Kisah: kiblat ke Baitul Maqdis, harapan Nabi ﷺ | 36 dtk |
+| 1 | Kisah: kiblat ke Baitul Maqdis, harapan Nabi ﷺ, percakapan dengan Jibril | 55 dtk |
 | 2 | Ayat dibacakan Alafasy + arti per potongan | 54 dtk |
-| 3 | Pelajaran + sumber + ajakan follow | 26 dtk |
+| 3 | Tiga pelajaran + sumber + ajakan follow | 45 dtk |
 
 ```bash
 python3 scripts/susun_asbab.py   # susun timeline dari naskah + waktu suara

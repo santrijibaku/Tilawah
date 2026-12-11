@@ -34,15 +34,15 @@
  ],
  "pelajaran": [
   "Allah tahu harapan hati kita",
-  "Berdoa dengan sabar",
-  "Taat saat perintah datang"
+  "Mintalah langsung kepada Allah",
+  "Sabar dan taat pada perintah-Nya"
  ],
  "arab_penutup": "فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا",
  "arab": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ",
  "part": [
   {
    "nomor": 1,
-   "durasi": 36.28,
+   "durasi": 54.92,
    "rekaman": "narasi/asbab-2-144/part-1.mp3",
    "bacaan": null,
    "adegan": [
@@ -51,35 +51,49 @@
      "latar": "kabah",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
-     "selesai": 7.53
+     "selesai": 7.93
     },
     {
      "jenis": "ilustrasi",
      "latar": "hijrah_madinah",
      "badge": "HIJRAH KE MADINAH",
-     "mulai": 7.53,
-     "selesai": 9.77
+     "mulai": 7.93,
+     "selesai": 10.25
     },
     {
      "jenis": "ilustrasi",
      "latar": "kiblat_baitul_maqdis",
      "badge": "KIBLAT PERTAMA",
-     "mulai": 9.77,
-     "selesai": 18.65
+     "mulai": 10.25,
+     "selesai": 22.81
     },
     {
      "jenis": "ilustrasi",
      "latar": "harapan_kabah",
      "badge": "HARAPAN NABI ﷺ",
-     "mulai": 18.65,
-     "selesai": 26.01
+     "mulai": 22.81,
+     "selesai": 30.55
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "jibril",
+     "badge": "BERTANYA KEPADA JIBRIL",
+     "mulai": 30.55,
+     "selesai": 41.85
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "jibril_naik",
+     "badge": "JIBRIL NAIK KE LANGIT",
+     "mulai": 41.85,
+     "selesai": 44.63
     },
     {
      "jenis": "ilustrasi",
      "latar": "menanti_wahyu",
      "badge": "MENANTI WAHYU",
-     "mulai": 26.01,
-     "selesai": 30.88
+     "mulai": 44.63,
+     "selesai": 49.93
     },
     {
      "jenis": "bersambung",
@@ -87,76 +101,106 @@
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Jawaban dari langit",
-     "mulai": 30.88,
-     "selesai": 36.28
+     "mulai": 49.93,
+     "selesai": 54.92
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 4.09,
+     "selesai": 4.38,
      "isi": "Pernah bertanya, kenapa kita shalat menghadap *Ka'bah*?",
-     "lama_ucap": 3.09
+     "lama_ucap": 3.16
     },
     {
-     "mulai": 4.09,
-     "selesai": 7.53,
+     "mulai": 4.38,
+     "selesai": 7.93,
      "isi": "Ternyata, dulu *tidak begitu*.",
-     "lama_ucap": 2.28
+     "lama_ucap": 2.23
     },
     {
-     "mulai": 7.53,
-     "selesai": 9.77,
+     "mulai": 7.93,
+     "selesai": 10.25,
      "isi": "Setelah hijrah ke *Madinah*,",
-     "lama_ucap": 1.48
+     "lama_ucap": 1.4
     },
     {
-     "mulai": 9.77,
-     "selesai": 15.45,
+     "mulai": 10.25,
+     "selesai": 16.23,
      "isi": "Nabi ﷺ dan para sahabat shalat menghadap *Baitul Maqdis*,",
-     "lama_ucap": 5.4
+     "lama_ucap": 5.52
     },
     {
-     "mulai": 15.45,
-     "selesai": 18.65,
+     "mulai": 16.23,
+     "selesai": 19.28,
      "isi": "sekitar *enam belas bulan* lamanya.",
-     "lama_ucap": 2.31
+     "lama_ucap": 2.66
     },
     {
-     "mulai": 18.65,
-     "selesai": 21.85,
+     "mulai": 19.28,
+     "selesai": 22.81,
+     "isi": "Baitul Maqdis juga menjadi *kiblat orang Yahudi*.",
+     "lama_ucap": 2.89
+    },
+    {
+     "mulai": 22.81,
+     "selesai": 26.16,
      "isi": "Di dalam hati, beliau *sangat berharap*,",
-     "lama_ucap": 2.92
+     "lama_ucap": 2.96
     },
     {
-     "mulai": 21.85,
-     "selesai": 26.01,
+     "mulai": 26.16,
+     "selesai": 30.55,
      "isi": "kiblat dipindah ke *Ka'bah*, kiblat *Nabi Ibrahim*.",
-     "lama_ucap": 3.4
+     "lama_ucap": 3.97
     },
     {
-     "mulai": 26.01,
-     "selesai": 28.25,
-     "isi": "Beliau sering *menengadah ke langit*,",
-     "lama_ucap": 2.17
+     "mulai": 30.55,
+     "selesai": 34.41,
+     "isi": "Beliau pun menyampaikan harapan itu kepada *Malaikat Jibril*.",
+     "lama_ucap": 3.3
     },
     {
-     "mulai": 28.25,
-     "selesai": 30.88,
-     "isi": "menanti *wahyu* dari Allah.",
-     "lama_ucap": 2.08
+     "mulai": 34.41,
+     "selesai": 39.04,
+     "isi": "Jibril menjawab: \"Aku hanyalah *hamba*, seperti engkau.\"",
+     "lama_ucap": 4.56
     },
     {
-     "mulai": 30.88,
-     "selesai": 33.45,
+     "mulai": 39.04,
+     "selesai": 41.85,
+     "isi": "\"Mohonlah langsung kepada *Tuhanmu*.\"",
+     "lama_ucap": 2.73
+    },
+    {
+     "mulai": 41.85,
+     "selesai": 44.63,
+     "isi": "Jibril lalu *naik ke langit*.",
+     "lama_ucap": 2.24
+    },
+    {
+     "mulai": 44.63,
+     "selesai": 46.87,
+     "isi": "Beliau terus *menengadah ke langit*,",
+     "lama_ucap": 2.1
+    },
+    {
+     "mulai": 46.87,
+     "selesai": 49.93,
+     "isi": "berharap Jibril datang membawa *kabar*.",
+     "lama_ucap": 2.98
+    },
+    {
+     "mulai": 49.93,
+     "selesai": 52.7,
      "isi": "Lalu, apa *jawaban Allah*?",
-     "lama_ucap": 2.09
+     "lama_ucap": 2.56
     },
     {
-     "mulai": 33.45,
-     "selesai": 36.28,
+     "mulai": 52.7,
+     "selesai": 54.92,
      "isi": "Simak di *part 2*.",
-     "lama_ucap": 1.28
+     "lama_ucap": 1.07
     }
    ]
   },
@@ -303,7 +347,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 26.04,
+   "durasi": 44.68,
    "rekaman": "narasi/asbab-2-144/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -312,64 +356,87 @@
      "latar": "kabah",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 3.37
+     "selesai": 3.61
     },
     {
      "jenis": "pelajaran",
      "latar": "doa_malam",
      "badge": "QS AL-BAQARAH : 144",
-     "label_kartu": "DARI KISAH INI",
-     "mulai": 3.37,
-     "selesai": 13.29
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 3.61,
+     "selesai": 32.25,
+     "ceklis_mulai": [
+      3.61,
+      13.65,
+      22.16
+     ]
     },
     {
      "jenis": "penutup",
      "latar": "kabah_malam",
-     "mulai": 13.29,
-     "selesai": 26.04,
-     "follow_mulai": 18.73
+     "mulai": 32.25,
+     "selesai": 44.68,
+     "follow_mulai": 37.37
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 3.37,
-     "isi": "Dari kisah turunnya *ayat ini*,",
-     "lama_ucap": 1.8
+     "selesai": 3.61,
+     "isi": "Kisah ini memberi kita *tiga pelajaran*.",
+     "lama_ucap": 2.57
     },
     {
-     "mulai": 3.37,
-     "selesai": 6.73,
-     "isi": "Allah *tahu* harapan di hati kita.",
-     "lama_ucap": 2.11
+     "mulai": 3.61,
+     "selesai": 8.17,
+     "isi": "*Pertama*: Allah *tahu* harapan di hati kita.",
+     "lama_ucap": 3.36
     },
     {
-     "mulai": 6.73,
-     "selesai": 9.53,
-     "isi": "Teruslah *berdoa* dengan sabar.",
-     "lama_ucap": 1.78
+     "mulai": 8.17,
+     "selesai": 13.65,
+     "isi": "Harapan Nabi ﷺ dijawab Allah dengan *turunnya ayat*.",
+     "lama_ucap": 4.56
     },
     {
-     "mulai": 9.53,
-     "selesai": 13.29,
-     "isi": "Dan *taatlah*, saat perintah-Nya datang.",
-     "lama_ucap": 2.68
+     "mulai": 13.65,
+     "selesai": 17.53,
+     "isi": "*Kedua*: mintalah *langsung kepada Allah*.",
+     "lama_ucap": 3.0
     },
     {
-     "mulai": 13.29,
-     "selesai": 18.73,
+     "mulai": 17.53,
+     "selesai": 22.16,
+     "isi": "Bahkan Jibril pun berkata: \"Mohonlah kepada *Tuhanmu*.\"",
+     "lama_ucap": 3.6
+    },
+    {
+     "mulai": 22.16,
+     "selesai": 25.99,
+     "isi": "*Ketiga*: bersabar dan *taat*.",
+     "lama_ucap": 2.81
+    },
+    {
+     "mulai": 25.99,
+     "selesai": 32.25,
+     "isi": "Enam belas bulan, beliau tetap shalat *sesuai perintah*, sampai perintah baru datang.",
+     "lama_ucap": 5.22
+    },
+    {
+     "mulai": 32.25,
+     "selesai": 37.37,
      "isi": "Kisah ini diriwayatkan *Al-Wahidi*, dalam kitab *Asbabun Nuzul*.",
-     "lama_ucap": 4.34
+     "lama_ucap": 4.6
     },
     {
-     "mulai": 18.73,
-     "selesai": 20.76,
+     "mulai": 37.37,
+     "selesai": 39.4,
      "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.16
+     "lama_ucap": 1.12
     },
     {
-     "mulai": 20.76,
-     "selesai": 26.04,
+     "mulai": 39.4,
+     "selesai": 44.68,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.13
     }

@@ -7,7 +7,8 @@ import {
 
 // Ilustrasi khusus kisah perpindahan kiblat (QS Al-Baqarah: 144).
 // Gaya datar (flat) sama seperti ilustrasi.tsx, dengan gerakan agar terasa hidup.
-// Catatan adab: Rasulullah ﷺ TIDAK digambarkan sebagai sosok; kehadiran beliau hanya ditandai cahaya.
+// Catatan adab: Rasulullah ﷺ dan Malaikat Jibril TIDAK digambarkan sebagai sosok;
+// kehadiran keduanya hanya ditandai cahaya (Nabi ﷺ: cahaya hangat, Jibril: cahaya putih kebiruan).
 
 const LABEL_FONT = 'Lora, Amiri, serif';
 const klem = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
@@ -445,6 +446,48 @@ export const PemandanganDoa: React.FC<P> = ({durasi, redup}) => (
   </Kamera>
 );
 
+// Cahaya putih kebiruan: penanda kehadiran Malaikat Jibril (tanpa sosok). naik = cahaya naik ke langit.
+const CahayaJibril: React.FC<{naik?: boolean}> = ({naik}) => {
+  const f = useCurrentFrame();
+  const muncul = interpolate(f, [0, 20], [0, 1], klem);
+  const denyut = 1 + 0.06 * Math.sin(f / 9);
+  const y = naik ? interpolate(f, [8, 70], [720, -260], {...klem, easing: Easing.in(Easing.cubic)}) : 720 + Math.sin(f / 22) * 14;
+  return (
+    <g opacity={naik ? 1 : muncul}>
+      <defs>
+        <radialGradient id="jibril" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stopColor="#FFFFFF" stopOpacity="0.95" />
+          <stop offset="0.35" stopColor="#DDEBFF" stopOpacity="0.6" />
+          <stop offset="1" stopColor="#B9D3FF" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      {naik && <rect x={740} y={y} width={80} height={Math.max(0, 760 - y)} fill="#DDEBFF" opacity={0.18} rx={40} />}
+      <ellipse cx={780} cy={y} rx={200 * denyut} ry={300 * denyut} fill="url(#jibril)" />
+      {Array.from({length: 12}).map((_, i) => {
+        const a = f / 20 + i * 0.52;
+        const r = 150 + (i % 3) * 40;
+        return <circle key={i} cx={780 + Math.cos(a) * r * 0.6} cy={y + Math.sin(a) * r} r={3 + (i % 3)} fill="#F2F7FF" opacity={0.5 + 0.4 * Math.sin(f / 7 + i)} />;
+      })}
+    </g>
+  );
+};
+
+// Nabi ﷺ (cahaya hangat) berbicara dengan Jibril (cahaya putih kebiruan) di malam hari
+export const PemandanganJibril: React.FC<P & {naik?: boolean}> = ({durasi, redup, naik}) => (
+  <Kamera durasi={durasi} dari={1.06} ke={1} naik={naik ? 120 : 0}>
+    <Langit suasana="malam" />
+    <Tanah suasana="malam" />
+    <Rumah x={40} w={200} h={260} warna="#463B52" />
+    <MasjidKecil />
+    <PohonKurma x={960} tinggi={360} skala={-1} />
+    <Cahaya mulai={-60} />
+    <CahayaJibril naik={naik} />
+    <Redup aktif={redup} />
+    <Partikel suasana="malam" />
+    <AlasGelap />
+  </Kamera>
+);
+
 // Pilih pemandangan berdasarkan nama latar (null = bukan latar kisah kiblat)
 export const latarKiblat = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
@@ -464,6 +507,10 @@ export const latarKiblat = (latar: string | undefined, durasi: number, redup?: b
       return <PemandanganMenanti durasi={durasi} redup={redup} turun />;
     case 'pindah_kiblat':
       return <PemandanganPindahKiblat durasi={durasi} redup={redup} />;
+    case 'jibril':
+      return <PemandanganJibril durasi={durasi} redup={redup} />;
+    case 'jibril_naik':
+      return <PemandanganJibril durasi={durasi} redup={redup} naik />;
     case 'doa_malam':
       return <PemandanganDoa durasi={durasi} redup={redup} />;
     default:

@@ -92,9 +92,11 @@ def main():
 
         adegan = []
         for i, a in enumerate(p["adegan"]):
-            b = {k: v for k, v in a.items() if k not in ("dari", "follow_dari")}
+            b = {k: v for k, v in a.items() if k not in ("dari", "follow_dari", "ceklis_dari")}
             b["mulai"] = awal(a["dari"])
             b["selesai"] = awal(p["adegan"][i + 1]["dari"]) if i + 1 < len(p["adegan"]) else dur
+            if "ceklis_dari" in a:
+                b["ceklis_mulai"] = [mulai[k] for k in a["ceklis_dari"]]
             if "follow_dari" in a:
                 b["follow_mulai"] = mulai[a["follow_dari"]]
             adegan.append(b)

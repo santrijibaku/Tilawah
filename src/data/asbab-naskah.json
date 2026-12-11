@@ -38,25 +38,30 @@
   ],
   "pelajaran": [
     "Allah tahu harapan hati kita",
-    "Berdoa dengan sabar",
-    "Taat saat perintah datang"
+    "Mintalah langsung kepada Allah",
+    "Sabar dan taat pada perintah-Nya"
   ],
   "arab_penutup": "فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا",
   "part": [
     {
       "nomor": 1,
       "narasi": "narasi/asbab-2-144/part-1.mp3",
-      "ekor": 1.4,
+      "ekor": 1.0,
       "kalimat": [
         "Pernah bertanya, kenapa kita shalat menghadap *Ka'bah*?",
         "Ternyata, dulu *tidak begitu*.",
         "Setelah hijrah ke *Madinah*,",
         "Nabi ﷺ dan para sahabat shalat menghadap *Baitul Maqdis*,",
         "sekitar *enam belas bulan* lamanya.",
+        "Baitul Maqdis juga menjadi *kiblat orang Yahudi*.",
         "Di dalam hati, beliau *sangat berharap*,",
         "kiblat dipindah ke *Ka'bah*, kiblat *Nabi Ibrahim*.",
-        "Beliau sering *menengadah ke langit*,",
-        "menanti *wahyu* dari Allah.",
+        "Beliau pun menyampaikan harapan itu kepada *Malaikat Jibril*.",
+        "Jibril menjawab: \"Aku hanyalah *hamba*, seperti engkau.\"",
+        "\"Mohonlah langsung kepada *Tuhanmu*.\"",
+        "Jibril lalu *naik ke langit*.",
+        "Beliau terus *menengadah ke langit*,",
+        "berharap Jibril datang membawa *kabar*.",
         "Lalu, apa *jawaban Allah*?",
         "Simak di *part 2*."
       ],
@@ -81,19 +86,31 @@
         },
         {
           "jenis": "ilustrasi",
-          "dari": 5,
+          "dari": 6,
           "latar": "harapan_kabah",
           "badge": "HARAPAN NABI ﷺ"
         },
         {
           "jenis": "ilustrasi",
-          "dari": 7,
+          "dari": 8,
+          "latar": "jibril",
+          "badge": "BERTANYA KEPADA JIBRIL"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 11,
+          "latar": "jibril_naik",
+          "badge": "JIBRIL NAIK KE LANGIT"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 12,
           "latar": "menanti_wahyu",
           "badge": "MENANTI WAHYU"
         },
         {
           "jenis": "bersambung",
-          "dari": 9,
+          "dari": 14,
           "latar": "menanti_wahyu",
           "badge": "ASBABUN NUZUL · PART 1",
           "judul": "PART 2",
@@ -147,10 +164,13 @@
       "narasi": "narasi/asbab-2-144/part-3.mp3",
       "ekor": 3.0,
       "kalimat": [
-        "Dari kisah turunnya *ayat ini*,",
-        "Allah *tahu* harapan di hati kita.",
-        "Teruslah *berdoa* dengan sabar.",
-        "Dan *taatlah*, saat perintah-Nya datang.",
+        "Kisah ini memberi kita *tiga pelajaran*.",
+        "*Pertama*: Allah *tahu* harapan di hati kita.",
+        "Harapan Nabi ﷺ dijawab Allah dengan *turunnya ayat*.",
+        "*Kedua*: mintalah *langsung kepada Allah*.",
+        "Bahkan Jibril pun berkata: \"Mohonlah kepada *Tuhanmu*.\"",
+        "*Ketiga*: bersabar dan *taat*.",
+        "Enam belas bulan, beliau tetap shalat *sesuai perintah*, sampai perintah baru datang.",
         "Kisah ini diriwayatkan *Al-Wahidi*, dalam kitab *Asbabun Nuzul*.",
         "*Simpan* video ini,",
         "dan *bagikan* ke orang yang kamu sayang."
@@ -167,13 +187,18 @@
           "dari": 1,
           "latar": "doa_malam",
           "badge": "QS AL-BAQARAH : 144",
-          "label_kartu": "DARI KISAH INI"
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            1,
+            3,
+            5
+          ]
         },
         {
           "jenis": "penutup",
-          "dari": 4,
+          "dari": 7,
           "latar": "kabah_malam",
-          "follow_dari": 5
+          "follow_dari": 8
         }
       ]
     }
