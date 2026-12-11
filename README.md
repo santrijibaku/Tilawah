@@ -1,28 +1,33 @@
 # Tilawah
 Tilawah quran
 
-## Video "AsbabNuzulKisah" — gaya kisah bergambar, 3 part
+## Video "AsbabNuzulKisah" — gaya kisah bergambar, dibagi beberapa part
 
-Gayanya sama dengan video hadist Riyadus Shalihin: ilustrasi, narator (ElevenLabs, suara "Maulana"),
-teks muncul kata per kata, kartu ayat yang menyala mengikuti bacaan Alafasy, ceklis pelajaran,
-dan kartu penutup + follow. Karena bacaan ayat 2:144 saja sudah 40 detik, kisahnya dibagi 3 part
-(masing-masing maksimal 55 detik):
+Gayanya sama dengan video hadist Riyadus Shalihin: ilustrasi bergerak sesuai cerita, narator
+(ElevenLabs, suara "Maulana"), teks muncul kata per kata, kartu ayat yang menyala mengikuti bacaan
+Alafasy, ceklis pelajaran, dan kartu penutup + follow. Tiap part maksimal 55 detik.
 
-| Part | Isi | Durasi |
-|---|---|---|
-| 1 | Kisah: kiblat ke Baitul Maqdis, harapan Nabi ﷺ, percakapan dengan Jibril | 55 dtk |
-| 2 | Ayat dibacakan Alafasy + arti per potongan | 54 dtk |
-| 3 | Tiga pelajaran + sumber + ajakan follow | 45 dtk |
+| Kisah | Part 1 | Part 2 | Part 3 |
+|---|---|---|---|
+| QS 2:144 | Kiblat ke Baitul Maqdis, harapan Nabi ﷺ, Jibril (55 dtk) | Bacaan ayat + arti (54 dtk) | Tiga pelajaran + pancingan ayat 143 (46 dtk) |
+| QS 2:143 | Sahabat yang wafat sebelum kiblat pindah (45 dtk) | Ayat bagian 1: kiblat = ujian (52 dtk) | Ayat bagian 2: iman tidak sia-sia + pelajaran (55 dtk) |
+
+Bacaan ayat 2:143 (55 detik) dibagi ke part 2 dan 3 lewat `bacaan_kata` di naskah.
 
 ```bash
-python3 scripts/susun_asbab.py   # susun timeline dari naskah + waktu suara
-node scripts/render-asbab.mjs    # hasil: out/asbab-2-144-part-1.mp4, -2, -3
+python3 scripts/susun_asbab.py 2-143        # susun timeline dari naskah + waktu suara
+node scripts/render-asbab.mjs 2-143         # hasil: out/asbab-2-143-part-1.mp4, -2, -3
 ```
 
-File penting:
-- `src/data/asbab-naskah.json` — naskah (kalimat, adegan, arti ayat, pelajaran). **Perlu diperiksa.**
-- `public/narasi/asbab-2-144/` — suara narator, waktu tiap kalimat, waktu tiap kata bacaan Alafasy.
-- `src/AsbabKisah.tsx` — tampilan video (ilustrasi dari `src/ilustrasi.tsx`).
+Menambah kisah baru:
+1. Tulis naskah `src/data/naskah/<surah>-<ayat>.json` (contoh: `2-143.json`). **Perlu diperiksa ustadz.**
+2. Taruh audio ayat di `public/audio/`, suara narator + `waktu.json` + `waktu-kata-alafasy.json`
+   di `public/narasi/asbab-<surah>-<ayat>/`.
+3. Jalankan dua perintah di atas.
+
+Ilustrasi khusus kisah kiblat ada di `src/ilustrasi-kiblat.tsx` (Ka'bah + thawaf, hijrah, Baitul Maqdis,
+penghitung 16 bulan, Jibril sebagai cahaya, wahyu turun, kompas kiblat, makam, berdoa).
+Rasulullah ﷺ dan Malaikat Jibril tidak digambarkan sebagai sosok, hanya cahaya.
 
 ## Video "AsbabNuzul" — versi sederhana (Remotion)
 
