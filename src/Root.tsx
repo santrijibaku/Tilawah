@@ -1,0 +1,45 @@
+import { Composition, staticFile } from "remotion";
+import { getAudioDurationInSeconds } from "@remotion/media-utils";
+import { AsbabNuzul, AsbabNuzulProps, asbabNuzulSchema, hitungDurasi } from "./AsbabNuzul";
+import dataAyat from "./data/ayat.json";
+import { ringkasan } from "./data/ringkasan";
+
+export const FPS = 30;
+
+export const RemotionRoot: React.FC = () => {
+  const kunci = `${dataAyat.surah}:${dataAyat.ayat}`;
+  const isi = ringkasan[kunci];
+  if (!isi) {
+    throw new Error(`Ringkasan untuk ${kunci} belum ditulis di src/data/ringkasan.ts`);
+  }
+
+  return (
+    <Composition
+      id="AsbabNuzul"
+      component={AsbabNuzul}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={1650}
+      schema={asbabNuzulSchema}
+      defaultProps={{
+        surah: dataAyat.surah,
+        ayat: dataAyat.ayat,
+        namaSurah: dataAyat.namaSurah,
+        arab: dataAyat.arab,
+        audio: dataAyat.audio,
+        kalimat: isi.kalimat.slice(0, 4),
+        pelajaran: isi.pelajaran,
+        framesAyat: 0,
+      }}
+      calculateMetadata={async ({ props }: { props: AsbabNuzulProps }) => {
+        const detik = await getAudioDurationInSeconds(staticFile(props.audio));
+        const d = hitungDurasi(Math.ceil(detik * FPS));
+        return {
+          durationInFrames: d.total,
+          props: { ...props, framesAyat: d.ayat },
+        };
+      }}
+    />
+  );
+};

@@ -1,0 +1,24 @@
+{
+  "name": "tilawah",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ambil-data": "node scripts/ambil-data.mjs",
+    "studio": "remotion studio",
+    "render": "remotion render AsbabNuzul out/asbab-nuzul-2-144.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "@remotion/media-utils": "^4.0.549",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.549",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "typescript": "^7.0.2"
+  }
+}

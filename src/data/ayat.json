@@ -1,0 +1,12 @@
+{
+  "surah": 2,
+  "ayat": 144,
+  "namaSurah": "Al-Baqara",
+  "arab": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ",
+  "audio": "audio/002144.mp3",
+  "sumber": {
+    "asbabNuzul": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@v1/tafsir/en-asbab-al-nuzul-by-al-wahidi/2/144.json",
+    "teksArab": "api.alquran.cloud (quran-uthmani)",
+    "audio": "https://everyayah.com/data/Alafasy_128kbps/002144.mp3"
+  }
+}
