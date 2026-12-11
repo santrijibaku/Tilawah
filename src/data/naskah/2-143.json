@@ -1,0 +1,222 @@
+{
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah, arti ayat, dan pelajaran di file ini ditulis oleh AI (Claude) dengan kalimat sendiri, BUKAN terjemah resmi. Wajib diperiksa ustadz/ahli sebelum dipublikasikan. Catatan sanad: riwayat Al-Wahidi untuk ayat ini dari Ibnu 'Abbas melalui jalur al-Kalbi.",
+  "perlu_diperiksa": true,
+  "surah": 2,
+  "ayat": 143,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "Al-Wahidi, Asbab al-Nuzul",
+  "qari": "Mishary Rashid Alafasy",
+  "arab": "وَكَذَٰلِكَ جَعَلْنَٰكُمْ أُمَّةًۭ وَسَطًۭا لِّتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيْكُمْ شَهِيدًۭا ۗ وَمَا جَعَلْنَا ٱلْقِبْلَةَ ٱلَّتِى كُنتَ عَلَيْهَآ إِلَّا لِنَعْلَمَ مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيْهِ ۚ وَإِن كَانَتْ لَكَبِيرَةً إِلَّا عَلَى ٱلَّذِينَ هَدَى ٱللَّهُ ۗ وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ ۚ إِنَّ ٱللَّهَ بِٱلنَّاسِ لَرَءُوفٌۭ رَّحِيمٌۭ",
+  "bacaan": {
+    "audio": "audio/002143.mp3",
+    "waktu_kata": "narasi/asbab-2-143/waktu-kata-alafasy.json",
+    "folder": "narasi/asbab-2-143"
+  },
+  "arti": [
+    {
+      "kata": 0,
+      "isi": "\"Demikianlah Kami jadikan kalian *umat pertengahan*,\""
+    },
+    {
+      "kata": 4,
+      "isi": "\"agar kalian menjadi *saksi* atas manusia,\""
+    },
+    {
+      "kata": 8,
+      "isi": "\"dan Rasul menjadi *saksi* atas kalian.\""
+    },
+    {
+      "kata": 12,
+      "isi": "\"Kami tidak menjadikan *kiblat yang dahulu*,\""
+    },
+    {
+      "kata": 18,
+      "isi": "\"kecuali agar tampak siapa yang *mengikuti Rasul*,\""
+    },
+    {
+      "kata": 23,
+      "isi": "\"dan siapa yang *berbalik ke belakang*.\""
+    },
+    {
+      "kata": 27,
+      "isi": "\"Sungguh, itu *terasa berat*,\""
+    },
+    {
+      "kata": 30,
+      "isi": "\"kecuali bagi yang *diberi petunjuk* oleh Allah.\""
+    },
+    {
+      "kata": 35,
+      "isi": "\"Allah *tidak akan menyia-nyiakan* iman kalian.\""
+    },
+    {
+      "kata": 40,
+      "isi": "\"Sungguh, Allah *Maha Pengasih*, *Maha Penyayang* kepada manusia.\""
+    }
+  ],
+  "pelajaran": [
+    "Amal sesuai perintah tak sia-sia",
+    "Perintah Allah ujian ketaatan",
+    "Allah Maha Pengasih, Penyayang"
+  ],
+  "arab_penutup": "وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-143/part-1.mp3",
+      "ekor": 1.4,
+      "kalimat": [
+        "Kenapa dulu kiblatnya *Baitul Maqdis*?",
+        "Jawabannya ada di *ayat 143*, dan ayat ini punya *kisah*.",
+        "Saat kiblat pindah ke *Ka'bah*,",
+        "sebagian sahabat sudah *wafat* lebih dulu.",
+        "Di antaranya *As'ad bin Zurarah* dan *Al-Bara' bin Ma'rur*.",
+        "Seumur hidup, mereka shalat menghadap *Baitul Maqdis*.",
+        "Kaum mereka pun datang kepada *Nabi* ﷺ.",
+        "\"Wahai Rasulullah, saudara-saudara kami telah *wafat*,",
+        "saat masih shalat ke *kiblat yang pertama*.\"",
+        "\"Bagaimana nasib *shalat mereka*?\"",
+        "Lalu Allah menurunkan *ayat 143*.",
+        "Simak di *part 2*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "tanya_baitul_maqdis",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "pindah_kiblat",
+          "badge": "KIBLAT BERPINDAH"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "makam",
+          "badge": "SAHABAT YANG WAFAT"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 6,
+          "latar": "majelis",
+          "badge": "BERTANYA KEPADA NABI ﷺ"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 10,
+          "latar": "wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Jawaban Allah"
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-143/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 0,
+      "bacaan_kata": [
+        0,
+        26
+      ],
+      "ekor": 1.2,
+      "kalimat": [
+        "Allah *menjawab* dalam ayat ini.",
+        "Ternyata, kiblat pertama adalah *ujian*:",
+        "siapa yang tetap *mengikuti Rasul*, dan siapa yang *berbalik*.",
+        "Lalu, bagaimana nasib *shalat mereka* yang sudah wafat?",
+        "Simak di *part 3*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "masjid_shaf",
+          "badge": "QS AL-BAQARAH : 143",
+          "label_kartu": "QS AL-BAQARAH · AYAT 143 (1)"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "pindah_kiblat",
+          "badge": "UJIAN KETAATAN"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 3,
+          "latar": "makam",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Nasib shalat mereka"
+        }
+      ]
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-143/part-3-narasi.mp3",
+      "sisip_bacaan_setelah": 0,
+      "bacaan_kata": [
+        27,
+        44
+      ],
+      "ekor": 2.2,
+      "kalimat": [
+        "Ini lanjutan *ayat 143*.",
+        "Allah *tidak menyia-nyiakan* iman dan shalat mereka.",
+        "*Pertama*: amal yang sesuai perintah, *tidak akan sia-sia*.",
+        "*Kedua*: perintah Allah adalah *ujian ketaatan*.",
+        "*Ketiga*: Allah *Maha Pengasih*, Maha Penyayang.",
+        "Kisah ini diriwayatkan *Al-Wahidi*, dalam kitab *Asbabun Nuzul*.",
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "makam",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "makam_cahaya",
+          "badge": "QS AL-BAQARAH : 143",
+          "label_kartu": "QS AL-BAQARAH · AYAT 143 (2)"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "makam_cahaya",
+          "badge": "TIDAK SIA-SIA"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 2,
+          "latar": "masjid",
+          "badge": "QS AL-BAQARAH : 143",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "jenis": "penutup",
+          "dari": 5,
+          "latar": "kabah_malam",
+          "follow_dari": 6
+        }
+      ]
+    }
+  ]
+}

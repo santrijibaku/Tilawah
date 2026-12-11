@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Img, CalculateMetadataFunction, staticFile, Easing, interpolate, Sequence, spring, useCurrentFrame, useVideoConfig} from 'remotion';
-import data from './data/asbab-kisah.json';
+import {KISAH} from './data/kisah';
 import brand from './data/brand.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts-kisah';
 import {
@@ -12,8 +12,8 @@ loadFonts();
 
 // Video Asbabun Nuzul gaya "kisah" (sama seperti video hadist Riyadus Shalihin):
 // ilustrasi + narator + teks muncul kata per kata, dibagi menjadi beberapa part.
-// Timeline dibuat oleh scripts/susun_asbab.py -> src/data/asbab-kisah.json
-// ⚠️ Ringkasan, arti ayat, dan pelajaran PERLU DIPERIKSA ustadz/ahli (lihat src/data/asbab-naskah.json).
+// Timeline dibuat oleh scripts/susun_asbab.py -> src/data/kisah/<surah>-<ayat>.json
+// ⚠️ Ringkasan, arti ayat, dan pelajaran PERLU DIPERIKSA ustadz/ahli (lihat src/data/naskah/).
 
 const FPS = 30;
 const s = (detik: number) => Math.round(detik * FPS);
@@ -43,17 +43,33 @@ type Adegan = {
   tombol?: string;
 };
 type Teks = {mulai: number; selesai: number; isi: string; lama_ucap?: number};
-type Bacaan = {mulai: number; selesai: number; kata: number[]; adegan_mulai: number};
+type Bacaan = {mulai: number; selesai: number; kata: number[]; dari_kata: number; sampai_kata: number; adegan_mulai: number};
 type Part = {nomor: number; durasi: number; rekaman: string; bacaan: Bacaan | null; adegan: Adegan[]; teks: Teks[]};
 
-export type AsbabKisahProps = {part: number};
-export const asbabKisahDefaults: AsbabKisahProps = {part: 1};
-export const JUMLAH_PART = data.part.length;
+type Kisah = {
+  surah: number;
+  ayat: number;
+  nama_surah: string;
+  sumber_kisah: string;
+  qari: string;
+  arab: string;
+  pelajaran: string[];
+  arab_penutup: string;
+  part: Part[];
+};
 
-const ambil = (nomor: number): Part => (data.part.find((p) => p.nomor === nomor) ?? data.part[0]) as Part;
+// kisah = "<surah>-<ayat>", misalnya "2-144"; part = 1, 2, 3
+export type AsbabKisahProps = {kisah: string; part: number};
+export const asbabKisahDefaults: AsbabKisahProps = {kisah: '2-144', part: 1};
+
+const ambilKisah = (kisah: string): Kisah => ((KISAH as Record<string, unknown>)[kisah] ?? KISAH['2-144']) as Kisah;
+const ambil = (kisah: string, nomor: number): Part => {
+  const k = ambilKisah(kisah);
+  return k.part.find((p) => p.nomor === nomor) ?? k.part[0];
+};
 
 export const hitungDurasiAsbab: CalculateMetadataFunction<AsbabKisahProps> = ({props}) => ({
-  durationInFrames: s(ambil(props.part).durasi),
+  durationInFrames: s(ambil(props.kisah, props.part).durasi),
 });
 
 /* ---------- Teks kata per kata ---------- */
@@ -946,10 +962,9 @@ const kataAyat = (teks: string) => {
 };
 
 // Teks Arab ayat: tiap kata menyala saat dibaca qari
-const AyatBerbunyi: React.FC<{teks: string; bacaan: Bacaan | null; mulaiAdegan: number}> = ({teks, bacaan, mulaiAdegan}) => {
+const AyatBerbunyi: React.FC<{kata: string[]; bacaan: Bacaan | null; mulaiAdegan: number}> = ({kata, bacaan, mulaiAdegan}) => {
   const f = useCurrentFrame();
-  const kata = kataAyat(teks);
-  if (!bacaan || bacaan.kata.length !== kata.length) return <>{teks}</>;
+  if (!bacaan || bacaan.kata.length !== kata.length) return <>{kata.join(' ')}</>;
   const t = mulaiAdegan + f / FPS;
   return (
     <>
@@ -1056,7 +1071,7 @@ const Masuk: React.FC<{children: React.ReactNode}> = ({children}) => {
 
 /* ---------- Isi tiap adegan ---------- */
 
-const IsiAdegan: React.FC<{a: Adegan; p: Part}> = ({a, p}) => {
+const IsiAdegan: React.FC<{a: Adegan; p: Part; data: Kisah}> = ({a, p, data}) => {
   const durasi = s(a.selesai - a.mulai);
   const rel = (detik: number) => s(detik - a.mulai);
   const {fps} = useVideoConfig();
@@ -1067,7 +1082,10 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part}> = ({a, p}) => {
     case 'ilustrasi':
       return <Latar latar={a.latar} durasi={durasi} />;
 
-    case 'ayat':
+    case 'ayat': {
+      // Bila bacaan dibagi ke beberapa part, kartu hanya memuat potongan ayat yang dibaca
+      const semua = kataAyat(data.arab);
+      const kata = p.bacaan ? semua.slice(p.bacaan.dari_kata, p.bacaan.sampai_kata + 1) : semua;
       return (
         <>
           <Latar latar={a.latar} durasi={durasi} redup />
@@ -1075,10 +1093,10 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part}> = ({a, p}) => {
             <div
               style={{
                 fontFamily: ARABIC_FONT, fontWeight: 700, color: HIJAU, direction: 'rtl', lineHeight: 1.75,
-                fontSize: ukuranArab(data.arab.length),
+                fontSize: ukuranArab(kata.join(' ').length),
               }}
             >
-              <AyatBerbunyi teks={data.arab} bacaan={p.bacaan} mulaiAdegan={a.mulai} />
+              <AyatBerbunyi kata={kata} bacaan={p.bacaan} mulaiAdegan={a.mulai} />
             </div>
             <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 28, color: '#9C8466', marginTop: 14}}>
               Murattal: {data.qari}
@@ -1086,6 +1104,7 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part}> = ({a, p}) => {
           </Kartu>
         </>
       );
+    }
 
     case 'bersambung': {
       const pop = spring({frame: f - 4, fps, config: {damping: 13}});
@@ -1196,14 +1215,15 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part}> = ({a, p}) => {
 
 /* ---------- Komposisi utama ---------- */
 
-export const AsbabKisah: React.FC<AsbabKisahProps> = ({part}) => {
-  const p = ambil(part);
+export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part}) => {
+  const data = ambilKisah(kisah);
+  const p = ambil(kisah, part);
   return (
     <AbsoluteFill style={{background: '#140F0B'}}>
       {p.adegan.map((a, i) => (
         <Sequence key={`a${i}`} from={s(a.mulai)} durationInFrames={s(a.selesai - a.mulai)}>
           <Masuk>
-            <IsiAdegan a={a} p={p} />
+            <IsiAdegan a={a} p={p} data={data} />
             {a.badge && <Badge isi={a.badge} />}
           </Masuk>
         </Sequence>

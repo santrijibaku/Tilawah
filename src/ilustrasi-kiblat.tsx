@@ -513,6 +513,64 @@ export const PemandanganTanyaBaitulMaqdis: React.FC<P> = ({durasi, redup}) => {
   );
 };
 
+// Pemakaman sederhana para sahabat: gundukan tanah dan batu penanda, senja yang tenang.
+// cahaya = cahaya-cahaya lembut naik dari makam (amal & iman mereka tidak sia-sia)
+const Makam: React.FC<{x: number; y: number; skala?: number}> = ({x, y, skala = 1}) => (
+  <g transform={`translate(${x} ${y}) scale(${skala})`}>
+    <ellipse cx={0} cy={6} rx={92} ry={14} fill="#000" opacity={0.18} />
+    <path d="M -86 6 Q -70 -36 0 -40 Q 70 -36 86 6 Z" fill="#9C7A52" />
+    <path d="M -60 -12 Q 0 -34 60 -12" stroke="#B89366" strokeWidth={6} fill="none" opacity={0.7} />
+    <rect x={-80} y={-70} width={16} height={56} rx={6} fill="#8A8178" />
+    <rect x={64} y={-58} width={14} height={44} rx={6} fill="#8A8178" />
+  </g>
+);
+
+const CahayaNaik: React.FC<{xs: number[]; y: number}> = ({xs, y}) => {
+  const f = useCurrentFrame();
+  return (
+    <g>
+      <defs>
+        <radialGradient id="cahayaNaik" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stopColor="#FFF6D0" stopOpacity="0.95" />
+          <stop offset="1" stopColor="#FFE7A3" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      {xs.flatMap((x, i) =>
+        [0, 1, 2].map((j) => {
+          const t = (f + i * 23 + j * 40) % 120;
+          const naik = t * 4.2;
+          const o = Math.sin((t / 120) * Math.PI) * interpolate(f, [0, 20], [0, 1], klem);
+          return <circle key={`${i}-${j}`} cx={x + Math.sin(t / 12 + j) * 16} cy={y - 60 - naik} r={22 - j * 4} fill="url(#cahayaNaik)" opacity={o} />;
+        }),
+      )}
+      <ellipse cx={540} cy={y - 40} rx={520} ry={140} fill="url(#cahayaNaik)" opacity={0.25 + 0.08 * Math.sin(f / 15)} />
+    </g>
+  );
+};
+
+export const PemandanganMakam: React.FC<P & {cahaya?: boolean}> = ({durasi, redup, cahaya}) => (
+  <Kamera durasi={durasi} dari={1.08} ke={1}>
+    <Langit suasana="magrib" />
+    <Tanah suasana="magrib" />
+    {/* tembok rendah pemakaman */}
+    <rect x={-20} y={HORIZON - 70} width={1120} height={70} fill="#7E5A5E" />
+    {Array.from({length: 19}).map((_, i) => (
+      <rect key={i} x={-10 + i * 60} y={HORIZON - 82} width={40} height={14} rx={4} fill="#8E6A6C" />
+    ))}
+    <PohonKurma x={120} tinggi={420} />
+    <PohonKurma x={950} tinggi={380} skala={-1} />
+    <Makam x={300} y={HORIZON + 10} skala={0.9} />
+    <Makam x={560} y={HORIZON - 10} skala={0.85} />
+    <Makam x={800} y={HORIZON + 20} skala={0.95} />
+    <Makam x={430} y={HORIZON + 85} skala={1.1} />
+    <Makam x={700} y={HORIZON + 95} skala={1.15} />
+    {cahaya && <CahayaNaik xs={[300, 560, 800, 430, 700]} y={HORIZON + 60} />}
+    <Redup aktif={redup} />
+    <Partikel suasana="magrib" />
+    <AlasGelap />
+  </Kamera>
+);
+
 // Pilih pemandangan berdasarkan nama latar (null = bukan latar kisah kiblat)
 export const latarKiblat = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
@@ -538,6 +596,10 @@ export const latarKiblat = (latar: string | undefined, durasi: number, redup?: b
       return <PemandanganJibril durasi={durasi} redup={redup} naik />;
     case 'tanya_baitul_maqdis':
       return <PemandanganTanyaBaitulMaqdis durasi={durasi} redup={redup} />;
+    case 'makam':
+      return <PemandanganMakam durasi={durasi} redup={redup} />;
+    case 'makam_cahaya':
+      return <PemandanganMakam durasi={durasi} redup={redup} cahaya />;
     case 'doa_malam':
       return <PemandanganDoa durasi={durasi} redup={redup} />;
     default:

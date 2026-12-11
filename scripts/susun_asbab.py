@@ -1,20 +1,24 @@
 """Susun timeline video "AsbabNuzulKisah" (gaya video hadist Riyadus Shalihin).
 
-  python3 scripts/susun_asbab.py
+  python3 scripts/susun_asbab.py 2-143      # satu kisah
+  python3 scripts/susun_asbab.py            # semua kisah di src/data/naskah/
 
 Membaca:
-  src/data/asbab-naskah.json                 naskah 3 part (kalimat, adegan, arti, pelajaran)
-  public/narasi/asbab-2-144/waktu.json       waktu ucapan tiap kalimat narator (ElevenLabs)
-  public/narasi/asbab-2-144/waktu-kata-alafasy.json  waktu tiap kata bacaan Alafasy
+  src/data/naskah/<kisah>.json                    naskah (kalimat, adegan, arti, pelajaran, teks Arab)
+  public/<bacaan.folder>/waktu.json               waktu ucapan tiap kalimat narator (ElevenLabs)
+  public/<bacaan.waktu_kata>                      waktu tiap kata bacaan Alafasy
 Menulis:
-  public/narasi/asbab-2-144/part-2.mp3       narasi part 2 + bacaan ayat Alafasy disisipkan
-  src/data/asbab-kisah.json                  timeline siap render (dipakai src/AsbabKisah.tsx)
+  public/<bacaan.folder>/part-N.mp3               narasi + potongan bacaan ayat disisipkan
+  src/data/kisah/<kisah>.json                     timeline siap render
+  src/data/kisah/index.ts                         daftar semua kisah (dipakai src/AsbabKisah.tsx)
 """
-import json, subprocess
+import json, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
+NASKAH = ROOT / "src/data/naskah"
+KISAH = ROOT / "src/data/kisah"
 JEDA_AWAL, JEDA_AKHIR = 0.35, 0.6
 MAKS = 55.0
 
@@ -22,31 +26,40 @@ def durasi(f):
     out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)])
     return float(out)
 
-def main():
-    n = json.loads((ROOT / "src/data/asbab-naskah.json").read_text(encoding="utf-8"))
-    waktu = json.loads((PUB / "narasi/asbab-2-144/waktu.json").read_text(encoding="utf-8"))
+def susun(nama):
+    n = json.loads((NASKAH / f"{nama}.json").read_text(encoding="utf-8"))
+    folder = PUB / n["bacaan"]["folder"]
+    waktu = json.loads((folder / "waktu.json").read_text(encoding="utf-8"))
     kata = json.loads((PUB / n["bacaan"]["waktu_kata"]).read_text(encoding="utf-8"))
+    audio_ayat = PUB / n["bacaan"]["audio"]
+    lama_ayat = durasi(audio_ayat)
+    jumlah_kata = len(kata["kata"])
     hasil_part = []
 
     for p in n["part"]:
-        nama = Path(p["narasi"]).name
-        seg = [list(x) for x in waktu[nama]]
-        assert len(seg) == len(p["kalimat"]), f"part {p['nomor']}: jumlah kalimat != jumlah ucapan"
+        nama_file = Path(p["narasi"]).name
+        seg = [list(x) for x in waktu[nama_file]]
+        assert len(seg) == len(p["kalimat"]), f"{nama} part {p['nomor']}: jumlah kalimat != jumlah ucapan"
         rekaman = p["narasi"]
         bacaan = None
 
         if "sisip_bacaan_setelah" in p:
             k = p["sisip_bacaan_setelah"]
+            dari, sampai = p.get("bacaan_kata", [0, jumlah_kata - 1])
+            # Potong bacaan Alafasy sesuai rentang kata (di tengah jeda antar kata)
+            a0 = 0.0 if dari == 0 else max(0.0, kata["kata"][dari] - 0.25)
+            a1 = lama_ayat if sampai == jumlah_kata - 1 else kata["kata"][sampai + 1] - 0.25
+            lama_potong = round(a1 - a0, 3)
             potong = round((seg[k][1] + seg[k + 1][0]) / 2, 3)
-            audio_ayat = PUB / n["bacaan"]["audio"]
-            sisip = round(JEDA_AWAL + durasi(audio_ayat) + JEDA_AKHIR, 3)
-            keluar = PUB / Path(p["narasi"]).with_name(f"part-{p['nomor']}.mp3")
+            sisip = round(JEDA_AWAL + lama_potong + JEDA_AKHIR, 3)
+            keluar = folder / f"part-{p['nomor']}.mp3"
             subprocess.check_call([
                 "ffmpeg", "-v", "error", "-y", "-i", str(PUB / p["narasi"]), "-i", str(audio_ayat),
                 "-filter_complex",
                 f"[0:a]atrim=0:{potong},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=stereo[a1];"
                 f"anullsrc=r=44100:cl=stereo,atrim=0:{JEDA_AWAL}[s1];"
-                f"[1:a]aresample=44100,aformat=channel_layouts=stereo[ar];"
+                f"[1:a]atrim={a0}:{a1},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=stereo,"
+                f"afade=t=in:d=0.08,afade=t=out:st={max(0, lama_potong - 0.35)}:d=0.35[ar];"
                 f"anullsrc=r=44100:cl=stereo,atrim=0:{JEDA_AKHIR}[s2];"
                 f"[0:a]atrim=start={potong},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=stereo[a2];"
                 f"[a1][s1][ar][s2][a2]concat=n=5:v=0:a=1[out]",
@@ -57,15 +70,18 @@ def main():
                 s[0] += sisip
                 s[1] += sisip
             m = potong + JEDA_AWAL
+            akhir_kata = kata["selesai"] if sampai == jumlah_kata - 1 else kata["kata"][sampai + 1] - 0.3
             bacaan = {
                 "mulai": round(m, 2),
-                "selesai": round(m + kata["selesai"], 2),
-                "kata": [round(m + t, 2) for t in kata["kata"]],
+                "selesai": round(m + akhir_kata - a0, 2),
+                "kata": [round(m + t - a0, 2) for t in kata["kata"][dari:sampai + 1]],
+                "dari_kata": dari,
+                "sampai_kata": sampai,
                 "adegan_mulai": potong,
             }
 
         dur = round(seg[-1][1] + p["ekor"], 2)
-        assert dur <= MAKS, f"part {p['nomor']} {dur} detik, lebih dari {MAKS}"
+        assert dur <= MAKS, f"{nama} part {p['nomor']}: {dur} detik, lebih dari {MAKS}"
 
         # Waktu kalimat narator
         mulai = [0.0] + [round(s[0] - 0.15, 2) for s in seg[1:]]
@@ -78,10 +94,11 @@ def main():
         if bacaan:
             k = p["sisip_bacaan_setelah"]
             teks[k]["selesai"] = bacaan["adegan_mulai"]
-            arti = n["arti"]
+            arti = [a for a in n["arti"] if bacaan["dari_kata"] <= a["kata"] <= bacaan["sampai_kata"]]
+            t_kata = lambda i: bacaan["kata"][i - bacaan["dari_kata"]]
             for j, a in enumerate(arti):
-                am = round(bacaan["kata"][a["kata"]] - 0.1, 2)
-                ak = round(bacaan["kata"][arti[j + 1]["kata"]] - 0.1, 2) if j + 1 < len(arti) else round(bacaan["selesai"] + 0.4, 2)
+                am = round(t_kata(a["kata"]) - 0.1, 2)
+                ak = round(t_kata(arti[j + 1]["kata"]) - 0.1, 2) if j + 1 < len(arti) else round(bacaan["selesai"] + 0.4, 2)
                 teks.append({"mulai": am, "selesai": ak, "isi": a["isi"], "lama_ucap": round(min(3.0, (ak - am) * 0.6), 2)})
             teks.sort(key=lambda t: t["mulai"])
 
@@ -102,14 +119,24 @@ def main():
             adegan.append(b)
 
         hasil_part.append({"nomor": p["nomor"], "durasi": dur, "rekaman": rekaman, "bacaan": bacaan, "adegan": adegan, "teks": teks})
-        print(f"Part {p['nomor']}: {dur} detik")
+        print(f"{nama} part {p['nomor']}: {dur} detik")
 
-    ayat = json.loads((ROOT / "src/data/ayat.json").read_text(encoding="utf-8"))
     keluaran = {k: v for k, v in n.items() if k not in ("part", "bacaan")}
-    keluaran["arab"] = ayat["arab"]
     keluaran["part"] = hasil_part
-    (ROOT / "src/data/asbab-kisah.json").write_text(json.dumps(keluaran, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print("Tersimpan: src/data/asbab-kisah.json")
+    KISAH.mkdir(parents=True, exist_ok=True)
+    (KISAH / f"{nama}.json").write_text(json.dumps(keluaran, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+def tulis_indeks():
+    nama = sorted(p.stem for p in KISAH.glob("*.json"))
+    var = lambda s: "k" + s.replace("-", "_")
+    baris = ["// Dibuat otomatis oleh scripts/susun_asbab.py. Jangan diubah manual.", ""]
+    baris += [f"import {var(s)} from './{s}.json';" for s in nama]
+    baris += ["", "export const KISAH = {"] + [f"  '{s}': {var(s)}," for s in nama] + ["};", ""]
+    (KISAH / "index.ts").write_text("\n".join(baris), encoding="utf-8")
 
 if __name__ == "__main__":
-    main()
+    daftar = sys.argv[1:] or sorted(p.stem for p in NASKAH.glob("*.json"))
+    for nama in daftar:
+        susun(nama)
+    tulis_indeks()
+    print("Tersimpan: src/data/kisah/")
