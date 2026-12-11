@@ -169,11 +169,12 @@
         "Harapan Nabi ﷺ dijawab Allah dengan *turunnya ayat*.",
         "*Kedua*: mintalah *langsung kepada Allah*.",
         "Bahkan Jibril pun berkata: \"Mohonlah kepada *Tuhanmu*.\"",
-        "*Ketiga*: bersabar dan *taat*.",
-        "Enam belas bulan, beliau tetap shalat *sesuai perintah*, sampai perintah baru datang.",
+        "*Ketiga*: tetap *taat*, sambil *sabar* menunggu.",
+        "Tapi, kenapa dulu kiblatnya *Baitul Maqdis*?",
+        "Jawabannya ada di *ayat 143*.",
         "Kisah ini diriwayatkan *Al-Wahidi*, dalam kitab *Asbabun Nuzul*.",
-        "*Simpan* video ini,",
-        "dan *bagikan* ke orang yang kamu sayang."
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+        "*Simpan*, dan *bagikan* ke orang yang kamu sayang."
       ],
       "adegan": [
         {
@@ -195,10 +196,20 @@
           ]
         },
         {
+          "jenis": "bersambung",
+          "dari": 6,
+          "latar": "tanya_baitul_maqdis",
+          "badge": "KISAH BERIKUTNYA",
+          "label_kartu": "KISAH BERIKUTNYA",
+          "judul": "AYAT 143",
+          "isi": "Kenapa kiblat pertama Baitul Maqdis?",
+          "tombol": "Nantikan"
+        },
+        {
           "jenis": "penutup",
-          "dari": 7,
+          "dari": 8,
           "latar": "kabah_malam",
-          "follow_dari": 8
+          "follow_dari": 9
         }
       ]
     }

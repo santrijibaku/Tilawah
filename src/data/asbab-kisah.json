@@ -347,7 +347,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 44.68,
+   "durasi": 45.64,
    "rekaman": "narasi/asbab-2-144/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -356,89 +356,106 @@
      "latar": "kabah",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 3.61
+     "selesai": 3.12
     },
     {
      "jenis": "pelajaran",
      "latar": "doa_malam",
      "badge": "QS AL-BAQARAH : 144",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 3.61,
-     "selesai": 32.25,
+     "mulai": 3.12,
+     "selesai": 24.64,
      "ceklis_mulai": [
-      3.61,
-      13.65,
-      22.16
+      3.12,
+      12.73,
+      20.45
      ]
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "tanya_baitul_maqdis",
+     "badge": "KISAH BERIKUTNYA",
+     "label_kartu": "KISAH BERIKUTNYA",
+     "judul": "AYAT 143",
+     "isi": "Kenapa kiblat pertama Baitul Maqdis?",
+     "tombol": "Nantikan",
+     "mulai": 24.64,
+     "selesai": 31.69
     },
     {
      "jenis": "penutup",
      "latar": "kabah_malam",
-     "mulai": 32.25,
-     "selesai": 44.68,
-     "follow_mulai": 37.37
+     "mulai": 31.69,
+     "selesai": 45.64,
+     "follow_mulai": 36.41
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 3.61,
+     "selesai": 3.12,
      "isi": "Kisah ini memberi kita *tiga pelajaran*.",
-     "lama_ucap": 2.57
+     "lama_ucap": 2.48
     },
     {
-     "mulai": 3.61,
-     "selesai": 8.17,
+     "mulai": 3.12,
+     "selesai": 7.37,
      "isi": "*Pertama*: Allah *tahu* harapan di hati kita.",
-     "lama_ucap": 3.36
+     "lama_ucap": 3.17
     },
     {
-     "mulai": 8.17,
-     "selesai": 13.65,
+     "mulai": 7.37,
+     "selesai": 12.73,
      "isi": "Harapan Nabi ﷺ dijawab Allah dengan *turunnya ayat*.",
-     "lama_ucap": 4.56
+     "lama_ucap": 4.48
     },
     {
-     "mulai": 13.65,
-     "selesai": 17.53,
+     "mulai": 12.73,
+     "selesai": 16.16,
      "isi": "*Kedua*: mintalah *langsung kepada Allah*.",
-     "lama_ucap": 3.0
+     "lama_ucap": 2.72
     },
     {
-     "mulai": 17.53,
-     "selesai": 22.16,
+     "mulai": 16.16,
+     "selesai": 20.45,
      "isi": "Bahkan Jibril pun berkata: \"Mohonlah kepada *Tuhanmu*.\"",
-     "lama_ucap": 3.6
+     "lama_ucap": 3.37
     },
     {
-     "mulai": 22.16,
-     "selesai": 25.99,
-     "isi": "*Ketiga*: bersabar dan *taat*.",
-     "lama_ucap": 2.81
+     "mulai": 20.45,
+     "selesai": 24.64,
+     "isi": "*Ketiga*: tetap *taat*, sambil *sabar* menunggu.",
+     "lama_ucap": 3.4
     },
     {
-     "mulai": 25.99,
-     "selesai": 32.25,
-     "isi": "Enam belas bulan, beliau tetap shalat *sesuai perintah*, sampai perintah baru datang.",
-     "lama_ucap": 5.22
+     "mulai": 24.64,
+     "selesai": 28.09,
+     "isi": "Tapi, kenapa dulu kiblatnya *Baitul Maqdis*?",
+     "lama_ucap": 2.93
     },
     {
-     "mulai": 32.25,
-     "selesai": 37.37,
+     "mulai": 28.09,
+     "selesai": 31.69,
+     "isi": "Jawabannya ada di *ayat 143*.",
+     "lama_ucap": 2.68
+    },
+    {
+     "mulai": 31.69,
+     "selesai": 36.41,
      "isi": "Kisah ini diriwayatkan *Al-Wahidi*, dalam kitab *Asbabun Nuzul*.",
-     "lama_ucap": 4.6
+     "lama_ucap": 4.32
     },
     {
-     "mulai": 37.37,
-     "selesai": 39.4,
-     "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.12
+     "mulai": 36.41,
+     "selesai": 39.96,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 2.96
     },
     {
-     "mulai": 39.4,
-     "selesai": 44.68,
-     "isi": "dan *bagikan* ke orang yang kamu sayang.",
-     "lama_ucap": 2.13
+     "mulai": 39.96,
+     "selesai": 45.64,
+     "isi": "*Simpan*, dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.53
     }
    ]
   }

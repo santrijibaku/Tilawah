@@ -488,6 +488,31 @@ export const PemandanganJibril: React.FC<P & {naik?: boolean}> = ({durasi, redup
   </Kamera>
 );
 
+// Pancingan ayat 143: Baitul Maqdis di atas bukit saat senja, tanda tanya melayang
+export const PemandanganTanyaBaitulMaqdis: React.FC<P> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  return (
+    <Kamera durasi={durasi} dari={1.1} ke={1}>
+      <Langit suasana="magrib" />
+      <Tanah suasana="magrib" />
+      <BaitulMaqdis x={540} y={HORIZON - 10} skala={1.25} />
+      {[[250, 900, 0], [830, 860, 1], [560, 780, 2]].map(([x, y, i]) => {
+        const naik = Math.sin(f / 20 + i * 2) * 16;
+        const o = interpolate(f - i * 10, [0, 15], [0, 1], klem);
+        return (
+          <text key={i} x={x} y={y + naik} textAnchor="middle" fontFamily={LABEL_FONT} fontWeight={700} fontSize={i === 2 ? 150 : 110} fill="#FFF3D0" opacity={o * 0.9}
+            transform={`rotate(${Math.sin(f / 30 + i) * 8} ${x} ${y + naik})`}>
+            ?
+          </text>
+        );
+      })}
+      <Redup aktif={redup} />
+      <Partikel suasana="magrib" />
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
 // Pilih pemandangan berdasarkan nama latar (null = bukan latar kisah kiblat)
 export const latarKiblat = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
@@ -511,6 +536,8 @@ export const latarKiblat = (latar: string | undefined, durasi: number, redup?: b
       return <PemandanganJibril durasi={durasi} redup={redup} />;
     case 'jibril_naik':
       return <PemandanganJibril durasi={durasi} redup={redup} naik />;
+    case 'tanya_baitul_maqdis':
+      return <PemandanganTanyaBaitulMaqdis durasi={durasi} redup={redup} />;
     case 'doa_malam':
       return <PemandanganDoa durasi={durasi} redup={redup} />;
     default:

@@ -40,6 +40,7 @@ type Adegan = {
   isi?: string;
   follow_mulai?: number;
   ceklis_mulai?: number[];
+  tombol?: string;
 };
 type Teks = {mulai: number; selesai: number; isi: string; lama_ucap?: number};
 type Bacaan = {mulai: number; selesai: number; kata: number[]; adegan_mulai: number};
@@ -1092,7 +1093,7 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part}> = ({a, p}) => {
       return (
         <>
           <Latar latar={a.latar} durasi={durasi} redup />
-          <Kartu label="BERSAMBUNG">
+          <Kartu label={a.label_kartu ?? 'BERSAMBUNG'}>
             <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 120, color: HIJAU, transform: `scale(${0.6 + 0.4 * pop})`}}>
               {a.judul}
             </div>
@@ -1103,7 +1104,7 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part}> = ({a, p}) => {
                 padding: '12px 34px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 32,
               }}
             >
-              Tonton berikutnya <span style={{display: 'inline-block', transform: `translateX(${panah}px)`}}>➜</span>
+              {a.tombol ?? 'Tonton berikutnya'} <span style={{display: 'inline-block', transform: `translateX(${panah}px)`}}>➜</span>
             </div>
             <div style={{fontFamily: SERIF_FONT, fontSize: 26, color: '#9C8466', marginTop: 22}}>Sumber: {data.sumber_kisah}</div>
           </Kartu>
