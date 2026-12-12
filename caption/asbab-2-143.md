@@ -6,6 +6,10 @@ Catatan: teks dibuat dengan bantuan AI. Ringkasan kisah dan arti ayat ditulis de
 bukan terjemah resmi. Riwayat Al-Wahidi untuk ayat ini dari Ibnu 'Abbas melalui jalur al-Kalbi.
 Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.
 
+Versi video: ilustrasi lukis. Kartu ayat dibacakan terjemah maknanya oleh narator, tanpa murattal,
+jadi caption tidak lagi mencantumkan nama qari. Ilustrasi menjaga adab: wajah tokoh disamarkan,
+Nabi ﷺ dan wahyu hanya digambarkan sebagai cahaya.
+
 Urutan unggah: Part 1, lalu Part 2, lalu Part 3. Seri ini lanjutan dari kisah QS Al-Baqarah 144.
 
 ---
@@ -25,6 +29,7 @@ Kaum mereka datang kepada Nabi ﷺ dan bertanya: "Wahai Rasulullah, saudara-saud
 Lalu Allah menurunkan QS Al-Baqarah ayat 143. Tonton Part 2 👉
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+🎨 Ilustrasi tanpa wajah; Nabi ﷺ digambarkan sebagai cahaya.
 📖 Asbabun Nuzul, Al-Wahidi
 
 #asbabunnuzul #kiblat #baitulmaqdis #albaqarah143 #sahabatnabi #sirahnabawiyah #kisahnabi #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
@@ -85,29 +90,27 @@ Kenapa dulu kiblatnya Baitul Maqdis? Ini jawaban Allah 🧭 (Part 2/3)
 وَكَذَٰلِكَ جَعَلْنَٰكُمْ أُمَّةًۭ وَسَطًۭا لِّتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيْكُمْ شَهِيدًۭا ۗ وَمَا جَعَلْنَا ٱلْقِبْلَةَ ٱلَّتِى كُنتَ عَلَيْهَآ إِلَّا لِنَعْلَمَ مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيْهِ
 
 "Demikianlah Kami jadikan kalian umat pertengahan, agar kalian menjadi saksi atas manusia, dan Rasul menjadi saksi atas kalian. Kami tidak menjadikan kiblat yang dahulu, kecuali agar tampak siapa yang mengikuti Rasul dan siapa yang berbalik ke belakang."
-(QS Al-Baqarah: 143)
+(Makna QS Al-Baqarah: 143)
 
 Ternyata, kiblat pertama adalah ujian: siapa yang tetap mengikuti Rasul, dan siapa yang berbalik.
 
 Lalu, bagaimana nasib shalat mereka yang sudah wafat? Tonton Part 3 👉
 
-🎧 Murattal: Mishary Rashid Alafasy
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Asbabun Nuzul, Al-Wahidi
 
-#asbabunnuzul #kiblat #baitulmaqdis #ummatanwasathan #albaqarah143 #murottal #alafasy #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#asbabunnuzul #kiblat #baitulmaqdis #ummatanwasathan #albaqarah143 #maknaayat #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
 ### TikTok
 ```
 Kenapa dulu kiblatnya Baitul Maqdis? Ini jawaban Allah 🧭 (Part 2/3)
-"Kami tidak menjadikan kiblat yang dahulu, kecuali agar tampak siapa yang mengikuti Rasul." (QS Al-Baqarah: 143)
-🎧 Murattal: Mishary Rashid Alafasy
+"Kami tidak menjadikan kiblat yang dahulu, kecuali agar tampak siapa yang mengikuti Rasul." (Makna QS Al-Baqarah: 143)
 Nasib shalat mereka yang wafat? Tonton Part 3 👉
 
 Simpan & bagikan 🤍
 
-#asbabunnuzul #kiblat #murottal #alquran #islam #fyp #dakwahislam #santrilangit
+#asbabunnuzul #kiblat #maknaayat #alquran #islam #fyp #dakwahislam #santrilangit
 ```
 
 ### YouTube Shorts
@@ -117,16 +120,15 @@ Kenapa Dulu Kiblatnya Baitul Maqdis? Ini Jawabannya | Al-Baqarah 143 (Part 2) #S
 ```
 Deskripsi:
 ```
-Allah menjawab dalam QS Al-Baqarah ayat 143: "Kami tidak menjadikan kiblat yang dahulu, kecuali agar tampak siapa yang mengikuti Rasul dan siapa yang berbalik ke belakang."
+Allah menjawab dalam QS Al-Baqarah ayat 143, yang maknanya: "Kami tidak menjadikan kiblat yang dahulu, kecuali agar tampak siapa yang mengikuti Rasul dan siapa yang berbalik ke belakang."
 
 Ternyata, kiblat pertama adalah ujian ketaatan. Lalu, bagaimana nasib shalat para sahabat yang sudah wafat? Tonton Part 3.
 
-🎧 Murattal: Mishary Rashid Alafasy
 📖 Sumber kisah: Al-Wahidi, Asbab al-Nuzul
 
 Simpan & bagikan, semoga jadi amal jariyah 🤍
 
-#asbabunnuzul #murottal #alquran
+#asbabunnuzul #tafsirquran #alquran
 ```
 
 ### Threads
@@ -134,7 +136,7 @@ Simpan & bagikan, semoga jadi amal jariyah 🤍
 Kenapa dulu kiblatnya Baitul Maqdis? 🧭
 
 "Kami tidak menjadikan kiblat yang dahulu, kecuali agar tampak siapa yang mengikuti Rasul dan siapa yang berbalik ke belakang."
-(QS Al-Baqarah: 143)
+(Makna QS Al-Baqarah: 143)
 
 Kiblat pertama adalah ujian ketaatan.
 
@@ -154,7 +156,7 @@ Allah tidak akan menyia-nyiakan iman kalian 🤍 (Part 3/3)
 وَإِن كَانَتْ لَكَبِيرَةً إِلَّا عَلَى ٱلَّذِينَ هَدَى ٱللَّهُ ۗ وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ ۚ إِنَّ ٱللَّهَ بِٱلنَّاسِ لَرَءُوفٌۭ رَّحِيمٌۭ
 
 "Sungguh, itu terasa berat, kecuali bagi yang diberi petunjuk oleh Allah. Allah tidak akan menyia-nyiakan iman kalian. Sungguh, Allah Maha Pengasih, Maha Penyayang kepada manusia."
-(QS Al-Baqarah: 143)
+(Makna QS Al-Baqarah: 143)
 
 Shalat para sahabat yang wafat sebelum kiblat dipindah tidak sia-sia. Mereka shalat sesuai perintah yang berlaku saat itu.
 
@@ -165,10 +167,9 @@ Pelajaran:
 
 Follow supaya tidak ketinggalan kisah berikutnya 🔔
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-🎧 Murattal: Mishary Rashid Alafasy
 📖 Asbabun Nuzul, Al-Wahidi
 
-#asbabunnuzul #kiblat #albaqarah143 #imantidaksiasia #taat #murottal #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#asbabunnuzul #kiblat #albaqarah143 #imantidaksiasia #taat #maknaayat #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
 ### TikTok
@@ -193,7 +194,7 @@ Allah Tidak Menyia-nyiakan Iman Mereka | Al-Baqarah 143 (Part 3) #Shorts
 ```
 Deskripsi:
 ```
-Lanjutan QS Al-Baqarah ayat 143: "Allah tidak akan menyia-nyiakan iman kalian. Sungguh, Allah Maha Pengasih, Maha Penyayang kepada manusia."
+Lanjutan QS Al-Baqarah ayat 143, yang maknanya: "Allah tidak akan menyia-nyiakan iman kalian. Sungguh, Allah Maha Pengasih, Maha Penyayang kepada manusia."
 
 Shalat para sahabat yang wafat sebelum kiblat dipindah tidak sia-sia.
 
@@ -203,7 +204,6 @@ Shalat para sahabat yang wafat sebelum kiblat dipindah tidak sia-sia.
 
 Subscribe supaya tidak ketinggalan kisah berikutnya 🔔
 
-🎧 Murattal: Mishary Rashid Alafasy
 📖 Sumber kisah: Al-Wahidi, Asbab al-Nuzul
 
 Simpan & bagikan, semoga jadi amal jariyah 🤍
@@ -214,7 +214,7 @@ Simpan & bagikan, semoga jadi amal jariyah 🤍
 ### Threads
 ```
 Allah tidak akan menyia-nyiakan iman kalian 🤍
-(QS Al-Baqarah: 143)
+(Makna QS Al-Baqarah: 143)
 
 Shalat para sahabat yang wafat sebelum kiblat dipindah tidak sia-sia.
 
