@@ -5,7 +5,6 @@ import {
   CalculateMetadataFunction,
   Easing,
   Img,
-  Sequence,
   interpolate,
   random,
   staticFile,
@@ -38,22 +37,22 @@ export type KataSufiProps = {index: number};
 export const kataSufiDefaults: KataSufiProps = {index: 3};
 
 const FPS = 30;
-const AWAL = 2.2; // detik layar sendiri sebelum suara mulai
-const TAHAN = 3.6; // kalimat utuh + atribusi setelah kata terakhir
+const AWAL = 1.8; // detik layar sendiri sebelum kata pertama
+const TAHAN = 4.0; // minimal: kalimat utuh + atribusi setelah kata terakhir
 const PENUTUP = 3.8; // logo di akhir
 const MIN = 20;
 const MAKS = 35;
 
-/** [mulai, selesai] tiap kata (detik dari awal suara). Tanpa rekaman: perkiraan baca pelan. */
+/** [mulai, selesai] tiap kata (detik dari kata pertama). Tanpa suara: kecepatan baca pelan. */
 const waktuKata = (e: Entri): number[][] => {
   const kata = e.kalimat.split(/\s+/);
   if (e.kata_waktu && e.kata_waktu.length === kata.length) return e.kata_waktu;
   const out: number[][] = [];
   let t = 0.1;
   for (const k of kata) {
-    const lama = 0.22 + k.length * 0.055;
+    const lama = 0.2 + k.length * 0.04;
     out.push([t, t + lama]);
-    t += lama + (/[.?!]$/.test(k) ? 1.2 : /[,;:]$/.test(k) ? 0.6 : 0.08);
+    t += lama + (/[.?!]$/.test(k) ? 1.0 : /[,;:]$/.test(k) ? 0.45 : 0.06);
   }
   return out;
 };
@@ -62,7 +61,8 @@ const susun = (index: number) => {
   const e = SEMUA[Math.max(0, Math.min(SEMUA.length - 1, index))];
   const w = waktuKata(e);
   const akhirSuara = w[w.length - 1][1];
-  let tahan = TAHAN;
+  // waktu membaca ulang kalimat utuh: makin panjang makin lama
+  let tahan = Math.max(TAHAN, 2.5 + w.length * 0.28);
   const kasar = AWAL + akhirSuara + tahan + PENUTUP;
   if (kasar < MIN) tahan += MIN - kasar;
   const total = Math.min(MAKS, AWAL + akhirSuara + tahan + PENUTUP);
@@ -403,8 +403,7 @@ export const KataSufi: React.FC<KataSufiProps> = ({index}) => {
     const s = f / fps;
     const naik = interpolate(s, [0, 2.5], [0, 1], {extrapolateRight: 'clamp'});
     const turun = interpolate(s, [total - 2.5, total], [1, 0], {extrapolateLeft: 'clamp'});
-    const bicara = s > AWAL - 0.3 && s < AWAL + akhirSuara + 0.6 ? 0.6 : 1;
-    return 0.55 * naik * turun * bicara;
+    return 0.6 * naik * turun;
   };
 
   return (
@@ -473,11 +472,6 @@ export const KataSufi: React.FC<KataSufiProps> = ({index}) => {
       <AbsoluteFill style={{backgroundColor: '#000', opacity: Math.max(masuk, gelapAkhir)}} />
 
       <Audio src={staticFile(`sufi/ambient-${tema}.mp3`)} volume={ambient} />
-      {e.rekaman && (
-        <Sequence from={Math.round(AWAL * fps)}>
-          <Audio src={staticFile(e.rekaman)} />
-        </Sequence>
-      )}
     </AbsoluteFill>
   );
 };

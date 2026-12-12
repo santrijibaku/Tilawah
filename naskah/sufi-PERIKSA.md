@@ -15,5 +15,4 @@ Semua 60 entri di `src/sufi.json` bertanda `perlu_diperiksa: true` dan `lisensi_
 ## Video uji: out/sufi-04.mp4 (Al-Hikam no. 12)
 - Kalimat: "Tanamlah wujudmu di tanah kerendahan. Sesuatu yang tumbuh dengan tanpa ditanam maka hasilnya tidak akan sempurna."
 - Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/012.html
-- Suara: ElevenLabs eleven_v4, "Maulana - Calm & Friendly". Mohon dengar pelafalan "wujudmu" dan "kerendahan".
-- Teks yang diucapkan sama dengan tulisan (hanya ditambah jeda; koma setelah "ditanam" hanya untuk jeda suara, tidak tampil di layar).
+- Tanpa suara narator (hanya tulisan). Latar suara: drone lembut buatan sendiri (ffmpeg), bebas hak cipta.

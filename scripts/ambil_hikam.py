@@ -93,8 +93,8 @@ def main():
             "perlu_diperiksa": True,
             "tema": TEMA[(i - 1) % len(TEMA)],
         }
-        # pertahankan data suara / catatan yang sudah ada
-        for k in ("rekaman", "waktu", "kata_waktu", "catatan"):
+        # pertahankan catatan yang sudah ada
+        for k in ("catatan",):
             if k in lama.get(n, {}):
                 e[k] = lama[n][k]
         hasil.append(e)

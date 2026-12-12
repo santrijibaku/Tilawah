@@ -59,75 +59,7 @@
       "terbitan": "Kitab Al-Hikam dan Penjelasannya, terj. D.A. Pakih Sati, Lc., Penerbit Noktah, 2017",
       "lisensi_terjemah": "belum jelas",
       "perlu_diperiksa": true,
-      "tema": "bintang",
-      "rekaman": "narasi/sufi-04-elevenlabs/narasi.mp3",
-      "waktu": "narasi/sufi-04-elevenlabs/waktu.json",
-      "kata_waktu": [
-        [
-          0.08,
-          0.72
-        ],
-        [
-          0.8,
-          1.44
-        ],
-        [
-          1.76,
-          1.84
-        ],
-        [
-          1.92,
-          2.24
-        ],
-        [
-          2.32,
-          3.2
-        ],
-        [
-          4.88,
-          5.36
-        ],
-        [
-          5.44,
-          5.52
-        ],
-        [
-          5.6,
-          6.0
-        ],
-        [
-          6.08,
-          6.24
-        ],
-        [
-          6.4,
-          6.64
-        ],
-        [
-          6.68,
-          7.44
-        ],
-        [
-          8.304,
-          8.72
-        ],
-        [
-          9.12,
-          9.52
-        ],
-        [
-          9.6,
-          9.76
-        ],
-        [
-          9.84,
-          9.92
-        ],
-        [
-          10.0,
-          10.88
-        ]
-      ]
+      "tema": "bintang"
     },
     {
       "nomor": 5,
