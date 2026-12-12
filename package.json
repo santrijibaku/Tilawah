@@ -6,7 +6,8 @@
     "studio": "remotion studio",
     "render": "remotion render HadistShorts out/hadist-1-kisah.mp4",
     "render:sederhana": "remotion render HadistSederhana out/hadist-1.mp4",
-    "render:all": "node scripts/render-all.mjs"
+    "render:all": "node scripts/render-all.mjs",
+    "render:sufi": "node scripts/render-sufi.mjs"
   },
   "dependencies": {
     "@fontsource/amiri": "^5.3.1",
