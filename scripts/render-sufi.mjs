@@ -9,5 +9,5 @@ const pilih = process.argv[2] ? [Number(process.argv[2])] : data.kalimat.map((e)
 for (const n of pilih) {
   const i = data.kalimat.findIndex((e) => e.nomor === n);
   const nn = String(n).padStart(2, '0');
-  execSync(`npx remotion render KataSufi out/sufi-${nn}.mp4 --props='${JSON.stringify({index: i})}'`, {stdio: 'inherit'});
+  execSync(`npx remotion render KataSufi out/sufi-${nn}.mp4 --crf=28 --props='${JSON.stringify({index: i})}'`, {stdio: 'inherit'});
 }

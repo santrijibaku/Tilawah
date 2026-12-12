@@ -25,7 +25,8 @@ PILIH = [3, 5, 11, 12, 13, 23, 25, 28, 40, 45, 47, 50, 52, 53, 57, 62, 63, 74, 7
          153, 162, 163, 166, 173, 176, 184, 189, 201, 203, 204, 208, 209, 211, 212, 222,
          226, 229, 233, 234, 243, 261, 264]
 
-TEMA = ["senja-gurun", "laut-malam", "fajar", "bintang"]
+TEMA = ["kosmos", "pasir-gelap", "abu", "tanah-retak"]
+MUSIK = ["renungan", "sunyi", "rindu"]
 
 PENERJEMAH = "D.A. Pakih Sati, Lc."
 TERBITAN = "Kitab Al-Hikam dan Penjelasannya, terj. D.A. Pakih Sati, Lc., Penerbit Noktah, 2017"
@@ -50,12 +51,13 @@ def teks(fragmen: str) -> str:
 def urai(n: int):
     h = unduh(n)
     m = re.search(r"<H2>(.*?)</H2>", h, re.S)
-    judul = re.sub(r"^\d+\.\s*", "", teks(m.group(1))) if m else ""
+    judul = teks(re.sub(r"<script.*?</script>", "", m.group(1), flags=re.S | re.I)) if m else ""
+    judul = re.sub(r"^\d+\.\s*", "", judul)
     blok = [teks(d) for d in re.findall(r"<DL>(.*?)</DL>", h, re.S)]
     blok = [b for b in blok if "Pengasih lagi Maha Penyayang" not in b]
     kal = blok[0] if blok else ""
     kal = kal.strip().strip('"“”').strip()
-    return judul.title(), kal
+    return judul, kal
 
 
 def main():
@@ -92,6 +94,7 @@ def main():
             "lisensi_terjemah": "belum jelas",
             "perlu_diperiksa": True,
             "tema": TEMA[(i - 1) % len(TEMA)],
+            "musik": MUSIK[(i - 1) % len(MUSIK)],
         }
         # pertahankan catatan yang sudah ada
         for k in ("catatan",):

@@ -4,7 +4,7 @@ Satu bagian per video. Isi: kalimat, atribusi, kredit penerjemah, tagar. Tanpa p
 
 Catatan: SEMUA kalimat perlu diperiksa ustadz sebelum diunggah (perlu_diperiksa: true). Lisensi terjemah belum jelas; kredit penerjemah wajib ikut.
 
-## Video 01: Al-Hikam no. 3 (senja-gurun)
+## Video 01: Al-Hikam no. 3 (kosmos)
 
 File video: out/sufi-01.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/003.html
 
@@ -47,7 +47,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #takdir
 ```
 
-## Video 02: Al-Hikam no. 5 (laut-malam)
+## Video 02: Al-Hikam no. 5 (pasir-gelap)
 
 File video: out/sufi-02.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/005.html
 
@@ -90,7 +90,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 03: Al-Hikam no. 11 (fajar)
+## Video 03: Al-Hikam no. 11 (abu)
 
 File video: out/sufi-03.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/011.html
 
@@ -133,7 +133,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #ikhlas
 ```
 
-## Video 04: Al-Hikam no. 12 (bintang)
+## Video 04: Al-Hikam no. 12 (tanah-retak)
 
 File video: out/sufi-04.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/012.html
 
@@ -176,7 +176,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #tawadhu
 ```
 
-## Video 05: Al-Hikam no. 13 (senja-gurun)
+## Video 05: Al-Hikam no. 13 (kosmos)
 
 File video: out/sufi-05.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/013.html
 
@@ -219,7 +219,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 06: Al-Hikam no. 23 (laut-malam)
+## Video 06: Al-Hikam no. 23 (pasir-gelap)
 
 File video: out/sufi-06.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/023.html
 
@@ -262,7 +262,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #takdir
 ```
 
-## Video 07: Al-Hikam no. 25 (fajar)
+## Video 07: Al-Hikam no. 25 (abu)
 
 File video: out/sufi-07.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/025.html
 
@@ -305,7 +305,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #zuhud
 ```
 
-## Video 08: Al-Hikam no. 28 (bintang)
+## Video 08: Al-Hikam no. 28 (tanah-retak)
 
 File video: out/sufi-08.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/028.html
 
@@ -348,7 +348,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 09: Al-Hikam no. 40 (senja-gurun)
+## Video 09: Al-Hikam no. 40 (kosmos)
 
 File video: out/sufi-09.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/040.html
 
@@ -391,7 +391,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #umur
 ```
 
-## Video 10: Al-Hikam no. 45 (laut-malam)
+## Video 10: Al-Hikam no. 45 (pasir-gelap)
 
 File video: out/sufi-10.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/045.html
 
@@ -434,7 +434,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #sahabat
 ```
 
-## Video 11: Al-Hikam no. 47 (fajar)
+## Video 11: Al-Hikam no. 47 (abu)
 
 File video: out/sufi-11.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/047.html
 
@@ -477,7 +477,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 12: Al-Hikam no. 50 (bintang)
+## Video 12: Al-Hikam no. 50 (tanah-retak)
 
 File video: out/sufi-12.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/050.html
 
@@ -520,7 +520,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 13: Al-Hikam no. 52 (senja-gurun)
+## Video 13: Al-Hikam no. 52 (kosmos)
 
 File video: out/sufi-13.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/052.html
 
@@ -563,7 +563,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #taubat
 ```
 
-## Video 14: Al-Hikam no. 53 (laut-malam)
+## Video 14: Al-Hikam no. 53 (pasir-gelap)
 
 File video: out/sufi-14.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/053.html
 
@@ -606,7 +606,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 15: Al-Hikam no. 57 (fajar)
+## Video 15: Al-Hikam no. 57 (abu)
 
 File video: out/sufi-15.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/057.html
 
@@ -649,7 +649,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 16: Al-Hikam no. 62 (bintang)
+## Video 16: Al-Hikam no. 62 (tanah-retak)
 
 File video: out/sufi-16.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/062.html
 
@@ -692,7 +692,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #tawadhu
 ```
 
-## Video 17: Al-Hikam no. 63 (senja-gurun)
+## Video 17: Al-Hikam no. 63 (kosmos)
 
 File video: out/sufi-17.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/063.html
 
@@ -735,7 +735,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 18: Al-Hikam no. 74 (laut-malam)
+## Video 18: Al-Hikam no. 74 (pasir-gelap)
 
 File video: out/sufi-18.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/074.html
 
@@ -778,7 +778,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 19: Al-Hikam no. 79 (fajar)
+## Video 19: Al-Hikam no. 79 (abu)
 
 File video: out/sufi-19.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/079.html
 
@@ -821,7 +821,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #amal
 ```
 
-## Video 20: Al-Hikam no. 87 (bintang)
+## Video 20: Al-Hikam no. 87 (tanah-retak)
 
 File video: out/sufi-20.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/087.html
 
@@ -864,7 +864,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 21: Al-Hikam no. 89 (senja-gurun)
+## Video 21: Al-Hikam no. 89 (kosmos)
 
 File video: out/sufi-21.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/089.html
 
@@ -907,7 +907,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 22: Al-Hikam no. 97 (laut-malam)
+## Video 22: Al-Hikam no. 97 (pasir-gelap)
 
 File video: out/sufi-22.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/097.html
 
@@ -950,7 +950,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #taubat
 ```
 
-## Video 23: Al-Hikam no. 101 (fajar)
+## Video 23: Al-Hikam no. 101 (abu)
 
 File video: out/sufi-23.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/101.html
 
@@ -993,7 +993,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #tawadhu
 ```
 
-## Video 24: Al-Hikam no. 102 (bintang)
+## Video 24: Al-Hikam no. 102 (tanah-retak)
 
 File video: out/sufi-24.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/102.html
 
@@ -1036,7 +1036,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 25: Al-Hikam no. 103 (senja-gurun)
+## Video 25: Al-Hikam no. 103 (kosmos)
 
 File video: out/sufi-25.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/103.html
 
@@ -1079,7 +1079,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #doa
 ```
 
-## Video 26: Al-Hikam no. 104 (laut-malam)
+## Video 26: Al-Hikam no. 104 (pasir-gelap)
 
 File video: out/sufi-26.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/104.html
 
@@ -1122,7 +1122,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #makrifat
 ```
 
-## Video 27: Al-Hikam no. 108 (fajar)
+## Video 27: Al-Hikam no. 108 (abu)
 
 File video: out/sufi-27.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/108.html
 
@@ -1165,7 +1165,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hawanafsu
 ```
 
-## Video 28: Al-Hikam no. 110 (bintang)
+## Video 28: Al-Hikam no. 110 (tanah-retak)
 
 File video: out/sufi-28.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/110.html
 
@@ -1208,7 +1208,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #doa
 ```
 
-## Video 29: Al-Hikam no. 114 (senja-gurun)
+## Video 29: Al-Hikam no. 114 (kosmos)
 
 File video: out/sufi-29.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/114.html
 
@@ -1251,7 +1251,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #cahayahati
 ```
 
-## Video 30: Al-Hikam no. 120 (laut-malam)
+## Video 30: Al-Hikam no. 120 (pasir-gelap)
 
 File video: out/sufi-30.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/120.html
 
@@ -1294,7 +1294,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 31: Al-Hikam no. 129 (fajar)
+## Video 31: Al-Hikam no. 129 (abu)
 
 File video: out/sufi-31.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/129.html
 
@@ -1337,7 +1337,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 32: Al-Hikam no. 130 (bintang)
+## Video 32: Al-Hikam no. 130 (tanah-retak)
 
 File video: out/sufi-32.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/130.html
 
@@ -1380,7 +1380,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #doa
 ```
 
-## Video 33: Al-Hikam no. 133 (senja-gurun)
+## Video 33: Al-Hikam no. 133 (kosmos)
 
 File video: out/sufi-33.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/133.html
 
@@ -1423,7 +1423,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #amal
 ```
 
-## Video 34: Al-Hikam no. 134 (laut-malam)
+## Video 34: Al-Hikam no. 134 (pasir-gelap)
 
 File video: out/sufi-34.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/134.html
 
@@ -1466,7 +1466,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #taubat
 ```
 
-## Video 35: Al-Hikam no. 144 (fajar)
+## Video 35: Al-Hikam no. 144 (abu)
 
 File video: out/sufi-35.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/144.html
 
@@ -1509,7 +1509,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #tawadhu
 ```
 
-## Video 36: Al-Hikam no. 146 (bintang)
+## Video 36: Al-Hikam no. 146 (tanah-retak)
 
 File video: out/sufi-36.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/146.html
 
@@ -1552,7 +1552,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #umur
 ```
 
-## Video 37: Al-Hikam no. 147 (senja-gurun)
+## Video 37: Al-Hikam no. 147 (kosmos)
 
 File video: out/sufi-37.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/147.html
 
@@ -1595,7 +1595,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #tawadhu
 ```
 
-## Video 38: Al-Hikam no. 153 (laut-malam)
+## Video 38: Al-Hikam no. 153 (pasir-gelap)
 
 File video: out/sufi-38.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/153.html
 
@@ -1638,7 +1638,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 39: Al-Hikam no. 162 (fajar)
+## Video 39: Al-Hikam no. 162 (abu)
 
 File video: out/sufi-39.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/162.html
 
@@ -1681,7 +1681,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #ikhlas
 ```
 
-## Video 40: Al-Hikam no. 163 (bintang)
+## Video 40: Al-Hikam no. 163 (tanah-retak)
 
 File video: out/sufi-40.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/163.html
 
@@ -1724,7 +1724,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 41: Al-Hikam no. 166 (senja-gurun)
+## Video 41: Al-Hikam no. 166 (kosmos)
 
 File video: out/sufi-41.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/166.html
 
@@ -1767,7 +1767,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 42: Al-Hikam no. 173 (laut-malam)
+## Video 42: Al-Hikam no. 173 (pasir-gelap)
 
 File video: out/sufi-42.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/173.html
 
@@ -1810,7 +1810,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 43: Al-Hikam no. 176 (fajar)
+## Video 43: Al-Hikam no. 176 (abu)
 
 File video: out/sufi-43.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/176.html
 
@@ -1853,7 +1853,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #sabar
 ```
 
-## Video 44: Al-Hikam no. 184 (bintang)
+## Video 44: Al-Hikam no. 184 (tanah-retak)
 
 File video: out/sufi-44.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/184.html
 
@@ -1896,7 +1896,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 45: Al-Hikam no. 189 (senja-gurun)
+## Video 45: Al-Hikam no. 189 (kosmos)
 
 File video: out/sufi-45.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/189.html
 
@@ -1939,7 +1939,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #nasihat
 ```
 
-## Video 46: Al-Hikam no. 201 (laut-malam)
+## Video 46: Al-Hikam no. 201 (pasir-gelap)
 
 File video: out/sufi-46.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/201.html
 
@@ -1982,7 +1982,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #syukur
 ```
 
-## Video 47: Al-Hikam no. 203 (fajar)
+## Video 47: Al-Hikam no. 203 (abu)
 
 File video: out/sufi-47.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/203.html
 
@@ -2025,7 +2025,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hawanafsu
 ```
 
-## Video 48: Al-Hikam no. 204 (bintang)
+## Video 48: Al-Hikam no. 204 (tanah-retak)
 
 File video: out/sufi-48.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/204.html
 
@@ -2068,7 +2068,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hawanafsu
 ```
 
-## Video 49: Al-Hikam no. 208 (senja-gurun)
+## Video 49: Al-Hikam no. 208 (kosmos)
 
 File video: out/sufi-49.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/208.html
 
@@ -2111,7 +2111,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 50: Al-Hikam no. 209 (laut-malam)
+## Video 50: Al-Hikam no. 209 (pasir-gelap)
 
 File video: out/sufi-50.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/209.html
 
@@ -2154,7 +2154,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 51: Al-Hikam no. 211 (fajar)
+## Video 51: Al-Hikam no. 211 (abu)
 
 File video: out/sufi-51.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/211.html
 
@@ -2197,7 +2197,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #umur
 ```
 
-## Video 52: Al-Hikam no. 212 (bintang)
+## Video 52: Al-Hikam no. 212 (tanah-retak)
 
 File video: out/sufi-52.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/212.html
 
@@ -2240,7 +2240,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hawanafsu
 ```
 
-## Video 53: Al-Hikam no. 222 (senja-gurun)
+## Video 53: Al-Hikam no. 222 (kosmos)
 
 File video: out/sufi-53.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/222.html
 
@@ -2283,7 +2283,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 54: Al-Hikam no. 226 (laut-malam)
+## Video 54: Al-Hikam no. 226 (pasir-gelap)
 
 File video: out/sufi-54.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/226.html
 
@@ -2326,7 +2326,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 55: Al-Hikam no. 229 (fajar)
+## Video 55: Al-Hikam no. 229 (abu)
 
 File video: out/sufi-55.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/229.html
 
@@ -2369,7 +2369,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hikmah
 ```
 
-## Video 56: Al-Hikam no. 233 (bintang)
+## Video 56: Al-Hikam no. 233 (tanah-retak)
 
 File video: out/sufi-56.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/233.html
 
@@ -2412,7 +2412,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #hati
 ```
 
-## Video 57: Al-Hikam no. 234 (senja-gurun)
+## Video 57: Al-Hikam no. 234 (kosmos)
 
 File video: out/sufi-57.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/234.html
 
@@ -2455,7 +2455,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #ilmu
 ```
 
-## Video 58: Al-Hikam no. 243 (laut-malam)
+## Video 58: Al-Hikam no. 243 (pasir-gelap)
 
 File video: out/sufi-58.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/243.html
 
@@ -2498,7 +2498,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #tawadhu
 ```
 
-## Video 59: Al-Hikam no. 261 (fajar)
+## Video 59: Al-Hikam no. 261 (abu)
 
 File video: out/sufi-59.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/261.html
 
@@ -2541,7 +2541,7 @@ Terjemah: D.A. Pakih Sati, Lc.
 #umur
 ```
 
-## Video 60: Al-Hikam no. 264 (bintang)
+## Video 60: Al-Hikam no. 264 (tanah-retak)
 
 File video: out/sufi-60.mp4 · Sumber: https://luk.staff.ugm.ac.id/kmi/sufi/Hikam/264.html
 
