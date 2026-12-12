@@ -14,6 +14,7 @@ OUT = f"{ROOT}/caption/safinah"
 # id video: (judul pembuka, [tagar topik])
 TOPIK = {
     "01": ("Rukun Islam ada lima. Sudah hafal teks aslinya? 📖", ["rukunislam", "syahadat", "fikihdasar", "belajarfikih"]),
+    "02": ("Rukun iman ada enam. Ini teks matannya 🤍", ["rukuniman", "iman", "aqidah", "belajartauhid"]),
 }
 UMUM = ["safinatunnajah", "safinah", "fiqihsyafii", "kitabkuning", "ngajikitab", "santri",
         "kajianislam", "belajarislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]

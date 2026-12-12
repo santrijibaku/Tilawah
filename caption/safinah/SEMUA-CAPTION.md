@@ -85,3 +85,90 @@ Rukun Islam ada lima, yaitu:
 
 #rukunislam
 ```
+
+## Video safinah-02: Rukun Iman
+
+### Instagram
+```
+Rukun iman ada enam. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 2: Rukun Iman
+
+أَرْكَانُ الْإِيمَانِ سِتَّةٌ:
+1. أَنْ تُؤْمِنَ بِاللهِ
+2. مَلَائِكَتِهِ
+3. كُتُبِهِ
+4. رُسُلِهِ
+5. بِالْيَوْمِ الْآخِرِ
+6. بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ مِنَ اللهِ تَعَالَى
+
+Rukun iman ada enam, yaitu:
+1. Beriman kepada Allah ﷻ.
+2. Beriman kepada Mala’ikat.
+3. Beriman dengan semua kitab-kitab suci.
+4. Beriman dengan semua Rasul.
+5. Beriman dengan hari kiamat.
+6. Beriman dengan ketentuan baik dan buruknya dari Allah ﷻ.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukuniman #iman #aqidah #belajartauhid #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rukun iman ada enam. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 2: Rukun Iman
+
+Rukun iman ada enam, yaitu:
+1. Beriman kepada Allah ﷻ.
+2. Beriman kepada Mala’ikat.
+3. Beriman dengan semua kitab-kitab suci.
+4. Beriman dengan semua Rasul.
+5. Beriman dengan hari kiamat.
+6. Beriman dengan ketentuan baik dan buruknya dari Allah ﷻ.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukuniman #iman #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Rukun iman ada enam. Ini teks matannya 🤍
+📖 Safinatun Najah no. 2: Rukun Iman
+
+Rukun iman ada enam, yaitu:
+1. Beriman kepada Allah ﷻ.
+2. Beriman kepada Mala’ikat.
+3. Beriman dengan semua kitab-kitab suci.
+4. Beriman dengan semua Rasul.
+5. Beriman dengan hari kiamat.
+6. Beriman dengan ketentuan baik dan buruknya dari Allah ﷻ.
+
+Simpan & bagikan 🤍
+
+#rukuniman #iman #aqidah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 338 huruf)
+```
+Rukun iman ada enam. Ini teks matannya 🤍
+
+Rukun iman ada enam, yaitu:
+1. Beriman kepada Allah ﷻ.
+2. Beriman kepada Mala’ikat.
+3. Beriman dengan semua kitab-kitab suci.
+4. Beriman dengan semua Rasul.
+5. Beriman dengan hari kiamat.
+6. Beriman dengan ketentuan baik dan buruknya dari Allah ﷻ.
+
+📖 Safinatun Najah no. 2: Rukun Iman
+
+#rukuniman
+```

@@ -1,0 +1,40 @@
+{
+ "id": "02",
+ "nomor": 2,
+ "bagian": null,
+ "judul": "Rukun Iman",
+ "judul_arab": "أَرْكَانُ الْإِيمَانِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "أَرْكَانُ الْإِيمَانِ سِتَّةٌ:",
+  "poin": [
+   "أَنْ تُؤْمِنَ بِاللهِ",
+   "مَلَائِكَتِهِ",
+   "كُتُبِهِ",
+   "رُسُلِهِ",
+   "بِالْيَوْمِ الْآخِرِ",
+   "بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ مِنَ اللهِ تَعَالَى"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin hlm. 2 (tanpa huruf wawu di depan poin 2-6, sesuai PDF).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Rukun iman ada enam, yaitu:",
+  "poin": [
+   "Beriman kepada Allah ﷻ.",
+   "Beriman kepada Mala’ikat.",
+   "Beriman dengan semua kitab-kitab suci.",
+   "Beriman dengan semua Rasul.",
+   "Beriman dengan hari kiamat.",
+   "Beriman dengan ketentuan baik dan buruknya dari Allah ﷻ."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi (PDF hlm. 2). Perubahan tampilan: 'Subhaanahu wa Ta'aala' ditulis ﷻ di layar (dibaca lengkap oleh narator); 'Alloh' pada poin 6 ditulis 'Allah'; titik ditambahkan di akhir poin 2.",
+  "Enam poin dalam SATU video (aturan maks. 5 poin dilanggar): bila dipecah 3+3, tiap bagian hanya sekitar 30 detik, di bawah batas minimal 45 detik. Perlu keputusan pemilik kanal."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Enam poin dalam satu video (melebihi batas 5 poin per video)."
+}
