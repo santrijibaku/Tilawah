@@ -1,0 +1,58 @@
+[
+ {
+  "w": 374,
+  "h": 797,
+  "kepala": 206.5,
+  "kakiKiri": 14,
+  "kakiKanan": 373
+ },
+ {
+  "w": 276,
+  "h": 797,
+  "kepala": 177.6,
+  "kakiKiri": 56,
+  "kakiKanan": 176
+ },
+ {
+  "w": 297,
+  "h": 798,
+  "kepala": 177.7,
+  "kakiKiri": 92,
+  "kakiKanan": 212
+ },
+ {
+  "w": 386,
+  "h": 791,
+  "kepala": 214.6,
+  "kakiKiri": 30,
+  "kakiKanan": 385
+ },
+ {
+  "w": 388,
+  "h": 793,
+  "kepala": 218.8,
+  "kakiKiri": 27,
+  "kakiKanan": 387
+ },
+ {
+  "w": 269,
+  "h": 796,
+  "kepala": 175.2,
+  "kakiKiri": 51,
+  "kakiKanan": 200
+ },
+ {
+  "w": 297,
+  "h": 795,
+  "kepala": 178.8,
+  "kakiKiri": 85,
+  "kakiKanan": 205
+ },
+ {
+  "w": 359,
+  "h": 791,
+  "kepala": 229.6,
+  "kakiKiri": 30,
+  "kakiKanan": 358
+ }
+]

@@ -4,6 +4,7 @@ import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { POSE, Pose, Siluet, campurPose, hitungRangka, poseJalan, titikTerendah } from "./siluet";
 import infoPose from "../public/latar-ai/pose/info.json";
+import infoJalan from "../public/latar-ai/jalan/info.json";
 
 export type GayaTokoh = "siluet" | "warna" | "lukis";
 
@@ -97,35 +98,59 @@ const Burung: React.FC<{ f: number }> = ({ f }) => (
 // Versi "lukis": tokoh dari lembar pose gambar AI, berganti pose dengan memudar silang.
 const SKALA_LUKIS = 0.74;
 const JADWAL_LUKIS: [keyof typeof infoPose, number, number][] = [
-  ["jalan", 0, 90],
-  ["sedekap", 84, 182],
-  ["rukuk", 176, 250],
-  ["sujud", 244, 312],
+  ["jalan", 0, 96],
+  ["sedekap", 84, 188],
+  ["rukuk", 176, 256],
+  ["sujud", 244, 318],
   ["doa", 306, 9999],
 ];
 const PUDAR = 12;
 
+// Siklus jalan 8 gambar (lembar AI), tiap gambar tampil 4 frame video; 2 langkah per siklus.
+const SKALA_JALAN = 0.8;
+const FRAME_PER_GAMBAR = 4;
+const GESER_SIKLUS = 6; // supaya gambar terakhir sebelum berhenti adalah pose kaki berpapasan
+const LANGKAH_PER_SIKLUS = 540 * SKALA_JALAN; // perpindahan badan per siklus (piksel layar)
+const KEC_LUKIS = LANGKAH_PER_SIKLUS / (8 * FRAME_PER_GAMBAR);
+// posisi kepala saat sedekap = posisi akhir kepala saat berjalan
+const KEPALA_AKHIR = BERHENTI_X - 70 - infoPose.sedekap.tumit * SKALA_LUKIS + 128.9 * SKALA_LUKIS;
+
+const JalanLukis: React.FC<{ f: number; op: number }> = ({ f, op }) => {
+  const fj = Math.min(f, AKHIR_JALAN - 1);
+  const idx = (Math.floor(fj / FRAME_PER_GAMBAR) + GESER_SIKLUS) % 8;
+  const info = infoJalan[idx];
+  const kepalaX = KEPALA_AKHIR - KEC_LUKIS * (AKHIR_JALAN - 1 - fj);
+  const w = info.w * SKALA_JALAN;
+  const h = info.h * SKALA_JALAN;
+  return (
+    <Img
+      src={staticFile(`latar-ai/jalan/${idx}.png`)}
+      style={{ position: "absolute", left: kepalaX - info.kepala * SKALA_JALAN, top: TANAH - h, width: w, height: h, opacity: op }}
+    />
+  );
+};
+
 const TokohLukis: React.FC<{ f: number }> = ({ f }) => {
-  const majuJalan = Math.min(f, AKHIR_JALAN);
-  const tumitX = BERHENTI_X - 70 - 7.4 * (AKHIR_JALAN - majuJalan);
-  const fase = (majuJalan / SIKLUS) * Math.PI * 4;
   return (
     <>
+      {/* gambar-gambar siklus jalan dimuat lebih dulu supaya tidak berkedip */}
+      {infoJalan.map((_, i) => (
+        <Img key={`pre${i}`} src={staticFile(`latar-ai/jalan/${i}.png`)} style={{ position: "absolute", width: 1, height: 1, opacity: 0 }} />
+      ))}
       {JADWAL_LUKIS.map(([nama, a, b]) => {
         if (f < a - 1 || f > b + 1) return null;
         const op = Math.min(
           a === 0 ? 1 : interpolate(f, [a, a + PUDAR], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
-          interpolate(f, [b - PUDAR, b], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+          // pose lama tetap utuh di bawah sampai pose baru selesai muncul
+          interpolate(f, [b - 2, b], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
         );
+        if (nama === "jalan") return <JalanLukis key="jalan" f={f} op={op} />;
         const info = infoPose[nama];
         const w = info.w * SKALA_LUKIS;
         const h = info.h * SKALA_LUKIS;
-        const jalan = nama === "jalan" && f < AKHIR_JALAN;
-        const naik = jalan ? Math.abs(Math.sin(fase / 2)) * 9 : 0;
-        const goyang = jalan ? Math.sin(fase / 2) * 1.2 : 0;
         // napas pelan untuk pose diam
-        const napas = jalan ? 1 : 1 + Math.sin(f / 22) * 0.006;
-        const x = (nama === "jalan" ? tumitX : BERHENTI_X - 70) - info.tumit * SKALA_LUKIS;
+        const napas = 1 + Math.sin(f / 22) * 0.006;
+        const x = BERHENTI_X - 70 - info.tumit * SKALA_LUKIS;
         return (
           <Img
             key={nama}
@@ -133,11 +158,11 @@ const TokohLukis: React.FC<{ f: number }> = ({ f }) => {
             style={{
               position: "absolute",
               left: x,
-              top: TANAH - h - naik,
+              top: TANAH - h,
               width: w,
               height: h,
               opacity: op,
-              transform: `rotate(${goyang}deg) scaleY(${napas})`,
+              transform: `scaleY(${napas})`,
               transformOrigin: "50% 100%",
             }}
           />
@@ -211,7 +236,7 @@ export const ContohSiluet: React.FC<{ gaya?: GayaTokoh }> = ({ gaya = "siluet" }
         <Burung f={f} />
         {/* bayangan panjang di tanah, menjauhi matahari */}
         <ellipse
-          cx={(gaya === "lukis" ? (f < AKHIR_JALAN ? BERHENTI_X - 7.4 * (AKHIR_JALAN - f) : BERHENTI_X) : x) + 200}
+          cx={(gaya === "lukis" ? (f < AKHIR_JALAN ? KEPALA_AKHIR - 40 - KEC_LUKIS * (AKHIR_JALAN - f) : BERHENTI_X) : x) + 200}
           cy={TANAH + 4}
           rx={pose.pahaD > 60 ? 230 : 280}
           ry={16}
