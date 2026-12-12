@@ -64,35 +64,35 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "tanya_baitul_maqdis",
+     "latar": "lukis_baitul_maqdis",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
      "selesai": 9.53
     },
     {
      "jenis": "ilustrasi",
-     "latar": "pindah_kiblat",
+     "latar": "lukis_pindah_kiblat",
      "badge": "KIBLAT BERPINDAH",
      "mulai": 9.53,
      "selesai": 12.01
     },
     {
      "jenis": "ilustrasi",
-     "latar": "makam",
+     "latar": "lukis_makam",
      "badge": "SAHABAT YANG WAFAT",
      "mulai": 12.01,
      "selesai": 24.25
     },
     {
      "jenis": "ilustrasi",
-     "latar": "majelis",
+     "latar": "lukis_majelis",
      "badge": "BERTANYA KEPADA NABI ﷺ",
      "mulai": 24.25,
      "selesai": 37.61
     },
     {
      "jenis": "bersambung",
-     "latar": "wahyu_turun",
+     "latar": "lukis_wahyu_turun",
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Jawaban Allah",
@@ -218,14 +218,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "wahyu_turun",
+     "latar": "lukis_wahyu_turun",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
      "selesai": 2.68
     },
     {
      "jenis": "ayat",
-     "latar": "masjid_shaf",
+     "latar": "lukis_masjid_shaf",
      "badge": "QS AL-BAQARAH : 143",
      "label_kartu": "QS AL-BAQARAH · AYAT 143 (1)",
      "mulai": 2.68,
@@ -233,14 +233,14 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "pindah_kiblat",
+     "latar": "lukis_pindah_kiblat",
      "badge": "UJIAN KETAATAN",
      "mulai": 37.51,
      "selesai": 45.55
     },
     {
      "jenis": "bersambung",
-     "latar": "makam",
+     "latar": "lukis_makam",
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Nasib shalat mereka",
@@ -351,14 +351,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "makam",
+     "latar": "lukis_makam",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
      "selesai": 3.12
     },
     {
      "jenis": "ayat",
-     "latar": "makam_cahaya",
+     "latar": "lukis_makam_cahaya",
      "badge": "QS AL-BAQARAH : 143",
      "label_kartu": "QS AL-BAQARAH · AYAT 143 (2)",
      "mulai": 3.12,
@@ -366,14 +366,14 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "makam_cahaya",
+     "latar": "lukis_makam_cahaya",
      "badge": "TIDAK SIA-SIA",
      "mulai": 26.09,
      "selesai": 30.81
     },
     {
      "jenis": "pelajaran",
-     "latar": "masjid",
+     "latar": "lukis_masjid",
      "badge": "QS AL-BAQARAH : 143",
      "label_kartu": "TIGA PELAJARAN",
      "mulai": 30.81,
@@ -386,7 +386,7 @@
     },
     {
      "jenis": "penutup",
-     "latar": "kabah_malam",
+     "latar": "lukis_kabah_malam",
      "mulai": 44.54,
      "selesai": 54.84,
      "follow_mulai": 49.81

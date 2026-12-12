@@ -7,6 +7,7 @@ import {
   AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Jubah, Gelas, Pancuran, TiangJamrah, Sufrah, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 import {latarKiblat} from './ilustrasi-kiblat';
+import {latarLukis} from './ilustrasi-lukis';
 
 loadFonts();
 
@@ -843,6 +844,9 @@ const PemandanganHidangan: React.FC<{durasi: number; redup?: boolean; malam?: bo
 
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   // Ilustrasi khusus kisah kiblat (Ka'bah, Madinah, Baitul Maqdis, wahyu, kompas)
+  // Ilustrasi lukisan AI (latar diawali 'lukis_')
+  const lukis = latarLukis(latar, durasi, redup);
+  if (lukis) return <>{lukis}</>;
   const kiblat = latarKiblat(latar, durasi, redup);
   if (kiblat) return <>{kiblat}</>;
   switch (latar) {

@@ -83,31 +83,31 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "tanya_baitul_maqdis",
+          "latar": "lukis_baitul_maqdis",
           "badge": "ASBABUN NUZUL · PART 1"
         },
         {
           "jenis": "ilustrasi",
           "dari": 2,
-          "latar": "pindah_kiblat",
+          "latar": "lukis_pindah_kiblat",
           "badge": "KIBLAT BERPINDAH"
         },
         {
           "jenis": "ilustrasi",
           "dari": 3,
-          "latar": "makam",
+          "latar": "lukis_makam",
           "badge": "SAHABAT YANG WAFAT"
         },
         {
           "jenis": "ilustrasi",
           "dari": 6,
-          "latar": "majelis",
+          "latar": "lukis_majelis",
           "badge": "BERTANYA KEPADA NABI ﷺ"
         },
         {
           "jenis": "bersambung",
           "dari": 10,
-          "latar": "wahyu_turun",
+          "latar": "lukis_wahyu_turun",
           "badge": "ASBABUN NUZUL · PART 1",
           "judul": "PART 2",
           "isi": "Jawaban Allah"
@@ -134,26 +134,26 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "wahyu_turun",
+          "latar": "lukis_wahyu_turun",
           "badge": "ASBABUN NUZUL · PART 2"
         },
         {
           "jenis": "ayat",
           "dari": "bacaan",
-          "latar": "masjid_shaf",
+          "latar": "lukis_masjid_shaf",
           "badge": "QS AL-BAQARAH : 143",
           "label_kartu": "QS AL-BAQARAH · AYAT 143 (1)"
         },
         {
           "jenis": "ilustrasi",
           "dari": 1,
-          "latar": "pindah_kiblat",
+          "latar": "lukis_pindah_kiblat",
           "badge": "UJIAN KETAATAN"
         },
         {
           "jenis": "bersambung",
           "dari": 3,
-          "latar": "makam",
+          "latar": "lukis_makam",
           "badge": "ASBABUN NUZUL · PART 2",
           "judul": "PART 3",
           "isi": "Nasib shalat mereka"
@@ -182,26 +182,26 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "makam",
+          "latar": "lukis_makam",
           "badge": "ASBABUN NUZUL · PART 3"
         },
         {
           "jenis": "ayat",
           "dari": "bacaan",
-          "latar": "makam_cahaya",
+          "latar": "lukis_makam_cahaya",
           "badge": "QS AL-BAQARAH : 143",
           "label_kartu": "QS AL-BAQARAH · AYAT 143 (2)"
         },
         {
           "jenis": "ilustrasi",
           "dari": 1,
-          "latar": "makam_cahaya",
+          "latar": "lukis_makam_cahaya",
           "badge": "TIDAK SIA-SIA"
         },
         {
           "jenis": "pelajaran",
           "dari": 2,
-          "latar": "masjid",
+          "latar": "lukis_masjid",
           "badge": "QS AL-BAQARAH : 143",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
@@ -213,7 +213,7 @@
         {
           "jenis": "penutup",
           "dari": 5,
-          "latar": "kabah_malam",
+          "latar": "lukis_kabah_malam",
           "follow_dari": 6
         }
       ]
