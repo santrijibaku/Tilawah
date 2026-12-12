@@ -4,6 +4,10 @@ Satu bagian per video. Salin blok yang sesuai platform.
 
 Catatan: isi hanya teks matan & terjemah Abu Razin Al Batawi. Terjemah WAJIB diperiksa ustadz sebelum diunggah.
 
+Sampul tiap video: caption/safinah/safinah-<id>-sampul.jpg (dibuat oleh scripts/render-safinah.mjs).
+
+Suara narasi & bacaan Arab dibuat dengan AI (ElevenLabs). Di TikTok, aktifkan label "konten AI" saat unggah bila diminta.
+
 ## Video safinah-01: Rukun Islam
 
 ### Instagram
@@ -84,6 +88,52 @@ Rukun Islam ada lima, yaitu:
 📖 Safinatun Najah no. 1: Rukun Islam
 
 #rukunislam
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun Islam | Safinatun Najah no. 1 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Rukun Islam ada lima. Sudah hafal teks aslinya? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 1: Rukun Islam.
+Bab I · Pendahuluan · pembahasan 1. Hanya teks matan: Arab & terjemah.
+
+أَرْكَانُ الْإِسْلَامِ خَمْسَةٌ:
+1. شَهَادَةُ أَنْ لَا إِلٰهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ
+2. إِقَامُ الصَّلَاةِ
+3. إِيتَاءُ الزَّكَاةِ
+4. صَوْمُ رَمَضَانَ
+5. حَجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا
+
+Rukun Islam ada lima, yaitu:
+1. Bersaksi bahwa tiada tuhan selain Allah ﷻ dan Nabi Muhammad ﷺ adalah utusan-Nya.
+2. Mendirikan sholat.
+3. Menunaikan zakat.
+4. Puasa Ramadhan.
+5. Ibadah haji ke Baitullah bagi yang mampu melaksanakannya.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #rukunislam
+
+TAG:
+rukun islam, rukun islam ada 5, 5 rukun islam, arkanul islam, أركان الإسلام, syahadat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-01-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
 ## Video safinah-02: Rukun Iman
@@ -171,4 +221,52 @@ Rukun iman ada enam, yaitu:
 📖 Safinatun Najah no. 2: Rukun Iman
 
 #rukuniman
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun Iman | Safinatun Najah no. 2 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Rukun iman ada enam. Ini teks matannya 🤍
+
+Matan Safinatun Najah (سفينة النجاة) no. 2: Rukun Iman.
+Bab I · Pendahuluan · pembahasan 2. Hanya teks matan: Arab & terjemah.
+
+أَرْكَانُ الْإِيمَانِ سِتَّةٌ:
+1. أَنْ تُؤْمِنَ بِاللهِ
+2. مَلَائِكَتِهِ
+3. كُتُبِهِ
+4. رُسُلِهِ
+5. بِالْيَوْمِ الْآخِرِ
+6. بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ مِنَ اللهِ تَعَالَى
+
+Rukun iman ada enam, yaitu:
+1. Beriman kepada Allah ﷻ.
+2. Beriman kepada Mala’ikat.
+3. Beriman dengan semua kitab-kitab suci.
+4. Beriman dengan semua Rasul.
+5. Beriman dengan hari kiamat.
+6. Beriman dengan ketentuan baik dan buruknya dari Allah ﷻ.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #rukuniman
+
+TAG:
+rukun iman, rukun iman ada 6, 6 rukun iman, arkanul iman, أركان الإيمان, aqidah, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-02-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```

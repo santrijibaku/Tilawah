@@ -11,11 +11,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 data = json.load(open(f"{ROOT}/src/safinah.json", encoding="utf-8"))["video"]
 OUT = f"{ROOT}/caption/safinah"
 
-# id video: (judul pembuka, [tagar topik])
+# id video: (judul pembuka, [tagar topik], [tag YouTube topik])
 TOPIK = {
-    "01": ("Rukun Islam ada lima. Sudah hafal teks aslinya? 📖", ["rukunislam", "syahadat", "fikihdasar", "belajarfikih"]),
-    "02": ("Rukun iman ada enam. Ini teks matannya 🤍", ["rukuniman", "iman", "aqidah", "belajartauhid"]),
+    "01": ("Rukun Islam ada lima. Sudah hafal teks aslinya? 📖", ["rukunislam", "syahadat", "fikihdasar", "belajarfikih"],
+           ["rukun islam", "rukun islam ada 5", "5 rukun islam", "arkanul islam", "أركان الإسلام", "syahadat"]),
+    "02": ("Rukun iman ada enam. Ini teks matannya 🤍", ["rukuniman", "iman", "aqidah", "belajartauhid"],
+           ["rukun iman", "rukun iman ada 6", "6 rukun iman", "arkanul iman", "أركان الإيمان", "aqidah"]),
 }
+YT_UMUM = ["safinatun najah", "safinah", "kitab safinah", "matan safinatun najah", "سفينة النجاة",
+           "terjemah safinatun najah", "fiqih syafii", "kitab kuning", "ngaji kitab", "belajar fiqih", "santri", "kajian islam"]
 UMUM = ["safinatunnajah", "safinah", "fiqihsyafii", "kitabkuning", "ngajikitab", "santri",
         "kajianislam", "belajarislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]
 KREDIT = "Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)"
@@ -32,14 +36,16 @@ def rapi(t):
 os.makedirs(OUT, exist_ok=True)
 semua = ["# Caption & Tagar Video Safinatun Najah (santri_langit.id)\n",
          "Satu bagian per video. Salin blok yang sesuai platform.\n",
-         "Catatan: isi hanya teks matan & terjemah Abu Razin Al Batawi. Terjemah WAJIB diperiksa ustadz sebelum diunggah.\n"]
+         "Catatan: isi hanya teks matan & terjemah Abu Razin Al Batawi. Terjemah WAJIB diperiksa ustadz sebelum diunggah.\n",
+         "Sampul tiap video: caption/safinah/safinah-<id>-sampul.jpg (dibuat oleh scripts/render-safinah.mjs).\n",
+         "Suara narasi & bacaan Arab dibuat dengan AI (ElevenLabs). Di TikTok, aktifkan label \"konten AI\" saat unggah bila diminta.\n"]
 
 for v in data:
     vid = v["id"]
     if vid not in TOPIK:
         print(f"Lewati safinah-{vid}: judul pembuka & tagar belum ditulis di TOPIK")
         continue
-    judul, topik = TOPIK[vid]
+    judul, topik, yt_topik = TOPIK[vid]
     awal = v.get("nomor_poin_awal", 1)
     bagian = f" (bagian {v['bagian']}/{v['jumlah_bagian']})" if v.get("bagian") else ""
     rujukan = f"📖 Safinatun Najah no. {v['nomor']}{bagian}: {v['judul']}"
@@ -57,15 +63,40 @@ for v in data:
         th = f"{judul}\n\n{rujukan}\n\n#{topik[0]}"
     assert len(th) <= 500
 
+    # YouTube Shorts: judul maks. 100 huruf, tag maks. 500 huruf
+    yt_judul = f"{v['judul']}{bagian} | Safinatun Najah no. {v['nomor']} | Teks Arab & Terjemah #Shorts"
+    assert len(yt_judul) <= 100, yt_judul
+    yt_desk = (f"{judul}\n\nMatan Safinatun Najah (سفينة النجاة) no. {v['nomor']}{bagian}: {v['judul']}.\n"
+               f"Bab {v['bab']} · {v['nama_bab']} · pembahasan {v['nomor_bab']}. Hanya teks matan: Arab & terjemah.\n\n"
+               f"{arab}\n\n{arti}\n\n"
+               f"📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami\n"
+               f"🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)\n"
+               f"🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)\n\n"
+               f"Simpan & bagikan ke orang yang kamu sayang 🤍\nIkuti channel ini untuk pembahasan berikutnya.\n\n"
+               f"#SafinatunNajah #FiqihSyafii #KitabKuning #{topik[0]}")
+    tag_yt = []
+    for t in yt_topik + YT_UMUM:
+        if len(", ".join(tag_yt + [t])) <= 480:
+            tag_yt.append(t)
+    yt = (f"JUDUL:\n{yt_judul}\n\nDESKRIPSI:\n{yt_desk}\n\nTAG:\n{', '.join(tag_yt)}\n\n"
+          f"PENGATURAN UPLOAD:\n"
+          f"• Thumbnail        → caption/safinah/safinah-{vid}-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)\n"
+          f"• Playlist         → \"Safinatun Najah\" (buat sekali, lalu pakai terus)\n"
+          f"• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak\n"
+          f"• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi\n"
+          f"• Kategori         → Pendidikan;  Bahasa video → Indonesia\n"
+          f"• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan")
+
     blok = (f"## Video safinah-{vid}: {v['judul']}{bagian}\n\n"
             f"### Instagram\n```\n{ig}\n```\n\n### Facebook\n```\n{fb}\n```\n\n"
-            f"### TikTok\n```\n{tt}\n```\n\n### Threads (maks. 500 huruf, 1 tagar; {len(th)} huruf)\n```\n{th}\n```\n")
+            f"### TikTok\n```\n{tt}\n```\n\n### Threads (maks. 500 huruf, 1 tagar; {len(th)} huruf)\n```\n{th}\n```\n\n"
+            f"### YouTube Shorts\n```\n{yt}\n```\n")
     semua.append(blok)
     with open(f"{OUT}/safinah-{vid}.txt", "w", encoding="utf-8") as f:
         f.write(f"VIDEO safinah-{vid}: {v['judul']}{bagian}\nFile video: out/safinah-{vid}.mp4\n\n"
                 f"===== INSTAGRAM =====\n{ig}\n\n===== FACEBOOK =====\n{fb}\n\n"
-                f"===== TIKTOK =====\n{tt}\n\n===== THREADS =====\n{th}\n")
+                f"===== TIKTOK =====\n{tt}\n\n===== THREADS =====\n{th}\n\n===== YOUTUBE SHORTS =====\n{yt}\n")
 
 with open(f"{OUT}/SEMUA-CAPTION.md", "w", encoding="utf-8") as f:
     f.write("\n".join(semua))
-print(f"{len(semua) - 3} video selesai")
+print(f"{len(semua) - 5} video selesai")
