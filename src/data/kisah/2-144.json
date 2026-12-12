@@ -1,36 +1,40 @@
 {
- "_catatan": "PERLU DIPERIKSA: ringkasan kisah, arti ayat, dan pelajaran di file ini ditulis oleh AI (Claude) dengan kalimat sendiri, BUKAN terjemah resmi. Wajib diperiksa ustadz/ahli sebelum dipublikasikan.",
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian); part 2 & 3 dirender ulang dengan bacaan terjemah (tanpa murattal). Part 1 versi lama (sudah diposting) memakai qari Alafasy hanya di kartu, tidak berubah.",
  "perlu_diperiksa": true,
  "surah": 2,
  "ayat": 144,
  "nama_surah": "Al-Baqarah",
  "sumber_kisah": "Al-Wahidi, Asbab al-Nuzul",
- "qari": "Mishary Rashid Alafasy",
+ "qari": "",
  "arab": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ",
  "arti": [
   {
    "kata": 0,
-   "isi": "\"Sungguh, Kami melihat wajahmu *sering menengadah* ke langit.\""
+   "isi": "Sungguh Kami (sering) melihat mukamu *menengadah ke langit*,"
   },
   {
    "kata": 6,
-   "isi": "\"Maka Kami palingkan engkau ke *kiblat yang engkau sukai*.\""
+   "isi": "maka sungguh Kami akan memalingkan kamu ke *kiblat yang kamu sukai*."
   },
   {
    "kata": 9,
-   "isi": "\"Hadapkan wajahmu ke arah *Masjidil Haram*.\""
+   "isi": "Palingkanlah mukamu ke arah *Masjidil Haram*."
   },
   {
    "kata": 14,
-   "isi": "\"Di mana pun kalian berada, *hadapkan wajah* ke arahnya.\""
+   "isi": "Dan dimana saja kamu berada, *palingkanlah mukamu* ke arahnya."
   },
   {
    "kata": 20,
-   "isi": "\"Ahli Kitab tahu, itu *kebenaran* dari Tuhan mereka.\""
+   "isi": "Dan sesungguhnya orang-orang (Yahudi dan Nasrani) yang diberi Al Kitab (Taurat dan Injil)"
+  },
+  {
+   "kata": 24,
+   "isi": "memang mengetahui, bahwa berpaling ke Masjidil Haram itu adalah *benar* dari Tuhannya;"
   },
   {
    "kata": 29,
-   "isi": "\"Allah *tidak lengah* dari apa yang mereka kerjakan.\""
+   "isi": "dan Allah sekali-kali *tidak lengah* dari apa yang mereka kerjakan."
   }
  ],
  "pelajaran": [
@@ -39,6 +43,8 @@
   "Sabar dan taat pada perintah-Nya"
  ],
  "arab_penutup": "فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
  "part": [
   {
    "nomor": 1,
@@ -206,50 +212,84 @@
   },
   {
    "nomor": 2,
-   "durasi": 54.01,
+   "durasi": 52.44,
    "rekaman": "narasi/asbab-2-144/part-2.mp3",
    "bacaan": {
-    "mulai": 3.35,
-    "selesai": 43.17,
+    "mulai": 6.9,
+    "selesai": 41.91,
     "kata": [
-     3.55,
-     3.91,
-     4.55,
-     5.61,
-     6.41,
-     6.59,
-     9.51,
-     11.91,
-     13.67,
-     15.41,
-     16.19,
-     16.97,
-     17.45,
-     18.45,
-     21.65,
+     6.95,
+     7.76,
+     8.56,
+     9.37,
+     10.18,
+     10.98,
+     12.39,
+     13.74,
+     15.08,
+     17.59,
+     18.17,
+     18.74,
+     19.32,
+     19.89,
+     21.09,
+     21.76,
      22.43,
-     22.85,
-     24.29,
-     25.51,
-     26.51,
-     27.77,
-     28.97,
-     30.05,
-     30.59,
-     31.61,
-     33.05,
-     34.47,
-     35.29,
-     35.49,
-     37.07,
-     37.41,
-     38.27,
-     39.47,
-     40.95
+     23.1,
+     23.77,
+     24.44,
+     25.67,
+     27.23,
+     28.79,
+     30.35,
+     32.37,
+     33.5,
+     34.63,
+     35.76,
+     36.9,
+     38.28,
+     39.0,
+     39.73,
+     40.46,
+     41.18
     ],
     "dari_kata": 0,
     "sampai_kata": 33,
-    "adegan_mulai": 3.0
+    "adegan_mulai": 3.0,
+    "terjemah": [
+     [
+      3.43,
+      5.71
+     ],
+     [
+      6.95,
+      11.79
+     ],
+     [
+      12.39,
+      16.43
+     ],
+     [
+      17.59,
+      20.47
+     ],
+     [
+      21.09,
+      25.11
+     ],
+     [
+      25.67,
+      31.91
+     ],
+     [
+      32.37,
+      38.03
+     ],
+     [
+      38.28,
+      41.91
+     ]
+    ]
    },
    "adegan": [
     {
@@ -265,14 +305,14 @@
      "badge": "QS AL-BAQARAH : 144",
      "label_kartu": "QS AL-BAQARAH · AYAT 144",
      "mulai": 3.0,
-     "selesai": 44.58
+     "selesai": 43.01
     },
     {
      "jenis": "ilustrasi",
      "latar": "pindah_kiblat",
      "badge": "KIBLAT BERPINDAH",
-     "mulai": 44.58,
-     "selesai": 49.06
+     "mulai": 43.01,
+     "selesai": 47.49
     },
     {
      "jenis": "bersambung",
@@ -280,8 +320,8 @@
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
-     "mulai": 49.06,
-     "selesai": 54.01
+     "mulai": 47.49,
+     "selesai": 52.44
     }
    ],
    "teks": [
@@ -292,56 +332,68 @@
      "lama_ucap": 2.24
     },
     {
-     "mulai": 3.45,
-     "selesai": 9.41,
-     "isi": "\"Sungguh, Kami melihat wajahmu *sering menengadah* ke langit.\"",
-     "lama_ucap": 3.0
+     "mulai": 3.33,
+     "selesai": 6.85,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.28
     },
     {
-     "mulai": 9.41,
-     "selesai": 15.31,
-     "isi": "\"Maka Kami palingkan engkau ke *kiblat yang engkau sukai*.\"",
-     "lama_ucap": 3.0
+     "mulai": 6.85,
+     "selesai": 12.29,
+     "isi": "Sungguh Kami (sering) melihat mukamu *menengadah ke langit*,",
+     "lama_ucap": 4.84
     },
     {
-     "mulai": 15.31,
-     "selesai": 21.55,
-     "isi": "\"Hadapkan wajahmu ke arah *Masjidil Haram*.\"",
-     "lama_ucap": 3.0
+     "mulai": 12.29,
+     "selesai": 17.49,
+     "isi": "maka sungguh Kami akan memalingkan kamu ke *kiblat yang kamu sukai*.",
+     "lama_ucap": 4.04
     },
     {
-     "mulai": 21.55,
-     "selesai": 27.67,
-     "isi": "\"Di mana pun kalian berada, *hadapkan wajah* ke arahnya.\"",
-     "lama_ucap": 3.0
+     "mulai": 17.49,
+     "selesai": 20.99,
+     "isi": "Palingkanlah mukamu ke arah *Masjidil Haram*.",
+     "lama_ucap": 2.88
     },
     {
-     "mulai": 27.67,
-     "selesai": 36.97,
-     "isi": "\"Ahli Kitab tahu, itu *kebenaran* dari Tuhan mereka.\"",
-     "lama_ucap": 3.0
+     "mulai": 20.99,
+     "selesai": 25.57,
+     "isi": "Dan dimana saja kamu berada, *palingkanlah mukamu* ke arahnya.",
+     "lama_ucap": 4.02
     },
     {
-     "mulai": 36.97,
-     "selesai": 43.57,
-     "isi": "\"Allah *tidak lengah* dari apa yang mereka kerjakan.\"",
-     "lama_ucap": 3.0
+     "mulai": 25.57,
+     "selesai": 32.27,
+     "isi": "Dan sesungguhnya orang-orang (Yahudi dan Nasrani) yang diberi Al Kitab (Taurat dan Injil)",
+     "lama_ucap": 6.24
     },
     {
-     "mulai": 44.58,
-     "selesai": 49.06,
+     "mulai": 32.27,
+     "selesai": 38.18,
+     "isi": "memang mengetahui, bahwa berpaling ke Masjidil Haram itu adalah *benar* dari Tuhannya;",
+     "lama_ucap": 5.66
+    },
+    {
+     "mulai": 38.18,
+     "selesai": 42.51,
+     "isi": "dan Allah sekali-kali *tidak lengah* dari apa yang mereka kerjakan.",
+     "lama_ucap": 3.63
+    },
+    {
+     "mulai": 43.01,
+     "selesai": 47.49,
      "isi": "Sejak itu, kiblat kaum Muslimin adalah *Ka'bah*.",
      "lama_ucap": 3.36
     },
     {
-     "mulai": 49.06,
-     "selesai": 51.14,
+     "mulai": 47.49,
+     "selesai": 49.57,
      "isi": "Apa *pelajarannya* untuk kita?",
      "lama_ucap": 1.37
     },
     {
-     "mulai": 51.14,
-     "selesai": 54.01,
+     "mulai": 49.57,
+     "selesai": 52.44,
      "isi": "Simak di *part 3*.",
      "lama_ucap": 1.52
     }

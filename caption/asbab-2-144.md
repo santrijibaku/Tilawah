@@ -2,8 +2,10 @@
 
 Satu bagian per video. Salin blok yang sesuai platform.
 
-Catatan: teks dibuat dengan bantuan AI. Ringkasan kisah dan arti ayat ditulis dengan kalimat sendiri,
-bukan terjemah resmi. Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.
+Catatan: teks dibuat dengan bantuan AI. Ringkasan kisah dan pelajaran ditulis dengan kalimat sendiri.
+Terjemah ayat memakai terjemah Kemenag RI. Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.
+
+Part 2 & 3 versi terbaru: kartu ayat dibacakan terjemahnya oleh narator (tanpa murattal).
 
 Urutan unggah: Part 1, lalu Part 2, lalu Part 3. Sebaiknya dijadikan satu playlist/seri.
 
@@ -88,28 +90,26 @@ Jawaban dari langit: ayat perpindahan kiblat 🌙 (Part 2/3)
 
 قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ
 
-"Sungguh, Kami melihat wajahmu sering menengadah ke langit. Maka Kami palingkan engkau ke kiblat yang engkau sukai. Hadapkan wajahmu ke arah Masjidil Haram. Di mana pun kalian berada, hadapkan wajah ke arahnya..."
-(QS Al-Baqarah: 144)
+"Sungguh Kami (sering) melihat mukamu menengadah ke langit, maka sungguh Kami akan memalingkan kamu ke kiblat yang kamu sukai. Palingkanlah mukamu ke arah Masjidil Haram. Dan dimana saja kamu berada, palingkanlah mukamu ke arahnya. Dan sesungguhnya orang-orang (Yahudi dan Nasrani) yang diberi Al Kitab (Taurat dan Injil) memang mengetahui, bahwa berpaling ke Masjidil Haram itu adalah benar dari Tuhannya; dan Allah sekali-kali tidak lengah dari apa yang mereka kerjakan."
+(QS Al-Baqarah: 144, terjemah Kemenag RI)
 
 Sejak itu, kiblat kaum Muslimin adalah Ka'bah. Apa pelajarannya untuk kita? Tonton Part 3 👉
 
-🎧 Murattal: Mishary Rashid Alafasy
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Asbabun Nuzul, Al-Wahidi
 
-#asbabunnuzul #kiblat #kabah #masjidilharam #albaqarah144 #murottal #alafasy #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#asbabunnuzul #kiblat #kabah #masjidilharam #albaqarah144 #terjemahalquran #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
 ### TikTok
 ```
 Jawaban dari langit: ayat perpindahan kiblat 🌙 (Part 2/3)
-"Hadapkan wajahmu ke arah Masjidil Haram." (QS Al-Baqarah: 144)
-🎧 Murattal: Mishary Rashid Alafasy
+"Palingkanlah mukamu ke arah Masjidil Haram." (QS Al-Baqarah: 144)
 Apa pelajarannya? Tonton Part 3 👉
 
 Simpan & bagikan 🤍
 
-#asbabunnuzul #kiblat #murottal #alquran #islam #fyp #dakwahislam #santrilangit
+#asbabunnuzul #kiblat #ayatalquran #alquran #islam #fyp #dakwahislam #santrilangit
 ```
 
 ### YouTube Shorts
@@ -119,24 +119,23 @@ Jawaban dari Langit: Ayat Pindahnya Kiblat | Al-Baqarah 144 (Part 2) #Shorts
 ```
 Deskripsi:
 ```
-Nabi ﷺ sering menengadah ke langit, menanti wahyu. Lalu Allah menurunkan QS Al-Baqarah ayat 144: "Hadapkan wajahmu ke arah Masjidil Haram. Di mana pun kalian berada, hadapkan wajah ke arahnya."
+Nabi ﷺ sering menengadah ke langit, menanti wahyu. Lalu Allah menurunkan QS Al-Baqarah ayat 144: "Palingkanlah mukamu ke arah Masjidil Haram. Dan dimana saja kamu berada, palingkanlah mukamu ke arahnya." (terjemah Kemenag RI)
 
 Sejak itu, kiblat kaum Muslimin adalah Ka'bah. Apa pelajarannya? Tonton Part 3.
 
-🎧 Murattal: Mishary Rashid Alafasy
 📖 Sumber kisah: Al-Wahidi, Asbab al-Nuzul
 
 Simpan & bagikan, semoga jadi amal jariyah 🤍
 
-#asbabunnuzul #murottal #alquran
+#asbabunnuzul #tafsirquran #alquran
 ```
 
 ### Threads
 ```
 Jawaban dari langit 🌙
 
-"Sungguh, Kami melihat wajahmu sering menengadah ke langit. Maka Kami palingkan engkau ke kiblat yang engkau sukai. Hadapkan wajahmu ke arah Masjidil Haram."
-(QS Al-Baqarah: 144)
+"Sungguh Kami (sering) melihat mukamu menengadah ke langit, maka sungguh Kami akan memalingkan kamu ke kiblat yang kamu sukai. Palingkanlah mukamu ke arah Masjidil Haram."
+(QS Al-Baqarah: 144, terjemah Kemenag RI)
 
 Sejak itu, kiblat kaum Muslimin adalah Ka'bah 🕋
 

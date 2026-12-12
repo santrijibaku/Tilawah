@@ -1,41 +1,46 @@
 {
-  "_catatan": "PERLU DIPERIKSA: ringkasan kisah, arti ayat, dan pelajaran di file ini ditulis oleh AI (Claude) dengan kalimat sendiri, BUKAN terjemah resmi. Wajib diperiksa ustadz/ahli sebelum dipublikasikan.",
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian); part 2 & 3 dirender ulang dengan bacaan terjemah (tanpa murattal). Part 1 versi lama (sudah diposting) memakai qari Alafasy hanya di kartu, tidak berubah.",
   "perlu_diperiksa": true,
   "surah": 2,
   "ayat": 144,
   "nama_surah": "Al-Baqarah",
   "sumber_kisah": "Al-Wahidi, Asbab al-Nuzul",
-  "qari": "Mishary Rashid Alafasy",
+  "qari": "",
   "arab": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ",
   "bacaan": {
-    "audio": "audio/002144.mp3",
-    "waktu_kata": "narasi/asbab-2-144/waktu-kata-alafasy.json",
-    "folder": "narasi/asbab-2-144"
+    "folder": "narasi/asbab-2-144",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
   },
   "arti": [
     {
       "kata": 0,
-      "isi": "\"Sungguh, Kami melihat wajahmu *sering menengadah* ke langit.\""
+      "isi": "Sungguh Kami (sering) melihat mukamu *menengadah ke langit*,"
     },
     {
       "kata": 6,
-      "isi": "\"Maka Kami palingkan engkau ke *kiblat yang engkau sukai*.\""
+      "isi": "maka sungguh Kami akan memalingkan kamu ke *kiblat yang kamu sukai*."
     },
     {
       "kata": 9,
-      "isi": "\"Hadapkan wajahmu ke arah *Masjidil Haram*.\""
+      "isi": "Palingkanlah mukamu ke arah *Masjidil Haram*."
     },
     {
       "kata": 14,
-      "isi": "\"Di mana pun kalian berada, *hadapkan wajah* ke arahnya.\""
+      "isi": "Dan dimana saja kamu berada, *palingkanlah mukamu* ke arahnya."
     },
     {
       "kata": 20,
-      "isi": "\"Ahli Kitab tahu, itu *kebenaran* dari Tuhan mereka.\""
+      "isi": "Dan sesungguhnya orang-orang (Yahudi dan Nasrani) yang diberi Al Kitab (Taurat dan Injil)"
+    },
+    {
+      "kata": 24,
+      "isi": "memang mengetahui, bahwa berpaling ke Masjidil Haram itu adalah *benar* dari Tuhannya;"
     },
     {
       "kata": 29,
-      "isi": "\"Allah *tidak lengah* dari apa yang mereka kerjakan.\""
+      "isi": "dan Allah sekali-kali *tidak lengah* dari apa yang mereka kerjakan."
     }
   ],
   "pelajaran": [
@@ -159,6 +164,10 @@
           "judul": "PART 3",
           "isi": "Pelajaran untuk kita"
         }
+      ],
+      "bacaan_kata": [
+        0,
+        33
       ]
     },
     {
