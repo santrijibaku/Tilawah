@@ -17,6 +17,8 @@ TOPIK = {
            ["rukun islam", "rukun islam ada 5", "5 rukun islam", "arkanul islam", "أركان الإسلام", "syahadat"]),
     "02": ("Rukun iman ada enam. Ini teks matannya 🤍", ["rukuniman", "iman", "aqidah", "belajartauhid"],
            ["rukun iman", "rukun iman ada 6", "6 rukun iman", "arkanul iman", "أركان الإيمان", "aqidah"]),
+    "03": ("Apa makna kalimat Laa ilaaha illallah? 🤍", ["laailahaillallah", "tauhid", "kalimattauhid", "aqidah"],
+           ["makna laa ilaaha illallah", "arti la ilaha illallah", "laa ilaaha illallah", "kalimat tauhid", "لا إله إلا الله", "tauhid"]),
 }
 YT_UMUM = ["safinatun najah", "safinah", "kitab safinah", "matan safinatun najah", "سفينة النجاة",
            "terjemah safinatun najah", "fiqih syafii", "kitab kuning", "ngaji kitab", "belajar fiqih", "santri", "kajian islam"]
@@ -49,8 +51,9 @@ for v in data:
     awal = v.get("nomor_poin_awal", 1)
     bagian = f" (bagian {v['bagian']}/{v['jumlah_bagian']})" if v.get("bagian") else ""
     rujukan = f"📖 Safinatun Najah no. {v['nomor']}{bagian}: {v['judul']}"
-    arab = "\n".join([rapi(v["arab"]["pembuka"])] + [f"{awal + i}. {rapi(a)}" for i, a in enumerate(v["arab"]["poin"])])
-    arti = "\n".join([rapi(v["terjemah"]["pembuka"])] + [f"{awal + i}. {rapi(p)}" for i, p in enumerate(v["terjemah"]["poin"])])
+    no = (lambda i: "") if v.get("tanpa_nomor") else (lambda i: f"{awal + i}. ")
+    arab = "\n".join([rapi(v["arab"]["pembuka"])] + [f"{no(i)}{rapi(a)}" for i, a in enumerate(v["arab"]["poin"])])
+    arti = "\n".join([rapi(v["terjemah"]["pembuka"])] + [f"{no(i)}{rapi(p)}" for i, p in enumerate(v["terjemah"]["poin"])])
 
     ig = (f"{judul}\n\n{rujukan}\n\n{arab}\n\n{arti}\n\n"
           f"Simpan video ini & bagikan ke orang yang kamu sayang 🤍\n\n{KREDIT}\n\n{tagar(topik + UMUM)}")

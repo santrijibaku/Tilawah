@@ -2090,6 +2090,110 @@
    "bab": "I",
    "nama_bab": "Pendahuluan",
    "nomor_bab": 2
+  },
+  {
+   "id": "03",
+   "nomor": 3,
+   "bagian": null,
+   "judul": "Makna Laa Ilaaha Illallah",
+   "judul_arab": "مَعْنَى لَا إِلٰهَ إِلَّا اللهُ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "وَمَعْنَى لَا إِلٰهَ إِلَّا اللهُ:",
+    "poin": [
+     "لَا مَعْبُودَ بِحَقٍّ فِي الْوُجُودِ إِلَّا اللهُ"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin hlm. 3.",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Adapun arti “Laa ilaaha illallah”, yaitu:",
+    "poin": [
+     "Tidak ada Tuhan yang berhak disembah dalam kenyataan selain Allah."
+    ]
+   },
+   "jumlah_bagian": null,
+   "nomor_poin_awal": 1,
+   "tanpa_nomor": true,
+   "durasi": 31.07,
+   "rekaman": "narasi/safinah-03/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     7.13
+    ],
+    "matan": [
+     7.13,
+     15.57
+    ],
+    "daftar": [
+     15.57,
+     25.05
+    ],
+    "penutup": [
+     25.05,
+     31.07
+    ]
+   },
+   "follow_mulai": 26.93,
+   "bacaan_arab": {
+    "mulai": 7.38,
+    "selesai": 14.9,
+    "kata": [
+     7.38,
+     8.7,
+     9.3,
+     9.62,
+     10.18,
+     10.5,
+     11.5,
+     11.78,
+     12.34,
+     13.06,
+     13.18,
+     13.86,
+     14.22
+    ]
+   },
+   "waktu_pembuka": [
+    15.67,
+    19.15
+   ],
+   "waktu_poin": [
+    [
+     20.05,
+     24.3
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 25.05,
+     "selesai": 26.93,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.23
+    },
+    {
+     "mulai": 26.93,
+     "selesai": 31.07,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.24
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi (PDF hlm. 3). PDF menulis “La ilaha illah” (kemungkinan salah ketik); ditulis “Laa ilaaha illallah” sesuai judul pembahasan di PDF. 'Alloh' ditulis 'Allah'.",
+    "Pembahasan ini satu kalimat, tanpa daftar poin: kalimat makna ditampilkan tanpa nomor.",
+    "Video lebih pendek dari 45 detik karena matannya hanya satu kalimat; pemilik kanal memilih tetap dibuat terpisah."
+   ],
+   "bab": "I",
+   "nama_bab": "Pendahuluan",
+   "nomor_bab": 3
   }
  ]
 }

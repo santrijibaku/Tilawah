@@ -1,0 +1,282 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.16,
+   "selesai": 6.44,
+   "kata": [
+    [
+     "Safinatun",
+     0.16,
+     0.88
+    ],
+    [
+     "Najah.",
+     0.92,
+     1.56
+    ],
+    [
+     "Pembahasan",
+     2.32,
+     2.8
+    ],
+    [
+     "ketiga:",
+     2.88,
+     3.56
+    ],
+    [
+     "Makna",
+     3.84,
+     4.32
+    ],
+    [
+     "Laa",
+     4.56,
+     4.88
+    ],
+    [
+     "ilaaha",
+     5.04,
+     5.52
+    ],
+    [
+     "illallah.",
+     5.76,
+     6.44
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 7.6,
+   "selesai": 11.08,
+   "kata": [
+    [
+     "Adapun",
+     7.6,
+     8
+    ],
+    [
+     "arti",
+     8.2,
+     8.4
+    ],
+    [
+     "Laa",
+     8.48,
+     8.8
+    ],
+    [
+     "ilaaha",
+     8.96,
+     9.44
+    ],
+    [
+     "illallah,",
+     9.6,
+     10.44
+    ],
+    [
+     "yaitu:",
+     10.64,
+     11.08
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 12.16,
+   "selesai": 16.413,
+   "kata": [
+    [
+     "Tidak",
+     12.16,
+     12.32
+    ],
+    [
+     "ada",
+     12.4,
+     12.48
+    ],
+    [
+     "Tuhan",
+     12.64,
+     12.96
+    ],
+    [
+     "yang",
+     13.04,
+     13.12
+    ],
+    [
+     "berhak",
+     13.2,
+     13.52
+    ],
+    [
+     "disembah",
+     13.64,
+     14.08
+    ],
+    [
+     "dalam",
+     14.16,
+     14.4
+    ],
+    [
+     "kenyataan",
+     14.48,
+     15.28
+    ],
+    [
+     "selain",
+     15.4,
+     15.76
+    ],
+    [
+     "Allah.",
+     15.84,
+     16.413
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 17.44,
+   "selesai": 18.667,
+   "kata": [
+    [
+     "Simpan",
+     17.44,
+     17.76
+    ],
+    [
+     "video",
+     17.84,
+     18.08
+    ],
+    [
+     "ini,",
+     18.16,
+     18.667
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 19.36,
+   "selesai": 21.6,
+   "kata": [
+    [
+     "dan",
+     19.36,
+     19.52
+    ],
+    [
+     "bagikan",
+     19.64,
+     20.08
+    ],
+    [
+     "ke",
+     20.16,
+     20.24
+    ],
+    [
+     "orang",
+     20.32,
+     20.56
+    ],
+    [
+     "yang",
+     20.64,
+     20.72
+    ],
+    [
+     "kamu",
+     20.76,
+     20.96
+    ],
+    [
+     "sayang.",
+     21.08,
+     21.6
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 7.52,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0,
+    1.28
+   ],
+   [
+    "وَمَعْنَى",
+    1.32,
+    1.84
+   ],
+   [
+    "لَا",
+    1.92,
+    2.16
+   ],
+   [
+    "إِلَهَ",
+    2.24,
+    2.72
+   ],
+   [
+    "إِلَّا",
+    2.8,
+    3.08
+   ],
+   [
+    "اللهُ:",
+    3.12,
+    4.08
+   ],
+   [
+    "لَا",
+    4.12,
+    4.32
+   ],
+   [
+    "مَعْبُودَ",
+    4.4,
+    4.88
+   ],
+   [
+    "بِحَقٍّ",
+    4.96,
+    5.6
+   ],
+   [
+    "فِي",
+    5.68,
+    5.76
+   ],
+   [
+    "الْوُجُودِ",
+    5.8,
+    6.4
+   ],
+   [
+    "إِلَّا",
+    6.48,
+    6.8
+   ],
+   [
+    "اللهُ.",
+    6.84,
+    7.52
+   ]
+  ]
+ }
+}

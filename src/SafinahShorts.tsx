@@ -28,6 +28,8 @@ type Video = {
   bagian: number | null;
   jumlah_bagian?: number | null;
   nomor_poin_awal?: number;
+  // pembahasan berupa satu kalimat (tanpa daftar): poin tampil tanpa nomor
+  tanpa_nomor?: boolean;
   judul: string;
   judul_arab: string;
   bab: string;
@@ -169,7 +171,7 @@ const Judul: React.FC<{v: Video}> = ({v}) => {
       <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 30, letterSpacing: 3, color: alfa(KRIM, 0.85), ...naik(14)}}>
         BAB {v.bab} · {v.nama_bab.toUpperCase()} · PEMBAHASAN {v.nomor_bab}
       </div>
-      <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 96, lineHeight: 1.15, marginTop: 26, textShadow: '0 4px 24px #000000AA', ...naik(30)}}>
+      <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: v.judul.length > 16 ? 80 : 96, lineHeight: 1.15, marginTop: 26, textShadow: '0 4px 24px #000000AA', ...naik(30)}}>
         {v.judul}
       </div>
       <div style={{fontFamily: ARABIC_FONT, fontSize: 68, color: EMAS, direction: 'rtl', marginTop: 18, ...naik(40)}}>{v.judul_arab}</div>
@@ -186,7 +188,8 @@ const Matan: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => {
   const baris = [v.arab.fasal, v.arab.pembuka, ...v.arab.poin].map((b) => b.split(/\s+/).filter(Boolean));
   let k = 0;
   const panjang = baris.map((b) => b.join(' ')).join(' ').length;
-  const ukuran = panjang <= 180 ? 54 : panjang <= 260 ? 46 : 40;
+  const ukuran = v.tanpa_nomor ? 66 : panjang <= 180 ? 54 : panjang <= 260 ? 46 : 40;
+  const rata = v.tanpa_nomor ? 'center' : 'right';
   const tampilKata = (w: string) => {
     const i = k++;
     const mulai = kata[i];
@@ -203,10 +206,10 @@ const Matan: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => {
     <Kartu label="MATAN" top={480}>
       <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, direction: 'rtl', lineHeight: 1.75, fontSize: ukuran}}>
         <div style={{textAlign: 'center', fontSize: ukuran * 1.1}}>{baris[0].map(tampilKata)}</div>
-        <div style={{textAlign: 'right'}}>{baris[1].map(tampilKata)}</div>
+        <div style={{textAlign: rata}}>{baris[1].map(tampilKata)}</div>
         {baris.slice(2).map((b, j) => (
-          <div key={j} style={{textAlign: 'right', display: 'flex', gap: 14}}>
-            <span style={{color: alfa(COKLAT, 0.8), flexShrink: 0}}>{angkaArab((v.nomor_poin_awal ?? 1) + j)}.</span>
+          <div key={j} style={{textAlign: rata, display: 'flex', gap: 14, justifyContent: v.tanpa_nomor ? 'center' : 'flex-start'}}>
+            {!v.tanpa_nomor && <span style={{color: alfa(COKLAT, 0.8), flexShrink: 0}}>{angkaArab((v.nomor_poin_awal ?? 1) + j)}.</span>}
             <span>{b.map(tampilKata)}</span>
           </div>
         ))}
@@ -241,8 +244,8 @@ const Daftar: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => 
   const t = mulaiAdegan + f / FPS;
   const n = v.terjemah.poin.length;
   const panjang = v.terjemah.poin.join(' ').length;
-  const ukuran = panjang <= 200 ? 36 : panjang <= 320 ? 32 : 28;
-  const ukuranArab = ukuran - 2;
+  const ukuran = v.tanpa_nomor ? 46 : panjang <= 200 ? 36 : panjang <= 320 ? 32 : 28;
+  const ukuranArab = v.tanpa_nomor ? 56 : ukuran - 2;
   const [pm, ps] = v.waktu_pembuka;
   return (
     <Kartu label="TERJEMAH MATAN" top={480}>
@@ -264,14 +267,14 @@ const Daftar: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => 
               boxShadow: aktif ? '0 0 0 3px #D9A63E' : 'none',
             }}
           >
-            <div
+            {!v.tanpa_nomor && <div
               style={{
                 width: 50, height: 50, borderRadius: 25, background: aktif ? '#D9A63E' : '#B89A6A', color: 'white', flexShrink: 0,
                 display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 28, marginTop: 4,
               }}
             >
               {(v.nomor_poin_awal ?? 1) + i}
-            </div>
+            </div>}
             <div style={{flex: 1}}>
               <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: ukuranArab, color: HIJAU, direction: 'rtl', textAlign: 'right', lineHeight: 1.5}}>
                 <span style={{opacity: m}}>{v.arab.poin[i]}</span>

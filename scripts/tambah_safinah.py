@@ -92,6 +92,7 @@ def buat(spec):
         **{k: spec[k] for k in ("id", "nomor", "bagian", "judul", "judul_arab", "arab", "terjemah")},
         "jumlah_bagian": spec.get("jumlah_bagian"),
         "nomor_poin_awal": spec.get("nomor_poin_awal", 1),
+        "tanpa_nomor": spec.get("tanpa_nomor", False),
         "durasi": total,
         "rekaman": f"narasi/safinah-{vid}/narasi-lengkap.mp3",
         "adegan": {

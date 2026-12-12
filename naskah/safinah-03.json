@@ -1,0 +1,31 @@
+{
+ "id": "03",
+ "nomor": 3,
+ "bagian": null,
+ "judul": "Makna Laa Ilaaha Illallah",
+ "judul_arab": "مَعْنَى لَا إِلٰهَ إِلَّا اللهُ",
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "وَمَعْنَى لَا إِلٰهَ إِلَّا اللهُ:",
+  "poin": [
+   "لَا مَعْبُودَ بِحَقٍّ فِي الْوُجُودِ إِلَّا اللهُ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin hlm. 3.",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Adapun arti “Laa ilaaha illallah”, yaitu:",
+  "poin": [
+   "Tidak ada Tuhan yang berhak disembah dalam kenyataan selain Allah."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi (PDF hlm. 3). PDF menulis “La ilaha illah” (kemungkinan salah ketik); ditulis “Laa ilaaha illallah” sesuai judul pembahasan di PDF. 'Alloh' ditulis 'Allah'.",
+  "Pembahasan ini satu kalimat, tanpa daftar poin: kalimat makna ditampilkan tanpa nomor.",
+  "Video lebih pendek dari 45 detik karena matannya hanya satu kalimat; pemilik kanal memilih tetap dibuat terpisah."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false
+}
