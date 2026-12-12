@@ -401,6 +401,48 @@ const AdeganRuangKitab: React.FC<{durasi: number; redup?: boolean}> = ({durasi, 
   );
 };
 
+
+/* ---------- Adegan kisah QS Al-Baqarah 97 ---------- */
+
+// Sekelompok ahli kitab datang bertanya kepada Nabi ﷺ (Nabi ﷺ hanya cahaya hangat di kiri)
+const AdeganTanyaNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  return (
+    <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.06]} geser={[-10, 10]}>
+      <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.9} denyut={0.06} />
+      <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.55} />
+      <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
+      <div style={{position: 'absolute', left: 0, top: 1.5 * Math.sin(f / 9), width: 1080, height: 1920}}>
+        <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={600} y={1215} skala={0.47} jangkar="tengah" />
+      </div>
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}]} x={850} y={1205} skala={0.45} jangkar="tengah" />
+      <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
+    </Panggung>
+  );
+};
+
+// Menolak di hadapan Nabi ﷺ (cahaya): tokoh tua bersedekap lalu berbalik pergi
+const AdeganBerpalingCahaya: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const balik = Math.round(Math.min(durasi * 0.4, 70));
+  const pergi = interpolate(f, [balik, balik + 120], [0, 170], klem);
+  const pudar = interpolate(f, [balik + 60, balik + 140], [1, 0.25], klem);
+  return (
+    <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.04, 1.08]}>
+      <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.85} denyut={0.06} />
+      <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.5} />
+      <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
+      <div style={{position: 'absolute', left: pergi, top: 0, width: 1080, height: 1920, opacity: pudar}}>
+        <TokohUrutan
+          urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}, {g: {l: DEBAT, i: 2}, mulai: balik}]}
+          x={700} y={1210} skala={0.48} jangkar="tengah" cermin={f >= balik}
+        />
+      </div>
+      <Butiran jumlah={16} atas={600} bawah={1250} warna="#FFEBC0" />
+    </Panggung>
+  );
+};
+
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
     case 'lukis_baitul_maqdis':
@@ -429,6 +471,10 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganBerpaling durasi={durasi} redup={redup} />;
     case 'lukis_ruang_kitab':
       return <AdeganRuangKitab durasi={durasi} redup={redup} />;
+    case 'lukis_tanya_nabi':
+      return <AdeganTanyaNabi durasi={durasi} redup={redup} />;
+    case 'lukis_berpaling_cahaya':
+      return <AdeganBerpalingCahaya durasi={durasi} redup={redup} />;
     case 'lukis_kabah_malam':
       return <AdeganKabahMalam durasi={durasi} redup={redup} />;
     default:
