@@ -192,9 +192,10 @@ const AdeganBaitulMaqdis: React.FC<{durasi: number; redup?: boolean}> = ({durasi
 );
 
 // Satu shaf yang berbalik dari arah Baitul Maqdis (kiri) ke arah Ka'bah (kanan)
-const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: boolean}> = ({durasi, redup, diam}) => {
   const f = useCurrentFrame();
-  const mulai = Math.round(Math.min(durasi * 0.2, 45));
+  // diam: shaf tetap menghadap kiri (Baitul Maqdis), belum berbalik
+  const mulai = diam ? 1e6 : Math.round(Math.min(durasi * 0.2, 45));
   const langkah = Math.max(4, Math.min(9, Math.floor((durasi * 0.6) / 5)));
   const urutan = [0, 1, 2, 3, 4].map((i) => ({g: {l: BERBALIK, i}, mulai: i === 0 ? 0 : mulai + (i - 1) * langkah}));
   const akhir = mulai + 4 * langkah;
@@ -475,6 +476,8 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganTanyaNabi durasi={durasi} redup={redup} />;
     case 'lukis_berpaling_cahaya':
       return <AdeganBerpalingCahaya durasi={durasi} redup={redup} />;
+    case 'lukis_shaf_kiri':
+      return <AdeganPindahKiblat durasi={durasi} redup={redup} diam />;
     case 'lukis_kabah_malam':
       return <AdeganKabahMalam durasi={durasi} redup={redup} />;
     default:

@@ -1,0 +1,185 @@
+{
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag (api.alquran.cloud id.indonesian). Riwayat: Al-Bara' bin 'Azib (Shahih Bukhari), dikuatkan riwayat 'Ali bin Abi Thalhah dari Ibnu 'Abbas (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali).",
+  "perlu_diperiksa": true,
+  "surah": 2,
+  "ayat": 142,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "Shahih Bukhari, dari Al-Bara' bin 'Azib",
+  "qari": "",
+  "arab": "سَيَقُولُ ٱلسُّفَهَآءُ مِنَ ٱلنَّاسِ مَا وَلَّىٰهُمْ عَن قِبْلَتِهِمُ ٱلَّتِى كَانُوا۟ عَلَيْهَا ۚ قُل لِّلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ يَهْدِى مَن يَشَآءُ إِلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ",
+  "bacaan": {
+    "folder": "narasi/asbab-2-142",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
+  },
+  "arti": [
+    {
+      "kata": 0,
+      "isi": "Orang-orang yang *kurang akalnya* diantara manusia akan berkata:"
+    },
+    {
+      "kata": 4,
+      "isi": "\"Apakah yang *memalingkan* mereka (umat Islam)"
+    },
+    {
+      "kata": 6,
+      "isi": "dari kiblatnya (Baitul Maqdis) yang dahulu mereka telah berkiblat kepadanya?\""
+    },
+    {
+      "kata": 11,
+      "isi": "Katakanlah: \"Kepunyaan Allah-lah *timur dan barat*;"
+    },
+    {
+      "kata": 15,
+      "isi": "Dia memberi *petunjuk* kepada siapa yang dikehendaki-Nya ke *jalan yang lurus*\"."
+    }
+  ],
+  "pelajaran": [
+    "Timur dan barat milik Allah",
+    "Taat seketika saat perintah datang",
+    "Tak goyah oleh cemoohan"
+  ],
+  "arab_penutup": "قُل لِّلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-142/part-1.mp3",
+      "ekor": 1.4,
+      "kalimat": [
+        "Kiblat pindah ke *Ka'bah*, dan sebagian orang *mempertanyakannya*.",
+        "Ini kisah turunnya Al-Baqarah *ayat 142*.",
+        "Setelah hijrah, Nabi ﷺ shalat menghadap *Baitul Maqdis* sekitar *enam belas bulan*.",
+        "Beliau sangat ingin menghadap *Ka'bah*, lalu turunlah *perintahnya*.",
+        "Seorang sahabat yang ikut shalat bersama beliau, lewat di sebuah *masjid*.",
+        "Jamaahnya sedang *rukuk*, menghadap *Baitul Maqdis*.",
+        "Ia berkata: \"Aku bersaksi, aku baru shalat bersama Rasulullah ﷺ menghadap *Ka'bah*.\"",
+        "Mereka pun langsung *berputar* menghadap Ka'bah, masih *dalam shalat*.",
+        "Lalu, apa kata orang-orang? Simak di *part 2*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_kabah_malam",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "lukis_baitul_maqdis",
+          "badge": "16 BULAN KE BAITUL MAQDIS"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "lukis_wahyu_turun",
+          "badge": "PERINTAH TURUN"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 4,
+          "latar": "lukis_yatsrib",
+          "badge": "KABAR DIBAWA"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 5,
+          "latar": "lukis_shaf_kiri",
+          "badge": "MASIH KE BAITUL MAQDIS"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 7,
+          "latar": "lukis_pindah_kiblat",
+          "badge": "BERPUTAR DALAM SHALAT"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 8,
+          "latar": "lukis_kabah_malam",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Apa kata orang-orang?"
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-142/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 1,
+      "bacaan_kata": [
+        0,
+        20
+      ],
+      "ekor": 1.2,
+      "kalimat": [
+        "Sebagian orang Yahudi saat itu *mengingkarinya*.",
+        "Mereka berkata: \"Apa yang *memalingkan* mereka dari kiblatnya?\"",
+        "Apa pelajarannya untuk kita? Simak di *part 3*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_berpaling",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "lukis_wahyu_turun",
+          "badge": "QS AL-BAQARAH : 142",
+          "label_kartu": "QS AL-BAQARAH · AYAT 142"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 2,
+          "latar": "lukis_kabah_malam",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Pelajaran untuk kita"
+        }
+      ]
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-142/part-3.mp3",
+      "ekor": 2.2,
+      "kalimat": [
+        "Kiblat berpindah, tapi yang disembah tetap sama: *Allah*.",
+        "*Pertama*: timur dan barat *milik Allah*. Arah hanyalah *perintah-Nya*.",
+        "*Kedua*: taat *seketika*, seperti sahabat yang berputar di tengah shalat.",
+        "*Ketiga*: jangan goyah oleh *cemoohan* terhadap perintah Allah.",
+        "Kisah ini diriwayatkan dari *Al-Bara' bin 'Azib*, dalam *Shahih Bukhari*.",
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_kabah_malam",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 1,
+          "latar": "lukis_masjid_shaf",
+          "badge": "QS AL-BAQARAH : 142",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "jenis": "penutup",
+          "dari": 4,
+          "latar": "lukis_kabah_malam",
+          "follow_dari": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "_catatan": "PERLU DIPERIKSA: ringkasan kisah, arti ayat, dan pelajaran di file ini ditulis oleh AI (Claude) dengan kalimat sendiri, BUKAN terjemah resmi. Wajib diperiksa ustadz/ahli sebelum dipublikasikan. Catatan sanad: riwayat Al-Wahidi untuk ayat ini dari Ibnu 'Abbas melalui jalur al-Kalbi.",
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah, arti ayat, dan pelajaran di file ini ditulis oleh AI (Claude) dengan kalimat sendiri, BUKAN terjemah resmi. Wajib diperiksa ustadz/ahli sebelum dipublikasikan. Catatan sanad: riwayat Al-Wahidi untuk ayat ini dari Ibnu 'Abbas melalui jalur al-Kalbi. Arti ayat: terjemah Kemenag RI persis.",
  "perlu_diperiksa": true,
  "surah": 2,
  "ayat": 143,
@@ -10,43 +10,43 @@
  "arti": [
   {
    "kata": 0,
-   "isi": "\"Demikianlah Kami jadikan kalian *umat pertengahan*,\""
+   "isi": "Dan demikian (pula) Kami telah menjadikan kamu (umat Islam), *umat yang adil dan pilihan*"
   },
   {
    "kata": 4,
-   "isi": "\"agar kalian menjadi *saksi* atas manusia,\""
+   "isi": "agar kamu menjadi *saksi* atas (perbuatan) manusia"
   },
   {
    "kata": 8,
-   "isi": "\"dan Rasul menjadi *saksi* atas kalian.\""
+   "isi": "dan agar Rasul (Muhammad) menjadi *saksi* atas (perbuatan) kamu."
   },
   {
    "kata": 12,
-   "isi": "\"Kami tidak menjadikan *kiblat yang dahulu*,\""
+   "isi": "Dan Kami tidak menetapkan *kiblat* yang menjadi kiblatmu (sekarang)"
   },
   {
    "kata": 18,
-   "isi": "\"kecuali agar tampak siapa yang *mengikuti Rasul*,\""
+   "isi": "melainkan agar Kami mengetahui (supaya nyata) siapa yang *mengikuti Rasul*"
   },
   {
    "kata": 23,
-   "isi": "\"dan siapa yang *berbalik ke belakang*.\""
+   "isi": "dan siapa yang *membelot*."
   },
   {
    "kata": 27,
-   "isi": "\"Sungguh, itu *terasa berat*,\""
+   "isi": "Dan sungguh (pemindahan kiblat) itu *terasa amat berat*,"
   },
   {
    "kata": 30,
-   "isi": "\"kecuali bagi yang *diberi petunjuk* oleh Allah.\""
+   "isi": "kecuali bagi orang-orang yang telah *diberi petunjuk* oleh Allah;"
   },
   {
    "kata": 35,
-   "isi": "\"Allah *tidak akan menyia-nyiakan* iman kalian.\""
+   "isi": "dan Allah *tidak akan menyia-nyiakan* imanmu."
   },
   {
    "kata": 40,
-   "isi": "\"Sungguh, Allah *Maha Pengasih*, *Maha Penyayang* kepada manusia.\""
+   "isi": "Sesungguhnya Allah *Maha Pengasih* lagi *Maha Penyayang* kepada manusia."
   }
  ],
  "pelajaran": [
@@ -56,6 +56,7 @@
  ],
  "arab_penutup": "وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ",
  "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
  "part": [
   {
    "nomor": 1,
@@ -178,39 +179,39 @@
   },
   {
    "nomor": 2,
-   "durasi": 40.99,
+   "durasi": 49.06,
    "rekaman": "narasi/asbab-2-143/part-2.mp3",
    "bacaan": {
-    "mulai": 6.82,
-    "selesai": 25.35,
+    "mulai": 6.58,
+    "selesai": 33.43,
     "kata": [
-     6.87,
-     7.74,
-     8.61,
-     9.48,
-     10.87,
-     11.57,
-     12.27,
-     12.97,
-     14.07,
-     14.79,
-     15.52,
-     16.24,
+     6.63,
+     8.25,
+     9.87,
+     11.49,
+     13.51,
+     14.37,
+     15.23,
+     16.09,
      17.03,
-     17.48,
-     17.92,
-     18.37,
-     18.82,
-     19.26,
-     19.99,
-     20.58,
-     21.17,
-     21.77,
-     22.36,
-     23.27,
-     23.79,
-     24.31,
-     24.83
+     18.17,
+     19.31,
+     20.45,
+     22.15,
+     22.79,
+     23.43,
+     24.07,
+     24.71,
+     25.35,
+     26.07,
+     27.21,
+     28.34,
+     29.48,
+     30.61,
+     31.83,
+     32.23,
+     32.63,
+     33.03
     ],
     "dari_kata": 0,
     "sampai_kata": 26,
@@ -218,31 +219,31 @@
     "terjemah": [
      [
       3.11,
-      5.55
+      5.39
      ],
      [
-      6.87,
-      10.35
+      6.63,
+      13.11
      ],
      [
-      10.87,
-      13.67
-     ],
-     [
-      14.07,
-      16.96
+      13.51,
+      16.95
      ],
      [
       17.03,
-      19.71
+      21.59
      ],
      [
-      19.99,
-      22.95
+      22.15,
+      25.99
      ],
      [
-      23.27,
-      25.35
+      26.07,
+      31.75
+     ],
+     [
+      31.83,
+      33.43
      ]
     ]
    },
@@ -260,14 +261,14 @@
      "badge": "QS AL-BAQARAH : 143",
      "label_kartu": "QS AL-BAQARAH · AYAT 143 (1)",
      "mulai": 2.68,
-     "selesai": 26.36
+     "selesai": 34.43
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_pindah_kiblat",
      "badge": "UJIAN KETAATAN",
-     "mulai": 26.36,
-     "selesai": 34.4
+     "mulai": 34.43,
+     "selesai": 42.47
     },
     {
      "jenis": "bersambung",
@@ -275,8 +276,8 @@
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Nasib shalat mereka",
-     "mulai": 34.4,
-     "selesai": 40.99
+     "mulai": 42.47,
+     "selesai": 49.06
     }
    ],
    "teks": [
@@ -288,67 +289,67 @@
     },
     {
      "mulai": 3.01,
-     "selesai": 6.77,
-     "isi": "Allah berfirman, yang maknanya:",
-     "lama_ucap": 2.44
+     "selesai": 6.53,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.28
     },
     {
-     "mulai": 6.77,
-     "selesai": 10.77,
-     "isi": "\"Demikianlah Kami jadikan kalian *umat pertengahan*,\"",
-     "lama_ucap": 3.48
+     "mulai": 6.53,
+     "selesai": 13.41,
+     "isi": "Dan demikian (pula) Kami telah menjadikan kamu (umat Islam), *umat yang adil dan pilihan*",
+     "lama_ucap": 6.48
     },
     {
-     "mulai": 10.77,
-     "selesai": 13.97,
-     "isi": "\"agar kalian menjadi *saksi* atas manusia,\"",
-     "lama_ucap": 2.8
-    },
-    {
-     "mulai": 13.97,
+     "mulai": 13.41,
      "selesai": 16.93,
-     "isi": "\"dan Rasul menjadi *saksi* atas kalian.\"",
-     "lama_ucap": 2.89
+     "isi": "agar kamu menjadi *saksi* atas (perbuatan) manusia",
+     "lama_ucap": 3.44
     },
     {
      "mulai": 16.93,
-     "selesai": 19.89,
-     "isi": "\"Kami tidak menjadikan *kiblat yang dahulu*,\"",
-     "lama_ucap": 2.68
+     "selesai": 22.05,
+     "isi": "dan agar Rasul (Muhammad) menjadi *saksi* atas (perbuatan) kamu.",
+     "lama_ucap": 4.56
     },
     {
-     "mulai": 19.89,
-     "selesai": 23.17,
-     "isi": "\"kecuali agar tampak siapa yang *mengikuti Rasul*,\"",
-     "lama_ucap": 2.96
+     "mulai": 22.05,
+     "selesai": 25.97,
+     "isi": "Dan Kami tidak menetapkan *kiblat* yang menjadi kiblatmu (sekarang)",
+     "lama_ucap": 3.84
     },
     {
-     "mulai": 23.17,
-     "selesai": 25.95,
-     "isi": "\"dan siapa yang *berbalik ke belakang*.\"",
-     "lama_ucap": 2.08
+     "mulai": 25.97,
+     "selesai": 31.73,
+     "isi": "melainkan agar Kami mengetahui (supaya nyata) siapa yang *mengikuti Rasul*",
+     "lama_ucap": 5.68
     },
     {
-     "mulai": 26.36,
-     "selesai": 30.04,
+     "mulai": 31.73,
+     "selesai": 34.03,
+     "isi": "dan siapa yang *membelot*.",
+     "lama_ucap": 1.6
+    },
+    {
+     "mulai": 34.43,
+     "selesai": 38.11,
      "isi": "Ternyata, kiblat pertama adalah *ujian*:",
      "lama_ucap": 2.88
     },
     {
-     "mulai": 30.04,
-     "selesai": 34.4,
+     "mulai": 38.11,
+     "selesai": 42.47,
      "isi": "siapa yang tetap *mengikuti Rasul*, dan siapa yang *berbalik*.",
      "lama_ucap": 3.52
     },
     {
-     "mulai": 34.4,
-     "selesai": 38.28,
+     "mulai": 42.47,
+     "selesai": 46.35,
      "isi": "Lalu, bagaimana nasib *shalat mereka* yang sudah wafat?",
      "lama_ucap": 2.92
     },
     {
-     "mulai": 38.28,
-     "selesai": 40.99,
+     "mulai": 46.35,
+     "selesai": 49.06,
      "isi": "Simak di *part 3*.",
      "lama_ucap": 1.36
     }
@@ -356,30 +357,30 @@
   },
   {
    "nomor": 3,
-   "durasi": 51.6,
+   "durasi": 54.39,
    "rekaman": "narasi/asbab-2-143/part-3.mp3",
    "bacaan": {
-    "mulai": 7.26,
-    "selesai": 21.71,
+    "mulai": 6.94,
+    "selesai": 24.51,
     "kata": [
-     7.31,
-     8.06,
-     8.8,
-     10.41,
-     10.94,
-     11.47,
-     12.0,
-     12.54,
-     13.79,
-     14.3,
-     14.82,
-     15.33,
-     15.85,
-     17.07,
-     18.0,
-     18.93,
-     19.85,
-     20.78
+     6.99,
+     8.42,
+     9.84,
+     11.93,
+     12.68,
+     13.44,
+     14.2,
+     14.95,
+     16.27,
+     16.92,
+     17.57,
+     18.21,
+     18.86,
+     20.11,
+     20.99,
+     21.87,
+     22.75,
+     23.63
     ],
     "dari_kata": 27,
     "sampai_kata": 44,
@@ -387,23 +388,23 @@
     "terjemah": [
      [
       3.55,
-      5.95
+      5.87
      ],
      [
-      7.31,
-      9.55
+      6.99,
+      11.27
      ],
      [
-      10.41,
-      13.07
+      11.93,
+      15.71
      ],
      [
-      13.79,
-      16.36
+      16.27,
+      19.51
      ],
      [
-      17.07,
-      21.71
+      20.11,
+      24.51
      ]
     ]
    },
@@ -421,34 +422,34 @@
      "badge": "QS AL-BAQARAH : 143",
      "label_kartu": "QS AL-BAQARAH · AYAT 143 (2)",
      "mulai": 3.12,
-     "selesai": 22.85
+     "selesai": 25.64
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_makam_cahaya",
      "badge": "TIDAK SIA-SIA",
-     "mulai": 22.85,
-     "selesai": 27.57
+     "mulai": 25.64,
+     "selesai": 30.36
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_masjid",
      "badge": "QS AL-BAQARAH : 143",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 27.57,
-     "selesai": 41.3,
+     "mulai": 30.36,
+     "selesai": 44.09,
      "ceklis_mulai": [
-      27.57,
-      32.37,
-      36.58
+      30.36,
+      35.16,
+      39.37
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_kabah_malam",
-     "mulai": 41.3,
-     "selesai": 51.6,
-     "follow_mulai": 46.57
+     "mulai": 44.09,
+     "selesai": 54.39,
+     "follow_mulai": 49.36
     }
    ],
    "teks": [
@@ -460,67 +461,67 @@
     },
     {
      "mulai": 3.45,
-     "selesai": 7.21,
-     "isi": "Allah berfirman, yang maknanya:",
-     "lama_ucap": 2.4
+     "selesai": 6.89,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.32
     },
     {
-     "mulai": 7.21,
-     "selesai": 10.31,
-     "isi": "\"Sungguh, itu *terasa berat*,\"",
-     "lama_ucap": 2.24
+     "mulai": 6.89,
+     "selesai": 11.83,
+     "isi": "Dan sungguh (pemindahan kiblat) itu *terasa amat berat*,",
+     "lama_ucap": 4.28
     },
     {
-     "mulai": 10.31,
-     "selesai": 13.69,
-     "isi": "\"kecuali bagi yang *diberi petunjuk* oleh Allah.\"",
-     "lama_ucap": 2.66
+     "mulai": 11.83,
+     "selesai": 16.17,
+     "isi": "kecuali bagi orang-orang yang telah *diberi petunjuk* oleh Allah;",
+     "lama_ucap": 3.78
     },
     {
-     "mulai": 13.69,
-     "selesai": 16.97,
-     "isi": "\"Allah *tidak akan menyia-nyiakan* iman kalian.\"",
-     "lama_ucap": 2.57
+     "mulai": 16.17,
+     "selesai": 20.01,
+     "isi": "dan Allah *tidak akan menyia-nyiakan* imanmu.",
+     "lama_ucap": 3.24
     },
     {
-     "mulai": 16.97,
-     "selesai": 22.31,
-     "isi": "\"Sungguh, Allah *Maha Pengasih*, *Maha Penyayang* kepada manusia.\"",
-     "lama_ucap": 4.64
+     "mulai": 20.01,
+     "selesai": 25.11,
+     "isi": "Sesungguhnya Allah *Maha Pengasih* lagi *Maha Penyayang* kepada manusia.",
+     "lama_ucap": 4.4
     },
     {
-     "mulai": 22.85,
-     "selesai": 27.57,
+     "mulai": 25.64,
+     "selesai": 30.36,
      "isi": "Allah *tidak menyia-nyiakan* iman dan shalat mereka.",
      "lama_ucap": 3.44
     },
     {
-     "mulai": 27.57,
-     "selesai": 32.37,
+     "mulai": 30.36,
+     "selesai": 35.16,
      "isi": "*Pertama*: amal yang sesuai perintah, *tidak akan sia-sia*.",
      "lama_ucap": 4.16
     },
     {
-     "mulai": 32.37,
-     "selesai": 36.58,
+     "mulai": 35.16,
+     "selesai": 39.37,
      "isi": "*Kedua*: perintah Allah adalah *ujian ketaatan*.",
      "lama_ucap": 3.47
     },
     {
-     "mulai": 36.58,
-     "selesai": 41.3,
+     "mulai": 39.37,
+     "selesai": 44.09,
      "isi": "*Ketiga*: Allah *Maha Pengasih*, Maha Penyayang.",
      "lama_ucap": 3.95
     },
     {
-     "mulai": 41.3,
-     "selesai": 46.57,
+     "mulai": 44.09,
+     "selesai": 49.36,
      "isi": "Kisah ini diriwayatkan *Al-Wahidi*, dalam kitab *Asbabun Nuzul*.",
      "lama_ucap": 4.3
     },
     {
-     "mulai": 46.57,
-     "selesai": 51.6,
+     "mulai": 49.36,
+     "selesai": 54.39,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
      "lama_ucap": 2.68
     }

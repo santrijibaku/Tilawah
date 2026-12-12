@@ -1,0 +1,406 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag (api.alquran.cloud id.indonesian). Riwayat: Ibnu 'Abbas (Musnad Ahmad, Tirmidzi; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Al-Wahidi juga menyebut riwayat 'Umar bin al-Khaththab.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 97,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "Musnad Ahmad, dari Ibnu 'Abbas",
+ "qari": "",
+ "arab": "قُلْ مَن كَانَ عَدُوًّۭا لِّجِبْرِيلَ فَإِنَّهُۥ نَزَّلَهُۥ عَلَىٰ قَلْبِكَ بِإِذْنِ ٱللَّهِ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَهُدًۭى وَبُشْرَىٰ لِلْمُؤْمِنِينَ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "Katakanlah: \"Barang siapa yang menjadi *musuh Jibril*,"
+  },
+  {
+   "kata": 5,
+   "isi": "maka Jibril itu telah *menurunkannya* (Al Quran)"
+  },
+  {
+   "kata": 7,
+   "isi": "ke dalam *hatimu* dengan seizin Allah;"
+  },
+  {
+   "kata": 11,
+   "isi": "membenarkan apa (kitab-kitab) yang sebelumnya"
+  },
+  {
+   "kata": 15,
+   "isi": "dan menjadi *petunjuk* serta *berita gembira* bagi orang-orang yang beriman\"."
+  }
+ ],
+ "pelajaran": [
+  "Imani semua malaikat Allah",
+  "Tepati janji kepada Allah",
+  "Jangan cari alasan menolak"
+ ],
+ "arab_penutup": "وَهُدًۭى وَبُشْرَىٰ لِلْمُؤْمِنِينَ",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 48.8,
+   "rekaman": "narasi/asbab-2-097/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_ruang_kitab",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 13.29
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_tanya_nabi",
+     "badge": "DATANG BERTANYA",
+     "mulai": 13.29,
+     "selesai": 32.96
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_ruang_kitab",
+     "badge": "PERTANYAAN UJIAN",
+     "mulai": 32.96,
+     "selesai": 40.09
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_tanya_nabi",
+     "badge": "SEMUA DIJAWAB",
+     "mulai": 40.09,
+     "selesai": 44.16
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_tanya_nabi",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Pertanyaan terakhir",
+     "mulai": 44.16,
+     "selesai": 48.8
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.17,
+     "isi": "Mereka datang *menguji* Nabi ﷺ,",
+     "lama_ucap": 3.2
+    },
+    {
+     "mulai": 4.17,
+     "selesai": 8.81,
+     "isi": "dengan pertanyaan yang hanya diketahui *seorang nabi*.",
+     "lama_ucap": 3.28
+    },
+    {
+     "mulai": 8.81,
+     "selesai": 13.29,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 97*.",
+     "lama_ucap": 3.2
+    },
+    {
+     "mulai": 13.29,
+     "selesai": 19.09,
+     "isi": "Suatu hari, sekelompok orang *Yahudi* datang kepada Nabi ﷺ.",
+     "lama_ucap": 4.8
+    },
+    {
+     "mulai": 19.09,
+     "selesai": 23.21,
+     "isi": "\"Wahai *Abul Qasim*, kami akan bertanya beberapa hal.\"",
+     "lama_ucap": 3.32
+    },
+    {
+     "mulai": 23.21,
+     "selesai": 27.35,
+     "isi": "Beliau menjawab: \"Silakan. Tapi *berjanjilah*,\"",
+     "lama_ucap": 3.52
+    },
+    {
+     "mulai": 27.35,
+     "selesai": 30.85,
+     "isi": "\"jika jawabanku benar, kalian *mengikuti Islam*.\"",
+     "lama_ucap": 2.9
+    },
+    {
+     "mulai": 30.85,
+     "selesai": 32.96,
+     "isi": "Mereka pun *berjanji*.",
+     "lama_ucap": 1.56
+    },
+    {
+     "mulai": 32.96,
+     "selesai": 37.37,
+     "isi": "Mereka bertanya tentang makanan yang diharamkan *Nabi Ya'qub* atas dirinya,",
+     "lama_ucap": 4.33
+    },
+    {
+     "mulai": 37.37,
+     "selesai": 40.09,
+     "isi": "dan tentang tidurnya *seorang nabi*.",
+     "lama_ucap": 1.92
+    },
+    {
+     "mulai": 40.09,
+     "selesai": 44.16,
+     "isi": "Semua dijawab, dan mereka mengakui: \"*Benar*.\"",
+     "lama_ucap": 3.12
+    },
+    {
+     "mulai": 44.16,
+     "selesai": 48.8,
+     "isi": "Tinggal satu pertanyaan *terakhir*. Simak di *part 2*.",
+     "lama_ucap": 3.29
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 50.83,
+   "rekaman": "narasi/asbab-2-097/part-2.mp3",
+   "bacaan": {
+    "mulai": 24.54,
+    "selesai": 44.99,
+    "kata": [
+     24.59,
+     25.32,
+     26.04,
+     26.77,
+     27.49,
+     29.31,
+     30.96,
+     33.15,
+     33.76,
+     34.37,
+     34.98,
+     36.43,
+     37.27,
+     38.11,
+     38.95,
+     40.51,
+     42.0,
+     43.5
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 17,
+    "adegan_mulai": 20.8,
+    "terjemah": [
+     [
+      21.23,
+      23.55
+     ],
+     [
+      24.59,
+      28.22
+     ],
+     [
+      29.31,
+      32.6
+     ],
+     [
+      33.15,
+      35.59
+     ],
+     [
+      36.43,
+      39.79
+     ],
+     [
+      40.51,
+      44.99
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_tanya_nabi",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 5.13
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_wahyu_turun",
+     "badge": "JIBRIL",
+     "mulai": 5.13,
+     "selesai": 11.26
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_berpaling_cahaya",
+     "badge": "MEREKA BERPALING",
+     "mulai": 11.26,
+     "selesai": 20.8
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis_wahyu_turun",
+     "badge": "QS AL-BAQARAH : 97",
+     "label_kartu": "QS AL-BAQARAH · AYAT 97",
+     "mulai": 20.8,
+     "selesai": 46.04
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_masjid",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 46.04,
+     "selesai": 50.83
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 5.13,
+     "isi": "Pertanyaan terakhir: \"Siapa *malaikat* yang menjadi penolongmu?\"",
+     "lama_ucap": 3.68
+    },
+    {
+     "mulai": 5.13,
+     "selesai": 11.26,
+     "isi": "Beliau menjawab: \"*Jibril*. Dialah penolong setiap nabi.\"",
+     "lama_ucap": 4.64
+    },
+    {
+     "mulai": 11.26,
+     "selesai": 15.96,
+     "isi": "Mereka berkata: \"Kalau begitu, *kami berpisah* denganmu.\"",
+     "lama_ucap": 3.55
+    },
+    {
+     "mulai": 15.96,
+     "selesai": 20.8,
+     "isi": "\"Jibril itu *musuh kami*. Kalau malaikat lain, kami akan *mengikutimu*.\"",
+     "lama_ucap": 4.05
+    },
+    {
+     "mulai": 21.13,
+     "selesai": 24.49,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.32
+    },
+    {
+     "mulai": 24.49,
+     "selesai": 29.21,
+     "isi": "Katakanlah: \"Barang siapa yang menjadi *musuh Jibril*,",
+     "lama_ucap": 3.63
+    },
+    {
+     "mulai": 29.21,
+     "selesai": 33.05,
+     "isi": "maka Jibril itu telah *menurunkannya* (Al Quran)",
+     "lama_ucap": 3.29
+    },
+    {
+     "mulai": 33.05,
+     "selesai": 36.33,
+     "isi": "ke dalam *hatimu* dengan seizin Allah;",
+     "lama_ucap": 2.44
+    },
+    {
+     "mulai": 36.33,
+     "selesai": 40.41,
+     "isi": "membenarkan apa (kitab-kitab) yang sebelumnya",
+     "lama_ucap": 3.36
+    },
+    {
+     "mulai": 40.41,
+     "selesai": 45.59,
+     "isi": "dan menjadi *petunjuk* serta *berita gembira* bagi orang-orang yang beriman\".",
+     "lama_ucap": 4.48
+    },
+    {
+     "mulai": 46.04,
+     "selesai": 50.83,
+     "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
+     "lama_ucap": 3.44
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 32.76,
+   "rekaman": "narasi/asbab-2-097/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_ruang_kitab",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 8.41
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_masjid",
+     "badge": "QS AL-BAQARAH : 97",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 8.41,
+     "selesai": 22.78,
+     "ceklis_mulai": [
+      8.41,
+      13.5,
+      18.01
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis_kabah_malam",
+     "mulai": 22.78,
+     "selesai": 32.76,
+     "follow_mulai": 27.65
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.21,
+     "isi": "Mereka sudah tahu *kebenaran*, dan sudah *berjanji*.",
+     "lama_ucap": 3.04
+    },
+    {
+     "mulai": 4.21,
+     "selesai": 8.41,
+     "isi": "Tapi akhirnya, *alasan* dicari untuk menolaknya.",
+     "lama_ucap": 3.24
+    },
+    {
+     "mulai": 8.41,
+     "selesai": 13.5,
+     "isi": "*Pertama*: imani *semua* malaikat Allah, tanpa membeda-bedakan.",
+     "lama_ucap": 4.4
+    },
+    {
+     "mulai": 13.5,
+     "selesai": 18.01,
+     "isi": "*Kedua*: tepati *janji*, terutama janji kepada Allah.",
+     "lama_ucap": 3.95
+    },
+    {
+     "mulai": 18.01,
+     "selesai": 22.78,
+     "isi": "*Ketiga*: jangan mencari-cari *alasan* untuk menolak kebenaran.",
+     "lama_ucap": 4.08
+    },
+    {
+     "mulai": 22.78,
+     "selesai": 27.65,
+     "isi": "Kisah ini diriwayatkan dari *Ibnu 'Abbas*, dalam *Musnad Imam Ahmad*.",
+     "lama_ucap": 4.19
+    },
+    {
+     "mulai": 27.65,
+     "selesai": 32.76,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 2.76
+    }
+   ]
+  }
+ ]
+}

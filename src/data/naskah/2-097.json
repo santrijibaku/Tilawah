@@ -1,0 +1,191 @@
+{
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag (api.alquran.cloud id.indonesian). Riwayat: Ibnu 'Abbas (Musnad Ahmad, Tirmidzi; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Al-Wahidi juga menyebut riwayat 'Umar bin al-Khaththab.",
+  "perlu_diperiksa": true,
+  "surah": 2,
+  "ayat": 97,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "Musnad Ahmad, dari Ibnu 'Abbas",
+  "qari": "",
+  "arab": "قُلْ مَن كَانَ عَدُوًّۭا لِّجِبْرِيلَ فَإِنَّهُۥ نَزَّلَهُۥ عَلَىٰ قَلْبِكَ بِإِذْنِ ٱللَّهِ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَهُدًۭى وَبُشْرَىٰ لِلْمُؤْمِنِينَ",
+  "bacaan": {
+    "folder": "narasi/asbab-2-097",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
+  },
+  "arti": [
+    {
+      "kata": 0,
+      "isi": "Katakanlah: \"Barang siapa yang menjadi *musuh Jibril*,"
+    },
+    {
+      "kata": 5,
+      "isi": "maka Jibril itu telah *menurunkannya* (Al Quran)"
+    },
+    {
+      "kata": 7,
+      "isi": "ke dalam *hatimu* dengan seizin Allah;"
+    },
+    {
+      "kata": 11,
+      "isi": "membenarkan apa (kitab-kitab) yang sebelumnya"
+    },
+    {
+      "kata": 15,
+      "isi": "dan menjadi *petunjuk* serta *berita gembira* bagi orang-orang yang beriman\"."
+    }
+  ],
+  "pelajaran": [
+    "Imani semua malaikat Allah",
+    "Tepati janji kepada Allah",
+    "Jangan cari alasan menolak"
+  ],
+  "arab_penutup": "وَهُدًۭى وَبُشْرَىٰ لِلْمُؤْمِنِينَ",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-097/part-1.mp3",
+      "ekor": 1.2,
+      "kalimat": [
+        "Mereka datang *menguji* Nabi ﷺ,",
+        "dengan pertanyaan yang hanya diketahui *seorang nabi*.",
+        "Ini kisah turunnya Al-Baqarah *ayat 97*.",
+        "Suatu hari, sekelompok orang *Yahudi* datang kepada Nabi ﷺ.",
+        "\"Wahai *Abul Qasim*, kami akan bertanya beberapa hal.\"",
+        "Beliau menjawab: \"Silakan. Tapi *berjanjilah*,\"",
+        "\"jika jawabanku benar, kalian *mengikuti Islam*.\"",
+        "Mereka pun *berjanji*.",
+        "Mereka bertanya tentang makanan yang diharamkan *Nabi Ya'qub* atas dirinya,",
+        "dan tentang tidurnya *seorang nabi*.",
+        "Semua dijawab, dan mereka mengakui: \"*Benar*.\"",
+        "Tinggal satu pertanyaan *terakhir*. Simak di *part 2*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_ruang_kitab",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "lukis_tanya_nabi",
+          "badge": "DATANG BERTANYA"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 8,
+          "latar": "lukis_ruang_kitab",
+          "badge": "PERTANYAAN UJIAN"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 10,
+          "latar": "lukis_tanya_nabi",
+          "badge": "SEMUA DIJAWAB"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 11,
+          "latar": "lukis_tanya_nabi",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Pertanyaan terakhir"
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-097/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 3,
+      "bacaan_kata": [
+        0,
+        17
+      ],
+      "ekor": 1.2,
+      "kalimat": [
+        "Pertanyaan terakhir: \"Siapa *malaikat* yang menjadi penolongmu?\"",
+        "Beliau menjawab: \"*Jibril*. Dialah penolong setiap nabi.\"",
+        "Mereka berkata: \"Kalau begitu, *kami berpisah* denganmu.\"",
+        "\"Jibril itu *musuh kami*. Kalau malaikat lain, kami akan *mengikutimu*.\"",
+        "Apa pelajarannya untuk kita? Simak di *part 3*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_tanya_nabi",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "lukis_wahyu_turun",
+          "badge": "JIBRIL"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "lukis_berpaling_cahaya",
+          "badge": "MEREKA BERPALING"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "lukis_wahyu_turun",
+          "badge": "QS AL-BAQARAH : 97",
+          "label_kartu": "QS AL-BAQARAH · AYAT 97"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 4,
+          "latar": "lukis_masjid",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Pelajaran untuk kita"
+        }
+      ]
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-097/part-3.mp3",
+      "ekor": 2.2,
+      "kalimat": [
+        "Mereka sudah tahu *kebenaran*, dan sudah *berjanji*.",
+        "Tapi akhirnya, *alasan* dicari untuk menolaknya.",
+        "*Pertama*: imani *semua* malaikat Allah, tanpa membeda-bedakan.",
+        "*Kedua*: tepati *janji*, terutama janji kepada Allah.",
+        "*Ketiga*: jangan mencari-cari *alasan* untuk menolak kebenaran.",
+        "Kisah ini diriwayatkan dari *Ibnu 'Abbas*, dalam *Musnad Imam Ahmad*.",
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_ruang_kitab",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 2,
+          "latar": "lukis_masjid",
+          "badge": "QS AL-BAQARAH : 97",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "jenis": "penutup",
+          "dari": 5,
+          "latar": "lukis_kabah_malam",
+          "follow_dari": 6
+        }
+      ]
+    }
+  ]
+}

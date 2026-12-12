@@ -1,6 +1,6 @@
 {
  "sumber": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
- "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs), urut sama dengan kalimat di src/data/naskah/2-143.json",
+ "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs), urut sama dengan kalimat di src/data/naskah/2-143.json File terjemah memakai terjemah Kemenag RI (dibuat ulang).",
  "part-1.mp3": [
   [
    0.08,
@@ -106,53 +106,53 @@
  "part-2-terjemah.mp3": [
   [
    0.08,
-   2.52
+   2.36
   ],
   [
-   3.84,
-   7.32
+   3.6,
+   10.08
   ],
   [
-   7.84,
-   10.64
-  ],
-  [
-   11.04,
-   13.93
+   10.48,
+   13.92
   ],
   [
    14.0,
-   16.68
+   18.56
   ],
   [
-   16.96,
-   19.92
+   19.12,
+   22.96
   ],
   [
-   20.24,
-   22.32
+   23.04,
+   28.72
+  ],
+  [
+   28.8,
+   30.4
   ]
  ],
  "part-3-terjemah.mp3": [
   [
    0.08,
-   2.48
+   2.4
   ],
   [
-   3.84,
-   6.08
+   3.52,
+   7.8
   ],
   [
-   6.937,
-   9.6
+   8.457,
+   12.24
   ],
   [
-   10.32,
-   12.891
+   12.8,
+   16.04
   ],
   [
-   13.6,
-   18.24
+   16.64,
+   21.04
   ]
  ]
 }

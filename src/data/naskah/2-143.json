@@ -1,5 +1,5 @@
 {
-  "_catatan": "PERLU DIPERIKSA: ringkasan kisah, arti ayat, dan pelajaran di file ini ditulis oleh AI (Claude) dengan kalimat sendiri, BUKAN terjemah resmi. Wajib diperiksa ustadz/ahli sebelum dipublikasikan. Catatan sanad: riwayat Al-Wahidi untuk ayat ini dari Ibnu 'Abbas melalui jalur al-Kalbi.",
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah, arti ayat, dan pelajaran di file ini ditulis oleh AI (Claude) dengan kalimat sendiri, BUKAN terjemah resmi. Wajib diperiksa ustadz/ahli sebelum dipublikasikan. Catatan sanad: riwayat Al-Wahidi untuk ayat ini dari Ibnu 'Abbas melalui jalur al-Kalbi. Arti ayat: terjemah Kemenag RI persis.",
   "perlu_diperiksa": true,
   "surah": 2,
   "ayat": 143,
@@ -10,48 +10,51 @@
   "bacaan": {
     "audio": "audio/002143.mp3",
     "waktu_kata": "narasi/asbab-2-143/waktu-kata-alafasy.json",
-    "folder": "narasi/asbab-2-143", "mode": "terjemah"
+    "folder": "narasi/asbab-2-143",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
   },
   "arti": [
     {
       "kata": 0,
-      "isi": "\"Demikianlah Kami jadikan kalian *umat pertengahan*,\""
+      "isi": "Dan demikian (pula) Kami telah menjadikan kamu (umat Islam), *umat yang adil dan pilihan*"
     },
     {
       "kata": 4,
-      "isi": "\"agar kalian menjadi *saksi* atas manusia,\""
+      "isi": "agar kamu menjadi *saksi* atas (perbuatan) manusia"
     },
     {
       "kata": 8,
-      "isi": "\"dan Rasul menjadi *saksi* atas kalian.\""
+      "isi": "dan agar Rasul (Muhammad) menjadi *saksi* atas (perbuatan) kamu."
     },
     {
       "kata": 12,
-      "isi": "\"Kami tidak menjadikan *kiblat yang dahulu*,\""
+      "isi": "Dan Kami tidak menetapkan *kiblat* yang menjadi kiblatmu (sekarang)"
     },
     {
       "kata": 18,
-      "isi": "\"kecuali agar tampak siapa yang *mengikuti Rasul*,\""
+      "isi": "melainkan agar Kami mengetahui (supaya nyata) siapa yang *mengikuti Rasul*"
     },
     {
       "kata": 23,
-      "isi": "\"dan siapa yang *berbalik ke belakang*.\""
+      "isi": "dan siapa yang *membelot*."
     },
     {
       "kata": 27,
-      "isi": "\"Sungguh, itu *terasa berat*,\""
+      "isi": "Dan sungguh (pemindahan kiblat) itu *terasa amat berat*,"
     },
     {
       "kata": 30,
-      "isi": "\"kecuali bagi yang *diberi petunjuk* oleh Allah.\""
+      "isi": "kecuali bagi orang-orang yang telah *diberi petunjuk* oleh Allah;"
     },
     {
       "kata": 35,
-      "isi": "\"Allah *tidak akan menyia-nyiakan* iman kalian.\""
+      "isi": "dan Allah *tidak akan menyia-nyiakan* imanmu."
     },
     {
       "kata": 40,
-      "isi": "\"Sungguh, Allah *Maha Pengasih*, *Maha Penyayang* kepada manusia.\""
+      "isi": "Sesungguhnya Allah *Maha Pengasih* lagi *Maha Penyayang* kepada manusia."
     }
   ],
   "pelajaran": [
