@@ -30,10 +30,18 @@ def susun(nama):
     n = json.loads((NASKAH / f"{nama}.json").read_text(encoding="utf-8"))
     folder = PUB / n["bacaan"]["folder"]
     waktu = json.loads((folder / "waktu.json").read_text(encoding="utf-8"))
-    kata = json.loads((PUB / n["bacaan"]["waktu_kata"]).read_text(encoding="utf-8"))
-    audio_ayat = PUB / n["bacaan"]["audio"]
-    lama_ayat = durasi(audio_ayat)
-    jumlah_kata = len(kata["kata"])
+    if n["bacaan"].get("mode") == "terjemah":
+        # Tanpa murattal: jumlah kata dihitung dari teks Arab (tanda waqaf menempel ke kata sebelumnya)
+        kata, audio_ayat, lama_ayat = None, None, 0.0
+        jumlah_kata = 0
+        for t in n["arab"].split():
+            if not all("\u06d6" <= c <= "\u06ed" for c in t) or jumlah_kata == 0:
+                jumlah_kata += 1
+    else:
+        kata = json.loads((PUB / n["bacaan"]["waktu_kata"]).read_text(encoding="utf-8"))
+        audio_ayat = PUB / n["bacaan"]["audio"]
+        lama_ayat = durasi(audio_ayat)
+        jumlah_kata = len(kata["kata"])
     hasil_part = []
 
     for p in n["part"]:
@@ -178,6 +186,8 @@ def susun(nama):
 
     keluaran = {k: v for k, v in n.items() if k not in ("part", "bacaan")}
     keluaran["mode_bacaan"] = n["bacaan"].get("mode", "murattal")
+    if "keterangan_bacaan" in n["bacaan"]:
+        keluaran["keterangan_bacaan"] = n["bacaan"]["keterangan_bacaan"]
     keluaran["part"] = hasil_part
     KISAH.mkdir(parents=True, exist_ok=True)
     (KISAH / f"{nama}.json").write_text(json.dumps(keluaran, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -1,0 +1,203 @@
+{
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag (Bahasa Indonesia, edisi api.alquran.cloud id.indonesian). Riwayat: Ibnu Ishaq dari Ibnu 'Abbas, dan 'Ashim bin 'Umar bin Qatadah dari orang-orang Anshar (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Al-Wahidi memuat versi lain (Khaibar vs Ghathafan) yang tidak dipakai.",
+  "perlu_diperiksa": true,
+  "surah": 2,
+  "ayat": 89,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "Ibnu Ishaq, dari Ibnu 'Abbas",
+  "qari": "",
+  "arab": "وَلَمَّا جَآءَهُمْ كِتَٰبٌۭ مِّنْ عِندِ ٱللَّهِ مُصَدِّقٌۭ لِّمَا مَعَهُمْ وَكَانُوا۟ مِن قَبْلُ يَسْتَفْتِحُونَ عَلَى ٱلَّذِينَ كَفَرُوا۟ فَلَمَّا جَآءَهُم مَّا عَرَفُوا۟ كَفَرُوا۟ بِهِۦ ۚ فَلَعْنَةُ ٱللَّهِ عَلَى ٱلْكَٰفِرِينَ",
+  "bacaan": {
+    "folder": "narasi/asbab-2-089",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
+  },
+  "arti": [
+    {
+      "kata": 0,
+      "isi": "\"Dan setelah datang kepada mereka *Al Quran* dari Allah\""
+    },
+    {
+      "kata": 6,
+      "isi": "\"yang *membenarkan* apa yang ada pada mereka,\""
+    },
+    {
+      "kata": 9,
+      "isi": "\"padahal sebelumnya mereka biasa memohon (kedatangan Nabi)\""
+    },
+    {
+      "kata": 13,
+      "isi": "\"untuk mendapat *kemenangan* atas orang-orang kafir,\""
+    },
+    {
+      "kata": 16,
+      "isi": "\"maka setelah datang kepada mereka *apa yang telah mereka ketahui*,\""
+    },
+    {
+      "kata": 20,
+      "isi": "\"mereka lalu *ingkar* kepadanya.\""
+    },
+    {
+      "kata": 22,
+      "isi": "\"Maka *laknat Allah*-lah atas orang-orang yang ingkar itu.\""
+    }
+  ],
+  "pelajaran": [
+    "Terima kebenaran dari mana pun",
+    "Ilmu harus disertai ketundukan",
+    "Hidayah anugerah, jangan disia-siakan"
+  ],
+  "arab_penutup": "فَلَمَّا جَآءَهُم مَّا عَرَفُوا۟ كَفَرُوا۟ بِهِۦ",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-089/part-1.mp3",
+      "ekor": 1.4,
+      "kalimat": [
+        "Mereka yang paling dulu *menanti* seorang nabi,",
+        "justru yang *menolaknya*. Kok bisa?",
+        "Ini kisah turunnya Al-Baqarah *ayat 89*.",
+        "Sebelum Nabi ﷺ diutus, kota *Yatsrib* dihuni suku *Aus* dan *Khazraj*.",
+        "Mereka masih menyembah *berhala*.",
+        "Di dekat mereka, tinggal sebagian kaum *Yahudi*, ahli kitab.",
+        "Setiap kali berselisih, orang-orang Yahudi itu berkata:",
+        "\"Sebentar lagi akan diutus *seorang nabi*.\"",
+        "\"Kami akan bersamanya, dan *mengalahkan kalian*.\"",
+        "Lalu Allah mengutus *Nabi Muhammad* ﷺ, dari bangsa *Arab*.",
+        "Aus dan Khazraj pun *segera beriman*.",
+        "Tapi banyak tokoh Yahudi saat itu justru *menolak*.",
+        "Kenapa? Simak di *part 2*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_yatsrib",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "lukis_yatsrib_benteng",
+          "badge": "YATSRIB SEBELUM ISLAM"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 6,
+          "latar": "lukis_janji_nabi",
+          "badge": "\"AKAN DATANG SEORANG NABI\""
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 9,
+          "latar": "lukis_wahyu_turun",
+          "badge": "NABI ﷺ DIUTUS"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 10,
+          "latar": "lukis_majelis",
+          "badge": "AUS & KHAZRAJ BERIMAN"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 12,
+          "latar": "lukis_berpaling",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Kenapa mereka menolak?"
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-089/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 4,
+      "bacaan_kata": [
+        0,
+        25
+      ],
+      "ekor": 0.8,
+      "kalimat": [
+        "Dua sahabat, *Mu'adz bin Jabal* dan *Bisyr bin Al-Bara'*, mengingatkan mereka:",
+        "\"Dulu kalian yang *menceritakan* nabi ini kepada kami,\"",
+        "\"bahkan kalian tahu *ciri-cirinya*. Masuklah Islam.\"",
+        "Salah satu tokoh mereka, *Sallam bin Misykam*, menjawab:",
+        "\"Dia *bukan* nabi yang kami maksud.\"",
+        "Apa pelajarannya untuk kita? Simak di *part 3*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_ruang_kitab",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "lukis_berpaling",
+          "badge": "MENOLAK"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "lukis_wahyu_turun",
+          "badge": "QS AL-BAQARAH : 89",
+          "label_kartu": "QS AL-BAQARAH · AYAT 89"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 5,
+          "latar": "lukis_masjid",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Pelajaran untuk kita"
+        }
+      ]
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-089/part-3.mp3",
+      "ekor": 2.2,
+      "kalimat": [
+        "Para sahabat *Anshar* kemudian bercerita:",
+        "\"Dulu kami sering mendengar *ancaman* itu dari mereka.\"",
+        "\"Itulah yang membuat kami *cepat beriman*,\"",
+        "\"dan *mendahului* mereka mengikuti Rasulullah ﷺ.\"",
+        "*Pertama*: terimalah kebenaran, *dari mana pun* datangnya.",
+        "*Kedua*: ilmu tanpa *ketundukan* tidak menyelamatkan.",
+        "*Ketiga*: hidayah itu *anugerah*, jangan disia-siakan.",
+        "Kisah ini diriwayatkan dari *Ibnu 'Abbas*, dalam kitab-kitab *Asbabun Nuzul*.",
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_majelis",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 4,
+          "latar": "lukis_masjid",
+          "badge": "QS AL-BAQARAH : 89",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "jenis": "penutup",
+          "dari": 7,
+          "latar": "lukis_kabah_malam",
+          "follow_dari": 8
+        }
+      ]
+    }
+  ]
+}

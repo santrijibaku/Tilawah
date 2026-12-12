@@ -1,0 +1,466 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag (Bahasa Indonesia, edisi api.alquran.cloud id.indonesian). Riwayat: Ibnu Ishaq dari Ibnu 'Abbas, dan 'Ashim bin 'Umar bin Qatadah dari orang-orang Anshar (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Al-Wahidi memuat versi lain (Khaibar vs Ghathafan) yang tidak dipakai.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 89,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "Ibnu Ishaq, dari Ibnu 'Abbas",
+ "qari": "",
+ "arab": "وَلَمَّا جَآءَهُمْ كِتَٰبٌۭ مِّنْ عِندِ ٱللَّهِ مُصَدِّقٌۭ لِّمَا مَعَهُمْ وَكَانُوا۟ مِن قَبْلُ يَسْتَفْتِحُونَ عَلَى ٱلَّذِينَ كَفَرُوا۟ فَلَمَّا جَآءَهُم مَّا عَرَفُوا۟ كَفَرُوا۟ بِهِۦ ۚ فَلَعْنَةُ ٱللَّهِ عَلَى ٱلْكَٰفِرِينَ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "\"Dan setelah datang kepada mereka *Al Quran* dari Allah\""
+  },
+  {
+   "kata": 6,
+   "isi": "\"yang *membenarkan* apa yang ada pada mereka,\""
+  },
+  {
+   "kata": 9,
+   "isi": "\"padahal sebelumnya mereka biasa memohon (kedatangan Nabi)\""
+  },
+  {
+   "kata": 13,
+   "isi": "\"untuk mendapat *kemenangan* atas orang-orang kafir,\""
+  },
+  {
+   "kata": 16,
+   "isi": "\"maka setelah datang kepada mereka *apa yang telah mereka ketahui*,\""
+  },
+  {
+   "kata": 20,
+   "isi": "\"mereka lalu *ingkar* kepadanya.\""
+  },
+  {
+   "kata": 22,
+   "isi": "\"Maka *laknat Allah*-lah atas orang-orang yang ingkar itu.\""
+  }
+ ],
+ "pelajaran": [
+  "Terima kebenaran dari mana pun",
+  "Ilmu harus disertai ketundukan",
+  "Hidayah anugerah, jangan disia-siakan"
+ ],
+ "arab_penutup": "فَلَمَّا جَآءَهُم مَّا عَرَفُوا۟ كَفَرُوا۟ بِهِۦ",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 51.56,
+   "rekaman": "narasi/asbab-2-089/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_yatsrib",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 12.49
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_yatsrib_benteng",
+     "badge": "YATSRIB SEBELUM ISLAM",
+     "mulai": 12.49,
+     "selesai": 25.53
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_janji_nabi",
+     "badge": "\"AKAN DATANG SEORANG NABI\"",
+     "mulai": 25.53,
+     "selesai": 35.44
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_wahyu_turun",
+     "badge": "NABI ﷺ DIUTUS",
+     "mulai": 35.44,
+     "selesai": 40.73
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_majelis",
+     "badge": "AUS & KHAZRAJ BERIMAN",
+     "mulai": 40.73,
+     "selesai": 47.59
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_berpaling",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Kenapa mereka menolak?",
+     "mulai": 47.59,
+     "selesai": 51.56
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.09,
+     "isi": "Mereka yang paling dulu *menanti* seorang nabi,",
+     "lama_ucap": 2.64
+    },
+    {
+     "mulai": 4.09,
+     "selesai": 8.41,
+     "isi": "justru yang *menolaknya*. Kok bisa?",
+     "lama_ucap": 2.67
+    },
+    {
+     "mulai": 8.41,
+     "selesai": 12.49,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 89*.",
+     "lama_ucap": 3.12
+    },
+    {
+     "mulai": 12.49,
+     "selesai": 18.57,
+     "isi": "Sebelum Nabi ﷺ diutus, kota *Yatsrib* dihuni suku *Aus* dan *Khazraj*.",
+     "lama_ucap": 5.6
+    },
+    {
+     "mulai": 18.57,
+     "selesai": 21.28,
+     "isi": "Mereka masih menyembah *berhala*.",
+     "lama_ucap": 2.0
+    },
+    {
+     "mulai": 21.28,
+     "selesai": 25.53,
+     "isi": "Di dekat mereka, tinggal sebagian kaum *Yahudi*, ahli kitab.",
+     "lama_ucap": 3.69
+    },
+    {
+     "mulai": 25.53,
+     "selesai": 29.09,
+     "isi": "Setiap kali berselisih, orang-orang Yahudi itu berkata:",
+     "lama_ucap": 2.96
+    },
+    {
+     "mulai": 29.09,
+     "selesai": 31.91,
+     "isi": "\"Sebentar lagi akan diutus *seorang nabi*.\"",
+     "lama_ucap": 2.28
+    },
+    {
+     "mulai": 31.91,
+     "selesai": 35.44,
+     "isi": "\"Kami akan bersamanya, dan *mengalahkan kalian*.\"",
+     "lama_ucap": 2.9
+    },
+    {
+     "mulai": 35.44,
+     "selesai": 40.73,
+     "isi": "Lalu Allah mengutus *Nabi Muhammad* ﷺ, dari bangsa *Arab*.",
+     "lama_ucap": 4.81
+    },
+    {
+     "mulai": 40.73,
+     "selesai": 43.52,
+     "isi": "Aus dan Khazraj pun *segera beriman*.",
+     "lama_ucap": 2.24
+    },
+    {
+     "mulai": 43.52,
+     "selesai": 47.59,
+     "isi": "Tapi banyak tokoh Yahudi saat itu justru *menolak*.",
+     "lama_ucap": 3.53
+    },
+    {
+     "mulai": 47.59,
+     "selesai": 51.56,
+     "isi": "Kenapa? Simak di *part 2*.",
+     "lama_ucap": 2.42
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 54.48,
+   "rekaman": "narasi/asbab-2-089/part-2.mp3",
+   "bacaan": {
+    "mulai": 25.01,
+    "selesai": 49.54,
+    "kata": [
+     25.06,
+     25.59,
+     26.13,
+     26.66,
+     27.19,
+     27.73,
+     28.82,
+     29.74,
+     30.66,
+     32.07,
+     32.89,
+     33.72,
+     34.55,
+     35.86,
+     36.82,
+     37.78,
+     39.14,
+     40.19,
+     41.24,
+     42.29,
+     43.7,
+     44.74,
+     46.1,
+     46.96,
+     47.82,
+     48.68
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 25,
+    "adegan_mulai": 21.19,
+    "terjemah": [
+     [
+      21.75,
+      23.94
+     ],
+     [
+      25.06,
+      28.26
+     ],
+     [
+      28.82,
+      31.58
+     ],
+     [
+      32.07,
+      35.38
+     ],
+     [
+      35.86,
+      38.74
+     ],
+     [
+      39.14,
+      43.34
+     ],
+     [
+      43.7,
+      45.78
+     ],
+     [
+      46.1,
+      49.54
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_ruang_kitab",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 14.81
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_berpaling",
+     "badge": "MENOLAK",
+     "mulai": 14.81,
+     "selesai": 21.19
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis_wahyu_turun",
+     "badge": "QS AL-BAQARAH : 89",
+     "label_kartu": "QS AL-BAQARAH · AYAT 89",
+     "mulai": 21.19,
+     "selesai": 50.25
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_masjid",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 50.25,
+     "selesai": 54.48
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 6.07,
+     "isi": "Dua sahabat, *Mu'adz bin Jabal* dan *Bisyr bin Al-Bara'*, mengingatkan mereka:",
+     "lama_ucap": 4.85
+    },
+    {
+     "mulai": 6.07,
+     "selesai": 10.35,
+     "isi": "\"Dulu kalian yang *menceritakan* nabi ini kepada kami,\"",
+     "lama_ucap": 3.14
+    },
+    {
+     "mulai": 10.35,
+     "selesai": 14.81,
+     "isi": "\"bahkan kalian tahu *ciri-cirinya*. Masuklah Islam.\"",
+     "lama_ucap": 3.49
+    },
+    {
+     "mulai": 14.81,
+     "selesai": 18.87,
+     "isi": "Salah satu tokoh mereka, *Sallam bin Misykam*, menjawab:",
+     "lama_ucap": 3.28
+    },
+    {
+     "mulai": 18.87,
+     "selesai": 21.19,
+     "isi": "\"Dia *bukan* nabi yang kami maksud.\"",
+     "lama_ucap": 1.86
+    },
+    {
+     "mulai": 21.65,
+     "selesai": 24.96,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.19
+    },
+    {
+     "mulai": 24.96,
+     "selesai": 28.72,
+     "isi": "\"Dan setelah datang kepada mereka *Al Quran* dari Allah\"",
+     "lama_ucap": 3.2
+    },
+    {
+     "mulai": 28.72,
+     "selesai": 31.97,
+     "isi": "\"yang *membenarkan* apa yang ada pada mereka,\"",
+     "lama_ucap": 2.76
+    },
+    {
+     "mulai": 31.97,
+     "selesai": 35.76,
+     "isi": "\"padahal sebelumnya mereka biasa memohon (kedatangan Nabi)\"",
+     "lama_ucap": 3.31
+    },
+    {
+     "mulai": 35.76,
+     "selesai": 39.04,
+     "isi": "\"untuk mendapat *kemenangan* atas orang-orang kafir,\"",
+     "lama_ucap": 2.88
+    },
+    {
+     "mulai": 39.04,
+     "selesai": 43.6,
+     "isi": "\"maka setelah datang kepada mereka *apa yang telah mereka ketahui*,\"",
+     "lama_ucap": 4.2
+    },
+    {
+     "mulai": 43.6,
+     "selesai": 46.0,
+     "isi": "\"mereka lalu *ingkar* kepadanya.\"",
+     "lama_ucap": 2.08
+    },
+    {
+     "mulai": 46.0,
+     "selesai": 50.14,
+     "isi": "\"Maka *laknat Allah*-lah atas orang-orang yang ingkar itu.\"",
+     "lama_ucap": 3.44
+    },
+    {
+     "mulai": 50.25,
+     "selesai": 54.48,
+     "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
+     "lama_ucap": 3.28
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 40.04,
+   "rekaman": "narasi/asbab-2-089/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_majelis",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 15.77
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_masjid",
+     "badge": "QS AL-BAQARAH : 89",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 15.77,
+     "selesai": 29.34,
+     "ceklis_mulai": [
+      15.77,
+      20.3,
+      24.69
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis_kabah_malam",
+     "mulai": 29.34,
+     "selesai": 40.04,
+     "follow_mulai": 34.73
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.69,
+     "isi": "Para sahabat *Anshar* kemudian bercerita:",
+     "lama_ucap": 2.4
+    },
+    {
+     "mulai": 3.69,
+     "selesai": 8.12,
+     "isi": "\"Dulu kami sering mendengar *ancaman* itu dari mereka.\"",
+     "lama_ucap": 3.14
+    },
+    {
+     "mulai": 8.12,
+     "selesai": 10.89,
+     "isi": "\"Itulah yang membuat kami *cepat beriman*,\"",
+     "lama_ucap": 2.01
+    },
+    {
+     "mulai": 10.89,
+     "selesai": 15.77,
+     "isi": "\"dan *mendahului* mereka mengikuti Rasulullah ﷺ.\"",
+     "lama_ucap": 4.08
+    },
+    {
+     "mulai": 15.77,
+     "selesai": 20.3,
+     "isi": "*Pertama*: terimalah kebenaran, *dari mana pun* datangnya.",
+     "lama_ucap": 3.85
+    },
+    {
+     "mulai": 20.3,
+     "selesai": 24.69,
+     "isi": "*Kedua*: ilmu tanpa *ketundukan* tidak menyelamatkan.",
+     "lama_ucap": 3.79
+    },
+    {
+     "mulai": 24.69,
+     "selesai": 29.34,
+     "isi": "*Ketiga*: hidayah itu *anugerah*, jangan disia-siakan.",
+     "lama_ucap": 4.05
+    },
+    {
+     "mulai": 29.34,
+     "selesai": 34.73,
+     "isi": "Kisah ini diriwayatkan dari *Ibnu 'Abbas*, dalam kitab-kitab *Asbabun Nuzul*.",
+     "lama_ucap": 4.75
+    },
+    {
+     "mulai": 34.73,
+     "selesai": 40.04,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 2.96
+    }
+   ]
+  }
+ ]
+}

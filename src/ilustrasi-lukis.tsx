@@ -5,6 +5,7 @@ import infoBerbalik from '../public/latar-ai/berbalik/info.json';
 import infoShalat1 from '../public/latar-ai/shalat-1/info.json';
 import infoShalat2 from '../public/latar-ai/shalat-2/info.json';
 import infoShalat3 from '../public/latar-ai/shalat-3/info.json';
+import infoBerdebat from '../public/latar-ai/berdebat/info.json';
 
 // Ilustrasi "lukis": latar lukisan AI + tokoh sprite lukisan yang dianimasikan per frame.
 // Adab: Rasulullah ﷺ dan Jibril hanya berupa cahaya; sahabat yang disebut namanya tidak digambarkan;
@@ -21,6 +22,9 @@ const BERBALIK: Lembar = {folder: 'berbalik', info: infoBerbalik};
 const S1: Lembar = {folder: 'shalat-1', info: infoShalat1};
 const S2: Lembar = {folder: 'shalat-2', info: infoShalat2};
 const S3: Lembar = {folder: 'shalat-3', info: infoShalat3};
+// 0: ahli kitab berbicara (hadap kiri), 1: tokoh tua bersedekap (hadap kiri), 2: tokoh tua berbalik pergi,
+// 3: lelaki Arab menjelaskan (hadap kanan), 4: lelaki Arab mendengarkan (hadap kanan)
+const DEBAT: Lembar = {folder: 'berdebat', info: infoBerdebat};
 
 type Gambar = {l: Lembar; i: number};
 
@@ -332,6 +336,71 @@ const AdeganKabahMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, 
   );
 };
 
+
+/* ---------- Adegan kisah QS Al-Baqarah 89 ---------- */
+
+// Yatsrib sebelum Islam: kampung, kebun kurma dan benteng batu (tanpa tokoh)
+const AdeganYatsrib: React.FC<{durasi: number; redup?: boolean; benteng?: boolean}> = ({durasi, redup, benteng}) => (
+  <Panggung
+    latar="yatsrib-benteng" durasi={durasi} redup={redup}
+    zoom={benteng ? [1.0, 1.16] : [1.14, 1.0]} titik={benteng ? '62% 30%' : '50% 45%'} geser={benteng ? [0, 0] : [-14, 14]}
+  >
+    <Cahaya x={980} y={260} r={420} warna="#FFE2A8" kuat={0.5} />
+    <Burung y={300} dari={benteng ? 200 : 0} />
+    <Butiran jumlah={16} atas={700} bawah={1300} />
+  </Panggung>
+);
+
+// "Akan datang seorang nabi": seorang ahli kitab berbicara kepada lelaki Arab (wajah tertutup bayangan)
+const AdeganJanjiNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const bicara = 4 * Math.sin(f / 7);
+  return (
+    <Panggung latar="yatsrib-benteng" durasi={durasi} redup={redup} zoom={[1.04, 1.1]} titik="50% 60%">
+      <Cahaya x={540} y={520} r={420} warna="#FFE7B8" kuat={0.35} />
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 4}, mulai: 0}]} x={300} y={1215} skala={0.5} jangkar="tengah" />
+      <div style={{position: 'absolute', left: 0, top: bicara * 0.4, width: 1080, height: 1920}}>
+        <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={760} y={1215} skala={0.5} jangkar="tengah" />
+      </div>
+      <Butiran jumlah={14} atas={700} bawah={1250} />
+    </Panggung>
+  );
+};
+
+// Menolak: lelaki Arab mengajak, tokoh tua bersedekap lalu berbalik pergi
+const AdeganBerpaling: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const balik = Math.round(Math.min(durasi * 0.45, 75));
+  const pergi = interpolate(f, [balik, balik + 120], [0, 170], klem);
+  const pudar = interpolate(f, [balik + 60, balik + 140], [1, 0.25], klem);
+  return (
+    <Panggung latar="yatsrib-benteng" durasi={durasi} redup={redup} zoom={[1.06, 1.1]} titik="50% 60%">
+      <Cahaya x={540} y={520} r={420} warna="#FFE7B8" kuat={0.3} />
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 3}, mulai: 0}]} x={300} y={1215} skala={0.5} jangkar="tengah" />
+      <div style={{position: 'absolute', left: pergi, top: 0, width: 1080, height: 1920, opacity: pudar}}>
+        <TokohUrutan
+          urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}, {g: {l: DEBAT, i: 2}, mulai: balik}]}
+          x={760} y={1215} skala={0.5} jangkar="tengah" cermin={f >= balik}
+        />
+      </div>
+      <Butiran jumlah={12} atas={700} bawah={1250} />
+    </Panggung>
+  );
+};
+
+// Ruang ilmu: gulungan kitab di atas rehal, cahaya jendela dan pelita
+const AdeganRuangKitab: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const kedip = 0.75 + 0.15 * Math.sin(f / 3.3) + 0.08 * Math.sin(f / 1.7);
+  return (
+    <Panggung latar="ruang-kitab" durasi={durasi} redup={redup} zoom={[1.0, 1.1]} titik="45% 58%">
+      <Cahaya x={250} y={250} r={300} warna="#FFE6B0" kuat={0.55} />
+      <Cahaya x={985} y={1120} r={150} warna="#FFC870" kuat={kedip} denyut={0} />
+      <Butiran jumlah={28} atas={150} bawah={1100} ukuran={4} />
+    </Panggung>
+  );
+};
+
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
     case 'lukis_baitul_maqdis':
@@ -350,6 +419,16 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganShaf durasi={durasi} redup={redup} />;
     case 'lukis_masjid':
       return <AdeganMasjid durasi={durasi} redup={redup} />;
+    case 'lukis_yatsrib':
+      return <AdeganYatsrib durasi={durasi} redup={redup} />;
+    case 'lukis_yatsrib_benteng':
+      return <AdeganYatsrib durasi={durasi} redup={redup} benteng />;
+    case 'lukis_janji_nabi':
+      return <AdeganJanjiNabi durasi={durasi} redup={redup} />;
+    case 'lukis_berpaling':
+      return <AdeganBerpaling durasi={durasi} redup={redup} />;
+    case 'lukis_ruang_kitab':
+      return <AdeganRuangKitab durasi={durasi} redup={redup} />;
     case 'lukis_kabah_malam':
       return <AdeganKabahMalam durasi={durasi} redup={redup} />;
     default:

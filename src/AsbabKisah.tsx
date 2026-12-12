@@ -54,6 +54,7 @@ type Kisah = {
   sumber_kisah: string;
   qari: string;
   mode_bacaan?: string;
+  keterangan_bacaan?: string;
   arab: string;
   pelajaran: string[];
   arab_penutup: string;
@@ -1104,7 +1105,7 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part; data: Kisah}> = ({a, p, data}) =>
               <AyatBerbunyi kata={kata} bacaan={p.bacaan} mulaiAdegan={a.mulai} />
             </div>
             <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 28, color: '#9C8466', marginTop: 14}}>
-              {data.mode_bacaan === 'terjemah' ? 'Dibacakan terjemah maknanya' : `Murattal: ${data.qari}`}
+              {data.mode_bacaan === 'terjemah' ? data.keterangan_bacaan ?? 'Dibacakan terjemah maknanya' : `Murattal: ${data.qari}`}
             </div>
           </Kartu>
         </>
