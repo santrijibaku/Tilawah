@@ -1,0 +1,144 @@
+"""Susun video Safinatun Najah dari naskah + suara ElevenLabs.
+
+  python3 scripts/tambah_safinah.py naskah/safinah-01.json [naskah/safinah-02.json ...]
+
+Butuh di public/narasi/safinah-<id>/:
+  narasi.mp3  terjemah (Maulana), urutan kalimat: judul, pembuka, poin..., simpan, bagikan
+  arab.mp3    bacaan matan Arab (Abu Hassan)
+  waktu.json  timestamp per kalimat & per kata (lihat safinah-01)
+
+Hasil:
+  narasi-lengkap.mp3  judul -> bacaan Arab -> terjemah per poin -> penutup,
+                      jeda antar kalimat dirapatkan supaya video < 59 detik
+  src/safinah.json    entri "video" (waktu adegan, waktu kata Arab, waktu poin)
+"""
+import json, subprocess, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "src" / "safinah.json"
+SR = 44100
+AWAL = 0.35          # diam sebelum kalimat pertama
+JEDA = 0.6           # diam antar kalimat terjemah
+JEDA_PENUTUP = 0.3   # antara "Simpan video ini," dan "dan bagikan ..."
+ARAB_SEBELUM, ARAB_SESUDAH = 0.45, 0.7
+EKOR = 1.8           # setelah kata terakhir (kartu profil tetap tampil)
+PAD_A, PAD_B = 0.12, 0.18  # potongan suara sedikit melebar dari batas kata
+MAKS = 59.0
+
+
+def durasi(f):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]))
+
+
+def buat(spec):
+    vid = spec["id"]
+    folder = ROOT / f"public/narasi/safinah-{vid}"
+    w = json.loads((folder / "waktu.json").read_text(encoding="utf-8"))
+    kal = {k["id"]: k for k in w["kalimat"]}
+    n_poin = len(spec["terjemah"]["poin"])
+    urut = ["judul", "pembuka"] + [f"poin{i + 1}" for i in range(n_poin)] + ["simpan", "bagikan"]
+    assert [k["id"] for k in w["kalimat"]] == urut, f"urutan kalimat waktu.json harus {urut}"
+    lama_narasi = durasi(folder / "narasi.mp3")
+    lama_arab = durasi(folder / "arab.mp3")
+
+    # susun potongan: (sumber, dari, sampai) atau ("diam", lama)
+    potong, t, waktu = [("diam", AWAL)], AWAL, {}
+    for i, nama in enumerate(urut):
+        k = kal[nama]
+        a = max(0.0, k["mulai"] - PAD_A)
+        b = min(lama_narasi, k["selesai"] + PAD_B)
+        potong.append(("narasi", a, b))
+        geser = t - a  # waktu narasi -> waktu video
+        waktu[nama] = {"mulai": round(k["mulai"] + geser, 2),
+                       "selesai": round(k["selesai"] + geser, 2),
+                       "kata": [round(x[1] + geser, 2) for x in k["kata"]]}
+        t += b - a
+        if nama == "judul":
+            potong.append(("diam", ARAB_SEBELUM))
+            t += ARAB_SEBELUM
+            arab_mulai = t
+            potong.append(("arab", 0.0, lama_arab))
+            t += lama_arab
+            potong.append(("diam", ARAB_SESUDAH))
+            t += ARAB_SESUDAH
+        elif nama == "simpan":
+            potong.append(("diam", JEDA_PENUTUP))
+            t += JEDA_PENUTUP
+        elif nama != "bagikan":
+            potong.append(("diam", JEDA))
+            t += JEDA
+    total = round(waktu["bagikan"]["selesai"] + EKOR, 2)
+    assert total <= MAKS, f"video {vid}: {total} dtk, lebih dari {MAKS}. Pecah jadi beberapa bagian."
+
+    # gabungkan dengan ffmpeg
+    masuk, filt, label = ["-i", str(folder / "narasi.mp3"), "-i", str(folder / "arab.mp3")], [], []
+    for j, p in enumerate(potong):
+        if p[0] == "diam":
+            filt.append(f"anullsrc=r={SR}:cl=mono,atrim=0:{p[1]:.3f}[p{j}]")
+        else:
+            src = 0 if p[0] == "narasi" else 1
+            vol = ",volume=1.15" if src == 1 else ""
+            filt.append(f"[{src}:a]atrim={p[1]:.3f}:{p[2]:.3f},asetpts=N/SR/TB,aresample={SR},aformat=channel_layouts=mono{vol}[p{j}]")
+        label.append(f"[p{j}]")
+    filt.append(f"{''.join(label)}concat=n={len(label)}:v=0:a=1[out]")
+    hasil = folder / "narasi-lengkap.mp3"
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", *masuk, "-filter_complex", ";".join(filt),
+                           "-map", "[out]", "-c:a", "libmp3lame", "-q:a", "2", str(hasil)])
+
+    arab_kata = [round(arab_mulai + x[1], 2) for x in w["arab"]["kata"]]
+    akhir_judul = waktu["pembuka"]["mulai"]
+    v = {
+        **{k: spec[k] for k in ("id", "nomor", "bagian", "judul", "judul_arab", "arab", "terjemah")},
+        "jumlah_bagian": spec.get("jumlah_bagian"),
+        "nomor_poin_awal": spec.get("nomor_poin_awal", 1),
+        "durasi": total,
+        "rekaman": f"narasi/safinah-{vid}/narasi-lengkap.mp3",
+        "adegan": {
+            "judul": [0.0, round(arab_mulai - 0.25, 2)],
+            "matan": [round(arab_mulai - 0.25, 2), round(akhir_judul - 0.1, 2)],
+            "daftar": [round(akhir_judul - 0.1, 2), round(waktu["simpan"]["mulai"] - 0.15, 2)],
+            "penutup": [round(waktu["simpan"]["mulai"] - 0.15, 2), total],
+        },
+        "follow_mulai": round(waktu["bagikan"]["mulai"] - 0.1, 2),
+        "bacaan_arab": {"mulai": round(arab_mulai, 2), "selesai": round(arab_mulai + w["arab"]["selesai"], 2), "kata": arab_kata},
+        "waktu_pembuka": [waktu["pembuka"]["mulai"], waktu["pembuka"]["selesai"]],
+        "waktu_poin": [[waktu[f"poin{i + 1}"]["mulai"], waktu[f"poin{i + 1}"]["selesai"]] for i in range(n_poin)],
+        "teks": [
+            {"mulai": round(waktu["simpan"]["mulai"] - 0.15, 2), "selesai": round(waktu["bagikan"]["mulai"] - 0.1, 2),
+             "isi": "*Simpan* video ini,", "lama_ucap": round(waktu["simpan"]["selesai"] - waktu["simpan"]["mulai"], 2)},
+            {"mulai": round(waktu["bagikan"]["mulai"] - 0.1, 2), "selesai": total,
+             "isi": "dan *bagikan* ke orang yang kamu sayang.", "lama_ucap": round(waktu["bagikan"]["selesai"] - waktu["bagikan"]["mulai"], 2)},
+        ],
+        "suara": {"narasi": w["sumber_narasi"], "arab": w["sumber_arab"]},
+        "terjemah_perlu_diperiksa": True,
+        "naskah_perlu_diperiksa": spec.get("naskah_perlu_diperiksa", True),
+        "perlu_diperiksa": spec.get("perlu_diperiksa", False),
+        "catatan_naskah": spec.get("catatan_naskah", []),
+    }
+    if spec.get("catatan_periksa"):
+        v["catatan_periksa"] = spec["catatan_periksa"]
+    n_kata = sum(len(x.split()) for x in [spec["arab"]["fasal"], spec["arab"]["pembuka"], *spec["arab"]["poin"]])
+    assert n_kata == len(arab_kata), f"{n_kata} kata Arab di naskah vs {len(arab_kata)} timestamp"
+    return v
+
+
+def main():
+    d = json.loads(DATA.read_text(encoding="utf-8"))
+    d.setdefault("video", [])
+    for f in sys.argv[1:]:
+        spec = json.loads(Path(f).read_text(encoding="utf-8"))
+        v = buat(spec)
+        p = next(x for x in d["pembahasan"] if x["nomor"] == v["nomor"])
+        v["bab"], v["nama_bab"], v["nomor_bab"] = p["bab"], p["nama_bab"], p["nomor_bab"]
+        if p.get("perlu_diperiksa"):
+            v["perlu_diperiksa"] = True
+            v.setdefault("catatan_periksa", p["catatan_periksa"])
+        d["video"] = [x for x in d["video"] if x["id"] != v["id"]] + [v]
+        d["video"].sort(key=lambda x: (x["nomor"], x["bagian"] or 0))
+        print(f"safinah-{v['id']}: {v['durasi']} dtk, adegan {v['adegan']}")
+    DATA.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

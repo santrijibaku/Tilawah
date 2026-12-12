@@ -90,13 +90,13 @@ const pecah = (isi: string) => {
 };
 
 // Warna hex -> rgba, supaya teks redup tanpa 'opacity' (opacity per kata bikin kedip saat render)
-const alfa = (hex: string, a: number) => {
+export const alfa = (hex: string, a: number) => {
   const h = hex.replace('#', '').slice(0, 6);
   const n = parseInt(h, 16);
   return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a.toFixed(3)})`;
 };
 
-const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({isi, durasi, lamaUcap}) => {
+export const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number; top?: number}> = ({isi, durasi, lamaUcap, top = 1420}) => {
   const f = useCurrentFrame();
   const kata = pecah(isi);
   // Ikuti kecepatan ucapan narator bila diketahui
@@ -106,7 +106,7 @@ const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({is
     <div
       style={{
         position: 'absolute',
-        top: 1420,
+        top,
         left: 110,
         right: 110,
         textAlign: 'center',
@@ -981,9 +981,9 @@ const TeksArabBerbunyi: React.FC<{teks: string; arab?: {mulai: number; selesai: 
 // Teks Arab panjang diperkecil supaya kartu tetap muat
 const ukuranArab = (panjang: number) => (panjang <= 45 ? 92 : panjang <= 90 ? 74 : panjang <= 140 ? 60 : 52);
 
-const munculKartu = (f: number, fps: number) => spring({frame: f - 4, fps, config: {damping: 16}});
+export const munculKartu = (f: number, fps: number) => spring({frame: f - 4, fps, config: {damping: 16}});
 
-const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> = ({label, children, top = 200}) => {
+export const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> = ({label, children, top = 200}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const m = munculKartu(f, fps);
@@ -1112,7 +1112,7 @@ const Merek: React.FC = () => (
   </div>
 );
 
-const Masuk: React.FC<{children: React.ReactNode}> = ({children}) => {
+export const Masuk: React.FC<{children: React.ReactNode}> = ({children}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
   return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;

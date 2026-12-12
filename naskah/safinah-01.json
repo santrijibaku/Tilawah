@@ -1,0 +1,44 @@
+{
+ "id": "01",
+ "nomor": 1,
+ "bagian": null,
+ "judul": "Rukun Islam",
+ "judul_arab": "أَرْكَانُ الْإِسْلَامِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "أَرْكَانُ الْإِسْلَامِ خَمْسَةٌ:",
+  "poin": [
+   "شَهَادَةُ أَنْ لَا إِلٰهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ",
+   "إِقَامُ الصَّلَاةِ",
+   "إِيتَاءُ الزَّكَاةِ",
+   "صَوْمُ رَمَضَانَ",
+   "حَجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin hlm. 1-2 (teks PDF rusak hurufnya tetapi kata-katanya terbaca sama).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Rukun Islam ada lima, yaitu:",
+  "poin": [
+   "Bersaksi bahwa tiada tuhan selain Allah ﷻ dan Nabi Muhammad ﷺ adalah utusan-Nya.",
+   "Mendirikan sholat.",
+   "Menunaikan zakat.",
+   "Puasa Ramadhan.",
+   "Ibadah haji ke Baitullah bagi yang mampu melaksanakannya."
+  ],
+  "ucapan_poin": [
+   "Satu. Bersaksi bahwa tiada tuhan selain Allah subhanahu wa ta'ala, dan Nabi Muhammad shallallahu 'alaihi wasallam adalah utusan-Nya.",
+   "Dua. Mendirikan sholat.",
+   "Tiga. Menunaikan zakat.",
+   "Empat. Puasa Ramadhan.",
+   "Lima. Ibadah haji ke Baitullah bagi yang mampu melaksanakannya."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi (PDF hlm. 2). Dua perubahan tampilan: (1) '(lima waktu)' pada poin 2 dibuang karena tambahan penerjemah, tidak ada di matan Arab (إقام الصلاة); (2) 'Subhaanahu wa Ta'aala' dan 'Sholalloohu 'Alayhi wa Sallam' ditulis sebagai ﷻ dan ﷺ di layar, tetapi tetap dibaca lengkap oleh narator.",
+  "Muqaddimah kitab (basmalah, hamdalah, shalawat) tidak dimasukkan karena bukan bagian pembahasan no. 1."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false
+}

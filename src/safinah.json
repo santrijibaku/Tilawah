@@ -1,0 +1,1957 @@
+{
+ "_catatan": "Terjemah matan Safinatun Najah. Diekstrak otomatis oleh scripts/ekstrak_safinah.py. SEMUA terjemah wajib diperiksa ustadz sebelum ditayangkan.",
+ "kitab": "Safinatun Najah (سفينة النجاة)",
+ "penulis": "Syekh Salim bin Sumair al-Hadhrami",
+ "terjemah": "Abu Razin Al Batawi (Maktabah Ar Razin, Cetakan I, Mei 2011)",
+ "sumber_terjemah": "https://archive.org/download/Kitab_Terjemahan/TerjemahMatanSafiinatunNajaah.pdf",
+ "izin_terjemah": "Maktabah Ar Razin: boleh diperbanyak sebagian/seluruhnya selama bukan untuk tujuan komersil (halaman hak cipta PDF).",
+ "catatan_kaki_dibuang": [
+  "1 Makna Muwalah (terus menerus) adalah seseorang tidak boleh menunda dalam membasuh anggota wudhu sampai",
+  "2 Daimul hadats: orang-orang yang punya penyakit dengan sistem pengeluaran tubuhnya sehingga terus menerus",
+  "3 Orang kafir yang memerangi kaum muslimin",
+  "5 Waktu shalat Shubuh: Dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.",
+  "4 Menysaratkan berhenti shalat dengan suatu kondisi. Seperti ucapan seseorang: “Jika ada yang datang, aku akan",
+  "5 Contohnya jika seseorang ingin melaksanakn shalat maghrib setelah masuk waktu shalat isya (jamak takhir) maka ia"
+ ],
+ "bab": [
+  {
+   "bab": "I",
+   "nama": "Pendahuluan",
+   "keterangan": "Rukun Islam dan Rukun Iman",
+   "jumlah": 3
+  },
+  {
+   "bab": "II",
+   "nama": "Thaharah",
+   "keterangan": "Bersuci",
+   "jumlah": 18
+  },
+  {
+   "bab": "III",
+   "nama": "Shalat",
+   "keterangan": "Shalat",
+   "jumlah": 28
+  },
+  {
+   "bab": "IV",
+   "nama": "Jenazah",
+   "keterangan": "Jenazah",
+   "jumlah": 7
+  },
+  {
+   "bab": "V",
+   "nama": "Zakat",
+   "keterangan": "Zakat",
+   "jumlah": 1
+  },
+  {
+   "bab": "VI",
+   "nama": "Puasa",
+   "keterangan": "Puasa",
+   "jumlah": 8
+  }
+ ],
+ "pembahasan": [
+  {
+   "nomor": 1,
+   "bab": "I",
+   "nama_bab": "Pendahuluan",
+   "nomor_bab": 1,
+   "judul": "Rukun Islam",
+   "judul_pdf": "Pembahasan Pertama: Rukun Islam",
+   "blok": [
+    {
+     "teks": [
+      "Rukun Islam ada lima, yaitu:"
+     ],
+     "poin": [
+      "Bersaksi bahwa tiada tuhan selain Allah Subhaanahu wa Ta’aala dan Nabi Muhammad Sholalloohu ‘Alayhi wa Sallam adalah utusanNya.",
+      "Mendirikan sholat (lima waktu).",
+      "Menunaikan zakat.",
+      "Puasa Ramadhan.",
+      "Ibadah haji ke baitullah bagi yang mampu melaksanakannya."
+     ]
+    }
+   ],
+   "terjemah_asli": "Rukun Islam ada lima, yaitu:\n1. Bersaksi bahwa tiada tuhan selain Allah Subhaanahu wa Ta’aala dan Nabi Muhammad Sholalloohu\n‘Alayhi wa Sallam adalah utusanNya.\n2. Mendirikan sholat (lima waktu).\n3. Menunaikan zakat.\n4. Puasa Ramadhan.\n5. Ibadah haji ke baitullah bagi yang mampu melaksanakannya.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 2,
+   "bab": "I",
+   "nama_bab": "Pendahuluan",
+   "nomor_bab": 2,
+   "judul": "Rukun Iman",
+   "judul_pdf": "Pembahasan Kedua: Rukun Iman",
+   "blok": [
+    {
+     "teks": [
+      "Rukun iman ada enam, yaitu:"
+     ],
+     "poin": [
+      "Beriman kepada Allah Subhaanahu wa Ta’aala.",
+      "Beriman kepada Mala’ikat",
+      "Beriman dengan semua kitab-kitab suci.",
+      "Beriman dengan semua Rasul.",
+      "Beriman dengan hari kiamat.",
+      "Beriman dengan ketentuan baik dan buruknya dari Alloh Subhaanahu wa Ta’aala."
+     ]
+    }
+   ],
+   "terjemah_asli": "Rukun iman ada enam, yaitu:\n1. Beriman kepada Allah Subhaanahu wa Ta’aala.\n2. Beriman kepada Mala’ikat\n3. Beriman dengan semua kitab-kitab suci.\n4. Beriman dengan semua Rasul.\n5. Beriman dengan hari kiamat.\n6. Beriman dengan ketentuan baik dan buruknya dari Alloh Subhaanahu wa Ta’aala.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 3,
+   "bab": "I",
+   "nama_bab": "Pendahuluan",
+   "nomor_bab": 3,
+   "judul": "Makna “Laa Ilaaha Illallah”",
+   "judul_pdf": "Pembahasan Ketiga: Makna “Laa Ilaaha Illallah”",
+   "blok": [
+    {
+     "teks": [
+      "Adapun arti “La ilaha illah”, yaitu: Tidak ada Tuhan yang berhak disembah dalam kenyataan selain Alloh."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Adapun arti “La ilaha illah”, yaitu: Tidak ada Tuhan yang berhak disembah dalam kenyataan selain\nAlloh.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 4,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 1,
+   "judul": "Tanda-tanda Baligh",
+   "judul_pdf": "Pembahasan Pertama: Tanda-tanda Baligh",
+   "blok": [
+    {
+     "teks": [
+      "Tanda-tanda baligh ada tiga, yaitu:"
+     ],
+     "poin": [
+      "Usia telah mencapai 15 tahun bagi laki-laki atau perempuan",
+      "Bermimpi (junub) bagi laki-laki dan perempuan ketika melewati umur sembilan tahun.",
+      "Keluar darah haidh bagi perempuan sesudah berumur sembilan tahun."
+     ]
+    }
+   ],
+   "terjemah_asli": "Tanda-tanda baligh ada tiga, yaitu:\n1. Usia telah mencapai 15 tahun bagi laki-laki atau perempuan\n2. Bermimpi (junub) bagi laki-laki dan perempuan ketika melewati umur sembilan tahun.\n3. Keluar darah haidh bagi perempuan sesudah berumur sembilan tahun .",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 5,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 2,
+   "judul": "Syarat Menggunakan Batu untuk Beristinja",
+   "judul_pdf": "Pembahasan Kedua: Syarat Menggunakan Batu untuk Beristinja",
+   "blok": [
+    {
+     "teks": [
+      "Syarat dipebolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:"
+     ],
+     "poin": [
+      "Menggunakan tiga batu.",
+      "Mensucikan tempat keluar najis dengan batu tersebut.",
+      "Najis tersebut tidak kering.",
+      "Najis tersebut tidak berpindah.",
+      "Tempat istinja tersebut tidak terkena benda yang lain sekalipun tidak najis.",
+      "Najis tersebut tidak berpindah tempat istinja (lubang kemaluan belakang dan kepala kemaluan depan).",
+      "Najis tersebut tidak terkena air.",
+      "Batu yang digunakan harus suci."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat dipebolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:\n1. Menggunakan tiga batu.\n2. Mensucikan tempat keluar najis dengan batu tersebut.\n3. Najis tersebut tidak kering.\n4. Najis tersebut tidak berpindah.\n5. Tempat istinja tersebut tidak terkena benda yang lain sekalipun tidak najis.\n6. Najis tersebut tidak berpindah tempat istinja (lubang kemaluan belakang dan kepala kemaluan\ndepan) .\n7. Najis tersebut tidak terkena air .\n8. Batu yang digunakan harus suci.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 6,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 3,
+   "judul": "Rukum Wudhu",
+   "judul_pdf": "Pembahasan Ketiga: Rukum Wudhu",
+   "blok": [
+    {
+     "teks": [
+      "Rukun wudhu ada enam, yaitu:"
+     ],
+     "poin": [
+      "Niat.",
+      "Membasuh muka",
+      "Membasuh kedua tangan sampai siku.",
+      "Menyapu sebagian kepala.",
+      "Membasuh kedua kaki sampai mata kaki",
+      "Tertib."
+     ]
+    }
+   ],
+   "terjemah_asli": "Rukun wudhu ada enam, yaitu:\n1. Niat.\n2. Membasuh muka\n3. Membasuh kedua tangan sampai siku.\n4. Menyapu sebagian kepala.\n5. Membasuh kedua kaki sampai mata kaki\n6. Tertib.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 7,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 4,
+   "judul": "Niat Wudhu",
+   "judul_pdf": "Pembahasan Keempat: Niat Wudhu",
+   "blok": [
+    {
+     "teks": [
+      "Niat adalah menyengaja di dalam hati (untuk melakukan) suatu perbuatan bersamaan ketika melakukannya. Adapun mengucapkan niat tersebut hukumnya sunnah, dan waktunya ketika pertama kali membasuh sebagian muka.",
+      "Adapun tertib yang dimaksud adalah tidak mendahulukan satu anggota wudhu terhadap anggota wudhu yag lain."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Niat adalah menyengaja di dalam hati (untuk melakukan) suatu perbuatan bersamaan ketika\nmelakukannya. Adapun mengucapkan niat tersebut hukumnya sunnah, dan waktunya ketika pertama\nkali membasuh sebagian muka.\nAdapun tertib yang dimaksud adalah tidak mendahulukan satu anggota wudhu terhadap anggota wudhu\nyag lain.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 8,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 5,
+   "judul": "Macam-macam Air",
+   "judul_pdf": "Pembahasan Kelima: Macam-macam Air",
+   "blok": [
+    {
+     "teks": [
+      "Air ada dua macam; Air yang sedikit dan air yang banyak. Air yang sedikit adalah air yang kurang dari dua qullah dan air yang banyak adalah yang sampai dua qullah atau lebih.",
+      "Air yang sedikit akan menjadi najis jika kejatuhan najis kedalamnya, sekalipun tidak berubah. Adapun air yang banyak maka tdak akan menjadi najis kecuali air tersebut telah berubah rasa, warna atau baunya."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Air ada dua macam; Air yang sedikit dan air yang banyak. Air yang sedikit adalah air yang kurang dari\ndua qullah dan air yang banyak adalah yang sampai dua qullah atau lebih.\nAir yang sedikit akan menjadi najis jika kejatuhan najis kedalamnya, sekalipun tidak berubah. Adapun\nair yang banyak maka tdak akan menjadi najis kecuali air tersebut telah berubah rasa, warna atau\nbaunya.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 9,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 6,
+   "judul": "Sebab-sebab yang mewajibkan mandi",
+   "judul_pdf": "Pembahasan Keenam : Sebab-sebab yang mewajibkan mandi",
+   "blok": [
+    {
+     "teks": [
+      "Perkara yang mewajibkan mandi ada enam, yaitu:"
+     ],
+     "poin": [
+      "Memasukkan kepala kemaluan (laki-laki) ke dalam farji (kemaluan perempuan).",
+      "Keluar air mani.",
+      "Keluar darah haidh (datang bulan).",
+      "Keluar darah nifas (darah yang keluar setelah melahirkan).",
+      "Melahirkan.",
+      "Meninggal dunia,"
+     ]
+    }
+   ],
+   "terjemah_asli": "Perkara yang mewajibkan mandi ada enam, yaitu:\n1- Memasukkan kepala kemaluan (laki-laki) ke dalam farji (kemaluan perempuan).\n2- Keluar air mani.\n3- Keluar darah haidh (datang bulan).\n4- Keluar darah nifas (darah yang keluar setelah melahirkan).\n5- Melahirkan.\n6- Meninggal dunia,",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 10,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 7,
+   "judul": "Rukun mandi",
+   "judul_pdf": "Pembahasan Ketujuh: Rukun mandi",
+   "blok": [
+    {
+     "teks": [
+      "Kewajiban dalam mandi wajib ada dua, yaitu:"
+     ],
+     "poin": [
+      "Niat mandi wajib.",
+      "Meratakan air ke seluruh bagian tubuh dengan sempurna."
+     ]
+    }
+   ],
+   "terjemah_asli": "Kewajiban dalam mandi wajib ada dua, yaitu:\n1- Niat mandi wajib.\n2- Meratakan air ke seluruh bagian tubuh dengan sempurna.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 11,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 8,
+   "judul": "Syarat Sah Wudhu",
+   "judul_pdf": "Pembahasan Kedelapan: Syarat Sah Wudhu",
+   "blok": [
+    {
+     "teks": [
+      "Syarat– Syarat Wudhu’ ada sepuluh, yaitu:"
+     ],
+     "poin": [
+      "Islam.",
+      "Tamyiz (cukup umur dan ber’akal).",
+      "Suci dari haidh dan nifas.",
+      "Bersih dari segala sesuatu yang bisa menghalangi sampainya air ke kulit.",
+      "Tidak ada sesuatu disalah satu anggota wudhu’ yang merubah keaslian air.",
+      "Mengetahui bahwa hukum wudhu’ tersebut adalah wajib.",
+      "Tidak boleh beri’tiqad (berkeyakinan) bahwa salah satu dari fardhu–fardhu wudhu’ hukumnya sunnah (tidak wajib).",
+      "Kesucian air wudhu’ tersebut.",
+      "Masuk waktu sholat yang dikerjakan.",
+      "Terus menerus Dua syarat terakhir ini khusus untuk da’im al-hadats.2"
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat– Syarat Wudhu` ada sepuluh, yaitu:\n1- Islam.\n2- Tamyiz (cukup umur dan ber’akal).\n3- Suci dari haidh dan nifas.\n4- Bersih dari segala sesuatu yang bisa menghalangi sampainya air ke kulit.\n5- Tidak ada sesuatu disalah satu anggota wudhu` yang merubah keaslian air.\n6- Mengetahui bahwa hukum wudhu` tersebut adalah wajib.\n7- Tidak boleh beri`tiqad (berkeyakinan) bahwa salah satu dari fardhu–fardhu wudhu` hukumnya\nsunnah (tidak wajib).\n8- Kesucian air wudhu` tersebut.\n9- Masuk waktu sholat yang dikerjakan.\n10- Terus menerus1\nDua syarat terakhir ini khusus untuk da`im al-hadats.2",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 12,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 9,
+   "judul": "Pembatal Wudhu",
+   "judul_pdf": "Pembahasan Kesembilan: Pembatal Wudhu",
+   "blok": [
+    {
+     "teks": [
+      "Perkara yang membatalkan wudhu’ ada empat, yaitu:"
+     ],
+     "poin": [
+      "Apa bila keluar sesuatu dari salah satu dari dua alat kelamin; depan (qubul) belakang (dubur)seperti angin dan lainnya, kecuali air mani.",
+      "Hilang akal seperti tidur dan lain lain, kecuali tidur dalam keadaan duduk yang mantap dengan merapatkan duduknya ke tanah.",
+      "Bersentuhan antara kulit laki–laki dengan kulit perempuan dewasa yang bukan muhrim tanpa ada penghalang.",
+      "Menyentuh kemaluan atau menyentuh bundaran dubur dengan telapak tangan atau telapak jarinya. anggota wudhu yang dibasuh sebelumnya mengering (pent.) berhadats. (pent.) ][TERJEMAH MATAN SAFIINATUN NAJAAH"
+     ]
+    }
+   ],
+   "terjemah_asli": "Perkara yang membatalkan wudhu` ada empat, yaitu:\n1- Apa bila keluar sesuatu dari salah satu dari dua alat kelamin; depan (qubul) belakang (dubur)seperti\nangin dan lainnya, kecuali air mani.\n2- Hilang akal seperti tidur dan lain lain, kecuali tidur dalam keadaan duduk yang mantap dengan\nmerapatkan duduknya ke tanah.\n3- Bersentuhan antara kulit laki–laki dengan kulit perempuan dewasa yang bukan muhrim tanpa ada\npenghalang.\n4- Menyentuh kemaluan atau menyentuh bundaran dubur dengan telapak tangan atau telapak jarinya.\nanggota wudhu yang dibasuh sebelumnya mengering (pent.)\nberhadats. (pent.)\n][TERJEMAH MATAN SAFIINATUN NAJAAH",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 13,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 10,
+   "judul": "Perbuatan yang tidak boleh dilakukan dalam keadaan berhadats",
+   "judul_pdf": "Pembahasan Kesepuluh: Perbuatan yang tidak boleh dilakukan dalam keadaan berhadats",
+   "blok": [
+    {
+     "teks": [
+      "Orang yang batal wudhunya (hadats kecil), dilarang melakukan empat hal berikut:"
+     ],
+     "poin": [
+      "Shalat.",
+      "Thowaaf (keliling ka’bah tujuh kali).",
+      "Menyentuh Mushaf Al-Qur’an",
+      "Membawa Mushaf Al Qur'an"
+     ]
+    },
+    {
+     "teks": [
+      "Orang yang junub (hadats besar) dilarang untuk melakukan enam hal berikut:"
+     ],
+     "poin": [
+      "Sholat.",
+      "Thowaaf.",
+      "Menyentuh Mushaf Al Qur’an.",
+      "Membawa Mushaf Al Qur'an",
+      "Berdiam diri (I'tikaf) di Masjid.",
+      "Membaca Al Qur'an."
+     ]
+    },
+    {
+     "teks": [
+      "Wanita yang sedang haid tidak boleh melakukan sepuluh hal berikut:"
+     ],
+     "poin": [
+      "Sholat.",
+      "Thowaaf.",
+      "Menyentuh Mushaf Al-Qur’an.",
+      "Membawa Mushaf Al-Qur’an.",
+      "Berdiam diri (I'tikaf) di Masjid",
+      "Membaca Al Qur'an",
+      "Puasa",
+      "Cerai",
+      "Berjalan di dalam masjid – jika ia takut akan mengotorinya",
+      "Bersenang – senang dengan isteri di antara pusar dan lutut."
+     ]
+    }
+   ],
+   "terjemah_asli": "Orang yang batal wudhunya (hadats kecil), dilarang melakukan empat hal berikut:\n1- Shalat.\n2- Thowaaf (keliling ka`bah tujuh kali).\n3- Menyentuh Mushaf Al-Qur`an\n4. Membawa Mushaf Al Qur'an\nOrang yang junub (hadats besar) dilarang untuk melakukan enam hal berikut:\n1- Sholat.\n2- Thowaaf.\n3- Menyentuh Mushaf Al Qur`an.\n4- Membawa Mushaf Al Qur'an\n5- Berdiam diri (I'tikaf) di Masjid.\n6- Membaca Al Qur'an.\nWanita yang sedang haid tidak boleh melakukan sepuluh hal berikut:\n1- Sholat.\n2- Thowaaf.\n3- Menyentuh Mushaf Al-Qur`an.\n4- Membawa Mushaf Al-Qur`an.\n5- Berdiam diri (I'tikaf) di Masjid\n6- Membaca Al Qur'an\n7- Puasa\n8- Cerai\n9- Berjalan di dalam masjid – jika ia takut akan mengotorinya\n10- Bersenang – senang dengan isteri di antara pusar dan lutut.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 14,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 11,
+   "judul": "Kondisi yang dibolehkan tayammum",
+   "judul_pdf": "Pembahasan Kesebelas: Kondisi yang dibolehkan tayammum",
+   "blok": [
+    {
+     "teks": [
+      "Sebab – Sebab yang membolehkan tayammum ada tiga hal, yaitu:"
+     ],
+     "poin": [
+      "Tidak ada air untuk berwudhu’.",
+      "Ada penyakit yang mengakibatkan tidak boleh memakai air.",
+      "Ada air hanya sekedar mencukupi kebutuhan minum manusia atau binatang yang Muhtaram (yang dihormati)."
+     ]
+    },
+    {
+     "teks": [
+      "Manusia atau hewan yang tidak dihormati ada enam macam, yaitu:"
+     ],
+     "poin": [
+      "Orang yang meninggalkan sholat wajib.",
+      "Orang yang sudah menikah yang berzina",
+      "Murtad.",
+      "Kafir Harby",
+      "Anjing liar.",
+      "Babi."
+     ]
+    }
+   ],
+   "terjemah_asli": "Sebab – Sebab yang membolehkan tayammum ada tiga hal, yaitu:\n1- Tidak ada air untuk berwudhu`.\n2- Ada penyakit yang mengakibatkan tidak boleh memakai air.\n3- Ada air hanya sekedar mencukupi kebutuhan minum manusia atau binatang yang Muhtaram (yang\ndihormati) .\nManusia atau hewan yang tidak dihormati ada enam macam, yaitu:\n1- Orang yang meninggalkan sholat wajib.\n2- Orang yang sudah menikah yang berzina\n3- Murtad.\n4- Kafir Harby3\n5- Anjing liar (suka menggigit-pent.).\n6- Babi.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true,
+   "perlu_diperiksa": true,
+   "catatan_periksa": "Memuat daftar golongan yang tidak dihormati (ghairu muhtaram). Perlu penjelasan & pemeriksaan ustadz sebelum ditayangkan."
+  },
+  {
+   "nomor": 15,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 12,
+   "judul": "Syarat-syarat Tayammum",
+   "judul_pdf": "Pembahasan Kedua Belas: Syarat-syarat Tayammum",
+   "blok": [
+    {
+     "teks": [
+      "Syarat–Syarat mengerjakan tayammum ada sepuluh, yaitu:"
+     ],
+     "poin": [
+      "Bertayammum dengan tanah.",
+      "Menggunakan tanah yang suci tidak terkena najis.",
+      "Tanahnya tidak pernah di pakai sebelumnya",
+      "Murni dari campuran yang lain seperti tepung dan seumpamanya.",
+      "Meniatkan tayammum",
+      "Menyapu muka dan dua tangannya dengan dua usapan berbeda.",
+      "Menghilangkan segala najis di badan terlebih dahulu.",
+      "Berusaha mencari arah qiblat sebelum memulai tayammum.",
+      "Tayammum dilakukan setelah masuk waktu shalat",
+      "Bertayammum untuk setiap satu shalat wajib"
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat–Syarat mengerjakan tayammum ada sepuluh, yaitu:\n1- Bertayammum dengan tanah.\n2- Menggunakan tanah yang suci tidak terkena najis.\n3- Tanahnya tidak pernah di pakai sebelumnya\n4- Murni dari campuran yang lain seperti tepung dan seumpamanya.\n5- Meniatkan tayammum\n6- Menyapu muka dan dua tangannya dengan dua usapan berbeda.\n7- Menghilangkan segala najis di badan terlebih dahulu.\n8- Berusaha mencari arah qiblat sebelum memulai tayammum.\n9- Tayammum dilakukan setelah masuk waktu shalat\n10- Bertayammum untuk setiap satu shalat wajib",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 16,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 13,
+   "judul": "Kewajiban dalam Tayammum",
+   "judul_pdf": "Pembahasan Ketiga Belas: Kewajiban dalam Tayammum",
+   "blok": [
+    {
+     "teks": [
+      "Rukun-rukun tayammum ada lima, yaitu:"
+     ],
+     "poin": [
+      "Memindahkan debu.",
+      "Niat.",
+      "Mengusap wajah.",
+      "Mengusap kedua belah tangan sampai siku.",
+      "Tertib antara dua usapan."
+     ]
+    }
+   ],
+   "terjemah_asli": "Rukun-rukun tayammum ada lima, yaitu:\n1. Memindahkan debu.\n2. Niat.\n3. Mengusap wajah.\n4. Mengusap kedua belah tangan sampai siku.\n5. Tertib antara dua usapan.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 17,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 14,
+   "judul": "Pembatal Tayammum",
+   "judul_pdf": "Pembahasan Keempat Belas: Pembatal Tayammum",
+   "blok": [
+    {
+     "teks": [
+      "Pembatal tayammum ada tiga, yaitu:"
+     ],
+     "poin": [
+      "Semua yang membatalkan wudhu’.",
+      "Murtad.",
+      "Ragu-ragu terdapatnya air, apabila dia bertayammum karena tidak ada air."
+     ]
+    }
+   ],
+   "terjemah_asli": "Pembatal tayammum ada tiga, yaitu:\n1. Semua yang membatalkan wudhu’.\n2. Murtad.\n3. Ragu-ragu terdapatnya air, apabila dia bertayammum karena tidak ada air.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 18,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 15,
+   "judul": "Najis yang bisa menjadi suci",
+   "judul_pdf": "Pembahasan Kelima Belas: Najis yang bisa menjadi suci",
+   "blok": [
+    {
+     "teks": [
+      "Najis-najis yang bisa menjadi suci ada tiga, yaitu:"
+     ],
+     "poin": [
+      "Khamr (air yang diperah dari anggur) yang menjadi bentuk lain dengan sendirinya",
+      "Kulit bangkai yang telah disamak.",
+      "Semua najis yang telah berubah menjadi binatang."
+     ]
+    }
+   ],
+   "terjemah_asli": "Najis-najis yang bisa menjadi suci ada tiga, yaitu:\n1. Khamr (air yang diperah dari anggur) yang menjadi bentuk lain (misal: cuka-pent.) dengan\nsendirinya\n2. Kulit bangkai yang telah disamak.\n3. Semua najis yang telah berubah menjadi binatang.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 19,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 16,
+   "judul": "Jenis-jenis Najis",
+   "judul_pdf": "Pembahasan Keenam Belas: Jenis-jenis Najis",
+   "blok": [
+    {
+     "teks": [
+      "Najis ada tiga, yaitu:"
+     ],
+     "poin": [
+      "Najis besar (Mughallazoh), yaitu Anjing, Babi atau yang lahir dari salah satunya.",
+      "Najis ringan (Mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun.",
+      "Najis sedang (Mutawassithoh), yaitu semua najis selain dua najis yang telah disebutkan."
+     ]
+    }
+   ],
+   "terjemah_asli": "Najis ada tiga, yaitu:\n1. Najis besar (Mughallazoh), yaitu Anjing, Babi atau yang lahir dari salah satunya.\n2. Najis ringan (Mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya\ndan umurnya belum sampai dua tahun.\n3. Najis sedang (Mutawassithoh), yaitu semua najis selain dua najis yang telah disebutkan.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 20,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 17,
+   "judul": "Cara Mensucikan Najis",
+   "judul_pdf": "Pembahasan Ketujuh Belas: Cara Mensucikan Najis",
+   "blok": [
+    {
+     "teks": [
+      "Najis besar (Mughallazoh), menyucikannya dengan membasuhnya sebanyak tujuh kali, salah satunya menggunakan debu, setelah hilang zat najisnya.",
+      "Najis ringan (Mukhaffafah), menyucikannya dengan memercikkan air secara menyeluruh dan menghilangkan zat najisnya.",
+      "Najis sedang (Mutawassithoh) terbagi dua bagian, yaitu:"
+     ],
+     "poin": [
+      "‘Ainiyyah yaitu najis yang masih nampak warna, bau, atau rasanya, maka cara menyucikan najis ini dengan menghilangkan warna, bau, dan rasanya.",
+      "Hukmiyyah, yaitu najis yang tidak nampak warna, bau dan rasanya, maka cara menyucikan najis ini cukup dengan mengalirkan air pada benda yang terkena najis tersebut."
+     ]
+    }
+   ],
+   "terjemah_asli": "Najis besar (Mughallazoh), menyucikannya dengan membasuhnya sebanyak tujuh kali, salah satunya\nmenggunakan debu, setelah hilang zat najisnya.\nNajis ringan (Mukhaffafah), menyucikannya dengan memercikkan air secara menyeluruh dan\nmenghilangkan zat najisnya.\nNajis sedang (Mutawassithoh) terbagi dua bagian, yaitu:\n1. ‘Ainiyyah yaitu najis yang masih nampak warna, bau, atau rasanya, maka cara menyucikan najis ini\ndengan menghilangkan warna, bau, dan rasanya.\n2. Hukmiyyah, yaitu najis yang tidak nampak warna, bau dan rasanya, maka cara menyucikan najis ini\ncukup dengan mengalirkan air pada benda yang terkena najis tersebut.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 21,
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 18,
+   "judul": "Darah Haid (menstruasi)",
+   "judul_pdf": "Pembahasan Kedelapan Belas : Darah Haid (menstruasi)",
+   "blok": [
+    {
+     "teks": [
+      "Masa menstruari yang paling cepat adalah sehari semalam, namun pada umumnya selama enam atau tujuh hari, dan paling lama adalah 15 hari. Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 atau 23 hari, dan tidak ada batasan masa paling lamanya.",
+      "Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari ][TERJEMAH MATAN SAFIINATUN NAJAAH"
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Masa menstruari yang paling cepat adalah sehari semalam, namun pada umumnya selama enam atau\ntujuh hari, dan paling lama adalah 15 hari. Masa suci antara dua haid paling cepat adalah 15 hari,\nnamun pada umumnya 24 atau 23 hari, dan tidak ada batasan masa paling lamanya.\nMasa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari\n][TERJEMAH MATAN SAFIINATUN NAJAAH",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 22,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 1,
+   "judul": "Udzur Shalat",
+   "judul_pdf": "Pembahasan Pertama: Udzur Shalat",
+   "blok": [
+    {
+     "teks": [
+      "Udzur shalat ada dua:"
+     ],
+     "poin": [
+      "Tidur",
+      "Lupa"
+     ]
+    }
+   ],
+   "terjemah_asli": "Udzur shalat ada dua:\n1- Tidur\n2- Lupa",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 23,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 2,
+   "judul": "Syarat Sah Shalat",
+   "judul_pdf": "Pembahasan Kedua: Syarat Sah Shalat",
+   "blok": [
+    {
+     "teks": [
+      "Syarat sah shalat ada delapan, yaitu:"
+     ],
+     "poin": [
+      "Suci dari hadats besar dan kecil.",
+      "Suci pakaian, badan dan tempat dari najis.",
+      "Menutup aurat.",
+      "Menghadap kiblat.",
+      "Masuk waktu sholat.",
+      "Mengetahui rukun-rukan sholat.",
+      "Tidak meyakini bahwa diantara rukun-rukun sholat sebagai sunnah",
+      "Menjauhi semua yang membatalkan sholat."
+     ]
+    },
+    {
+     "teks": [
+      "Hadats Besar dan Hadats Kecil Hadats ada dua macam, yaitu: Hadats Kecil dan Hadats Besar.",
+      "Hadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu’, sedangkan hadats besar adalah hadats yang mewajibkan seseorang untuk mandi.",
+      "Batasan Aurat Laki-laki dan wanita Aurat ada empat macam, yaitu:"
+     ],
+     "poin": [
+      "Aurat semua laki-laki (merdeka atau budak) dan budak perempuan ketika sholat adalah antara pusar dan lutut.",
+      "Aurat perempuan merdeka ketika sholat, yaitu seluruh badan kecuali muka dan telapak tangan.",
+      "Aurat perempuan merdeka dan budak terhadap laki-laki yang ajnabi (bukan muhrim), yaitu seluruh badan.",
+      "Aurat perempuan merdeka dan budak terhadap laki-laki muhrimya dan perempuan, yaitu antara pusar dan lutut."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat sah shalat ada delapan, yaitu:\n1. Suci dari hadats besar dan kecil.\n2. Suci pakaian, badan dan tempat dari najis.\n3. Menutup aurat.\n4. Menghadap kiblat.\n5. Masuk waktu sholat.\n6. Mengetahui rukun-rukan sholat.\n7. Tidak meyakini bahwa diantara rukun-rukun sholat sebagai sunnah\n8. Menjauhi semua yang membatalkan sholat.\nHadats Besar dan Hadats Kecil\nHadats ada dua macam, yaitu: Hadats Kecil dan Hadats Besar.\nHadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu’, sedangkan hadats besar\nadalah hadats yang mewajibkan seseorang untuk mandi.\nBatasan Aurat Laki-laki dan wanita\nAurat ada empat macam, yaitu:\n1. Aurat semua laki-laki (merdeka atau budak) dan budak perempuan ketika sholat adalah antara pusar\ndan lutut.\n2. Aurat perempuan merdeka ketika sholat, yaitu seluruh badan kecuali muka dan telapak tangan.\n3. Aurat perempuan merdeka dan budak terhadap laki-laki yang ajnabi (bukan muhrim), yaitu seluruh\nbadan.\n4. Aurat perempuan merdeka dan budak terhadap laki-laki muhrimya dan perempuan, yaitu antara\npusar dan lutut.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 24,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 3,
+   "judul": "Rukun-rukun Shalat",
+   "judul_pdf": "Pembahasan Ketiga: Rukun-rukun Shalat",
+   "blok": [
+    {
+     "teks": [
+      "Rukun sholat ada tujuh belas, yaitu:"
+     ],
+     "poin": [
+      "Niat.",
+      "Takbiratul ihram (mengucapkan “Allahuakbar”).",
+      "Berdiri bagi yang mampu pada shalat fardhu",
+      "Membaca Surat Al Fatihah.",
+      "Ruku’",
+      "Thuma’ninah (diam sejenak) waktu ruku’.",
+      "I’tidal (berdiri setelah ruku’).",
+      "Thuma’ninah (diam sejenak waktu i’tidal).",
+      "Bersujud dua kali.",
+      "Thuma’ninah (diam sejenak waktu sujud).",
+      "Duduk diantara dua sujud.",
+      "Thuma’ninah (diam sejenak ketika duduk).",
+      "Tasyahud (tahiyyat) akhir.",
+      "Duduk di waktu tasyahud akhir.",
+      "Bershalawat kepada nabi ketika tasyahhud akhir.",
+      "Salam",
+      "Tertib (berurutan)."
+     ]
+    }
+   ],
+   "terjemah_asli": "Rukun sholat ada tujuh belas, yaitu:\n1. Niat.\n2. Takbiratul ihram (mengucapkan “Allahuakbar”).\n3. Berdiri bagi yang mampu pada shalat fardhu\n4. Membaca Surat Al Fatihah.\n5. Ruku’\n6. Thuma’ninah (diam sejenak) waktu ruku’.\n7. I’tidal (berdiri setelah ruku’).\n8. Thuma’ninah (diam sejenak waktu i’tidal).\n9. Bersujud dua kali.\n10. Thuma’ninah (diam sejenak waktu sujud).\n11. Duduk diantara dua sujud.\n12. Thuma’ninah (diam sejenak ketika duduk).\n13. Tasyahud (tahiyyat) akhir.\n14. Duduk di waktu tasyahud akhir.\n15. Bershalawat kepada nabi ketika tasyahhud akhir.\n16. Salam\n17. Tertib (berurutan).",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 25,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 4,
+   "judul": "Tata Cara Niat",
+   "judul_pdf": "Pembahasan Keempat: Tata Cara Niat",
+   "blok": [
+    {
+     "teks": [
+      "Niat itu ada tiga derajat, yaitu:"
+     ],
+     "poin": [
+      "Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi'il, ta’yin dan fardhiyah",
+      "Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu -seperti shalat sunnah rawatib - atau sebab tertentu, maka diwajibkan untuk memaksudkan fi'il dan ta'yin saja.",
+      "Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi'il saja."
+     ]
+    }
+   ],
+   "terjemah_asli": "Niat itu ada tiga derajat, yaitu:\n1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi'il, ta’yin\ndan fardhiyah\n2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu -seperti shalat sunnah\nrawatib - atau sebab tertentu, maka diwajibkan untuk memaksudkan fi'il dan ta'yin saja.\n3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan\nmemaksudkan fi'il saja.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 26,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 5,
+   "judul": "Syarat Takbiratul Ihram",
+   "judul_pdf": "Pembahasan Kelima: Syarat Takbiratul Ihram",
+   "blok": [
+    {
+     "teks": [
+      "Syarat takbirotul ihrom ada enam belas, yaitu:"
+     ],
+     "poin": [
+      "Dilakukan dalam keadaan berdiri jika shalat fardhu",
+      "Diucakpkan dengan bahasa Arab",
+      "Menggunakan lafal “Allah”.",
+      "Menggunakan lafal “Akbar”.",
+      "Berurutan antara dua lafal tersebut.",
+      "Tidak memanjangkan huruf “Hamzah” dari lafal “Allah”.",
+      "Tidak memanjangkan huruf “Ba” dari lafal “Akbar”.",
+      "Tidak mentaysdidkan huruf “Ba” tersebut.",
+      "Tidak menambahkan huruf “Waw berharakat” atau “waw sukun” diantara dua lafal tersebut",
+      "Tidak menambah huruf “Waw” sebelum lafal “Allah”.",
+      "Tidak berhenti antara dua kata tersebut baik lama maupun sebentar",
+      "Ucapan “Allahu Akbar” dapat didengar oleh dirinya sendiri.",
+      "Masuk waktu sholat jika shalat tersebut memiliki waktu tertentu.",
+      "Mengucapkan takbiratul ihram sambil menghadap qiblat.",
+      "Tidak salah dalam mengucapkan salah satu dari huruf kalimat tersebut.",
+      "Takbiratul ihram ma’mum harus dilakukan sesudah takbiratul ihram sang imam."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat takbirotul ihrom ada enam belas, yaitu:\n1. Dilakukan dalam keadaan berdiri jika shalat fardhu\n2. Diucakpkan dengan bahasa Arab\n3. Menggunakan lafal “Allah”.\n4. Menggunakan lafal “Akbar”.\n5. Berurutan antara dua lafal tersebut.\n6. Tidak memanjangkan huruf “Hamzah” dari lafal “Allah”.\n7. Tidak memanjangkan huruf “Ba” dari lafal “Akbar”.\n8. Tidak mentaysdidkan huruf “Ba” tersebut.\n9. Tidak menambahkan huruf “Waw berharakat” atau “waw sukun” diantara dua lafal tersebut\n10. Tidak menambah huruf “Waw” sebelum lafal “Allah”.\n11. Tidak berhenti antara dua kata tersebut baik lama maupun sebentar\n12. Ucapan “Allahu Akbar” dapat didengar oleh dirinya sendiri.\n13. Masuk waktu sholat jika shalat tersebut memiliki waktu tertentu.\n14. Mengucapkan takbiratul ihram sambil menghadap qiblat.\n15. Tidak salah dalam mengucapkan salah satu dari huruf kalimat tersebut.\n16. Takbiratul ihram ma’mum harus dilakukan sesudah takbiratul ihram sang imam.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 27,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 6,
+   "judul": "Syarat Sah Membaca Surat Al Fatihah",
+   "judul_pdf": "Pembahasan Keenam: Syarat Sah Membaca Surat Al Fatihah",
+   "blok": [
+    {
+     "teks": [
+      "Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:"
+     ],
+     "poin": [
+      "Tertib (sesuai urutan ayatnya).",
+      "Terus menerus (tanpa terputus oleh perbuatan lain).",
+      "Memperhatikan huruf-hurufnya (makhraj) serta tempat-tempat tasydid.",
+      "Memperhatikan tasydid-tasydidnya",
+      "Tidak lama terputus antara ayat-ayat Al Fatihah ataupun terputus sebentar dengan niat memutuskan bacaan.",
+      "Membaca semua ayat Al Fatihah dan basmalah termasuk salah satu ayat Al Fatihah.",
+      "Tidak menggunakan lahn (nada/irama bacaan) yang dapat merubah makna.",
+      "Memabaca surat Al Fatihah dalam keaadaan berdiri ketika sholat fardhu.",
+      "Memperdengarkan bacaan Al Fatihah untuk dirinya sendiri.",
+      "Tidak terganggu oleh dzikir orang lain."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:\n1. Tertib (sesuai urutan ayatnya).\n2. Terus menerus (tanpa terputus oleh perbuatan lain).\n3. Memperhatikan huruf-hurufnya (makhraj) serta tempat-tempat tasydid.\n4. Memperhatikan tasydid-tasydidnya\n5. Tidak lama terputus antara ayat-ayat Al Fatihah ataupun terputus sebentar dengan niat memutuskan\nbacaan.\n6. Membaca semua ayat Al Fatihah dan basmalah termasuk salah satu ayat Al Fatihah.\n7. Tidak menggunakan lahn (nada/irama bacaan) yang dapat merubah makna.\n8. Memabaca surat Al Fatihah dalam keaadaan berdiri ketika sholat fardhu.\n9. Memperdengarkan bacaan Al Fatihah untuk dirinya sendiri.\n10. Tidak terganggu oleh dzikir orang lain.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 28,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 7,
+   "judul": "Tasydid Pada Surat Al Fatihah",
+   "judul_pdf": "Pembahasan Ketujuh: Tasydid Pada Surat Al Fatihah",
+   "blok": [
+    {
+     "teks": [],
+     "poin": [
+      "Tasydid huruf “Lam” jalalah pada lafal (",
+      "Tasydid huruf “Ba’” pada kalimat ("
+     ]
+    }
+   ],
+   "terjemah_asli": "1. Tasydid huruf “Lam” jalalah pada lafal (\n5. Tasydid huruf “Ba’” pada kalimat (",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 29,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 8,
+   "judul": "Kapan kita mengangkat tangan dalam shalat?",
+   "judul_pdf": "Pembahasan Kedelapan: Kapan kita mengangkat tangan dalam shalat?",
+   "blok": [
+    {
+     "teks": [
+      "Tempat yang disunahkan mengangkat tangan ketika shalat ada empat, yaitu:"
+     ],
+     "poin": [
+      "Ketika takbiratul ihram.",
+      "Ketika ruku’.",
+      "Ketika bangkit dari ruku’ (I’tidal).",
+      "Ketika bangkit dari tasyahhud awal."
+     ]
+    }
+   ],
+   "terjemah_asli": "Tempat yang disunahkan mengangkat tangan ketika shalat ada empat, yaitu:\n1. Ketika takbiratul ihram.\n2. Ketika ruku’.\n3. Ketika bangkit dari ruku’ (I’tidal).\n4. Ketika bangkit dari tasyahhud awal.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 30,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 9,
+   "judul": "Syarat Sah Sujud",
+   "judul_pdf": "Pembahasan Kesembilan: Syarat Sah Sujud",
+   "blok": [
+    {
+     "teks": [
+      "Syarat sah sujud ada tujuh, yaitu:"
+     ],
+     "poin": [
+      "Sujud dengan tujuh anggota sujud.",
+      "Dahi terbuka (tidak ada yang menutupi dahi).",
+      "Menekan berat ke kepala.",
+      "Tidak ada maksud lain kecuali sujud.",
+      "Tidak sujud ke tempat sujud yang bergerak jika ia bergerak.",
+      "Mengankat bagian bawah (punggung) melebihi bagian atas (kepala)",
+      "Thuma’ninah (berhenti sejenak) pada sujud. ][TERJEMAH MATAN SAFIINATUN NAJAAH )Penutup (Masalah Sujud"
+     ]
+    },
+    {
+     "teks": [
+      "Anggota tubuh yang wajib di letakkan di tempat sujud ada tujuh, yaitu:"
+     ],
+     "poin": [
+      "Dahi.",
+      "Telapak tangan kanan.",
+      "Telapak tangan kiri.",
+      "Lutut kaki kanan.",
+      "Lutut kaki kiri.",
+      "Telapak jari-jari kaki kanan.",
+      "Telapak jari-jari kaki kiri."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat sah sujud ada tujuh, yaitu:\n1. Sujud dengan tujuh anggota sujud.\n2. Dahi terbuka (tidak ada yang menutupi dahi).\n3. Menekan berat ke kepala.\n4. Tidak ada maksud lain kecuali sujud.\n5. Tidak sujud ke tempat sujud yang bergerak jika ia bergerak.\n6. Mengankat bagian bawah (punggung) melebihi bagian atas (kepala)\n7. Thuma’ninah (berhenti sejenak) pada sujud.\n][TERJEMAH MATAN SAFIINATUN NAJAAH\n)Penutup (Masalah Sujud\nAnggota tubuh yang wajib di letakkan di tempat sujud ada tujuh, yaitu:\n1. Dahi.\n2. Telapak tangan kanan.\n3. Telapak tangan kiri.\n4. Lutut kaki kanan.\n5. Lutut kaki kiri.\n6. Telapak jari-jari kaki kanan.\n7. Telapak jari-jari kaki kiri.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 31,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 10,
+   "judul": "Tasydid Pada Tasyahhud Akhir",
+   "judul_pdf": "Pembahasan Kesepuluh: Tasydid Pada Tasyahhud Akhir",
+   "blok": [
+    {
+     "teks": [
+      "Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima diantaranya ada pada bacaan tasyahhud yang sempurna (termasuk bacaan sunnah) dan enam belas di antaranya ada pada bacaan tasyahhud yang minimal harus dibaca (wajib), yaitu:"
+     ],
+     "poin": [
+      "“Attahiyyat”: tasydid terletak di huruf “Ta’”.",
+      "“Attahiyyat”: di huruf “Ya’”.",
+      "“Almubarakatusshalawat”: di huruf “Shad”.",
+      "“Atthayyibaat”: di huruf “Tha’”.",
+      "“Atthayyibaat”: di huruf “ya’”.",
+      "“Lillaah”: di “Lam” jalalah.",
+      "“Assalaam”: di huruf “Sin”.",
+      "“A’laika ayyuhannabiyyu”: di huruf “Ya’”.",
+      "“A’laika ayyuhannabiyyu”: di huruf “Nun”.",
+      "“A’laika ayyuhannabiyyu”: di huruf “Ya’”.",
+      "“Warohmatullaah”: di “Lam” jalalah.",
+      "“Wabarakatuh, assalaam”: di huruf “Sin”.",
+      "“Alainaa wa’alaa I’baadillah”: di “Lam” jalalah.",
+      "“Asshalihiin”: di huruf shad.",
+      "“Asyhaduallaa”: di “Lam alif”.",
+      "“Ilaha Illallaah”: di “Lam alif”.",
+      "“Illallaah”: di “Lam” jalalah.",
+      "“Waasyhaduanna”: di huruf “Nun”.",
+      "“Muhammadarrasulullaah”: di huruf “Mim”.",
+      "“Muhammadarrasulullaah”: di huruf “Ra’”.",
+      "“Muhammadarrasulullaah”: di huruf “Lam” jalalah."
+     ]
+    }
+   ],
+   "terjemah_asli": "Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima diantaranya ada pada bacaan tasyahhud\nyang sempurna (termasuk bacaan sunnah) dan enam belas di antaranya ada pada bacaan tasyahhud\nyang minimal harus dibaca (wajib), yaitu:\n1. “Attahiyyat”: tasydid terletak di huruf “Ta’”.\n2. “Attahiyyat”: di huruf “Ya’”.\n3. “Almubarakatusshalawat”: di huruf “Shad”.\n4. “Atthayyibaat”: di huruf “Tha’”.\n5. “Atthayyibaat”: di huruf “ya’”.\n6. “Lillaah”: di “Lam” jalalah.\n7. “Assalaam”: di huruf “Sin”.\n8. “A’laika ayyuhannabiyyu”: di huruf “Ya’”.\n9. “A’laika ayyuhannabiyyu”: di huruf “Nun”.\n10. “A’laika ayyuhannabiyyu”: di huruf “Ya’”.\n11. “Warohmatullaah”: di “Lam” jalalah.\n12. “Wabarakatuh, assalaam”: di huruf “Sin”.\n13. “Alainaa wa’alaa I’baadillah”: di “Lam” jalalah.\n14. “Asshalihiin”: di huruf shad.\n15. “Asyhaduallaa”: di “Lam alif”.\n16. “Ilaha Illallaah”: di “Lam alif”.\n17. “Illallaah”: di “Lam” jalalah.\n18. “Waasyhaduanna”: di huruf “Nun”.\n19. “Muhammadarrasulullaah”: di huruf “Mim”.\n20. “Muhammadarrasulullaah”: di huruf “Ra’”.\n21. “Muhammadarrasulullaah”: di huruf “Lam” jalalah.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 32,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 11,
+   "judul": "Tasydid pada Ucapan Shalawat pada Tasyahhud",
+   "judul_pdf": "Pembahasan Kesebelas: Tasydid pada Ucapan Shalawat pada Tasyahhud",
+   "blok": [
+    {
+     "teks": [
+      "Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu:",
+      "1 & 2. “Lam” dan “Mim” di lafal “Allahumma”."
+     ],
+     "poin": [
+      "“Lam” di lafal “Shalli”.",
+      "“Mim” di lafal “Muhammad”."
+     ]
+    }
+   ],
+   "terjemah_asli": "Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu:\n1 & 2. “Lam” dan “Mim” di lafal “Allahumma”.\n3. “Lam” di lafal “Shalli”.\n4. “Mim” di lafal “Muhammad”.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 33,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 12,
+   "judul": "Lafal Salam pada Tasyahhud Akhir",
+   "judul_pdf": "Pembahasan Kedua Belas: Lafal Salam pada Tasyahhud Akhir",
+   "blok": [
+    {
+     "teks": [
+      "Lafal Salam pada tasyahhud akhir yang paling minimal adalah “Assalaaamu'alaikum”. Terdapat tasydid pada huruf sin dari lafal “Assalaamu”."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Lafal Salam pada tasyahhud akhir yang paling minimal adalah “Assalaaamu'alaikum”. Terdapat tasydid\npada huruf sin dari lafal “Assalaamu”.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 34,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 13,
+   "judul": "Waktu-waktu shalat Wajib.",
+   "judul_pdf": "Pembahasan Ketiga Belas: Waktu-waktu shalat Wajib.",
+   "blok": [
+    {
+     "teks": [
+      "Waktu-waktu shalat wajib ada lima:"
+     ],
+     "poin": [
+      "Waktu shalat dzuhur: Dimulai dari tergelincirnya matahari (dari tengah-tengah langit kearah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.",
+      "Waktu shalat Ashar: Dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.",
+      "Waktu shalat Magrib: Dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.",
+      "Waktu shalat Isya: Dimulai dengan hilangnya mega merah berakhir dengan terbitnya fajar shadiq."
+     ]
+    },
+    {
+     "teks": [
+      "Warna sinar matahari senja (mega) ada tiga, yaitu:",
+      "Mega merah, kuning dan putih. Mega merah muncul ketika magrib sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Waktu-waktu shalat wajib ada lima:\n1. Waktu shalat dzuhur: Dimulai dari tergelincirnya matahari (dari tengah-tengah langit kearah barat)\ndan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.\n2. Waktu shalat Ashar: Dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang\nbenda tersebut dan berakhir ketika matahari terbenam.\n3. Waktu shalat Magrib: Dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar\nmatahari senja) merah.\n4. Waktu shalat Isya: Dimulai dengan hilangnya mega merah berakhir dengan terbitnya fajar shadiq.\nWarna sinar matahari senja (mega) ada tiga, yaitu:\nMega merah, kuning dan putih. Mega merah muncul ketika magrib sedangkan mega kuning dan putih\nmuncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar\nkuning dan putih.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 35,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 14,
+   "judul": "Waktu-waktu yang tidak diperbolehkan untuk shalat",
+   "judul_pdf": "Pembahasan Keempat Belas: Waktu-waktu yang tidak diperbolehkan untuk shalat",
+   "blok": [
+    {
+     "teks": [
+      "Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:"
+     ],
+     "poin": [
+      "Ketika matahari terbit sampai naik sekira-kira sama dengan ukuran tombak.",
+      "Ketika matahari berada tepat ditengah tengah langit sampai bergeser sedikit kecuali pada hari Jum’at.",
+      "Ketika matahari kekuning-kuningan sampai tenggelam.",
+      "Sesudah shalat Shubuh sampai matahari terbit.",
+      "Sesudah shalat Ashar sampai matahari terbenam."
+     ]
+    }
+   ],
+   "terjemah_asli": "Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada\nwaktu-waktu berikut ini:\n1. Ketika matahari terbit sampai naik sekira-kira sama dengan ukuran tombak.\n2. Ketika matahari berada tepat ditengah tengah langit sampai bergeser sedikit kecuali pada hari\nJum’at.\n3. Ketika matahari kekuning-kuningan sampai tenggelam.\n4. Sesudah shalat Shubuh sampai matahari terbit.\n5. Sesudah shalat Ashar sampai matahari terbenam.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 36,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 15,
+   "judul": "Waktu-waktu jeda saat shalat",
+   "judul_pdf": "Pembahasan Kelima Belas: Waktu-waktu jeda saat shalat",
+   "blok": [
+    {
+     "teks": [
+      "Tempat saktah pada waktu shalat ada enam tempat, yaitu:"
+     ],
+     "poin": [
+      "Antara takbiratul ihram dan do’a iftitah",
+      "Antara doa iftitah dan ta’awudz",
+      "Antara ta’awudz dan membaca Surat Al Fatihah.",
+      "Antara akhir Surat Al Fatihah dan mengucapkan amin.",
+      "Antara mengucapkan amin dan membaca surat Al Qur’an.",
+      "Antara membaca surat Al Qur'an dan ruku’."
+     ]
+    }
+   ],
+   "terjemah_asli": "Tempat saktah (berhenti sebagai jeda dari satu perbuatan ke perbuatan yang lain-pent.) pada waktu\nshalat ada enam tempat, yaitu:\n1. Antara takbiratul ihram dan do’a iftitah\n2. Antara doa iftitah dan ta’awudz\n3. Antara ta’awudz dan membaca Surat Al Fatihah.\n4. Antara akhir Surat Al Fatihah dan mengucapkan amin.\n5. Antara mengucapkan amin dan membaca surat Al Qur’an.\n6. Antara membaca surat Al Qur'an dan ruku’.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 37,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 16,
+   "judul": "Rukun Shalat yang diharuskan Thuma'ninah",
+   "judul_pdf": "Pembahasan Keenam Belas: Rukun Shalat yang diharuskan Thuma'ninah",
+   "blok": [
+    {
+     "teks": [
+      "Rukun-rukun shalat yang diwajibkan mengerjakannya dengan tuma’ninah ada empat, yaitu:"
+     ],
+     "poin": [
+      "Ketika ruku’.",
+      "Ketika i’tidal.",
+      "Ketika sujud.",
+      "Ketika duduk antara dua sujud."
+     ]
+    },
+    {
+     "teks": [
+      "Thuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) sampai semua anggota badan tetap (tidak bergerak) dengan waktu kurang lebih seperti mengucapkan tashbih (subhanallah)."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Rukun-rukun shalat yang diwajibkan mengerjakannya dengan tuma’ninah ada empat, yaitu:\n1. Ketika ruku’.\n2. Ketika i’tidal.\n3. Ketika sujud.\n4. Ketika duduk antara dua sujud.\nThuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) sampai semua anggota\nbadan tetap (tidak bergerak) dengan waktu kurang lebih seperti mengucapkan tashbih (subhanallah).",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 38,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 17,
+   "judul": "Sebab-sebab yang Mengharuskan Sujud Sahwi",
+   "judul_pdf": "Pembahasan Ketujuh Belas: Sebab-sebab yang Mengharuskan Sujud Sahwi",
+   "blok": [
+    {
+     "teks": [
+      "Sebab sujud sahwi ada empat, yaitu:"
+     ],
+     "poin": [
+      "Meninggalkan sebagian dari sunnah-sunnah ab'aadh.",
+      "Mengerjakan sesuatu yang membatalkan (jika dikerjakan dengan sengaja dan tidak membatalkan jika dalam kedaan lupa) dalam keadaan lupa.",
+      "Memindahkan rukun qauli ke bukan tempatnya.",
+      "Mengerjakan rukun fi'li dengan kemungkinan melebihkan."
+     ]
+    }
+   ],
+   "terjemah_asli": "Sebab sujud sahwi ada empat, yaitu:\n1. Meninggalkan sebagian dari sunnah-sunnah ab'aadh.\n2. Mengerjakan sesuatu yang membatalkan (jika dikerjakan dengan sengaja dan tidak membatalkan\njika dalam kedaan lupa) dalam keadaan lupa.\n3. Memindahkan rukun qauli (ucapan shalat-pent.) ke bukan tempatnya.\n4. Mengerjakan rukun fi'li (perbuatan shalat-pent.) dengan kemungkinan melebihkan (dari yang\nseharusnya seperti menambah rakaat shalat-pent.).",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 39,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 18,
+   "judul": "Perbuatan Dalam Shalat Yang Termasuk Sunnah Ab'adh",
+   "judul_pdf": "Pembahasan Kedelapan Belas: Perbuatan Dalam Shalat Yang Termasuk Sunnah Ab'adh",
+   "blok": [
+    {
+     "teks": [
+      "Sunnah Ab'adh ada enam, yaitu:"
+     ],
+     "poin": [
+      "Tasyahhud awal",
+      "Duduk tasyahud awal.",
+      "Shalawat untuk nabi Muhammad ketika tasyahud awal.",
+      "Shalawat untuk keluarga nabi ketika tasyahud akhir.",
+      "Do’a qunut.",
+      "Berdiri untuk do’a qunut.",
+      "Shalawat dan Salam untuk nabi Muhammad, keluarga dan sahabatnya ketika do’a qunut."
+     ]
+    }
+   ],
+   "terjemah_asli": "Sunnah Ab'adh ada enam, yaitu:\n1. Tasyahhud awal\n2. Duduk tasyahud awal.\n3. Shalawat untuk nabi Muhammad ketika tasyahud awal.\n4. Shalawat untuk keluarga nabi ketika tasyahud akhir.\n5. Do’a qunut.\n6. Berdiri untuk do’a qunut.\n7. Shalawat dan Salam untuk nabi Muhammad, keluarga dan sahabatnya ketika do’a qunut.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true,
+   "perlu_diperiksa": true,
+   "catatan_periksa": "Matan menyebut 'enam' tetapi daftar berisi tujuh butir. Tampilkan sesuai matan; perlu diperiksa ustadz."
+  },
+  {
+   "nomor": 40,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 19,
+   "judul": "Pembatal Shalat",
+   "judul_pdf": "Pembahasan Kesembilan Belas: Pembatal Shalat",
+   "blok": [
+    {
+     "teks": [
+      "Perkara yang membatalkan shalat ada empat belas, yaitu:"
+     ],
+     "poin": [
+      "Berhadats.",
+      "Terkena najis, jika tidak dihilangkan seketika, tanpa memegang najis tersebut.",
+      "Terbuka aurat, jika tidak ditutup seketika.",
+      "Mengucapkan dua huruf atau satu huruf yang dapat difahami dengan sengaja.",
+      "Makan (sedikit) dengan sengaja.",
+      "Makan yang banyak sekalipun lupa.",
+      "Bergerak dengan tiga gerakan berturut-turut sekalipun lupa.",
+      "Melompat yang merusak shalat.",
+      "Memukul yang melampaui batas.",
+      "Menambah rukun fi’li dengan sengaja.",
+      "Lebih cepat atau lebih lambat dua rukun shalat dari imam dengan tanpa udzhur.",
+      "Berniat menghentikan shalat.",
+      "Menggantungkan shalat nya dengan suatu hal.4",
+      "Ragu-ragu dalam menghentikan shalat (antara diteruskan atau dihentikan). membatalkan shalat ku.“"
+     ]
+    }
+   ],
+   "terjemah_asli": "Perkara yang membatalkan shalat ada empat belas, yaitu:\n1. Berhadats (seperti kencing dan buang air besar-pent.).\n2. Terkena najis, jika tidak dihilangkan seketika, tanpa memegang najis tersebut.\n3. Terbuka aurat, jika tidak ditutup seketika.\n4. Mengucapkan dua huruf atau satu huruf yang dapat difahami dengan sengaja.\n5. Makan (sedikit) dengan sengaja.\n6. Makan yang banyak sekalipun lupa.\n7. Bergerak dengan tiga gerakan berturut-turut sekalipun lupa.\n8. Melompat yang merusak shalat.\n9. Memukul yang melampaui batas.\n10. Menambah rukun fi’li dengan sengaja.\n11. Lebih cepat atau lebih lambat dua rukun shalat dari imam dengan tanpa udzhur.\n12. Berniat menghentikan shalat.\n13. Menggantungkan shalat nya dengan suatu hal.4\n14. Ragu-ragu dalam menghentikan shalat (antara diteruskan atau dihentikan).\nmembatalkan shalat ku.“",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 41,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 20,
+   "judul": "Kapan diwajibkan berniat sebagai imam shalat?",
+   "judul_pdf": "Pembahasan Keduapuluh: Kapan diwajibkan berniat sebagai imam shalat?",
+   "blok": [
+    {
+     "teks": [
+      "Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu:"
+     ],
+     "poin": [
+      "Menjadi Imam shalat juma’t",
+      "Menjadi imam dalam shalat i’aadah (shalat yang diulang).",
+      "Menjadi imam shalat nadzar berjama’ah",
+      "Menjadi imam shalat jamak taqdim dengan sebab hujan"
+     ]
+    }
+   ],
+   "terjemah_asli": "Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu:\n1- Menjadi Imam shalat juma`t\n2- Menjadi imam dalam shalat i`aadah (shalat yang diulang).\n3- Menjadi imam shalat nadzar berjama`ah\n4- Menjadi imam shalat jamak taqdim dengan sebab hujan",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 42,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 21,
+   "judul": "Syarat Makmum Mengikuti Imam",
+   "judul_pdf": "Pembahasan Keduapuluh Satu: Syarat Makmum Mengikuti Imam",
+   "blok": [
+    {
+     "teks": [
+      "Syarat – Syarat ma’mum mengikut imam ada sebelas, yaitu:"
+     ],
+     "poin": [
+      "Tidak mengetahui batal nya shalat imam dengan sebab hadats atau yang lain nya.",
+      "Tidak meyakini bahwa imam wajib mengqadha’ (mengganti) shalat tersebut.",
+      "Seorang imam tidak sedang menjadi ma’mum.",
+      "Seorang imam tidak buta huruf (harus baik bacaan Al Qur'annya).",
+      "Posisi ma’mum tidak melebihi tempat berdiri imam.",
+      "Makmum harus mengetahui perpindahan gerakan shalat imam.",
+      "Berada dalam satu masjid (tempat) atau berada dalam jarak kurang lebih tiga ratus hasta.",
+      "Ma’mum berniat mengikuti imam atau niat berjama’ah.",
+      "Shalat imam dan ma’mum harus sama cara dan kaifiyatnya",
+      "Ma’mum tidak menyelisihi imam dengan perbuatan sunnah yang sangat berlainan atau sangat berbeda.",
+      "Ma’mum harus mengikuti imam."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat – Syarat ma`mum mengikut imam ada sebelas, yaitu:\n1- Tidak mengetahui batal nya shalat imam dengan sebab hadats atau yang lain nya.\n2- Tidak meyakini bahwa imam wajib mengqadha` (mengganti) shalat tersebut.\n3- Seorang imam tidak sedang menjadi ma`mum .\n4- Seorang imam tidak buta huruf (harus baik bacaan Al Qur'annya).\n5- Posisi ma`mum tidak melebihi tempat berdiri imam.\n6- Makmum harus mengetahui perpindahan gerakan shalat imam.\n7- Berada dalam satu masjid (tempat) atau berada dalam jarak kurang lebih tiga ratus hasta.\n8- Ma`mum berniat mengikuti imam atau niat berjama`ah.\n9- Shalat imam dan ma`mum harus sama cara dan kaifiyatnya\n10- Ma`mum tidak menyelisihi imam dengan perbuatan sunnah yang sangat berlainan atau sangat\nberbeda.\n11- Ma`mum harus mengikuti imam.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 43,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 22,
+   "judul": "Model berjamaah yang sah dan tidak sah",
+   "judul_pdf": "Pembahasan Keduapuluh Dua: Model berjamaah yang sah dan tidak sah",
+   "blok": [
+    {
+     "teks": [
+      "Ada 9 model shalat berjamah. Model berjamaah yang sah ada 5, yaitu:"
+     ],
+     "poin": [
+      "Laki –laki mengikuti laki – laki.",
+      "Perempuan mengikuti laki – laki.",
+      "Banci mengikuti laki – laki.",
+      "Perempuan mengikuti banci.",
+      "Perempuan mengikuti perempuan."
+     ]
+    },
+    {
+     "teks": [
+      "Model berjamaah yang tidak sah ada empat, yaitu:"
+     ],
+     "poin": [
+      "Laki – laki mengikuti perempuan.",
+      "Laki – laki mengikuti banci.",
+      "Banci mengikuti perempuan.",
+      "Banci mengikuti banci."
+     ]
+    }
+   ],
+   "terjemah_asli": "Ada 9 model shalat berjamah. Model berjamaah yang sah ada 5, yaitu:\n1- Laki –laki mengikuti laki – laki.\n2- Perempuan mengikuti laki – laki.\n3- Banci mengikuti laki – laki.\n4- Perempuan mengikuti banci.\n5- Perempuan mengikuti perempuan.\nModel berjamaah yang tidak sah ada empat, yaitu:\n1- Laki – laki mengikuti perempuan.\n2- Laki – laki mengikuti banci.\n3- Banci mengikuti perempuan.\n4- Banci mengikuti banci.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 44,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 23,
+   "judul": "Syarat Sah Jamak Taqdim",
+   "judul_pdf": "Pembahasan Keduapuluh Tiga: Syarat Sah Jamak Taqdim",
+   "blok": [
+    {
+     "teks": [
+      "Ada empat, syarat sah jamak taqdim (mengabung dua shalat diwaktu yang pertama), yaitu:"
+     ],
+     "poin": [
+      "Di mulai dari shalat yang lebih dulu waktunya.",
+      "Niat jamak",
+      "Berturut – turut.",
+      "Udzurnya terus menerus."
+     ]
+    }
+   ],
+   "terjemah_asli": "Ada empat, syarat sah jamak taqdim (mengabung dua shalat diwaktu yang pertama), yaitu:\n1- Di mulai dari shalat yang lebih dulu waktunya.\n2- Niat jamak\n3- Berturut – turut.\n4- Udzurnya terus menerus.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 45,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 24,
+   "judul": "Syarat Sah Jamak Takhir",
+   "judul_pdf": "Pembahasan Keduapuluh Empat: Syarat Sah Jamak Takhir",
+   "blok": [
+    {
+     "teks": [
+      "Syarat sah jamak takhir ada dua, yaitu:"
+     ],
+     "poin": [
+      "Niat ta’khir pada saat masih tersisa waktu shalat yang pertama sekedar lamanya waktu menyelesaikan shalat tersebut.5",
+      "Udzurnya terus menerus sampai selesai waktu shalat kedua."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat sah jamak takhir ada dua, yaitu:\n1- Niat ta’khir pada saat masih tersisa waktu shalat yang pertama sekedar lamanya waktu\nmenyelesaikan shalat tersebut.5\n2- Udzurnya terus menerus sampai selesai waktu shalat kedua.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 46,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 25,
+   "judul": "Syarat Meng-qashar (meringkas) Shalat",
+   "judul_pdf": "Pembahasan Keduapuluh Lima: Syarat Meng-qashar (meringkas) Shalat",
+   "blok": [
+    {
+     "teks": [
+      "Syarat qashar ada tujuh, yaitu:"
+     ],
+     "poin": [
+      "Jarak perjalanan mencapai dua marhalah atau lebih.",
+      "Perjalanan yang di lakukan adalah perjalanan yang mubah",
+      "Mengetahui hukum kebolehan qashar.",
+      "Niat qashar ketika takbiratul ’ihram.",
+      "Shalat yang di-qashar adalah shalat ruba’iyah (shalat yang berjumlah empat rak’aat).",
+      "Perjalanan dilakukan terus menerus sampai selesai shalat tersebut.",
+      "Tidak mengikuti orang yang itmam (orang yang shalatnya tidak di-qashar) dalam sebagian shalat nya. harus meniatkan jamak takhir di waktu yang masih masuk waktu shalat maghrib."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat qashar ada tujuh, yaitu:\n1- Jarak perjalanan mencapai dua marhalah atau lebih (Sekitar 80 Km -pent.).\n2- Perjalanan yang di lakukan adalah perjalanan yang mubah (bukan perjalanan untuk mengerjakan\nmaksiat-pent.)\n3- Mengetahui hukum kebolehan qashar.\n4- Niat qashar ketika takbiratul `ihram.\n5- Shalat yang di-qashar adalah shalat ruba`iyah (shalat yang berjumlah empat rak`aat).\n6- Perjalanan dilakukan terus menerus sampai selesai shalat tersebut.\n7- Tidak mengikuti orang yang itmam (orang yang shalatnya tidak di-qashar) dalam sebagian shalat\nnya.\nharus meniatkan jamak takhir di waktu yang masih masuk waktu shalat maghrib.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 47,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 26,
+   "judul": "Syarat Sah Shalat Jum'at",
+   "judul_pdf": "Pembahasan Keduapuluh Enam: Syarat Sah Shalat Jum'at",
+   "blok": [
+    {
+     "teks": [
+      "Syarat sah shalat Jum’at ada enam, yaitu:"
+     ],
+     "poin": [
+      "Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.",
+      "Shalat Jum’at dilaksanakan dalam batasan wilayah.",
+      "Dilaksanakan secara berjamaah.",
+      "Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.",
+      "Tidak ada jama'ah jum'at lain yang mendahului dan menandingi pada satu wilayah yang sama.",
+      "Shalat jum'at dilaksanakan setelah dua khutbah jum'at."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat sah shalat Jum’at ada enam, yaitu:\n1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.\n2. Shalat Jum’at dilaksanakan dalam batasan wilayah.\n3. Dilaksanakan secara berjamaah.\n4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli\ndaerah tersebut.\n5. Tidak ada jama'ah jum'at lain yang mendahului dan menandingi pada satu wilayah yang sama.\n6. Shalat jum'at dilaksanakan setelah dua khutbah jum'at.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 48,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 27,
+   "judul": "Rukun Khutbah Jum'at",
+   "judul_pdf": "Pembahasan Keduapuluh Tujuh: Rukun Khutbah Jum'at",
+   "blok": [
+    {
+     "teks": [
+      "Rukun khutbah Jum’at ada lima, yaitu:"
+     ],
+     "poin": [
+      "Memuji Allah (mengucapkan Alhamdulillah) dalam dua khutbah tersebut.",
+      "Bershalawat kepada Nabi Muhammad dalam dua khutbah tersebut.",
+      "Mewasiatkan jamaah untuk bertaqwa kepada Allah.",
+      "Membaca ayat al-qur’an dalam salah satu khutbah.",
+      "Mendo’akan seluruh umat muslim pada akhir khutbah."
+     ]
+    }
+   ],
+   "terjemah_asli": "Rukun khutbah Jum’at ada lima, yaitu:\n1. Memuji Allah (mengucapkan Alhamdulillah) dalam dua khutbah tersebut.\n2. Bershalawat kepada Nabi Muhammad dalam dua khutbah tersebut.\n3. Mewasiatkan jamaah untuk bertaqwa kepada Allah.\n4. Membaca ayat al-qur’an dalam salah satu khutbah.\n5. Mendo’akan seluruh umat muslim pada akhir khutbah.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 49,
+   "bab": "III",
+   "nama_bab": "Shalat",
+   "nomor_bab": 28,
+   "judul": "Syarat Sah Khutbah Jum'at",
+   "judul_pdf": "Pembahasan Keduapuluh Delapan: Syarat Sah Khutbah Jum'at",
+   "blok": [
+    {
+     "teks": [
+      "Syarat sah khutbah jum’at ada sepuluh, yaitu:"
+     ],
+     "poin": [
+      "Suci dari hadats kecil dan hadats besar.",
+      "Pakaian, badan dan tempat harus bersih dari semua najis.",
+      "Menutup aurat.",
+      "Khutbah disampaikan dengan berdiri bagi yang mampu.",
+      "Kedua khutbah dipisahkan dengan duduk dengan lama seperti thuma’ninah dalam shalat namun lebih lama sedikit.",
+      "Kedua khutbah dilaksanakan dengan berurutan.",
+      "Khutbah dan shalat Jum’at dilaksanakan secara berurutan.",
+      "Kedua khutbah disampaikan dengan bahasa Arab.",
+      "Khutbah Jum’at didengarkan oleh 40 orang laki-laki (yang merdeka, balig serta penduduk asli daerah tersebut)",
+      "Semuanya dilaksanakan setelah masuk waktu shalat Dzuhur."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat sah khutbah jum’at ada sepuluh, yaitu:\n1. Suci dari hadats kecil dan hadats besar.\n2. Pakaian, badan dan tempat harus bersih dari semua najis.\n3. Menutup aurat.\n4. Khutbah disampaikan dengan berdiri bagi yang mampu.\n5. Kedua khutbah dipisahkan dengan duduk dengan lama seperti thuma’ninah dalam shalat namun\nlebih lama sedikit.\n6. Kedua khutbah dilaksanakan dengan berurutan.\n7. Khutbah dan shalat Jum’at dilaksanakan secara berurutan.\n8. Kedua khutbah disampaikan dengan bahasa Arab.\n9. Khutbah Jum’at didengarkan oleh 40 orang laki-laki (yang merdeka, balig serta penduduk asli daerah\ntersebut)\n10. Semuanya dilaksanakan setelah masuk waktu shalat Dzuhur.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 50,
+   "bab": "IV",
+   "nama_bab": "Jenazah",
+   "nomor_bab": 1,
+   "judul": "Kewajiban Kaum Muslimin terhadap Jenazah Kaum Muslimin",
+   "judul_pdf": "Pembahasan Pertama: Kewajiban Kaum Muslimin terhadap Jenazah Kaum Muslimin",
+   "blok": [
+    {
+     "teks": [
+      "Kewajiban muslim terhadap saudaranya yang meninggal dunia ada empat perkara, yaitu:"
+     ],
+     "poin": [
+      "Memandikan.",
+      "Mengkafani.",
+      "Men-shalat-kan",
+      "Menguburkan"
+     ]
+    }
+   ],
+   "terjemah_asli": "Kewajiban muslim terhadap saudaranya yang meninggal dunia ada empat perkara, yaitu:\n1. Memandikan.\n2. Mengkafani.\n3. Men-shalat-kan\n4. Menguburkan",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 51,
+   "bab": "IV",
+   "nama_bab": "Jenazah",
+   "nomor_bab": 2,
+   "judul": "Cara Memandikan Jenazah",
+   "judul_pdf": "Pembahasan Kedua: Cara Memandikan Jenazah",
+   "blok": [
+    {
+     "teks": [
+      "Cara memandikan jenazah sekurang-kurangnya adalah dengan membasahi seluruh badan jenazah dengan air. Adapun cara memandikan jenazah yang paling sempurna adalah dengan membersihkan qubul dan duburnya, membersihkan kotoran dari hidungnya, me-wudhu-kannya, memandikannya sambil digosok dengan air daun bidara dan menyiramnya dengan air sebanyak tiga (3) kali."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Cara memandikan jenazah sekurang-kurangnya adalah dengan membasahi seluruh badan jenazah\ndengan air. Adapun cara memandikan jenazah yang paling sempurna adalah dengan membersihkan\nqubul dan duburnya, membersihkan kotoran dari hidungnya, me-wudhu-kannya, memandikannya\nsambil digosok dengan air daun bidara dan menyiramnya dengan air sebanyak tiga (3) kali.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 52,
+   "bab": "IV",
+   "nama_bab": "Jenazah",
+   "nomor_bab": 3,
+   "judul": "Cara mengkafani Jenazah",
+   "judul_pdf": "Pembahasan Ketiga: Cara mengkafani Jenazah",
+   "blok": [
+    {
+     "teks": [
+      "Kafan itu paling minimal dengan sehelai kain yang menutupi seluruh tubuh. Adapun cara yang sempurna bagi laki-laki adalah dengan menutup seluruh badannya dengan tiga helai kain, sedangkan untuk wanita yaitu dengan baju, khimar (penutup kepala), sarung dan 2 helai kain."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Kafan itu paling minimal dengan sehelai kain yang menutupi seluruh tubuh. Adapun cara yang\nsempurna bagi laki-laki adalah dengan menutup seluruh badannya dengan tiga helai kain, sedangkan\nuntuk wanita yaitu dengan baju, khimar (penutup kepala), sarung dan 2 helai kain.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 53,
+   "bab": "IV",
+   "nama_bab": "Jenazah",
+   "nomor_bab": 4,
+   "judul": "Rukun Shalat Janazah",
+   "judul_pdf": "Pembahasan Keempat : Rukun Shalat Janazah",
+   "blok": [
+    {
+     "teks": [
+      "Rukun shalat jenazah ada tujuh (7), yaitu:"
+     ],
+     "poin": [
+      "Niat.",
+      "Empat kali takbir.",
+      "Berdiri bagi yang mampu.",
+      "Membaca Surat Al-Fatihah.",
+      "Membaca shalawat atas Nabi sesudah takbir yang kedua.",
+      "Berdo’a untuk si mayyit sesudah takbir yang ketiga.",
+      "Salam."
+     ]
+    }
+   ],
+   "terjemah_asli": "Rukun shalat jenazah ada tujuh (7), yaitu:\n1. Niat.\n2. Empat kali takbir.\n3. Berdiri bagi yang mampu.\n4. Membaca Surat Al-Fatihah.\n5. Membaca shalawat atas Nabi sesudah takbir yang kedua.\n6. Berdo’a untuk si mayyit sesudah takbir yang ketiga.\n7. Salam.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 54,
+   "bab": "IV",
+   "nama_bab": "Jenazah",
+   "nomor_bab": 5,
+   "judul": "Cara Menguburkan Jenazah",
+   "judul_pdf": "Pembahasan Kelima: Cara Menguburkan Jenazah",
+   "blok": [
+    {
+     "teks": [
+      "Cara mengubur jenazah sekurang-kurangnya adalah dalam lubang yang mampu menutup bau mayat dan menjaganya dari binatang buas. Cara yang paling sempurna adalah dengan menguburnya di tanah yang cukup dalam dan cukup luas, serta pipinya diletakkan di atas tanah dan wajib menghadapkannya ke arah qiblat."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Cara mengubur jenazah sekurang-kurangnya adalah dalam lubang yang mampu menutup bau mayat\ndan menjaganya dari binatang buas. Cara yang paling sempurna adalah dengan menguburnya di tanah\nyang cukup dalam dan cukup luas, serta pipinya diletakkan di atas tanah dan wajib menghadapkannya\nke arah qiblat.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 55,
+   "bab": "IV",
+   "nama_bab": "Jenazah",
+   "nomor_bab": 6,
+   "judul": "Keadaan yang Diperbolehkan untuk Membongkar Kuburan",
+   "judul_pdf": "Pembahasan Keenam: Keadaan yang Diperbolehkan untuk Membongkar Kuburan",
+   "blok": [
+    {
+     "teks": [
+      "Mayat boleh digali kembali pada empat keadaan, yaitu:"
+     ],
+     "poin": [
+      "Untuk dimandikan apabila belum berubah bentuk.",
+      "Untuk menghadapkannya ke arah qiblat.",
+      "Untuk mengambil harta yang terpendam bersama mayat.",
+      "Wanita yang janinnya terkubur bersamanya dan ada kemungkinan janin tersebut masih hidup."
+     ]
+    }
+   ],
+   "terjemah_asli": "Mayat boleh digali kembali pada empat keadaan, yaitu:\n1. Untuk dimandikan apabila belum berubah bentuk.\n2. Untuk menghadapkannya ke arah qiblat.\n3. Untuk mengambil harta yang terpendam bersama mayat.\n4. Wanita yang janinnya terkubur bersamanya dan ada kemungkinan janin tersebut masih hidup.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 56,
+   "bab": "IV",
+   "nama_bab": "Jenazah",
+   "nomor_bab": 7,
+   "judul": "Hukum Meminta Bantuan Orang Lain dalam Berwudhu (Isti'anah)",
+   "judul_pdf": "Pembahasan Ketujuh: Hukum Meminta Bantuan Orang Lain dalam Berwudhu (Isti'anah)",
+   "blok": [
+    {
+     "teks": [
+      "Hukum isti’anah ada empat, yaitu:"
+     ],
+     "poin": [
+      "Mubah",
+      "Khilaf Aula (menyelisihi yang lebih utama)",
+      "Makruh",
+      "Wajib."
+     ]
+    },
+    {
+     "teks": [
+      "Mubah jika hanya meminta untuk diambilkan air. Khilaf aula jika meminta dituangkan air atas orang yang berwudlu. Makruh jika meminta dituangkan air bagi orang yang membasuh anggota-anggota wudhu nya. Wajib meminta dituangkan air bagi orang yang sakit ketika ia lemah."
+     ],
+     "poin": []
+    }
+   ],
+   "terjemah_asli": "Hukum isti’anah ada empat, yaitu:\n1. Mubah\n2. Khilaf Aula (menyelisihi yang lebih utama)\n3. Makruh\n4. Wajib.\nMubah jika hanya meminta untuk diambilkan air. Khilaf aula jika meminta dituangkan air atas orang\nyang berwudlu. Makruh jika meminta dituangkan air bagi orang yang membasuh anggota-anggota\nwudhu nya. Wajib meminta dituangkan air bagi orang yang sakit ketika ia lemah.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true,
+   "perlu_diperiksa": true,
+   "catatan_periksa": "Pembahasan isti'anah (minta bantuan saat wudhu) terletak di bab Jenazah sesuai urutan matan. Tampilkan sesuai urutan; perlu diperiksa ustadz."
+  },
+  {
+   "nomor": 57,
+   "bab": "V",
+   "nama_bab": "Zakat",
+   "nomor_bab": 1,
+   "judul": "Harta yang Wajib Dikeluarkan Zakat",
+   "judul_pdf": "Pembahasan Pertama: Harta yang Wajib Dikeluarkan Zakat",
+   "blok": [
+    {
+     "teks": [
+      "Harta yang wajib di keluarkan zakatnya ada enam macam, yaitu:"
+     ],
+     "poin": [
+      "Binatang ternak.",
+      "Emas dan perak.",
+      "Biji-bijian (yang menjadi makanan pokok).",
+      "Harta perdagangan. Zakatnya yang wajib di keluarkan adalah 4/10 (2,5%) dari hasil perdagangan.",
+      "Harta yang terpendam",
+      "Hasil tambang"
+     ]
+    }
+   ],
+   "terjemah_asli": "Harta yang wajib di keluarkan zakatnya ada enam macam, yaitu:\n1. Binatang ternak.\n2. Emas dan perak.\n3. Biji-bijian (yang menjadi makanan pokok).\n4. Harta perdagangan. Zakatnya yang wajib di keluarkan adalah 4/10 (2,5%) dari hasil perdagangan.\n5. Harta yang terpendam\n6. Hasil tambang",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true,
+   "perlu_diperiksa": true,
+   "catatan_periksa": "Angka '4/10 (2,5%)' pada harta perdagangan kemungkinan salah ketik (2,5% = 1/40). Tampilkan sesuai terjemah; perlu diperiksa ustadz."
+  },
+  {
+   "nomor": 58,
+   "bab": "VI",
+   "nama_bab": "Puasa",
+   "nomor_bab": 1,
+   "judul": "Cara Menentukan Awal Ramadhan",
+   "judul_pdf": "Pembahasan Pertama: Cara Menentukan Awal Ramadhan",
+   "blok": [
+    {
+     "teks": [
+      "Puasa Ramadhan diwajibkan dengan salah satu ketentuan-ketentuan berikut ini:"
+     ],
+     "poin": [
+      "Dengan menggenapkan bulan Sya’ban 30 hari.",
+      "Dengan melihat bulan, bagi yang melihatnya sendiri, sekalipun ia fasiq",
+      "Dengan menetapkannya dengan persaksian yang adil bagi orang yang tidak melihatnya langsung.",
+      "Dengan Kabar dari seseorang yang adil riwayatnya juga dipercaya kebenarannya, baik yang mendengar kabar tersebut membenarkan ataupun tidak, atau bila yang membawa kabar tidak dipercaya namun orang yang mendengar membenarkannya.",
+      "Dengan berijtihad masuknya bulan Ramadhan bagi orang yang meragukan hal tersebut."
+     ]
+    }
+   ],
+   "terjemah_asli": "Puasa Ramadhan diwajibkan dengan salah satu ketentuan-ketentuan berikut ini:\n1. Dengan menggenapkan bulan Sya’ban 30 hari.\n2. Dengan melihat bulan, bagi yang melihatnya sendiri, sekalipun ia fasiq\n3. Dengan menetapkannya dengan persaksian yang adil bagi orang yang tidak melihatnya langsung.\n4. Dengan Kabar dari seseorang yang adil riwayatnya juga dipercaya kebenarannya, baik yang\nmendengar kabar tersebut membenarkan ataupun tidak, atau bila yang membawa kabar tidak dipercaya\nnamun orang yang mendengar membenarkannya.\n5. Dengan berijtihad masuknya bulan Ramadhan bagi orang yang meragukan hal tersebut.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 59,
+   "bab": "VI",
+   "nama_bab": "Puasa",
+   "nomor_bab": 2,
+   "judul": "Syarat Sah Puasa",
+   "judul_pdf": "Pembahasan Kedua: Syarat Sah Puasa",
+   "blok": [
+    {
+     "teks": [
+      "Syarat sah puasa ramadhan ada empat (4), yaitu:"
+     ],
+     "poin": [
+      "Islam.",
+      "Berakal.",
+      "Suci dari semisal darah haidh.",
+      "Mengetahui waktu yang diperbolehkan untuk berpuasa."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat sah puasa ramadhan ada empat (4), yaitu:\n1. Islam.\n2. Berakal.\n3. Suci dari semisal darah haidh.\n4. Mengetahui waktu yang diperbolehkan untuk berpuasa.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 60,
+   "bab": "VI",
+   "nama_bab": "Puasa",
+   "nomor_bab": 3,
+   "judul": "Syarat Wajib Puasa Ramadhan",
+   "judul_pdf": "Pembahasan Ketiga: Syarat Wajib Puasa Ramadhan",
+   "blok": [
+    {
+     "teks": [
+      "Syarat wajib puasa ramadhan ada lima, yaitu:"
+     ],
+     "poin": [
+      "Islam.",
+      "Taklif (dibebankan untuk berpuasa).",
+      "Mampu berpuasa.",
+      "Sehat. ][TERJEMAH MATAN SAFIINATUN NAJAAH",
+      "Muqim (tidak sedang bepergian)."
+     ]
+    }
+   ],
+   "terjemah_asli": "Syarat wajib puasa ramadhan ada lima, yaitu:\n1. Islam.\n2. Taklif (dibebankan untuk berpuasa).\n3. Mampu berpuasa.\n4. Sehat.\n][TERJEMAH MATAN SAFIINATUN NAJAAH\n5. Muqim (tidak sedang bepergian).",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 61,
+   "bab": "VI",
+   "nama_bab": "Puasa",
+   "nomor_bab": 4,
+   "judul": "Rukun Puasa Ramadhan",
+   "judul_pdf": "Pembahasan Keempat: Rukun Puasa Ramadhan",
+   "blok": [
+    {
+     "teks": [
+      "Rukun puasa ramadhan ada tiga, yaitu:"
+     ],
+     "poin": [
+      "Niat pada setiap malamnya.",
+      "Menjauhkan diri dari segala yang membatalkan puasa ketika masih dalam keadaan ingat, bisa memilih (tidak ada paksaan) dan tidak dalam ketidaktahuan yang dimaafkan.",
+      "Berpuasa"
+     ]
+    }
+   ],
+   "terjemah_asli": "Rukun puasa ramadhan ada tiga, yaitu:\n1. Niat pada setiap malamnya.\n2. Menjauhkan diri dari segala yang membatalkan puasa ketika masih dalam keadaan ingat, bisa\nmemilih (tidak ada paksaan) dan tidak dalam ketidaktahuan yang dimaafkan.\n3. Berpuasa",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 62,
+   "bab": "VI",
+   "nama_bab": "Puasa",
+   "nomor_bab": 5,
+   "judul": "Qadha, Kaffarat, dan Imsak",
+   "judul_pdf": "Pembahasan Kelima: Qadha, Kaffarat, dan Imsak",
+   "blok": [
+    {
+     "teks": [
+      "Hukuman bagi orang yang membatalkan puasanya satu hari di bulan Ramadhan dengan sebab bersetubuh adalah diwajibkan baginya untuk meng-qadha puasanya dan wajib membayar kafarat udzhma serta teguran keras karena telah merusak puasanya.",
+      "Diwajibkan meng-qadha puasa disertai harus menahan diri pada enam kondisi:"
+     ],
+     "poin": [
+      "Orang yang membatalkan puasa dengan sengaja. Ini hanya berlaku di bulan Ramadhan saja.",
+      "Orang yang meninggalkan niat pada malam hari untuk puasa yang wajib.",
+      "Orang yang bersahur karena menyangka masih malam, padahal fajar telah terbit.",
+      "Orang yang berbuka puasa karena menduga matahari sudah terbenam, padahal matahari belum terbenam.",
+      "Orang yang meyakini bahwa hari tersebut akhir bulan Sya’ban tanggal tigapuluh, padahal sudah tanggal satu ramadhan.",
+      "Orang yang terlanjur meminum air dari kumur-kumur atau dari air yang dimasukkan ke hidung."
+     ]
+    }
+   ],
+   "terjemah_asli": "Hukuman bagi orang yang membatalkan puasanya satu hari di bulan Ramadhan dengan sebab\nbersetubuh adalah diwajibkan baginya untuk meng-qadha puasanya dan wajib membayar kafarat\nudzhma serta teguran keras karena telah merusak puasanya.\nDiwajibkan meng-qadha puasa disertai harus menahan diri (dari makan dan minum sampai waktu\nberbuka-pent.) pada enam kondisi:\n1. Orang yang membatalkan puasa dengan sengaja. Ini hanya berlaku di bulan Ramadhan saja.\n2. Orang yang meninggalkan niat pada malam hari untuk puasa yang wajib.\n3. Orang yang bersahur karena menyangka masih malam, padahal fajar telah terbit.\n4. Orang yang berbuka puasa karena menduga matahari sudah terbenam, padahal matahari belum\nterbenam.\n5. Orang yang meyakini bahwa hari tersebut akhir bulan Sya’ban tanggal tigapuluh, padahal sudah\ntanggal satu ramadhan.\n6. Orang yang terlanjur meminum air dari kumur-kumur atau dari air yang dimasukkan ke hidung.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 63,
+   "bab": "VI",
+   "nama_bab": "Puasa",
+   "nomor_bab": 6,
+   "judul": "Pembatal Puasa",
+   "judul_pdf": "Pembahasan Keenam: Pembatal Puasa",
+   "blok": [
+    {
+     "teks": [
+      "Pembatal puasa:"
+     ],
+     "poin": [
+      "Murtad",
+      "Haidh",
+      "Nifas",
+      "Melahirkan",
+      "Gila sekalipun sebentar 6 & 7. Pingsan dan mabuk yang disengaja jika terjadi sepanjang siang."
+     ]
+    }
+   ],
+   "terjemah_asli": "Pembatal puasa:\n1. Murtad\n2. Haidh\n3. Nifas\n4. Melahirkan\n5. Gila sekalipun sebentar\n6 & 7. Pingsan dan mabuk yang disengaja jika terjadi sepanjang siang.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 64,
+   "bab": "VI",
+   "nama_bab": "Puasa",
+   "nomor_bab": 7,
+   "judul": "Hukum Membatalkan Puasa dan Hukumannya",
+   "judul_pdf": "Pembahasan Ketujuh: Hukum Membatalkan Puasa dan Hukumannya",
+   "blok": [
+    {
+     "teks": [
+      "Membatalkan puasa di siang Ramadhan terbagi empat macam, yaitu:"
+     ],
+     "poin": [
+      "Diwajibkan, seperti wanita yang haid atau nifas.",
+      "Diperbolehkan, seperti orang yang bepergian dan orang yang sakit.",
+      "Tidak diwajibkan, tidak pula diperbolehkan kan, seperti orang gila.",
+      "Diharamkan, seperti orang yang menunda qhadha Ramadhan, padahal sebenarnya ia kemungkinan dapat melaksanakannnya sampai waktu qhadha tersebut habis."
+     ]
+    },
+    {
+     "teks": [
+      "Orang-orang yang membatalkan puasanya diwajibkan meengganti puasanya dengan 4 cara, yaitu:"
+     ],
+     "poin": [
+      "Orang yang diwajibkan meng-qhadha dan membayar fidyah. Ada dua macam: (1) wanita yang membatalkan puasanya karena mengkhawatirkan keadaan bayinya dan (2) orang yang menunda qhadha puasanya sampai tiba Ramadhan berikutnya.",
+      "Orang yang diwajibkan meng-qhadha tanpa membayar fidyah, seperti orang yang pingsan.",
+      "Orang yang diwajibkan membayar fidyah tanpa meng-qhadha, seperti orang yang sangat tua",
+      "Orang yang tidak diwajibkan mengqhadha dan tidak perlu membayar fidyah, seperti orang gila yang tidak dibuat-buat."
+     ]
+    }
+   ],
+   "terjemah_asli": "Membatalkan puasa di siang Ramadhan terbagi empat macam, yaitu:\n1. Diwajibkan, seperti wanita yang haid atau nifas.\n2. Diperbolehkan, seperti orang yang bepergian dan orang yang sakit.\n3. Tidak diwajibkan, tidak pula diperbolehkan kan, seperti orang gila.\n4. Diharamkan, seperti orang yang menunda qhadha Ramadhan, padahal sebenarnya ia kemungkinan\ndapat melaksanakannnya sampai waktu qhadha tersebut habis.\nOrang-orang yang membatalkan puasanya diwajibkan meengganti puasanya dengan 4 cara, yaitu:\n1. Orang yang diwajibkan meng-qhadha dan membayar fidyah . Ada dua macam: (1) wanita yang\nmembatalkan puasanya karena mengkhawatirkan keadaan bayinya dan (2) orang yang menunda\nqhadha puasanya sampai tiba Ramadhan berikutnya.\n2. Orang yang diwajibkan meng-qhadha tanpa membayar fidyah, seperti orang yang pingsan.\n3. Orang yang diwajibkan membayar fidyah tanpa meng-qhadha, seperti orang yang sangat tua (yang\ntidak mampu lagi berpuasa-pent.)\n4. Orang yang tidak diwajibkan mengqhadha dan tidak perlu membayar fidyah, seperti orang gila yang\ntidak dibuat-buat.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  },
+  {
+   "nomor": 65,
+   "bab": "VI",
+   "nama_bab": "Puasa",
+   "nomor_bab": 8,
+   "judul": "Makan dan Minum yang tidak Membatalkan Puasa",
+   "judul_pdf": "Pembahasan Kedelapan: Makan dan Minum yang tidak Membatalkan Puasa",
+   "blok": [
+    {
+     "teks": [
+      "Keadaan-keadaan yang tidak membatalkan puasa meskipun (makanan/minuman) sudah masuk ke rongga mulut (tertelan) ada tujuh macam, yaitu:"
+     ],
+     "poin": [
+      "Melakukannya dalam keadaan lupa",
+      "Tidak mengetahui hukumnya.",
+      "Dipaksa oleh orang lain.",
+      "Ketika kemasukan sesuatu ke dalam rongga mulut, sebab air liur yang mengalir diantara gigigiginya, sedangkan ia tidak mungkin mengeluarkannya.",
+      "Ketika kemasukan debu jalanan ke dalam rongga mulut.",
+      "Ketika kemasukan sesuatu dari ayakan tepung ke dalam rongga mulut.",
+      "Ketika kemasukan lalat yang sedang terbang ke dalam rongga mulut."
+     ]
+    }
+   ],
+   "terjemah_asli": "Keadaan-keadaan yang tidak membatalkan puasa meskipun (makanan/minuman) sudah masuk ke\nrongga mulut (tertelan) ada tujuh macam, yaitu:\n1. Melakukannya dalam keadaan lupa\n2. Tidak mengetahui hukumnya .\n3. Dipaksa oleh orang lain.\n4. Ketika kemasukan sesuatu ke dalam rongga mulut, sebab air liur yang mengalir diantara gigigiginya, sedangkan ia tidak mungkin mengeluarkannya.\n5. Ketika kemasukan debu jalanan ke dalam rongga mulut.\n6. Ketika kemasukan sesuatu dari ayakan tepung ke dalam rongga mulut.\n7. Ketika kemasukan lalat yang sedang terbang ke dalam rongga mulut.",
+   "arab": null,
+   "terjemah_perlu_diperiksa": true
+  }
+ ],
+ "video": [
+  {
+   "id": "01",
+   "nomor": 1,
+   "bagian": null,
+   "judul": "Rukun Islam",
+   "judul_arab": "أَرْكَانُ الْإِسْلَامِ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "أَرْكَانُ الْإِسْلَامِ خَمْسَةٌ:",
+    "poin": [
+     "شَهَادَةُ أَنْ لَا إِلٰهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ",
+     "إِقَامُ الصَّلَاةِ",
+     "إِيتَاءُ الزَّكَاةِ",
+     "صَوْمُ رَمَضَانَ",
+     "حَجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin hlm. 1-2 (teks PDF rusak hurufnya tetapi kata-katanya terbaca sama).",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Rukun Islam ada lima, yaitu:",
+    "poin": [
+     "Bersaksi bahwa tiada tuhan selain Allah ﷻ dan Nabi Muhammad ﷺ adalah utusan-Nya.",
+     "Mendirikan sholat.",
+     "Menunaikan zakat.",
+     "Puasa Ramadhan.",
+     "Ibadah haji ke Baitullah bagi yang mampu melaksanakannya."
+    ],
+    "ucapan_poin": [
+     "Satu. Bersaksi bahwa tiada tuhan selain Allah subhanahu wa ta'ala, dan Nabi Muhammad shallallahu 'alaihi wasallam adalah utusan-Nya.",
+     "Dua. Mendirikan sholat.",
+     "Tiga. Menunaikan zakat.",
+     "Empat. Puasa Ramadhan.",
+     "Lima. Ibadah haji ke Baitullah bagi yang mampu melaksanakannya."
+    ]
+   },
+   "jumlah_bagian": null,
+   "nomor_poin_awal": 1,
+   "durasi": 57.53,
+   "rekaman": "narasi/safinah-01/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     5.45
+    ],
+    "matan": [
+     5.45,
+     23.27
+    ],
+    "daftar": [
+     23.27,
+     51.71
+    ],
+    "penutup": [
+     51.71,
+     57.53
+    ]
+   },
+   "follow_mulai": 53.31,
+   "bacaan_arab": {
+    "mulai": 5.7,
+    "selesai": 22.58,
+    "kata": [
+     5.7,
+     6.9,
+     7.46,
+     8.1,
+     9.18,
+     9.82,
+     10.02,
+     10.5,
+     11.06,
+     11.38,
+     12.22,
+     12.74,
+     13.46,
+     14.02,
+     14.82,
+     15.33,
+     16.34,
+     16.9,
+     18.02,
+     18.42,
+     19.51,
+     19.86,
+     20.34,
+     20.58,
+     21.22,
+     21.7
+    ]
+   },
+   "waktu_pembuka": [
+    23.37,
+    25.69
+   ],
+   "waktu_poin": [
+    [
+     26.59,
+     36.15
+    ],
+    [
+     37.05,
+     39.28
+    ],
+    [
+     40.18,
+     42.3
+    ],
+    [
+     43.2,
+     45.22
+    ],
+    [
+     46.12,
+     50.96
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 51.71,
+     "selesai": 53.31,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 0.95
+    },
+    {
+     "mulai": 53.31,
+     "selesai": 57.53,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.32
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi (PDF hlm. 2). Dua perubahan tampilan: (1) '(lima waktu)' pada poin 2 dibuang karena tambahan penerjemah, tidak ada di matan Arab (إقام الصلاة); (2) 'Subhaanahu wa Ta'aala' dan 'Sholalloohu 'Alayhi wa Sallam' ditulis sebagai ﷻ dan ﷺ di layar, tetapi tetap dibaca lengkap oleh narator.",
+    "Muqaddimah kitab (basmalah, hamdalah, shalawat) tidak dimasukkan karena bukan bagian pembahasan no. 1."
+   ],
+   "bab": "I",
+   "nama_bab": "Pendahuluan",
+   "nomor_bab": 1
+  }
+ ]
+}
