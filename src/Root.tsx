@@ -4,6 +4,7 @@ import { AsbabNuzul, AsbabNuzulProps, asbabNuzulSchema, hitungDurasi } from "./A
 import dataAyat from "./data/ayat.json";
 import { ringkasan } from "./data/ringkasan";
 import { AsbabKisah, asbabKisahDefaults, hitungDurasiAsbab } from "./AsbabKisah";
+import { ContohSiluet } from "./ContohSiluet";
 
 export const FPS = 30;
 
@@ -28,6 +29,8 @@ export const RemotionRoot: React.FC = () => {
       height={1920}
       defaultProps={asbabKisahDefaults}
     />
+    {/* Contoh adegan: latar AI realistis + tokoh siluet */}
+    <Composition id="ContohSiluet" component={ContohSiluet} durationInFrames={390} fps={FPS} width={1080} height={1920} />
     {/* Versi sederhana (latar hijau polos), satu video */}
     <Composition
       id="AsbabNuzul"
