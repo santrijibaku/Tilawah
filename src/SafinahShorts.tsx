@@ -30,6 +30,8 @@ type Video = {
   nomor_poin_awal?: number;
   // pembahasan berupa satu kalimat (tanpa daftar): poin tampil tanpa nomor
   tanpa_nomor?: boolean;
+  // poin Arab sudah memuat kata urutan (الأول، الثاني ...): angka Arab di kartu matan disembunyikan
+  arab_tanpa_angka?: boolean;
   judul: string;
   judul_arab: string;
   bab: string;
@@ -42,7 +44,7 @@ type Video = {
   adegan: Record<'judul' | 'matan' | 'daftar' | 'penutup', [number, number]>;
   follow_mulai: number;
   bacaan_arab: {mulai: number; selesai: number; kata: number[]};
-  waktu_pembuka: [number, number];
+  waktu_pembuka: [number, number] | null;
   waktu_poin: [number, number][];
   teks: {mulai: number; selesai: number; isi: string; lama_ucap?: number}[];
 };
@@ -186,9 +188,10 @@ const Matan: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => {
   const t = mulaiAdegan + f / FPS;
   const {kata, selesai} = v.bacaan_arab;
   const baris = [v.arab.fasal, v.arab.pembuka, ...v.arab.poin].map((b) => b.split(/\s+/).filter(Boolean));
+  const pendek = v.tanpa_nomor && baris.map((b) => b.join(' ')).join(' ').length <= 120;
   let k = 0;
   const panjang = baris.map((b) => b.join(' ')).join(' ').length;
-  const ukuran = v.tanpa_nomor ? 66 : panjang <= 180 ? 54 : panjang <= 260 ? 46 : 40;
+  const ukuran = pendek ? 66 : panjang <= 180 ? 54 : panjang <= 260 ? 46 : panjang <= 340 ? 40 : 36;
   const rata = v.tanpa_nomor ? 'center' : 'right';
   const tampilKata = (w: string) => {
     const i = k++;
@@ -206,10 +209,10 @@ const Matan: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => {
     <Kartu label="MATAN" top={480}>
       <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, direction: 'rtl', lineHeight: 1.75, fontSize: ukuran}}>
         <div style={{textAlign: 'center', fontSize: ukuran * 1.1}}>{baris[0].map(tampilKata)}</div>
-        <div style={{textAlign: rata}}>{baris[1].map(tampilKata)}</div>
+        {baris[1].length > 0 && <div style={{textAlign: rata}}>{baris[1].map(tampilKata)}</div>}
         {baris.slice(2).map((b, j) => (
           <div key={j} style={{textAlign: rata, display: 'flex', gap: 14, justifyContent: v.tanpa_nomor ? 'center' : 'flex-start'}}>
-            {!v.tanpa_nomor && <span style={{color: alfa(COKLAT, 0.8), flexShrink: 0}}>{angkaArab((v.nomor_poin_awal ?? 1) + j)}.</span>}
+            {!v.tanpa_nomor && !v.arab_tanpa_angka && <span style={{color: alfa(COKLAT, 0.8), flexShrink: 0}}>{angkaArab((v.nomor_poin_awal ?? 1) + j)}.</span>}
             <span>{b.map(tampilKata)}</span>
           </div>
         ))}
@@ -244,14 +247,16 @@ const Daftar: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => 
   const t = mulaiAdegan + f / FPS;
   const n = v.terjemah.poin.length;
   const panjang = v.terjemah.poin.join(' ').length;
-  const ukuran = v.tanpa_nomor ? 46 : panjang <= 200 ? 36 : panjang <= 320 ? 32 : 28;
-  const ukuranArab = v.tanpa_nomor ? 56 : ukuran - 2;
-  const [pm, ps] = v.waktu_pembuka;
+  const pendek = v.tanpa_nomor && panjang <= 120;
+  const ukuran = pendek ? 46 : panjang <= 200 ? 36 : panjang <= 320 ? 32 : panjang <= 420 ? 29 : 27;
+  const ukuranArab = pendek ? 56 : ukuran - 2;
   return (
     <Kartu label="TERJEMAH MATAN" top={480}>
-      <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 44, color: '#3B2A1A', textAlign: 'left'}}>
-        <KataMuncul isi={v.terjemah.pembuka} mulai={pm} lama={ps - pm} t={t} />
-      </div>
+      {v.waktu_pembuka && (
+        <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: v.terjemah.pembuka.length > 60 ? 36 : 44, color: '#3B2A1A', textAlign: 'left'}}>
+          <KataMuncul isi={v.terjemah.pembuka} mulai={v.waktu_pembuka[0]} lama={v.waktu_pembuka[1] - v.waktu_pembuka[0]} t={t} />
+        </div>
+      )}
       {v.terjemah.poin.map((p, i) => {
         const [mulai, selesai] = v.waktu_poin[i];
         const muncul = s(mulai - mulaiAdegan) - 4;

@@ -1,0 +1,35 @@
+{
+ "id": "18",
+ "nomor": 18,
+ "bagian": null,
+ "judul": "Najis yang Bisa Menjadi Suci",
+ "judul_arab": "مَا يَطْهُرُ مِنَ النَّجَاسَاتِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "الَّذِي يَطْهُرُ مِنَ النَّجَاسَاتِ ثَلَاثَةٌ:",
+  "poin": [
+   "الْخَمْرُ إِذَا تَخَلَّلَتْ بِنَفْسِهَا",
+   "وَجِلْدُ الْمَيْتَةِ إِذَا دُبِغَ",
+   "وَمَا صَارَ حَيَوَانًا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Najis-najis yang bisa menjadi suci ada tiga, yaitu:",
+  "poin": [
+   "Khamr (air yang diperah dari anggur) yang menjadi bentuk lain dengan sendirinya.",
+   "Kulit bangkai yang telah disamak.",
+   "Semua najis yang telah berubah menjadi binatang."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Poin 1: '(misal: cuka-pent.)' dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedelapan belas: Najis yang Bisa Menjadi Suci. [long pause] Najis-najis yang bisa menjadi suci ada tiga, yaitu: [long pause] Satu. Khamr (air yang diperah dari anggur) yang menjadi bentuk lain dengan sendirinya. [long pause] Dua. Kulit bangkai yang telah disamak. [long pause] Tiga. Semua najis yang telah berubah menjadi binatang. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. الَّذِي يَطْهُرُ مِنَ النَّجَاسَاتِ ثَلَاثَةٌ: الْخَمْرُ إِذَا تَخَلَّلَتْ بِنَفْسِهَا. وَجِلْدُ الْمَيْتَةِ إِذَا دُبِغَ. وَمَا صَارَ حَيَوَانًا."
+}

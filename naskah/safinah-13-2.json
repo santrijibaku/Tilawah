@@ -1,0 +1,42 @@
+{
+ "id": "13-2",
+ "nomor": 13,
+ "bagian": 2,
+ "jumlah_bagian": 5,
+ "judul": "Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats",
+ "judul_arab": "مَا يَحْرُمُ عَلَى الْجُنُبِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "وَيَحْرُمُ عَلَى الْجُنُبِ سِتَّةُ أَشْيَاءَ:",
+  "poin": [
+   "الصَّلَاةُ",
+   "وَالطَّوَافُ",
+   "وَمَسُّ الْمُصْحَفِ",
+   "وَحَمْلُهُ",
+   "وَاللُّبْثُ فِي الْمَسْجِدِ",
+   "وَقِرَاءَةُ الْقُرْآنِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Orang yang junub (hadats besar) dilarang untuk melakukan enam hal berikut:",
+  "poin": [
+   "Sholat.",
+   "Thowaaf.",
+   "Menyentuh Mushaf Al-Qur’an.",
+   "Membawa Mushaf Al-Qur’an.",
+   "Berdiam diri (i’tikaf) di masjid.",
+   "Membaca Al-Qur’an."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Enam poin dalam satu video, seperti no. 2."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga belas: Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats. [short pause] Bagian dua. [long pause] Orang yang junub (hadats besar) dilarang untuk melakukan enam hal berikut: [long pause] Satu. Sholat. [long pause] Dua. Thowaaf. [long pause] Tiga. Menyentuh Mushaf Al-Qur’an. [long pause] Empat. Membawa Mushaf Al-Qur’an. [long pause] Lima. Berdiam diri (i’tikaf) di masjid. [long pause] Enam. Membaca Al-Qur’an. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. وَيَحْرُمُ عَلَى الْجُنُبِ سِتَّةُ أَشْيَاءَ: الصَّلَاةُ. وَالطَّوَافُ. وَمَسُّ الْمُصْحَفِ. وَحَمْلُهُ. وَاللُّبْثُ فِي الْمَسْجِدِ. وَقِرَاءَةُ الْقُرْآنِ."
+}

@@ -1,0 +1,37 @@
+{
+ "id": "15-1",
+ "nomor": 15,
+ "bagian": 1,
+ "jumlah_bagian": 3,
+ "judul": "Syarat-syarat Tayammum",
+ "judul_arab": "شُرُوطُ التَّيَمُّمِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ التَّيَمُّمِ عَشَرَةٌ:",
+  "poin": [
+   "أَنْ يَكُونَ بِتُرَابٍ",
+   "وَأَنْ يَكُونَ التُّرَابُ طَاهِرًا",
+   "وَأَنْ لَا يَكُونَ مُسْتَعْمَلًا",
+   "وَأَنْ لَا يُخَالِطَهُ دَقِيقٌ وَنَحْوُهُ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat-syarat mengerjakan tayammum ada sepuluh, yaitu:",
+  "poin": [
+   "Bertayammum dengan tanah.",
+   "Menggunakan tanah yang suci tidak terkena najis.",
+   "Tanahnya tidak pernah dipakai sebelumnya.",
+   "Murni dari campuran yang lain seperti tepung dan seumpamanya."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kelima belas: Syarat-syarat Tayammum. [short pause] Bagian satu. [long pause] Syarat-syarat mengerjakan tayammum ada sepuluh, yaitu: [long pause] Satu. Bertayammum dengan tanah. [long pause] Dua. Menggunakan tanah yang suci tidak terkena najis. [long pause] Tiga. Tanahnya tidak pernah dipakai sebelumnya. [long pause] Empat. Murni dari campuran yang lain seperti tepung dan seumpamanya. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ التَّيَمُّمِ عَشَرَةٌ: أَنْ يَكُونَ بِتُرَابٍ. وَأَنْ يَكُونَ التُّرَابُ طَاهِرًا. وَأَنْ لَا يَكُونَ مُسْتَعْمَلًا. وَأَنْ لَا يُخَالِطَهُ دَقِيقٌ وَنَحْوُهُ."
+}

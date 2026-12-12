@@ -1,0 +1,33 @@
+{
+ "id": "08-1",
+ "nomor": 8,
+ "bagian": 1,
+ "jumlah_bagian": 2,
+ "judul": "Macam-macam Air",
+ "judul_arab": "الْمَاءُ قَلِيلٌ وَكَثِيرٌ",
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "",
+  "poin": [
+   "الْمَاءُ قَلِيلٌ وَكَثِيرٌ، فَالْقَلِيلُ: مَا دُونَ الْقُلَّتَيْنِ، وَالْكَثِيرُ: قُلَّتَانِ فَأَكْثَرُ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "",
+  "poin": [
+   "Air ada dua macam: air yang sedikit dan air yang banyak. Air yang sedikit adalah air yang kurang dari dua qullah dan air yang banyak adalah yang sampai dua qullah atau lebih."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Salah ketik PDF 'tdak' & 'kedalamnya' dirapikan."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedelapan: Macam-macam Air. [short pause] Bagian satu. [long pause] Air ada dua macam: air yang sedikit dan air yang banyak. Air yang sedikit adalah air yang kurang dari dua qullah dan air yang banyak adalah yang sampai dua qullah atau lebih. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. الْمَاءُ قَلِيلٌ وَكَثِيرٌ، فَالْقَلِيلُ: مَا دُونَ الْقُلَّتَيْنِ، وَالْكَثِيرُ: قُلَّتَانِ فَأَكْثَرُ."
+}

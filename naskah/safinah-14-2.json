@@ -1,0 +1,43 @@
+{
+ "id": "14-2",
+ "nomor": 14,
+ "bagian": 2,
+ "jumlah_bagian": 2,
+ "judul": "Kondisi yang Dibolehkan Tayammum",
+ "judul_arab": "غَيْرُ الْمُحْتَرَمِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "غَيْرُ الْمُحْتَرَمِ سِتَّةٌ:",
+  "poin": [
+   "تَارِكُ الصَّلَاةِ",
+   "وَالزَّانِي الْمُحْصَنُ",
+   "وَالْمُرْتَدُّ",
+   "وَالْكَافِرُ الْحَرْبِيُّ",
+   "وَالْكَلْبُ الْعَقُورُ",
+   "وَالْخِنْزِيرُ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Manusia atau hewan yang tidak dihormati ada enam macam, yaitu:",
+  "poin": [
+   "Orang yang meninggalkan sholat wajib.",
+   "Orang yang sudah menikah yang berzina.",
+   "Murtad.",
+   "Kafir harbi.",
+   "Anjing liar.",
+   "Babi."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Catatan kaki 'Kafir harbi: orang kafir yang memerangi kaum muslimin' dan '(suka menggigit-pent.)' dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Memuat daftar golongan yang tidak dihormati (ghairu muhtaram). Perlu penjelasan & pemeriksaan ustadz sebelum ditayangkan.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat belas: Kondisi yang Dibolehkan Tayammum. [short pause] Bagian dua. [long pause] Manusia atau hewan yang tidak dihormati ada enam macam, yaitu: [long pause] Satu. Orang yang meninggalkan sholat wajib. [long pause] Dua. Orang yang sudah menikah yang berzina. [long pause] Tiga. Murtad. [long pause] Empat. Kafir harbi. [long pause] Lima. Anjing liar. [long pause] Enam. Babi. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. غَيْرُ الْمُحْتَرَمِ سِتَّةٌ: تَارِكُ الصَّلَاةِ. وَالزَّانِي الْمُحْصَنُ. وَالْمُرْتَدُّ. وَالْكَافِرُ الْحَرْبِيُّ. وَالْكَلْبُ الْعَقُورُ. وَالْخِنْزِيرُ."
+}

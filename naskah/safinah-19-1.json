@@ -1,0 +1,32 @@
+{
+ "id": "19-1",
+ "nomor": 19,
+ "bagian": 1,
+ "jumlah_bagian": 3,
+ "judul": "Jenis-jenis Najis",
+ "judul_arab": "النَّجَاسَاتُ",
+ "arab_tanpa_angka": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.",
+  "poin": [
+   "الْمُغَلَّظَةُ: نَجَاسَةُ الْكَلْبِ وَالْخِنْزِيرِ وَفَرْعِ أَحَدِهِمَا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Najis ada tiga, yaitu:",
+  "poin": [
+   "Najis besar (mughallazhah), yaitu anjing, babi atau yang lahir dari salah satunya."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kesembilan belas: Jenis-jenis Najis. [short pause] Bagian satu. [long pause] Najis ada tiga, yaitu: [long pause] Satu. Najis besar (mughallazhah), yaitu anjing, babi atau yang lahir dari salah satunya. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ. الْمُغَلَّظَةُ: نَجَاسَةُ الْكَلْبِ وَالْخِنْزِيرِ وَفَرْعِ أَحَدِهِمَا."
+}

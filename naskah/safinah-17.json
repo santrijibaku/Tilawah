@@ -1,0 +1,34 @@
+{
+ "id": "17",
+ "nomor": 17,
+ "bagian": null,
+ "judul": "Pembatal Tayammum",
+ "judul_arab": "مُبْطِلَاتُ التَّيَمُّمِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "مُبْطِلَاتُ التَّيَمُّمِ ثَلَاثَةٌ:",
+  "poin": [
+   "مَا أَبْطَلَ الْوُضُوءَ",
+   "وَالرِّدَّةُ",
+   "وَتَوَهُّمُ الْمَاءِ إِنْ تَيَمَّمَ لِفَقْدِهِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Pembatal tayammum ada tiga, yaitu:",
+  "poin": [
+   "Semua yang membatalkan wudhu.",
+   "Murtad.",
+   "Ragu-ragu terdapatnya air, apabila dia bertayammum karena tidak ada air."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketujuh belas: Pembatal Tayammum. [long pause] Pembatal tayammum ada tiga, yaitu: [long pause] Satu. Semua yang membatalkan wudhu. [long pause] Dua. Murtad. [long pause] Tiga. Ragu-ragu terdapatnya air, apabila dia bertayammum karena tidak ada air. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. مُبْطِلَاتُ التَّيَمُّمِ ثَلَاثَةٌ: مَا أَبْطَلَ الْوُضُوءَ. وَالرِّدَّةُ. وَتَوَهُّمُ الْمَاءِ إِنْ تَيَمَّمَ لِفَقْدِهِ."
+}

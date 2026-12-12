@@ -1,0 +1,36 @@
+{
+ "id": "13-5",
+ "nomor": 13,
+ "bagian": 5,
+ "jumlah_bagian": 5,
+ "nomor_poin_awal": 8,
+ "judul": "Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats",
+ "judul_arab": "مَا يَحْرُمُ بِالْحَيْضِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "وَيَحْرُمُ بِالْحَيْضِ عَشَرَةُ أَشْيَاءَ:",
+  "poin": [
+   "وَالطَّلَاقُ",
+   "وَالْمُرُورُ فِي الْمَسْجِدِ إِنْ خَافَتْ تَلْوِيثَهُ",
+   "وَالِاسْتِمْتَاعُ بَيْنَ السُّرَّةِ وَالرُّكْبَةِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Wanita yang sedang haid tidak boleh melakukan sepuluh hal berikut:",
+  "poin": [
+   "Cerai.",
+   "Berjalan di dalam masjid, jika ia takut akan mengotorinya.",
+   "Bersenang-senang dengan istri di antara pusar dan lutut."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga belas: Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats. [short pause] Bagian lima. [long pause] Wanita yang sedang haid tidak boleh melakukan sepuluh hal berikut: [long pause] Delapan. Cerai. [long pause] Sembilan. Berjalan di dalam masjid, jika ia takut akan mengotorinya. [long pause] Sepuluh. Bersenang-senang dengan istri di antara pusar dan lutut. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. وَيَحْرُمُ بِالْحَيْضِ عَشَرَةُ أَشْيَاءَ: وَالطَّلَاقُ. وَالْمُرُورُ فِي الْمَسْجِدِ إِنْ خَافَتْ تَلْوِيثَهُ. وَالِاسْتِمْتَاعُ بَيْنَ السُّرَّةِ وَالرُّكْبَةِ."
+}

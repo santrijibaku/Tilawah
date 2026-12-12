@@ -1,0 +1,329 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.16,
+   "selesai": 7.96,
+   "kata": [
+    [
+     "Safinatun",
+     0.16,
+     0.8
+    ],
+    [
+     "Najah.",
+     0.88,
+     1.56
+    ],
+    [
+     "Pembahasan",
+     2.293,
+     2.8
+    ],
+    [
+     "kelima:",
+     2.88,
+     3.6
+    ],
+    [
+     "Syarat",
+     3.92,
+     4.24
+    ],
+    [
+     "Menggunakan",
+     4.293,
+     4.72
+    ],
+    [
+     "Batu",
+     4.8,
+     5.2
+    ],
+    [
+     "untuk",
+     5.36,
+     5.6
+    ],
+    [
+     "Beristinja.",
+     5.68,
+     6.36
+    ],
+    [
+     "Bagian",
+     7.04,
+     7.44
+    ],
+    [
+     "tiga.",
+     7.52,
+     7.96
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 9.68,
+   "selesai": 14.76,
+   "kata": [
+    [
+     "Syarat",
+     9.68,
+     9.92
+    ],
+    [
+     "diperbolehkannya",
+     10.0,
+     10.8
+    ],
+    [
+     "menggunakan",
+     10.84,
+     11.28
+    ],
+    [
+     "batu",
+     11.36,
+     11.76
+    ],
+    [
+     "untuk",
+     11.84,
+     12.0
+    ],
+    [
+     "beristinja",
+     12.08,
+     12.8
+    ],
+    [
+     "ada",
+     12.96,
+     13.2
+    ],
+    [
+     "delapan,",
+     13.32,
+     14.0
+    ],
+    [
+     "yaitu:",
+     14.24,
+     14.76
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 15.92,
+   "selesai": 19.16,
+   "kata": [
+    [
+     "Tujuh.",
+     15.92,
+     16.68
+    ],
+    [
+     "Najis",
+     16.96,
+     17.28
+    ],
+    [
+     "tersebut",
+     17.36,
+     17.92
+    ],
+    [
+     "tidak",
+     18.04,
+     18.32
+    ],
+    [
+     "terkena",
+     18.4,
+     18.64
+    ],
+    [
+     "air.",
+     18.72,
+     19.16
+    ]
+   ]
+  },
+  {
+   "id": "poin2",
+   "mulai": 20.24,
+   "selesai": 23.4,
+   "kata": [
+    [
+     "Delapan.",
+     20.24,
+     21.08
+    ],
+    [
+     "Batu",
+     21.36,
+     21.68
+    ],
+    [
+     "yang",
+     21.76,
+     21.84
+    ],
+    [
+     "digunakan",
+     21.92,
+     22.48
+    ],
+    [
+     "harus",
+     22.64,
+     22.88
+    ],
+    [
+     "suci.",
+     22.96,
+     23.4
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 24.64,
+   "selesai": 25.8,
+   "kata": [
+    [
+     "Simpan",
+     24.64,
+     24.96
+    ],
+    [
+     "video",
+     25.04,
+     25.28
+    ],
+    [
+     "ini,",
+     25.36,
+     25.8
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 26.8,
+   "selesai": 29.04,
+   "kata": [
+    [
+     "dan",
+     26.8,
+     26.88
+    ],
+    [
+     "bagikan",
+     26.96,
+     27.52
+    ],
+    [
+     "ke",
+     27.6,
+     27.68
+    ],
+    [
+     "orang",
+     27.8,
+     27.92
+    ],
+    [
+     "yang",
+     28.0,
+     28.08
+    ],
+    [
+     "kamu",
+     28.12,
+     28.32
+    ],
+    [
+     "sayang.",
+     28.44,
+     29.04
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 9.44,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0.0,
+    0.8
+   ],
+   [
+    "شُرُوطُ",
+    1.36,
+    1.84
+   ],
+   [
+    "إِجْزَاءِ",
+    1.88,
+    2.4
+   ],
+   [
+    "الْحَجَرِ",
+    2.44,
+    2.96
+   ],
+   [
+    "ثَمَانِيَةٌ:",
+    3.04,
+    4.4
+   ],
+   [
+    "وَأَنْ",
+    4.453,
+    4.72
+   ],
+   [
+    "لَا",
+    4.76,
+    4.88
+   ],
+   [
+    "يُصِيبَهُ",
+    4.96,
+    5.68
+   ],
+   [
+    "مَاءٌ.",
+    5.76,
+    6.88
+   ],
+   [
+    "وَأَنْ",
+    6.96,
+    7.2
+   ],
+   [
+    "تَكُونَ",
+    7.28,
+    7.68
+   ],
+   [
+    "الْأَحْجَارُ",
+    7.76,
+    8.4
+   ],
+   [
+    "طَاهِرَةً.",
+    8.48,
+    9.44
+   ]
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "11-3",
+ "nomor": 11,
+ "bagian": 3,
+ "jumlah_bagian": 3,
+ "nomor_poin_awal": 8,
+ "judul": "Syarat Sah Wudhu",
+ "judul_arab": "شُرُوطُ الْوُضُوءِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْوُضُوءِ عَشَرَةٌ:",
+  "poin": [
+   "وَالْمَاءُ الطَّهُورُ",
+   "وَدُخُولُ الْوَقْتِ",
+   "وَالْمُوَالَاةُ لِدَائِمِ الْحَدَثِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat-syarat wudhu ada sepuluh, yaitu:",
+  "poin": [
+   "Kesucian air wudhu tersebut.",
+   "Masuk waktu sholat yang dikerjakan.",
+   "Terus-menerus. Dua syarat terakhir ini khusus untuk da’im al-hadats."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Poin 10: matan Arab 'وَالْمُوَالَاةُ لِدَائِمِ الْحَدَثِ'; kalimat 'Dua syarat terakhir ini khusus untuk da'im al-hadats' dari penerjemah (baris terpisah di PDF) dipertahankan. Catatan kaki makna muwalah & da'im al-hadats dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Poin 10: apakah 'khusus da'im al-hadats' berlaku untuk dua syarat terakhir (sesuai terjemah) atau hanya muwalah (sesuai lafal Arab)?",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kesebelas: Syarat Sah Wudhu. [short pause] Bagian tiga. [long pause] Syarat-syarat wudhu ada sepuluh, yaitu: [long pause] Delapan. Kesucian air wudhu tersebut. [long pause] Sembilan. Masuk waktu sholat yang dikerjakan. [long pause] Sepuluh. Terus-menerus. Dua syarat terakhir ini khusus untuk da’im al-hadats. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْوُضُوءِ عَشَرَةٌ: وَالْمَاءُ الطَّهُورُ. وَدُخُولُ الْوَقْتِ. وَالْمُوَالَاةُ لِدَائِمِ الْحَدَثِ."
+}

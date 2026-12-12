@@ -1,0 +1,34 @@
+{
+ "id": "04",
+ "nomor": 4,
+ "bagian": null,
+ "judul": "Tanda-tanda Baligh",
+ "judul_arab": "عَلَامَاتُ الْبُلُوغِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "عَلَامَاتُ الْبُلُوغِ ثَلَاثٌ:",
+  "poin": [
+   "تَمَامُ خَمْسَ عَشْرَةَ سَنَةً فِي الذَّكَرِ وَالْأُنْثَى",
+   "وَالِاحْتِلَامُ فِي الذَّكَرِ وَالْأُنْثَى لِتِسْعِ سِنِينَ",
+   "وَالْحَيْضُ فِي الْأُنْثَى لِتِسْعِ سِنِينَ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Tanda-tanda baligh ada tiga, yaitu:",
+  "poin": [
+   "Usia telah mencapai 15 tahun bagi laki-laki atau perempuan.",
+   "Bermimpi (junub) bagi laki-laki dan perempuan ketika melewati umur sembilan tahun.",
+   "Keluar darah haidh bagi perempuan sesudah berumur sembilan tahun."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat: Tanda-tanda Baligh. [long pause] Tanda-tanda baligh ada tiga, yaitu: [long pause] Satu. Usia telah mencapai 15 tahun bagi laki-laki atau perempuan. [long pause] Dua. Bermimpi (junub) bagi laki-laki dan perempuan ketika melewati umur sembilan tahun. [long pause] Tiga. Keluar darah haidh bagi perempuan sesudah berumur sembilan tahun. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. عَلَامَاتُ الْبُلُوغِ ثَلَاثٌ: تَمَامُ خَمْسَ عَشْرَةَ سَنَةً فِي الذَّكَرِ وَالْأُنْثَى. وَالِاحْتِلَامُ فِي الذَّكَرِ وَالْأُنْثَى لِتِسْعِ سِنِينَ. وَالْحَيْضُ فِي الْأُنْثَى لِتِسْعِ سِنِينَ."
+}

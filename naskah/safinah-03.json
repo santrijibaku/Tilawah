@@ -27,5 +27,7 @@
  ],
  "terjemah_perlu_diperiksa": true,
  "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga: Makna Laa Ilaaha Illallah. [long pause] Adapun arti Laa ilaaha illallah, yaitu: [long pause] Tidak ada Tuhan yang berhak disembah dalam kenyataan selain Allah. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. وَمَعْنَى لَا إِلَهَ إِلَّا اللهُ: لَا مَعْبُودَ بِحَقٍّ فِي الْوُجُودِ إِلَّا اللهُ."
 }

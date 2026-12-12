@@ -1,0 +1,37 @@
+{
+ "id": "11-2",
+ "nomor": 11,
+ "bagian": 2,
+ "jumlah_bagian": 3,
+ "nomor_poin_awal": 5,
+ "judul": "Syarat Sah Wudhu",
+ "judul_arab": "شُرُوطُ الْوُضُوءِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْوُضُوءِ عَشَرَةٌ:",
+  "poin": [
+   "وَأَنْ لَا يَكُونَ عَلَى الْعُضْوِ مَا يُغَيِّرُ الْمَاءَ",
+   "وَالْعِلْمُ بِفَرْضِيَّتِهِ",
+   "وَأَنْ لَا يَعْتَقِدَ فَرْضًا مِنْ فُرُوضِهِ سُنَّةً"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat-syarat wudhu ada sepuluh, yaitu:",
+  "poin": [
+   "Tidak ada sesuatu di salah satu anggota wudhu yang merubah keaslian air.",
+   "Mengetahui bahwa hukum wudhu tersebut adalah wajib.",
+   "Tidak boleh beri’tiqad (berkeyakinan) bahwa salah satu dari fardhu-fardhu wudhu hukumnya sunnah."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Poin 7: '(tidak wajib)' tambahan penerjemah dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kesebelas: Syarat Sah Wudhu. [short pause] Bagian dua. [long pause] Syarat-syarat wudhu ada sepuluh, yaitu: [long pause] Lima. Tidak ada sesuatu di salah satu anggota wudhu yang merubah keaslian air. [long pause] Enam. Mengetahui bahwa hukum wudhu tersebut adalah wajib. [long pause] Tujuh. Tidak boleh beri’tiqad (berkeyakinan) bahwa salah satu dari fardhu-fardhu wudhu hukumnya sunnah. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْوُضُوءِ عَشَرَةٌ: وَأَنْ لَا يَكُونَ عَلَى الْعُضْوِ مَا يُغَيِّرُ الْمَاءَ. وَالْعِلْمُ بِفَرْضِيَّتِهِ. وَأَنْ لَا يَعْتَقِدَ فَرْضًا مِنْ فُرُوضِهِ سُنَّةً."
+}

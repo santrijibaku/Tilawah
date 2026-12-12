@@ -1,0 +1,41 @@
+{
+ "id": "09",
+ "nomor": 9,
+ "bagian": null,
+ "judul": "Sebab-sebab yang Mewajibkan Mandi",
+ "judul_arab": "مُوجِبَاتُ الْغُسْلِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "مُوجِبَاتُ الْغُسْلِ سِتَّةٌ:",
+  "poin": [
+   "إِيلَاجُ الْحَشَفَةِ فِي الْفَرْجِ",
+   "وَخُرُوجُ الْمَنِيِّ",
+   "وَالْحَيْضُ",
+   "وَالنِّفَاسُ",
+   "وَالْوِلَادَةُ",
+   "وَالْمَوْتُ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Perkara yang mewajibkan mandi ada enam, yaitu:",
+  "poin": [
+   "Memasukkan kepala kemaluan (laki-laki) ke dalam farji (kemaluan perempuan).",
+   "Keluar air mani.",
+   "Keluar darah haidh (datang bulan).",
+   "Keluar darah nifas (darah yang keluar setelah melahirkan).",
+   "Melahirkan.",
+   "Meninggal dunia."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Enam poin dalam satu video, seperti no. 2."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kesembilan: Sebab-sebab yang Mewajibkan Mandi. [long pause] Perkara yang mewajibkan mandi ada enam, yaitu: [long pause] Satu. Memasukkan kepala kemaluan (laki-laki) ke dalam farji (kemaluan perempuan). [long pause] Dua. Keluar air mani. [long pause] Tiga. Keluar darah haidh (datang bulan). [long pause] Empat. Keluar darah nifas (darah yang keluar setelah melahirkan). [long pause] Lima. Melahirkan. [long pause] Enam. Meninggal dunia. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. مُوجِبَاتُ الْغُسْلِ سِتَّةٌ: إِيلَاجُ الْحَشَفَةِ فِي الْفَرْجِ. وَخُرُوجُ الْمَنِيِّ. وَالْحَيْضُ. وَالنِّفَاسُ. وَالْوِلَادَةُ. وَالْمَوْتُ."
+}

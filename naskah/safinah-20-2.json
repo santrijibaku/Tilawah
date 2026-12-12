@@ -1,0 +1,32 @@
+{
+ "id": "20-2",
+ "nomor": 20,
+ "bagian": 2,
+ "jumlah_bagian": 3,
+ "judul": "Cara Mensucikan Najis",
+ "judul_arab": "إِزَالَةُ النَّجَاسَةِ",
+ "arab_tanpa_angka": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "وَالْمُتَوَسِّطَةُ تَنْقَسِمُ إِلَى قِسْمَيْنِ: عَيْنِيَّةٌ وَحُكْمِيَّةٌ.",
+  "poin": [
+   "الْعَيْنِيَّةُ: الَّتِي لَهَا لَوْنٌ وَرِيحٌ وَطَعْمٌ، فَلَا بُدَّ مِنْ إِزَالَةِ لَوْنِهَا وَرِيحِهَا وَطَعْمِهَا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Najis sedang (mutawassithah) terbagi dua bagian, yaitu:",
+  "poin": [
+   "‘Ainiyyah, yaitu najis yang masih nampak warna, bau, atau rasanya, maka cara menyucikan najis ini dengan menghilangkan warna, bau, dan rasanya."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh: Cara Mensucikan Najis. [short pause] Bagian dua. [long pause] Najis sedang (mutawassithah) terbagi dua bagian, yaitu: [long pause] Satu. ‘Ainiyyah, yaitu najis yang masih nampak warna, bau, atau rasanya, maka cara menyucikan najis ini dengan menghilangkan warna, bau, dan rasanya. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. وَالْمُتَوَسِّطَةُ تَنْقَسِمُ إِلَى قِسْمَيْنِ: عَيْنِيَّةٌ وَحُكْمِيَّةٌ. الْعَيْنِيَّةُ: الَّتِي لَهَا لَوْنٌ وَرِيحٌ وَطَعْمٌ، فَلَا بُدَّ مِنْ إِزَالَةِ لَوْنِهَا وَرِيحِهَا وَطَعْمِهَا."
+}

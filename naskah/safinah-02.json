@@ -36,5 +36,7 @@
  "terjemah_perlu_diperiksa": true,
  "naskah_perlu_diperiksa": true,
  "perlu_diperiksa": true,
- "catatan_periksa": "Enam poin dalam satu video (melebihi batas 5 poin per video)."
+ "catatan_periksa": "Enam poin dalam satu video (melebihi batas 5 poin per video).",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua: Rukun Iman. [long pause] Rukun iman ada enam, yaitu: [long pause] Satu. Beriman kepada Allah subhanahu wa ta'ala. [long pause] Dua. Beriman kepada Mala’ikat. [long pause] Tiga. Beriman dengan semua kitab-kitab suci. [long pause] Empat. Beriman dengan semua Rasul. [long pause] Lima. Beriman dengan hari kiamat. [long pause] Enam. Beriman dengan ketentuan baik dan buruknya dari Allah subhanahu wa ta'ala. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. أَرْكَانُ الْإِيمَانِ سِتَّةٌ: أَنْ تُؤْمِنَ بِاللهِ. مَلَائِكَتِهِ. كُتُبِهِ. رُسُلِهِ. بِالْيَوْمِ الْآخِرِ. بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ مِنَ اللهِ تَعَالَى."
 }

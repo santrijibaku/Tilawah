@@ -1,0 +1,42 @@
+{
+ "id": "06",
+ "nomor": 6,
+ "bagian": null,
+ "judul": "Rukun Wudhu",
+ "judul_arab": "فُرُوضُ الْوُضُوءِ",
+ "arab_tanpa_angka": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "فُرُوضُ الْوُضُوءِ سِتَّةٌ:",
+  "poin": [
+   "الْأَوَّلُ: النِّيَّةُ",
+   "الثَّانِي: غَسْلُ الْوَجْهِ",
+   "الثَّالِثُ: غَسْلُ الْيَدَيْنِ مَعَ الْمِرْفَقَيْنِ",
+   "الرَّابِعُ: مَسْحُ شَيْءٍ مِنَ الرَّأْسِ",
+   "الْخَامِسُ: غَسْلُ الرِّجْلَيْنِ مَعَ الْكَعْبَيْنِ",
+   "السَّادِسُ: التَّرْتِيبُ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Rukun wudhu ada enam, yaitu:",
+  "poin": [
+   "Niat.",
+   "Membasuh muka.",
+   "Membasuh kedua tangan sampai siku.",
+   "Menyapu sebagian kepala.",
+   "Membasuh kedua kaki sampai mata kaki.",
+   "Tertib."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Judul PDF tertulis 'Rukum Wudhu' (salah ketik), ditulis 'Rukun Wudhu'. Enam poin dalam satu video, seperti no. 2."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keenam: Rukun Wudhu. [long pause] Rukun wudhu ada enam, yaitu: [long pause] Satu. Niat. [long pause] Dua. Membasuh muka. [long pause] Tiga. Membasuh kedua tangan sampai siku. [long pause] Empat. Menyapu sebagian kepala. [long pause] Lima. Membasuh kedua kaki sampai mata kaki. [long pause] Enam. Tertib. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. فُرُوضُ الْوُضُوءِ سِتَّةٌ: الْأَوَّلُ: النِّيَّةُ. الثَّانِي: غَسْلُ الْوَجْهِ. الثَّالِثُ: غَسْلُ الْيَدَيْنِ مَعَ الْمِرْفَقَيْنِ. الرَّابِعُ: مَسْحُ شَيْءٍ مِنَ الرَّأْسِ. الْخَامِسُ: غَسْلُ الرِّجْلَيْنِ مَعَ الْكَعْبَيْنِ. السَّادِسُ: التَّرْتِيبُ."
+}

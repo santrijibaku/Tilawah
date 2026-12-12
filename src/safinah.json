@@ -2194,6 +2194,978 @@
    "bab": "I",
    "nama_bab": "Pendahuluan",
    "nomor_bab": 3
+  },
+  {
+   "id": "04",
+   "nomor": 4,
+   "bagian": null,
+   "judul": "Tanda-tanda Baligh",
+   "judul_arab": "عَلَامَاتُ الْبُلُوغِ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "عَلَامَاتُ الْبُلُوغِ ثَلَاثٌ:",
+    "poin": [
+     "تَمَامُ خَمْسَ عَشْرَةَ سَنَةً فِي الذَّكَرِ وَالْأُنْثَى",
+     "وَالِاحْتِلَامُ فِي الذَّكَرِ وَالْأُنْثَى لِتِسْعِ سِنِينَ",
+     "وَالْحَيْضُ فِي الْأُنْثَى لِتِسْعِ سِنِينَ"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Tanda-tanda baligh ada tiga, yaitu:",
+    "poin": [
+     "Usia telah mencapai 15 tahun bagi laki-laki atau perempuan.",
+     "Bermimpi (junub) bagi laki-laki dan perempuan ketika melewati umur sembilan tahun.",
+     "Keluar darah haidh bagi perempuan sesudah berumur sembilan tahun."
+    ]
+   },
+   "jumlah_bagian": null,
+   "nomor_poin_awal": 1,
+   "tanpa_nomor": false,
+   "arab_tanpa_angka": false,
+   "durasi": 49.53,
+   "rekaman": "narasi/safinah-04/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     5.65
+    ],
+    "matan": [
+     5.65,
+     20.99
+    ],
+    "daftar": [
+     20.99,
+     43.54
+    ],
+    "penutup": [
+     43.54,
+     49.53
+    ]
+   },
+   "follow_mulai": 45.39,
+   "bacaan_arab": {
+    "mulai": 5.9,
+    "selesai": 20.3,
+    "kata": [
+     5.9,
+     7.1,
+     7.74,
+     8.3,
+     9.39,
+     9.87,
+     10.22,
+     10.78,
+     11.5,
+     11.66,
+     12.14,
+     13.45,
+     14.14,
+     14.3,
+     14.78,
+     15.74,
+     16.3,
+     17.37,
+     17.98,
+     18.1,
+     18.94,
+     19.5
+    ]
+   },
+   "waktu_pembuka": [
+    21.09,
+    23.73
+   ],
+   "waktu_poin": [
+    [
+     24.63,
+     29.59
+    ],
+    [
+     30.49,
+     36.89
+    ],
+    [
+     37.79,
+     42.79
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 43.54,
+     "selesai": 45.39,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.2
+    },
+    {
+     "mulai": 45.39,
+     "selesai": 49.53,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.24
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+   ],
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 1
+  },
+  {
+   "id": "05-1",
+   "nomor": 5,
+   "bagian": 1,
+   "judul": "Syarat Menggunakan Batu untuk Beristinja",
+   "judul_arab": "شُرُوطُ إِجْزَاءِ الْحَجَرِ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "شُرُوطُ إِجْزَاءِ الْحَجَرِ ثَمَانِيَةٌ:",
+    "poin": [
+     "أَنْ يَكُونَ بِثَلَاثَةِ أَحْجَارٍ",
+     "وَأَنْ يُنْقِيَ الْمَحَلَّ",
+     "وَأَنْ لَا يَجِفَّ النَّجِسُ"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:",
+    "poin": [
+     "Menggunakan tiga batu.",
+     "Mensucikan tempat keluar najis dengan batu tersebut.",
+     "Najis tersebut tidak kering."
+    ]
+   },
+   "jumlah_bagian": 3,
+   "nomor_poin_awal": 1,
+   "tanpa_nomor": false,
+   "arab_tanpa_angka": false,
+   "durasi": 44.25,
+   "rekaman": "narasi/safinah-05-1/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     8.57
+    ],
+    "matan": [
+     8.57,
+     20.15
+    ],
+    "daftar": [
+     20.15,
+     38.16
+    ],
+    "penutup": [
+     38.16,
+     44.25
+    ]
+   },
+   "follow_mulai": 40.03,
+   "bacaan_arab": {
+    "mulai": 8.82,
+    "selesai": 19.46,
+    "kata": [
+     8.82,
+     10.1,
+     10.62,
+     11.18,
+     11.74,
+     13.09,
+     13.22,
+     13.74,
+     14.54,
+     15.58,
+     15.86,
+     16.46,
+     17.5,
+     17.86,
+     18.02,
+     18.58
+    ]
+   },
+   "waktu_pembuka": [
+    20.25,
+    25.25
+   ],
+   "waktu_poin": [
+    [
+     26.15,
+     28.75
+    ],
+    [
+     29.65,
+     33.67
+    ],
+    [
+     34.57,
+     37.41
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 38.16,
+     "selesai": 40.03,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.22
+    },
+    {
+     "mulai": 40.03,
+     "selesai": 44.25,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.32
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+    "Salah ketik PDF 'dipebolehkannya' ditulis 'diperbolehkannya'."
+   ],
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 2
+  },
+  {
+   "id": "05-2",
+   "nomor": 5,
+   "bagian": 2,
+   "judul": "Syarat Menggunakan Batu untuk Beristinja",
+   "judul_arab": "شُرُوطُ إِجْزَاءِ الْحَجَرِ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "شُرُوطُ إِجْزَاءِ الْحَجَرِ ثَمَانِيَةٌ:",
+    "poin": [
+     "وَأَنْ لَا يَنْتَقِلَ",
+     "وَلَا يَطْرَأَ عَلَيْهِ آخَرُ",
+     "وَلَا يُجَاوِزَ صَفْحَتَهُ وَحَشَفَتَهُ"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:",
+    "poin": [
+     "Najis tersebut tidak berpindah.",
+     "Tempat istinja tersebut tidak terkena benda yang lain sekalipun tidak najis.",
+     "Najis tersebut tidak berpindah tempat istinja (lubang kemaluan belakang dan kepala kemaluan depan)."
+    ]
+   },
+   "jumlah_bagian": 3,
+   "nomor_poin_awal": 4,
+   "tanpa_nomor": false,
+   "arab_tanpa_angka": false,
+   "durasi": 51.05,
+   "rekaman": "narasi/safinah-05-2/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     8.57
+    ],
+    "matan": [
+     8.57,
+     21.09
+    ],
+    "daftar": [
+     21.09,
+     45.04
+    ],
+    "penutup": [
+     45.04,
+     51.05
+    ]
+   },
+   "follow_mulai": 46.91,
+   "bacaan_arab": {
+    "mulai": 8.82,
+    "selesai": 20.42,
+    "kata": [
+     8.82,
+     10.1,
+     10.58,
+     11.18,
+     11.78,
+     13.18,
+     13.54,
+     13.78,
+     15.02,
+     15.38,
+     15.98,
+     16.5,
+     17.42,
+     17.78,
+     18.46,
+     19.34
+    ]
+   },
+   "waktu_pembuka": [
+    21.19,
+    26.23
+   ],
+   "waktu_poin": [
+    [
+     27.13,
+     30.53
+    ],
+    [
+     31.43,
+     36.83
+    ],
+    [
+     37.73,
+     44.29
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 45.04,
+     "selesai": 46.91,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.22
+    },
+    {
+     "mulai": 46.91,
+     "selesai": 51.05,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.24
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+    "Salah ketik PDF 'dipebolehkannya' ditulis 'diperbolehkannya'."
+   ],
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 2
+  },
+  {
+   "id": "05-3",
+   "nomor": 5,
+   "bagian": 3,
+   "judul": "Syarat Menggunakan Batu untuk Beristinja",
+   "judul_arab": "شُرُوطُ إِجْزَاءِ الْحَجَرِ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "شُرُوطُ إِجْزَاءِ الْحَجَرِ ثَمَانِيَةٌ:",
+    "poin": [
+     "وَأَنْ لَا يُصِيبَهُ مَاءٌ",
+     "وَأَنْ تَكُونَ الْأَحْجَارُ طَاهِرَةً"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:",
+    "poin": [
+     "Najis tersebut tidak terkena air.",
+     "Batu yang digunakan harus suci."
+    ]
+   },
+   "jumlah_bagian": 3,
+   "nomor_poin_awal": 7,
+   "tanpa_nomor": false,
+   "arab_tanpa_angka": false,
+   "durasi": 39.1,
+   "rekaman": "narasi/safinah-05-3/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     8.65
+    ],
+    "matan": [
+     8.65,
+     19.02
+    ],
+    "daftar": [
+     19.02,
+     33.15
+    ],
+    "penutup": [
+     33.15,
+     39.1
+    ]
+   },
+   "follow_mulai": 34.96,
+   "bacaan_arab": {
+    "mulai": 8.9,
+    "selesai": 18.34,
+    "kata": [
+     8.9,
+     10.26,
+     10.78,
+     11.34,
+     11.94,
+     13.35,
+     13.66,
+     13.86,
+     14.66,
+     15.86,
+     16.18,
+     16.66,
+     17.38
+    ]
+   },
+   "waktu_pembuka": [
+    19.12,
+    24.2
+   ],
+   "waktu_poin": [
+    [
+     25.1,
+     28.34
+    ],
+    [
+     29.24,
+     32.4
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 33.15,
+     "selesai": 34.96,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.16
+    },
+    {
+     "mulai": 34.96,
+     "selesai": 39.1,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.24
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+    "Salah ketik PDF 'dipebolehkannya' ditulis 'diperbolehkannya'."
+   ],
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 2
+  },
+  {
+   "id": "06",
+   "nomor": 6,
+   "bagian": null,
+   "judul": "Rukun Wudhu",
+   "judul_arab": "فُرُوضُ الْوُضُوءِ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "فُرُوضُ الْوُضُوءِ سِتَّةٌ:",
+    "poin": [
+     "الْأَوَّلُ: النِّيَّةُ",
+     "الثَّانِي: غَسْلُ الْوَجْهِ",
+     "الثَّالِثُ: غَسْلُ الْيَدَيْنِ مَعَ الْمِرْفَقَيْنِ",
+     "الرَّابِعُ: مَسْحُ شَيْءٍ مِنَ الرَّأْسِ",
+     "الْخَامِسُ: غَسْلُ الرِّجْلَيْنِ مَعَ الْكَعْبَيْنِ",
+     "السَّادِسُ: التَّرْتِيبُ"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Rukun wudhu ada enam, yaitu:",
+    "poin": [
+     "Niat.",
+     "Membasuh muka.",
+     "Membasuh kedua tangan sampai siku.",
+     "Menyapu sebagian kepala.",
+     "Membasuh kedua kaki sampai mata kaki.",
+     "Tertib."
+    ]
+   },
+   "jumlah_bagian": null,
+   "nomor_poin_awal": 1,
+   "tanpa_nomor": false,
+   "arab_tanpa_angka": true,
+   "durasi": 56.0,
+   "rekaman": "narasi/safinah-06/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     5.33
+    ],
+    "matan": [
+     5.33,
+     27.22
+    ],
+    "daftar": [
+     27.22,
+     50.05
+    ],
+    "penutup": [
+     50.05,
+     56.0
+    ]
+   },
+   "follow_mulai": 51.78,
+   "bacaan_arab": {
+    "mulai": 5.58,
+    "selesai": 26.54,
+    "kata": [
+     5.58,
+     6.86,
+     7.3,
+     7.9,
+     9.02,
+     10.06,
+     11.3,
+     12.34,
+     12.74,
+     13.86,
+     14.9,
+     15.3,
+     15.86,
+     16.1,
+     17.5,
+     18.58,
+     19.02,
+     19.42,
+     19.7,
+     20.7,
+     21.78,
+     22.18,
+     22.86,
+     23.06,
+     24.34,
+     25.46
+    ]
+   },
+   "waktu_pembuka": [
+    27.32,
+    29.76
+   ],
+   "waktu_poin": [
+    [
+     30.66,
+     32.16
+    ],
+    [
+     33.06,
+     35.1
+    ],
+    [
+     36.0,
+     39.07
+    ],
+    [
+     39.97,
+     42.53
+    ],
+    [
+     43.43,
+     46.88
+    ],
+    [
+     47.78,
+     49.3
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 50.05,
+     "selesai": 51.78,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.08
+    },
+    {
+     "mulai": 51.78,
+     "selesai": 56.0,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.32
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+    "Judul PDF tertulis 'Rukum Wudhu' (salah ketik), ditulis 'Rukun Wudhu'. Enam poin dalam satu video, seperti no. 2."
+   ],
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 3
+  },
+  {
+   "id": "07",
+   "nomor": 7,
+   "bagian": null,
+   "judul": "Niat Wudhu",
+   "judul_arab": "النِّيَّةُ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "",
+    "poin": [
+     "النِّيَّةُ: قَصْدُ الشَّيْءِ مُقْتَرِنًا بِفِعْلِهِ، وَمَحَلُّهَا الْقَلْبُ، وَالتَّلَفُّظُ بِهَا سُنَّةٌ، وَوَقْتُهَا عِنْدَ غَسْلِ أَوَّلِ جُزْءٍ مِنَ الْوَجْهِ",
+     "وَالتَّرْتِيبُ: أَنْ لَا يُقَدِّمَ عُضْوًا عَلَى عُضْوٍ"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "",
+    "poin": [
+     "Niat adalah menyengaja di dalam hati (untuk melakukan) suatu perbuatan bersamaan ketika melakukannya. Adapun mengucapkan niat tersebut hukumnya sunnah, dan waktunya ketika pertama kali membasuh sebagian muka.",
+     "Adapun tertib yang dimaksud adalah tidak mendahulukan satu anggota wudhu terhadap anggota wudhu yang lain."
+    ]
+   },
+   "jumlah_bagian": null,
+   "nomor_poin_awal": 1,
+   "tanpa_nomor": true,
+   "arab_tanpa_angka": false,
+   "durasi": 50.94,
+   "rekaman": "narasi/safinah-07/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     5.49
+    ],
+    "matan": [
+     5.49,
+     22.42
+    ],
+    "daftar": [
+     22.42,
+     44.47
+    ],
+    "penutup": [
+     44.47,
+     50.94
+    ]
+   },
+   "follow_mulai": 46.72,
+   "bacaan_arab": {
+    "mulai": 5.74,
+    "selesai": 21.74,
+    "kata": [
+     5.74,
+     6.94,
+     8.09,
+     8.46,
+     8.9,
+     9.58,
+     10.66,
+     11.42,
+     12.33,
+     13.02,
+     13.5,
+     14.35,
+     15.02,
+     15.38,
+     15.82,
+     16.26,
+     16.7,
+     16.9,
+     17.93,
+     19.14,
+     19.34,
+     19.54,
+     20.22,
+     20.7,
+     20.98
+    ]
+   },
+   "waktu_pembuka": null,
+   "waktu_poin": [
+    [
+     22.52,
+     36.88
+    ],
+    [
+     37.78,
+     43.72
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 44.47,
+     "selesai": 46.72,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.6
+    },
+    {
+     "mulai": 46.72,
+     "selesai": 50.94,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.32
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+    "Salah ketik PDF 'yag' ditulis 'yang'."
+   ],
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 4
+  },
+  {
+   "id": "08-1",
+   "nomor": 8,
+   "bagian": 1,
+   "judul": "Macam-macam Air",
+   "judul_arab": "الْمَاءُ قَلِيلٌ وَكَثِيرٌ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "",
+    "poin": [
+     "الْمَاءُ قَلِيلٌ وَكَثِيرٌ، فَالْقَلِيلُ: مَا دُونَ الْقُلَّتَيْنِ، وَالْكَثِيرُ: قُلَّتَانِ فَأَكْثَرُ"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "",
+    "poin": [
+     "Air ada dua macam: air yang sedikit dan air yang banyak. Air yang sedikit adalah air yang kurang dari dua qullah dan air yang banyak adalah yang sampai dua qullah atau lebih."
+    ]
+   },
+   "jumlah_bagian": 2,
+   "nomor_poin_awal": 1,
+   "tanpa_nomor": true,
+   "arab_tanpa_angka": false,
+   "durasi": 36.1,
+   "rekaman": "narasi/safinah-08-1/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     7.05
+    ],
+    "matan": [
+     7.05,
+     17.66
+    ],
+    "daftar": [
+     17.66,
+     30.23
+    ],
+    "penutup": [
+     30.23,
+     36.1
+    ]
+   },
+   "follow_mulai": 32.04,
+   "bacaan_arab": {
+    "mulai": 7.3,
+    "selesai": 16.98,
+    "kata": [
+     7.3,
+     8.58,
+     9.22,
+     10.02,
+     11.34,
+     12.46,
+     12.66,
+     12.98,
+     14.22,
+     15.34,
+     16.02
+    ]
+   },
+   "waktu_pembuka": null,
+   "waktu_poin": [
+    [
+     17.76,
+     29.48
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 30.23,
+     "selesai": 32.04,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.16
+    },
+    {
+     "mulai": 32.04,
+     "selesai": 36.1,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.16
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+    "Salah ketik PDF 'tdak' & 'kedalamnya' dirapikan."
+   ],
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 5
+  },
+  {
+   "id": "09",
+   "nomor": 9,
+   "bagian": null,
+   "judul": "Sebab-sebab yang Mewajibkan Mandi",
+   "judul_arab": "مُوجِبَاتُ الْغُسْلِ",
+   "arab": {
+    "fasal": "فَصْلٌ",
+    "pembuka": "مُوجِبَاتُ الْغُسْلِ سِتَّةٌ:",
+    "poin": [
+     "إِيلَاجُ الْحَشَفَةِ فِي الْفَرْجِ",
+     "وَخُرُوجُ الْمَنِيِّ",
+     "وَالْحَيْضُ",
+     "وَالنِّفَاسُ",
+     "وَالْوِلَادَةُ",
+     "وَالْمَوْتُ"
+    ],
+    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Perkara yang mewajibkan mandi ada enam, yaitu:",
+    "poin": [
+     "Memasukkan kepala kemaluan (laki-laki) ke dalam farji (kemaluan perempuan).",
+     "Keluar air mani.",
+     "Keluar darah haidh (datang bulan).",
+     "Keluar darah nifas (darah yang keluar setelah melahirkan).",
+     "Melahirkan.",
+     "Meninggal dunia."
+    ]
+   },
+   "jumlah_bagian": null,
+   "nomor_poin_awal": 1,
+   "tanpa_nomor": false,
+   "arab_tanpa_angka": false,
+   "durasi": 54.37,
+   "rekaman": "narasi/safinah-09/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     6.83
+    ],
+    "matan": [
+     6.83,
+     20.07
+    ],
+    "daftar": [
+     20.07,
+     48.23
+    ],
+    "penutup": [
+     48.23,
+     54.37
+    ]
+   },
+   "follow_mulai": 50.11,
+   "bacaan_arab": {
+    "mulai": 7.08,
+    "selesai": 19.4,
+    "kata": [
+     7.08,
+     8.36,
+     9.0,
+     9.56,
+     10.64,
+     11.16,
+     11.84,
+     11.96,
+     12.96,
+     13.56,
+     14.6,
+     15.76,
+     17.08,
+     18.48
+    ]
+   },
+   "waktu_pembuka": [
+    20.17,
+    23.4
+   ],
+   "waktu_poin": [
+    [
+     24.3,
+     29.7
+    ],
+    [
+     30.6,
+     32.52
+    ],
+    [
+     33.42,
+     36.47
+    ],
+    [
+     37.37,
+     41.57
+    ],
+    [
+     42.47,
+     44.44
+    ],
+    [
+     45.34,
+     47.48
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 48.23,
+     "selesai": 50.11,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.23
+    },
+    {
+     "mulai": 50.11,
+     "selesai": 54.37,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.36
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": false,
+   "catatan_naskah": [
+    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+    "Enam poin dalam satu video, seperti no. 2."
+   ],
+   "bab": "II",
+   "nama_bab": "Thaharah",
+   "nomor_bab": 6
   }
  ]
 }

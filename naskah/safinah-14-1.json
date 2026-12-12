@@ -1,0 +1,37 @@
+{
+ "id": "14-1",
+ "nomor": 14,
+ "bagian": 1,
+ "jumlah_bagian": 2,
+ "judul": "Kondisi yang Dibolehkan Tayammum",
+ "judul_arab": "أَسْبَابُ التَّيَمُّمِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "أَسْبَابُ التَّيَمُّمِ ثَلَاثَةٌ:",
+  "poin": [
+   "فَقْدُ الْمَاءِ",
+   "وَالْمَرَضُ",
+   "وَالِاحْتِيَاجُ إِلَيْهِ لِعَطَشِ حَيَوَانٍ مُحْتَرَمٍ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Sebab-sebab yang membolehkan tayammum ada tiga hal, yaitu:",
+  "poin": [
+   "Tidak ada air untuk berwudhu.",
+   "Ada penyakit yang mengakibatkan tidak boleh memakai air.",
+   "Ada air hanya sekedar mencukupi kebutuhan minum manusia atau binatang yang muhtaram (yang dihormati)."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Judul PDF: 'Kondisi yang dibolehkan tayammum'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Memuat daftar golongan yang tidak dihormati (ghairu muhtaram). Perlu penjelasan & pemeriksaan ustadz sebelum ditayangkan.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat belas: Kondisi yang Dibolehkan Tayammum. [short pause] Bagian satu. [long pause] Sebab-sebab yang membolehkan tayammum ada tiga hal, yaitu: [long pause] Satu. Tidak ada air untuk berwudhu. [long pause] Dua. Ada penyakit yang mengakibatkan tidak boleh memakai air. [long pause] Tiga. Ada air hanya sekedar mencukupi kebutuhan minum manusia atau binatang yang muhtaram (yang dihormati). [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. أَسْبَابُ التَّيَمُّمِ ثَلَاثَةٌ: فَقْدُ الْمَاءِ. وَالْمَرَضُ. وَالِاحْتِيَاجُ إِلَيْهِ لِعَطَشِ حَيَوَانٍ مُحْتَرَمٍ."
+}

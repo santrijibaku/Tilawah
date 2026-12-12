@@ -1,0 +1,35 @@
+{
+ "id": "05-3",
+ "nomor": 5,
+ "bagian": 3,
+ "jumlah_bagian": 3,
+ "nomor_poin_awal": 7,
+ "judul": "Syarat Menggunakan Batu untuk Beristinja",
+ "judul_arab": "شُرُوطُ إِجْزَاءِ الْحَجَرِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ إِجْزَاءِ الْحَجَرِ ثَمَانِيَةٌ:",
+  "poin": [
+   "وَأَنْ لَا يُصِيبَهُ مَاءٌ",
+   "وَأَنْ تَكُونَ الْأَحْجَارُ طَاهِرَةً"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:",
+  "poin": [
+   "Najis tersebut tidak terkena air.",
+   "Batu yang digunakan harus suci."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Salah ketik PDF 'dipebolehkannya' ditulis 'diperbolehkannya'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kelima: Syarat Menggunakan Batu untuk Beristinja. [short pause] Bagian tiga. [long pause] Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu: [long pause] Tujuh. Najis tersebut tidak terkena air. [long pause] Delapan. Batu yang digunakan harus suci. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ إِجْزَاءِ الْحَجَرِ ثَمَانِيَةٌ: وَأَنْ لَا يُصِيبَهُ مَاءٌ. وَأَنْ تَكُونَ الْأَحْجَارُ طَاهِرَةً."
+}

@@ -1,0 +1,37 @@
+{
+ "id": "11-1",
+ "nomor": 11,
+ "bagian": 1,
+ "jumlah_bagian": 3,
+ "judul": "Syarat Sah Wudhu",
+ "judul_arab": "شُرُوطُ الْوُضُوءِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْوُضُوءِ عَشَرَةٌ:",
+  "poin": [
+   "الْإِسْلَامُ",
+   "وَالتَّمْيِيزُ",
+   "وَالنَّقَاءُ عَنِ الْحَيْضِ وَالنِّفَاسِ",
+   "وَعَمَّا يَمْنَعُ وُصُولَ الْمَاءِ إِلَى الْبَشَرَةِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat-syarat wudhu ada sepuluh, yaitu:",
+  "poin": [
+   "Islam.",
+   "Tamyiz (cukup umur dan berakal).",
+   "Suci dari haidh dan nifas.",
+   "Bersih dari segala sesuatu yang bisa menghalangi sampainya air ke kulit."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kesebelas: Syarat Sah Wudhu. [short pause] Bagian satu. [long pause] Syarat-syarat wudhu ada sepuluh, yaitu: [long pause] Satu. Islam. [long pause] Dua. Tamyiz (cukup umur dan berakal). [long pause] Tiga. Suci dari haidh dan nifas. [long pause] Empat. Bersih dari segala sesuatu yang bisa menghalangi sampainya air ke kulit. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْوُضُوءِ عَشَرَةٌ: الْإِسْلَامُ. وَالتَّمْيِيزُ. وَالنَّقَاءُ عَنِ الْحَيْضِ وَالنِّفَاسِ. وَعَمَّا يَمْنَعُ وُصُولَ الْمَاءِ إِلَى الْبَشَرَةِ."
+}

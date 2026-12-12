@@ -37,7 +37,8 @@ def buat(spec):
     w = json.loads((folder / "waktu.json").read_text(encoding="utf-8"))
     kal = {k["id"]: k for k in w["kalimat"]}
     n_poin = len(spec["terjemah"]["poin"])
-    urut = ["judul", "pembuka"] + [f"poin{i + 1}" for i in range(n_poin)] + ["simpan", "bagikan"]
+    ada_pembuka = bool(spec["terjemah"]["pembuka"].strip())
+    urut = ["judul"] + (["pembuka"] if ada_pembuka else []) + [f"poin{i + 1}" for i in range(n_poin)] + ["simpan", "bagikan"]
     assert [k["id"] for k in w["kalimat"]] == urut, f"urutan kalimat waktu.json harus {urut}"
     lama_narasi = durasi(folder / "narasi.mp3")
     lama_arab = durasi(folder / "arab.mp3")
@@ -87,12 +88,13 @@ def buat(spec):
                            "-map", "[out]", "-c:a", "libmp3lame", "-q:a", "2", str(hasil)])
 
     arab_kata = [round(arab_mulai + x[1], 2) for x in w["arab"]["kata"]]
-    akhir_judul = waktu["pembuka"]["mulai"]
+    akhir_judul = waktu["pembuka" if ada_pembuka else "poin1"]["mulai"]
     v = {
         **{k: spec[k] for k in ("id", "nomor", "bagian", "judul", "judul_arab", "arab", "terjemah")},
         "jumlah_bagian": spec.get("jumlah_bagian"),
         "nomor_poin_awal": spec.get("nomor_poin_awal", 1),
         "tanpa_nomor": spec.get("tanpa_nomor", False),
+        "arab_tanpa_angka": spec.get("arab_tanpa_angka", False),
         "durasi": total,
         "rekaman": f"narasi/safinah-{vid}/narasi-lengkap.mp3",
         "adegan": {
@@ -103,7 +105,7 @@ def buat(spec):
         },
         "follow_mulai": round(waktu["bagikan"]["mulai"] - 0.1, 2),
         "bacaan_arab": {"mulai": round(arab_mulai, 2), "selesai": round(arab_mulai + w["arab"]["selesai"], 2), "kata": arab_kata},
-        "waktu_pembuka": [waktu["pembuka"]["mulai"], waktu["pembuka"]["selesai"]],
+        "waktu_pembuka": [waktu["pembuka"]["mulai"], waktu["pembuka"]["selesai"]] if ada_pembuka else None,
         "waktu_poin": [[waktu[f"poin{i + 1}"]["mulai"], waktu[f"poin{i + 1}"]["selesai"]] for i in range(n_poin)],
         "teks": [
             {"mulai": round(waktu["simpan"]["mulai"] - 0.15, 2), "selesai": round(waktu["bagikan"]["mulai"] - 0.1, 2),

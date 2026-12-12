@@ -52,8 +52,8 @@ for v in data:
     bagian = f" (bagian {v['bagian']}/{v['jumlah_bagian']})" if v.get("bagian") else ""
     rujukan = f"📖 Safinatun Najah no. {v['nomor']}{bagian}: {v['judul']}"
     no = (lambda i: "") if v.get("tanpa_nomor") else (lambda i: f"{awal + i}. ")
-    arab = "\n".join([rapi(v["arab"]["pembuka"])] + [f"{no(i)}{rapi(a)}" for i, a in enumerate(v["arab"]["poin"])])
-    arti = "\n".join([rapi(v["terjemah"]["pembuka"])] + [f"{no(i)}{rapi(p)}" for i, p in enumerate(v["terjemah"]["poin"])])
+    arab = "\n".join(([rapi(v["arab"]["pembuka"])] if v["arab"]["pembuka"] else []) + [f"{no(i)}{rapi(a)}" for i, a in enumerate(v["arab"]["poin"])])
+    arti = "\n".join(([rapi(v["terjemah"]["pembuka"])] if v["terjemah"]["pembuka"] else []) + [f"{no(i)}{rapi(p)}" for i, p in enumerate(v["terjemah"]["poin"])])
 
     ig = (f"{judul}\n\n{rujukan}\n\n{arab}\n\n{arti}\n\n"
           f"Simpan video ini & bagikan ke orang yang kamu sayang 🤍\n\n{KREDIT}\n\n{tagar(topik + UMUM)}")

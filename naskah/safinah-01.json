@@ -40,5 +40,7 @@
  ],
  "terjemah_perlu_diperiksa": true,
  "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan pertama: Rukun Islam. [long pause] Rukun Islam ada lima, yaitu: [long pause] Satu. Bersaksi bahwa tiada tuhan selain Allah subhanahu wa ta'ala, dan Nabi Muhammad shallallahu 'alaihi wasallam adalah utusan-Nya. [long pause] Dua. Mendirikan sholat. [long pause] Tiga. Menunaikan zakat. [long pause] Empat. Puasa Ramadhan. [long pause] Lima. Ibadah haji ke Baitullah bagi yang mampu melaksanakannya. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. أَرْكَانُ الْإِسْلَامِ خَمْسَةٌ: شَهَادَةُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ. إِقَامُ الصَّلَاةِ. إِيتَاءُ الزَّكَاةِ. صَوْمُ رَمَضَانَ. حَجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا."
 }

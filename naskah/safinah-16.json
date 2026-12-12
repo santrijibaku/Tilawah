@@ -1,0 +1,40 @@
+{
+ "id": "16",
+ "nomor": 16,
+ "bagian": null,
+ "judul": "Kewajiban dalam Tayammum",
+ "judul_arab": "فُرُوضُ التَّيَمُّمِ",
+ "arab_tanpa_angka": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "فُرُوضُ التَّيَمُّمِ خَمْسَةٌ:",
+  "poin": [
+   "الْأَوَّلُ: نَقْلُ التُّرَابِ",
+   "الثَّانِي: النِّيَّةُ",
+   "الثَّالِثُ: مَسْحُ الْوَجْهِ",
+   "الرَّابِعُ: مَسْحُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ",
+   "الْخَامِسُ: التَّرْتِيبُ بَيْنَ الْمَسْحَتَيْنِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Rukun-rukun tayammum ada lima, yaitu:",
+  "poin": [
+   "Memindahkan debu.",
+   "Niat.",
+   "Mengusap wajah.",
+   "Mengusap kedua belah tangan sampai siku.",
+   "Tertib antara dua usapan."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Judul PDF: 'Kewajiban dalam Tayammum'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keenam belas: Kewajiban dalam Tayammum. [long pause] Rukun-rukun tayammum ada lima, yaitu: [long pause] Satu. Memindahkan debu. [long pause] Dua. Niat. [long pause] Tiga. Mengusap wajah. [long pause] Empat. Mengusap kedua belah tangan sampai siku. [long pause] Lima. Tertib antara dua usapan. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. فُرُوضُ التَّيَمُّمِ خَمْسَةٌ: الْأَوَّلُ: نَقْلُ التُّرَابِ. الثَّانِي: النِّيَّةُ. الثَّالِثُ: مَسْحُ الْوَجْهِ. الرَّابِعُ: مَسْحُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ. الْخَامِسُ: التَّرْتِيبُ بَيْنَ الْمَسْحَتَيْنِ."
+}
