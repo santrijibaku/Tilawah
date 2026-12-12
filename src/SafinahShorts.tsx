@@ -173,7 +173,7 @@ const Judul: React.FC<{v: Video}> = ({v}) => {
       <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 30, letterSpacing: 3, color: alfa(KRIM, 0.85), ...naik(14)}}>
         BAB {v.bab} · {v.nama_bab.toUpperCase()} · PEMBAHASAN {v.nomor_bab}
       </div>
-      <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: v.judul.length > 16 ? 80 : 96, lineHeight: 1.15, marginTop: 26, textShadow: '0 4px 24px #000000AA', ...naik(30)}}>
+      <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: v.judul.length > 44 ? 64 : v.judul.length > 16 ? 80 : 96, lineHeight: 1.15, marginTop: 26, textShadow: '0 4px 24px #000000AA', ...naik(30)}}>
         {v.judul}
       </div>
       <div style={{fontFamily: ARABIC_FONT, fontSize: 68, color: EMAS, direction: 'rtl', marginTop: 18, ...naik(40)}}>{v.judul_arab}</div>

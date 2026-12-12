@@ -1,0 +1,366 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.16,
+   "selesai": 6.92,
+   "kata": [
+    [
+     "Safinatun",
+     0.16,
+     0.88
+    ],
+    [
+     "Najah.",
+     0.92,
+     1.56
+    ],
+    [
+     "Pembahasan",
+     2.24,
+     2.72
+    ],
+    [
+     "kelima",
+     2.8,
+     3.12
+    ],
+    [
+     "belas:",
+     3.2,
+     3.8
+    ],
+    [
+     "Syarat-syarat",
+     4.08,
+     4.8
+    ],
+    [
+     "Tayammum.",
+     4.88,
+     5.48
+    ],
+    [
+     "Bagian",
+     6.08,
+     6.48
+    ],
+    [
+     "dua.",
+     6.56,
+     6.92
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 8.24,
+   "selesai": 11.64,
+   "kata": [
+    [
+     "Syarat-syarat",
+     8.24,
+     8.8
+    ],
+    [
+     "mengerjakan",
+     8.88,
+     9.36
+    ],
+    [
+     "tayammum",
+     9.413,
+     9.92
+    ],
+    [
+     "ada",
+     10.0,
+     10.16
+    ],
+    [
+     "sepuluh,",
+     10.24,
+     10.92
+    ],
+    [
+     "yaitu:",
+     11.12,
+     11.64
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 12.64,
+   "selesai": 14.92,
+   "kata": [
+    [
+     "Lima.",
+     12.64,
+     13.28
+    ],
+    [
+     "Meniatkan",
+     13.52,
+     14.16
+    ],
+    [
+     "tayammum.",
+     14.24,
+     14.92
+    ]
+   ]
+  },
+  {
+   "id": "poin2",
+   "mulai": 15.84,
+   "selesai": 20.28,
+   "kata": [
+    [
+     "Enam.",
+     15.84,
+     16.48
+    ],
+    [
+     "Menyapu",
+     16.72,
+     17.08
+    ],
+    [
+     "muka",
+     17.12,
+     17.52
+    ],
+    [
+     "dan",
+     17.6,
+     17.68
+    ],
+    [
+     "dua",
+     17.84,
+     18.0
+    ],
+    [
+     "tangannya",
+     18.08,
+     18.56
+    ],
+    [
+     "dengan",
+     18.72,
+     18.96
+    ],
+    [
+     "dua",
+     19.04,
+     19.28
+    ],
+    [
+     "usapan",
+     19.36,
+     19.68
+    ],
+    [
+     "berbeda.",
+     19.76,
+     20.28
+    ]
+   ]
+  },
+  {
+   "id": "poin3",
+   "mulai": 21.307,
+   "selesai": 25.52,
+   "kata": [
+    [
+     "Tujuh.",
+     21.307,
+     21.92
+    ],
+    [
+     "Menghilangkan",
+     22.16,
+     22.72
+    ],
+    [
+     "segala",
+     22.8,
+     23.12
+    ],
+    [
+     "najis",
+     23.16,
+     23.52
+    ],
+    [
+     "di",
+     23.6,
+     23.68
+    ],
+    [
+     "badan",
+     23.8,
+     24.08
+    ],
+    [
+     "terlebih",
+     24.16,
+     24.56
+    ],
+    [
+     "dahulu.",
+     24.6,
+     25.52
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 26.08,
+   "selesai": 27.22,
+   "kata": [
+    [
+     "Simpan",
+     26.08,
+     26.4
+    ],
+    [
+     "video",
+     26.48,
+     26.72
+    ],
+    [
+     "ini,",
+     26.8,
+     27.22
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 28.0,
+   "selesai": 30.4,
+   "kata": [
+    [
+     "dan",
+     28.0,
+     28.08
+    ],
+    [
+     "bagikan",
+     28.16,
+     28.72
+    ],
+    [
+     "ke",
+     28.8,
+     28.88
+    ],
+    [
+     "orang",
+     28.96,
+     29.28
+    ],
+    [
+     "yang",
+     29.36,
+     29.44
+    ],
+    [
+     "kamu",
+     29.48,
+     29.68
+    ],
+    [
+     "sayang.",
+     29.8,
+     30.4
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 11.28,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0.0,
+    1.28
+   ],
+   [
+    "شُرُوطُ",
+    1.36,
+    1.76
+   ],
+   [
+    "التَّيَمُّمِ",
+    1.84,
+    2.48
+   ],
+   [
+    "عَشَرَةٌ:",
+    2.56,
+    3.6
+   ],
+   [
+    "وَأَنْ",
+    3.653,
+    3.96
+   ],
+   [
+    "يَقْصِدَهُ.",
+    4.0,
+    5.2
+   ],
+   [
+    "وَأَنْ",
+    5.24,
+    5.52
+   ],
+   [
+    "يَمْسَحَ",
+    5.6,
+    6.08
+   ],
+   [
+    "وَجْهَهُ",
+    6.16,
+    6.8
+   ],
+   [
+    "وَيَدَيْهِ",
+    6.84,
+    7.44
+   ],
+   [
+    "بِضَرْبَتَيْنِ.",
+    7.48,
+    8.8
+   ],
+   [
+    "وَأَنْ",
+    8.84,
+    9.093
+   ],
+   [
+    "يُزِيلَ",
+    9.12,
+    9.6
+   ],
+   [
+    "النَّجَاسَةَ",
+    9.68,
+    10.4
+   ],
+   [
+    "أَوَّلًا.",
+    10.44,
+    11.28
+   ]
+  ]
+ }
+}

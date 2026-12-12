@@ -1,0 +1,341 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.16,
+   "selesai": 6.6,
+   "kata": [
+    [
+     "Safinatun",
+     0.16,
+     0.88
+    ],
+    [
+     "Najah.",
+     0.92,
+     1.56
+    ],
+    [
+     "Pembahasan",
+     2.24,
+     2.72
+    ],
+    [
+     "kesebelas:",
+     2.8,
+     3.64
+    ],
+    [
+     "Syarat",
+     3.92,
+     4.32
+    ],
+    [
+     "Sah",
+     4.48,
+     4.64
+    ],
+    [
+     "Wudhu.",
+     4.72,
+     5.16
+    ],
+    [
+     "Bagian",
+     5.76,
+     6.16
+    ],
+    [
+     "tiga.",
+     6.24,
+     6.6
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 8.0,
+   "selesai": 10.76,
+   "kata": [
+    [
+     "Syarat-syarat",
+     8.0,
+     8.64
+    ],
+    [
+     "wudhu",
+     8.68,
+     9.04
+    ],
+    [
+     "ada",
+     9.12,
+     9.28
+    ],
+    [
+     "sepuluh,",
+     9.4,
+     10.0
+    ],
+    [
+     "yaitu:",
+     10.24,
+     10.76
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 11.84,
+   "selesai": 15.0,
+   "kata": [
+    [
+     "Delapan.",
+     11.84,
+     12.8
+    ],
+    [
+     "Kesucian",
+     12.84,
+     13.44
+    ],
+    [
+     "air",
+     13.52,
+     13.68
+    ],
+    [
+     "wudhu",
+     13.76,
+     14.0
+    ],
+    [
+     "tersebut.",
+     14.08,
+     15.0
+    ]
+   ]
+  },
+  {
+   "id": "poin2",
+   "mulai": 15.509,
+   "selesai": 18.92,
+   "kata": [
+    [
+     "Sembilan.",
+     15.509,
+     16.48
+    ],
+    [
+     "Masuk",
+     16.56,
+     16.88
+    ],
+    [
+     "waktu",
+     16.96,
+     17.2
+    ],
+    [
+     "sholat",
+     17.28,
+     17.6
+    ],
+    [
+     "yang",
+     17.68,
+     17.76
+    ],
+    [
+     "dikerjakan.",
+     17.84,
+     18.92
+    ]
+   ]
+  },
+  {
+   "id": "poin3",
+   "mulai": 19.566,
+   "selesai": 25.68,
+   "kata": [
+    [
+     "Sepuluh.",
+     19.566,
+     20.16
+    ],
+    [
+     "Terus-menerus.",
+     20.4,
+     21.64
+    ],
+    [
+     "Dua",
+     21.92,
+     22.08
+    ],
+    [
+     "syarat",
+     22.16,
+     22.4
+    ],
+    [
+     "terakhir",
+     22.48,
+     22.8
+    ],
+    [
+     "ini",
+     22.96,
+     23.12
+    ],
+    [
+     "khusus",
+     23.36,
+     23.76
+    ],
+    [
+     "untuk",
+     23.84,
+     24.08
+    ],
+    [
+     "da’im",
+     24.16,
+     24.48
+    ],
+    [
+     "al-hadats.",
+     24.56,
+     25.68
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 26.366,
+   "selesai": 27.467,
+   "kata": [
+    [
+     "Simpan",
+     26.366,
+     26.56
+    ],
+    [
+     "video",
+     26.64,
+     26.88
+    ],
+    [
+     "ini,",
+     26.96,
+     27.467
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 28.16,
+   "selesai": 30.4,
+   "kata": [
+    [
+     "dan",
+     28.16,
+     28.32
+    ],
+    [
+     "bagikan",
+     28.44,
+     28.88
+    ],
+    [
+     "ke",
+     28.96,
+     29.04
+    ],
+    [
+     "orang",
+     29.16,
+     29.28
+    ],
+    [
+     "yang",
+     29.36,
+     29.44
+    ],
+    [
+     "kamu",
+     29.52,
+     29.68
+    ],
+    [
+     "sayang.",
+     29.76,
+     30.4
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 9.2,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0.0,
+    0.8
+   ],
+   [
+    "شُرُوطُ",
+    1.36,
+    1.8
+   ],
+   [
+    "الْوُضُوءِ",
+    1.84,
+    2.4
+   ],
+   [
+    "عَشَرَةٌ:",
+    2.48,
+    3.52
+   ],
+   [
+    "وَالْمَاءُ",
+    3.547,
+    4.04
+   ],
+   [
+    "الطَّهُورُ.",
+    4.08,
+    5.12
+   ],
+   [
+    "وَدُخُولُ",
+    5.16,
+    5.76
+   ],
+   [
+    "الْوَقْتِ.",
+    5.84,
+    6.8
+   ],
+   [
+    "وَالْمُوَالَاةُ",
+    6.827,
+    7.68
+   ],
+   [
+    "لِدَائِمِ",
+    7.72,
+    8.32
+   ],
+   [
+    "الْحَدَثِ.",
+    8.36,
+    9.2
+   ]
+  ]
+ }
+}

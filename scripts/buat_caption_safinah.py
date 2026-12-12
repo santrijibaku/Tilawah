@@ -19,6 +19,42 @@ TOPIK = {
            ["rukun iman", "rukun iman ada 6", "6 rukun iman", "arkanul iman", "أركان الإيمان", "aqidah"]),
     "03": ("Apa makna kalimat Laa ilaaha illallah? 🤍", ["laailahaillallah", "tauhid", "kalimattauhid", "aqidah"],
            ["makna laa ilaaha illallah", "arti la ilaha illallah", "laa ilaaha illallah", "kalimat tauhid", "لا إله إلا الله", "tauhid"]),
+    "04": ("Kapan seseorang disebut baligh? Ini tandanya menurut Safinah 📖", ["baligh", "tandabaligh", "fikihdasar", "belajarfikih"],
+           ["tanda baligh", "tanda tanda baligh", "ciri baligh", "baligh dalam islam", "علامات البلوغ", "fiqih remaja"]),
+    "05": ("Istinja pakai batu, apa syaratnya? 🪨", ["istinja", "thaharah", "fikihdasar", "belajarfikih"],
+           ["syarat istinja dengan batu", "istinja", "istijmar", "cara istinja", "شروط إجزاء الحجر", "thaharah"]),
+    "06": ("Rukun wudhu ada enam. Sudah tahu teks aslinya? 💧", ["rukunwudhu", "wudhu", "thaharah", "belajarfikih"],
+           ["rukun wudhu", "rukun wudhu ada 6", "fardhu wudhu", "cara wudhu", "فروض الوضوء", "wudhu"]),
+    "07": ("Niat wudhu menurut matan Safinah 💧", ["niatwudhu", "wudhu", "niat", "belajarfikih"],
+           ["niat wudhu", "pengertian niat", "tempat niat", "niat dalam hati", "النية", "wudhu"]),
+    "08": ("Macam-macam air untuk bersuci 💧", ["macamair", "thaharah", "airmutlak", "belajarfikih"],
+           ["macam macam air", "air mutlak", "air musta'mal", "air dua qullah", "أقسام المياه", "thaharah"]),
+    "09": ("Apa saja yang mewajibkan mandi? 🚿", ["mandiwajib", "mandijunub", "thaharah", "belajarfikih"],
+           ["sebab mandi wajib", "yang mewajibkan mandi", "mandi junub", "mandi wajib", "موجبات الغسل", "thaharah"]),
+    "10": ("Rukun mandi wajib cuma dua 🚿", ["rukunmandi", "mandiwajib", "thaharah", "belajarfikih"],
+           ["rukun mandi wajib", "fardhu mandi", "cara mandi wajib", "mandi junub", "فروض الغسل", "thaharah"]),
+    "11": ("Syarat sah wudhu ada sepuluh 💧", ["syaratwudhu", "wudhu", "thaharah", "belajarfikih"],
+           ["syarat wudhu", "syarat sah wudhu", "syarat wudhu ada 10", "wudhu", "شروط الوضوء", "thaharah"]),
+    "12": ("Apa saja yang membatalkan wudhu? 💧", ["batalwudhu", "wudhu", "thaharah", "belajarfikih"],
+           ["pembatal wudhu", "yang membatalkan wudhu", "batal wudhu", "wudhu", "نواقض الوضوء", "thaharah"]),
+    "13": ("Larangan bagi yang sedang berhadats 📖", ["hadats", "haid", "junub", "belajarfikih"],
+           ["larangan orang hadats", "larangan haid", "larangan junub", "hadats kecil", "ما يحرم بالحدث", "fiqih wanita"]),
+    "14": ("Kapan boleh tayammum? 🪨", ["tayammum", "thaharah", "fikihdasar", "belajarfikih"],
+           ["sebab tayammum", "kapan boleh tayammum", "tayammum", "cara tayammum", "أسباب التيمم", "thaharah"]),
+    "15": ("Syarat tayammum ada sepuluh 🪨", ["syarattayammum", "tayammum", "thaharah", "belajarfikih"],
+           ["syarat tayammum", "syarat sah tayammum", "tayammum", "cara tayammum", "شروط التيمم", "thaharah"]),
+    "16": ("Rukun tayammum ada lima 🪨", ["rukuntayammum", "tayammum", "thaharah", "belajarfikih"],
+           ["rukun tayammum", "fardhu tayammum", "cara tayammum", "tayammum", "فروض التيمم", "thaharah"]),
+    "17": ("Apa yang membatalkan tayammum? 🪨", ["bataltayammum", "tayammum", "thaharah", "belajarfikih"],
+           ["pembatal tayammum", "yang membatalkan tayammum", "tayammum", "batal tayammum", "مبطلات التيمم", "thaharah"]),
+    "18": ("Najis yang bisa berubah jadi suci 📖", ["najis", "thaharah", "fikihdasar", "belajarfikih"],
+           ["najis yang menjadi suci", "khamr menjadi cuka", "kulit bangkai disamak", "najis", "ما يطهر من النجاسات", "thaharah"]),
+    "19": ("Najis ada tiga macam 📖", ["najis", "thaharah", "macamnajis", "belajarfikih"],
+           ["macam macam najis", "najis mughalladzah", "najis mukhaffafah", "najis mutawassithah", "أقسام النجاسة", "thaharah"]),
+    "20": ("Cara mensucikan najis menurut Safinah 💧", ["najis", "thaharah", "carasucikannajis", "belajarfikih"],
+           ["cara mensucikan najis", "cara menghilangkan najis", "najis anjing", "najis", "إزالة النجاسة", "thaharah"]),
+    "21": ("Haid: paling sedikit, umumnya, paling lama 📖", ["haid", "fikihwanita", "thaharah", "belajarfikih"],
+           ["darah haid", "masa haid", "lama haid", "fiqih wanita", "الحيض", "thaharah"]),
 }
 YT_UMUM = ["safinatun najah", "safinah", "kitab safinah", "matan safinatun najah", "سفينة النجاة",
            "terjemah safinatun najah", "fiqih syafii", "kitab kuning", "ngaji kitab", "belajar fiqih", "santri", "kajian islam"]
@@ -44,6 +80,8 @@ semua = ["# Caption & Tagar Video Safinatun Najah (santri_langit.id)\n",
 
 for v in data:
     vid = v["id"]
+    if vid not in TOPIK and vid.split("-")[0] in TOPIK:
+        TOPIK[vid] = TOPIK[vid.split("-")[0]]
     if vid not in TOPIK:
         print(f"Lewati safinah-{vid}: judul pembuka & tagar belum ditulis di TOPIK")
         continue
@@ -68,6 +106,10 @@ for v in data:
 
     # YouTube Shorts: judul maks. 100 huruf, tag maks. 500 huruf
     yt_judul = f"{v['judul']}{bagian} | Safinatun Najah no. {v['nomor']} | Teks Arab & Terjemah #Shorts"
+    if len(yt_judul) > 100:
+        yt_judul = f"{v['judul']}{bagian} | Safinatun Najah no. {v['nomor']} #Shorts"
+    if len(yt_judul) > 100:
+        yt_judul = f"{v['judul']}{bagian} | Safinah {v['nomor']} #Shorts"
     assert len(yt_judul) <= 100, yt_judul
     yt_desk = (f"{judul}\n\nMatan Safinatun Najah (سفينة النجاة) no. {v['nomor']}{bagian}: {v['judul']}.\n"
                f"Bab {v['bab']} · {v['nama_bab']} · pembahasan {v['nomor_bab']}. Hanya teks matan: Arab & terjemah.\n\n"

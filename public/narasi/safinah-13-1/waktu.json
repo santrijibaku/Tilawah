@@ -1,0 +1,373 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.144,
+   "selesai": 9.08,
+   "kata": [
+    [
+     "Safinatun",
+     0.144,
+     0.8
+    ],
+    [
+     "Najah.",
+     0.84,
+     1.48
+    ],
+    [
+     "Pembahasan",
+     2.16,
+     2.64
+    ],
+    [
+     "ketiga",
+     2.72,
+     3.04
+    ],
+    [
+     "belas:",
+     3.12,
+     3.72
+    ],
+    [
+     "Perbuatan",
+     4.0,
+     4.56
+    ],
+    [
+     "yang",
+     4.64,
+     4.72
+    ],
+    [
+     "Tidak",
+     4.8,
+     5.04
+    ],
+    [
+     "Boleh",
+     5.12,
+     5.28
+    ],
+    [
+     "Dilakukan",
+     5.36,
+     6.0
+    ],
+    [
+     "dalam",
+     6.08,
+     6.32
+    ],
+    [
+     "Keadaan",
+     6.4,
+     6.8
+    ],
+    [
+     "Berhadats.",
+     6.88,
+     7.54
+    ],
+    [
+     "Bagian",
+     8.24,
+     8.56
+    ],
+    [
+     "satu.",
+     8.64,
+     9.08
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 10.72,
+   "selesai": 15.84,
+   "kata": [
+    [
+     "Orang",
+     10.72,
+     10.96
+    ],
+    [
+     "yang",
+     11.04,
+     11.12
+    ],
+    [
+     "batal",
+     11.2,
+     11.44
+    ],
+    [
+     "wudhunya",
+     11.48,
+     12.08
+    ],
+    [
+     "(hadats",
+     12.4,
+     12.72
+    ],
+    [
+     "kecil),",
+     12.8,
+     13.6
+    ],
+    [
+     "dilarang",
+     13.64,
+     14.08
+    ],
+    [
+     "melakukan",
+     14.16,
+     14.64
+    ],
+    [
+     "empat",
+     14.72,
+     15.04
+    ],
+    [
+     "hal",
+     15.12,
+     15.28
+    ],
+    [
+     "berikut:",
+     15.36,
+     15.84
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 16.64,
+   "selesai": 18.24,
+   "kata": [
+    [
+     "Satu.",
+     16.64,
+     17.12
+    ],
+    [
+     "Shalat.",
+     17.6,
+     18.24
+    ]
+   ]
+  },
+  {
+   "id": "poin2",
+   "mulai": 18.96,
+   "selesai": 20.48,
+   "kata": [
+    [
+     "Dua.",
+     18.96,
+     19.6
+    ],
+    [
+     "Thowaaf.",
+     19.84,
+     20.48
+    ]
+   ]
+  },
+  {
+   "id": "poin3",
+   "mulai": 21.269,
+   "selesai": 23.84,
+   "kata": [
+    [
+     "Tiga.",
+     21.269,
+     21.88
+    ],
+    [
+     "Menyentuh",
+     22.08,
+     22.64
+    ],
+    [
+     "Mushaf",
+     22.68,
+     23.12
+    ],
+    [
+     "Al-Qur’an.",
+     23.2,
+     23.84
+    ]
+   ]
+  },
+  {
+   "id": "poin4",
+   "mulai": 24.686,
+   "selesai": 26.96,
+   "kata": [
+    [
+     "Empat.",
+     24.686,
+     25.12
+    ],
+    [
+     "Membawa",
+     25.36,
+     25.84
+    ],
+    [
+     "Mushaf",
+     25.92,
+     26.32
+    ],
+    [
+     "Al-Qur’an.",
+     26.36,
+     26.96
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 28.046,
+   "selesai": 29.04,
+   "kata": [
+    [
+     "Simpan",
+     28.046,
+     28.24
+    ],
+    [
+     "video",
+     28.32,
+     28.56
+    ],
+    [
+     "ini,",
+     28.64,
+     29.04
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 29.737,
+   "selesai": 31.92,
+   "kata": [
+    [
+     "dan",
+     29.737,
+     29.76
+    ],
+    [
+     "bagikan",
+     29.84,
+     30.32
+    ],
+    [
+     "ke",
+     30.4,
+     30.56
+    ],
+    [
+     "orang",
+     30.64,
+     30.88
+    ],
+    [
+     "yang",
+     30.92,
+     30.96
+    ],
+    [
+     "kamu",
+     31.04,
+     31.2
+    ],
+    [
+     "sayang.",
+     31.28,
+     31.92
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 10.24,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0.0,
+    0.64
+   ],
+   [
+    "مَنِ",
+    0.72,
+    1.44
+   ],
+   [
+    "انْتَقَضَ",
+    1.48,
+    2.0
+   ],
+   [
+    "وُضُوءُهُ",
+    2.08,
+    2.8
+   ],
+   [
+    "حَرُمَ",
+    3.04,
+    3.44
+   ],
+   [
+    "عَلَيْهِ",
+    3.52,
+    4.0
+   ],
+   [
+    "أَرْبَعَةُ",
+    4.08,
+    4.64
+   ],
+   [
+    "أَشْيَاءَ:",
+    4.72,
+    5.76
+   ],
+   [
+    "الصَّلَاةُ.",
+    5.84,
+    6.8
+   ],
+   [
+    "وَالطَّوَافُ.",
+    6.827,
+    7.92
+   ],
+   [
+    "وَمَسُّ",
+    7.947,
+    8.32
+   ],
+   [
+    "الْمُصْحَفِ.",
+    8.4,
+    9.36
+   ],
+   [
+    "وَحَمْلُهُ.",
+    9.4,
+    10.24
+   ]
+  ]
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.16,
+   "selesai": 4.76,
+   "kata": [
+    [
+     "Safinatun",
+     0.16,
+     0.88
+    ],
+    [
+     "Najah.",
+     0.92,
+     1.56
+    ],
+    [
+     "Pembahasan",
+     2.32,
+     2.8
+    ],
+    [
+     "kesepuluh:",
+     2.88,
+     3.84
+    ],
+    [
+     "Rukun",
+     3.92,
+     4.24
+    ],
+    [
+     "Mandi.",
+     4.28,
+     4.76
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 6.0,
+   "selesai": 9.52,
+   "kata": [
+    [
+     "Kewajiban",
+     6.0,
+     6.56
+    ],
+    [
+     "dalam",
+     6.64,
+     6.8
+    ],
+    [
+     "mandi",
+     6.96,
+     7.28
+    ],
+    [
+     "wajib",
+     7.44,
+     7.92
+    ],
+    [
+     "ada",
+     8.04,
+     8.16
+    ],
+    [
+     "dua,",
+     8.24,
+     8.88
+    ],
+    [
+     "yaitu:",
+     8.96,
+     9.52
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 10.6,
+   "selesai": 12.8,
+   "kata": [
+    [
+     "Satu.",
+     10.6,
+     11.2
+    ],
+    [
+     "Niat",
+     11.44,
+     11.76
+    ],
+    [
+     "mandi",
+     11.92,
+     12.24
+    ],
+    [
+     "wajib.",
+     12.28,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "poin2",
+   "mulai": 13.68,
+   "selesai": 17.92,
+   "kata": [
+    [
+     "Dua.",
+     13.68,
+     14.08
+    ],
+    [
+     "Meratakan",
+     14.48,
+     15.04
+    ],
+    [
+     "air",
+     15.12,
+     15.36
+    ],
+    [
+     "ke",
+     15.44,
+     15.52
+    ],
+    [
+     "seluruh",
+     15.6,
+     16.0
+    ],
+    [
+     "bagian",
+     16.08,
+     16.4
+    ],
+    [
+     "tubuh",
+     16.48,
+     16.88
+    ],
+    [
+     "dengan",
+     16.96,
+     17.28
+    ],
+    [
+     "sempurna.",
+     17.36,
+     17.92
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 18.96,
+   "selesai": 20.18,
+   "kata": [
+    [
+     "Simpan",
+     18.96,
+     19.36
+    ],
+    [
+     "video",
+     19.44,
+     19.68
+    ],
+    [
+     "ini,",
+     19.76,
+     20.18
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 20.96,
+   "selesai": 23.36,
+   "kata": [
+    [
+     "dan",
+     20.96,
+     21.04
+    ],
+    [
+     "bagikan",
+     21.12,
+     21.68
+    ],
+    [
+     "ke",
+     21.76,
+     21.84
+    ],
+    [
+     "orang",
+     22.0,
+     22.24
+    ],
+    [
+     "yang",
+     22.32,
+     22.4
+    ],
+    [
+     "kamu",
+     22.453,
+     22.56
+    ],
+    [
+     "sayang.",
+     22.64,
+     23.36
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 6.64,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0.0,
+    0.72
+   ],
+   [
+    "فُرُوضُ",
+    1.28,
+    1.72
+   ],
+   [
+    "الْغُسْلِ",
+    1.76,
+    2.2
+   ],
+   [
+    "اثْنَانِ:",
+    2.24,
+    3.28
+   ],
+   [
+    "النِّيَّةُ.",
+    3.4,
+    4.48
+   ],
+   [
+    "وَتَعْمِيمُ",
+    4.533,
+    5.24
+   ],
+   [
+    "الْبَدَنِ",
+    5.28,
+    5.76
+   ],
+   [
+    "بِالْمَاءِ.",
+    5.84,
+    6.64
+   ]
+  ]
+ }
+}
