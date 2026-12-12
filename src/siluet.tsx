@@ -41,8 +41,9 @@ export const campurPose = (a: Pose, b: Pose, t: number): Pose => {
 // Siklus jalan; fase dalam radian.
 export const poseJalan = (fase: number): Pose => {
   const s = Math.sin(fase);
-  const tekukD = 38 * Math.max(0, -Math.cos(fase)); // lutut menekuk saat kaki diayun
-  const tekukB = 38 * Math.max(0, Math.cos(fase));
+  // lutut menekuk saat kaki diayun KE DEPAN (paha bergerak maju = cos positif)
+  const tekukD = 45 * Math.max(0, Math.cos(fase));
+  const tekukB = 45 * Math.max(0, -Math.cos(fase));
   return {
     torso: 4,
     kepala: 4,
@@ -124,6 +125,33 @@ export const titikTerendah = (r: Rangka) => {
 };
 
 
+export type Palet = {
+  gamis: string;
+  gamisGelap: string;
+  kulit: string;
+  kulitGelap: string;
+  wajah: string;
+  sorban: string;
+  sorbanGelap: string;
+  janggut: string;
+  sandal: string;
+};
+const paletSatuWarna = (w: string): Palet => ({
+  gamis: w, gamisGelap: w, kulit: w, kulitGelap: w, wajah: w, sorban: w, sorbanGelap: w, janggut: w, sandal: w,
+});
+// Warna pagi hari: gamis katun putih gading, sorban cokelat muda; wajah selalu dalam bayangan gelap.
+const PALET_WARNA: Palet = {
+  gamis: "#e6d3b0",
+  gamisGelap: "#a88f6c",
+  kulit: "#b9805a",
+  kulitGelap: "#8a5a3c",
+  wajah: "#3a2418",
+  sorban: "#c79a5e",
+  sorbanGelap: "#9a7140",
+  janggut: "#24170f",
+  sandal: "#5a3a22",
+};
+
 // Ruas tubuh meruncing: lebar wa di pangkal, wb di ujung, ujung membulat.
 const ruas = (a: Titik, b: Titik, wa: number, wb: number) => {
   const dx = b[0] - a[0];
@@ -144,19 +172,51 @@ const ruas = (a: Titik, b: Titik, wa: number, wb: number) => {
 const sudutDari = (a: Titik, b: Titik) => (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI;
 const titikAntara = (a: Titik, b: Titik, t: number): Titik => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 
+// Kain gamis sebagai satu bentuk yang membungkus kedua kaki (selubung cembung), supaya tidak terbelah seperti celana.
+const rokGamis = (r: Rangka, torso: number) => {
+  const pinggang = naik([0, 0], torso, 30);
+  const titik: Titik[] = [];
+  const lingkar = (c: Titik, w: number) => {
+    for (let i = 0; i < 12; i++) {
+      const a = (i / 12) * Math.PI * 2;
+      titik.push([c[0] + Math.cos(a) * w, c[1] + Math.sin(a) * w]);
+    }
+  };
+  lingkar(pinggang, 42);
+  for (const kk of [r.kakiD, r.kakiB]) {
+    lingkar(kk.lutut, 30);
+    lingkar(titikAntara(kk.lutut, kk.tumit, 0.8), 27);
+  }
+  // monotone chain
+  const ps = titik.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const silang = (o: Titik, a: Titik, b: Titik) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+  const bawah: Titik[] = [];
+  for (const q of ps) {
+    while (bawah.length >= 2 && silang(bawah[bawah.length - 2], bawah[bawah.length - 1], q) <= 0) bawah.pop();
+    bawah.push(q);
+  }
+  const atas: Titik[] = [];
+  for (const q of [...ps].reverse()) {
+    while (atas.length >= 2 && silang(atas[atas.length - 2], atas[atas.length - 1], q) <= 0) atas.pop();
+    atas.push(q);
+  }
+  const hull = [...bawah.slice(0, -1), ...atas.slice(0, -1)];
+  return "M" + hull.map((q) => `${q[0].toFixed(1)},${q[1].toFixed(1)}`).join(" L") + " Z";
+};
+
 // Lengan: lengan gamis lebar sampai dekat pergelangan, lalu pergelangan & telapak tangan.
-const Lengan: React.FC<{ bahu: Titik; siku: Titik; tangan: Titik }> = ({ bahu, siku, tangan }) => {
+const Lengan: React.FC<{ bahu: Titik; siku: Titik; tangan: Titik; kain: string; kulit: string }> = ({ bahu, siku, tangan, kain, kulit }) => {
   const manset = titikAntara(siku, tangan, 0.78);
   const arah = sudutDari(siku, tangan);
   // telapak menempel datar di tanah bila lengan bawah menunjuk ke bawah (sujud)
   const sd = arah > 50 && arah < 130 ? 0 : arah;
   return (
     <>
-      <path d={ruas(bahu, siku, 21, 17)} />
-      <path d={ruas(siku, manset, 17, 15)} />
-      <path d={ruas(manset, tangan, 7, 7)} />
+      <path d={ruas(manset, tangan, 7, 7)} fill={kulit} />
+      <path d={ruas(bahu, siku, 21, 17)} fill={kain} />
+      <path d={ruas(siku, manset, 17, 15)} fill={kain} />
       {/* telapak tangan + ibu jari */}
-      <g transform={`translate(${tangan[0]},${tangan[1]}) rotate(${sd})`}>
+      <g transform={`translate(${tangan[0]},${tangan[1]}) rotate(${sd})`} fill={kulit}>
         <path d="M-4,-8 Q14,-11 26,-4 Q30,0 26,4 Q14,10 -4,8 Z" />
         <path d="M2,-7 Q10,-16 16,-12 Q12,-8 8,-4 Z" />
       </g>
@@ -165,23 +225,24 @@ const Lengan: React.FC<{ bahu: Titik; siku: Titik; tangan: Titik }> = ({ bahu, s
 };
 
 // Kaki yang terlihat di bawah gamis: betis bawah, pergelangan, telapak bersandal.
-const Kaki: React.FC<{ pinggul: Titik; lutut: Titik; tumit: Titik; ujung: Titik }> = ({ pinggul, lutut, tumit, ujung }) => {
+const Kaki: React.FC<{ pinggul: Titik; lutut: Titik; tumit: Titik; ujung: Titik; kain: string; kulit: string; sandal: string }> = ({ pinggul, lutut, tumit, ujung, kain, kulit, sandal }) => {
   const sd = sudutDari(tumit, ujung);
   const pj = Math.hypot(ujung[0] - tumit[0], ujung[1] - tumit[1]);
   return (
     <>
-      <path d={ruas(pinggul, lutut, 22, 16)} />
-      <path d={ruas(lutut, tumit, 16, 9)} />
-      <g transform={`translate(${tumit[0]},${tumit[1]}) rotate(${sd})`}>
+      <path d={ruas(pinggul, lutut, 22, 16)} fill={kain} />
+      <path d={ruas(lutut, tumit, 16, 9)} fill={kulit} />
+      <g transform={`translate(${tumit[0]},${tumit[1]}) rotate(${sd})`} fill={kulit}>
         {/* tumit tebal, jari menipis, sol sandal di bawah */}
         <path d={`M-12,-8 Q-14,8 -6,11 L${pj + 6},10 Q${pj + 12},6 ${pj + 4},2 Q${pj * 0.5},-4 6,-10 Z`} />
+        <path d={`M-14,8 L${pj + 10},8 Q${pj + 13},11 ${pj + 9},14 L-12,14 Q-16,11 -14,8 Z`} fill={sandal} />
       </g>
     </>
   );
 };
 
 // Kepala tampak samping (menghadap kanan): hanya garis luar, tanpa wajah.
-const Kepala: React.FC<{ kibar: number }> = ({ kibar }) => (
+const Kepala: React.FC<{ kibar: number; pl: Palet }> = ({ kibar, pl }) => (
   <>
     {/* profil: belakang kepala, dahi, hidung, bibir, janggut */}
     <path
@@ -200,7 +261,11 @@ const Kepala: React.FC<{ kibar: number }> = ({ kibar }) => (
         "Q8,50 -2,42",
         "Q-8,38 -16,30 Z",
       ].join(" ")}
+      fill={pl.wajah}
     />
+    {/* janggut & rambut belakang (bentuk saja) */}
+    <path d="M31,24 Q30,38 20,44 Q8,50 -2,42 Q-10,36 -14,26 Q-2,30 10,28 Q22,27 31,20 Z" fill={pl.janggut} />
+    <path d="M-30,-6 Q-34,14 -16,30 Q-18,12 -20,-2 Z" fill={pl.janggut} />
     {/* sorban berlilit */}
     <path
       d={[
@@ -211,16 +276,20 @@ const Kepala: React.FC<{ kibar: number }> = ({ kibar }) => (
         "Q26,-12 18,-14",
         "Q-6,-20 -30,4 Z",
       ].join(" ")}
+      fill={pl.sorban}
     />
+    {/* lilitan sorban */}
+    <path d="M-34,-14 Q-4,-34 28,-26" fill="none" stroke={pl.sorbanGelap} strokeWidth={3} />
+    <path d="M-32,-26 Q-2,-46 24,-38" fill="none" stroke={pl.sorbanGelap} strokeWidth={3} />
     {/* ujung kain sorban menjuntai di belakang */}
-    <path d={ruas([-28, -8], [-40 - kibar * 0.8, 34], 9, 6)} />
-    <path d={ruas([-40 - kibar * 0.8, 34], [-36 - kibar * 1.6, 70], 6, 4)} />
+    <path d={ruas([-28, -8], [-40 - kibar * 0.8, 34], 9, 6)} fill={pl.sorbanGelap} />
+    <path d={ruas([-40 - kibar * 0.8, 34], [-36 - kibar * 1.6, 70], 6, 4)} fill={pl.sorbanGelap} />
   </>
 );
 
 // Badan (dada & punggung) dalam kerangka torso: y negatif ke atas, x positif ke depan.
-const Badan: React.FC<{ torso: number }> = ({ torso }) => (
-  <g transform={`rotate(${torso})`}>
+const Badan: React.FC<{ torso: number; warna: string }> = ({ torso, warna }) => (
+  <g transform={`rotate(${torso})`} fill={warna}>
     <path
       d={[
         "M-38,6",
@@ -236,34 +305,25 @@ const Badan: React.FC<{ torso: number }> = ({ torso }) => (
   </g>
 );
 
-const Tubuh: React.FC<{ r: Rangka; pose: Pose; warna: string; kibar: number }> = ({ r, pose, warna, kibar }) => {
+const Tubuh: React.FC<{ r: Rangka; pose: Pose; pl: Palet; kibar: number }> = ({ r, pose, pl, kibar }) => {
   const k = r.kepala;
   return (
-    <g fill={warna} stroke="none">
-      {/* sisi belakang */}
-      <Lengan bahu={r.bahu} siku={r.lenganB.siku} tangan={r.lenganB.tangan} />
-      <Kaki pinggul={r.pinggul} {...r.kakiB} />
+    <g stroke="none">
+      {/* sisi belakang (lebih gelap) */}
+      <Lengan bahu={r.bahu} siku={r.lenganB.siku} tangan={r.lenganB.tangan} kain={pl.gamisGelap} kulit={pl.kulitGelap} />
+      <Kaki pinggul={r.pinggul} {...r.kakiB} kain={pl.gamisGelap} kulit={pl.kulitGelap} sandal={pl.sandal} />
       {/* sisi dekat */}
-      <Kaki pinggul={r.pinggul} {...r.kakiD} />
+      <Kaki pinggul={r.pinggul} {...r.kakiD} kain={pl.gamis} kulit={pl.kulit} sandal={pl.sandal} />
       {/* badan + gamis */}
-      <Badan torso={pose.torso} />
-      {[r.kakiB, r.kakiD].map((kk, i) => {
-        const pinggang = naik([0, 0], pose.torso, 30);
-        const ujungGamis = titikAntara(kk.lutut, kk.tumit, 0.8);
-        return (
-          <g key={i}>
-            <path d={ruas(pinggang, kk.lutut, 42, 30)} />
-            <path d={ruas(kk.lutut, ujungGamis, 30, 26 + Math.abs(kibar) * 0.25)} />
-          </g>
-        );
-      })}
+      <Badan torso={pose.torso} warna={pl.gamis} />
+      <path d={rokGamis(r, pose.torso)} fill={pl.gamis} />
       {/* leher & kepala */}
-      <path d={ruas(r.leher, titikAntara(r.leher, k, 0.6), 13, 12)} />
+      <path d={ruas(r.leher, titikAntara(r.leher, k, 0.6), 13, 12)} fill={pl.wajah} />
       <g transform={`translate(${k[0]},${k[1]}) rotate(${pose.kepala}) scale(0.86)`}>
-        <Kepala kibar={kibar} />
+        <Kepala kibar={kibar} pl={pl} />
       </g>
       {/* lengan sisi dekat di depan badan */}
-      <Lengan bahu={r.bahu} siku={r.lenganD.siku} tangan={r.lenganD.tangan} />
+      <Lengan bahu={r.bahu} siku={r.lenganD.siku} tangan={r.lenganD.tangan} kain={pl.gamis} kulit={pl.kulit} />
     </g>
   );
 };
@@ -276,21 +336,35 @@ export const Siluet: React.FC<{
   skala?: number;
   arahCahaya?: [number, number]; // geseran lapisan cahaya pinggir
   kibar?: number;
-}> = ({ pose, x, y, skala = 1, arahCahaya = [-7, -5], kibar = 0 }) => {
+  gaya?: "siluet" | "warna" | "bayangan";
+}> = ({ pose, x, y, skala = 1, arahCahaya = [-7, -5], kibar = 0, gaya = "siluet" }) => {
   const r = hitungRangka(pose);
+  if (gaya === "bayangan") {
+    // satu lapisan gelap rata (opacity grup), diberi gradasi dari luar lewat CSS mask
+    return (
+      <g transform={`translate(${x},${y}) scale(${skala})`} opacity={0.72}>
+        <Tubuh r={r} pose={pose} pl={paletSatuWarna("#2a160a")} kibar={kibar} />
+      </g>
+    );
+  }
   return (
     <g transform={`translate(${x},${y}) scale(${skala})`}>
       {/* cahaya pinggir keemasan */}
       <g style={{ filter: "blur(7px)" }} opacity={1}>
         <g transform={`translate(${arahCahaya[0]},${arahCahaya[1]})`}>
-          <Tubuh r={r} pose={pose} warna="#ffc56a" kibar={kibar} />
+          <Tubuh r={r} pose={pose} pl={paletSatuWarna("#ffc56a")} kibar={kibar} />
         </g>
       </g>
       <g transform={`translate(${arahCahaya[0] * 0.5},${arahCahaya[1] * 0.5})`} opacity={0.9}>
-        <Tubuh r={r} pose={pose} warna="#ffe2a6" kibar={kibar} />
+        <Tubuh r={r} pose={pose} pl={paletSatuWarna("#ffe2a6")} kibar={kibar} />
       </g>
-      {/* badan siluet */}
-      <Tubuh r={r} pose={pose} warna="#1a120c" kibar={kibar} />
+      {gaya === "siluet" ? (
+        <Tubuh r={r} pose={pose} pl={paletSatuWarna("#1a120c")} kibar={kibar} />
+      ) : (
+        <>
+          <Tubuh r={r} pose={pose} pl={PALET_WARNA} kibar={kibar} />
+        </>
+      )}
     </g>
   );
 };

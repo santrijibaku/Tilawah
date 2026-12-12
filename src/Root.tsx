@@ -30,7 +30,9 @@ export const RemotionRoot: React.FC = () => {
       defaultProps={asbabKisahDefaults}
     />
     {/* Contoh adegan: latar AI realistis + tokoh siluet */}
-    <Composition id="ContohSiluet" component={ContohSiluet} durationInFrames={390} fps={FPS} width={1080} height={1920} />
+    <Composition id="ContohSiluet" component={ContohSiluet} durationInFrames={390} fps={FPS} width={1080} height={1920} defaultProps={{ gaya: "siluet" as const }} />
+    <Composition id="ContohWarna" component={ContohSiluet} durationInFrames={390} fps={FPS} width={1080} height={1920} defaultProps={{ gaya: "warna" as const }} />
+    <Composition id="ContohLukis" component={ContohSiluet} durationInFrames={390} fps={FPS} width={1080} height={1920} defaultProps={{ gaya: "lukis" as const }} />
     {/* Versi sederhana (latar hijau polos), satu video */}
     <Composition
       id="AsbabNuzul"

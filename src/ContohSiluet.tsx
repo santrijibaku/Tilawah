@@ -3,13 +3,16 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { POSE, Pose, Siluet, campurPose, hitungRangka, poseJalan, titikTerendah } from "./siluet";
+import infoPose from "../public/latar-ai/pose/info.json";
+
+export type GayaTokoh = "siluet" | "warna" | "lukis";
 
 const TANAH = 1735; // garis tanah di layar
 const BERHENTI_X = 520;
 
 // Kunci gerakan setelah berhenti berjalan: [frame mulai transisi, frame selesai, pose]
 const URUTAN: [number, number, Pose][] = [
-  [96, 112, POSE.berdiri],
+  [84, 100, POSE.berdiri],
   [118, 134, POSE.takbir],
   [140, 158, POSE.sedekap],
   [176, 198, POSE.rukuk],
@@ -21,9 +24,15 @@ const URUTAN: [number, number, Pose][] = [
 
 const halus = Easing.inOut(Easing.cubic);
 
+// Berjalan tepat 2 siklus langkah (84 frame); di akhir siklus kedua kaki rapat kembali.
+const SIKLUS = 42;
+const AKHIR_JALAN = SIKLUS * 2;
+// kecepatan badan disamakan dengan gerak kaki yang menapak, supaya kaki tidak tergelincir
+const faseJalan = (f: number) => (Math.min(f, AKHIR_JALAN) / SIKLUS) * Math.PI * 2;
+
 const poseSaat = (f: number): Pose => {
-  if (f < URUTAN[0][0]) return poseJalan((f / 42) * Math.PI * 2);
-  let pose = campurPose(poseJalan((URUTAN[0][0] / 42) * Math.PI * 2), POSE.berdiri, 0);
+  if (f < URUTAN[0][0]) return poseJalan(faseJalan(f));
+  let pose = poseJalan(faseJalan(f));
   for (const [a, b, target] of URUTAN) {
     if (f <= a) break;
     const t = halus(Math.min(1, (f - a) / (b - a)));
@@ -35,11 +44,20 @@ const poseSaat = (f: number): Pose => {
 };
 
 // posisi pinggul saat berjalan (melambat di akhir)
-const xJalan = (f: number) =>
-  interpolate(f, [0, 80, URUTAN[0][1]], [-160, BERHENTI_X - 40, BERHENTI_X], {
-    extrapolateRight: "clamp",
-    easing: Easing.out(Easing.quad),
-  });
+// Saat berjalan, kaki yang menapak dikunci di tanah dan badan bergerak di atasnya.
+// Kaki D menapak saat fase di (pi/2, 3pi/2) + 2k*pi; kaki B sebaliknya.
+const PANJANG_LANGKAH = 2 * 226 * Math.sin(rad22()) ;
+function rad22() { return (22 * Math.PI) / 180; }
+const posisiJalan = (f: number, sk: number) => {
+  const p = faseJalan(f);
+  const k = Math.floor((p - Math.PI / 2) / Math.PI);
+  const r = hitungRangka(poseJalan(p));
+  const kaki = k % 2 === 0 ? r.kakiD : r.kakiB;
+  const kAkhir = Math.floor((faseJalan(AKHIR_JALAN) - Math.PI / 2) / Math.PI);
+  const tapak = BERHENTI_X + (k - kAkhir) * PANJANG_LANGKAH * sk;
+  const bawahKaki = Math.max(kaki.tumit[1] + 18, kaki.ujung[1] + 8);
+  return { x: tapak - kaki.tumit[0] * sk, y: TANAH - bawahKaki * sk };
+};
 
 const Debu: React.FC<{ f: number }> = ({ f }) => (
   <>
@@ -76,7 +94,60 @@ const Burung: React.FC<{ f: number }> = ({ f }) => (
   </>
 );
 
-export const ContohSiluet: React.FC = () => {
+// Versi "lukis": tokoh dari lembar pose gambar AI, berganti pose dengan memudar silang.
+const SKALA_LUKIS = 0.74;
+const JADWAL_LUKIS: [keyof typeof infoPose, number, number][] = [
+  ["jalan", 0, 90],
+  ["sedekap", 84, 182],
+  ["rukuk", 176, 250],
+  ["sujud", 244, 312],
+  ["doa", 306, 9999],
+];
+const PUDAR = 12;
+
+const TokohLukis: React.FC<{ f: number }> = ({ f }) => {
+  const majuJalan = Math.min(f, AKHIR_JALAN);
+  const tumitX = BERHENTI_X - 70 - 7.4 * (AKHIR_JALAN - majuJalan);
+  const fase = (majuJalan / SIKLUS) * Math.PI * 4;
+  return (
+    <>
+      {JADWAL_LUKIS.map(([nama, a, b]) => {
+        if (f < a - 1 || f > b + 1) return null;
+        const op = Math.min(
+          a === 0 ? 1 : interpolate(f, [a, a + PUDAR], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+          interpolate(f, [b - PUDAR, b], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+        );
+        const info = infoPose[nama];
+        const w = info.w * SKALA_LUKIS;
+        const h = info.h * SKALA_LUKIS;
+        const jalan = nama === "jalan" && f < AKHIR_JALAN;
+        const naik = jalan ? Math.abs(Math.sin(fase / 2)) * 9 : 0;
+        const goyang = jalan ? Math.sin(fase / 2) * 1.2 : 0;
+        // napas pelan untuk pose diam
+        const napas = jalan ? 1 : 1 + Math.sin(f / 22) * 0.006;
+        const x = (nama === "jalan" ? tumitX : BERHENTI_X - 70) - info.tumit * SKALA_LUKIS;
+        return (
+          <Img
+            key={nama}
+            src={staticFile(`latar-ai/pose/${nama}.png`)}
+            style={{
+              position: "absolute",
+              left: x,
+              top: TANAH - h - naik,
+              width: w,
+              height: h,
+              opacity: op,
+              transform: `rotate(${goyang}deg) scaleY(${napas})`,
+              transformOrigin: "50% 100%",
+            }}
+          />
+        );
+      })}
+    </>
+  );
+};
+
+export const ContohSiluet: React.FC<{ gaya?: GayaTokoh }> = ({ gaya = "siluet" }) => {
   const f = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
 
@@ -91,14 +162,18 @@ export const ContohSiluet: React.FC = () => {
   const sk = 1.3;
   const bawah = titikTerendah(r);
   let x: number;
-  if (f < URUTAN[0][1]) {
-    x = xJalan(f);
+  let y = TANAH - bawah * sk;
+  if (f < AKHIR_JALAN) {
+    const pj = posisiJalan(f, sk);
+    x = pj.x;
+    y = pj.y;
+  } else if (f < URUTAN[0][1]) {
+    x = BERHENTI_X;
   } else {
     // tumit sisi dekat tetap di tempat saat shalat
     x = BERHENTI_X - r.kakiD.tumit[0] * sk;
   }
-  const y = TANAH - bawah * sk;
-  const kibar = Math.sin(f / 9) * 6 + (f < 96 ? 10 : 3);
+  const kibar = Math.sin(f / 9) * 6 + (f < AKHIR_JALAN ? 10 : 3);
 
   // posisi matahari di layar (untuk sinar)
   const mx = 185 * (1920 / 720) * zoom + geser;
@@ -136,7 +211,7 @@ export const ContohSiluet: React.FC = () => {
         <Burung f={f} />
         {/* bayangan panjang di tanah, menjauhi matahari */}
         <ellipse
-          cx={x + 200}
+          cx={(gaya === "lukis" ? (f < AKHIR_JALAN ? BERHENTI_X - 7.4 * (AKHIR_JALAN - f) : BERHENTI_X) : x) + 200}
           cy={TANAH + 4}
           rx={pose.pahaD > 60 ? 230 : 280}
           ry={16}
@@ -144,7 +219,24 @@ export const ContohSiluet: React.FC = () => {
           opacity={0.45}
           style={{ filter: "blur(6px)" }}
         />
-        <Siluet pose={pose} x={x} y={y} skala={sk} kibar={kibar} />
+        {gaya !== "lukis" && <Siluet pose={pose} x={x} y={y} skala={sk} kibar={kibar} gaya={gaya} />}
+      </svg>
+      {gaya === "warna" && (
+        <svg
+          width={1080}
+          height={1920}
+          style={{
+            position: "absolute",
+            // sisi depan tokoh (membelakangi matahari di kiri) makin gelap
+            maskImage: `linear-gradient(90deg, transparent ${x - 70}px, rgba(0,0,0,0.5) ${x + 10}px, black ${x + 110}px)`,
+            WebkitMaskImage: `linear-gradient(90deg, transparent ${x - 70}px, rgba(0,0,0,0.5) ${x + 10}px, black ${x + 110}px)`,
+          }}
+        >
+          <Siluet pose={pose} x={x} y={y} skala={sk} kibar={kibar} gaya="bayangan" />
+        </svg>
+      )}
+      {gaya === "lukis" && <TokohLukis f={f} />}
+      <svg width={1080} height={1920} style={{ position: "absolute" }}>
         <Debu f={f} />
       </svg>
 
