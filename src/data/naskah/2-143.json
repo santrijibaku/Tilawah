@@ -10,7 +10,7 @@
   "bacaan": {
     "audio": "audio/002143.mp3",
     "waktu_kata": "narasi/asbab-2-143/waktu-kata-alafasy.json",
-    "folder": "narasi/asbab-2-143"
+    "folder": "narasi/asbab-2-143", "mode": "terjemah"
   },
   "arti": [
     {

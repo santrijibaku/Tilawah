@@ -43,7 +43,52 @@ def susun(nama):
         rekaman = p["narasi"]
         bacaan = None
 
-        if "sisip_bacaan_setelah" in p:
+        if "sisip_bacaan_setelah" in p and n["bacaan"].get("mode") == "terjemah":
+            # Mode terjemah: yang disisipkan suara narator membacakan terjemah makna ayat (bukan murattal)
+            k = p["sisip_bacaan_setelah"]
+            dari, sampai = p.get("bacaan_kata", [0, jumlah_kata - 1])
+            berkas = PUB / n["bacaan"]["folder"] / f"part-{p['nomor']}-terjemah.mp3"
+            seg_t = waktu[berkas.name]
+            lama_t = durasi(berkas)
+            potong = round((seg[k][1] + seg[k + 1][0]) / 2, 3)
+            sisip = round(JEDA_AWAL + lama_t + JEDA_AKHIR, 3)
+            keluar = folder / f"part-{p['nomor']}.mp3"
+            subprocess.check_call([
+                "ffmpeg", "-v", "error", "-y", "-i", str(PUB / p["narasi"]), "-i", str(berkas),
+                "-filter_complex",
+                f"[0:a]atrim=0:{potong},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=stereo[a1];"
+                f"anullsrc=r=44100:cl=stereo,atrim=0:{JEDA_AWAL}[s1];"
+                f"[1:a]aresample=44100,aformat=channel_layouts=stereo[ar];"
+                f"anullsrc=r=44100:cl=stereo,atrim=0:{JEDA_AKHIR}[s2];"
+                f"[0:a]atrim=start={potong},asetpts=N/SR/TB,aresample=44100,aformat=channel_layouts=stereo[a2];"
+                f"[a1][s1][ar][s2][a2]concat=n=5:v=0:a=1[out]",
+                "-map", "[out]", "-c:a", "libmp3lame", "-q:a", "2", str(keluar),
+            ])
+            rekaman = str(keluar.relative_to(PUB))
+            for s in seg[k + 1:]:
+                s[0] += sisip
+                s[1] += sisip
+            m = potong + JEDA_AWAL
+            arti = [a for a in n["arti"] if dari <= a["kata"] <= sampai]
+            assert len(seg_t) == len(arti) + 1, f"{nama} part {p['nomor']}: ucapan terjemah != 1 + jumlah arti"
+            # Kata Arab menyala mengikuti potongan terjemah yang sedang dibaca (dibagi rata)
+            t_kata = []
+            for j, a in enumerate(arti):
+                ujung = arti[j + 1]["kata"] if j + 1 < len(arti) else sampai + 1
+                t0, t1 = seg_t[j + 1]
+                jumlah = ujung - a["kata"]
+                t_kata += [round(m + t0 + (t1 - t0) * q / jumlah, 2) for q in range(jumlah)]
+            bacaan = {
+                "mulai": round(m + seg_t[1][0] - 0.05, 2),
+                "selesai": round(m + seg_t[-1][1], 2),
+                "kata": t_kata,
+                "dari_kata": dari,
+                "sampai_kata": sampai,
+                "adegan_mulai": potong,
+                "terjemah": [[round(m + a, 2), round(m + b, 2)] for a, b in seg_t],
+            }
+
+        elif "sisip_bacaan_setelah" in p:
             k = p["sisip_bacaan_setelah"]
             dari, sampai = p.get("bacaan_kata", [0, jumlah_kata - 1])
             # Potong bacaan Alafasy sesuai rentang kata (di tengah jeda antar kata)
@@ -91,7 +136,17 @@ def susun(nama):
             teks.append({"mulai": mulai[i], "selesai": selesai, "isi": isi, "lama_ucap": round(seg[i][1] - seg[i][0], 2)})
 
         # Arti ayat muncul mengikuti bacaan (tanpa suara narator)
-        if bacaan:
+        if bacaan and "terjemah" in bacaan:
+            k = p["sisip_bacaan_setelah"]
+            teks[k]["selesai"] = bacaan["adegan_mulai"]
+            arti = [a for a in n["arti"] if bacaan["dari_kata"] <= a["kata"] <= bacaan["sampai_kata"]]
+            isi = [n["bacaan"].get("pembuka_terjemah", "Allah berfirman, yang maknanya:")] + [a["isi"] for a in arti]
+            tt = bacaan["terjemah"]
+            for j, (a0, a1) in enumerate(tt):
+                ak = round(tt[j + 1][0] - 0.1, 2) if j + 1 < len(tt) else round(a1 + JEDA_AKHIR, 2)
+                teks.append({"mulai": round(a0 - 0.1, 2), "selesai": ak, "isi": isi[j], "lama_ucap": round(a1 - a0, 2)})
+            teks.sort(key=lambda t: t["mulai"])
+        elif bacaan:
             k = p["sisip_bacaan_setelah"]
             teks[k]["selesai"] = bacaan["adegan_mulai"]
             arti = [a for a in n["arti"] if bacaan["dari_kata"] <= a["kata"] <= bacaan["sampai_kata"]]
@@ -122,6 +177,7 @@ def susun(nama):
         print(f"{nama} part {p['nomor']}: {dur} detik")
 
     keluaran = {k: v for k, v in n.items() if k not in ("part", "bacaan")}
+    keluaran["mode_bacaan"] = n["bacaan"].get("mode", "murattal")
     keluaran["part"] = hasil_part
     KISAH.mkdir(parents=True, exist_ok=True)
     (KISAH / f"{nama}.json").write_text(json.dumps(keluaran, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

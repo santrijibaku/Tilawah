@@ -44,7 +44,7 @@ type Adegan = {
   tombol?: string;
 };
 type Teks = {mulai: number; selesai: number; isi: string; lama_ucap?: number};
-type Bacaan = {mulai: number; selesai: number; kata: number[]; dari_kata: number; sampai_kata: number; adegan_mulai: number};
+type Bacaan = {mulai: number; selesai: number; kata: number[]; dari_kata: number; sampai_kata: number; adegan_mulai: number; terjemah?: number[][]};
 type Part = {nomor: number; durasi: number; rekaman: string; bacaan: Bacaan | null; adegan: Adegan[]; teks: Teks[]};
 
 type Kisah = {
@@ -53,6 +53,7 @@ type Kisah = {
   nama_surah: string;
   sumber_kisah: string;
   qari: string;
+  mode_bacaan?: string;
   arab: string;
   pelajaran: string[];
   arab_penutup: string;
@@ -1103,7 +1104,7 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part; data: Kisah}> = ({a, p, data}) =>
               <AyatBerbunyi kata={kata} bacaan={p.bacaan} mulaiAdegan={a.mulai} />
             </div>
             <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 28, color: '#9C8466', marginTop: 14}}>
-              Murattal: {data.qari}
+              {data.mode_bacaan === 'terjemah' ? 'Dibacakan terjemah maknanya' : `Murattal: ${data.qari}`}
             </div>
           </Kartu>
         </>
@@ -1173,7 +1174,9 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part; data: Kisah}> = ({a, p, data}) =>
               <div style={{fontFamily: ARABIC_FONT, fontSize: 52, color: HIJAU, direction: 'rtl', marginTop: 6}}>{data.arab_penutup}</div>
               <div style={{fontFamily: SERIF_FONT, fontSize: 32, color: COKLAT, marginTop: 18}}>Sumber:</div>
               <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 42, color: '#3B2A1A', marginTop: 6}}>{data.sumber_kisah}</div>
-              <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 28, color: '#9C8466', marginTop: 6}}>Murattal: {data.qari}</div>
+              {data.mode_bacaan === 'terjemah' ? null : (
+                <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 28, color: '#9C8466', marginTop: 6}}>Murattal: {data.qari}</div>
+              )}
               <div
                 style={{
                   display: 'inline-block', marginTop: 26, background: HIJAU, color: KRIM, borderRadius: 999,
