@@ -48,11 +48,12 @@ type Kartu = {teks: string; mulai: number; selesaiKetik: number; selesai: number
 const susun = (index: number) => {
   const e = SEMUA[Math.max(0, Math.min(SEMUA.length - 1, index))];
   const potong = e.kalimat.match(/[^.?!]+[.?!]+["”’]?|[^.?!]+$/g)?.map((s) => s.trim()) ?? [e.kalimat];
-  // gabungkan potongan yang terlalu pendek (mis. "Allah Swt." di tengah kalimat)
+  // gabungkan potongan yang terlalu pendek atau diawali huruf kecil/koma (mis. setelah "Allah Swt.,")
   const bagian: string[] = [];
   for (const p of potong) {
     const kataP = p.split(/\s+/).length;
-    if (bagian.length && (kataP < 4 || bagian[bagian.length - 1].split(/\s+/).length < 4)) bagian[bagian.length - 1] += ' ' + p;
+    if (bagian.length && (kataP < 4 || bagian[bagian.length - 1].split(/\s+/).length < 4 || /^[a-z,;]/.test(p)))
+      bagian[bagian.length - 1] += ' ' + p;
     else bagian.push(p);
   }
   const adaJudul = e.judul_bab.trim().length > 0;
@@ -109,7 +110,7 @@ const Latar: React.FC<{tema: string; t: number; total: number; frame: number; te
 
   return (
     <AbsoluteFill style={{overflow: 'hidden', opacity: terang}}>
-      <AbsoluteFill style={{transform: `translate(${gx}px, ${gy}px) scale(${zoom})`, filter: `brightness(${kedip}) contrast(1.08) saturate(0.6)`}}>
+      <AbsoluteFill style={{transform: `translate(${gx}px, ${gy}px) scale(${zoom})`, filter: `brightness(${kedip * (tema === 'kosmos' ? 1.6 : 1)}) contrast(1.08) saturate(${tema === 'kosmos' ? 0.9 : 0.6})`}}>
         <Img src={staticFile(`sufi/latar-${tema}.jpg`)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
       {/* dua lapis asap bergerak berlawanan */}
@@ -119,9 +120,126 @@ const Latar: React.FC<{tema: string; t: number; total: number; frame: number; te
       <AbsoluteFill style={{transform: `translate(${80 - t * 7}px, ${40 + t * 3}px) scale(1.6) rotate(180deg)`, opacity: 0.28, mixBlendMode: 'screen'}}>
         <Img src={staticFile('sufi/asap.png')} style={{width: '100%', height: '100%'}} />
       </AbsoluteFill>
-      {debu}
+      {tema === 'hujan' ? debu.slice(0, 15) : debu}
+      <EfekTema tema={tema} t={t} />
     </AbsoluteFill>
   );
+};
+
+/** Efek gerak khas tiap tema. */
+const EfekTema: React.FC<{tema: string; t: number}> = ({tema, t}) => {
+  if (tema === 'hujan') {
+    return (
+      <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, mixBlendMode: 'screen'}}>
+        {Array.from({length: 160}, (_, i) => {
+          const kec = 1500 + random(`hv${i}`) * 900;
+          const pj = 50 + random(`hl${i}`) * 90;
+          const y = ((random(`hy${i}`) * 2200 + t * kec) % 2200) - 200;
+          const x = random(`hx${i}`) * 1180 - 50 - y * 0.12;
+          const o = 0.3 + random(`ho${i}`) * 0.4;
+          return <line key={i} x1={x} y1={y} x2={x - pj * 0.12} y2={y + pj} stroke="#cfd8e6" strokeWidth={1.6 + random(`hw${i}`) * 1.8} opacity={o} />;
+        })}
+      </svg>
+    );
+  }
+  if (tema === 'cahaya') {
+    return (
+      <AbsoluteFill style={{mixBlendMode: 'screen'}}>
+        {Array.from({length: 6}, (_, i) => {
+          const sudut = -26 + i * 10.5 + Math.sin(t * 0.25 + i * 1.3) * 3;
+          const o = 0.3 + 0.12 * Math.sin(t * 0.6 + i * 2);
+          return (
+            <div
+              key={i}
+              style={{
+                position: 'absolute',
+                left: 540 - 70,
+                top: -200,
+                width: 160 + (i % 3) * 70,
+                height: 2400,
+                transformOrigin: '50% 0%',
+                transform: `rotate(${sudut}deg)`,
+                background: 'linear-gradient(180deg, rgba(255,236,200,0.9) 0%, rgba(255,230,190,0.25) 45%, rgba(255,230,190,0) 85%)',
+                filter: 'blur(22px)',
+                opacity: o,
+              }}
+            />
+          );
+        })}
+      </AbsoluteFill>
+    );
+  }
+  if (tema === 'abu') {
+    // bara kecil yang naik dan berkelip
+    return (
+      <AbsoluteFill>
+        {Array.from({length: 38}, (_, i) => {
+          const kec = 50 + random(`bv${i}`) * 90;
+          const y = 2000 - ((random(`by${i}`) * 2100 + t * kec) % 2100);
+          const x = random(`bx${i}`) * 1080 + Math.sin(t * 1.3 + i) * 40;
+          const r = 2.5 + random(`br${i}`) * 3.5;
+          const o = (0.55 + 0.45 * random(`bo${i}`)) * (0.6 + 0.4 * Math.sin(t * 6 + i * 3));
+          return (
+            <div
+              key={i}
+              style={{position: 'absolute', left: x, top: y, width: r * 2, height: r * 2, borderRadius: '50%', background: '#ffb35c', boxShadow: '0 0 16px 6px rgba(255,120,40,0.7)', opacity: o}}
+            />
+          );
+        })}
+      </AbsoluteFill>
+    );
+  }
+  if (tema === 'pasir-gelap') {
+    // butir pasir tertiup angin dari kiri ke kanan
+    return (
+      <AbsoluteFill>
+        {Array.from({length: 70}, (_, i) => {
+          const kec = 140 + random(`pv${i}`) * 260;
+          const x = ((random(`px${i}`) * 1300 + t * kec) % 1300) - 110;
+          const y = random(`py${i}`) * 1920 + Math.sin(t * 2 + i) * 14;
+          const pj = 6 + random(`pl${i}`) * 26;
+          return <div key={i} style={{position: 'absolute', left: x, top: y, width: pj, height: 2.2, background: '#e3d2b0', opacity: 0.3 + random(`po${i}`) * 0.4, filter: 'blur(0.6px)'}} />;
+        })}
+      </AbsoluteFill>
+    );
+  }
+  if (tema === 'kosmos') {
+    // bintang besar berkelip + bintang jatuh sekali
+    const jatuh = interpolate(t, [7, 8.2], [0, 1], klamp);
+    return (
+      <AbsoluteFill>
+        {Array.from({length: 26}, (_, i) => {
+          const x = random(`sx${i}`) * 1080;
+          const y = random(`sy${i}`) * 1920;
+          const o = Math.max(0, Math.sin(t * (0.6 + random(`sk${i}`) * 1.4) + i * 2));
+          const r = 2 + random(`sr${i}`) * 2.5;
+          return <div key={i} style={{position: 'absolute', left: x, top: y, width: r * 2, height: r * 2, borderRadius: '50%', background: '#fff', boxShadow: '0 0 12px 3px rgba(200,210,255,0.6)', opacity: o * 0.8}} />;
+        })}
+        {jatuh > 0 && jatuh < 1 && (
+          <div
+            style={{
+              position: 'absolute',
+              left: 880 - jatuh * 560,
+              top: 260 + jatuh * 330,
+              width: 180,
+              height: 2,
+              background: 'linear-gradient(90deg, #fff, rgba(255,255,255,0))',
+              transform: 'rotate(-30deg)',
+              opacity: Math.sin(jatuh * Math.PI),
+            }}
+          />
+        )}
+      </AbsoluteFill>
+    );
+  }
+  return null;
+};
+
+const SUASANA: Record<string, [string, number]> = {
+  'tanah-retak': ['angin', 0.45],
+  'pasir-gelap': ['angin', 0.6],
+  abu: ['angin', 0.3],
+  hujan: ['hujan', 1.0],
 };
 
 const Grain: React.FC<{frame: number}> = ({frame}) => {
@@ -261,6 +379,7 @@ export const KataSufi: React.FC<KataSufiProps> = ({index}) => {
       <AbsoluteFill style={{backgroundColor: '#000', opacity: gelap}} />
 
       <Audio src={staticFile(`sufi/musik-${e.musik}.mp3`)} volume={volume} />
+      {SUASANA[e.tema] && <Audio src={staticFile(`sufi/suasana-${SUASANA[e.tema][0]}.mp3`)} volume={(f) => volume(f) * SUASANA[e.tema][1]} />}
     </AbsoluteFill>
   );
 };

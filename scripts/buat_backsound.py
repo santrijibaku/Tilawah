@@ -51,11 +51,55 @@ def gema(x, detik=4.5, basah=0.45, seed=0):
     return x * (1 - basah) + y * basah * 3.0
 
 
-def lagu(nama, akar, progresi, seed):
+def suasana(nama, jenis, seed):
+    """Suara alam sintesis: angin (desir naik-turun) atau hujan (rintik + desis)."""
+    rng = np.random.default_rng(seed)
+    n = int(DUR * SR)
+    t = np.arange(n) / SR
+    putih = rng.normal(0, 1, n)
+    if jenis == "angin":
+        x = np.zeros(n)
+        for lebar, kec in ((900, 0.05), (250, 0.09), (80, 0.13)):
+            pita = np.convolve(putih, np.ones(lebar) / lebar, mode="same")
+            x += pita * (0.4 + 0.6 * (0.5 + 0.5 * np.sin(2 * np.pi * kec * t + lebar))) * np.sqrt(lebar)
+    else:
+        desis = np.convolve(putih, np.ones(6) / 6, mode="same") - np.convolve(putih, np.ones(60) / 60, mode="same")
+        x = desis * 0.6
+        tetes = np.zeros(n)
+        idx = rng.integers(0, n - 2000, 9000)
+        for i in idx:
+            k = rng.random()
+            panjang = 300 + int(k * 900)
+            tetes[i : i + panjang] += rng.normal(0, 1, panjang) * np.exp(-np.arange(panjang) / (60 + k * 200)) * (0.3 + k)
+        x += np.convolve(tetes, np.ones(3) / 3, mode="same") * 0.5
+    x /= np.abs(x).max()
+    x *= 0.6
+    f = int(3 * SR)
+    x[:f] *= np.linspace(0, 1, f)
+    x[-f:] *= np.linspace(1, 0, f)
+    geser = int(0.02 * SR)
+    st = np.stack([x, np.concatenate([np.zeros(geser), x[:-geser]])], 1)
+    simpan(st, f"suasana-{nama}", -26)
+
+
+def simpan(st, nama, lufs):
+    wav = OUT / f"{nama}.wav"
+    with wave.open(str(wav), "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((np.clip(st, -1, 1) * 32767).astype(np.int16).tobytes())
+    mp3 = OUT / f"{nama}.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", f"loudnorm=I={lufs}:TP=-2",
+                    "-ar", "44100", "-b:a", "160k", str(mp3)], check=True)
+    wav.unlink()
+    print(mp3.name)
+
+
+def lagu(nama, akar, progresi, seed, durasi_akor=5.0, bas=0.55, terang=1.0):
     rng = np.random.default_rng(seed)
     total = int(DUR * SR)
     mel = np.zeros(total + SR * 8)
-    durasi_akor = 5.0
     t = 0.8
     i = 0
     while t < DUR - 3:
@@ -63,7 +107,7 @@ def lagu(nama, akar, progresi, seed):
         nada = [akar + n for n in akor]
         # bas pelan di awal akor
         s = int(t * SR)
-        b = piano(hz(nada[0] - 12), 6, 0.55, rng)
+        b = piano(hz(nada[0] - 12), 6, bas, rng)
         mel[s : s + len(b)] += b
         # arpeggio jarang, sedikit acak
         langkah = [0.0, 1.25, 2.5, 3.6]
@@ -73,7 +117,7 @@ def lagu(nama, akar, progresi, seed):
             if urut[k] == 4:
                 nn = nada[1] + 12
             s = int((t + dt + rng.random() * 0.08) * SR)
-            p = piano(hz(nn), 5, 0.32 + rng.random() * 0.1, rng)
+            p = piano(hz(nn), 5, (0.32 + rng.random() * 0.1) * terang, rng)
             mel[s : s + len(p)] += p
         t += durasi_akor
         i += 1
@@ -91,17 +135,7 @@ def lagu(nama, akar, progresi, seed):
     # stereo lebar sederhana
     geser = int(0.012 * SR)
     st = np.stack([x, np.concatenate([np.zeros(geser), x[:-geser]])], 1)
-    wav = OUT / f"musik-{nama}.wav"
-    with wave.open(str(wav), "wb") as w:
-        w.setnchannels(2)
-        w.setsampwidth(2)
-        w.setframerate(SR)
-        w.writeframes((st * 32767).astype(np.int16).tobytes())
-    mp3 = OUT / f"musik-{nama}.mp3"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", "loudnorm=I=-20:TP=-2",
-                    "-ar", "44100", "-b:a", "160k", str(mp3)], check=True)
-    wav.unlink()
-    print(mp3.name)
+    simpan(st, f"musik-{nama}", -20)
 
 
 if __name__ == "__main__":
@@ -109,3 +143,9 @@ if __name__ == "__main__":
     lagu("renungan", 50, [[0, 3, 7, 10], [-4, 0, 3, 7], [3, 7, 10, 14], [-2, 2, 5, 9]], 1)   # D minor
     lagu("sunyi", 45, [[0, 3, 7, 12], [-2, 2, 5, 9], [-4, 0, 3, 7], [-5, -2, 2, 5]], 2)       # A minor
     lagu("rindu", 48, [[0, 3, 7, 10], [5, 8, 12, 15], [-4, 0, 3, 7], [-5, -1, 2, 7]], 3)      # C minor
+    # harap: mayor lembut (F mayor: I - V/vi - vi - IV), lebih terang
+    lagu("harap", 53, [[0, 4, 7, 11], [-5, -1, 2, 7], [-3, 0, 4, 7], [-7, -3, 0, 4]], 4, 5.0, 0.45, 1.1)
+    # peringatan: rendah & berat (B minor, akor turun, tempo lambat)
+    lagu("peringatan", 47, [[0, 3, 7, 12], [-1, 3, 6, 11], [-4, 0, 3, 8], [-5, -2, 2, 7]], 5, 6.0, 0.8, 0.8)
+    suasana("angin", "angin", 6)
+    suasana("hujan", "hujan", 7)

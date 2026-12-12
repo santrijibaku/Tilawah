@@ -131,6 +131,30 @@ def abu():
     simpan(rgb, "latar-abu.jpg")
 
 
+def hujan():
+    """Permukaan basah gelap: batu halus dengan genangan dan pantulan samar."""
+    batu = fbm(W, H, 140, 5, 61)
+    genang = np.clip((fbm(W, H, 500, 4, 62) - 0.5) * 3, 0, 1)
+    tinggi = batu * (1 - genang * 0.9)
+    s = shading(tinggi, 5)
+    kilau = genang * (0.5 + 0.5 * fbm(W, H, 60, 3, 63)) * 0.25
+    nilai = (0.07 + 0.13 * batu) * (0.5 + 0.6 * s) * (1 - genang * 0.5) + kilau
+    nilai *= vignette(W, H, 0.7)
+    rgb = np.stack([nilai * 0.86, nilai * 0.95, nilai * 1.08], -1)
+    simpan(rgb, "latar-hujan.jpg")
+
+
+def cahaya():
+    """Ruang gelap berkabut dengan sumber cahaya lembut dari atas."""
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    kabut = fbm(W, H, 380, 6, 71)
+    pusat = np.exp(-(((x - W * 0.5) / (W * 0.55)) ** 2 + ((y - H * 0.12) / (H * 0.55)) ** 2))
+    nilai = 0.03 + pusat * (0.22 + 0.35 * kabut) + kabut * 0.05
+    nilai *= vignette(W, H, 0.55)
+    rgb = np.stack([nilai * 1.08, nilai * 1.0, nilai * 0.84], -1)
+    simpan(rgb, "latar-cahaya.jpg")
+
+
 def lapisan_asap():
     w, h = 1080, 1920
     a = fbm(w, h, 380, 5, 51)
@@ -155,5 +179,7 @@ if __name__ == "__main__":
     pasir_gelap()
     kosmos()
     abu()
+    hujan()
+    cahaya()
     lapisan_asap()
     grain()

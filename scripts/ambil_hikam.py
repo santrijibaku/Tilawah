@@ -25,8 +25,37 @@ PILIH = [3, 5, 11, 12, 13, 23, 25, 28, 40, 45, 47, 50, 52, 53, 57, 62, 63, 74, 7
          153, 162, 163, 166, 173, 176, 184, 189, 201, 203, 204, 208, 209, 211, 212, 222,
          226, 229, 233, 234, 243, 261, 264]
 
-TEMA = ["kosmos", "pasir-gelap", "abu", "tanah-retak"]
-MUSIK = ["renungan", "sunyi", "rindu"]
+# Latar & backsound dipilih menurut isi kalimat.
+# Latar:  tanah-retak = hati gersang, kehinaan, tawadhu, peringatan
+#         pasir-gelap = dunia, perjalanan, waktu & umur, zuhud
+#         kosmos      = keagungan Allah, takdir, kedekatan, makrifat
+#         abu         = asap & bara: hawa nafsu, riya, sombong, syahwat
+#         hujan       = rahmat, ampunan, kesedihan, membersihkan hati
+#         cahaya      = cahaya hati, ilmu, shalat, ikhlas, harapan
+# Musik:  renungan (tenang), sunyi (sepi/zuhud), rindu (rindu kepada Allah),
+#         harap (lembut terang: rahmat & cahaya), peringatan (gelap & berat)
+TEMA_MUSIK = {
+    3: ("kosmos", "renungan"), 5: ("tanah-retak", "peringatan"), 11: ("cahaya", "renungan"),
+    12: ("tanah-retak", "renungan"), 13: ("pasir-gelap", "sunyi"), 23: ("kosmos", "renungan"),
+    25: ("abu", "sunyi"), 28: ("cahaya", "harap"), 40: ("kosmos", "rindu"),
+    45: ("pasir-gelap", "renungan"), 47: ("pasir-gelap", "sunyi"), 50: ("tanah-retak", "peringatan"),
+    52: ("hujan", "harap"), 53: ("cahaya", "renungan"), 57: ("cahaya", "harap"),
+    62: ("tanah-retak", "peringatan"), 63: ("abu", "renungan"), 74: ("kosmos", "renungan"),
+    79: ("pasir-gelap", "renungan"), 87: ("pasir-gelap", "sunyi"), 89: ("hujan", "renungan"),
+    97: ("abu", "peringatan"), 101: ("tanah-retak", "sunyi"), 102: ("kosmos", "rindu"),
+    103: ("cahaya", "harap"), 104: ("kosmos", "rindu"), 108: ("abu", "peringatan"),
+    110: ("hujan", "renungan"), 114: ("cahaya", "harap"), 120: ("cahaya", "harap"),
+    129: ("abu", "renungan"), 130: ("cahaya", "renungan"), 133: ("hujan", "harap"),
+    134: ("hujan", "rindu"), 144: ("abu", "renungan"), 146: ("tanah-retak", "peringatan"),
+    147: ("cahaya", "renungan"), 153: ("cahaya", "harap"), 162: ("abu", "peringatan"),
+    163: ("abu", "renungan"), 166: ("kosmos", "rindu"), 173: ("kosmos", "renungan"),
+    176: ("hujan", "harap"), 184: ("cahaya", "renungan"), 189: ("pasir-gelap", "renungan"),
+    201: ("hujan", "sunyi"), 203: ("abu", "peringatan"), 204: ("hujan", "rindu"),
+    208: ("hujan", "harap"), 209: ("pasir-gelap", "rindu"), 211: ("pasir-gelap", "sunyi"),
+    212: ("abu", "rindu"), 222: ("hujan", "harap"), 226: ("hujan", "sunyi"),
+    229: ("tanah-retak", "sunyi"), 233: ("cahaya", "harap"), 234: ("kosmos", "renungan"),
+    243: ("tanah-retak", "peringatan"), 261: ("pasir-gelap", "sunyi"), 264: ("kosmos", "renungan"),
+}
 
 PENERJEMAH = "D.A. Pakih Sati, Lc."
 TERBITAN = "Kitab Al-Hikam dan Penjelasannya, terj. D.A. Pakih Sati, Lc., Penerbit Noktah, 2017"
@@ -93,8 +122,8 @@ def main():
             "terbitan": TERBITAN,
             "lisensi_terjemah": "belum jelas",
             "perlu_diperiksa": True,
-            "tema": TEMA[(i - 1) % len(TEMA)],
-            "musik": MUSIK[(i - 1) % len(MUSIK)],
+            "tema": TEMA_MUSIK[n][0],
+            "musik": TEMA_MUSIK[n][1],
         }
         # pertahankan catatan yang sudah ada
         for k in ("catatan",):
