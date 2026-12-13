@@ -14,11 +14,11 @@ loadFonts();
 const FPS = 30;
 const s = (detik: number) => Math.round(detik * FPS);
 
-const EMAS = '#F2C46D';
-const KRIM = '#FBF3E2';
-const KARTU = '#F7F0E1';
-const HIJAU = '#2F5D3A';
-const COKLAT = '#7A5A3A';
+export const EMAS = '#F2C46D';
+export const KRIM = '#FBF3E2';
+export const KARTU = '#F7F0E1';
+export const HIJAU = '#2F5D3A';
+export const COKLAT = '#7A5A3A';
 
 type Adegan = {
   jenis: string;
@@ -96,7 +96,7 @@ const alfa = (hex: string, a: number) => {
   return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a.toFixed(3)})`;
 };
 
-const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({isi, durasi, lamaUcap}) => {
+export const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({isi, durasi, lamaUcap}) => {
   const f = useCurrentFrame();
   const kata = pecah(isi);
   // Ikuti kecepatan ucapan narator bila diketahui
@@ -983,7 +983,7 @@ const ukuranArab = (panjang: number) => (panjang <= 45 ? 92 : panjang <= 90 ? 74
 
 const munculKartu = (f: number, fps: number) => spring({frame: f - 4, fps, config: {damping: 16}});
 
-const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> = ({label, children, top = 200}) => {
+export const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> = ({label, children, top = 200}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const m = munculKartu(f, fps);
@@ -1011,7 +1011,7 @@ const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> 
   );
 };
 
-const Ceklis: React.FC<{isi: string; muncul: number}> = ({isi, muncul}) => {
+export const Ceklis: React.FC<{isi: string; muncul: number}> = ({isi, muncul}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const m = spring({frame: f - muncul, fps, config: {damping: 14}});
@@ -1083,7 +1083,7 @@ export const LogoLangit: React.FC<{ukuran?: number}> = ({ukuran = 200}) => {
 
 /* ---------- Hiasan atas: badge & merek ---------- */
 
-const Badge: React.FC<{isi: string}> = ({isi}) => {
+export const Badge: React.FC<{isi: string}> = ({isi}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
   return (
@@ -1100,7 +1100,7 @@ const Badge: React.FC<{isi: string}> = ({isi}) => {
   );
 };
 
-const Merek: React.FC = () => (
+export const Merek: React.FC = () => (
   <div
     style={{
       position: 'absolute', top: 52, right: 56, display: 'flex', alignItems: 'center', gap: 14,
@@ -1112,7 +1112,7 @@ const Merek: React.FC = () => (
   </div>
 );
 
-const Masuk: React.FC<{children: React.ReactNode}> = ({children}) => {
+export const Masuk: React.FC<{children: React.ReactNode}> = ({children}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
   return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
