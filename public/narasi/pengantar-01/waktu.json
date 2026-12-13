@@ -1,21 +1,21 @@
 {
  "sumber": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
- "keterangan": "Pembuka (s.d. 'Imam an-Nawawi') rekaman baru; sisanya rekaman pertama. Jeda >0.34 dtk dipendekkan, tempo x1.085.",
+ "keterangan": "Pembuka (s.d. 'Imam an-Nawawi') rekaman baru; sisanya rekaman pertama. Jeda >0.34 dtk dipendekkan, tempo x1.000.",
  "prompt_pembuka": "[warmly] Penasaran, siapa penulis kitab Riyadhus Shalihin, yang hadist-hadistnya sudah kita bahas di video-video sebelumnya? Beliau wafat di usia sekitar empat puluh empat tahun, tidak pernah menikah, tapi kitab-kitabnya masih dibaca sampai hari ini. Beliau adalah Imam an-Nawawi.",
  "prompt_utama": "[warmly] Wafat di usia sekitar empat puluh empat tahun, tidak pernah menikah, tapi kitab-kitabnya masih dibaca sampai hari ini. Siapa dia? Imam an-Nawawi. Nama lengkapnya Abu Zakariya Yahya bin Syaraf. Beliau lahir tahun enam ratus tiga puluh satu Hijriyah di Nawa, sebuah desa dekat Damaskus. Sejak kecil beliau dikenal gemar belajar dan menghafal Al-Qur'an. Usia sekitar delapan belas tahun beliau pindah ke Damaskus, menimba ilmu hadist dan fikih mazhab Syafi'i, dan dikisahkan belajar belasan pelajaran setiap hari. Beliau dikenal sangat zuhud, sederhana, dan berani menasihati para penguasa. Karyanya banyak: Al-Arba'in, syarah Shahih Muslim, Al-Majmu', Al-Adzkar, dan yang akan kita bahas, Riyadhus Shalihin. Beliau wafat tahun enam ratus tujuh puluh enam Hijriyah. Di video berikutnya, kita lihat isi kitabnya.",
- "durasi_audio": 56.48,
+ "durasi_audio": 61.57,
  "teks": [
   {
    "isi": "Penasaran, siapa penulis kitab *Riyadhus Shalihin*,",
-   "ucap_mulai": 0.07,
-   "ucap_selesai": 3.17,
+   "ucap_mulai": 0.08,
+   "ucap_selesai": 3.44,
    "kata_mulai": [
-    0.07,
-    1.18,
-    1.62,
-    1.99,
-    2.24,
-    2.54
+    0.08,
+    1.28,
+    1.76,
+    2.16,
+    2.43,
+    2.76
    ],
    "kata": [
     "Penasaran,",
@@ -26,22 +26,22 @@
     "Shalihin,"
    ],
    "mulai": 0,
-   "selesai": 3.22,
-   "lama_ucap": 3.1
+   "selesai": 3.5,
+   "lama_ucap": 3.36
   },
   {
    "isi": "yang hadist-hadistnya sudah kita bahas di video-video sebelumnya?",
-   "ucap_mulai": 3.32,
-   "ucap_selesai": 6.27,
+   "ucap_mulai": 3.6,
+   "ucap_selesai": 6.8,
    "kata_mulai": [
-    3.32,
-    3.47,
-    4.09,
-    4.35,
-    4.57,
-    4.94,
-    5.13,
-    5.53
+    3.6,
+    3.76,
+    4.44,
+    4.72,
+    4.96,
+    5.36,
+    5.56,
+    6.0
    ],
    "kata": [
     "yang",
@@ -53,24 +53,24 @@
     "video-video",
     "sebelumnya?"
    ],
-   "mulai": 3.22,
-   "selesai": 6.41,
-   "lama_ucap": 2.95
+   "mulai": 3.5,
+   "selesai": 7.02,
+   "lama_ucap": 3.2
   },
   {
    "isi": "Beliau wafat di usia sekitar *44 tahun*,",
-   "ucap_mulai": 6.51,
-   "ucap_selesai": 9.36,
+   "ucap_mulai": 7.12,
+   "ucap_selesai": 10.21,
    "kata_mulai": [
-    6.51,
-    6.95,
-    7.28,
-    7.39,
-    7.69,
-    8.06,
-    8.35,
-    8.5,
-    8.72
+    7.12,
+    7.6,
+    7.96,
+    8.08,
+    8.4,
+    8.8,
+    9.12,
+    9.28,
+    9.52
    ],
    "kata": [
     "Beliau",
@@ -83,40 +83,40 @@
     "empat",
     "tahun,"
    ],
-   "mulai": 6.41,
-   "selesai": 9.31,
-   "lama_ucap": 2.85
+   "mulai": 7.02,
+   "selesai": 10.17,
+   "lama_ucap": 3.09
   },
   {
    "isi": "tidak pernah menikah,",
-   "ucap_mulai": 9.41,
-   "ucap_selesai": 10.6,
+   "ucap_mulai": 10.27,
+   "ucap_selesai": 11.56,
    "kata_mulai": [
-    9.41,
-    9.61,
-    9.83
+    10.27,
+    10.48,
+    10.72
    ],
    "kata": [
     "tidak",
     "pernah",
     "menikah,"
    ],
-   "mulai": 9.31,
-   "selesai": 10.54,
-   "lama_ucap": 1.19
+   "mulai": 10.17,
+   "selesai": 11.5,
+   "lama_ucap": 1.29
   },
   {
    "isi": "tapi kitab-kitabnya masih dibaca sampai hari ini.",
-   "ucap_mulai": 10.64,
-   "ucap_selesai": 14.03,
+   "ucap_mulai": 11.6,
+   "ucap_selesai": 15.28,
    "kata_mulai": [
-    10.64,
-    11.16,
-    11.97,
-    12.26,
-    12.78,
-    13.07,
-    13.29
+    11.6,
+    12.16,
+    13.04,
+    13.36,
+    13.92,
+    14.24,
+    14.48
    ],
    "kata": [
     "tapi",
@@ -127,19 +127,19 @@
     "hari",
     "ini."
    ],
-   "mulai": 10.54,
-   "selesai": 14.01,
-   "lama_ucap": 3.39
+   "mulai": 11.5,
+   "selesai": 15.26,
+   "lama_ucap": 3.68
   },
   {
    "isi": "Beliau adalah Imam *an-Nawawi*.",
-   "ucap_mulai": 14.11,
-   "ucap_selesai": 16.39,
+   "ucap_mulai": 15.36,
+   "ucap_selesai": 17.84,
    "kata_mulai": [
-    14.11,
-    14.55,
-    15.1,
-    15.43
+    15.36,
+    15.84,
+    16.44,
+    16.8
    ],
    "kata": [
     "Beliau",
@@ -147,22 +147,22 @@
     "Imam",
     "an-Nawawi."
    ],
-   "mulai": 14.01,
-   "selesai": 16.54,
-   "lama_ucap": 2.28
+   "mulai": 15.26,
+   "selesai": 18.01,
+   "lama_ucap": 2.48
   },
   {
    "isi": "Nama lengkapnya *Abu Zakariya Yahya bin Syaraf*.",
-   "ucap_mulai": 16.64,
-   "ucap_selesai": 19.67,
+   "ucap_mulai": 18.11,
+   "ucap_selesai": 21.39,
    "kata_mulai": [
-    16.64,
-    16.96,
-    17.53,
-    17.82,
-    18.49,
-    18.93,
-    19.15
+    18.11,
+    18.46,
+    19.07,
+    19.39,
+    20.11,
+    20.59,
+    20.83
    ],
    "kata": [
     "Nama",
@@ -173,24 +173,24 @@
     "bin",
     "Syaraf."
    ],
-   "mulai": 16.54,
-   "selesai": 19.81,
-   "lama_ucap": 3.03
+   "mulai": 18.01,
+   "selesai": 21.63,
+   "lama_ucap": 3.28
   },
   {
    "isi": "Beliau lahir tahun *631 Hijriyah*",
-   "ucap_mulai": 19.91,
-   "ucap_selesai": 22.49,
+   "ucap_mulai": 21.73,
+   "ucap_selesai": 24.53,
    "kata_mulai": [
-    19.91,
-    20.27,
-    20.57,
-    20.86,
-    21.09,
-    21.45,
-    21.6,
-    21.82,
-    21.97
+    21.73,
+    22.13,
+    22.45,
+    22.77,
+    23.01,
+    23.41,
+    23.57,
+    23.81,
+    23.97
    ],
    "kata": [
     "Beliau",
@@ -203,21 +203,21 @@
     "satu",
     "Hijriyah"
    ],
-   "mulai": 19.81,
-   "selesai": 22.46,
-   "lama_ucap": 2.58
+   "mulai": 21.63,
+   "selesai": 24.51,
+   "lama_ucap": 2.8
   },
   {
    "isi": "di *Nawa*, sebuah desa dekat Damaskus.",
-   "ucap_mulai": 22.56,
-   "ucap_selesai": 25.11,
+   "ucap_mulai": 24.61,
+   "ucap_selesai": 27.37,
    "kata_mulai": [
-    22.56,
-    22.71,
-    23.37,
-    23.7,
-    23.96,
-    24.33
+    24.61,
+    24.77,
+    25.49,
+    25.85,
+    26.13,
+    26.53
    ],
    "kata": [
     "di",
@@ -227,21 +227,21 @@
     "dekat",
     "Damaskus."
    ],
-   "mulai": 22.46,
-   "selesai": 25.24,
-   "lama_ucap": 2.55
+   "mulai": 24.51,
+   "selesai": 27.55,
+   "lama_ucap": 2.76
   },
   {
    "isi": "Sejak kecil beliau dikenal gemar belajar",
-   "ucap_mulai": 25.34,
-   "ucap_selesai": 27.41,
+   "ucap_mulai": 27.65,
+   "ucap_selesai": 29.89,
    "kata_mulai": [
-    25.34,
-    25.64,
-    26.01,
-    26.3,
-    26.6,
-    26.97
+    27.65,
+    27.97,
+    28.37,
+    28.69,
+    29.01,
+    29.41
    ],
    "kata": [
     "Sejak",
@@ -251,42 +251,42 @@
     "gemar",
     "belajar"
    ],
-   "mulai": 25.24,
-   "selesai": 27.38,
-   "lama_ucap": 2.07
+   "mulai": 27.55,
+   "selesai": 29.87,
+   "lama_ucap": 2.24
   },
   {
    "isi": "dan menghafal *Al-Qur'an*.",
-   "ucap_mulai": 27.48,
-   "ucap_selesai": 28.59,
+   "ucap_mulai": 29.97,
+   "ucap_selesai": 31.17,
    "kata_mulai": [
-    27.48,
-    27.61,
-    28.04
+    29.97,
+    30.1,
+    30.57
    ],
    "kata": [
     "dan",
     "menghafal",
     "Al-Qur'an."
    ],
-   "mulai": 27.38,
-   "selesai": 28.73,
-   "lama_ucap": 1.11
+   "mulai": 29.87,
+   "selesai": 31.41,
+   "lama_ucap": 1.2
   },
   {
    "isi": "Usia sekitar *18 tahun* beliau pindah ke *Damaskus*,",
-   "ucap_mulai": 28.83,
-   "ucap_selesai": 32.0,
+   "ucap_mulai": 31.51,
+   "ucap_selesai": 34.95,
    "kata_mulai": [
-    28.83,
-    29.16,
-    29.49,
-    29.75,
-    29.94,
-    30.45,
-    30.75,
-    31.08,
-    31.19
+    31.51,
+    31.87,
+    32.23,
+    32.51,
+    32.71,
+    33.27,
+    33.59,
+    33.95,
+    34.07
    ],
    "kata": [
     "Usia",
@@ -299,22 +299,22 @@
     "ke",
     "Damaskus,"
    ],
-   "mulai": 28.73,
-   "selesai": 31.98,
-   "lama_ucap": 3.17
+   "mulai": 31.41,
+   "selesai": 34.93,
+   "lama_ucap": 3.44
   },
   {
    "isi": "menimba ilmu hadist dan fikih mazhab Syafi'i,",
-   "ucap_mulai": 32.08,
-   "ucap_selesai": 34.73,
+   "ucap_mulai": 35.03,
+   "ucap_selesai": 37.91,
    "kata_mulai": [
-    32.08,
-    32.37,
-    32.59,
-    33.03,
-    33.26,
-    33.59,
-    33.92
+    35.03,
+    35.35,
+    35.59,
+    36.07,
+    36.31,
+    36.67,
+    37.03
    ],
    "kata": [
     "menimba",
@@ -325,22 +325,22 @@
     "mazhab",
     "Syafi'i,"
    ],
-   "mulai": 31.98,
-   "selesai": 34.67,
-   "lama_ucap": 2.65
+   "mulai": 34.93,
+   "selesai": 37.85,
+   "lama_ucap": 2.88
   },
   {
    "isi": "dan dikisahkan belajar *belasan pelajaran* setiap hari.",
-   "ucap_mulai": 34.77,
-   "ucap_selesai": 37.83,
+   "ucap_mulai": 37.95,
+   "ucap_selesai": 41.27,
    "kata_mulai": [
-    34.77,
-    34.88,
-    35.54,
-    35.98,
-    36.57,
-    37.13,
-    37.53
+    37.95,
+    38.07,
+    38.79,
+    39.27,
+    39.91,
+    40.51,
+    40.95
    ],
    "kata": [
     "dan",
@@ -351,20 +351,20 @@
     "setiap",
     "hari."
    ],
-   "mulai": 34.67,
-   "selesai": 37.97,
-   "lama_ucap": 3.06
+   "mulai": 37.85,
+   "selesai": 41.51,
+   "lama_ucap": 3.32
   },
   {
    "isi": "Beliau dikenal sangat *zuhud*, *sederhana*,",
-   "ucap_mulai": 38.07,
-   "ucap_selesai": 40.5,
+   "ucap_mulai": 41.61,
+   "ucap_selesai": 44.25,
    "kata_mulai": [
-    38.07,
-    38.44,
-    38.77,
-    39.06,
-    39.79
+    41.61,
+    42.01,
+    42.37,
+    42.69,
+    43.48
    ],
    "kata": [
     "Beliau",
@@ -373,20 +373,20 @@
     "zuhud,",
     "sederhana,"
    ],
-   "mulai": 37.97,
-   "selesai": 40.48,
-   "lama_ucap": 2.43
+   "mulai": 41.51,
+   "selesai": 44.23,
+   "lama_ucap": 2.64
   },
   {
    "isi": "dan *berani menasihati* para penguasa.",
-   "ucap_mulai": 40.58,
-   "ucap_selesai": 42.75,
+   "ucap_mulai": 44.33,
+   "ucap_selesai": 46.69,
    "kata_mulai": [
-    40.58,
-    40.72,
-    41.17,
-    41.76,
-    41.98
+    44.33,
+    44.49,
+    44.97,
+    45.61,
+    45.85
    ],
    "kata": [
     "dan",
@@ -395,38 +395,38 @@
     "para",
     "penguasa."
    ],
-   "mulai": 40.48,
-   "selesai": 42.89,
-   "lama_ucap": 2.17
+   "mulai": 44.23,
+   "selesai": 46.87,
+   "lama_ucap": 2.36
   },
   {
    "isi": "Karyanya banyak: *Al-Arba'in*,",
-   "ucap_mulai": 42.99,
-   "ucap_selesai": 44.98,
+   "ucap_mulai": 46.97,
+   "ucap_selesai": 49.13,
    "kata_mulai": [
-    42.99,
-    43.43,
-    44.25
+    46.97,
+    47.45,
+    48.33
    ],
    "kata": [
     "Karyanya",
     "banyak:",
     "Al-Arba'in,"
    ],
-   "mulai": 42.89,
-   "selesai": 45.1,
-   "lama_ucap": 1.99
+   "mulai": 46.87,
+   "selesai": 49.27,
+   "lama_ucap": 2.16
   },
   {
    "isi": "syarah *Shahih Muslim*, *Al-Majmu'*, *Al-Adzkar*,",
-   "ucap_mulai": 45.2,
-   "ucap_selesai": 48.38,
+   "ucap_mulai": 49.37,
+   "ucap_selesai": 52.81,
    "kata_mulai": [
-    45.2,
-    45.5,
-    45.79,
-    46.61,
-    47.49
+    49.37,
+    49.69,
+    50.01,
+    50.89,
+    51.85
    ],
    "kata": [
     "syarah",
@@ -435,22 +435,22 @@
     "Al-Majmu',",
     "Al-Adzkar,"
    ],
-   "mulai": 45.1,
-   "selesai": 48.35,
-   "lama_ucap": 3.18
+   "mulai": 49.27,
+   "selesai": 52.79,
+   "lama_ucap": 3.44
   },
   {
    "isi": "dan yang akan kita bahas, *Riyadhus Shalihin*.",
-   "ucap_mulai": 48.45,
-   "ucap_selesai": 51.18,
+   "ucap_mulai": 52.89,
+   "ucap_selesai": 55.85,
    "kata_mulai": [
-    48.45,
-    48.56,
-    48.67,
-    48.89,
-    49.11,
-    49.74,
-    50.22
+    52.89,
+    53.01,
+    53.13,
+    53.37,
+    53.61,
+    54.29,
+    54.81
    ],
    "kata": [
     "dan",
@@ -461,24 +461,24 @@
     "Riyadhus",
     "Shalihin."
    ],
-   "mulai": 48.35,
-   "selesai": 51.15,
-   "lama_ucap": 2.73
+   "mulai": 52.79,
+   "selesai": 55.83,
+   "lama_ucap": 2.96
   },
   {
    "isi": "Beliau wafat tahun *676 Hijriyah*.",
-   "ucap_mulai": 51.25,
-   "ucap_selesai": 54.35,
+   "ucap_mulai": 55.93,
+   "ucap_selesai": 59.29,
    "kata_mulai": [
-    51.25,
-    51.51,
-    51.92,
-    52.21,
-    52.43,
-    52.8,
-    53.02,
-    53.17,
-    53.39
+    55.93,
+    56.21,
+    56.65,
+    56.97,
+    57.21,
+    57.61,
+    57.85,
+    58.01,
+    58.25
    ],
    "kata": [
     "Beliau",
@@ -491,22 +491,22 @@
     "enam",
     "Hijriyah."
    ],
-   "mulai": 51.15,
-   "selesai": 54.29,
-   "lama_ucap": 3.1
+   "mulai": 55.83,
+   "selesai": 59.23,
+   "lama_ucap": 3.36
   },
   {
    "isi": "Di video berikutnya, kita lihat isi kitabnya.",
-   "ucap_mulai": 54.39,
-   "ucap_selesai": 56.71,
+   "ucap_mulai": 59.33,
+   "ucap_selesai": 61.85,
    "kata_mulai": [
-    54.39,
-    54.53,
-    54.72,
-    55.43,
-    55.6,
-    55.9,
-    56.05
+    59.33,
+    59.49,
+    59.69,
+    60.46,
+    60.65,
+    60.97,
+    61.13
    ],
    "kata": [
     "Di",
@@ -517,9 +517,9 @@
     "isi",
     "kitabnya."
    ],
-   "mulai": 54.29,
-   "selesai": 58.61,
-   "lama_ucap": 2.32
+   "mulai": 59.23,
+   "selesai": 63.75,
+   "lama_ucap": 2.52
   }
  ]
 }

@@ -4,9 +4,9 @@ import json, subprocess
 S = "/tmp/claude-0/s/599332682928/scratchpad/peng"
 R = "/home/user/Tilawah/public/narasi/pengantar-01"
 m = json.load(open(f"{S}/media.json"))
-JEDA = 0.26
+JEDA = 0.34
 EKOR = 1.9    # detik setelah kata terakhir
-TARGET = 58.6 # durasi video maksimal
+TARGET = 999  # tempo normal (tidak dipercepat)
 
 def kata(med):
     return [w for w in med["words"] if not w["text"].startswith("[")]
