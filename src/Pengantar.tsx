@@ -15,7 +15,7 @@ loadFonts();
 const FPS = 30;
 const s = (detik: number) => Math.round(detik * FPS);
 
-type Teks = {isi: string; mulai: number; selesai: number; lama_ucap: number; ucap_mulai: number};
+type Teks = {isi: string; mulai: number; selesai: number; lama_ucap: number; ucap_mulai: number; kata_mulai: number[]};
 const WAKTU: Record<number, {teks: Teks[]}> = {1: waktu1 as unknown as {teks: Teks[]}};
 
 export type PengantarProps = {nomor: number};
@@ -115,29 +115,50 @@ const TeksEmas: React.FC<{isi: string; style?: React.CSSProperties}> = ({isi, st
 
 /* ---------- adegan ---------- */
 
-const AdeganHook: React.FC<{hook: string}> = ({hook}) => {
+const AdeganHook: React.FC<{hook: string; faktaPada: number[]}> = ({hook, faktaPada}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const m = spring({frame: f, fps, config: {damping: 14}});
+  const geser = interpolate(f, [faktaPada[0] - 6, faktaPada[0] + 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const fakta = ['Wafat ± *44 tahun*', 'Tidak pernah menikah', 'Kitabnya masih dibaca *hingga kini*'];
   return (
     <AbsoluteFill>
       <LangitBintang />
       <PolaGeometris kuat={0.12} />
-      <div style={{position: 'absolute', top: 330, left: 70, right: 70, textAlign: 'center', transform: `scale(${0.9 + 0.1 * m})`, opacity: m}}>
-        <div style={{fontFamily: ARABIC_FONT, fontSize: 64, color: EMAS, direction: 'rtl', opacity: 0.9}}>رحمه الله</div>
+      <div
+        style={{
+          position: 'absolute', top: 300 - 130 * geser, left: 70, right: 70, textAlign: 'center',
+          transform: `scale(${(0.9 + 0.1 * m) * (1 - 0.22 * geser)})`, transformOrigin: 'top center', opacity: m,
+        }}
+      >
+        <div style={{fontFamily: ARABIC_FONT, fontSize: 70, color: EMAS, direction: 'rtl', opacity: 0.9}}>رياض الصالحين</div>
         <TeksEmas
           isi={hook}
           style={{
-            marginTop: 30, fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 82, lineHeight: 1.25, color: '#FFFFFF',
+            marginTop: 30, fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 84, lineHeight: 1.25, color: '#FFFFFF',
             textShadow: '0 6px 30px #000000AA',
           }}
         />
+      </div>
+      <div style={{position: 'absolute', top: 700, left: 0, right: 0}}>
+        {fakta.map((isi, i) => (
+          <Muncul key={isi} pada={faktaPada[i]} style={{textAlign: 'center', marginTop: 26}}>
+            <div
+              style={{
+                display: 'inline-block', background: '#F7F0E1', borderRadius: 22, padding: '18px 40px',
+                boxShadow: '0 16px 40px #00000066',
+              }}
+            >
+              <TeksEmas isi={isi} style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 56, color: '#3B2A1A'}} />
+            </div>
+          </Muncul>
+        ))}
       </div>
     </AbsoluteFill>
   );
 };
 
-const AdeganNama: React.FC<{lengkapPada: number}> = ({lengkapPada}) => {
+const AdeganNama: React.FC<{namaPada: number; lengkapPada: number}> = ({namaPada, lengkapPada}) => {
   const f = useCurrentFrame();
   const sinar = 0.5 + 0.2 * Math.sin(f / 12);
   return (
@@ -151,7 +172,7 @@ const AdeganNama: React.FC<{lengkapPada: number}> = ({lengkapPada}) => {
         }}
       />
       <div style={{position: 'absolute', top: 330, left: 60, right: 60, textAlign: 'center'}}>
-        <Muncul pada={s(1.1)}>
+        <Muncul pada={namaPada}>
           <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 150, color: EMAS, direction: 'rtl', textShadow: '0 6px 30px #000000AA'}}>
             الإمام النووي
           </div>
@@ -484,15 +505,21 @@ type Babak = {dari: number; sampai: number; isi: (t: Teks[], rel: (detik: number
 
 // Video 1: babak ditentukan dari indeks potongan narasi (lihat public/narasi/pengantar-01/waktu.json)
 const BABAK_1: Babak[] = [
-  {dari: 0, sampai: 3, isi: () => <AdeganHook hook={ambil(1).hook} />},
-  {dari: 3, sampai: 6, isi: (t, rel) => <AdeganNama lengkapPada={rel(t[5].mulai)} />},
-  {dari: 6, sampai: 8, isi: (t, rel) => <Peta garisPada={-1} garis={false} tahun="Lahir 631 Hijriyah" />},
-  {dari: 8, sampai: 10, isi: () => <AdeganKitab />},
-  {dari: 10, sampai: 13, isi: (t, rel) => <AdeganDamaskus ilmuPada={rel(t[11].mulai)} belasanPada={rel(t[12].ucap_mulai + 1.2)} />},
-  {dari: 13, sampai: 15, isi: (t, rel) => <AdeganAkhlak pada={[rel(35.4), rel(36.2), rel(37.2)]} />},
-  {dari: 15, sampai: 18, isi: (t, rel) => <AdeganKarya pada={[rel(41.05), rel(42.1), rel(43.6), rel(44.55), rel(47.0)]} />},
-  {dari: 18, sampai: 19, isi: () => <AdeganWafat />},
-  {dari: 19, sampai: 20, isi: (t, rel) => <AdeganPenutup berikutnya={ambil(1).berikutnya} followPada={rel(t[19].ucap_mulai + 2.6)} />},
+  {dari: 0, sampai: 5, isi: (t, rel) => <AdeganHook hook={ambil(1).hook} faktaPada={[rel(t[2].ucap_mulai), rel(t[3].ucap_mulai), rel(t[4].kata_mulai[1])]} />},
+  {dari: 5, sampai: 7, isi: (t, rel) => <AdeganNama namaPada={rel(t[5].kata_mulai[2])} lengkapPada={rel(t[6].mulai)} />},
+  {dari: 7, sampai: 9, isi: () => <Peta garisPada={-1} garis={false} tahun="Lahir 631 Hijriyah" />},
+  {dari: 9, sampai: 11, isi: () => <AdeganKitab />},
+  {dari: 11, sampai: 14, isi: (t, rel) => <AdeganDamaskus ilmuPada={rel(t[12].mulai)} belasanPada={rel(t[13].kata_mulai[3])} />},
+  {dari: 14, sampai: 16, isi: (t, rel) => <AdeganAkhlak pada={[rel(t[14].kata_mulai[3]), rel(t[14].kata_mulai[4]), rel(t[15].kata_mulai[1])]} />},
+  {
+    dari: 16,
+    sampai: 19,
+    isi: (t, rel) => (
+      <AdeganKarya pada={[rel(t[16].kata_mulai[2]), rel(t[17].kata_mulai[0]), rel(t[17].kata_mulai[3]), rel(t[17].kata_mulai[4]), rel(t[18].kata_mulai[5])]} />
+    ),
+  },
+  {dari: 19, sampai: 20, isi: () => <AdeganWafat />},
+  {dari: 20, sampai: 21, isi: (t, rel) => <AdeganPenutup berikutnya={ambil(1).berikutnya} followPada={rel(t[20].ucap_mulai + 2.6)} />},
 ];
 
 export const Pengantar: React.FC<PengantarProps> = ({nomor}) => {
