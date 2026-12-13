@@ -41,6 +41,10 @@ TOPIK = {
 UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
         "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]
 
+PENUTUP = ("Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). "
+           "Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏")
+PENUTUP_MULAI = 5  # Video 1-4 sudah tayang: captionnya tidak diubah
+
 def tagar(daftar):
     return " ".join("#" + t for t in daftar)
 
@@ -62,23 +66,26 @@ for h in data:
         arti = f'"{arti}"'
     rujukan = f"({rapi(h['perawi'])} · {sumber(h)})"
     poin = "\n".join("✅ " + p for p in h["pelajaran"])
+    tutup = f"{PENUTUP}\n\n" if n >= PENUTUP_MULAI else ""
     arab = rapi(h["sabda_arab"])
 
     ig = (f"{judul}\n\n{arab}\n\n{arti}\n{rujukan}\n\n{rapi(h['makna'])}\n\n"
           f"Pelajaran:\n{poin}\n\n"
           f"Simpan video ini & bagikan ke orang yang kamu sayang 🤍\n"
           f"📖 Riyadus Shalihin no. {h['nomor_kitab']}\n\n"
-          f"{tagar(topik + UMUM)}")
+          f"{tutup}{tagar(topik + UMUM)}")
     fb = (f"{judul}\n\n{arti}\n{rujukan}\n\n{rapi(h['makna'])}\n\n"
           f"Pelajaran:\n{poin}\n\n"
           f"Bagikan, semoga jadi amal jariyah 🤍\n📖 Riyadus Shalihin no. {h['nomor_kitab']}\n\n"
-          f"{tagar(topik[:2] + ['hadist', 'riyadusshalihin', 'santrilangit'])}")
+          f"{tutup}{tagar(topik[:2] + ['hadist', 'riyadusshalihin', 'santrilangit'])}")
     tt = (f"{judul}\n{arti}\n{rujukan}\n📖 Riyadus Shalihin no. {h['nomor_kitab']}\n\n{poin}\n\n"
           f"Simpan & bagikan 🤍\n\n"
-          f"{tagar(topik[:3] + ['hadist', 'hadistnabi', 'islam', 'fyp', 'dakwahislam'])}")
-    th = f"{judul}\n\n{arti}\n{rujukan} · Riyadus Shalihin no. {h['nomor_kitab']}\n\n{poin}\n\n#{topik[0]}"
+          f"{tutup}{tagar(topik[:3] + ['hadist', 'hadistnabi', 'islam', 'fyp', 'dakwahislam'])}")
+    th = f"{judul}\n\n{arti}\n{rujukan} · Riyadus Shalihin no. {h['nomor_kitab']}\n\n{poin}\n\n{tutup}#{topik[0]}"
+    if len(th) > 500:  # poin dipangkas dulu, kalimat penutup tetap
+        th = f"{judul}\n\n{arti}\n{rujukan} · Riyadus Shalihin no. {h['nomor_kitab']}\n\n{tutup}#{topik[0]}"
     if len(th) > 500:
-        th = f"{judul}\n\n{arti}\n{rujukan} · Riyadus Shalihin no. {h['nomor_kitab']}\n\n#{topik[0]}"
+        raise SystemExit(f"Threads video {n} masih {len(th)} karakter")
 
     blok = (f"## Video {n}: {judul}\n\n"
             f"### Instagram\n```\n{ig}\n```\n\n"

@@ -321,6 +321,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 684
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #rumahtangga #suamiistri #rahasiapasangan #keluargasakinah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -341,6 +343,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 684
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #rumahtangga #suamiistri #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -357,6 +361,8 @@ Rahasia rumah tangga itu amanah, bukan konten 🏠
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #rumahtangga #suamiistri #rahasiapasangan #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -370,6 +376,8 @@ Rahasia rumah tangga itu amanah, bukan konten 🏠
 ✅ Rahasia rumah tangga = amanah
 ✅ Jangan diumbar, termasuk di medsos
 ✅ Suami istri saling menjaga
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #rumahtangga
 ```
@@ -395,6 +403,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 688
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #tandamunafik #jujur #amanah #tepatijanji #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -415,6 +425,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 688
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #tandamunafik #jujur #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -431,6 +443,8 @@ Tiga tanda munafik, semoga kita dijauhkan 🕯️
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #tandamunafik #jujur #amanah #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -444,6 +458,8 @@ Tiga tanda munafik, semoga kita dijauhkan 🕯️
 ✅ Jujur saat bicara
 ✅ Tepati janji, sekecil apa pun
 ✅ Jaga amanah yang dititipkan
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #tandamunafik
 ```
@@ -469,6 +485,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 691
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #qiyamullail #shalatmalam #istiqomah #amalrutin #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -489,6 +507,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 691
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #qiyamullail #shalatmalam #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -505,6 +525,8 @@ Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #qiyamullail #shalatmalam #istiqomah #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -518,6 +540,8 @@ Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙
 ✅ Sedikit asal rutin
 ✅ Jaga kebaikan yang sudah dimulai
 ✅ Mulai lagi, walau dua rakaat
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #qiyamullail
 ```
@@ -543,6 +567,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 692
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #sedekah #sedekahsubuh #berbagi #kurma #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -563,6 +589,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 692
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #sedekah #sedekahsubuh #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -579,6 +607,8 @@ Separuh kurma pun bisa menyelamatkan 🌴
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #sedekah #sedekahsubuh #berbagi #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -592,6 +622,8 @@ Separuh kurma pun bisa menyelamatkan 🌴
 ✅ Sedekah tak harus besar
 ✅ Yang kecil pun bisa menyelamatkan
 ✅ Tak punya? Beri kata yang baik
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #sedekah
 ```
@@ -617,6 +649,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 693
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #kalimatthayyibah #sedekah #jagalisan #katakatabaik #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -637,6 +671,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 693
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #kalimatthayyibah #sedekah #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -653,6 +689,8 @@ Sedekah yang tidak butuh uang 💬
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #kalimatthayyibah #sedekah #jagalisan #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -666,6 +704,8 @@ Sedekah yang tidak butuh uang 💬
 ✅ Sapa dengan salam
 ✅ Ucapkan terima kasih & maaf
 ✅ Tahan kata yang menyakiti
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #kalimatthayyibah
 ```
@@ -691,6 +731,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 694
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #senyum #senyumitusedekah #kebaikankecil #ukhuwah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -711,6 +753,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 694
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #senyum #senyumitusedekah #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -727,6 +771,8 @@ Kebaikan paling ringan: wajah yang berseri ☀️
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #senyum #senyumitusedekah #kebaikankecil #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -740,6 +786,8 @@ Kebaikan paling ringan: wajah yang berseri ☀️
 ✅ Senyum itu kebaikan
 ✅ Tak ada kebaikan yang terlalu kecil
 ✅ Mulai dari wajah yang ramah
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #senyum
 ```
@@ -765,6 +813,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 695
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #caraberbicara #komunikasi #salam #akhlaknabi #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -785,6 +835,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 695
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #caraberbicara #komunikasi #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -801,6 +853,8 @@ Cara Rasulullah ﷺ bicara agar dipahami 🗣️
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #caraberbicara #komunikasi #salam #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -814,6 +868,8 @@ Cara Rasulullah ﷺ bicara agar dipahami 🗣️
 ✅ Bicara agar dipahami
 ✅ Ulangi hal penting dengan sabar
 ✅ Sebarkan salam dengan hangat
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #caraberbicara
 ```
@@ -839,6 +895,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 696
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #caraberbicara #komunikasi #adabbicara #akhlaknabi #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -859,6 +917,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 696
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #caraberbicara #komunikasi #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -875,6 +935,8 @@ Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #caraberbicara #komunikasi #adabbicara #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -888,6 +950,8 @@ Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
 ✅ Bicara jelas & tenang
 ✅ Pilih kata yang mudah dipahami
 ✅ Sampaikan, jangan membingungkan
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #caraberbicara
 ```
@@ -913,6 +977,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 697
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #hajiwada #persaudaraan #ukhuwahislamiyah #persatuanumat #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -933,6 +999,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 697
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #hajiwada #persaudaraan #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -949,6 +1017,8 @@ Pesan Rasulullah ﷺ di Haji Wada' 🕋
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #hajiwada #persaudaraan #ukhuwahislamiyah #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -962,6 +1032,8 @@ Pesan Rasulullah ﷺ di Haji Wada' 🕋
 ✅ Darah sesama muslim itu mulia
 ✅ Selisih jangan jadi permusuhan
 ✅ Jaga persaudaraan
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #hajiwada
 ```
@@ -987,6 +1059,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 699
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #shalat #khutbahjumat #khusyuk #faqih #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1007,6 +1081,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 699
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #shalat #khutbahjumat #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1023,6 +1099,8 @@ Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #shalat #khutbahjumat #khusyuk #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1036,6 +1114,8 @@ Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
 ✅ Shalat itu inti, jangan terburu-buru
 ✅ Nasihat singkat lebih mudah diingat
 ✅ Faham agama tampak dari amal
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #shalat
 ```
@@ -1061,6 +1141,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 701
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #sunnah #khulafaurrasyidin #nasihat #takwa #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1081,6 +1163,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 701
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #sunnah #khulafaurrasyidin #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1097,6 +1181,8 @@ Nasihat yang membuat mata menangis 💧
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #sunnah #khulafaurrasyidin #nasihat #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1110,6 +1196,8 @@ Nasihat yang membuat mata menangis 💧
 ✅ Nasihat tulus menyentuh hati
 ✅ Sunnah adalah pegangan hidup
 ✅ Ikuti jalan para sahabat
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #sunnah
 ```
@@ -1135,6 +1223,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 702
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #senyum #akhlaknabi #sunnahsenyum #ceria #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1155,6 +1245,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 702
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #senyum #akhlaknabi #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1171,6 +1263,8 @@ Rasulullah ﷺ lebih banyak tersenyum 😊
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #senyum #akhlaknabi #sunnahsenyum #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1184,6 +1278,8 @@ Rasulullah ﷺ lebih banyak tersenyum 😊
 ✅ Senyum itu sunnah
 ✅ Tertawa secukupnya
 ✅ Ceria yang menenangkan
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #senyum
 ```
@@ -1209,6 +1305,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 705
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #memuliakantamu #silaturahim #jagalisan #diamituemas #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1229,6 +1327,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 705
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #memuliakantamu #silaturahim #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1245,6 +1345,8 @@ Tiga tanda orang beriman dalam pergaulan 🤝
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #memuliakantamu #silaturahim #jagalisan #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1258,6 +1360,8 @@ Tiga tanda orang beriman dalam pergaulan 🤝
 ✅ Muliakan tamu
 ✅ Sambung silaturahim
 ✅ Berkata baik atau diam
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #memuliakantamu
 ```
@@ -1283,6 +1387,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 707
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #khadijah #ummulmukminin #wanitasurga #istrisalehah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1303,6 +1409,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 707
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #khadijah #ummulmukminin #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1319,6 +1427,8 @@ Wanita yang dijanjikan rumah mutiara di surga 💎
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #khadijah #ummulmukminin #wanitasurga #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1332,6 +1442,8 @@ Wanita yang dijanjikan rumah mutiara di surga 💎
 ✅ Setia di masa sulit
 ✅ Pengorbanan tulus dibalas Allah
 ✅ Rumah yang tenang & damai
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #khadijah
 ```
@@ -1357,6 +1469,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 715
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #doasafar #doamusafir #doaharian #safar #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1377,6 +1491,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 715
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #doasafar #doamusafir #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1393,6 +1509,8 @@ Doa melepas orang yang bepergian 🐪
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #doasafar #doamusafir #doaharian #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1406,6 +1524,8 @@ Doa melepas orang yang bepergian 🐪
 ✅ Lepas dengan doa
 ✅ Titipkan pada Allah
 ✅ Semoga akhirnya baik
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #doasafar
 ```
@@ -1431,6 +1551,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 718
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #idulfitri #iduladha #sunnahhariraya #lebaran #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1451,6 +1573,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 718
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #idulfitri #iduladha #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1467,6 +1591,8 @@ Sunnah hari raya yang sering terlupa 🌙
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #idulfitri #iduladha #sunnahhariraya #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1480,6 +1606,8 @@ Sunnah hari raya yang sering terlupa 🌙
 ✅ Pergi & pulang beda jalan
 ✅ Sapa lebih banyak saudara
 ✅ Syiar hari raya terasa
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #idulfitri
 ```
@@ -1505,6 +1633,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 719
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #sunnahsafar #makkah #safar #sirahnabawiyah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1525,6 +1655,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 719
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #sunnahsafar #makkah #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1541,6 +1673,8 @@ Masuk lewat satu jalan, keluar lewat jalan lain 🏔️
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #sunnahsafar #makkah #safar #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1554,6 +1688,8 @@ Masuk lewat satu jalan, keluar lewat jalan lain 🏔️
 ✅ Pergi & pulang beda jalan
 ✅ Ikuti langkah Nabi ﷺ
 ✅ Sunnah juga dalam safar
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #sunnahsafar
 ```
@@ -1579,6 +1715,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 720
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #dahulukankanan #tayammun #sunnahharian #adabharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1599,6 +1737,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 720
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #dahulukankanan #tayammun #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1615,6 +1755,8 @@ Kanan atau kiri, apa bedanya? 👣
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #dahulukankanan #tayammun #sunnahharian #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1628,6 +1770,8 @@ Kanan atau kiri, apa bedanya? 👣
 ✅ Dahulukan yang kanan
 ✅ Hal kecil bernilai sunnah
 ✅ Biasakan sejak hari ini
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #dahulukankanan
 ```
@@ -1653,6 +1797,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 721
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #tangankanan #adabmakan #kebersihan #sunnahharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1673,6 +1819,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 721
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #tangankanan #adabmakan #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1689,6 +1837,8 @@ Tangan kanan dan kiri punya tugasnya masing-masing ✋
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #tangankanan #adabmakan #kebersihan #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1702,6 +1852,8 @@ Tangan kanan dan kiri punya tugasnya masing-masing ✋
 ✅ Makan dengan tangan kanan
 ✅ Kotoran dengan tangan kiri
 ✅ Adab menjaga kebersihan
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #tangankanan
 ```
@@ -1727,6 +1879,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 722
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #jenazah #memandikanjenazah #fikihjenazah #zainab #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1747,6 +1901,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 722
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #jenazah #memandikanjenazah #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1763,6 +1919,8 @@ Mendahulukan kanan, bahkan sampai akhir hayat 🤍
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #jenazah #memandikanjenazah #fikihjenazah #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1776,6 +1934,8 @@ Mendahulukan kanan, bahkan sampai akhir hayat 🤍
 ✅ Kanan dijaga sampai akhir
 ✅ Mulai dari anggota wudhu
 ✅ Muliakan saudara yang wafat
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #jenazah
 ```
@@ -1801,6 +1961,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 723
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #adabmemakaisandal #dahulukankanan #sunnahharian #sunnahkecil #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1821,6 +1983,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 723
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #adabmemakaisandal #dahulukankanan #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1837,6 +2001,8 @@ Pakai sandal: kanan dulu atau kiri dulu? 🩴
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #adabmemakaisandal #dahulukankanan #sunnahharian #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1850,6 +2016,8 @@ Pakai sandal: kanan dulu atau kiri dulu? 🩴
 ✅ Pakai: kanan dulu
 ✅ Lepas: kiri dulu
 ✅ Sunnah setiap hari
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #adabmemakaisandal
 ```
@@ -1875,6 +2043,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 724
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #tangankanan #adabmakan #adabberpakaian #sunnahharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1895,6 +2065,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 724
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #tangankanan #adabmakan #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1911,6 +2083,8 @@ Makan, minum, berpakaian: pakai tangan yang mana? 🥛
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #tangankanan #adabmakan #adabberpakaian #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1924,6 +2098,8 @@ Makan, minum, berpakaian: pakai tangan yang mana? 🥛
 ✅ Makan & minum dengan kanan
 ✅ Berpakaian mulai dari kanan
 ✅ Kiri untuk selainnya
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #tangankanan
 ```
@@ -1949,6 +2125,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 725
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #wudhu #tatacarawudhu #dahulukankanan #thaharah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -1969,6 +2147,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 725
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #wudhu #tatacarawudhu #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -1985,6 +2165,8 @@ Saat wudhu, mana yang dibasuh dulu? 💦
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #wudhu #tatacarawudhu #dahulukankanan #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -1998,6 +2180,8 @@ Saat wudhu, mana yang dibasuh dulu? 💦
 ✅ Wudhu: kanan dulu
 ✅ Berpakaian: kanan dulu
 ✅ Sunnah setiap hari
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #wudhu
 ```
@@ -2023,6 +2207,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 726
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #haji #mina #manasikhaji #tahallul #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -2043,6 +2229,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 726
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #haji #mina #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -2059,6 +2247,8 @@ Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #haji #mina #manasikhaji #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -2072,6 +2262,8 @@ Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
 ✅ Cukur mulai dari kanan
 ✅ Sunnah kanan juga saat haji
 ✅ Ikuti Nabi ﷺ dalam ibadah
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #haji
 ```
@@ -2097,6 +2289,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 727
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #adabmakan #bismillah #makantangankanan #adabanak #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -2117,6 +2311,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 727
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #adabmakan #bismillah #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -2133,6 +2329,8 @@ Tiga adab makan dalam satu nasihat 🍽️
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #adabmakan #bismillah #makantangankanan #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -2146,6 +2344,8 @@ Tiga adab makan dalam satu nasihat 🍽️
 ✅ Baca bismillah
 ✅ Makan dengan tangan kanan
 ✅ Ambil yang terdekat
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #adabmakan
 ```
@@ -2171,6 +2371,8 @@ Pelajaran:
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riyadus Shalihin no. 728
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #doamakan #bismillah #adabmakan #doaharian #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
@@ -2191,6 +2393,8 @@ Pelajaran:
 Bagikan, semoga jadi amal jariyah 🤍
 📖 Riyadus Shalihin no. 728
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #doamakan #bismillah #hadist #riyadusshalihin #santrilangit
 ```
 
@@ -2207,6 +2411,8 @@ Lupa baca bismillah sebelum makan? Ini doanya 🤲
 
 Simpan & bagikan 🤍
 
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
 #doamakan #bismillah #adabmakan #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
@@ -2220,6 +2426,8 @@ Lupa baca bismillah sebelum makan? Ini doanya 🤲
 ✅ Bismillah sebelum makan
 ✅ Lupa? Tetap bisa diganti
 ✅ Bismillahi awwalahu wa akhirahu
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #doamakan
 ```
