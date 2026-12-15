@@ -8,6 +8,15 @@
       "waktu": "narasi/pengantar-01/waktu.json",
       "rekaman": "narasi/pengantar-01/narasi.mp3",
       "berikutnya": "Apa isi Riyadhus Shalihin?"
+    },
+    {
+      "nomor": 2,
+      "judul": "Apa isi Riyadhus Shalihin?",
+      "badge": "PENGANTAR · 2/2",
+      "hook": "Penasaran, apa isi kitab *Riyadhus Shalihin*?",
+      "waktu": "narasi/pengantar-02/waktu.json",
+      "rekaman": "narasi/pengantar-02/narasi.mp3",
+      "berikutnya": ""
     }
   ]
 }

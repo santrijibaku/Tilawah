@@ -3,9 +3,10 @@ import {AbsoluteFill, Audio, CalculateMetadataFunction, Img, interpolate, Sequen
 import data from './hadist.json';
 import info from './pengantar.json';
 import waktu1 from '../public/narasi/pengantar-01/waktu.json';
+import waktu2 from '../public/narasi/pengantar-02/waktu.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {Badge, Ceklis, COKLAT, EMAS, HIJAU, Kalimat, Kartu, KRIM, Masuk, Merek} from './HadistShorts';
-import {H, HORIZON, Langit, Lentera, Partikel, Rumah, SinarPagi, Suasana, Tanah, W} from './ilustrasi';
+import {Bunga, H, HORIZON, Kolam, KupuKupu, Langit, Lentera, Partikel, PohonKurma, Rumah, SinarPagi, Suasana, Tanah, W} from './ilustrasi';
 
 loadFonts();
 
@@ -15,8 +16,11 @@ loadFonts();
 const FPS = 30;
 const s = (detik: number) => Math.round(detik * FPS);
 
-type Teks = {isi: string; mulai: number; selesai: number; lama_ucap: number; ucap_mulai: number; kata_mulai: number[]};
-const WAKTU: Record<number, {teks: Teks[]}> = {1: waktu1 as unknown as {teks: Teks[]}};
+type Teks = {isi: string; mulai: number; selesai: number; lama_ucap: number; ucap_mulai: number; ucap_selesai: number; kata_mulai: number[]; kata: string[]};
+const WAKTU: Record<number, {teks: Teks[]}> = {
+  1: waktu1 as unknown as {teks: Teks[]},
+  2: waktu2 as unknown as {teks: Teks[]},
+};
 
 export type PengantarProps = {nomor: number};
 export const pengantarDefaults: PengantarProps = {nomor: 1};
@@ -455,7 +459,7 @@ const AdeganWafat: React.FC = () => {
   );
 };
 
-const AdeganPenutup: React.FC<{berikutnya: string; followPada: number}> = ({berikutnya, followPada}) => {
+const AdeganPenutup: React.FC<{berikutnya?: string; followPada: number; kartu?: React.ReactNode}> = ({berikutnya, followPada, kartu}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const pop = spring({frame: f - followPada, fps, config: {damping: 13}});
@@ -465,10 +469,12 @@ const AdeganPenutup: React.FC<{berikutnya: string; followPada: number}> = ({beri
       <LangitBintang />
       <PolaGeometris kuat={0.12} />
       <AbsoluteFill style={{opacity: redup}}>
-        <Kartu label="VIDEO BERIKUTNYA" top={300}>
-          <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 96, color: HIJAU, direction: 'rtl'}}>رياض الصالحين</div>
-          <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 60, color: '#3B2A1A', marginTop: 10}}>{berikutnya}</div>
-        </Kartu>
+        {kartu ?? (
+          <Kartu label="VIDEO BERIKUTNYA" top={300}>
+            <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 96, color: HIJAU, direction: 'rtl'}}>رياض الصالحين</div>
+            <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 60, color: '#3B2A1A', marginTop: 10}}>{berikutnya}</div>
+          </Kartu>
+        )}
       </AbsoluteFill>
       {f >= followPada && (
         <div
@@ -499,9 +505,262 @@ const AdeganPenutup: React.FC<{berikutnya: string; followPada: number}> = ({beri
   );
 };
 
+
+/* ---------- adegan Video 2: isi Riyadhus Shalihin ---------- */
+
+const AdeganHook2: React.FC<{hook: string}> = ({hook}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const m = spring({frame: f, fps, config: {damping: 14}});
+  return (
+    <AbsoluteFill>
+      <LangitBintang />
+      <PolaGeometris kuat={0.12} />
+      <div style={{position: 'absolute', top: 300, left: 70, right: 70, textAlign: 'center', transform: `scale(${0.9 + 0.1 * m})`, opacity: m}}>
+        <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 120, color: EMAS, direction: 'rtl', textShadow: '0 6px 30px #000000AA'}}>رياض الصالحين</div>
+        <TeksEmas
+          isi={hook}
+          style={{marginTop: 30, fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 84, lineHeight: 1.25, color: '#FFFFFF', textShadow: '0 6px 30px #000000AA'}}
+        />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const AdeganNiat: React.FC<{hukumPada: number; niatPada: number}> = ({hukumPada, niatPada}) => {
+  const f = useCurrentFrame();
+  const coret = interpolate(f, [niatPada - 4, niatPada + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const denyut = 1 + 0.04 * Math.sin(f / 8);
+  return (
+    <AbsoluteFill>
+      <LangitBintang atas="#1A1430" bawah="#3A2A5C" />
+      <PolaGeometris kuat={0.1} />
+      <div style={{position: 'absolute', top: 250, left: 0, right: 0, textAlign: 'center'}}>
+        <Muncul pada={s(0.2)}>
+          <Pil isi="Kitab ini dibuka dengan…" warna="#5B2C3E" besar={42} />
+        </Muncul>
+        <Muncul pada={hukumPada} style={{marginTop: 70}}>
+          <div style={{display: 'inline-block', position: 'relative', opacity: 1 - 0.55 * coret}}>
+            <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 86, color: '#D8CFC0'}}>Hukum</div>
+            <div style={{position: 'absolute', left: -20, top: '52%', height: 10, width: `${(100 + 12) * coret}%`, background: '#C0392B', borderRadius: 5}} />
+          </div>
+        </Muncul>
+        <Muncul pada={niatPada} style={{marginTop: 50}}>
+          <div
+            style={{
+              display: 'inline-block', background: '#F7F0E1', borderRadius: 36, padding: '34px 70px', transform: `scale(${denyut})`,
+              boxShadow: `0 0 ${40 + 20 * Math.sin(f / 8)}px #F2C46DAA, 0 20px 50px #00000066`, border: '5px solid #F2C46D',
+            }}
+          >
+            <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 34, letterSpacing: 3, color: COKLAT}}>HADIST TENTANG</div>
+            <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 130, color: HIJAU, lineHeight: 1.1}}>NIAT</div>
+          </div>
+        </Muncul>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const AdeganTaman: React.FC<{artiPada: number}> = ({artiPada}) => (
+  <AbsoluteFill>
+    <svg width={W} height={H} style={{position: 'absolute', inset: 0}}>
+      <Langit suasana="pagi" />
+      <SinarPagi />
+      <Tanah suasana="pagi" />
+      <PohonKurma x={120} tinggi={470} />
+      <PohonKurma x={960} tinggi={430} skala={-1} />
+      <Kolam cx={540} cy={HORIZON + 130} rx={230} ry={50} />
+      {Array.from({length: 16}).map((_, i) => (
+        <Bunga key={i} x={60 + i * 64} y={HORIZON + 210 + (i % 3) * 40} warna={['#F28FA0', '#F6C35C', '#B98CE0', '#F7A07A'][i % 4]} tunda={6 + i * 3} skala={0.9 + (i % 3) * 0.15} />
+      ))}
+      <KupuKupu x={200} y={HORIZON - 220} />
+      <KupuKupu x={640} y={HORIZON - 330} warna="#F28FA0" tunda={60} />
+      <Partikel suasana="pagi" />
+    </svg>
+    <div style={{position: 'absolute', top: 220, left: 60, right: 60, textAlign: 'center'}}>
+      <Muncul pada={s(0.2)}>
+        <div style={{display: 'inline-block', background: '#F7F0E1EE', borderRadius: 30, padding: '24px 50px', boxShadow: '0 20px 50px #00000044'}}>
+          <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 110, color: HIJAU, direction: 'rtl', lineHeight: 1.3}}>رياض الصالحين</div>
+          <Muncul pada={artiPada}>
+            <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 34, color: COKLAT}}>artinya</div>
+            <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 64, color: '#3B2A1A'}}>Taman Orang-Orang Saleh</div>
+          </Muncul>
+        </div>
+      </Muncul>
+    </div>
+  </AbsoluteFill>
+);
+
+const AdeganAngka: React.FC<{jumlahPada: number}> = ({jumlahPada}) => {
+  const f = useCurrentFrame();
+  const n = Math.round(interpolate(f, [jumlahPada, jumlahPada + s(1.4)], [0, 1900], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
+  return (
+    <AbsoluteFill>
+      <LangitBintang atas="#2A1E14" bawah="#4A3422" />
+      <PolaGeometris kuat={0.08} />
+      <Kartu label="TENTANG KITAB INI" top={300}>
+        <div style={{display: 'flex', justifyContent: 'space-around', marginTop: 10}}>
+          {[
+            ['± 670 H', 'disusun'],
+            ['Damaskus', 'tempat disusun'],
+          ].map(([a, b]) => (
+            <div key={a}>
+              <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 60, color: '#3B2A1A'}}>{a}</div>
+              <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 32, color: COKLAT}}>{b}</div>
+            </div>
+          ))}
+        </div>
+        <div style={{height: 3, background: '#E2D3B4', margin: '30px 20px'}} />
+        <Muncul pada={jumlahPada}>
+          <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 140, color: HIJAU, lineHeight: 1}}>± {n.toLocaleString('id-ID')}</div>
+          <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 48, color: '#3B2A1A', marginTop: 6}}>hadist</div>
+        </Muncul>
+      </Kartu>
+    </AbsoluteFill>
+  );
+};
+
+const AdeganSusunan: React.FC<{hadistPada: number}> = ({hadistPada}) => {
+  const kotak = (judul: string, ket: string, warna: string) => (
+    <div style={{width: 760, margin: '0 auto', background: warna, borderRadius: 26, padding: '26px 30px', boxShadow: '0 16px 40px #00000066', textAlign: 'center'}}>
+      <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 58, color: KRIM}}>{judul}</div>
+      <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 34, color: '#F2E3C0'}}>{ket}</div>
+    </div>
+  );
+  const panah = <div style={{textAlign: 'center', fontSize: 70, color: EMAS, lineHeight: 1.2}}>↓</div>;
+  return (
+    <AbsoluteFill>
+      <LangitBintang atas="#14243A" bawah="#2A3A5C" />
+      <PolaGeometris kuat={0.1} />
+      <div style={{position: 'absolute', top: 210, left: 0, right: 0}}>
+        <Muncul pada={s(0.1)} style={{textAlign: 'center'}}>
+          <Pil isi="Susunan tiap bab" warna="#5B2C3E" besar={42} />
+        </Muncul>
+        <Muncul pada={s(0.6)} style={{marginTop: 40}}>
+          {kotak('Ayat Al-Qur\'an', 'pembuka (hampir) setiap bab', HIJAU)}
+        </Muncul>
+        <Muncul pada={hadistPada}>
+          {panah}
+          {kotak('Hadist-hadist', 'yang menjelaskannya', '#7A3E3E')}
+        </Muncul>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const AdeganSumber: React.FC<{bukhariPada: number; muslimPada: number}> = ({bukhariPada, muslimPada}) => (
+  <AbsoluteFill>
+    <LangitBintang atas="#2A1E14" bawah="#4A3422" />
+    <PolaGeometris kuat={0.08} />
+    <div style={{position: 'absolute', top: 230, left: 0, right: 0, textAlign: 'center'}}>
+      <Muncul pada={s(0.1)}>
+        <Pil isi="Sebagian besar hadistnya dari" warna="#5B2C3E" besar={42} />
+      </Muncul>
+      <div style={{marginTop: 50}}>
+        <Muncul pada={bukhariPada}>
+          <Buku judul="Bukhari" warna="#2F5D3A" lebar={640} tinggi={150} />
+        </Muncul>
+        <Muncul pada={muslimPada}>
+          <Buku judul="Muslim" warna="#3E5C7A" lebar={640} tinggi={150} />
+        </Muncul>
+      </div>
+    </div>
+  </AbsoluteFill>
+);
+
+const Chip: React.FC<{isi: string; pada: number; warna: string}> = ({isi, pada, warna}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const m = spring({frame: f - pada, fps, config: {damping: 12}});
+  return (
+    <div
+      style={{
+        display: 'inline-block', margin: 12, padding: '16px 36px', borderRadius: 999, background: warna, color: KRIM,
+        fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 50, opacity: Math.min(1, m), transform: `scale(${0.6 + 0.4 * m})`,
+        boxShadow: '0 10px 26px #00000055',
+      }}
+    >
+      {isi}
+    </div>
+  );
+};
+
+const AdeganTopik: React.FC<{hati: Array<[string, number]>; lanjut: Array<[string, number]>; lanjutPada: number}> = ({hati, lanjut, lanjutPada}) => (
+  <AbsoluteFill>
+    <LangitBintang atas="#1A2A22" bawah="#2F4A38" />
+    <PolaGeometris kuat={0.1} />
+    <div style={{position: 'absolute', top: 200, left: 50, right: 50, textAlign: 'center'}}>
+      <Muncul pada={s(0.1)}>
+        <Pil isi="Bab-bab awal: amalan hati" warna={HIJAU} besar={42} />
+      </Muncul>
+      <div style={{marginTop: 24}}>
+        {hati.map(([isi, pada]) => (
+          <Chip key={isi} isi={isi} pada={pada} warna="#2F5D3A" />
+        ))}
+      </div>
+      <Muncul pada={lanjutPada} style={{marginTop: 40}}>
+        <Pil isi="Lalu berlanjut ke" warna="#5B2C3E" besar={42} />
+      </Muncul>
+      <div style={{marginTop: 24}}>
+        {lanjut.map(([isi, pada]) => (
+          <Chip key={isi} isi={isi} pada={pada} warna="#7A3E3E" />
+        ))}
+      </div>
+    </div>
+  </AbsoluteFill>
+);
+
+const AdeganHarian: React.FC<{bukanPada: number}> = ({bukanPada}) => (
+  <AbsoluteFill>
+    <Pemandangan suasana="pagi">
+      <SinarPagi />
+    </Pemandangan>
+    <svg width={W} height={H} style={{position: 'absolute', inset: 0}}>
+      <KitabTerbuka x={540} y={1060} skala={1.3} />
+    </svg>
+    <div style={{position: 'absolute', top: 230, left: 0, right: 0, textAlign: 'center'}}>
+      <Muncul pada={s(0.2)}>
+        <div style={{display: 'inline-block', background: '#F7F0E1', borderRadius: 30, padding: '26px 56px', boxShadow: '0 20px 50px #00000055', border: '5px solid #F2C46D'}}>
+          <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 34, letterSpacing: 3, color: COKLAT}}>DIRANCANG SEBAGAI</div>
+          <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 90, color: HIJAU}}>teman harian</div>
+        </div>
+      </Muncul>
+      <Muncul pada={bukanPada} style={{marginTop: 30}}>
+        <Pil isi="bukan kitab fikih yang tebal" warna="#5B2C3E" besar={40} />
+      </Muncul>
+    </div>
+  </AbsoluteFill>
+);
+
+const AdeganAkun: React.FC<{berbagiPada: number}> = ({berbagiPada}) => (
+  <AbsoluteFill>
+    <LangitBintang atas="#0E1430" bawah="#2A2350" />
+    <PolaGeometris kuat={0.1} />
+    <Kartu label="TENTANG VIDEO DI AKUN INI" top={330}>
+      <Img
+        src={staticFile(data.brand.logo)}
+        style={{width: 170, height: 170, borderRadius: 85, objectFit: 'cover', border: '6px solid #E4E8F4', display: 'block', margin: '0 auto'}}
+      />
+      <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 52, color: '#3B2A1A', marginTop: 20, lineHeight: 1.25}}>
+        Ringkasan pengajaran guru kami atas kitab ini
+      </div>
+      <Muncul pada={berbagiPada} style={{marginTop: 20}}>
+        <Pil isi="sekadar berbagi ilmu 🤍" warna={HIJAU} besar={40} />
+      </Muncul>
+    </Kartu>
+  </AbsoluteFill>
+);
+
+const KartuRahmat: React.FC = () => (
+  <Kartu label="KATA PARA ULAMA" top={330}>
+    <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 82, color: HIJAU, lineHeight: 1.2, marginTop: 10}}>Perbedaan adalah rahmat</div>
+    <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 40, color: COKLAT, marginTop: 24}}>Yuk, terus belajar bersama 🤍</div>
+  </Kartu>
+);
+
 /* ---------- komposisi ---------- */
 
-type Babak = {dari: number; sampai: number; isi: (t: Teks[], rel: (detik: number) => number) => React.ReactNode};
+type Babak = {dari: number; sampai: number; tunda?: number; isi: (t: Teks[], rel: (detik: number) => number) => React.ReactNode};
 
 // Video 1: babak ditentukan dari indeks potongan narasi (lihat public/narasi/pengantar-01/waktu.json)
 const BABAK_1: Babak[] = [
@@ -522,15 +781,48 @@ const BABAK_1: Babak[] = [
   {dari: 20, sampai: 21, isi: (t, rel) => <AdeganPenutup berikutnya={ambil(1).berikutnya} followPada={rel(t[20].ucap_mulai + 2.6)} />},
 ];
 
+// Video 2: babak dari public/narasi/pengantar-02/waktu.json
+const BABAK_2: Babak[] = [
+  {dari: 0, sampai: 2, isi: () => <AdeganHook2 hook={ambil(2).hook} />},
+  {dari: 2, sampai: 4, isi: (t, rel) => <AdeganNiat hukumPada={rel(t[2].kata_mulai[6])} niatPada={rel(t[3].kata_mulai[2])} />},
+  {dari: 4, sampai: 5, tunda: 1.2, isi: (t, rel) => <AdeganTaman artiPada={rel(t[4].kata_mulai[2])} />},
+  {dari: 5, sampai: 7, isi: (t, rel) => <AdeganAngka jumlahPada={rel(t[6].kata_mulai[2])} />},
+  {dari: 7, sampai: 9, isi: (t, rel) => <AdeganSusunan hadistPada={rel(t[8].mulai)} />},
+  {dari: 9, sampai: 10, isi: (t, rel) => <AdeganSumber bukhariPada={rel(t[9].kata_mulai[5])} muslimPada={rel(t[9].kata_mulai[7])} />},
+  {
+    dari: 10,
+    sampai: 14,
+    isi: (t, rel) => (
+      <AdeganTopik
+        hati={[0, 1, 2, 3, 4, 6].map((k) => [t[11].kata[k].replace(/[,.]/g, ''), rel(t[11].kata_mulai[k])] as [string, number])}
+        lanjutPada={rel(t[12].mulai)}
+        lanjut={[
+          ['adab', rel(t[12].kata_mulai[3])],
+          ['zikir', rel(t[12].kata_mulai[4])],
+          ['doa', rel(t[12].kata_mulai[5])],
+          ['larangan', rel(t[13].kata_mulai[1])],
+        ]}
+      />
+    ),
+  },
+  {dari: 14, sampai: 16, isi: (t, rel) => <AdeganHarian bukanPada={rel(t[15].mulai)} />},
+  {dari: 16, sampai: 19, isi: (t, rel) => <AdeganAkun berbagiPada={rel(t[18].mulai)} />},
+  {dari: 19, sampai: 21, isi: (t, rel) => <AdeganPenutup followPada={rel(t[20].ucap_selesai)} kartu={<KartuRahmat />} />},
+];
+
+const BABAK: Record<number, Babak[]> = {1: BABAK_1, 2: BABAK_2};
+
 export const Pengantar: React.FC<PengantarProps> = ({nomor}) => {
   const v = ambil(nomor);
   const teks = teksDari(nomor);
   const akhir = teks[teks.length - 1].selesai;
+  const babak = BABAK[nomor] ?? BABAK_1;
+  const awal = (b: Babak) => teks[b.dari].mulai + (b.tunda ?? 0);
   return (
     <AbsoluteFill style={{background: '#140F0B'}}>
-      {BABAK_1.map((b, i) => {
-        const mulai = teks[b.dari].mulai;
-        const selesai = b.sampai < teks.length ? teks[b.sampai].mulai : akhir;
+      {babak.map((b, i) => {
+        const mulai = awal(b);
+        const selesai = i + 1 < babak.length ? awal(babak[i + 1]) : akhir;
         const rel = (detik: number) => s(detik - mulai);
         return (
           <Sequence key={`b${i}`} from={s(mulai)} durationInFrames={s(selesai) - s(mulai)}>
