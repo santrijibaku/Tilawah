@@ -38,6 +38,23 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #kiblat #baitulmaqdis #albaqarah143 #sahabatnabi #sirahnabawiyah #kisahnabi #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+Mereka wafat sebelum kiblat dipindah. Bagaimana nasib shalat mereka? 🕊️ (Part 1/3)
+
+Saat kiblat pindah ke Ka'bah, sebagian sahabat sudah wafat lebih dulu, di antaranya As'ad bin Zurarah dan Al-Bara' bin Ma'rur. Seumur hidup, mereka shalat menghadap Baitul Maqdis.
+
+Kaum mereka datang kepada Nabi ﷺ dan bertanya: "Wahai Rasulullah, saudara-saudara kami telah wafat saat masih shalat ke kiblat yang pertama. Bagaimana nasib shalat mereka?"
+
+Lalu Allah menurunkan QS Al-Baqarah ayat 143. Tonton Part 2 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+🎨 Ilustrasi tanpa wajah; Nabi ﷺ digambarkan sebagai cahaya.
+📖 Asbabun Nuzul, Al-Wahidi
+
+#asbabunnuzul #kiblat #baitulmaqdis #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 Mereka wafat sebelum kiblat dipindah. Bagaimana nasib shalat mereka? 🕊️ (Part 1/3)
@@ -103,6 +120,25 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Asbabun Nuzul, Al-Wahidi
 
 #asbabunnuzul #kiblat #baitulmaqdis #ummatanwasathan #albaqarah143 #terjemahalquran #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Kenapa dulu kiblatnya Baitul Maqdis? Ini jawaban Allah 🧭 (Part 2/3)
+
+وَكَذَٰلِكَ جَعَلْنَٰكُمْ أُمَّةًۭ وَسَطًۭا لِّتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيْكُمْ شَهِيدًۭا ۗ وَمَا جَعَلْنَا ٱلْقِبْلَةَ ٱلَّتِى كُنتَ عَلَيْهَآ إِلَّا لِنَعْلَمَ مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيْهِ
+
+"Dan demikian (pula) Kami telah menjadikan kamu (umat Islam), umat yang adil dan pilihan agar kamu menjadi saksi atas (perbuatan) manusia dan agar Rasul (Muhammad) menjadi saksi atas (perbuatan) kamu. Dan Kami tidak menetapkan kiblat yang menjadi kiblatmu (sekarang) melainkan agar Kami mengetahui (supaya nyata) siapa yang mengikuti Rasul dan siapa yang membelot."
+(QS Al-Baqarah: 143, terjemah Kemenag RI)
+
+Ternyata, kiblat pertama adalah ujian: siapa yang tetap mengikuti Rasul, dan siapa yang berbalik.
+
+Lalu, bagaimana nasib shalat mereka yang sudah wafat? Tonton Part 3 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Asbabun Nuzul, Al-Wahidi
+
+#asbabunnuzul #kiblat #baitulmaqdis #alquran #islam #santrilangit
 ```
 
 ### TikTok
@@ -173,6 +209,29 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Asbabun Nuzul, Al-Wahidi
 
 #asbabunnuzul #kiblat #albaqarah143 #imantidaksiasia #taat #terjemahalquran #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Allah tidak akan menyia-nyiakan imanmu 🤍 (Part 3/3)
+
+وَإِن كَانَتْ لَكَبِيرَةً إِلَّا عَلَى ٱلَّذِينَ هَدَى ٱللَّهُ ۗ وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ ۚ إِنَّ ٱللَّهَ بِٱلنَّاسِ لَرَءُوفٌۭ رَّحِيمٌۭ
+
+"Dan sungguh (pemindahan kiblat) itu terasa amat berat, kecuali bagi orang-orang yang telah diberi petunjuk oleh Allah; dan Allah tidak akan menyia-nyiakan imanmu. Sesungguhnya Allah Maha Pengasih lagi Maha Penyayang kepada manusia."
+(QS Al-Baqarah: 143, terjemah Kemenag RI)
+
+Shalat para sahabat yang wafat sebelum kiblat dipindah tidak sia-sia. Mereka shalat sesuai perintah yang berlaku saat itu.
+
+Pelajaran:
+✅ Amal sesuai perintah tak sia-sia
+✅ Perintah Allah ujian ketaatan
+✅ Allah Maha Pengasih, Penyayang
+
+Ikuti halaman ini supaya tidak ketinggalan kisah berikutnya 🔔
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Asbabun Nuzul, Al-Wahidi
+
+#asbabunnuzul #kiblat #albaqarah143 #alquran #islam #santrilangit
 ```
 
 ### TikTok

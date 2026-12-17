@@ -42,6 +42,25 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #kiblat #kabah #baitulmaqdis #albaqarah142 #sirahnabawiyah #kisahnabi #tafsirquran #alquran #kajianislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+Mereka sedang rukuk, lalu langsung berputar arah, masih di dalam shalat 🕋 (Part 1/3)
+
+Setelah hijrah, Nabi ﷺ shalat menghadap Baitul Maqdis sekitar enam belas bulan. Beliau sangat ingin menghadap Ka'bah, lalu turunlah perintahnya.
+
+Seorang sahabat yang ikut shalat bersama beliau lewat di sebuah masjid. Jamaahnya sedang rukuk, menghadap Baitul Maqdis. Ia berkata: "Aku bersaksi, aku baru shalat bersama Rasulullah ﷺ menghadap Ka'bah."
+
+Mereka pun langsung berputar menghadap Ka'bah, tanpa membatalkan shalat.
+
+Lalu, apa kata orang-orang? Tonton Part 2 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+🎨 Ilustrasi tanpa wajah; Nabi ﷺ digambarkan sebagai cahaya.
+📖 Shahih Bukhari, dari Al-Bara' bin 'Azib · QS Al-Baqarah: 142
+
+#asbabunnuzul #kiblat #kabah #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 Mereka sedang rukuk, lalu langsung berputar arah, masih di dalam shalat 🕋 (Part 1/3)
@@ -107,6 +126,25 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #kiblat #albaqarah142 #ayatalquran #terjemahalquran #tafsirquran #alquran #kajianislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+"Apa yang memalingkan mereka dari kiblatnya?" Allah sudah menjawabnya 🧭 (Part 2/3)
+
+Saat kiblat pindah, sebagian orang Yahudi saat itu mengingkarinya. Allah berfirman:
+
+سَيَقُولُ ٱلسُّفَهَآءُ مِنَ ٱلنَّاسِ مَا وَلَّىٰهُمْ عَن قِبْلَتِهِمُ ٱلَّتِى كَانُوا۟ عَلَيْهَا ۚ قُل لِّلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ يَهْدِى مَن يَشَآءُ إِلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ
+
+"Orang-orang yang kurang akalnya diantara manusia akan berkata: "Apakah yang memalingkan mereka (umat Islam) dari kiblatnya (Baitul Maqdis) yang dahulu mereka telah berkiblat kepadanya?" Katakanlah: "Kepunyaan Allah-lah timur dan barat; Dia memberi petunjuk kepada siapa yang dikehendaki-Nya ke jalan yang lurus"."
+(QS Al-Baqarah: 142, terjemah Kemenag RI)
+
+Apa pelajarannya untuk kita? Tonton Part 3 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Shahih Bukhari, dari Al-Bara' bin 'Azib
+
+#asbabunnuzul #kiblat #albaqarah142 #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 "Apa yang memalingkan mereka dari kiblatnya?" 🧭 (Part 2/3)
@@ -170,6 +208,22 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Shahih Bukhari, dari Al-Bara' bin 'Azib
 
 #asbabunnuzul #kiblat #albaqarah142 #taat #istiqamah #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Kiblat berpindah, tapi yang disembah tetap sama: Allah 🤍 (Part 3/3)
+
+Pelajaran dari QS Al-Baqarah: 142:
+✅ Timur dan barat milik Allah. Arah hanyalah perintah-Nya.
+✅ Taat seketika saat perintah datang, seperti sahabat yang berputar di tengah shalat.
+✅ Tidak goyah oleh cemoohan terhadap perintah Allah.
+
+Ikuti halaman ini supaya tidak ketinggalan kisah berikutnya 🔔
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Shahih Bukhari, dari Al-Bara' bin 'Azib
+
+#asbabunnuzul #kiblat #albaqarah142 #alquran #islam #santrilangit
 ```
 
 ### TikTok

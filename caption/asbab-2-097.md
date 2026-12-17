@@ -42,6 +42,25 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #albaqarah97 #jibril #sirahnabawiyah #kisahnabi #tafsirquran #alquran #kajianislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+Mereka datang menguji Nabi ﷺ, dengan pertanyaan yang hanya diketahui seorang nabi ❓ (Part 1/3)
+
+Suatu hari, sekelompok orang Yahudi datang kepada Nabi ﷺ: "Wahai Abul Qasim, kami akan bertanya beberapa hal."
+
+Beliau menjawab: "Silakan. Tapi berjanjilah, jika jawabanku benar, kalian mengikuti Islam." Mereka pun berjanji.
+
+Mereka bertanya tentang makanan yang diharamkan Nabi Ya'qub atas dirinya, dan tentang tidurnya seorang nabi. Semua dijawab, dan mereka mengakui: "Benar."
+
+Tinggal satu pertanyaan terakhir. Tonton Part 2 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+🎨 Ilustrasi tanpa wajah; Nabi ﷺ digambarkan sebagai cahaya.
+📖 Riwayat Ibnu 'Abbas (Musnad Ahmad) · QS Al-Baqarah: 97
+
+#asbabunnuzul #albaqarah97 #jibril #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 Mereka datang menguji Nabi ﷺ, dengan pertanyaan yang hanya diketahui seorang nabi ❓ (Part 1/3)
@@ -112,6 +131,29 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #albaqarah97 #jibril #malaikat #ayatalquran #terjemahalquran #tafsirquran #alquran #kajianislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+"Jibril itu musuh kami." Lalu turunlah ayat ini 🌟 (Part 2/3)
+
+Pertanyaan terakhir: "Siapa malaikat yang menjadi penolongmu?" Beliau ﷺ menjawab: "Jibril. Dialah penolong setiap nabi."
+
+Mereka berkata: "Kalau begitu, kami berpisah denganmu. Jibril itu musuh kami. Kalau malaikat lain, kami akan mengikutimu."
+
+Allah berfirman:
+
+قُلْ مَن كَانَ عَدُوًّۭا لِّجِبْرِيلَ فَإِنَّهُۥ نَزَّلَهُۥ عَلَىٰ قَلْبِكَ بِإِذْنِ ٱللَّهِ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَهُدًۭى وَبُشْرَىٰ لِلْمُؤْمِنِينَ
+
+"Katakanlah: "Barang siapa yang menjadi musuh Jibril, maka Jibril itu telah menurunkannya (Al Quran) ke dalam hatimu dengan seizin Allah; membenarkan apa (kitab-kitab) yang sebelumnya dan menjadi petunjuk serta berita gembira bagi orang-orang yang beriman"."
+(QS Al-Baqarah: 97, terjemah Kemenag RI)
+
+Apa pelajarannya untuk kita? Tonton Part 3 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Riwayat Ibnu 'Abbas (Musnad Ahmad)
+
+#asbabunnuzul #albaqarah97 #jibril #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 "Jibril itu musuh kami." Lalu turunlah ayat ini 🌟 (Part 2/3)
@@ -173,6 +215,22 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riwayat Ibnu 'Abbas (Musnad Ahmad)
 
 #asbabunnuzul #albaqarah97 #imankepadamalaikat #janji #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Sudah tahu kebenaran, sudah berjanji, tapi alasan dicari untuk menolaknya 🤍 (Part 3/3)
+
+Pelajaran dari QS Al-Baqarah: 97:
+✅ Imani semua malaikat Allah, tanpa membeda-bedakan.
+✅ Tepati janji, terutama janji kepada Allah.
+✅ Jangan mencari-cari alasan untuk menolak kebenaran.
+
+Ikuti halaman ini supaya tidak ketinggalan kisah berikutnya 🔔
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Riwayat Ibnu 'Abbas (Musnad Ahmad)
+
+#asbabunnuzul #albaqarah97 #imankepadamalaikat #alquran #islam #santrilangit
 ```
 
 ### TikTok

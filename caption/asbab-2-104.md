@@ -42,6 +42,23 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #albaqarah104 #raaina #adabberbicara #sirahnabawiyah #kisahnabi #tafsirquran #alquran #kajianislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+Satu kata yang biasa diucapkan, tapi Allah melarangnya 🗣️ (Part 1/3)
+
+Di Madinah, para sahabat biasa berkata kepada Nabi ﷺ: "Raa'ina." Maksudnya baik: "Perhatikanlah kami," agar beliau menjelaskan pelan-pelan. Kata itu sudah lama dipakai orang Anshar, sejak sebelum Islam.
+
+Tapi, sebagian orang Yahudi saat itu memelintir ucapannya. Dalam lidah mereka, kata itu bisa bermakna ejekan. Allah menyebut perbuatan ini dalam QS An-Nisa: 46.
+
+Lalu, apa yang Allah perintahkan? Tonton Part 2 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+🎨 Ilustrasi tanpa wajah; Nabi ﷺ digambarkan sebagai cahaya.
+📖 Riwayat 'Atha' bin Abi Rabah · QS Al-Baqarah: 104
+
+#asbabunnuzul #albaqarah104 #raaina #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 Satu kata yang biasa diucapkan, tapi Allah melarangnya 🗣️ (Part 1/3)
@@ -108,6 +125,25 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #albaqarah104 #raaina #unzhurna #ayatalquran #terjemahalquran #tafsirquran #alquran #kajianislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+Jangan katakan "Raa'ina", tapi katakanlah "Unzhurna" 📜 (Part 2/3)
+
+Allah melarang orang beriman memakai kata yang bisa disalahartikan. Allah berfirman:
+
+يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقُولُوا۟ رَٰعِنَا وَقُولُوا۟ ٱنظُرْنَا وَٱسْمَعُوا۟ ۗ وَلِلْكَٰفِرِينَ عَذَابٌ أَلِيمٌۭ
+
+"Hai orang-orang yang beriman, janganlah kamu katakan (kepada Muhammad): "Raa'ina", tetapi katakanlah: "Unzhurna", dan "dengarlah". Dan bagi orang-orang yang kafir siksaan yang pedih."
+(QS Al-Baqarah: 104, terjemah Kemenag RI)
+
+Apa pelajarannya untuk kita? Tonton Part 3 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Riwayat 'Atha' bin Abi Rabah
+
+#asbabunnuzul #albaqarah104 #raaina #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 Jangan katakan "Raa'ina", tapi katakanlah "Unzhurna" 📜 (Part 2/3)
@@ -169,6 +205,22 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riwayat 'Atha' bin Abi Rabah
 
 #asbabunnuzul #albaqarah104 #adabberbicara #akhlak #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Allah menjaga kehormatan Nabi-Nya, sampai pada pilihan kata 🤍 (Part 3/3)
+
+Pelajaran dari QS Al-Baqarah: 104:
+✅ Jaga adab dalam berbicara, terutama kepada yang dimuliakan.
+✅ Pilih kata yang jelas, yang tidak bisa diplesetkan.
+✅ Dengarkan baik-baik, seperti perintah ayat ini.
+
+Ikuti halaman ini supaya tidak ketinggalan kisah berikutnya 🔔
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Riwayat 'Atha' bin Abi Rabah
+
+#asbabunnuzul #albaqarah104 #adabberbicara #alquran #islam #santrilangit
 ```
 
 ### TikTok

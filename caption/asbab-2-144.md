@@ -34,6 +34,25 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #kiblat #kabah #baitulmaqdis #albaqarah144 #sirahnabawiyah #kisahnabi #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+Dulu kiblat kita bukan Ka'bah 🕋 (Part 1/3)
+
+Setelah hijrah ke Madinah, Nabi ﷺ dan para sahabat shalat menghadap Baitul Maqdis sekitar 16 bulan. Di dalam hati, beliau sangat berharap kiblat dipindah ke Ka'bah, kiblat Nabi Ibrahim.
+
+Beliau menyampaikan harapan itu kepada Jibril. Jibril menjawab: "Aku hanyalah hamba seperti engkau. Mohonlah langsung kepada Tuhanmu." Lalu Jibril naik ke langit, dan Nabi ﷺ terus menengadah ke langit, menanti kabar.
+
+Apa jawaban Allah? Tonton Part 2 👉
+
+قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ
+(QS Al-Baqarah: 144)
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Asbabun Nuzul, Al-Wahidi
+
+#asbabunnuzul #kiblat #kabah #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 Dulu kiblat kita bukan Ka'bah 🕋 (Part 1/3)
@@ -99,6 +118,23 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Asbabun Nuzul, Al-Wahidi
 
 #asbabunnuzul #kiblat #kabah #masjidilharam #albaqarah144 #terjemahalquran #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Jawaban dari langit: ayat perpindahan kiblat 🌙 (Part 2/3)
+
+قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ
+
+"Sungguh Kami (sering) melihat mukamu menengadah ke langit, maka sungguh Kami akan memalingkan kamu ke kiblat yang kamu sukai. Palingkanlah mukamu ke arah Masjidil Haram. Dan dimana saja kamu berada, palingkanlah mukamu ke arahnya. Dan sesungguhnya orang-orang (Yahudi dan Nasrani) yang diberi Al Kitab (Taurat dan Injil) memang mengetahui, bahwa berpaling ke Masjidil Haram itu adalah benar dari Tuhannya; dan Allah sekali-kali tidak lengah dari apa yang mereka kerjakan."
+(QS Al-Baqarah: 144, terjemah Kemenag RI)
+
+Sejak itu, kiblat kaum Muslimin adalah Ka'bah. Apa pelajarannya untuk kita? Tonton Part 3 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Asbabun Nuzul, Al-Wahidi
+
+#asbabunnuzul #kiblat #kabah #alquran #islam #santrilangit
 ```
 
 ### TikTok
@@ -168,6 +204,28 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Asbabun Nuzul, Al-Wahidi
 
 #asbabunnuzul #kiblat #kabah #albaqarah144 #berdoa #sabar #taat #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+3 pelajaran dari kisah pindahnya kiblat 🤲 (Part 3/3)
+
+فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا
+"Maka Kami palingkan engkau ke kiblat yang engkau sukai." (QS Al-Baqarah: 144)
+
+Harapan Nabi ﷺ diketahui Allah, lalu dijawab dengan turunnya ayat. Bahkan Jibril pun berkata: "Mohonlah langsung kepada Tuhanmu."
+
+Pelajaran:
+✅ Allah tahu harapan hati kita
+✅ Mintalah langsung kepada Allah
+✅ Sabar dan taat pada perintah-Nya
+
+Tapi, kenapa dulu kiblatnya Baitul Maqdis? Jawabannya ada di ayat 143. Ikuti halaman ini supaya tidak ketinggalan kisah berikutnya 🔔
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Asbabun Nuzul, Al-Wahidi
+
+#asbabunnuzul #kiblat #kabah #alquran #islam #santrilangit
 ```
 
 ### TikTok

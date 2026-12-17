@@ -40,6 +40,23 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #albaqarah89 #sirahnabawiyah #kisahnabi #anshar #madinah #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+Mereka yang paling dulu menanti seorang nabi, justru yang menolaknya. Kok bisa? 🧭 (Part 1/3)
+
+Sebelum Nabi ﷺ diutus, Yatsrib dihuni suku Aus dan Khazraj yang masih menyembah berhala. Di dekat mereka tinggal sebagian kaum Yahudi, ahli kitab.
+
+Setiap kali berselisih, orang-orang Yahudi itu berkata: "Sebentar lagi akan diutus seorang nabi. Kami akan bersamanya dan mengalahkan kalian."
+
+Lalu Allah mengutus Nabi Muhammad ﷺ dari bangsa Arab. Aus dan Khazraj segera beriman, tapi banyak tokoh Yahudi saat itu justru menolak. Kenapa? Tonton Part 2 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+🎨 Ilustrasi tanpa wajah; Nabi ﷺ digambarkan sebagai cahaya.
+📖 Riwayat Ibnu 'Abbas · QS Al-Baqarah: 89
+
+#asbabunnuzul #albaqarah89 #sirahnabawiyah #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 Mereka yang paling dulu menanti seorang nabi, justru yang menolaknya. Kok bisa? 🧭 (Part 1/3)
@@ -108,6 +125,27 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 #asbabunnuzul #albaqarah89 #ayatalquran #terjemahalquran #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
 ```
 
+### Facebook
+```
+"Dia bukan nabi yang kami maksud." Lalu turunlah ayat ini 📜 (Part 2/3)
+
+Mu'adz bin Jabal dan Bisyr bin Al-Bara' mengingatkan mereka: "Dulu kalian yang menceritakan nabi ini kepada kami, bahkan kalian tahu ciri-cirinya. Masuklah Islam." Salah satu tokoh mereka, Sallam bin Misykam, menjawab: "Dia bukan nabi yang kami maksud."
+
+Allah berfirman:
+
+وَلَمَّا جَآءَهُمْ كِتَٰبٌۭ مِّنْ عِندِ ٱللَّهِ مُصَدِّقٌۭ لِّمَا مَعَهُمْ وَكَانُوا۟ مِن قَبْلُ يَسْتَفْتِحُونَ عَلَى ٱلَّذِينَ كَفَرُوا۟ فَلَمَّا جَآءَهُم مَّا عَرَفُوا۟ كَفَرُوا۟ بِهِۦ ۚ فَلَعْنَةُ ٱللَّهِ عَلَى ٱلْكَٰفِرِينَ
+
+"Dan setelah datang kepada mereka Al Quran dari Allah yang membenarkan apa yang ada pada mereka, padahal sebelumnya mereka biasa memohon (kedatangan Nabi) untuk mendapat kemenangan atas orang-orang kafir, maka setelah datang kepada mereka apa yang telah mereka ketahui, mereka lalu ingkar kepadanya. Maka laknat Allah-lah atas orang-orang yang ingkar itu."
+(QS Al-Baqarah: 89, terjemah Kemenag RI)
+
+Apa pelajarannya untuk kita? Tonton Part 3 👉
+
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Riwayat Ibnu 'Abbas
+
+#asbabunnuzul #albaqarah89 #ayatalquran #alquran #islam #santrilangit
+```
+
 ### TikTok
 ```
 "Dia bukan nabi yang kami maksud." Lalu turunlah ayat ini 📜 (Part 2/3)
@@ -173,6 +211,24 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Riwayat Ibnu 'Abbas & 'Ashim bin 'Umar bin Qatadah
 
 #asbabunnuzul #albaqarah89 #hidayah #anshar #tafsirquran #alquran #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Mengenal kebenaran belum tentu mau menerimanya 🤍 (Part 3/3)
+
+Para sahabat Anshar bercerita: "Dulu kami sering mendengar ancaman itu dari mereka. Itulah yang membuat kami cepat beriman, dan mendahului mereka mengikuti Rasulullah ﷺ."
+
+Pelajaran dari QS Al-Baqarah: 89:
+✅ Terima kebenaran dari mana pun datangnya
+✅ Ilmu harus disertai ketundukan
+✅ Hidayah itu anugerah, jangan disia-siakan
+
+Ikuti halaman ini supaya tidak ketinggalan kisah berikutnya 🔔
+Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
+📖 Riwayat Ibnu 'Abbas & 'Ashim bin 'Umar bin Qatadah
+
+#asbabunnuzul #albaqarah89 #hidayah #alquran #islam #santrilangit
 ```
 
 ### TikTok
