@@ -1,0 +1,192 @@
+{
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Ibnu Ishaq dari Ibnu 'Abbas (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali; Al-Wahidi, Asbab al-Nuzul): rombongan Nasrani Najran dan para pendeta Yahudi berselisih di hadapan Nabi; Rafi' bin Huraimilah dan seorang Nasrani Najran saling menafikan.",
+  "perlu_diperiksa": true,
+  "surah": 2,
+  "ayat": 113,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "Ibnu 'Abbas (Ibnu Ishaq); Al-Wahidi, Asbab al-Nuzul",
+  "qari": "",
+  "arab": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ ٱلنَّصَٰرَىٰ عَلَىٰ شَىْءٍۢ وَقَالَتِ ٱلنَّصَٰرَىٰ لَيْسَتِ ٱلْيَهُودُ عَلَىٰ شَىْءٍۢ وَهُمْ يَتْلُونَ ٱلْكِتَٰبَ ۗ كَذَٰلِكَ قَالَ ٱلَّذِينَ لَا يَعْلَمُونَ مِثْلَ قَوْلِهِمْ ۚ فَٱللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ ٱلْقِيَٰمَةِ فِيمَا كَانُوا۟ فِيهِ يَخْتَلِفُونَ",
+  "bacaan": {
+    "folder": "narasi/asbab-2-113",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
+  },
+  "arti": [
+    {
+      "kata": 0,
+      "isi": "Dan orang-orang Yahudi berkata: \"Orang-orang Nasrani itu *tidak mempunyai suatu pegangan*\","
+    },
+    {
+      "kata": 6,
+      "isi": "dan orang-orang Nasrani berkata: \"Orang-orang Yahudi *tidak mempunyai sesuatu pegangan*,\""
+    },
+    {
+      "kata": 12,
+      "isi": "padahal mereka (sama-sama) *membaca Al Kitab*."
+    },
+    {
+      "kata": 15,
+      "isi": "Demikian pula orang-orang yang tidak mengetahui, mengatakan seperti ucapan mereka itu."
+    },
+    {
+      "kata": 22,
+      "isi": "Maka *Allah akan mengadili* diantara mereka pada hari Kiamat, tentang apa-apa yang mereka berselisih padanya."
+    }
+  ],
+  "pelajaran": [
+    "Terima kebenaran",
+    "Ilmu butuh keadilan",
+    "Serahkan kepada Allah"
+  ],
+  "arab_penutup": "فَٱللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ ٱلْقِيَٰمَةِ",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-113/part-1.mp3",
+      "ekor": 1.2,
+      "kalimat": [
+        "Dua kelompok ahli kitab saling *menyalahkan*, di hadapan Nabi ﷺ.",
+        "Ini kisah turunnya Al-Baqarah *ayat 113*.",
+        "Suatu hari, rombongan *Nasrani Najran* datang menemui Nabi ﷺ di Madinah.",
+        "Para pendeta *Yahudi* Madinah pun datang menemui mereka.",
+        "Di hadapan Nabi ﷺ, mereka *berdebat* sengit.",
+        "*Rafi' bin Huraimilah* dari Yahudi berkata: \"Kalian tidak di atas *apa pun*!\"",
+        "Ia pun mengingkari Nabi *Isa* dan kitab *Injil*.",
+        "Seorang dari Najran membalas: \"Kalian pun tidak di atas *apa pun*!\"",
+        "Ia pun mengingkari Nabi *Musa* dan kitab *Taurat*.",
+        "Lalu, apa firman Allah? Simak di *part 2*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_debat_najran",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "lukis_najran_tiba",
+          "badge": "ROMBONGAN NAJRAN"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "lukis_datang_tua",
+          "badge": "PENDETA YAHUDI DATANG"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 4,
+          "latar": "lukis_debat_najran",
+          "badge": "PERDEBATAN"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 5,
+          "latar": "lukis_debat_yahudi",
+          "badge": "\"KALIAN TIDAK DI ATAS APA PUN\""
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 7,
+          "latar": "lukis_debat_nasrani",
+          "badge": "SALING MENAFIKAN"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 9,
+          "latar": "lukis_wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Firman Allah"
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-113/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 0,
+      "bacaan_kata": [
+        0,
+        30
+      ],
+      "ekor": 1.2,
+      "kalimat": [
+        "Maka Allah menurunkan ayat tentang *perselisihan* mereka.",
+        "Padahal mereka *sama-sama* membaca kitab, yang membenarkan Nabi Musa dan Nabi Isa.",
+        "Apa pelajarannya untuk kita? Simak di *part 3*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "lukis_wahyu_turun",
+          "badge": "QS AL-BAQARAH : 113",
+          "label_kartu": "QS AL-BAQARAH · AYAT 113"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "lukis_ruang_kitab",
+          "badge": "SAMA-SAMA MEMBACA KITAB"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 2,
+          "latar": "lukis_masjid",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Pelajaran untuk kita"
+        }
+      ]
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-113/part-3.mp3",
+      "ekor": 2.2,
+      "kalimat": [
+        "Setiap perselisihan, kelak Allah sendiri yang akan *mengadilinya*.",
+        "*Pertama*: jangan menolak kebenaran hanya karena *datang dari pihak lain*.",
+        "*Kedua*: berilmu belum tentu *adil*, jika hati dikuasai fanatisme.",
+        "*Ketiga*: saat berselisih, kembalikan kepada *Allah*, dan jaga lisan.",
+        "Kisah ini diriwayatkan dari *Ibnu 'Abbas*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_kabah_malam",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 1,
+          "latar": "lukis_masjid",
+          "badge": "QS AL-BAQARAH : 113",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "jenis": "penutup",
+          "dari": 4,
+          "latar": "lukis_kabah_malam",
+          "follow_dari": 5
+        }
+      ]
+    }
+  ]
+}

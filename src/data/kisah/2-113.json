@@ -1,0 +1,396 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Ibnu Ishaq dari Ibnu 'Abbas (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali; Al-Wahidi, Asbab al-Nuzul): rombongan Nasrani Najran dan para pendeta Yahudi berselisih di hadapan Nabi; Rafi' bin Huraimilah dan seorang Nasrani Najran saling menafikan.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 113,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "Ibnu 'Abbas (Ibnu Ishaq); Al-Wahidi, Asbab al-Nuzul",
+ "qari": "",
+ "arab": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ ٱلنَّصَٰرَىٰ عَلَىٰ شَىْءٍۢ وَقَالَتِ ٱلنَّصَٰرَىٰ لَيْسَتِ ٱلْيَهُودُ عَلَىٰ شَىْءٍۢ وَهُمْ يَتْلُونَ ٱلْكِتَٰبَ ۗ كَذَٰلِكَ قَالَ ٱلَّذِينَ لَا يَعْلَمُونَ مِثْلَ قَوْلِهِمْ ۚ فَٱللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ ٱلْقِيَٰمَةِ فِيمَا كَانُوا۟ فِيهِ يَخْتَلِفُونَ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "Dan orang-orang Yahudi berkata: \"Orang-orang Nasrani itu *tidak mempunyai suatu pegangan*\","
+  },
+  {
+   "kata": 6,
+   "isi": "dan orang-orang Nasrani berkata: \"Orang-orang Yahudi *tidak mempunyai sesuatu pegangan*,\""
+  },
+  {
+   "kata": 12,
+   "isi": "padahal mereka (sama-sama) *membaca Al Kitab*."
+  },
+  {
+   "kata": 15,
+   "isi": "Demikian pula orang-orang yang tidak mengetahui, mengatakan seperti ucapan mereka itu."
+  },
+  {
+   "kata": 22,
+   "isi": "Maka *Allah akan mengadili* diantara mereka pada hari Kiamat, tentang apa-apa yang mereka berselisih padanya."
+  }
+ ],
+ "pelajaran": [
+  "Terima kebenaran",
+  "Ilmu butuh keadilan",
+  "Serahkan kepada Allah"
+ ],
+ "arab_penutup": "فَٱللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ ٱلْقِيَٰمَةِ",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 48.56,
+   "rekaman": "narasi/asbab-2-113/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_debat_najran",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 10.73
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_najran_tiba",
+     "badge": "ROMBONGAN NAJRAN",
+     "mulai": 10.73,
+     "selesai": 17.57
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_datang_tua",
+     "badge": "PENDETA YAHUDI DATANG",
+     "mulai": 17.57,
+     "selesai": 21.45
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_debat_najran",
+     "badge": "PERDEBATAN",
+     "mulai": 21.45,
+     "selesai": 26.41
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_debat_yahudi",
+     "badge": "\"KALIAN TIDAK DI ATAS APA PUN\"",
+     "mulai": 26.41,
+     "selesai": 35.45
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_debat_nasrani",
+     "badge": "SALING MENAFIKAN",
+     "mulai": 35.45,
+     "selesai": 43.6
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Firman Allah",
+     "mulai": 43.6,
+     "selesai": 48.56
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 6.17,
+     "isi": "Dua kelompok ahli kitab saling *menyalahkan*, di hadapan Nabi ﷺ.",
+     "lama_ucap": 5.04
+    },
+    {
+     "mulai": 6.17,
+     "selesai": 10.73,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 113*.",
+     "lama_ucap": 3.36
+    },
+    {
+     "mulai": 10.73,
+     "selesai": 17.57,
+     "isi": "Suatu hari, rombongan *Nasrani Najran* datang menemui Nabi ﷺ di Madinah.",
+     "lama_ucap": 5.76
+    },
+    {
+     "mulai": 17.57,
+     "selesai": 21.45,
+     "isi": "Para pendeta *Yahudi* Madinah pun datang menemui mereka.",
+     "lama_ucap": 2.92
+    },
+    {
+     "mulai": 21.45,
+     "selesai": 26.41,
+     "isi": "Di hadapan Nabi ﷺ, mereka *berdebat* sengit.",
+     "lama_ucap": 4.0
+    },
+    {
+     "mulai": 26.41,
+     "selesai": 31.93,
+     "isi": "*Rafi' bin Huraimilah* dari Yahudi berkata: \"Kalian tidak di atas *apa pun*!\"",
+     "lama_ucap": 4.72
+    },
+    {
+     "mulai": 31.93,
+     "selesai": 35.45,
+     "isi": "Ia pun mengingkari Nabi *Isa* dan kitab *Injil*.",
+     "lama_ucap": 2.64
+    },
+    {
+     "mulai": 35.45,
+     "selesai": 40.25,
+     "isi": "Seorang dari Najran membalas: \"Kalian pun tidak di atas *apa pun*!\"",
+     "lama_ucap": 4.08
+    },
+    {
+     "mulai": 40.25,
+     "selesai": 43.6,
+     "isi": "Ia pun mengingkari Nabi *Musa* dan kitab *Taurat*.",
+     "lama_ucap": 2.64
+    },
+    {
+     "mulai": 43.6,
+     "selesai": 48.56,
+     "isi": "Lalu, apa firman Allah? Simak di *part 2*.",
+     "lama_ucap": 3.61
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 50.51,
+   "rekaman": "narasi/asbab-2-113/part-2.mp3",
+   "bacaan": {
+    "mulai": 8.16,
+    "selesai": 38.37,
+    "kata": [
+     8.21,
+     9.19,
+     10.17,
+     11.15,
+     12.13,
+     13.11,
+     14.75,
+     15.6,
+     16.46,
+     17.32,
+     18.18,
+     19.03,
+     20.99,
+     22.17,
+     23.35,
+     25.63,
+     26.29,
+     26.96,
+     27.63,
+     28.29,
+     28.96,
+     29.62,
+     31.32,
+     32.1,
+     32.89,
+     33.67,
+     34.45,
+     35.24,
+     36.02,
+     36.8,
+     37.59
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 30,
+    "adegan_mulai": 4.18,
+    "terjemah": [
+     [
+      4.61,
+      6.89
+     ],
+     [
+      8.21,
+      14.09
+     ],
+     [
+      14.75,
+      19.89
+     ],
+     [
+      20.99,
+      24.53
+     ],
+     [
+      25.63,
+      30.29
+     ],
+     [
+      31.32,
+      38.37
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 4.18
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis_wahyu_turun",
+     "badge": "QS AL-BAQARAH : 113",
+     "label_kartu": "QS AL-BAQARAH · AYAT 113",
+     "mulai": 4.18,
+     "selesai": 39.4
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_ruang_kitab",
+     "badge": "SAMA-SAMA MEMBACA KITAB",
+     "mulai": 39.4,
+     "selesai": 45.86
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_masjid",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 45.86,
+     "selesai": 50.51
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.18,
+     "isi": "Maka Allah menurunkan ayat tentang *perselisihan* mereka.",
+     "lama_ucap": 3.32
+    },
+    {
+     "mulai": 4.51,
+     "selesai": 8.11,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.28
+    },
+    {
+     "mulai": 8.11,
+     "selesai": 14.65,
+     "isi": "Dan orang-orang Yahudi berkata: \"Orang-orang Nasrani itu *tidak mempunyai suatu pegangan*\",",
+     "lama_ucap": 5.88
+    },
+    {
+     "mulai": 14.65,
+     "selesai": 20.89,
+     "isi": "dan orang-orang Nasrani berkata: \"Orang-orang Yahudi *tidak mempunyai sesuatu pegangan*,\"",
+     "lama_ucap": 5.14
+    },
+    {
+     "mulai": 20.89,
+     "selesai": 25.53,
+     "isi": "padahal mereka (sama-sama) *membaca Al Kitab*.",
+     "lama_ucap": 3.54
+    },
+    {
+     "mulai": 25.53,
+     "selesai": 31.22,
+     "isi": "Demikian pula orang-orang yang tidak mengetahui, mengatakan seperti ucapan mereka itu.",
+     "lama_ucap": 4.66
+    },
+    {
+     "mulai": 31.22,
+     "selesai": 38.97,
+     "isi": "Maka *Allah akan mengadili* diantara mereka pada hari Kiamat, tentang apa-apa yang mereka berselisih padanya.",
+     "lama_ucap": 7.05
+    },
+    {
+     "mulai": 39.4,
+     "selesai": 45.86,
+     "isi": "Padahal mereka *sama-sama* membaca kitab, yang membenarkan Nabi Musa dan Nabi Isa.",
+     "lama_ucap": 5.36
+    },
+    {
+     "mulai": 45.86,
+     "selesai": 50.51,
+     "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
+     "lama_ucap": 3.3
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 35.64,
+   "rekaman": "narasi/asbab-2-113/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_kabah_malam",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 5.13
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_masjid",
+     "badge": "QS AL-BAQARAH : 113",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 5.13,
+     "selesai": 23.53,
+     "ceklis_mulai": [
+      5.13,
+      10.81,
+      17.05
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis_kabah_malam",
+     "mulai": 23.53,
+     "selesai": 35.64,
+     "follow_mulai": 30.25
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 5.13,
+     "isi": "Setiap perselisihan, kelak Allah sendiri yang akan *mengadilinya*.",
+     "lama_ucap": 3.96
+    },
+    {
+     "mulai": 5.13,
+     "selesai": 10.81,
+     "isi": "*Pertama*: jangan menolak kebenaran hanya karena *datang dari pihak lain*.",
+     "lama_ucap": 4.59
+    },
+    {
+     "mulai": 10.81,
+     "selesai": 17.05,
+     "isi": "*Kedua*: berilmu belum tentu *adil*, jika hati dikuasai fanatisme.",
+     "lama_ucap": 5.08
+    },
+    {
+     "mulai": 17.05,
+     "selesai": 23.53,
+     "isi": "*Ketiga*: saat berselisih, kembalikan kepada *Allah*, dan jaga lisan.",
+     "lama_ucap": 5.47
+    },
+    {
+     "mulai": 23.53,
+     "selesai": 30.25,
+     "isi": "Kisah ini diriwayatkan dari *Ibnu 'Abbas*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
+     "lama_ucap": 5.56
+    },
+    {
+     "mulai": 30.25,
+     "selesai": 35.64,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 3.04
+    }
+   ]
+  }
+ ]
+}

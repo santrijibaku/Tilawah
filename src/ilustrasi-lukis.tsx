@@ -10,6 +10,7 @@ import infoJalan from '../public/latar-ai/jalan/info.json';
 import infoJalanTua from '../public/latar-ai/jalan-tua/info.json';
 import infoWarga from '../public/latar-ai/warga/info.json';
 import infoBerbisik from '../public/latar-ai/berbisik/info.json';
+import infoNajran from '../public/latar-ai/najran/info.json';
 
 // Ilustrasi "lukis": latar lukisan AI + tokoh sprite lukisan yang dianimasikan per frame.
 // Adab: Rasulullah ﷺ dan Jibril hanya berupa cahaya; sahabat yang disebut namanya tidak digambarkan;
@@ -38,6 +39,8 @@ const WARGA: Lembar = {folder: 'warga', info: infoWarga};
 // Berbisik: 0 berbisik (hadap kanan), 1 menutup mulut tertawa (hadap kiri), 2 tertawa tertahan (hadap kiri),
 // 3 bersedekap (hadap kanan), 4 berdiri (hadap kanan)
 const BISIK: Lembar = {folder: 'berbisik', info: infoBerbisik};
+// Rombongan Nasrani Najran (semua menghadap kiri): 0 bicara, 1 bersedekap, 2 menunjuk, 3 tangan tertaut, 4 tangan di dada
+const NAJRAN: Lembar = {folder: 'najran', info: infoNajran};
 
 type Gambar = {l: Lembar; i: number};
 
@@ -586,6 +589,46 @@ const AdeganDatang: React.FC<{durasi: number; redup?: boolean; tua?: boolean}> =
   );
 };
 
+/* ---------- Adegan kisah QS Al-Baqarah 113 ---------- */
+
+// Rombongan Najran tiba di pinggiran Madinah, unta beristirahat di belakang
+const AdeganNajranTiba: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="pinggir-madinah" durasi={durasi} redup={redup} zoom={[1.08, 1.0]} titik="50% 65%">
+    <Cahaya x={860} y={560} r={480} warna="#FFC978" kuat={0.35} />
+    <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={560} y={1190} skala={0.4} jangkar="tengah" tunda={17} />
+    <TokohUrutan urutan={[{g: {l: NAJRAN, i: 4}, mulai: 0}]} x={870} y={1205} skala={0.42} jangkar="tengah" tunda={41} />
+    <TokohUrutan urutan={[{g: {l: NAJRAN, i: 3}, mulai: 0}, {g: {l: NAJRAN, i: 0}, mulai: 70}]} x={340} y={1240} skala={0.48} jangkar="tengah" />
+    <Butiran jumlah={16} atas={650} bawah={1250} warna="#FFE0B0" />
+  </Panggung>
+);
+
+// Perdebatan di hadapan Nabi ﷺ (cahaya di tengah belakang): Yahudi di kiri, Najran di kanan
+const AdeganDebatNajran: React.FC<{durasi: number; redup?: boolean; giliran: 'keduanya' | 'yahudi' | 'nasrani'}> = ({durasi, redup, giliran}) => {
+  const f = useCurrentFrame();
+  const putaran = 54;
+  const yahudiBicara = giliran === 'yahudi' || (giliran === 'keduanya' && Math.floor(f / putaran) % 2 === 0);
+  const nasraniBicara = giliran === 'nasrani' || (giliran === 'keduanya' && !yahudiBicara);
+  const urutNajran: {g: Gambar; mulai: number}[] = [];
+  if (giliran === 'keduanya') {
+    for (let t = 0; t < durasi + putaran; t += putaran * 2) {
+      urutNajran.push({g: {l: NAJRAN, i: 3}, mulai: t});
+      urutNajran.push({g: {l: NAJRAN, i: 2}, mulai: t + putaran});
+    }
+  } else urutNajran.push({g: {l: NAJRAN, i: giliran === 'nasrani' ? 0 : 3}, mulai: 0});
+  return (
+    <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.02, 1.08]} titik="50% 60%">
+      <Cahaya x={540} y={930} r={430} warna="#FFD58A" kuat={0.8} denyut={0.06} />
+      <Sinar x={540} y={930} r={480} warna="#FFE9B8" kuat={0.45} />
+      <Cahaya x={540} y={930} r={140} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}]} x={110} y={1200} skala={0.42} jangkar="tengah" tunda={13} />
+      <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={985} y={1200} skala={0.42} jangkar="tengah" tunda={29} />
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={300} y={1240} skala={0.48} jangkar="tengah" cermin bicara={yahudiBicara} />
+      <TokohUrutan urutan={urutNajran} x={790} y={1240} skala={0.48} jangkar="tengah" bicara={nasraniBicara} />
+      <Butiran jumlah={16} atas={600} bawah={1250} warna="#FFEBC0" />
+    </Panggung>
+  );
+};
+
 /* ---------- Adegan kisah QS Al-Baqarah 142 ---------- */
 
 // Kabar dibawa: seorang lelaki (tanpa nama, wajah tertutup bayangan) berjalan menuju masjid
@@ -668,6 +711,14 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganDatang durasi={durasi} redup={redup} />;
     case 'lukis_datang_tua':
       return <AdeganDatang durasi={durasi} redup={redup} tua />;
+    case 'lukis_najran_tiba':
+      return <AdeganNajranTiba durasi={durasi} redup={redup} />;
+    case 'lukis_debat_najran':
+      return <AdeganDebatNajran durasi={durasi} redup={redup} giliran="keduanya" />;
+    case 'lukis_debat_yahudi':
+      return <AdeganDebatNajran durasi={durasi} redup={redup} giliran="yahudi" />;
+    case 'lukis_debat_nasrani':
+      return <AdeganDebatNajran durasi={durasi} redup={redup} giliran="nasrani" />;
     case 'lukis_kabar_dibawa':
       return <AdeganKabarDibawa durasi={durasi} redup={redup} />;
     case 'lukis_pasar':
