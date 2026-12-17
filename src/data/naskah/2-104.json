@@ -1,0 +1,175 @@
+{
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: 'Atha' bin Abi Rabah (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali): 'raa'ina' adalah bahasa kaum Anshar di masa jahiliyah. Bagian pemelintiran kata oleh sebagian Yahudi dari riwayat Al-Wahidi (Ibnu 'Abbas via 'Atha'), dikuatkan QS An-Nisa: 46. Nama Sa'd bin 'Ubadah dalam riwayat Al-Wahidi tidak dipakai.",
+  "perlu_diperiksa": true,
+  "surah": 2,
+  "ayat": 104,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "'Atha' bin Abi Rabah; Al-Wahidi, Asbab al-Nuzul",
+  "qari": "",
+  "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقُولُوا۟ رَٰعِنَا وَقُولُوا۟ ٱنظُرْنَا وَٱسْمَعُوا۟ ۗ وَلِلْكَٰفِرِينَ عَذَابٌ أَلِيمٌۭ",
+  "bacaan": {
+    "folder": "narasi/asbab-2-104",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
+  },
+  "arti": [
+    {
+      "kata": 0,
+      "isi": "Hai orang-orang yang beriman,"
+    },
+    {
+      "kata": 3,
+      "isi": "janganlah kamu katakan (kepada Muhammad): \"*Raa'ina*\","
+    },
+    {
+      "kata": 6,
+      "isi": "tetapi katakanlah: \"*Unzhurna*\", dan \"*dengarlah*\"."
+    },
+    {
+      "kata": 9,
+      "isi": "Dan bagi orang-orang yang kafir *siksaan yang pedih*."
+    }
+  ],
+  "pelajaran": [
+    "Jaga adab dalam berbicara",
+    "Pilih kata yang jelas",
+    "Dengarkan baik-baik"
+  ],
+  "arab_penutup": "وَقُولُوا۟ ٱنظُرْنَا وَٱسْمَعُوا۟",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-104/part-1.mp3",
+      "ekor": 1.2,
+      "kalimat": [
+        "Satu kata yang biasa diucapkan, tapi Allah *melarangnya*.",
+        "Ini kisah turunnya Al-Baqarah *ayat 104*.",
+        "Di Madinah, para sahabat biasa berkata kepada Nabi ﷺ: \"*Raa'ina*.\"",
+        "Maksudnya baik: \"*Perhatikanlah kami*,\" agar beliau menjelaskan pelan-pelan.",
+        "Kata itu sudah lama dipakai orang *Anshar*, sejak sebelum Islam.",
+        "Tapi, sebagian orang Yahudi saat itu *memelintir* ucapannya.",
+        "Dalam lidah mereka, kata itu bisa bermakna *ejekan*.",
+        "Allah menyebut perbuatan ini dalam *surah An-Nisa ayat 46*.",
+        "Lalu, apa yang Allah *perintahkan*? Simak di *part 2*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_majelis",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "lukis_majelis",
+          "badge": "\"RAA'INA\""
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 4,
+          "latar": "lukis_yatsrib",
+          "badge": "BAHASA ANSHAR"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 5,
+          "latar": "lukis_tanya_nabi",
+          "badge": "KATA DIPELINTIR"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 7,
+          "latar": "lukis_ruang_kitab",
+          "badge": "QS AN-NISA : 46"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 8,
+          "latar": "lukis_wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Perintah Allah"
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-104/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 1,
+      "bacaan_kata": [
+        0,
+        11
+      ],
+      "ekor": 1.2,
+      "kalimat": [
+        "Maka Allah melarang orang beriman memakai *kata itu*.",
+        "Gantinya, ucapkan kata yang *tidak bisa disalahartikan*.",
+        "Apa pelajarannya untuk kita? Simak di *part 3*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "lukis_wahyu_turun",
+          "badge": "QS AL-BAQARAH : 104",
+          "label_kartu": "QS AL-BAQARAH · AYAT 104"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 2,
+          "latar": "lukis_masjid",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Pelajaran untuk kita"
+        }
+      ]
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-104/part-3.mp3",
+      "ekor": 2.2,
+      "kalimat": [
+        "Allah menjaga *kehormatan* Nabi-Nya, sampai pada *pilihan kata*.",
+        "*Pertama*: jaga *adab* dalam berbicara, terutama kepada yang dimuliakan.",
+        "*Kedua*: pilih kata yang *jelas*, yang tidak bisa diplesetkan.",
+        "*Ketiga*: *dengarkan* baik-baik, seperti perintah ayat ini.",
+        "Kisah ini diriwayatkan dari *'Atha' bin Abi Rabah*, dan dibahas *Al-Wahidi* dalam *Asbabun Nuzul*.",
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_majelis",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 1,
+          "latar": "lukis_masjid",
+          "badge": "QS AL-BAQARAH : 104",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "jenis": "penutup",
+          "dari": 4,
+          "latar": "lukis_kabah_malam",
+          "follow_dari": 5
+        }
+      ]
+    }
+  ]
+}

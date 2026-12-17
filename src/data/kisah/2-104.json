@@ -1,0 +1,343 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: 'Atha' bin Abi Rabah (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali): 'raa'ina' adalah bahasa kaum Anshar di masa jahiliyah. Bagian pemelintiran kata oleh sebagian Yahudi dari riwayat Al-Wahidi (Ibnu 'Abbas via 'Atha'), dikuatkan QS An-Nisa: 46. Nama Sa'd bin 'Ubadah dalam riwayat Al-Wahidi tidak dipakai.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 104,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "'Atha' bin Abi Rabah; Al-Wahidi, Asbab al-Nuzul",
+ "qari": "",
+ "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقُولُوا۟ رَٰعِنَا وَقُولُوا۟ ٱنظُرْنَا وَٱسْمَعُوا۟ ۗ وَلِلْكَٰفِرِينَ عَذَابٌ أَلِيمٌۭ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "Hai orang-orang yang beriman,"
+  },
+  {
+   "kata": 3,
+   "isi": "janganlah kamu katakan (kepada Muhammad): \"*Raa'ina*\","
+  },
+  {
+   "kata": 6,
+   "isi": "tetapi katakanlah: \"*Unzhurna*\", dan \"*dengarlah*\"."
+  },
+  {
+   "kata": 9,
+   "isi": "Dan bagi orang-orang yang kafir *siksaan yang pedih*."
+  }
+ ],
+ "pelajaran": [
+  "Jaga adab dalam berbicara",
+  "Pilih kata yang jelas",
+  "Dengarkan baik-baik"
+ ],
+ "arab_penutup": "وَقُولُوا۟ ٱنظُرْنَا وَٱسْمَعُوا۟",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 44.48,
+   "rekaman": "narasi/asbab-2-104/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_majelis",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 9.45
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_majelis",
+     "badge": "\"RAA'INA\"",
+     "mulai": 9.45,
+     "selesai": 22.09
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_yatsrib",
+     "badge": "BAHASA ANSHAR",
+     "mulai": 22.09,
+     "selesai": 26.48
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_tanya_nabi",
+     "badge": "KATA DIPELINTIR",
+     "mulai": 26.48,
+     "selesai": 34.89
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_ruang_kitab",
+     "badge": "QS AN-NISA : 46",
+     "mulai": 34.89,
+     "selesai": 39.65
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Perintah Allah",
+     "mulai": 39.65,
+     "selesai": 44.48
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 5.21,
+     "isi": "Satu kata yang biasa diucapkan, tapi Allah *melarangnya*.",
+     "lama_ucap": 4.1
+    },
+    {
+     "mulai": 5.21,
+     "selesai": 9.45,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 104*.",
+     "lama_ucap": 3.04
+    },
+    {
+     "mulai": 9.45,
+     "selesai": 16.25,
+     "isi": "Di Madinah, para sahabat biasa berkata kepada Nabi ﷺ: \"*Raa'ina*.\"",
+     "lama_ucap": 5.84
+    },
+    {
+     "mulai": 16.25,
+     "selesai": 22.09,
+     "isi": "Maksudnya baik: \"*Perhatikanlah kami*,\" agar beliau menjelaskan pelan-pelan.",
+     "lama_ucap": 4.96
+    },
+    {
+     "mulai": 22.09,
+     "selesai": 26.48,
+     "isi": "Kata itu sudah lama dipakai orang *Anshar*, sejak sebelum Islam.",
+     "lama_ucap": 3.68
+    },
+    {
+     "mulai": 26.48,
+     "selesai": 30.89,
+     "isi": "Tapi, sebagian orang Yahudi saat itu *memelintir* ucapannya.",
+     "lama_ucap": 3.78
+    },
+    {
+     "mulai": 30.89,
+     "selesai": 34.89,
+     "isi": "Dalam lidah mereka, kata itu bisa bermakna *ejekan*.",
+     "lama_ucap": 3.2
+    },
+    {
+     "mulai": 34.89,
+     "selesai": 39.65,
+     "isi": "Allah menyebut perbuatan ini dalam *surah An-Nisa ayat 46*.",
+     "lama_ucap": 3.92
+    },
+    {
+     "mulai": 39.65,
+     "selesai": 44.48,
+     "isi": "Lalu, apa yang Allah *perintahkan*? Simak di *part 2*.",
+     "lama_ucap": 3.48
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 34.82,
+   "rekaman": "narasi/asbab-2-104/part-2.mp3",
+   "bacaan": {
+    "mulai": 12.74,
+    "selesai": 29.27,
+    "kata": [
+     12.79,
+     13.34,
+     13.88,
+     15.59,
+     16.79,
+     17.99,
+     20.12,
+     21.54,
+     22.97,
+     25.59,
+     26.82,
+     28.04
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 11,
+    "adegan_mulai": 8.6,
+    "terjemah": [
+     [
+      9.22,
+      11.47
+     ],
+     [
+      12.79,
+      14.43
+     ],
+     [
+      15.59,
+      19.19
+     ],
+     [
+      20.12,
+      24.39
+     ],
+     [
+      25.59,
+      29.27
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 8.6
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis_wahyu_turun",
+     "badge": "QS AL-BAQARAH : 104",
+     "label_kartu": "QS AL-BAQARAH · AYAT 104",
+     "mulai": 8.6,
+     "selesai": 30.27
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_masjid",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 30.27,
+     "selesai": 34.82
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.09,
+     "isi": "Maka Allah melarang orang beriman memakai *kata itu*.",
+     "lama_ucap": 3.2
+    },
+    {
+     "mulai": 4.09,
+     "selesai": 8.6,
+     "isi": "Gantinya, ucapkan kata yang *tidak bisa disalahartikan*.",
+     "lama_ucap": 3.76
+    },
+    {
+     "mulai": 9.12,
+     "selesai": 12.69,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.25
+    },
+    {
+     "mulai": 12.69,
+     "selesai": 15.49,
+     "isi": "Hai orang-orang yang beriman,",
+     "lama_ucap": 1.64
+    },
+    {
+     "mulai": 15.49,
+     "selesai": 20.02,
+     "isi": "janganlah kamu katakan (kepada Muhammad): \"*Raa'ina*\",",
+     "lama_ucap": 3.6
+    },
+    {
+     "mulai": 20.02,
+     "selesai": 25.49,
+     "isi": "tetapi katakanlah: \"*Unzhurna*\", dan \"*dengarlah*\".",
+     "lama_ucap": 4.27
+    },
+    {
+     "mulai": 25.49,
+     "selesai": 29.87,
+     "isi": "Dan bagi orang-orang yang kafir *siksaan yang pedih*.",
+     "lama_ucap": 3.68
+    },
+    {
+     "mulai": 30.27,
+     "selesai": 34.82,
+     "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
+     "lama_ucap": 3.2
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 33.72,
+   "rekaman": "narasi/asbab-2-104/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_majelis",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 5.45
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_masjid",
+     "badge": "QS AL-BAQARAH : 104",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 5.45,
+     "selesai": 21.49,
+     "ceklis_mulai": [
+      5.45,
+      11.49,
+      16.53
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis_kabah_malam",
+     "mulai": 21.49,
+     "selesai": 33.72,
+     "follow_mulai": 28.61
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 5.45,
+     "isi": "Allah menjaga *kehormatan* Nabi-Nya, sampai pada *pilihan kata*.",
+     "lama_ucap": 4.32
+    },
+    {
+     "mulai": 5.45,
+     "selesai": 11.49,
+     "isi": "*Pertama*: jaga *adab* dalam berbicara, terutama kepada yang dimuliakan.",
+     "lama_ucap": 5.04
+    },
+    {
+     "mulai": 11.49,
+     "selesai": 16.53,
+     "isi": "*Kedua*: pilih kata yang *jelas*, yang tidak bisa diplesetkan.",
+     "lama_ucap": 4.2
+    },
+    {
+     "mulai": 16.53,
+     "selesai": 21.49,
+     "isi": "*Ketiga*: *dengarkan* baik-baik, seperti perintah ayat ini.",
+     "lama_ucap": 3.96
+    },
+    {
+     "mulai": 21.49,
+     "selesai": 28.61,
+     "isi": "Kisah ini diriwayatkan dari *'Atha' bin Abi Rabah*, dan dibahas *Al-Wahidi* dalam *Asbabun Nuzul*.",
+     "lama_ucap": 6.04
+    },
+    {
+     "mulai": 28.61,
+     "selesai": 33.72,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 2.76
+    }
+   ]
+  }
+ ]
+}
