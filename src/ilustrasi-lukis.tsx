@@ -185,15 +185,26 @@ const Pejalan: React.FC<{
 }> = ({l, x0, y, skala, mulai = 0, arah = 1, perGambar = 4, majuPerGambar = 34, opacity: opasitas = 1, fase = 0, debu = true, selesai}) => {
   const fNyata = useCurrentFrame() - mulai;
   if (fNyata < 0) return null;
-  // berhenti: posisi dibekukan di frame `selesai`, lalu memudar (diganti pose berdiri)
-  const f = selesai !== undefined ? Math.min(fNyata, selesai) : fNyata;
-  const opacity = selesai !== undefined ? opasitas * interpolate(fNyata, [selesai, selesai + 8], [1, 0], klem) : opasitas;
-  if (opacity <= 0) return null;
+  // berhenti: tokoh yang sama berhenti tepat pada pose kaki merapat (gambar tersempit), lalu diam bernapas
+  const berdiri = l.info.map((d, i) => [d.w, i]).sort((a, b) => a[0] - b[0]).slice(0, 2).map((x) => x[1]);
+  let henti = selesai;
+  if (henti !== undefined) {
+    for (let t = henti; t < henti + 8 * perGambar; t++) {
+      const i = (((Math.floor(t / perGambar) + fase) % 8) + 8) % 8;
+      if (berdiri.includes(i)) { henti = t; break; }
+    }
+  }
+  const diam = henti !== undefined && fNyata >= henti;
+  const f = diam ? (henti as number) : fNyata;
+  const opacity = opasitas;
   const v = (majuPerGambar * skala) / perGambar;
   const langkahKe = Math.floor(f / perGambar) + fase;
   const idx = ((langkahKe % 8) + 8) % 8;
   const x = x0 + arah * v * f;
   const cermin = arah < 0;
+  const fDiam = diam ? fNyata - (henti as number) : 0;
+  const goyang = diam ? 0.5 * Math.sin(fDiam / 31) * Math.min(1, fDiam / 20) : 0;
+  const napas = diam ? 1 + 0.008 * Math.sin(fDiam / 13) : 1;
   // posisi kaki depan (yang baru mendarat) pada gambar kontak 0 dan 4, di koordinat layar
   const kakiDepan = (i: number, xKepala: number) => {
     const d = l.info[i];
@@ -217,7 +228,9 @@ const Pejalan: React.FC<{
     <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, opacity}}>
       <BayanganTanah x={x} y={y} lebar={300 * skala} opacity={0.3} />
       {debuAktif.map((d, k) => <Debu key={k} x={d.x} y={y} umur={d.umur} skala={skala} />)}
-      <Sprite g={{l, i: idx}} x={x} y={y} skala={skala} jangkar="kepala" cermin={cermin} />
+      <div style={{position: 'absolute', inset: 0, transformOrigin: `${x}px ${y}px`, transform: `rotate(${goyang}deg) scaleY(${napas})`}}>
+        <Sprite g={{l, i: idx}} x={x} y={y} skala={skala} jangkar="kepala" cermin={cermin} />
+      </div>
     </div>
   );
 };
@@ -556,34 +569,18 @@ const AdeganBerpalingCahaya: React.FC<{durasi: number; redup?: boolean}> = ({dur
 };
 
 // Rombongan datang menghadap Nabi ﷺ (cahaya di kiri): berjalan dari kanan, lalu berhenti dan bertanya
-const Berhenti: React.FC<{dari: number; children: React.ReactNode}> = ({dari, children}) => {
-  const f = useCurrentFrame();
-  const o = interpolate(f, [dari, dari + 8], [0, 1], klem);
-  return o <= 0 ? null : <div style={{position: 'absolute', inset: 0, opacity: o}}>{children}</div>;
-};
-
 const AdeganDatang: React.FC<{durasi: number; redup?: boolean; tua?: boolean}> = ({durasi, redup, tua}) => {
   const l = tua ? JALAN_TUA : JALAN;
   const maju = tua ? 30 : 38;
   const henti = Math.round(Math.min(tua ? 140 : 120, durasi * 0.55));
-  const posisi = (x0: number, s: number, lama: number) => x0 - ((maju * s) / 4) * lama;
-  const xDepan = posisi(1160, 0.48, henti);
-  const xBelakang = posisi(1180, 0.4, henti - 10);
-  // tinggi sosok pose berdiri disamakan dengan sosok berjalan
-  const k = tua ? 1 / 1.26 : 0.88;
+  const geserMasuk = durasi < 150 ? 120 : 0; // adegan pendek: tokoh mulai lebih dekat
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.05]} geser={[8, -8]}>
       <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.85} denyut={0.06} />
       <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.5} />
       <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
-      <Pejalan l={l} x0={1180} arah={-1} y={1190} skala={0.4} majuPerGambar={maju} fase={3} mulai={10} selesai={henti - 10} />
-      <Berhenti dari={henti}>
-        <TokohUrutan urutan={[{g: tua ? {l: DEBAT, i: 1} : {l: WARGA, i: 1}, mulai: 0}]} x={xBelakang} y={1190} skala={0.4 * k} jangkar="tengah" />
-      </Berhenti>
-      <Pejalan l={l} x0={1160} arah={-1} y={1225} skala={0.48} majuPerGambar={maju} fase={0} selesai={henti} />
-      <Berhenti dari={henti}>
-        <TokohUrutan urutan={[{g: tua ? {l: DEBAT, i: 0} : {l: WARGA, i: 0}, mulai: 0}]} x={xDepan} y={1225} skala={0.48 * k} jangkar="tengah" cermin={!tua} bicara />
-      </Berhenti>
+      <Pejalan l={l} x0={1180 - geserMasuk} arah={-1} y={1190} skala={0.4} majuPerGambar={maju} fase={3} mulai={10} selesai={henti - 10} />
+      <Pejalan l={l} x0={1160 - geserMasuk} arah={-1} y={1225} skala={0.48} majuPerGambar={maju} fase={0} selesai={henti} />
       <Butiran jumlah={18} atas={600} bawah={1250} warna="#FFEBC0" />
     </Panggung>
   );
@@ -612,7 +609,7 @@ const AdeganDebatNajran: React.FC<{durasi: number; redup?: boolean; giliran: 'ke
   if (giliran === 'keduanya') {
     for (let t = 0; t < durasi + putaran; t += putaran * 2) {
       urutNajran.push({g: {l: NAJRAN, i: 3}, mulai: t});
-      urutNajran.push({g: {l: NAJRAN, i: 2}, mulai: t + putaran});
+      urutNajran.push({g: {l: NAJRAN, i: 0}, mulai: t + putaran});
     }
   } else urutNajran.push({g: {l: NAJRAN, i: giliran === 'nasrani' ? 0 : 3}, mulai: 0});
   return (
