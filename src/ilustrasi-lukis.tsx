@@ -6,6 +6,10 @@ import infoShalat1 from '../public/latar-ai/shalat-1/info.json';
 import infoShalat2 from '../public/latar-ai/shalat-2/info.json';
 import infoShalat3 from '../public/latar-ai/shalat-3/info.json';
 import infoBerdebat from '../public/latar-ai/berdebat/info.json';
+import infoJalan from '../public/latar-ai/jalan/info.json';
+import infoJalanTua from '../public/latar-ai/jalan-tua/info.json';
+import infoWarga from '../public/latar-ai/warga/info.json';
+import infoBerbisik from '../public/latar-ai/berbisik/info.json';
 
 // Ilustrasi "lukis": latar lukisan AI + tokoh sprite lukisan yang dianimasikan per frame.
 // Adab: Rasulullah ﷺ dan Jibril hanya berupa cahaya; sahabat yang disebut namanya tidak digambarkan;
@@ -14,7 +18,8 @@ import infoBerdebat from '../public/latar-ai/berdebat/info.json';
 
 const klem = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-type Info = {w: number; h: number; kepala: number; tumit: number; kanan: number};
+// kontak: rentang x (piksel gambar) bagian tokoh yang menyentuh tanah (dihitung scripts/kontak.py)
+type Info = {w: number; h: number; kepala: number; tumit?: number; kanan?: number; kontak?: number[][]};
 type Lembar = {folder: string; info: Info[]};
 
 const MAJELIS: Lembar = {folder: 'majelis', info: infoMajelis};
@@ -25,6 +30,14 @@ const S3: Lembar = {folder: 'shalat-3', info: infoShalat3};
 // 0: ahli kitab berbicara (hadap kiri), 1: tokoh tua bersedekap (hadap kiri), 2: tokoh tua berbalik pergi,
 // 3: lelaki Arab menjelaskan (hadap kanan), 4: lelaki Arab mendengarkan (hadap kanan)
 const DEBAT: Lembar = {folder: 'berdebat', info: infoBerdebat};
+// Siklus jalan 8 gambar, hadap kanan: lelaki Arab (baju putih) dan tokoh tua (jubah cokelat, kain kepala abu-abu)
+const JALAN: Lembar = {folder: 'jalan', info: infoJalan as Info[]};
+const JALAN_TUA: Lembar = {folder: 'jalan-tua', info: infoJalanTua};
+// Warga pasar: 0 bicara (hadap kanan), 1 mendengar (hadap kiri), 2 pedagang kurma, 3 pembawa kendi (hadap kiri), 4 tua bertongkat
+const WARGA: Lembar = {folder: 'warga', info: infoWarga};
+// Berbisik: 0 berbisik (hadap kanan), 1 menutup mulut tertawa (hadap kiri), 2 tertawa tertahan (hadap kiri),
+// 3 bersedekap (hadap kanan), 4 berdiri (hadap kanan)
+const BISIK: Lembar = {folder: 'berbisik', info: infoBerbisik};
 
 type Gambar = {l: Lembar; i: number};
 
@@ -54,21 +67,47 @@ const Panggung: React.FC<{
 
 /* ---------- Tokoh sprite ---------- */
 
-const Sprite: React.FC<{g: Gambar; x: number; y: number; skala: number; jangkar?: 'tumit' | 'tengah'; opacity?: number; cermin?: boolean}> = ({
-  g, x, y, skala, jangkar = 'tumit', opacity = 1, cermin,
-}) => {
-  const d = g.l.info[g.i];
-  const ax = jangkar === 'tumit' ? d.tumit : (d.tumit + d.kanan) / 2;
-  const kiri = cermin ? x - (d.w - ax) * skala : x - ax * skala;
+type Jangkar = 'tumit' | 'tengah' | 'kepala';
+
+const titikJangkar = (d: Info, jangkar: Jangkar) =>
+  jangkar === 'kepala' ? d.kepala : jangkar === 'tumit' ? (d.tumit ?? 0) : ((d.tumit ?? 0) + (d.kanan ?? d.w)) / 2;
+
+// Bayangan kontak: gelap pekat & sempit tepat di bawah telapak kaki, supaya tokoh terasa menapak tanah
+const BayanganKontak: React.FC<{x0: number; x1: number; y: number; skala: number; opacity?: number}> = ({x0, x1, y, skala, opacity = 1}) => {
+  const lebar = Math.abs(x1 - x0);
+  const pad = lebar * 0.18 + 10 * skala;
+  const tinggi = Math.max(9, 26 * skala);
   return (
-    <Img
-      src={staticFile(`latar-ai/${g.l.folder}/${g.i}.png`)}
+    <div
       style={{
-        position: 'absolute', left: kiri, top: y - d.h * skala, width: d.w * skala, height: d.h * skala, opacity,
-        transform: cermin ? 'scaleX(-1)' : undefined,
-        filter: 'drop-shadow(0 6px 6px rgba(0,0,0,0.35))',
+        position: 'absolute', left: Math.min(x0, x1) - pad, top: y - tinggi * 0.55, width: lebar + 2 * pad, height: tinggi, borderRadius: '50%', opacity,
+        background: 'radial-gradient(ellipse at center, rgba(14,8,2,0.62) 0%, rgba(14,8,2,0.32) 45%, rgba(14,8,2,0) 72%)',
       }}
     />
+  );
+};
+
+const Sprite: React.FC<{g: Gambar; x: number; y: number; skala: number; jangkar?: Jangkar; opacity?: number; cermin?: boolean; kontak?: boolean}> = ({
+  g, x, y, skala, jangkar = 'tumit', opacity = 1, cermin, kontak = true,
+}) => {
+  const d = g.l.info[g.i];
+  const ax = titikJangkar(d, jangkar);
+  const kiri = cermin ? x - (d.w - ax) * skala : x - ax * skala;
+  const keLayar = (px: number) => (cermin ? kiri + (d.w - px) * skala : kiri + px * skala);
+  return (
+    <>
+      {kontak
+        ? (d.kontak ?? []).map(([a, b], k) => <BayanganKontak key={k} x0={keLayar(a)} x1={keLayar(b)} y={y} skala={skala} opacity={opacity} />)
+        : null}
+      <Img
+        src={staticFile(`latar-ai/${g.l.folder}/${g.i}.png`)}
+        style={{
+          position: 'absolute', left: kiri, top: y - d.h * skala, width: d.w * skala, height: d.h * skala, opacity,
+          transform: cermin ? 'scaleX(-1)' : undefined,
+          filter: 'drop-shadow(0 4px 4px rgba(0,0,0,0.28))',
+        }}
+      />
+    </>
   );
 };
 
@@ -84,21 +123,94 @@ const BayanganTanah: React.FC<{x: number; y: number; lebar: number; opacity?: nu
 
 // Urutan pose: tiap pose mulai di frame tertentu; pose baru memudar masuk di atas pose lama
 // (pose lama tetap utuh di bawah sampai pose baru penuh, agar tidak "tembus pandang").
+// Gerak "hidup" berporos di telapak kaki (kaki tetap di tanah): napas, goyang badan pelan,
+// dan bila sedang berbicara, ayunan kecil yang lebih cepat.
 const TokohUrutan: React.FC<{
-  urutan: {g: Gambar; mulai: number}[]; x: number; y: number; skala: number; jangkar?: 'tumit' | 'tengah'; pudar?: number; tunda?: number;
-  cermin?: boolean;
-}> = ({urutan, x, y, skala, jangkar, pudar = 7, tunda = 0, cermin}) => {
+  urutan: {g: Gambar; mulai: number}[]; x: number; y: number; skala: number; jangkar?: Jangkar; pudar?: number; tunda?: number;
+  cermin?: boolean; goyang?: number; bicara?: boolean;
+}> = ({urutan, x, y, skala, jangkar, pudar = 7, tunda = 0, cermin, goyang = 0.45, bicara}) => {
   const f = useCurrentFrame() - tunda;
   let k = 0;
   for (let i = 0; i < urutan.length; i++) if (f >= urutan[i].mulai) k = i;
   const sekarang = urutan[k];
   const masuk = k === 0 ? 1 : interpolate(f, [sekarang.mulai, sekarang.mulai + pudar], [0, 1], klem);
-  const napas = 1 + 0.006 * Math.sin((f + x) / 14);
+  const fase = x * 0.37;
+  const napas = 1 + 0.008 * Math.sin((f + fase) / 13);
+  let miring = goyang * Math.sin((f + fase) / 37) + 0.25 * goyang * Math.sin((f + fase) / 11);
+  if (bicara) miring += 0.9 * Math.sin(f / 6.5) * (0.6 + 0.4 * Math.sin(f / 23));
   return (
-    <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, transformOrigin: `${x}px ${y}px`, transform: `scaleY(${napas})`}}>
+    <div
+      style={{
+        position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, transformOrigin: `${x}px ${y}px`,
+        transform: `rotate(${miring}deg) scaleY(${napas})`,
+      }}
+    >
       <BayanganTanah x={x + 60 * skala * (cermin ? -1 : 1)} y={y} lebar={420 * skala} />
       {k > 0 && masuk < 1 ? <Sprite g={urutan[k - 1].g} x={x} y={y} skala={skala} jangkar={jangkar} cermin={cermin} /> : null}
       <Sprite g={sekarang.g} x={x} y={y} skala={skala} jangkar={jangkar} opacity={masuk} cermin={cermin} />
+    </div>
+  );
+};
+
+// Debu kecil yang mengepul saat telapak kaki mendarat
+const Debu: React.FC<{x: number; y: number; umur: number; skala: number}> = ({x, y, umur, skala}) => {
+  const t = umur / 16;
+  if (t < 0 || t > 1) return null;
+  return (
+    <>
+      {[-1.2, -0.5, 0.3, 1.0, 1.6].map((a, i) => {
+        const r = (5 + 16 * t) * skala * (0.8 + 0.12 * i);
+        return (
+          <div
+            key={i}
+            style={{
+              position: 'absolute', left: x + a * 22 * skala * (0.4 + t) - r, top: y - 6 * skala - 14 * t * skala * (1 + (i % 2)) - r, width: 2 * r, height: 2 * r,
+              borderRadius: '50%', background: 'radial-gradient(circle, rgba(214,182,136,0.55) 0%, rgba(214,182,136,0) 70%)', opacity: 0.9 * (1 - t),
+            }}
+          />
+        );
+      })}
+    </>
+  );
+};
+
+// Tokoh berjalan dengan siklus 8 gambar. Badan maju dengan kecepatan sepadan panjang langkah,
+// jadi telapak kaki tidak terlihat meluncur; bayangan kontak & debu muncul di kaki yang menapak.
+const Pejalan: React.FC<{
+  l: Lembar; x0: number; y: number; skala: number; mulai?: number; arah?: 1 | -1; perGambar?: number; majuPerGambar?: number;
+  opacity?: number; fase?: number; debu?: boolean;
+}> = ({l, x0, y, skala, mulai = 0, arah = 1, perGambar = 4, majuPerGambar = 34, opacity = 1, fase = 0, debu = true}) => {
+  const f = useCurrentFrame() - mulai;
+  if (f < 0) return null;
+  const v = (majuPerGambar * skala) / perGambar;
+  const langkahKe = Math.floor(f / perGambar) + fase;
+  const idx = ((langkahKe % 8) + 8) % 8;
+  const x = x0 + arah * v * f;
+  const cermin = arah < 0;
+  // posisi kaki depan (yang baru mendarat) pada gambar kontak 0 dan 4, di koordinat layar
+  const kakiDepan = (i: number, xKepala: number) => {
+    const d = l.info[i];
+    const kt = d.kontak ?? [];
+    if (!kt.length) return xKepala;
+    const [a, b] = kt[kt.length - 1];
+    const tengah = (a + b) / 2 - d.kepala;
+    return xKepala + arah * tengah * skala;
+  };
+  const debuAktif: {x: number; umur: number}[] = [];
+  if (debu) {
+    for (let n = langkahKe; n >= langkahKe - 4; n--) {
+      const i = ((n % 8) + 8) % 8;
+      if (i !== 0 && i !== 4) continue;
+      const fMulai = (n - fase) * perGambar;
+      if (fMulai < 0) continue;
+      debuAktif.push({x: kakiDepan(i, x0 + arah * v * fMulai), umur: f - fMulai});
+    }
+  }
+  return (
+    <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, opacity}}>
+      <BayanganTanah x={x} y={y} lebar={300 * skala} opacity={0.3} />
+      {debuAktif.map((d, k) => <Debu key={k} x={d.x} y={y} umur={d.umur} skala={skala} />)}
+      <Sprite g={{l, i: idx}} x={x} y={y} skala={skala} jangkar="kepala" cermin={cermin} />
     </div>
   );
 };
@@ -242,8 +354,6 @@ const AdeganMakam: React.FC<{durasi: number; redup?: boolean; cahaya?: boolean}>
 
 // Majelis: para sahabat duduk menghadap cahaya hangat (Rasulullah ﷺ hanya sebagai cahaya)
 const AdeganMajelis: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
-  const f = useCurrentFrame();
-  const gerak = (i: number) => 3 * Math.sin((f + i * 17) / 16);
   const posisi: [number, number, number, number][] = [
     // [indeks gambar, x tumit, y tanah, skala]
     [0, 150, 1120, 0.37],
@@ -257,9 +367,7 @@ const AdeganMajelis: React.FC<{durasi: number; redup?: boolean}> = ({durasi, red
       <Sinar x={900} y={1000} r={560} warna="#FFE9B8" kuat={0.55} />
       <Cahaya x={900} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
       {posisi.map(([i, x, y, sk], k) => (
-        <div key={k} style={{position: 'absolute', left: 0, top: gerak(k), width: 1080, height: 1920}}>
-          <TokohUrutan urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} />
-        </div>
+        <TokohUrutan key={k} urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} goyang={0.7} tunda={k * 23} />
       ))}
       <Butiran jumlah={24} atas={600} bawah={1250} warna="#FFEBC0" />
     </Panggung>
@@ -354,17 +462,31 @@ const AdeganYatsrib: React.FC<{durasi: number; redup?: boolean; benteng?: boolea
 
 // "Akan datang seorang nabi": seorang ahli kitab berbicara kepada lelaki Arab (wajah tertutup bayangan)
 const AdeganJanjiNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
-  const f = useCurrentFrame();
-  const bicara = 4 * Math.sin(f / 7);
   return (
     <Panggung latar="yatsrib-benteng" durasi={durasi} redup={redup} zoom={[1.04, 1.1]} titik="50% 60%">
       <Cahaya x={540} y={520} r={420} warna="#FFE7B8" kuat={0.35} />
       <TokohUrutan urutan={[{g: {l: DEBAT, i: 4}, mulai: 0}]} x={300} y={1215} skala={0.5} jangkar="tengah" />
-      <div style={{position: 'absolute', left: 0, top: bicara * 0.4, width: 1080, height: 1920}}>
-        <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={760} y={1215} skala={0.5} jangkar="tengah" />
-      </div>
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={760} y={1215} skala={0.5} jangkar="tengah" bicara />
       <Butiran jumlah={14} atas={700} bawah={1250} />
     </Panggung>
+  );
+};
+
+// Tokoh tua bersedekap (hadap kiri), lalu berbalik dan berjalan pergi ke kanan dengan langkah sungguhan
+const TokohPergi: React.FC<{x: number; y: number; skala: number; balik: number}> = ({x, y, skala, balik}) => {
+  const f = useCurrentFrame();
+  const jalan = balik + 12;
+  const pudar = interpolate(f, [jalan + 70, jalan + 130], [1, 0], klem);
+  return (
+    <>
+      {f < jalan ? (
+        <TokohUrutan
+          urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}, {g: {l: DEBAT, i: 2}, mulai: balik}]}
+          x={x} y={y} skala={skala} jangkar="tengah" cermin={f >= balik} pudar={5}
+        />
+      ) : null}
+      <Pejalan l={JALAN_TUA} x0={x + 8} y={y} skala={skala * 1.26} mulai={jalan} majuPerGambar={30} opacity={pudar} />
+    </>
   );
 };
 
@@ -372,18 +494,11 @@ const AdeganJanjiNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, r
 const AdeganBerpaling: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
   const f = useCurrentFrame();
   const balik = Math.round(Math.min(durasi * 0.45, 75));
-  const pergi = interpolate(f, [balik, balik + 120], [0, 170], klem);
-  const pudar = interpolate(f, [balik + 60, balik + 140], [1, 0.25], klem);
   return (
     <Panggung latar="yatsrib-benteng" durasi={durasi} redup={redup} zoom={[1.06, 1.1]} titik="50% 60%">
       <Cahaya x={540} y={520} r={420} warna="#FFE7B8" kuat={0.3} />
-      <TokohUrutan urutan={[{g: {l: DEBAT, i: 3}, mulai: 0}]} x={300} y={1215} skala={0.5} jangkar="tengah" />
-      <div style={{position: 'absolute', left: pergi, top: 0, width: 1080, height: 1920, opacity: pudar}}>
-        <TokohUrutan
-          urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}, {g: {l: DEBAT, i: 2}, mulai: balik}]}
-          x={760} y={1215} skala={0.5} jangkar="tengah" cermin={f >= balik}
-        />
-      </div>
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 3}, mulai: 0}]} x={300} y={1215} skala={0.5} jangkar="tengah" bicara={f < balik} />
+      <TokohPergi x={760} y={1215} skala={0.5} balik={balik} />
       <Butiran jumlah={12} atas={700} bawah={1250} />
     </Panggung>
   );
@@ -407,15 +522,12 @@ const AdeganRuangKitab: React.FC<{durasi: number; redup?: boolean}> = ({durasi, 
 
 // Sekelompok ahli kitab datang bertanya kepada Nabi ﷺ (Nabi ﷺ hanya cahaya hangat di kiri)
 const AdeganTanyaNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
-  const f = useCurrentFrame();
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.06]} geser={[-10, 10]}>
       <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.9} denyut={0.06} />
       <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.55} />
       <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
-      <div style={{position: 'absolute', left: 0, top: 1.5 * Math.sin(f / 9), width: 1080, height: 1920}}>
-        <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={600} y={1215} skala={0.47} jangkar="tengah" />
-      </div>
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={600} y={1215} skala={0.47} jangkar="tengah" bicara />
       <TokohUrutan urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}]} x={850} y={1205} skala={0.45} jangkar="tengah" />
       <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
     </Panggung>
@@ -424,22 +536,47 @@ const AdeganTanyaNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, r
 
 // Menolak di hadapan Nabi ﷺ (cahaya): tokoh tua bersedekap lalu berbalik pergi
 const AdeganBerpalingCahaya: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
-  const f = useCurrentFrame();
   const balik = Math.round(Math.min(durasi * 0.4, 70));
-  const pergi = interpolate(f, [balik, balik + 120], [0, 170], klem);
-  const pudar = interpolate(f, [balik + 60, balik + 140], [1, 0.25], klem);
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.04, 1.08]}>
       <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.85} denyut={0.06} />
       <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.5} />
       <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
-      <div style={{position: 'absolute', left: pergi, top: 0, width: 1080, height: 1920, opacity: pudar}}>
-        <TokohUrutan
-          urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}, {g: {l: DEBAT, i: 2}, mulai: balik}]}
-          x={700} y={1210} skala={0.48} jangkar="tengah" cermin={f >= balik}
-        />
-      </div>
+      <TokohPergi x={700} y={1210} skala={0.48} balik={balik} />
       <Butiran jumlah={16} atas={600} bawah={1250} warna="#FFEBC0" />
+    </Panggung>
+  );
+};
+
+/* ---------- Adegan kisah QS Al-Baqarah 104 ---------- */
+
+// Pasar Madinah: dua warga bercakap, pedagang kurma, orang lalu-lalang berjalan
+const AdeganPasar: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="pasar" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} titik="50% 60%">
+    <Cahaya x={80} y={80} r={520} warna="#FFE2A0" kuat={0.55} />
+    <Pejalan l={JALAN} x0={-120} y={1095} skala={0.3} majuPerGambar={38} fase={2} />
+    <Pejalan l={JALAN_TUA} x0={1180} y={1120} skala={0.36} arah={-1} majuPerGambar={30} fase={5} />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 2}, mulai: 0}]} x={930} y={1180} skala={0.4} jangkar="tengah" goyang={0.6} />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={330} y={1222} skala={0.47} jangkar="tengah" bicara />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={600} y={1222} skala={0.47} jangkar="tengah" goyang={0.7} />
+    <Butiran jumlah={22} atas={500} bawah={1250} />
+  </Panggung>
+);
+
+// Lorong redup: sebagian orang saat itu berbisik dan tertawa tertahan (wajar, tidak karikatur)
+const AdeganLorong: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const tawa: {g: Gambar; mulai: number}[] = [];
+  for (let t = 0, n = 0; t < durasi + 60; n++) {
+    tawa.push({g: {l: BISIK, i: n % 2 === 0 ? 1 : 2}, mulai: t});
+    t += n % 2 === 0 ? 34 : 22;
+  }
+  return (
+    <Panggung latar="lorong" durasi={durasi} redup={redup} zoom={[1.03, 1.1]} titik="50% 60%" geser={[10, -10]}>
+      <Cahaya x={760} y={180} r={380} warna="#FFD89A" kuat={0.4} />
+      <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={190} y={1205} skala={0.45} jangkar="tengah" goyang={0.5} />
+      <TokohUrutan urutan={[{g: {l: BISIK, i: 0}, mulai: 0}]} x={460} y={1215} skala={0.47} jangkar="tengah" bicara />
+      <TokohUrutan urutan={tawa} x={720} y={1215} skala={0.47} jangkar="tengah" pudar={5} goyang={0.8} />
+      <Butiran jumlah={14} atas={600} bawah={1250} ukuran={4} />
     </Panggung>
   );
 };
@@ -478,6 +615,10 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganBerpalingCahaya durasi={durasi} redup={redup} />;
     case 'lukis_shaf_kiri':
       return <AdeganPindahKiblat durasi={durasi} redup={redup} diam />;
+    case 'lukis_pasar':
+      return <AdeganPasar durasi={durasi} redup={redup} />;
+    case 'lukis_lorong':
+      return <AdeganLorong durasi={durasi} redup={redup} />;
     case 'lukis_kabah_malam':
       return <AdeganKabahMalam durasi={durasi} redup={redup} />;
     default:

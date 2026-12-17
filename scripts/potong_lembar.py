@@ -2,9 +2,12 @@
 
 Pemakaian: python3 scripts/potong_lembar.py <lembar.png> <jumlah> <folder_keluar>
 Menulis <folder>/<i>.png dan <folder>/info.json berisi w, h, kepala (x rata-rata kepala),
-tumit (x piksel paling kiri di dasar), kanan (x piksel paling kanan di dasar).
+tumit (x piksel paling kiri di dasar), kanan (x piksel paling kanan di dasar),
+kontak (rentang x bagian yang menyentuh tanah, lihat kontak.py).
 """
 import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kontak import hitung_kontak
 import numpy as np
 from PIL import Image
 
@@ -37,7 +40,7 @@ for i in range(n):
     h, w = sa.shape
     ys, xs = np.where(sa[: max(4, int(h * 0.12)), :] > 60)
     xb = np.where((sa[int(h * 0.94):, :] > 60).sum(0) > 0)[0]
-    info.append({"w": int(w), "h": int(h), "kepala": round(float(xs.mean()), 1), "tumit": int(xb[0]), "kanan": int(xb[-1])})
+    info.append({"w": int(w), "h": int(h), "kepala": round(float(xs.mean()), 1), "tumit": int(xb[0]), "kanan": int(xb[-1]), "kontak": hitung_kontak(sa)})
 json.dump(info, open(f"{out}/info.json", "w"), indent=1)
 print(src, cuts)
 for i, d in enumerate(info):
