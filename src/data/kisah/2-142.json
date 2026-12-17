@@ -67,7 +67,7 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_yatsrib",
+     "latar": "lukis_kabar_dibawa",
      "badge": "KABAR DIBAWA",
      "mulai": 22.44,
      "selesai": 27.05
@@ -216,7 +216,7 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_berpaling",
+     "latar": "lukis_lorong",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
      "selesai": 8.25

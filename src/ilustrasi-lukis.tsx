@@ -178,10 +178,14 @@ const Debu: React.FC<{x: number; y: number; umur: number; skala: number}> = ({x,
 // jadi telapak kaki tidak terlihat meluncur; bayangan kontak & debu muncul di kaki yang menapak.
 const Pejalan: React.FC<{
   l: Lembar; x0: number; y: number; skala: number; mulai?: number; arah?: 1 | -1; perGambar?: number; majuPerGambar?: number;
-  opacity?: number; fase?: number; debu?: boolean;
-}> = ({l, x0, y, skala, mulai = 0, arah = 1, perGambar = 4, majuPerGambar = 34, opacity = 1, fase = 0, debu = true}) => {
-  const f = useCurrentFrame() - mulai;
-  if (f < 0) return null;
+  opacity?: number; fase?: number; debu?: boolean; selesai?: number;
+}> = ({l, x0, y, skala, mulai = 0, arah = 1, perGambar = 4, majuPerGambar = 34, opacity: opasitas = 1, fase = 0, debu = true, selesai}) => {
+  const fNyata = useCurrentFrame() - mulai;
+  if (fNyata < 0) return null;
+  // berhenti: posisi dibekukan di frame `selesai`, lalu memudar (diganti pose berdiri)
+  const f = selesai !== undefined ? Math.min(fNyata, selesai) : fNyata;
+  const opacity = selesai !== undefined ? opasitas * interpolate(fNyata, [selesai, selesai + 8], [1, 0], klem) : opasitas;
+  if (opacity <= 0) return null;
   const v = (majuPerGambar * skala) / perGambar;
   const langkahKe = Math.floor(f / perGambar) + fase;
   const idx = ((langkahKe % 8) + 8) % 8;
@@ -548,6 +552,51 @@ const AdeganBerpalingCahaya: React.FC<{durasi: number; redup?: boolean}> = ({dur
   );
 };
 
+// Rombongan datang menghadap Nabi ﷺ (cahaya di kiri): berjalan dari kanan, lalu berhenti dan bertanya
+const Berhenti: React.FC<{dari: number; children: React.ReactNode}> = ({dari, children}) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [dari, dari + 8], [0, 1], klem);
+  return o <= 0 ? null : <div style={{position: 'absolute', inset: 0, opacity: o}}>{children}</div>;
+};
+
+const AdeganDatang: React.FC<{durasi: number; redup?: boolean; tua?: boolean}> = ({durasi, redup, tua}) => {
+  const l = tua ? JALAN_TUA : JALAN;
+  const maju = tua ? 30 : 38;
+  const henti = Math.round(Math.min(tua ? 140 : 120, durasi * 0.55));
+  const posisi = (x0: number, s: number, lama: number) => x0 - ((maju * s) / 4) * lama;
+  const xDepan = posisi(1160, 0.48, henti);
+  const xBelakang = posisi(1180, 0.4, henti - 10);
+  // tinggi sosok pose berdiri disamakan dengan sosok berjalan
+  const k = tua ? 1 / 1.26 : 0.88;
+  return (
+    <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.05]} geser={[8, -8]}>
+      <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.85} denyut={0.06} />
+      <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.5} />
+      <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
+      <Pejalan l={l} x0={1180} arah={-1} y={1190} skala={0.4} majuPerGambar={maju} fase={3} mulai={10} selesai={henti - 10} />
+      <Berhenti dari={henti}>
+        <TokohUrutan urutan={[{g: tua ? {l: DEBAT, i: 1} : {l: WARGA, i: 1}, mulai: 0}]} x={xBelakang} y={1190} skala={0.4 * k} jangkar="tengah" />
+      </Berhenti>
+      <Pejalan l={l} x0={1160} arah={-1} y={1225} skala={0.48} majuPerGambar={maju} fase={0} selesai={henti} />
+      <Berhenti dari={henti}>
+        <TokohUrutan urutan={[{g: tua ? {l: DEBAT, i: 0} : {l: WARGA, i: 0}, mulai: 0}]} x={xDepan} y={1225} skala={0.48 * k} jangkar="tengah" cermin={!tua} bicara />
+      </Berhenti>
+      <Butiran jumlah={18} atas={600} bawah={1250} warna="#FFEBC0" />
+    </Panggung>
+  );
+};
+
+/* ---------- Adegan kisah QS Al-Baqarah 142 ---------- */
+
+// Kabar dibawa: seorang lelaki (tanpa nama, wajah tertutup bayangan) berjalan menuju masjid
+const AdeganKabarDibawa: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.05]} geser={[-8, 8]}>
+    <Cahaya x={980} y={760} r={420} warna="#FFE2A8" kuat={0.45} />
+    <Pejalan l={JALAN} x0={-60} y={1215} skala={0.5} majuPerGambar={38} fase={1} />
+    <Butiran jumlah={18} atas={600} bawah={1250} warna="#FFEBC0" />
+  </Panggung>
+);
+
 /* ---------- Adegan kisah QS Al-Baqarah 104 ---------- */
 
 // Pasar Madinah: dua warga bercakap, pedagang kurma, orang lalu-lalang berjalan
@@ -615,6 +664,12 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganBerpalingCahaya durasi={durasi} redup={redup} />;
     case 'lukis_shaf_kiri':
       return <AdeganPindahKiblat durasi={durasi} redup={redup} diam />;
+    case 'lukis_datang':
+      return <AdeganDatang durasi={durasi} redup={redup} />;
+    case 'lukis_datang_tua':
+      return <AdeganDatang durasi={durasi} redup={redup} tua />;
+    case 'lukis_kabar_dibawa':
+      return <AdeganKabarDibawa durasi={durasi} redup={redup} />;
     case 'lukis_pasar':
       return <AdeganPasar durasi={durasi} redup={redup} />;
     case 'lukis_lorong':
