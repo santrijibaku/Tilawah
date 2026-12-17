@@ -1,0 +1,350 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Jabir bin 'Abdillah (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali; Al-Wahidi, Asbab al-Nuzul): pasukan kecil, malam gelap, tidak tahu kiblat, sebagian shalat ke utara dan sebagian ke selatan sambil membuat garis; pagi hari garis-garis itu bukan ke arah kiblat; sepulang perjalanan bertanya kepada Nabi, beliau diam, lalu turun ayat ini ('di mana pun kalian berada'). Riwayat lain: 'Amir bin Rabi'ah (Tirmidzi) dengan kisah serupa; Ibnu 'Umar (Muslim): tentang shalat sunnah di atas kendaraan.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 115,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "Jabir bin 'Abdillah; Al-Wahidi, Asbab al-Nuzul",
+ "qari": "",
+ "arab": "وَلِلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ ۚ إِنَّ ٱللَّهَ وَٰسِعٌ عَلِيمٌۭ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "Dan kepunyaan Allah-lah *timur dan barat*,"
+  },
+  {
+   "kata": 3,
+   "isi": "maka *kemanapun kamu menghadap* di situlah wajah Allah."
+  },
+  {
+   "kata": 8,
+   "isi": "Sesungguhnya Allah *Maha Luas* (rahmat-Nya) lagi *Maha Mengetahui*."
+  }
+ ],
+ "pelajaran": [
+  "Sungguh-sungguh mencari kiblat",
+  "Rahmat Allah luas",
+  "Allah Maha Mengetahui"
+ ],
+ "arab_penutup": "فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 43.44,
+   "rekaman": "narasi/asbab-2-115/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_shalat_malam",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 9.0
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_pasukan_malam",
+     "badge": "PASUKAN KECIL",
+     "mulai": 9.0,
+     "selesai": 14.56
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_gurun_malam",
+     "badge": "MALAM GELAP",
+     "mulai": 14.56,
+     "selesai": 19.83
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_shalat_utara",
+     "badge": "KE ARAH UTARA",
+     "mulai": 19.83,
+     "selesai": 26.31
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_shalat_selatan",
+     "badge": "KE ARAH SELATAN",
+     "mulai": 26.31,
+     "selesai": 32.49
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_garis_pagi",
+     "badge": "PAGI HARI",
+     "mulai": 32.49,
+     "selesai": 38.56
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Jawaban Allah",
+     "mulai": 38.56,
+     "selesai": 43.44
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.45,
+     "isi": "Shalat menghadap arah yang *salah*, apakah sia-sia?",
+     "lama_ucap": 2.84
+    },
+    {
+     "mulai": 4.45,
+     "selesai": 9.0,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 115*.",
+     "lama_ucap": 3.04
+    },
+    {
+     "mulai": 9.0,
+     "selesai": 14.56,
+     "isi": "Suatu hari, Nabi ﷺ mengutus sebuah *pasukan kecil*.",
+     "lama_ucap": 5.01
+    },
+    {
+     "mulai": 14.56,
+     "selesai": 19.83,
+     "isi": "Di perjalanan, malam begitu *gelap*. Mereka tidak tahu arah *kiblat*.",
+     "lama_ucap": 4.73
+    },
+    {
+     "mulai": 19.83,
+     "selesai": 26.31,
+     "isi": "Sebagian berkata: \"Kiblat ke arah *utara*.\" Mereka shalat, lalu membuat *garis* di tanah.",
+     "lama_ucap": 6.34
+    },
+    {
+     "mulai": 26.31,
+     "selesai": 32.49,
+     "isi": "Sebagian lagi berkata: \"Kiblat ke arah *selatan*.\" Mereka pun shalat, dan membuat garis.",
+     "lama_ucap": 6.1
+    },
+    {
+     "mulai": 32.49,
+     "selesai": 38.56,
+     "isi": "Pagi harinya, matahari terbit. Ternyata garis-garis itu *tidak mengarah ke kiblat*.",
+     "lama_ucap": 6.0
+    },
+    {
+     "mulai": 38.56,
+     "selesai": 43.44,
+     "isi": "Lalu, bagaimana shalat mereka? Simak di *part 2*.",
+     "lama_ucap": 3.53
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 37.7,
+   "rekaman": "narasi/asbab-2-115/part-2.mp3",
+   "bacaan": {
+    "mulai": 14.06,
+    "selesai": 27.15,
+    "kata": [
+     14.11,
+     15.08,
+     16.06,
+     17.47,
+     18.26,
+     19.05,
+     19.85,
+     20.64,
+     22.02,
+     23.3,
+     24.58,
+     25.87
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 11,
+    "adegan_mulai": 10.4,
+    "terjemah": [
+     [
+      10.83,
+      13.03
+     ],
+     [
+      14.11,
+      17.03
+     ],
+     [
+      17.47,
+      21.43
+     ],
+     [
+      22.02,
+      27.15
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_tanya_nabi",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 6.17
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_wahyu_turun",
+     "badge": "WAHYU TURUN",
+     "mulai": 6.17,
+     "selesai": 10.4
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis_wahyu_turun",
+     "badge": "QS AL-BAQARAH : 115",
+     "label_kartu": "QS AL-BAQARAH · AYAT 115",
+     "mulai": 10.4,
+     "selesai": 28.19
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_garis_pagi",
+     "badge": "DI MANA PUN",
+     "mulai": 28.19,
+     "selesai": 33.03
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_masjid",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 33.03,
+     "selesai": 37.7
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 6.17,
+     "isi": "Sepulang dari perjalanan, mereka *bertanya* kepada Nabi ﷺ.",
+     "lama_ucap": 4.68
+    },
+    {
+     "mulai": 6.17,
+     "selesai": 10.4,
+     "isi": "Beliau *diam*, lalu Allah menurunkan ayat ini.",
+     "lama_ucap": 3.44
+    },
+    {
+     "mulai": 10.73,
+     "selesai": 14.01,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.2
+    },
+    {
+     "mulai": 14.01,
+     "selesai": 17.37,
+     "isi": "Dan kepunyaan Allah-lah *timur dan barat*,",
+     "lama_ucap": 2.92
+    },
+    {
+     "mulai": 17.37,
+     "selesai": 21.92,
+     "isi": "maka *kemanapun kamu menghadap* di situlah wajah Allah.",
+     "lama_ucap": 3.96
+    },
+    {
+     "mulai": 21.92,
+     "selesai": 27.75,
+     "isi": "Sesungguhnya Allah *Maha Luas* (rahmat-Nya) lagi *Maha Mengetahui*.",
+     "lama_ucap": 5.13
+    },
+    {
+     "mulai": 28.19,
+     "selesai": 33.03,
+     "isi": "Jabir berkata: maksudnya, *di mana pun kalian berada*.",
+     "lama_ucap": 3.91
+    },
+    {
+     "mulai": 33.03,
+     "selesai": 37.7,
+     "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
+     "lama_ucap": 3.32
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 35.96,
+   "rekaman": "narasi/asbab-2-115/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_garis_pagi",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 5.01
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_masjid",
+     "badge": "QS AL-BAQARAH : 115",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 5.01,
+     "selesai": 23.65,
+     "ceklis_mulai": [
+      5.01,
+      11.17,
+      16.96
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis_kabah_malam",
+     "mulai": 23.65,
+     "selesai": 35.96,
+     "follow_mulai": 30.49
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 5.01,
+     "isi": "Allah tidak menyia-nyiakan shalat hamba yang sudah *berusaha*.",
+     "lama_ucap": 3.72
+    },
+    {
+     "mulai": 5.01,
+     "selesai": 11.17,
+     "isi": "*Pertama*: saat ragu, *sungguh-sungguh* mencari arah kiblat, lalu shalatlah.",
+     "lama_ucap": 5.3
+    },
+    {
+     "mulai": 11.17,
+     "selesai": 16.96,
+     "isi": "*Kedua*: Allah *Maha Luas* rahmat-Nya, tidak memberatkan hamba-Nya.",
+     "lama_ucap": 4.84
+    },
+    {
+     "mulai": 16.96,
+     "selesai": 23.65,
+     "isi": "*Ketiga*: Allah *Maha Mengetahui*. Di mana pun kita, Dia melihat kita.",
+     "lama_ucap": 5.61
+    },
+    {
+     "mulai": 23.65,
+     "selesai": 30.49,
+     "isi": "Kisah ini diriwayatkan dari *Jabir bin 'Abdillah*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
+     "lama_ucap": 6.04
+    },
+    {
+     "mulai": 30.49,
+     "selesai": 35.96,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 3.12
+    }
+   ]
+  }
+ ]
+}

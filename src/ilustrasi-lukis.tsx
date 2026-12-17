@@ -586,6 +586,135 @@ const AdeganDatang: React.FC<{durasi: number; redup?: boolean; tua?: boolean}> =
   );
 };
 
+/* ---------- Adegan kisah QS Al-Baqarah 115 ---------- */
+
+// Tokoh di malam gelap: diredupkan dan didinginkan warnanya
+const Malam: React.FC<{children: React.ReactNode; kuat?: number}> = ({children, kuat = 0.5}) => (
+  <div style={{position: 'absolute', inset: 0, filter: `brightness(${kuat}) saturate(0.55) hue-rotate(-8deg)`}}>{children}</div>
+);
+
+// Urutan shalat berulang (dipakai sekelompok orang)
+const urutanShalat = (durasi: number, geser = 0) => {
+  const urutan: {g: Gambar; mulai: number}[] = [];
+  let t = -geser;
+  while (t < durasi + 60) {
+    URUTAN_SHALAT.forEach((g, i) => {
+      urutan.push({g, mulai: Math.max(0, t)});
+      t += LAMA_SHALAT[i];
+    });
+  }
+  return urutan;
+};
+
+// Garis di pasir: alur gelap dengan tepi terang, digambar bertahap
+const GarisPasir: React.FC<{x: number; y: number; panjang: number; arah: 1 | -1; dari: number; lama?: number; miring?: number; opacity?: number; terang?: boolean}> = ({
+  x, y, panjang, arah, dari, lama = 40, miring = 0, opacity = 1, terang,
+}) => {
+  const f = useCurrentFrame();
+  const p = interpolate(f, [dari, dari + lama], [0, 1], {...klem, easing: Easing.out(Easing.quad)});
+  if (p <= 0) return null;
+  const x2 = x + arah * panjang * p;
+  const y2 = y + miring * panjang * p;
+  return (
+    <svg width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0, opacity}}>
+      <line x1={x} y1={y + 4} x2={x2} y2={y2 + 4} stroke={terang ? 'rgba(255,236,190,0.75)' : 'rgba(10,10,18,0.7)'} strokeWidth={6} strokeLinecap="round" />
+      <line x1={x} y1={y} x2={x2} y2={y2} stroke={terang ? 'rgba(85,45,15,0.9)' : 'rgba(190,195,215,0.75)'} strokeWidth={8} strokeLinecap="round" />
+    </svg>
+  );
+};
+
+// Api unggun kecil yang berkedip di kejauhan
+const ApiUnggun: React.FC<{x: number; y: number}> = ({x, y}) => {
+  const f = useCurrentFrame();
+  const k = 0.55 + 0.2 * Math.sin(f / 3.1) + 0.12 * Math.sin(f / 1.7);
+  return <Cahaya x={x} y={y} r={90} warna="#FF9A3C" kuat={k} denyut={0} />;
+};
+
+// Pasukan kecil berjalan di malam gelap
+const AdeganPasukanMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="gurun-malam" durasi={durasi} redup={redup} zoom={[1.0, 1.05]} geser={[-10, 10]}>
+    <ApiUnggun x={60} y={1100} />
+    <Malam>
+      <Pejalan l={JALAN} x0={-40} y={1225} skala={0.46} majuPerGambar={38} fase={0} />
+      <Pejalan l={JALAN} x0={-230} y={1205} skala={0.41} majuPerGambar={38} fase={3} />
+      <Pejalan l={JALAN} x0={-400} y={1240} skala={0.48} majuPerGambar={38} fase={6} />
+    </Malam>
+  </Panggung>
+);
+
+// Malam gelap: berhenti, bingung mencari arah
+const AdeganGurunMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="gurun-malam" durasi={durasi} redup={redup} zoom={[1.06, 1.0]}>
+    <ApiUnggun x={60} y={1100} />
+    <Malam kuat={0.45}>
+      <TokohUrutan urutan={[{g: {l: BISIK, i: 4}, mulai: 0}]} x={300} y={1215} skala={0.46} jangkar="tengah" goyang={0.8} />
+      <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={560} y={1200} skala={0.43} jangkar="tengah" tunda={19} goyang={0.8} />
+      <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={820} y={1220} skala={0.47} jangkar="tengah" cermin tunda={37} goyang={0.8} />
+    </Malam>
+    <Butiran jumlah={10} atas={900} bawah={1300} warna="#8FA3C8" />
+  </Panggung>
+);
+
+// Dua kelompok shalat menghadap arah berlawanan (pembuka)
+const AdeganShalatMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const u = urutanShalat(durasi);
+  return (
+    <Panggung latar="gurun-malam" durasi={durasi} redup={redup} zoom={[1.0, 1.06]}>
+      <ApiUnggun x={60} y={1100} />
+      <Malam>
+        <TokohUrutan urutan={u} x={140} y={1215} skala={0.4} cermin pudar={5} />
+        <TokohUrutan urutan={u} x={340} y={1215} skala={0.4} cermin tunda={3} pudar={5} />
+        <TokohUrutan urutan={u} x={740} y={1215} skala={0.4} tunda={11} pudar={5} />
+        <TokohUrutan urutan={u} x={940} y={1215} skala={0.4} tunda={14} pudar={5} />
+      </Malam>
+    </Panggung>
+  );
+};
+
+// Satu kelompok shalat ke satu arah, lalu garis ditarik di pasir
+const AdeganShalatArah: React.FC<{durasi: number; redup?: boolean; arah: 1 | -1}> = ({durasi, redup, arah}) => {
+  const u = urutanShalat(durasi);
+  const kiri = arah < 0;
+  const xs = kiri ? [600, 830] : [220, 450];
+  const garis = Math.round(durasi * 0.55);
+  return (
+    <Panggung latar="gurun-malam" durasi={durasi} redup={redup} zoom={[1.02, 1.08]} geser={[0, 0]}>
+      <ApiUnggun x={60} y={1100} />
+      {/* garis kelompok sebelumnya (adegan selatan) */}
+      {!kiri ? <GarisPasir x={520} y={1192} panjang={300} arah={-1} dari={0} lama={1} miring={0.01} opacity={0.6} /> : null}
+      <Malam>
+        {xs.map((x, i) => <TokohUrutan key={i} urutan={u} x={x} y={1205} skala={0.44} cermin={kiri} tunda={i * 3} pudar={5} />)}
+      </Malam>
+      <GarisPasir x={kiri ? 520 : 560} y={kiri ? 1192 : 1206} panjang={300} arah={arah} dari={garis} miring={kiri ? 0.02 : -0.02} />
+    </Panggung>
+  );
+};
+
+// Pagi hari: garis-garis terlihat, ternyata bukan ke arah kiblat
+const AdeganGarisPagi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const kiblat = interpolate(f, [durasi * 0.45, durasi * 0.45 + 40], [0, 1], klem);
+  return (
+    <Panggung latar="gurun-pagi" durasi={durasi} redup={redup} zoom={[1.08, 1.0]} titik="50% 70%">
+      <GarisPasir x={520} y={1190} panjang={330} arah={-1} dari={0} lama={1} miring={0.01} terang />
+      <GarisPasir x={560} y={1206} panjang={330} arah={1} dari={0} lama={1} miring={-0.01} terang />
+      {/* arah kiblat yang sebenarnya: jejak cahaya ke kejauhan */}
+      <svg width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0, opacity: kiblat}}>
+        <defs>
+          <linearGradient id="kiblat115" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0" stopColor="#FFF3CF" stopOpacity="0.55" />
+            <stop offset="1" stopColor="#FFE7A8" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+        <path d="M 533 1198 L 547 1198 L 676 900 L 672 900 Z" fill="url(#kiblat115)" />
+      </svg>
+      <TokohUrutan urutan={[{g: {l: BISIK, i: 4}, mulai: 0}]} x={130} y={1235} skala={0.44} jangkar="tengah" />
+      <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={950} y={1235} skala={0.42} jangkar="tengah" tunda={23} />
+      <Butiran jumlah={14} atas={700} bawah={1300} warna="#FFE0B0" />
+    </Panggung>
+  );
+};
+
 /* ---------- Adegan kisah QS Al-Baqarah 113 ---------- */
 
 // Rombongan Najran tiba di pinggiran Madinah, unta beristirahat di belakang
@@ -708,6 +837,18 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganDatang durasi={durasi} redup={redup} />;
     case 'lukis_datang_tua':
       return <AdeganDatang durasi={durasi} redup={redup} tua />;
+    case 'lukis_pasukan_malam':
+      return <AdeganPasukanMalam durasi={durasi} redup={redup} />;
+    case 'lukis_gurun_malam':
+      return <AdeganGurunMalam durasi={durasi} redup={redup} />;
+    case 'lukis_shalat_malam':
+      return <AdeganShalatMalam durasi={durasi} redup={redup} />;
+    case 'lukis_shalat_utara':
+      return <AdeganShalatArah durasi={durasi} redup={redup} arah={-1} />;
+    case 'lukis_shalat_selatan':
+      return <AdeganShalatArah durasi={durasi} redup={redup} arah={1} />;
+    case 'lukis_garis_pagi':
+      return <AdeganGarisPagi durasi={durasi} redup={redup} />;
     case 'lukis_najran_tiba':
       return <AdeganNajranTiba durasi={durasi} redup={redup} />;
     case 'lukis_debat_najran':

@@ -1,0 +1,189 @@
+{
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Jabir bin 'Abdillah (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali; Al-Wahidi, Asbab al-Nuzul): pasukan kecil, malam gelap, tidak tahu kiblat, sebagian shalat ke utara dan sebagian ke selatan sambil membuat garis; pagi hari garis-garis itu bukan ke arah kiblat; sepulang perjalanan bertanya kepada Nabi, beliau diam, lalu turun ayat ini ('di mana pun kalian berada'). Riwayat lain: 'Amir bin Rabi'ah (Tirmidzi) dengan kisah serupa; Ibnu 'Umar (Muslim): tentang shalat sunnah di atas kendaraan.",
+  "perlu_diperiksa": true,
+  "surah": 2,
+  "ayat": 115,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "Jabir bin 'Abdillah; Al-Wahidi, Asbab al-Nuzul",
+  "qari": "",
+  "arab": "وَلِلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ ۚ إِنَّ ٱللَّهَ وَٰسِعٌ عَلِيمٌۭ",
+  "bacaan": {
+    "folder": "narasi/asbab-2-115",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
+  },
+  "arti": [
+    {
+      "kata": 0,
+      "isi": "Dan kepunyaan Allah-lah *timur dan barat*,"
+    },
+    {
+      "kata": 3,
+      "isi": "maka *kemanapun kamu menghadap* di situlah wajah Allah."
+    },
+    {
+      "kata": 8,
+      "isi": "Sesungguhnya Allah *Maha Luas* (rahmat-Nya) lagi *Maha Mengetahui*."
+    }
+  ],
+  "pelajaran": [
+    "Sungguh-sungguh mencari kiblat",
+    "Rahmat Allah luas",
+    "Allah Maha Mengetahui"
+  ],
+  "arab_penutup": "فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-115/part-1.mp3",
+      "ekor": 1.2,
+      "kalimat": [
+        "Shalat menghadap arah yang *salah*, apakah sia-sia?",
+        "Ini kisah turunnya Al-Baqarah *ayat 115*.",
+        "Suatu hari, Nabi ﷺ mengutus sebuah *pasukan kecil*.",
+        "Di perjalanan, malam begitu *gelap*. Mereka tidak tahu arah *kiblat*.",
+        "Sebagian berkata: \"Kiblat ke arah *utara*.\" Mereka shalat, lalu membuat *garis* di tanah.",
+        "Sebagian lagi berkata: \"Kiblat ke arah *selatan*.\" Mereka pun shalat, dan membuat garis.",
+        "Pagi harinya, matahari terbit. Ternyata garis-garis itu *tidak mengarah ke kiblat*.",
+        "Lalu, bagaimana shalat mereka? Simak di *part 2*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_shalat_malam",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "lukis_pasukan_malam",
+          "badge": "PASUKAN KECIL"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "lukis_gurun_malam",
+          "badge": "MALAM GELAP"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 4,
+          "latar": "lukis_shalat_utara",
+          "badge": "KE ARAH UTARA"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 5,
+          "latar": "lukis_shalat_selatan",
+          "badge": "KE ARAH SELATAN"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 6,
+          "latar": "lukis_garis_pagi",
+          "badge": "PAGI HARI"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 7,
+          "latar": "lukis_wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Jawaban Allah"
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-115/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 1,
+      "bacaan_kata": [
+        0,
+        11
+      ],
+      "ekor": 1.2,
+      "kalimat": [
+        "Sepulang dari perjalanan, mereka *bertanya* kepada Nabi ﷺ.",
+        "Beliau *diam*, lalu Allah menurunkan ayat ini.",
+        "Jabir berkata: maksudnya, *di mana pun kalian berada*.",
+        "Apa pelajarannya untuk kita? Simak di *part 3*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_tanya_nabi",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "lukis_wahyu_turun",
+          "badge": "WAHYU TURUN"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "lukis_wahyu_turun",
+          "badge": "QS AL-BAQARAH : 115",
+          "label_kartu": "QS AL-BAQARAH · AYAT 115"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "lukis_garis_pagi",
+          "badge": "DI MANA PUN"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 3,
+          "latar": "lukis_masjid",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Pelajaran untuk kita"
+        }
+      ]
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-115/part-3.mp3",
+      "ekor": 2.2,
+      "kalimat": [
+        "Allah tidak menyia-nyiakan shalat hamba yang sudah *berusaha*.",
+        "*Pertama*: saat ragu, *sungguh-sungguh* mencari arah kiblat, lalu shalatlah.",
+        "*Kedua*: Allah *Maha Luas* rahmat-Nya, tidak memberatkan hamba-Nya.",
+        "*Ketiga*: Allah *Maha Mengetahui*. Di mana pun kita, Dia melihat kita.",
+        "Kisah ini diriwayatkan dari *Jabir bin 'Abdillah*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_garis_pagi",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 1,
+          "latar": "lukis_masjid",
+          "badge": "QS AL-BAQARAH : 115",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "jenis": "penutup",
+          "dari": 4,
+          "latar": "lukis_kabah_malam",
+          "follow_dari": 5
+        }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import k2_089 from './2-089.json';
 import k2_097 from './2-097.json';
 import k2_104 from './2-104.json';
 import k2_113 from './2-113.json';
+import k2_115 from './2-115.json';
 import k2_142 from './2-142.json';
 import k2_143 from './2-143.json';
 import k2_144 from './2-144.json';
@@ -13,6 +14,7 @@ export const KISAH = {
   '2-097': k2_097,
   '2-104': k2_104,
   '2-113': k2_113,
+  '2-115': k2_115,
   '2-142': k2_142,
   '2-143': k2_143,
   '2-144': k2_144,
