@@ -6,7 +6,8 @@ Catatan:
 - Ringkasan kisah dan pelajaran ditulis dengan bantuan AI, dengan kalimat sendiri.
 - Terjemah ayat memakai terjemah Kemenag RI.
 - Riwayat: Ibnu 'Abbas (jalur Ibnu Ishaq). Rombongan Nasrani Najran datang kepada Nabi ﷺ, lalu para pendeta Yahudi
-  datang dan berselisih dengan mereka di hadapan beliau. Rafi' bin Huraimilah berkata "Kalian tidak di atas apa pun"
+  datang dan berselisih dengan mereka di hadapan beliau. Seorang pendeta Yahudi (dalam riwayat: Rafi' bin Huraimilah;
+  namanya tidak dipakai di video dan caption karena tidak disebut dalam ayat) berkata "Kalian tidak di atas apa pun"
   dan mengingkari Nabi Isa serta Injil. Seorang Nasrani Najran membalas dengan ucapan yang sama dan mengingkari
   Nabi Musa serta Taurat. (Lihat *Shahih Asbab al-Nuzul*, Ibrahim Muhammad al-'Ali; Al-Wahidi, *Asbab al-Nuzul*.)
 - Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.
@@ -32,7 +33,7 @@ Dua kelompok ahli kitab saling menyalahkan, di hadapan Nabi ﷺ ⚖️ (Part 1/3
 
 Rombongan Nasrani dari Najran datang menemui Nabi ﷺ di Madinah. Para pendeta Yahudi Madinah pun datang menemui mereka, dan terjadilah perdebatan sengit.
 
-Rafi' bin Huraimilah dari Yahudi berkata: "Kalian tidak di atas apa pun!" Ia mengingkari Nabi Isa dan Injil. Seorang dari Najran membalas: "Kalian pun tidak di atas apa pun!" Ia mengingkari Nabi Musa dan Taurat.
+Seorang pendeta Yahudi berkata: "Kalian tidak di atas apa pun!" Ia mengingkari Nabi Isa dan Injil. Seorang dari Najran membalas: "Kalian pun tidak di atas apa pun!" Ia mengingkari Nabi Musa dan Taurat.
 
 Lalu, apa firman Allah? Tonton Part 2 👉
 
@@ -49,7 +50,7 @@ Dua kelompok ahli kitab saling menyalahkan, di hadapan Nabi ﷺ ⚖️ (Part 1/3
 
 Rombongan Nasrani dari Najran datang menemui Nabi ﷺ di Madinah. Para pendeta Yahudi Madinah pun datang menemui mereka, dan terjadilah perdebatan sengit.
 
-Rafi' bin Huraimilah dari Yahudi berkata: "Kalian tidak di atas apa pun!" Ia mengingkari Nabi Isa dan Injil. Seorang dari Najran membalas: "Kalian pun tidak di atas apa pun!" Ia mengingkari Nabi Musa dan Taurat.
+Seorang pendeta Yahudi berkata: "Kalian tidak di atas apa pun!" Ia mengingkari Nabi Isa dan Injil. Seorang dari Najran membalas: "Kalian pun tidak di atas apa pun!" Ia mengingkari Nabi Musa dan Taurat.
 
 Lalu, apa firman Allah? Tonton Part 2 👉
 
@@ -78,7 +79,7 @@ Yahudi & Nasrani Najran Saling Menyalahkan | Al-Baqarah 113 (Part 1) #Shorts
 ```
 Deskripsi:
 ```
-Rombongan Nasrani Najran datang menemui Nabi ﷺ di Madinah, lalu para pendeta Yahudi datang dan berdebat dengan mereka. Rafi' bin Huraimilah berkata: "Kalian tidak di atas apa pun!" dan mengingkari Nabi Isa serta Injil. Seorang dari Najran membalas dengan ucapan yang sama, dan mengingkari Nabi Musa serta Taurat.
+Rombongan Nasrani Najran datang menemui Nabi ﷺ di Madinah, lalu para pendeta Yahudi datang dan berdebat dengan mereka. Seorang pendeta Yahudi berkata: "Kalian tidak di atas apa pun!" dan mengingkari Nabi Isa serta Injil. Seorang dari Najran membalas dengan ucapan yang sama, dan mengingkari Nabi Musa serta Taurat.
 
 Apa firman Allah? Tonton Part 2.
 

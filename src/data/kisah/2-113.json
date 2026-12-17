@@ -1,5 +1,5 @@
 {
- "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Ibnu Ishaq dari Ibnu 'Abbas (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali; Al-Wahidi, Asbab al-Nuzul): rombongan Nasrani Najran dan para pendeta Yahudi berselisih di hadapan Nabi; Rafi' bin Huraimilah dan seorang Nasrani Najran saling menafikan.",
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Ibnu Ishaq dari Ibnu 'Abbas (lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali; Al-Wahidi, Asbab al-Nuzul): rombongan Nasrani Najran dan para pendeta Yahudi berselisih di hadapan Nabi; seorang pendeta Yahudi (Rafi' bin Huraimilah) dan seorang Nasrani Najran saling menafikan. Nama tidak disebut di video karena tidak disebut dalam ayat.",
  "perlu_diperiksa": true,
  "surah": 2,
  "ayat": 113,
@@ -40,7 +40,7 @@
  "part": [
   {
    "nomor": 1,
-   "durasi": 48.56,
+   "durasi": 49.36,
    "rekaman": "narasi/asbab-2-113/part-1.mp3",
    "bacaan": null,
    "adegan": [
@@ -49,42 +49,42 @@
      "latar": "lukis_debat_najran",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
-     "selesai": 10.73
+     "selesai": 11.29
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_najran_tiba",
      "badge": "ROMBONGAN NAJRAN",
-     "mulai": 10.73,
-     "selesai": 17.57
+     "mulai": 11.29,
+     "selesai": 18.49
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_datang_tua",
      "badge": "PENDETA YAHUDI DATANG",
-     "mulai": 17.57,
-     "selesai": 21.45
+     "mulai": 18.49,
+     "selesai": 22.25
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_debat_najran",
      "badge": "PERDEBATAN",
-     "mulai": 21.45,
-     "selesai": 26.41
+     "mulai": 22.25,
+     "selesai": 27.45
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_debat_yahudi",
      "badge": "\"KALIAN TIDAK DI ATAS APA PUN\"",
-     "mulai": 26.41,
-     "selesai": 35.45
+     "mulai": 27.45,
+     "selesai": 36.09
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_debat_nasrani",
      "badge": "SALING MENAFIKAN",
-     "mulai": 35.45,
-     "selesai": 43.6
+     "mulai": 36.09,
+     "selesai": 44.49
     },
     {
      "jenis": "bersambung",
@@ -92,70 +92,70 @@
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Firman Allah",
-     "mulai": 43.6,
-     "selesai": 48.56
+     "mulai": 44.49,
+     "selesai": 49.36
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 6.17,
+     "selesai": 6.49,
      "isi": "Dua kelompok ahli kitab saling *menyalahkan*, di hadapan Nabi ﷺ.",
-     "lama_ucap": 5.04
+     "lama_ucap": 4.97
     },
     {
-     "mulai": 6.17,
-     "selesai": 10.73,
+     "mulai": 6.49,
+     "selesai": 11.29,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 113*.",
-     "lama_ucap": 3.36
+     "lama_ucap": 3.46
     },
     {
-     "mulai": 10.73,
-     "selesai": 17.57,
+     "mulai": 11.29,
+     "selesai": 18.49,
      "isi": "Suatu hari, rombongan *Nasrani Najran* datang menemui Nabi ﷺ di Madinah.",
-     "lama_ucap": 5.76
+     "lama_ucap": 5.96
     },
     {
-     "mulai": 17.57,
-     "selesai": 21.45,
+     "mulai": 18.49,
+     "selesai": 22.25,
      "isi": "Para pendeta *Yahudi* Madinah pun datang menemui mereka.",
-     "lama_ucap": 2.92
+     "lama_ucap": 3.24
     },
     {
-     "mulai": 21.45,
-     "selesai": 26.41,
+     "mulai": 22.25,
+     "selesai": 27.45,
      "isi": "Di hadapan Nabi ﷺ, mereka *berdebat* sengit.",
-     "lama_ucap": 4.0
+     "lama_ucap": 4.04
     },
     {
-     "mulai": 26.41,
-     "selesai": 31.93,
-     "isi": "*Rafi' bin Huraimilah* dari Yahudi berkata: \"Kalian tidak di atas *apa pun*!\"",
-     "lama_ucap": 4.72
+     "mulai": 27.45,
+     "selesai": 32.25,
+     "isi": "Seorang pendeta Yahudi berkata: \"Kalian tidak di atas *apa pun*!\"",
+     "lama_ucap": 4.24
     },
     {
-     "mulai": 31.93,
-     "selesai": 35.45,
+     "mulai": 32.25,
+     "selesai": 36.09,
      "isi": "Ia pun mengingkari Nabi *Isa* dan kitab *Injil*.",
-     "lama_ucap": 2.64
+     "lama_ucap": 3.5
     },
     {
-     "mulai": 35.45,
-     "selesai": 40.25,
+     "mulai": 36.09,
+     "selesai": 40.73,
      "isi": "Seorang dari Najran membalas: \"Kalian pun tidak di atas *apa pun*!\"",
-     "lama_ucap": 4.08
+     "lama_ucap": 4.48
     },
     {
-     "mulai": 40.25,
-     "selesai": 43.6,
+     "mulai": 40.73,
+     "selesai": 44.49,
      "isi": "Ia pun mengingkari Nabi *Musa* dan kitab *Taurat*.",
-     "lama_ucap": 2.64
+     "lama_ucap": 3.42
     },
     {
-     "mulai": 43.6,
-     "selesai": 48.56,
+     "mulai": 44.49,
+     "selesai": 49.36,
      "isi": "Lalu, apa firman Allah? Simak di *part 2*.",
-     "lama_ucap": 3.61
+     "lama_ucap": 3.52
     }
    ]
   },
