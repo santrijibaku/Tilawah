@@ -620,7 +620,7 @@ const AdeganDebatNajran: React.FC<{durasi: number; redup?: boolean; giliran: 'ke
       <Cahaya x={540} y={930} r={430} warna="#FFD58A" kuat={0.8} denyut={0.06} />
       <Sinar x={540} y={930} r={480} warna="#FFE9B8" kuat={0.45} />
       <Cahaya x={540} y={930} r={140} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
-      <TokohUrutan urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}]} x={110} y={1200} skala={0.42} jangkar="tengah" tunda={13} />
+      <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={110} y={1200} skala={0.42} jangkar="tengah" tunda={13} />
       <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={985} y={1200} skala={0.42} jangkar="tengah" tunda={29} />
       <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={300} y={1240} skala={0.48} jangkar="tengah" cermin bicara={yahudiBicara} />
       <TokohUrutan urutan={urutNajran} x={790} y={1240} skala={0.48} jangkar="tengah" bicara={nasraniBicara} />
