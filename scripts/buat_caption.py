@@ -42,6 +42,11 @@ TOPIK = {
     33: ("Anak kecil yang menjaga rahasia Rasulullah ﷺ 🤫", ["menjagarahasia", "anasbinmalik", "pendidikananak", "amanah"]),
     34: ("Tanda munafik yang keempat ⚠️", ["tandamunafik", "amanah", "tepatijanji", "akhlakmulia"]),
     35: ("Janji Nabi ﷺ tetap ditepati, walau beliau sudah wafat 🤝", ["tepatijanji", "janjiadalahutang", "kisahsahabat", "amanah"]),
+    36: ("Hadist PERTAMA di Riyadhus Shalihin: tentang niat 🤍", ["niat", "ikhlas", "innamalamalubinniyat", "hadistpertama"]),
+    37: ("Satu pasukan ditelan bumi. Lalu bagaimana yang tak berniat jahat? 🌍", ["niat", "ikhlas", "akhirzaman", "hariakhir"]),
+    38: ("Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪", ["niat", "hijrah", "ikhlas", "semangatkebaikan"]),
+    39: ("Tidak ikut berangkat, tapi pahalanya sama. Kok bisa? 🤔", ["niat", "ikhlas", "kisahsahabat", "pahala"]),
+    40: ("Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰", ["sedekah", "niat", "kisahsahabat", "ikhlas"]),
 }
 UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
         "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]

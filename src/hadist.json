@@ -6210,6 +6210,926 @@
         }
       },
       "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 36,
+      "id_dataset": 1,
+      "nomor_kitab": 1,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "'Umar bin Al-Khattab radhiyallahu 'anhu",
+      "perawi_en": "'Umar bin Al-Khattab (May Allah be pleased with him), reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أمير المؤمنين أبي حفص عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن قرط بن رزاح بن عدى بن لؤى ابن غالب القرشى العدوى‏.‏ رضي الله عنه، قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\n\"‏ إنما الأعمال بالنيات، وإنما لكل امرىء ما نوى فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله، ومن كانت هجرته لدنيا يصيبها، أو امرأة ينكحها فهجرته إلى ما هاجر إليه‏\"‏ ‏(‏‏(‏متفق على صحته‏.‏ رواه إماما المحدثين‏: أبو عبدالله محمد بن إسماعيل بن إبراهيم بن المغيرة بن بَرْدِزْبَهْ الجعفي البخاري، أبو الحسين مسلم بن الحجاج بن مسلم القشيرى النيسابورى رضي الله عنهما في صحيحهما اللذين هما أصح الكتب المصنفة‏)‏‏)‏‏.‏",
+      "terjemah_en": "The Messenger of Allah (ﷺ) said, \"The deeds are considered by the intentions, and a person will get the reward according to his intention. So whoever emigrated for Allah and His Messenger, his emigration will be for Allah and His Messenger; and whoever emigrated for worldly benefits or for a woman to marry, his emigration would be for what he emigrated for\"..",
+      "terjemah_id": "Umar bin Khattab radhiyallahu 'anhu berkata: Aku mendengar Rasulullah ﷺ bersabda, \"Sesungguhnya amal itu tergantung niatnya, dan setiap orang hanya mendapatkan apa yang ia niatkan. Siapa yang hijrahnya karena Allah dan Rasul-Nya, maka hijrahnya kepada Allah dan Rasul-Nya. Siapa yang hijrahnya karena dunia yang ingin ia raih, atau wanita yang ingin ia nikahi, maka hijrahnya kepada apa yang ia tuju.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Nilai amal di sisi Allah ditentukan oleh niat. Dua orang bisa melakukan hal yang sama, tetapi pahalanya berbeda karena tujuan di hati mereka berbeda.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+      "sabda_arti": "\"Sesungguhnya amal itu tergantung niatnya, dan setiap orang mendapat apa yang ia niatkan.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
+      "pelajaran": [
+        "Luruskan niat sebelum beramal",
+        "Amal kecil bisa besar karena niat",
+        "Tanya hati: ini untuk siapa?"
+      ],
+      "video": {
+        "durasi": 68.23,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 10.22,
+            "latar": "fajar_kosong",
+            "badge": "HADIST PERTAMA"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 10.22,
+            "selesai": 45.27,
+            "latar": "kafilah_kosong",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 45.27,
+            "selesai": 53.61,
+            "latar": "jalan_kosong"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 53.61,
+            "selesai": 62.37,
+            "latar": "fajar",
+            "badge": "Riyadus Shalihin No. 1",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 62.37,
+            "selesai": 68.23,
+            "latar": "fajar",
+            "follow_mulai": 64.04
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 5.39,
+            "isi": "Hadist *pertama* di kitab Riyadhus Shalihin bukan tentang shalat atau puasa.",
+            "lama_ucap": 4.32
+          },
+          {
+            "mulai": 5.39,
+            "selesai": 10.22,
+            "isi": "Tapi tentang sesuatu yang *tak terlihat*: niat.",
+            "lama_ucap": 3.59
+          },
+          {
+            "mulai": 10.22,
+            "selesai": 15.25,
+            "isi": "Umar bin Khattab mendengar Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 4.52
+          },
+          {
+            "mulai": 15.25,
+            "selesai": 23.12,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 23.12,
+            "selesai": 27.11,
+            "isi": "\"Sesungguhnya amal itu *tergantung niatnya*,\"",
+            "lama_ucap": 3.49
+          },
+          {
+            "mulai": 27.11,
+            "selesai": 31.04,
+            "isi": "\"dan setiap orang mendapat *apa yang ia niatkan.*\"",
+            "lama_ucap": 3.38
+          },
+          {
+            "mulai": 31.04,
+            "selesai": 37.57,
+            "isi": "\"Siapa hijrahnya karena *Allah dan Rasul-Nya*, maka hijrahnya kepada Allah dan Rasul-Nya.\"",
+            "lama_ucap": 5.93
+          },
+          {
+            "mulai": 37.57,
+            "selesai": 45.27,
+            "isi": "\"Siapa hijrahnya karena *dunia*, atau wanita yang ingin dinikahi, maka hijrahnya kepada *apa yang ia tuju.*\"",
+            "lama_ucap": 7.04
+          },
+          {
+            "mulai": 45.27,
+            "selesai": 48.96,
+            "isi": "Perjalanannya *sama*, lelahnya pun sama.",
+            "lama_ucap": 3.26
+          },
+          {
+            "mulai": 48.96,
+            "selesai": 53.61,
+            "isi": "Tapi di sisi Allah, *nilainya* bisa jauh berbeda.",
+            "lama_ucap": 4.13
+          },
+          {
+            "mulai": 53.61,
+            "selesai": 56.23,
+            "isi": "*Luruskan* niat sebelum beramal.",
+            "lama_ucap": 2.12
+          },
+          {
+            "mulai": 56.23,
+            "selesai": 59.2,
+            "isi": "Amal kecil bisa *besar* karena niat.",
+            "lama_ucap": 2.58
+          },
+          {
+            "mulai": 59.2,
+            "selesai": 62.37,
+            "isi": "Tanya hati: ini *untuk siapa?*",
+            "lama_ucap": 2.68
+          },
+          {
+            "mulai": 62.37,
+            "selesai": 64.04,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.49
+          },
+          {
+            "mulai": 64.04,
+            "selesai": 68.23,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.29
+          }
+        ],
+        "label": [
+          {
+            "mulai": 1.08,
+            "selesai": 5.39,
+            "isi": "No. 1",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-36-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 15.65,
+          "selesai": 22.61,
+          "kata": [
+            15.81,
+            16.53,
+            17.49,
+            19.25,
+            20.29,
+            20.85,
+            21.57,
+            21.89
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 37,
+      "id_dataset": 2,
+      "nomor_kitab": 2,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Ummul Mukminin 'Aisyah radhiyallahu 'anha",
+      "perawi_en": "Narrated 'A'ishah (May Allah be pleased with her) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أم المؤمنين أم عبد الله عائشة رضي الله عنها قالت‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏يغزو جيش الكعبة فإذا كانوا ببيداء من الأرض يخسف بأولهم وآخرهم‏\"‏‏.‏ قالت‏:‏ قلت‏:‏ يارسول الله، كيف يخسف بأولهم وآخرهم وفيهم أسواقهم ومن ليس منهم‏!‏‏؟‏ قال‏:‏ ‏\"‏يخسف بأولهم وآخرهم، ثم يبعثون على نياتهم‏\"‏ ‏(‏‏(‏متفق عليه‏.‏ هذا لفظ البخاري‏)‏‏)‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"An army will raid the Ka'bah and when it reaches a desert land, all of them will be swallowed up by the earth.\" She asked; \"O Messenger of Allah! Why all of them?\" He answered, \"All of them will be swallowed by the earth but they will be raised for Judgement according to their intentions.\".",
+      "terjemah_id": "Aisyah radhiyallahu 'anha berkata: Rasulullah ﷺ bersabda, \"Sebuah pasukan akan menyerang Ka'bah. Ketika mereka sampai di sebuah tanah lapang, mereka ditelan bumi, dari yang pertama sampai yang terakhir.\" Aku bertanya, \"Wahai Rasulullah, bagaimana mereka ditelan semuanya, padahal di antara mereka ada orang-orang pasar dan orang yang bukan bagian dari mereka?\" Beliau bersabda, \"Mereka ditelan bumi dari yang pertama sampai yang terakhir, kemudian mereka dibangkitkan sesuai niat masing-masing.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Azab di dunia bisa menimpa semua yang berada di satu tempat, tetapi di akhirat setiap orang dibangkitkan dan dibalas sesuai niatnya.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "يُخْسَفُ بِأَوَّلِهِمْ وَآخِرِهِمْ، ثُمَّ يُبْعَثُونَ عَلَى نِيَّاتِهِمْ",
+      "sabda_arti": "\"Mereka ditelan bumi semuanya, kemudian dibangkitkan sesuai niat masing-masing.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "يُبْعَثُونَ عَلَى نِيَّاتِهِمْ",
+      "pelajaran": [
+        "Allah Maha Tahu isi hati",
+        "Jauhi barisan pelaku keburukan",
+        "Setiap orang dibalas sesuai niatnya"
+      ],
+      "video": {
+        "durasi": 62.54,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.9,
+            "latar": "lembah_senja",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 9.9,
+            "selesai": 47.01,
+            "latar": "lembah",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 47.01,
+            "selesai": 56.64,
+            "latar": "malam",
+            "badge": "Riyadus Shalihin No. 2",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 56.64,
+            "selesai": 62.54,
+            "latar": "malam",
+            "follow_mulai": 58.32
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 5.54,
+            "isi": "Satu pasukan *ditelan bumi*, dari yang pertama sampai yang terakhir.",
+            "lama_ucap": 4.34
+          },
+          {
+            "mulai": 5.54,
+            "selesai": 9.9,
+            "isi": "Lalu, bagaimana nasib orang yang *tidak berniat jahat?*",
+            "lama_ucap": 3.24
+          },
+          {
+            "mulai": 9.9,
+            "selesai": 15.34,
+            "isi": "Aisyah meriwayatkan, Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 4.72
+          },
+          {
+            "mulai": 15.34,
+            "selesai": 23.18,
+            "isi": "\"Sebuah pasukan akan *menyerang Ka'bah.* Saat sampai di tanah lapang, mereka *ditelan bumi*, semuanya.\"",
+            "lama_ucap": 6.93
+          },
+          {
+            "mulai": 23.18,
+            "selesai": 29.14,
+            "isi": "Aisyah bertanya: \"Bagaimana bisa semuanya, padahal di antara mereka ada *orang pasar*,\"",
+            "lama_ucap": 5.36
+          },
+          {
+            "mulai": 29.14,
+            "selesai": 32.04,
+            "isi": "\"dan orang yang *bukan bagian* dari mereka?\"",
+            "lama_ucap": 1.88
+          },
+          {
+            "mulai": 32.04,
+            "selesai": 40.3,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 40.3,
+            "selesai": 47.01,
+            "isi": "Beliau menjawab: \"Mereka ditelan semuanya, lalu *dibangkitkan sesuai niat* masing-masing.\"",
+            "lama_ucap": 5.62
+          },
+          {
+            "mulai": 47.01,
+            "selesai": 50.23,
+            "isi": "Allah *Maha Tahu* isi hati setiap orang.",
+            "lama_ucap": 2.35
+          },
+          {
+            "mulai": 50.23,
+            "selesai": 53.5,
+            "isi": "Jauhi *barisan* orang yang berbuat keburukan.",
+            "lama_ucap": 2.49
+          },
+          {
+            "mulai": 53.5,
+            "selesai": 56.64,
+            "isi": "Setiap orang dibalas *sesuai niatnya.*",
+            "lama_ucap": 2.36
+          },
+          {
+            "mulai": 56.64,
+            "selesai": 58.32,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.07
+          },
+          {
+            "mulai": 58.32,
+            "selesai": 62.54,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 41.64,
+            "selesai": 47.01,
+            "isi": "sesuai niat",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-37-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 32.44,
+          "selesai": 39.8,
+          "kata": [
+            32.6,
+            33.32,
+            34.6,
+            36.32,
+            37.04,
+            38.04,
+            38.52
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 38,
+      "id_dataset": 3,
+      "nomor_kitab": 3,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Ummul Mukminin 'Aisyah radhiyallahu 'anha",
+      "perawi_en": "",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن عائشة رضي الله عنها قالت قال النبي صلى الله عليه وسلم‏:‏ ‏\n\"‏ لا هجرة بعد الفتح، ولكن جهاد ونية، وإذا استنفرتم فانفروا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+      "terjemah_en": "A'ishah (May Allah be pleased with her) narrated that the Prophet (ﷺ) said, \"There is no emigration after the conquest (of Makkah) but only Jihad ..",
+      "terjemah_id": "Aisyah radhiyallahu 'anha berkata: Nabi ﷺ bersabda, \"Tidak ada hijrah setelah penaklukan (Makkah), tetapi yang ada adalah jihad dan niat. Dan apabila kalian diminta berangkat (berjihad), maka berangkatlah.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Setelah Makkah ditaklukkan, hijrah dari Makkah ke Madinah tidak ada lagi. Namun pahala besar tetap bisa diraih dengan jihad dan niat yang baik, serta bersegera ketika diminta berangkat.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "لَا هِجْرَةَ بَعْدَ الْفَتْحِ، وَلَكِنْ جِهَادٌ وَنِيَّةٌ، وَإِذَا اسْتُنْفِرْتُمْ فَانْفِرُوا",
+      "sabda_arti": "\"Tidak ada hijrah setelah Fathu Makkah, tetapi jihad dan niat. Jika kalian diminta berangkat, berangkatlah.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "جِهَادٌ وَنِيَّةٌ",
+      "pelajaran": [
+        "Pintu pahala tetap terbuka",
+        "Pasang niat baik dan siap",
+        "Saat dipanggil, bersegera"
+      ],
+      "video": {
+        "durasi": 50.7,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.66,
+            "latar": "kafilah_kosong",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 9.66,
+            "selesai": 34.13,
+            "latar": "fajar_kosong",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 34.13,
+            "selesai": 44.93,
+            "latar": "fajar",
+            "badge": "Riyadus Shalihin No. 3",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 44.93,
+            "selesai": 50.7,
+            "latar": "fajar",
+            "follow_mulai": 46.54
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 5.54,
+            "isi": "Setelah Makkah *ditaklukkan*, tidak ada lagi hijrah dari Makkah ke Madinah.",
+            "lama_ucap": 4.32
+          },
+          {
+            "mulai": 5.54,
+            "selesai": 9.66,
+            "isi": "Tapi ada dua hal yang *tetap terbuka.*",
+            "lama_ucap": 2.68
+          },
+          {
+            "mulai": 9.66,
+            "selesai": 14.45,
+            "isi": "Aisyah meriwayatkan, Nabi ﷺ *bersabda*:",
+            "lama_ucap": 4.08
+          },
+          {
+            "mulai": 14.45,
+            "selesai": 22.95,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 22.95,
+            "selesai": 26.18,
+            "isi": "\"Tidak ada hijrah setelah *Fathu Makkah*,\"",
+            "lama_ucap": 2.41
+          },
+          {
+            "mulai": 26.18,
+            "selesai": 29.99,
+            "isi": "\"tetapi yang ada adalah *jihad dan niat.*\"",
+            "lama_ucap": 3.1
+          },
+          {
+            "mulai": 29.99,
+            "selesai": 34.13,
+            "isi": "\"Dan jika kalian *diminta berangkat*, maka berangkatlah.\"",
+            "lama_ucap": 3.21
+          },
+          {
+            "mulai": 34.13,
+            "selesai": 37.76,
+            "isi": "Pintu pahala *tetap terbuka* lewat niat yang tulus.",
+            "lama_ucap": 2.99
+          },
+          {
+            "mulai": 37.76,
+            "selesai": 41.35,
+            "isi": "*Pasang* niat baik, dan siap saat dibutuhkan.",
+            "lama_ucap": 2.88
+          },
+          {
+            "mulai": 41.35,
+            "selesai": 44.93,
+            "isi": "Saat dipanggil untuk kebaikan, *bersegeralah.*",
+            "lama_ucap": 3.05
+          },
+          {
+            "mulai": 44.93,
+            "selesai": 46.54,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.91
+          },
+          {
+            "mulai": 46.54,
+            "selesai": 50.7,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.26
+          }
+        ],
+        "label": [
+          {
+            "mulai": 6.36,
+            "selesai": 9.66,
+            "isi": "2 hal",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          },
+          {
+            "mulai": 26.94,
+            "selesai": 29.99,
+            "isi": "jihad · niat",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-38-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 14.85,
+          "selesai": 22.45,
+          "kata": [
+            15.01,
+            15.33,
+            15.97,
+            16.29,
+            17.41,
+            18.13,
+            18.85,
+            20.05,
+            20.53,
+            21.49
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 39,
+      "id_dataset": 4,
+      "nomor_kitab": 4,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Jabir bin 'Abdillah Al-Anshari radhiyallahu 'anhuma",
+      "perawi_en": "Jabir bin Abdullah Al-Ansari (May Allah be pleasedwith them) reported:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن أبي عبد الله جابر بن عبد الله الأنصارى رضي الله عنهما قال‏:‏ كنا مع النبي صلى الله عليه وسلم في  غزاةٍ فقال‏:‏ ‏\"‏إن بالمدينة لرجالاً ماسرتم مسيراً، ولا قطعتم وادياً إلا كانوا معكم حبسهم المرض‏\"‏ وفى رواية‏:‏ ‏\"‏إلا شاركوكم في  الأجر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏ \n‏(‏‏(‏ورواه البخاري‏)‏‏)‏ عن أنس رضي الله عنه قال‏:‏ رجعنا من غزوة تبوك مع النبي صلى الله عليه وسلم فقال‏:‏ ‏\"‏ إن أقواماً خلفنا بالمدينة ما سلكنا شعباً ولا وادياً إلا وهم معنا، حبسهم العذر‏\"‏‏.‏",
+      "terjemah_en": "We accompanied the Prophet (ﷺ) in an expedition when he said, \"There are some men in Al-Madinah who are with you wherever you march and whichever valley you cross. They have not joined you in person because of their illness.\" In another version he said: \"They share the reward with you.\".It is narrated by Bukhari from Anas bin Malik (May Allah be pleased with him): We were coming back from the battle of Tabuk with the Prophet (ﷺ) when he remarked, \"There are people whom we left behind in Al- Madinah who accompanied us in spirit in every pass and valley we crossed. They remained behind for a valid excuse.\"",
+      "terjemah_id": "Jabir bin Abdillah Al-Anshari radhiyallahu 'anhuma berkata: Kami bersama Nabi ﷺ dalam sebuah peperangan, lalu beliau bersabda, \"Sesungguhnya di Madinah ada orang-orang yang tidaklah kalian menempuh suatu perjalanan dan tidak pula melewati suatu lembah, kecuali mereka bersama kalian. Mereka tertahan oleh sakit.\" Dalam riwayat lain: \"kecuali mereka ikut serta bersama kalian dalam pahala.\" (HR. Muslim). Al-Bukhari meriwayatkan dari Anas radhiyallahu 'anhu: Kami pulang dari Perang Tabuk bersama Nabi ﷺ, lalu beliau bersabda, \"Sesungguhnya ada orang-orang yang kita tinggalkan di Madinah; tidaklah kita melewati jalan di bukit atau lembah, kecuali mereka bersama kita. Mereka tertahan oleh uzur.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Orang yang sungguh-sungguh berniat beramal, tetapi terhalang uzur seperti sakit, tetap mendapat pahala seperti orang yang melakukannya.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Kejadian ada di dalam teks hadist (riwayat Jabir dan Anas). Tidak ada tambahan cerita. Tokoh bernama tidak digambar; Nabi ﷺ tidak digambar. Hanya lembah, kafilah tanpa tokoh, dan rumah."
+      },
+      "sabda_arab": "إِنَّ بِالْمَدِينَةِ لَرِجَالًا مَا سِرْتُمْ مَسِيرًا وَلَا قَطَعْتُمْ وَادِيًا إِلَّا كَانُوا مَعَكُمْ، حَبَسَهُمُ الْمَرَضُ",
+      "sabda_arti": "\"Di Madinah ada orang-orang yang selalu bersama kalian di setiap perjalanan dan lembah. Mereka tertahan oleh sakit.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "حَبَسَهُمُ الْمَرَضُ",
+      "pelajaran": [
+        "Niat tulus bisa menyamai amal",
+        "Uzur yang benar tak memutus pahala",
+        "Jangan mencari-cari alasan"
+      ],
+      "video": {
+        "durasi": 68.46,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.38,
+            "latar": "kafilah_kosong",
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 6.38,
+            "selesai": 13.02,
+            "latar": "lembah"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 13.02,
+            "selesai": 44.4,
+            "latar": "lembah_senja",
+            "badge": "HR. Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 44.4,
+            "selesai": 52.72,
+            "latar": "rumah"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 52.72,
+            "selesai": 62.64,
+            "latar": "fajar",
+            "badge": "Riyadus Shalihin No. 4",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 62.64,
+            "selesai": 68.46,
+            "latar": "fajar",
+            "follow_mulai": 64.32
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.14,
+            "isi": "Mereka *tidak ikut* berangkat, tapi pahalanya *sama.*",
+            "lama_ucap": 3.38
+          },
+          {
+            "mulai": 4.14,
+            "selesai": 6.38,
+            "isi": "Kok bisa?",
+            "lama_ucap": 0.76
+          },
+          {
+            "mulai": 6.38,
+            "selesai": 13.02,
+            "isi": "Jabir bercerita: kami sedang bersama Nabi ﷺ dalam sebuah *peperangan.*",
+            "lama_ucap": 5.78
+          },
+          {
+            "mulai": 13.02,
+            "selesai": 15.14,
+            "isi": "Lalu beliau *bersabda*:",
+            "lama_ucap": 1.44
+          },
+          {
+            "mulai": 15.14,
+            "selesai": 26.04,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 26.04,
+            "selesai": 30.2,
+            "isi": "\"Di Madinah ada orang-orang yang *selalu bersama kalian.*\"",
+            "lama_ucap": 3.57
+          },
+          {
+            "mulai": 30.2,
+            "selesai": 36.56,
+            "isi": "\"Tidaklah kalian menempuh perjalanan, atau melewati *lembah*, kecuali mereka bersama kalian.\"",
+            "lama_ucap": 5.8
+          },
+          {
+            "mulai": 36.56,
+            "selesai": 39.28,
+            "isi": "\"Mereka *tertahan oleh sakit.*\"",
+            "lama_ucap": 1.88
+          },
+          {
+            "mulai": 39.28,
+            "selesai": 44.4,
+            "isi": "Dalam riwayat lain: \"Mereka *ikut mendapat pahala* bersama kalian.\"",
+            "lama_ucap": 4.36
+          },
+          {
+            "mulai": 44.4,
+            "selesai": 49.68,
+            "isi": "Dalam riwayat Bukhari dari Anas, ini disabdakan saat pulang dari *Perang Tabuk*:",
+            "lama_ucap": 4.73
+          },
+          {
+            "mulai": 49.68,
+            "selesai": 52.72,
+            "isi": "\"Mereka tertahan oleh *uzur.*\"",
+            "lama_ucap": 2.15
+          },
+          {
+            "mulai": 52.72,
+            "selesai": 55.76,
+            "isi": "Niat tulus bisa *menyamai* amal.",
+            "lama_ucap": 2.35
+          },
+          {
+            "mulai": 55.76,
+            "selesai": 59.04,
+            "isi": "Uzur yang benar tidak *memutus* pahala.",
+            "lama_ucap": 2.59
+          },
+          {
+            "mulai": 59.04,
+            "selesai": 62.64,
+            "isi": "Jangan *mencari-cari* alasan untuk tidak beramal.",
+            "lama_ucap": 2.74
+          },
+          {
+            "mulai": 62.64,
+            "selesai": 64.32,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.12
+          },
+          {
+            "mulai": 64.32,
+            "selesai": 68.46,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.24
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-39-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 15.54,
+          "selesai": 25.54,
+          "kata": [
+            15.62,
+            15.94,
+            16.9,
+            18.02,
+            18.42,
+            18.98,
+            19.94,
+            20.34,
+            21.06,
+            21.86,
+            22.42,
+            22.9,
+            24.1,
+            24.74
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 40,
+      "id_dataset": 5,
+      "nomor_kitab": 5,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Ma'n bin Yazid bin Al-Akhnas radhiyallahu 'anhum",
+      "perawi_en": "Ma'n bin Yazid bin Akhnas (May Allah be pleased with them) (he, his father and his grandfather, all were Companions) reported:",
+      "sumber": "HR. Bukhari",
+      "arab": "وعن أبي يزيد معن بن يزيد بن الأخنس رضي الله عنهم، وهو وأبوه وجده صحابيون، قال‏:‏ كان أبي يزيد أخرج دنانير يتصدق بها فوضعها عند رجل في  المسجد فجئت فأخذتها فأتيته بها، فقال‏:‏ والله ما إياك أردت، فخاصمته إلى رسول الله صلى الله عليه وسلم فقال‏:‏ ‏\n\"‏ لك ما نويت يا يزيد، ولك ما أخذت يامعن‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+      "terjemah_en": "My father set aside some dinars for charity and gave them to a man in the mosque. I went to that man and took back those dinars. He said: \"I had not intended you to be given.\" So we went to Messenger of Allah (ﷺ), and put forth the matter before him. He said to my father, \"Yazid, you have been rewarded for what you intended.\" And he said to me, \"Ma'n, you are entitled to what you have taken.\".",
+      "terjemah_id": "Ma'n bin Yazid bin Al-Akhnas radhiyallahu 'anhum (ia, ayahnya, dan kakeknya adalah sahabat Nabi) berkata: Ayahku, Yazid, mengeluarkan beberapa dinar untuk ia sedekahkan. Ia meletakkannya di sisi seorang laki-laki di masjid. Lalu aku datang, mengambilnya, dan membawanya kepada ayahku. Ayahku berkata, \"Demi Allah, bukan kamu yang aku maksud.\" Maka aku membawa perkara itu kepada Rasulullah ﷺ, lalu beliau bersabda, \"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Pahala sedekah mengikuti niat orang yang bersedekah. Yazid mendapat pahala sesuai niatnya, dan Ma'n boleh memiliki harta yang ia ambil.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Ma'n sendiri). Tidak ada tambahan cerita. Yazid dan Ma'n tidak digambar; hanya dinar dan masjid. Nabi ﷺ hanya cahaya."
+      },
+      "sabda_arab": "لَكَ مَا نَوَيْتَ يَا يَزِيدُ، وَلَكَ مَا أَخَذْتَ يَا مَعْنُ",
+      "sabda_arti": "\"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n.\"",
+      "sabda_sumber": "HR. Bukhari",
+      "sabda_penutup": "لَكَ مَا نَوَيْتَ",
+      "pelajaran": [
+        "Pahala sedekah mengikuti niat",
+        "Sedekah sampai ke anak sendiri pun sah",
+        "Bawa perselisihan kepada yang berilmu"
+      ],
+      "video": {
+        "durasi": 60.86,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.09,
+            "selesai": 9.02,
+            "latar": "dirham",
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 9.02,
+            "selesai": 18.7,
+            "latar": "dirham"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 18.7,
+            "selesai": 28.3,
+            "latar": "masjid_kosong"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 28.3,
+            "selesai": 46.71,
+            "latar": "ruang_cahaya",
+            "badge": "HR. Bukhari",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 46.71,
+            "selesai": 55.04,
+            "latar": "dirham",
+            "badge": "Riyadus Shalihin No. 5",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 55.04,
+            "selesai": 60.86,
+            "latar": "dirham",
+            "follow_mulai": 56.64
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.09,
+            "selesai": 4.94,
+            "isi": "Sedekah sang ayah, ternyata *diambil* oleh anaknya sendiri.",
+            "lama_ucap": 3.77
+          },
+          {
+            "mulai": 4.94,
+            "selesai": 9.02,
+            "isi": "Lalu, pahala sedekahnya *hilang* atau tidak?",
+            "lama_ucap": 2.92
+          },
+          {
+            "mulai": 9.02,
+            "selesai": 15.34,
+            "isi": "Ma'n bercerita: ayahku, Yazid, menyisihkan beberapa *dinar* untuk sedekah.",
+            "lama_ucap": 5.8
+          },
+          {
+            "mulai": 15.34,
+            "selesai": 18.7,
+            "isi": "Ia menitipkannya kepada seorang laki-laki di *masjid.*",
+            "lama_ucap": 3.29
+          },
+          {
+            "mulai": 18.7,
+            "selesai": 23.72,
+            "isi": "Lalu aku datang, *mengambilnya*, dan membawanya kepada ayahku.",
+            "lama_ucap": 4.44
+          },
+          {
+            "mulai": 23.72,
+            "selesai": 28.3,
+            "isi": "Ayahku berkata: \"Demi Allah, bukan *kamu* yang aku maksud.\"",
+            "lama_ucap": 4.5
+          },
+          {
+            "mulai": 28.3,
+            "selesai": 34.33,
+            "isi": "Aku membawa perkara itu kepada *Rasulullah ﷺ.* Beliau bersabda:",
+            "lama_ucap": 5.84
+          },
+          {
+            "mulai": 34.33,
+            "selesai": 40.19,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 40.19,
+            "selesai": 43.19,
+            "isi": "\"Bagimu *apa yang kamu niatkan*, wahai Yazid.\"",
+            "lama_ucap": 2.93
+          },
+          {
+            "mulai": 43.19,
+            "selesai": 46.71,
+            "isi": "\"Dan bagimu *apa yang kamu ambil*, wahai Ma'n.\"",
+            "lama_ucap": 3.45
+          },
+          {
+            "mulai": 46.71,
+            "selesai": 49.19,
+            "isi": "Pahala sedekah mengikuti *niat.*",
+            "lama_ucap": 2.41
+          },
+          {
+            "mulai": 49.19,
+            "selesai": 52.24,
+            "isi": "Sedekah sampai ke *anak sendiri* pun sah.",
+            "lama_ucap": 2.97
+          },
+          {
+            "mulai": 52.24,
+            "selesai": 55.04,
+            "isi": "Bawa perselisihan kepada yang *berilmu.*",
+            "lama_ucap": 2.72
+          },
+          {
+            "mulai": 55.04,
+            "selesai": 56.64,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.52
+          },
+          {
+            "mulai": 56.64,
+            "selesai": 60.86,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [
+          {
+            "mulai": 10.28,
+            "selesai": 15.34,
+            "isi": "dinar sedekah",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-40-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 34.73,
+          "selesai": 39.69,
+          "kata": [
+            34.97,
+            35.29,
+            35.53,
+            36.09,
+            36.33,
+            37.53,
+            38.05,
+            38.37,
+            38.81,
+            38.97
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat",
+      "sabda_label_perawi": "sabda Rasulullah ﷺ"
     }
   ],
   "brand": {

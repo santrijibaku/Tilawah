@@ -2841,3 +2841,413 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 
 #tepatijanji
 ```
+
+## Video 36: Hadist PERTAMA di Riyadhus Shalihin: tentang niat 🤍
+
+### Instagram
+```
+Hadist PERTAMA di Riyadhus Shalihin: tentang niat 🤍
+
+إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى
+
+"Sesungguhnya amal itu tergantung niatnya, dan setiap orang mendapat apa yang ia niatkan."
+('Umar bin Al-Khattab radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Nilai amal di sisi Allah ditentukan oleh niat. Dua orang bisa melakukan hal yang sama, tetapi pahalanya berbeda karena tujuan di hati mereka berbeda.
+
+Pelajaran:
+✅ Luruskan niat sebelum beramal
+✅ Amal kecil bisa besar karena niat
+✅ Tanya hati: ini untuk siapa?
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 1
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #innamalamalubinniyat #hadistpertama #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Hadist PERTAMA di Riyadhus Shalihin: tentang niat 🤍
+
+"Sesungguhnya amal itu tergantung niatnya, dan setiap orang mendapat apa yang ia niatkan."
+('Umar bin Al-Khattab radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Nilai amal di sisi Allah ditentukan oleh niat. Dua orang bisa melakukan hal yang sama, tetapi pahalanya berbeda karena tujuan di hati mereka berbeda.
+
+Pelajaran:
+✅ Luruskan niat sebelum beramal
+✅ Amal kecil bisa besar karena niat
+✅ Tanya hati: ini untuk siapa?
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 1
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Hadist PERTAMA di Riyadhus Shalihin: tentang niat 🤍
+"Sesungguhnya amal itu tergantung niatnya, dan setiap orang mendapat apa yang ia niatkan."
+('Umar bin Al-Khattab radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 1
+
+✅ Luruskan niat sebelum beramal
+✅ Amal kecil bisa besar karena niat
+✅ Tanya hati: ini untuk siapa?
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #innamalamalubinniyat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Hadist PERTAMA di Riyadhus Shalihin: tentang niat 🤍
+
+"Sesungguhnya amal itu tergantung niatnya, dan setiap orang mendapat apa yang ia niatkan."
+('Umar bin Al-Khattab radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 1
+
+✅ Luruskan niat sebelum beramal
+✅ Amal kecil bisa besar karena niat
+✅ Tanya hati: ini untuk siapa?
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat
+```
+
+## Video 37: Satu pasukan ditelan bumi. Lalu bagaimana yang tak berniat jahat? 🌍
+
+### Instagram
+```
+Satu pasukan ditelan bumi. Lalu bagaimana yang tak berniat jahat? 🌍
+
+يُخْسَفُ بِأَوَّلِهِمْ وَآخِرِهِمْ، ثُمَّ يُبْعَثُونَ عَلَى نِيَّاتِهِمْ
+
+"Mereka ditelan bumi semuanya, kemudian dibangkitkan sesuai niat masing-masing."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+
+Azab di dunia bisa menimpa semua yang berada di satu tempat, tetapi di akhirat setiap orang dibangkitkan dan dibalas sesuai niatnya.
+
+Pelajaran:
+✅ Allah Maha Tahu isi hati
+✅ Jauhi barisan pelaku keburukan
+✅ Setiap orang dibalas sesuai niatnya
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 2
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #akhirzaman #hariakhir #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Satu pasukan ditelan bumi. Lalu bagaimana yang tak berniat jahat? 🌍
+
+"Mereka ditelan bumi semuanya, kemudian dibangkitkan sesuai niat masing-masing."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+
+Azab di dunia bisa menimpa semua yang berada di satu tempat, tetapi di akhirat setiap orang dibangkitkan dan dibalas sesuai niatnya.
+
+Pelajaran:
+✅ Allah Maha Tahu isi hati
+✅ Jauhi barisan pelaku keburukan
+✅ Setiap orang dibalas sesuai niatnya
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 2
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Satu pasukan ditelan bumi. Lalu bagaimana yang tak berniat jahat? 🌍
+"Mereka ditelan bumi semuanya, kemudian dibangkitkan sesuai niat masing-masing."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 2
+
+✅ Allah Maha Tahu isi hati
+✅ Jauhi barisan pelaku keburukan
+✅ Setiap orang dibalas sesuai niatnya
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #akhirzaman #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Satu pasukan ditelan bumi. Lalu bagaimana yang tak berniat jahat? 🌍
+
+"Mereka ditelan bumi semuanya, kemudian dibangkitkan sesuai niat masing-masing."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih) · Riyadus Shalihin no. 2
+
+✅ Allah Maha Tahu isi hati
+✅ Jauhi barisan pelaku keburukan
+✅ Setiap orang dibalas sesuai niatnya
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat
+```
+
+## Video 38: Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪
+
+### Instagram
+```
+Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪
+
+لَا هِجْرَةَ بَعْدَ الْفَتْحِ، وَلَكِنْ جِهَادٌ وَنِيَّةٌ، وَإِذَا اسْتُنْفِرْتُمْ فَانْفِرُوا
+
+"Tidak ada hijrah setelah Fathu Makkah, tetapi jihad dan niat. Jika kalian diminta berangkat, berangkatlah."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+
+Setelah Makkah ditaklukkan, hijrah dari Makkah ke Madinah tidak ada lagi. Namun pahala besar tetap bisa diraih dengan jihad dan niat yang baik, serta bersegera ketika diminta berangkat.
+
+Pelajaran:
+✅ Pintu pahala tetap terbuka
+✅ Pasang niat baik dan siap
+✅ Saat dipanggil, bersegera
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 3
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #hijrah #ikhlas #semangatkebaikan #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪
+
+"Tidak ada hijrah setelah Fathu Makkah, tetapi jihad dan niat. Jika kalian diminta berangkat, berangkatlah."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+
+Setelah Makkah ditaklukkan, hijrah dari Makkah ke Madinah tidak ada lagi. Namun pahala besar tetap bisa diraih dengan jihad dan niat yang baik, serta bersegera ketika diminta berangkat.
+
+Pelajaran:
+✅ Pintu pahala tetap terbuka
+✅ Pasang niat baik dan siap
+✅ Saat dipanggil, bersegera
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 3
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #hijrah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪
+"Tidak ada hijrah setelah Fathu Makkah, tetapi jihad dan niat. Jika kalian diminta berangkat, berangkatlah."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 3
+
+✅ Pintu pahala tetap terbuka
+✅ Pasang niat baik dan siap
+✅ Saat dipanggil, bersegera
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #hijrah #ikhlas #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪
+
+"Tidak ada hijrah setelah Fathu Makkah, tetapi jihad dan niat. Jika kalian diminta berangkat, berangkatlah."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih) · Riyadus Shalihin no. 3
+
+✅ Pintu pahala tetap terbuka
+✅ Pasang niat baik dan siap
+✅ Saat dipanggil, bersegera
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat
+```
+
+## Video 39: Tidak ikut berangkat, tapi pahalanya sama. Kok bisa? 🤔
+
+### Instagram
+```
+Tidak ikut berangkat, tapi pahalanya sama. Kok bisa? 🤔
+
+إِنَّ بِالْمَدِينَةِ لَرِجَالًا مَا سِرْتُمْ مَسِيرًا وَلَا قَطَعْتُمْ وَادِيًا إِلَّا كَانُوا مَعَكُمْ، حَبَسَهُمُ الْمَرَضُ
+
+"Di Madinah ada orang-orang yang selalu bersama kalian di setiap perjalanan dan lembah. Mereka tertahan oleh sakit."
+(Jabir bin 'Abdillah Al-Anshari radhiyallahu 'anhuma · HR. Muslim)
+
+Orang yang sungguh-sungguh berniat beramal, tetapi terhalang uzur seperti sakit, tetap mendapat pahala seperti orang yang melakukannya.
+
+Pelajaran:
+✅ Niat tulus bisa menyamai amal
+✅ Uzur yang benar tak memutus pahala
+✅ Jangan mencari-cari alasan
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 4
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #kisahsahabat #pahala #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tidak ikut berangkat, tapi pahalanya sama. Kok bisa? 🤔
+
+"Di Madinah ada orang-orang yang selalu bersama kalian di setiap perjalanan dan lembah. Mereka tertahan oleh sakit."
+(Jabir bin 'Abdillah Al-Anshari radhiyallahu 'anhuma · HR. Muslim)
+
+Orang yang sungguh-sungguh berniat beramal, tetapi terhalang uzur seperti sakit, tetap mendapat pahala seperti orang yang melakukannya.
+
+Pelajaran:
+✅ Niat tulus bisa menyamai amal
+✅ Uzur yang benar tak memutus pahala
+✅ Jangan mencari-cari alasan
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 4
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Tidak ikut berangkat, tapi pahalanya sama. Kok bisa? 🤔
+"Di Madinah ada orang-orang yang selalu bersama kalian di setiap perjalanan dan lembah. Mereka tertahan oleh sakit."
+(Jabir bin 'Abdillah Al-Anshari radhiyallahu 'anhuma · HR. Muslim)
+📖 Riyadus Shalihin no. 4
+
+✅ Niat tulus bisa menyamai amal
+✅ Uzur yang benar tak memutus pahala
+✅ Jangan mencari-cari alasan
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Tidak ikut berangkat, tapi pahalanya sama. Kok bisa? 🤔
+
+"Di Madinah ada orang-orang yang selalu bersama kalian di setiap perjalanan dan lembah. Mereka tertahan oleh sakit."
+(Jabir bin 'Abdillah Al-Anshari radhiyallahu 'anhuma · HR. Muslim) · Riyadus Shalihin no. 4
+
+✅ Niat tulus bisa menyamai amal
+✅ Uzur yang benar tak memutus pahala
+✅ Jangan mencari-cari alasan
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat
+```
+
+## Video 40: Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰
+
+### Instagram
+```
+Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰
+
+لَكَ مَا نَوَيْتَ يَا يَزِيدُ، وَلَكَ مَا أَخَذْتَ يَا مَعْنُ
+
+"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n."
+(Ma'n bin Yazid bin Al-Akhnas radhiyallahu 'anhum · HR. Bukhari)
+
+Pahala sedekah mengikuti niat orang yang bersedekah. Yazid mendapat pahala sesuai niatnya, dan Ma'n boleh memiliki harta yang ia ambil.
+
+Pelajaran:
+✅ Pahala sedekah mengikuti niat
+✅ Sedekah sampai ke anak sendiri pun sah
+✅ Bawa perselisihan kepada yang berilmu
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 5
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sedekah #niat #kisahsahabat #ikhlas #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰
+
+"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n."
+(Ma'n bin Yazid bin Al-Akhnas radhiyallahu 'anhum · HR. Bukhari)
+
+Pahala sedekah mengikuti niat orang yang bersedekah. Yazid mendapat pahala sesuai niatnya, dan Ma'n boleh memiliki harta yang ia ambil.
+
+Pelajaran:
+✅ Pahala sedekah mengikuti niat
+✅ Sedekah sampai ke anak sendiri pun sah
+✅ Bawa perselisihan kepada yang berilmu
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 5
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sedekah #niat #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰
+"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n."
+(Ma'n bin Yazid bin Al-Akhnas radhiyallahu 'anhum · HR. Bukhari)
+📖 Riyadus Shalihin no. 5
+
+✅ Pahala sedekah mengikuti niat
+✅ Sedekah sampai ke anak sendiri pun sah
+✅ Bawa perselisihan kepada yang berilmu
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sedekah #niat #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰
+
+"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n."
+(Ma'n bin Yazid bin Al-Akhnas radhiyallahu 'anhum · HR. Bukhari) · Riyadus Shalihin no. 5
+
+✅ Pahala sedekah mengikuti niat
+✅ Sedekah sampai ke anak sendiri pun sah
+✅ Bawa perselisihan kepada yang berilmu
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sedekah
+```

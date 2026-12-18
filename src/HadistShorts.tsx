@@ -531,14 +531,14 @@ const PemandanganMajelis: React.FC<{durasi: number; redup?: boolean; suasana?: S
 );
 
 // Masjid sederhana Madinah: jamaah duduk mendengar, atau berdiri dalam shaf (hadist no. 12 & 14)
-const PemandanganMasjid: React.FC<{durasi: number; redup?: boolean; shaf?: boolean; suara?: boolean}> = ({durasi, redup, shaf, suara}) => (
+const PemandanganMasjid: React.FC<{durasi: number; redup?: boolean; shaf?: boolean; suara?: boolean; kosong?: boolean}> = ({durasi, redup, shaf, suara, kosong}) => (
   <Kamera durasi={durasi} dari={1.06} ke={1}>
     <Langit suasana="siang" />
     <Tanah suasana="siang" />
     <MasjidSederhana />
     <Cahaya mulai={-60} />
     {suara && <GelombangSuara x={60} y={HORIZON - 160} />}
-    {shaf
+    {kosong ? null : shaf
       ? [260, 380, 500, 620, 740, 860].map((x, i) => (
           <Tokoh key={i} x={x} warna={['#5C4434', '#3F6A6A', '#6B5A3A', '#4E5B7A', '#7A4A4A', '#5C6B3A'][i]} kainKepala="#EDE6D8" menunduk tinggi={300} balik />
         ))
@@ -1051,6 +1051,8 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
       return <PemandanganMasjid durasi={durasi} redup={redup} />;
     case 'masjid_suara':
       return <PemandanganMasjid durasi={durasi} redup={redup} suara />;
+    case 'masjid_kosong':
+      return <PemandanganMasjid durasi={durasi} redup={redup} kosong />;
     case 'masjid_shaf':
       return <PemandanganMasjid durasi={durasi} redup={redup} shaf />;
     case 'arafah':

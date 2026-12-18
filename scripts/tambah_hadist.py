@@ -21,7 +21,10 @@ def ucapan(isi):
     return re.sub(r"\s+", " ", t).strip()
 
 def nomor_kitab(bab_file, id_dataset):
-    """Nomor hadist di kitab Riyadus Shalihin (1-1896): jumlah hadist semua bab sebelumnya + nomor di bab ini."""
+    """Nomor hadist di kitab Riyadus Shalihin (1-1896): jumlah hadist semua bab sebelumnya + nomor di bab ini.
+    bab_file 0 = introduction.json (kitab no. 1-679, bab Ikhlas dst.)."""
+    if bab_file == 0:
+        return id_dataset
     tot = len(json.loads((DATASET / "introduction.json").read_text(encoding="utf-8"))["hadiths"])
     for k in range(1, bab_file):
         tot += len(json.loads((DATASET / f"{k}.json").read_text(encoding="utf-8"))["hadiths"])
@@ -29,7 +32,8 @@ def nomor_kitab(bab_file, id_dataset):
 
 def buat(spec):
     nk = nomor_kitab(spec["bab_file"], spec["id_dataset"])
-    d_bab = json.loads((DATASET / f"{spec['bab_file']}.json").read_text(encoding="utf-8"))
+    nama = "introduction" if spec["bab_file"] == 0 else spec["bab_file"]
+    d_bab = json.loads((DATASET / f"{nama}.json").read_text(encoding="utf-8"))
     asli = next(h for h in d_bab["hadiths"] if h["id"] == spec["id_dataset"])
     adegan, teks, label = [], [], []
     sisip = None

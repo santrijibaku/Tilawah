@@ -1,0 +1,81 @@
+{
+ "nomor": 40,
+ "bab_file": 0,
+ "id_dataset": 5,
+ "perawi": "Ma'n bin Yazid bin Al-Akhnas radhiyallahu 'anhum",
+ "sumber": "HR. Bukhari",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Ma'n bin Yazid bin Al-Akhnas radhiyallahu 'anhum (ia, ayahnya, dan kakeknya adalah sahabat Nabi) berkata: Ayahku, Yazid, mengeluarkan beberapa dinar untuk ia sedekahkan. Ia meletakkannya di sisi seorang laki-laki di masjid. Lalu aku datang, mengambilnya, dan membawanya kepada ayahku. Ayahku berkata, \"Demi Allah, bukan kamu yang aku maksud.\" Maka aku membawa perkara itu kepada Rasulullah ﷺ, lalu beliau bersabda, \"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n.\"",
+ "makna": "Pahala sedekah mengikuti niat orang yang bersedekah. Yazid mendapat pahala sesuai niatnya, dan Ma'n boleh memiliki harta yang ia ambil.",
+ "sabda_arab": "لَكَ مَا نَوَيْتَ يَا يَزِيدُ، وَلَكَ مَا أَخَذْتَ يَا مَعْنُ",
+ "sabda_arti": "\"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n.\"",
+ "sabda_penutup": "لَكَ مَا نَوَيْتَ",
+ "sabda_label_perawi": "sabda Rasulullah ﷺ",
+ "pelajaran": [
+  "Pahala sedekah mengikuti niat",
+  "Sedekah sampai ke anak sendiri pun sah",
+  "Bawa perselisihan kepada yang berilmu"
+ ],
+ "kisah": {
+  "ada": true,
+  "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Ma'n sendiri). Tidak ada tambahan cerita. Yazid dan Ma'n tidak digambar; hanya dinar dan masjid. Nabi ﷺ hanya cahaya."
+ },
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "dirham",
+   "badge": "KISAH DALAM HADIST",
+   "kalimat": [
+    "Sedekah sang ayah, ternyata *diambil* oleh anaknya sendiri.",
+    "Lalu, pahala sedekahnya *hilang* atau tidak?"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "dirham",
+   "kalimat": [
+    "Ma'n bercerita: ayahku, Yazid, menyisihkan beberapa *dinar* untuk sedekah.",
+    "Ia menitipkannya kepada seorang laki-laki di *masjid.*"
+   ],
+   "label": [
+    {
+     "k": 0,
+     "isi": "dinar sedekah",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "masjid_kosong",
+   "kalimat": [
+    "Lalu aku datang, *mengambilnya*, dan membawanya kepada ayahku.",
+    "Ayahku berkata: \"Demi Allah, bukan *kamu* yang aku maksud.\""
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "ruang_cahaya",
+   "badge": "HR. Bukhari",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Aku membawa perkara itu kepada *Rasulullah ﷺ.* Beliau bersabda:",
+    "\"Bagimu *apa yang kamu niatkan*, wahai Yazid.\"",
+    "\"Dan bagimu *apa yang kamu ambil*, wahai Ma'n.\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "dirham",
+   "badge": "Riyadus Shalihin No. 5",
+   "label_kartu": "DARI SATU KISAH",
+   "kalimat": [
+    "Pahala sedekah mengikuti *niat.*",
+    "Sedekah sampai ke *anak sendiri* pun sah.",
+    "Bawa perselisihan kepada yang *berilmu.*"
+   ]
+  }
+ ]
+}

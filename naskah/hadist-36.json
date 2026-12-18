@@ -1,0 +1,70 @@
+{
+ "nomor": 36,
+ "bab_file": 0,
+ "id_dataset": 1,
+ "perawi": "'Umar bin Al-Khattab radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Umar bin Khattab radhiyallahu 'anhu berkata: Aku mendengar Rasulullah ﷺ bersabda, \"Sesungguhnya amal itu tergantung niatnya, dan setiap orang hanya mendapatkan apa yang ia niatkan. Siapa yang hijrahnya karena Allah dan Rasul-Nya, maka hijrahnya kepada Allah dan Rasul-Nya. Siapa yang hijrahnya karena dunia yang ingin ia raih, atau wanita yang ingin ia nikahi, maka hijrahnya kepada apa yang ia tuju.\"",
+ "makna": "Nilai amal di sisi Allah ditentukan oleh niat. Dua orang bisa melakukan hal yang sama, tetapi pahalanya berbeda karena tujuan di hati mereka berbeda.",
+ "sabda_arab": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+ "sabda_arti": "\"Sesungguhnya amal itu tergantung niatnya, dan setiap orang mendapat apa yang ia niatkan.\"",
+ "sabda_penutup": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
+ "pelajaran": [
+  "Luruskan niat sebelum beramal",
+  "Amal kecil bisa besar karena niat",
+  "Tanya hati: ini untuk siapa?"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "fajar_kosong",
+   "badge": "HADIST PERTAMA",
+   "kalimat": [
+    "Hadist *pertama* di kitab Riyadhus Shalihin bukan tentang shalat atau puasa.",
+    "Tapi tentang sesuatu yang *tak terlihat*: niat."
+   ],
+   "label": [
+    {
+     "k": 0,
+     "isi": "No. 1",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "kafilah_kosong",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Umar bin Khattab mendengar Rasulullah ﷺ *bersabda*:",
+    "\"Sesungguhnya amal itu *tergantung niatnya*,\"",
+    "\"dan setiap orang mendapat *apa yang ia niatkan.*\"",
+    "\"Siapa hijrahnya karena *Allah dan Rasul-Nya*, maka hijrahnya kepada Allah dan Rasul-Nya.\"",
+    "\"Siapa hijrahnya karena *dunia*, atau wanita yang ingin dinikahi, maka hijrahnya kepada *apa yang ia tuju.*\""
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "jalan_kosong",
+   "kalimat": [
+    "Perjalanannya *sama*, lelahnya pun sama.",
+    "Tapi di sisi Allah, *nilainya* bisa jauh berbeda."
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "fajar",
+   "badge": "Riyadus Shalihin No. 1",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "*Luruskan* niat sebelum beramal.",
+    "Amal kecil bisa *besar* karena niat.",
+    "Tanya hati: ini *untuk siapa?*"
+   ]
+  }
+ ]
+}
