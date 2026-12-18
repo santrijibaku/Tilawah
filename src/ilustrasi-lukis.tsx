@@ -869,6 +869,52 @@ const AdeganUsulUmar: React.FC<{durasi: number; redup?: boolean}> = ({durasi, re
   );
 };
 
+/* ---------- Adegan kisah QS Al-Baqarah 135 ---------- */
+
+// Seorang pemuka Yahudi (tanpa nama, wajah gelap, tanpa simbol agama) berbicara di hadapan Nabi ﷺ (cahaya)
+const AdeganAjakanYahudi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} geser={[-10, 10]}>
+    <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.9} denyut={0.06} />
+    <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.55} />
+    <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
+    <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={680} y={1225} skala={0.5} jangkar="tengah" bicara />
+    <Butiran jumlah={20} atas={600} bawah={1250} warna="#FFEBC0" />
+  </Panggung>
+);
+
+// Dari kalangan Nasrani ada yang berkata serupa (tanpa nama, wajah gelap, tanpa salib/simbol)
+const AdeganAjakanNasrani: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.07, 1.02]} geser={[10, -10]}>
+    <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.9} denyut={0.06} />
+    <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.55} />
+    <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
+    <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={930} y={1200} skala={0.44} jangkar="tengah" tunda={23} />
+    <TokohUrutan urutan={[{g: {l: NAJRAN, i: 0}, mulai: 0}]} x={640} y={1230} skala={0.5} jangkar="tengah" bicara />
+    <Butiran jumlah={20} atas={600} bawah={1250} warna="#FFEBC0" />
+  </Panggung>
+);
+
+// "Agama Ibrahim yang lurus": jalan lurus menuju matahari terbit, kamera maju pelan
+const AdeganJalanLurus: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="jalan-lurus" durasi={durasi} redup={redup} zoom={[1.0, 1.14]} titik="50% 50%" geser={[0, 0]}>
+    <Cahaya x={540} y={960} r={460} warna="#FFD58A" kuat={0.6} />
+    <Sinar x={540} y={960} r={620} warna="#FFE9B8" kuat={0.35} />
+    <Butiran jumlah={22} atas={700} bawah={1300} naik />
+  </Panggung>
+);
+
+// Masa Nabi Ibrahim (tidak digambarkan): langit malam luas, satu kemah jauh dengan cahaya lampu
+const AdeganLangitIbrahim: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  return (
+    <Panggung latar="langit-ibrahim" durasi={durasi} redup={redup} zoom={[1.08, 1.0]} titik="50% 45%" geser={[8, -8]}>
+      <Cahaya x={872} y={240} r={170} warna="#FFF6DC" kuat={0.5} />
+      <Cahaya x={732} y={1170} r={150} warna="#FFD58A" kuat={0.55 + 0.1 * Math.sin(f / 14)} />
+      <Butiran jumlah={30} warna="#FFFFFF" atas={80} bawah={900} ukuran={3} />
+    </Panggung>
+  );
+};
+
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
     case 'lukis_baitul_maqdis':
@@ -941,6 +987,14 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganMaqam durasi={durasi} redup={redup} />;
     case 'lukis_kabah_dibangun':
       return <AdeganKabahDibangun durasi={durasi} redup={redup} />;
+    case 'lukis_ajakan_yahudi':
+      return <AdeganAjakanYahudi durasi={durasi} redup={redup} />;
+    case 'lukis_ajakan_nasrani':
+      return <AdeganAjakanNasrani durasi={durasi} redup={redup} />;
+    case 'lukis_jalan_lurus':
+      return <AdeganJalanLurus durasi={durasi} redup={redup} />;
+    case 'lukis_langit_ibrahim':
+      return <AdeganLangitIbrahim durasi={durasi} redup={redup} />;
     case 'lukis_usul_umar':
       return <AdeganUsulUmar durasi={durasi} redup={redup} />;
     case 'lukis_usul_madinah':

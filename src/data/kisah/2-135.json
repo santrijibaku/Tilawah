@@ -1,0 +1,320 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Ibnu 'Abbas (Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali; juga Al-Wahidi, Asbab al-Nuzul): seorang pemuka Yahudi berkata kepada Rasulullah ﷺ: 'Petunjuk hanyalah apa yang kami ikuti, maka ikutilah kami wahai Muhammad, niscaya engkau mendapat petunjuk.' Orang Nasrani mengatakan hal serupa, lalu turun ayat ini. Nama pemuka Yahudi itu ada dalam riwayat tetapi tidak disebut di ayat, maka tidak ditulis. Al-Wahidi menambahkan: ayat ini tentang sebagian pemuka Yahudi Madinah dan orang Nasrani Najran yang masing-masing mengklaim agamanya paling benar. Narasi tidak menggeneralisasi. 'Hanif' = condong kepada kebenaran/tauhid, berpaling dari syirik (makna umum di kitab tafsir). Adab: Nabi ﷺ dan Nabi Ibrahim hanya cahaya/tidak digambarkan; tokoh Yahudi & Nasrani tampil terhormat tanpa simbol agama, wajah gelap.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 135,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "Ibnu 'Abbas; Al-Wahidi, Asbab al-Nuzul",
+ "qari": "",
+ "arab": "وَقَالُوا۟ كُونُوا۟ هُودًا أَوْ نَصَٰرَىٰ تَهْتَدُوا۟ ۗ قُلْ بَلْ مِلَّةَ إِبْرَٰهِۦمَ حَنِيفًۭا ۖ وَمَا كَانَ مِنَ ٱلْمُشْرِكِينَ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "Dan mereka berkata: \"Hendaklah kamu menjadi penganut agama Yahudi atau Nasrani, niscaya kamu *mendapat petunjuk*\"."
+  },
+  {
+   "kata": 6,
+   "isi": "Katakanlah: \"Tidak, melainkan (kami mengikuti) *agama Ibrahim* yang *lurus*."
+  },
+  {
+   "kata": 11,
+   "isi": "Dan bukanlah dia (Ibrahim) dari golongan *orang musyrik*\"."
+  }
+ ],
+ "pelajaran": [
+  "Islam melanjutkan agama Ibrahim",
+  "Menjawab dengan tenang & jelas",
+  "Menjauhi syirik"
+ ],
+ "arab_penutup": "قُلْ بَلْ مِلَّةَ إِبْرَٰهِۦمَ حَنِيفًۭا",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 38.28,
+   "rekaman": "narasi/asbab-2-135/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_yatsrib",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 14.53
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_ajakan_yahudi",
+     "badge": "SEBUAH AJAKAN",
+     "mulai": 14.53,
+     "selesai": 29.09
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_ajakan_nasrani",
+     "badge": "AJAKAN SERUPA",
+     "mulai": 29.09,
+     "selesai": 33.17
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Jawaban dari Allah",
+     "mulai": 33.17,
+     "selesai": 38.28
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 9.69,
+     "isi": "\"Ikutlah agama kami, niscaya kamu *mendapat petunjuk*.\" Ajakan ini pernah disampaikan kepada Nabi ﷺ.",
+     "lama_ucap": 8.34
+    },
+    {
+     "mulai": 9.69,
+     "selesai": 14.53,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 135*.",
+     "lama_ucap": 3.44
+    },
+    {
+     "mulai": 14.53,
+     "selesai": 20.3,
+     "isi": "Di Madinah, *seorang pemuka Yahudi* berkata kepada Nabi ﷺ:",
+     "lama_ucap": 5.08
+    },
+    {
+     "mulai": 20.3,
+     "selesai": 29.09,
+     "isi": "\"Petunjuk itu hanyalah apa yang *kami ikuti*. Maka ikutilah kami, wahai Muhammad, niscaya engkau mendapat petunjuk.\"",
+     "lama_ucap": 7.79
+    },
+    {
+     "mulai": 29.09,
+     "selesai": 33.17,
+     "isi": "Dari kalangan *Nasrani*, ada pula yang berkata seperti itu.",
+     "lama_ucap": 3.16
+    },
+    {
+     "mulai": 33.17,
+     "selesai": 38.28,
+     "isi": "Lalu, bagaimana Allah menjawabnya? Simak di *part 2*.",
+     "lama_ucap": 3.76
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 47.28,
+   "rekaman": "narasi/asbab-2-135/part-2.mp3",
+   "bacaan": {
+    "mulai": 7.64,
+    "selesai": 27.16,
+    "kata": [
+     7.69,
+     9.01,
+     10.33,
+     11.65,
+     12.97,
+     14.29,
+     16.61,
+     17.81,
+     19.02,
+     20.22,
+     21.42,
+     23.49,
+     24.41,
+     25.33,
+     26.24
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 14,
+    "adegan_mulai": 3.66,
+    "terjemah": [
+     [
+      4.09,
+      6.41
+     ],
+     [
+      7.69,
+      15.61
+     ],
+     [
+      16.61,
+      22.63
+     ],
+     [
+      23.49,
+      27.16
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 3.66
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis_jalan_lurus",
+     "badge": "QS AL-BAQARAH : 135",
+     "label_kartu": "QS AL-BAQARAH · AYAT 135",
+     "mulai": 3.66,
+     "selesai": 28.49
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_langit_ibrahim",
+     "badge": "AGAMA IBRAHIM",
+     "mulai": 28.49,
+     "selesai": 36.05
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_jalan_lurus",
+     "badge": "HANIF",
+     "mulai": 36.05,
+     "selesai": 42.75
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_langit_ibrahim",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 42.75,
+     "selesai": 47.28
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.66,
+     "isi": "Maka, Allah menurunkan *ayat ini*.",
+     "lama_ucap": 2.48
+    },
+    {
+     "mulai": 3.99,
+     "selesai": 7.59,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.32
+    },
+    {
+     "mulai": 7.59,
+     "selesai": 16.51,
+     "isi": "Dan mereka berkata: \"Hendaklah kamu menjadi penganut agama Yahudi atau Nasrani, niscaya kamu *mendapat petunjuk*\".",
+     "lama_ucap": 7.92
+    },
+    {
+     "mulai": 16.51,
+     "selesai": 23.39,
+     "isi": "Katakanlah: \"Tidak, melainkan (kami mengikuti) *agama Ibrahim* yang *lurus*.",
+     "lama_ucap": 6.02
+    },
+    {
+     "mulai": 23.39,
+     "selesai": 27.76,
+     "isi": "Dan bukanlah dia (Ibrahim) dari golongan *orang musyrik*\".",
+     "lama_ucap": 3.67
+    },
+    {
+     "mulai": 28.49,
+     "selesai": 36.05,
+     "isi": "Allah memerintahkan Nabi ﷺ menjawab: kami mengikuti *agama Ibrahim* yang lurus.",
+     "lama_ucap": 6.6
+    },
+    {
+     "mulai": 36.05,
+     "selesai": 42.75,
+     "isi": "Lurus, atau *hanif*: condong kepada kebenaran, dan *tidak menyekutukan* Allah.",
+     "lama_ucap": 5.68
+    },
+    {
+     "mulai": 42.75,
+     "selesai": 47.28,
+     "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
+     "lama_ucap": 3.18
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 38.4,
+   "rekaman": "narasi/asbab-2-135/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_jalan_lurus",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 5.05
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_langit_ibrahim",
+     "badge": "QS AL-BAQARAH : 135",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 5.05,
+     "selesai": 25.97,
+     "ceklis_mulai": [
+      5.05,
+      11.57,
+      19.41
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis_kabah_malam",
+     "mulai": 25.97,
+     "selesai": 38.4,
+     "follow_mulai": 33.21
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 5.05,
+     "isi": "Agama Nabi Ibrahim: *lurus*, dan *bersih dari syirik*.",
+     "lama_ucap": 3.87
+    },
+    {
+     "mulai": 5.05,
+     "selesai": 11.57,
+     "isi": "*Pertama*: Islam melanjutkan agama Nabi Ibrahim, yaitu *mengesakan Allah*.",
+     "lama_ucap": 5.31
+    },
+    {
+     "mulai": 11.57,
+     "selesai": 19.41,
+     "isi": "*Kedua*: saat diajak meninggalkan keyakinan, jawablah dengan *tenang* dan *jelas*, seperti yang Allah ajarkan.",
+     "lama_ucap": 6.76
+    },
+    {
+     "mulai": 19.41,
+     "selesai": 25.97,
+     "isi": "*Ketiga*: jauhi syirik, sebab Nabi Ibrahim *bukan* dari golongan orang musyrik.",
+     "lama_ucap": 5.63
+    },
+    {
+     "mulai": 25.97,
+     "selesai": 33.21,
+     "isi": "Kisah ini diriwayatkan dari *Ibnu Abbas*, dan disebutkan *Al-Wahidi* dalam kitab *Asbabun Nuzul*.",
+     "lama_ucap": 6.12
+    },
+    {
+     "mulai": 33.21,
+     "selesai": 38.4,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 2.84
+    }
+   ]
+  }
+ ]
+}

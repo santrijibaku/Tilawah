@@ -1,0 +1,92 @@
+{
+ "sumber": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs). File terjemah: segmen pertama = 'Allah berfirman, yang artinya:', lalu satu segmen per potongan arti (terjemah Kemenag).",
+ "part-1.mp3": [
+  [
+   0.137,
+   8.48
+  ],
+  [
+   9.84,
+   13.28
+  ],
+  [
+   14.68,
+   19.76
+  ],
+  [
+   20.453,
+   28.24
+  ],
+  [
+   29.24,
+   32.4
+  ],
+  [
+   33.32,
+   37.08
+  ]
+ ],
+ "part-2-narasi.mp3": [
+  [
+   0.4,
+   2.88
+  ],
+  [
+   4.44,
+   11.04
+  ],
+  [
+   12.0,
+   17.68
+  ],
+  [
+   18.697,
+   21.88
+  ]
+ ],
+ "part-2-terjemah.mp3": [
+  [
+   0.08,
+   2.4
+  ],
+  [
+   3.68,
+   11.6
+  ],
+  [
+   12.6,
+   18.617
+  ],
+  [
+   19.48,
+   23.15
+  ]
+ ],
+ "part-3.mp3": [
+  [
+   0.206,
+   4.08
+  ],
+  [
+   5.2,
+   10.507
+  ],
+  [
+   11.72,
+   18.48
+  ],
+  [
+   19.56,
+   25.189
+  ],
+  [
+   26.12,
+   32.24
+  ],
+  [
+   33.36,
+   36.2
+  ]
+ ]
+}
