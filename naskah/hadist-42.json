@@ -18,24 +18,30 @@
  "adegan": [
   {
    "jenis": "pembuka",
-   "latar": "ruang_pakaian",
-   "badge": "HADIST HARI INI",
+   "latar": "cermin",
    "kalimat": [
-    "Kita sering sibuk *merapikan penampilan.*",
+    "Kita sering sibuk *merapikan penampilan.*"
+   ],
+   "badge": "HADIST HARI INI"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "cermin_hati",
+   "kalimat": [
     "Padahal ada yang *lebih dilihat* oleh Allah."
    ]
   },
   {
    "jenis": "sabda",
-   "latar": "ruang_sisir",
-   "badge": "HR. Muslim",
-   "label_kartu": "SABDA RASULULLAH ﷺ",
-   "sisip": 1,
+   "latar": "tiga_rupa",
    "kalimat": [
     "Abu Hurairah meriwayatkan, Rasulullah ﷺ *bersabda*:",
     "\"Sesungguhnya Allah tidak melihat kepada *tubuh* kalian, tidak pula kepada *rupa* kalian,\"",
     "\"tetapi Dia melihat kepada *hati dan amal* kalian.\""
    ],
+   "badge": "HR. Muslim",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
    "label": [
     {
      "k": 2,
@@ -47,7 +53,7 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "renung",
+   "latar": "amal_kecil",
    "kalimat": [
     "Tubuh dan rupa *pemberian* Allah.",
     "Hati dan amal, itulah yang *kita usahakan.*"
@@ -55,14 +61,14 @@
   },
   {
    "jenis": "pelajaran",
-   "latar": "fajar",
-   "badge": "Riyadus Shalihin No. 7",
-   "label_kartu": "DARI SATU HADIST",
+   "latar": "hati_besar",
    "kalimat": [
     "Rapikan *hati*, bukan hanya rupa.",
     "Yang dinilai adalah *amal*, bukan gaya.",
     "Jangan *menilai orang* dari luarnya saja."
-   ]
+   ],
+   "badge": "Riyadus Shalihin No. 7",
+   "label_kartu": "DARI SATU HADIST"
   }
  ]
 }

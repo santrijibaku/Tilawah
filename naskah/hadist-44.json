@@ -18,42 +18,48 @@
  "adegan": [
   {
    "jenis": "pembuka",
-   "latar": "malam",
-   "badge": "HADIST HARI INI",
+   "latar": "dua_pedang",
    "kalimat": [
     "Yang *terbunuh* pun bisa ikut berdosa.",
     "Kok bisa?"
-   ]
+   ],
+   "badge": "HADIST HARI INI"
   },
   {
    "jenis": "sabda",
-   "latar": "batu",
-   "badge": "Muttafaq 'alaih",
-   "label_kartu": "SABDA RASULULLAH ﷺ",
-   "sisip": 1,
+   "latar": "dua_pedang_malam",
    "kalimat": [
     "Abu Bakrah meriwayatkan, Nabi ﷺ *bersabda*:",
     "\"Apabila dua muslim bertemu dengan *pedangnya*, maka yang membunuh dan yang terbunuh *di neraka.*\""
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "bertanya_cahaya",
+   "kalimat": [
+    "Abu Bakrah bertanya: \"Itu yang membunuh. Lalu mengapa *yang terbunuh*?\""
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "senja",
+   "latar": "niat_tersembunyi",
    "kalimat": [
-    "Abu Bakrah bertanya: \"Itu yang membunuh. Lalu mengapa *yang terbunuh*?\"",
     "Beliau menjawab: \"Karena dia juga *sangat ingin* membunuh temannya.\""
    ]
   },
   {
    "jenis": "pelajaran",
-   "latar": "fajar",
-   "badge": "Riyadus Shalihin No. 9",
-   "label_kartu": "DARI SATU HADIST",
+   "latar": "berdamai",
    "kalimat": [
     "Niat buruk yang *diusahakan* ikut dihitung.",
     "Jaga hati dari *dendam.*",
     "Damaikan saudara, *jangan saling serang.*"
-   ]
+   ],
+   "badge": "Riyadus Shalihin No. 9",
+   "label_kartu": "DARI SATU HADIST"
   }
  ]
 }

@@ -18,19 +18,18 @@
  "adegan": [
   {
    "jenis": "pembuka",
-   "latar": "jalan",
-   "badge": "HADIST HARI INI",
+   "latar": "langkah_masjid",
    "kalimat": [
     "Setiap *langkah* ke masjid ternyata dihitung.",
     "Asal *niatnya* benar."
-   ]
+   ],
+   "badge": "HADIST HARI INI"
   },
   {
    "jenis": "ilustrasi",
-   "latar": "tempat_wudhu",
+   "latar": "tangga_derajat",
    "kalimat": [
-    "Rasulullah ﷺ bersabda: shalat berjamaah lebih utama *dua puluh sekian derajat.*",
-    "Yaitu orang yang berwudhu dengan baik, lalu ke masjid, *tidak menginginkan* apa pun kecuali shalat."
+    "Rasulullah ﷺ bersabda: shalat berjamaah lebih utama *dua puluh sekian derajat.*"
    ],
    "label": [
     {
@@ -42,19 +41,26 @@
    ]
   },
   {
-   "jenis": "sabda",
-   "latar": "masjid",
-   "badge": "Muttafaq 'alaih",
-   "label_kartu": "SABDA RASULULLAH ﷺ",
-   "sisip": 0,
+   "jenis": "ilustrasi",
+   "latar": "wudhu_tokoh",
    "kalimat": [
-    "\"Tidaklah ia melangkah satu langkah, kecuali *diangkat* baginya satu derajat,\"",
-    "\"dan *dihapus* darinya satu kesalahan.\""
+    "Yaitu orang yang berwudhu dengan baik, lalu ke masjid, *tidak menginginkan* apa pun kecuali shalat."
    ]
   },
   {
+   "jenis": "sabda",
+   "latar": "langkah_derajat",
+   "kalimat": [
+    "\"Tidaklah ia melangkah satu langkah, kecuali *diangkat* baginya satu derajat,\"",
+    "\"dan *dihapus* darinya satu kesalahan.\""
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
    "jenis": "ilustrasi",
-   "latar": "masjid_shaf",
+   "latar": "menunggu_shalat",
    "kalimat": [
     "Selama ia di tempat shalatnya, *malaikat mendoakannya*:",
     "\"Ya Allah, rahmatilah dia. Ya Allah, *ampunilah* dia.\""
@@ -62,14 +68,14 @@
   },
   {
    "jenis": "pelajaran",
-   "latar": "fajar",
-   "badge": "Riyadus Shalihin No. 10",
-   "label_kartu": "DARI SATU HADIST",
+   "latar": "langkah_masjid",
    "kalimat": [
     "Berangkat ke masjid *hanya untuk shalat.*",
     "Setiap langkah: *naik derajat*, hapus kesalahan.",
     "Malaikat *mendoakan* yang menunggu shalat."
-   ]
+   ],
+   "badge": "Riyadus Shalihin No. 10",
+   "label_kartu": "DARI SATU HADIST"
   }
  ]
 }

@@ -18,12 +18,11 @@
  "adegan": [
   {
    "jenis": "pembuka",
-   "latar": "kafilah_kosong",
-   "badge": "HADIST HARI INI",
+   "latar": "tiga_berangkat",
    "kalimat": [
-    "Tiga orang berangkat ke medan yang *sama.*",
-    "Tapi hanya satu yang *di jalan Allah.*"
+    "Tiga orang berangkat ke medan yang *sama.*"
    ],
+   "badge": "HADIST HARI INI",
    "label": [
     {
      "k": 0,
@@ -35,34 +34,53 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "lembah",
+   "latar": "tiga_satu",
    "kalimat": [
-    "Abu Musa bercerita: Rasulullah ﷺ *ditanya* tentang orang yang berperang:",
-    "karena *berani*, karena *fanatik golongan*, dan karena *ingin dilihat.*",
+    "Tapi hanya satu yang *di jalan Allah.*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "bertanya_cahaya",
+   "kalimat": [
+    "Abu Musa bercerita: Rasulullah ﷺ *ditanya* tentang orang yang berperang:"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "tiga_niat",
+   "kalimat": [
+    "karena *berani*, karena *fanatik golongan*, dan karena *ingin dilihat.*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "tiga_niat_tanya",
+   "kalimat": [
     "Mana yang di jalan Allah?"
    ]
   },
   {
    "jenis": "sabda",
-   "latar": "lembah_senja",
-   "badge": "Muttafaq 'alaih",
-   "label_kartu": "SABDA RASULULLAH ﷺ",
-   "sisip": 1,
+   "latar": "kalimat_tinggi",
    "kalimat": [
     "Beliau *bersabda*:",
     "\"Siapa yang berperang agar *kalimat Allah* menjadi yang paling tinggi, maka dia *di jalan Allah.*\""
-   ]
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1
   },
   {
    "jenis": "pelajaran",
-   "latar": "fajar",
-   "badge": "Riyadus Shalihin No. 8",
-   "label_kartu": "DARI SATU HADIST",
+   "latar": "tiga_satu",
    "kalimat": [
     "Satu amal bisa punya *niat berbeda.*",
     "Yang dihitung hanya yang *karena Allah.*",
     "Sebelum beramal, *cek niat* dulu."
-   ]
+   ],
+   "badge": "Riyadus Shalihin No. 8",
+   "label_kartu": "DARI SATU HADIST"
   }
  ]
 }

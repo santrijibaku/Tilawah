@@ -22,24 +22,30 @@
  "adegan": [
   {
    "jenis": "pembuka",
-   "latar": "kamar",
-   "badge": "KISAH DALAM HADIST",
+   "latar": "sakit_berbaring",
    "kalimat": [
     "Sedang sakit parah, seorang sahabat ingin menyedekahkan *hampir semua hartanya.*",
     "Apa jawaban Nabi ﷺ?"
+   ],
+   "badge": "KISAH DALAM HADIST"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "jenguk_cahaya",
+   "kalimat": [
+    "Sa'd bin Abi Waqqash bercerita: Nabi ﷺ *menjengukku* saat Haji Wada', ketika sakitku sangat berat."
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "kamar_padam",
+   "latar": "harta_putri",
    "kalimat": [
-    "Sa'd bin Abi Waqqash bercerita: Nabi ﷺ *menjengukku* saat Haji Wada', ketika sakitku sangat berat.",
     "Aku punya harta, dan ahli warisku hanya *seorang putri.*"
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "dirham",
+   "latar": "bagi_harta",
    "kalimat": [
     "\"Bolehkah aku sedekahkan *dua pertiga*?\" Beliau menjawab: *tidak.*",
     "\"Separuh?\" *Tidak.* \"Sepertiga?\"",
@@ -68,25 +74,25 @@
   },
   {
    "jenis": "sabda",
-   "latar": "hidangan",
-   "badge": "Muttafaq 'alaih",
-   "label_kartu": "SABDA RASULULLAH ﷺ",
-   "sisip": 0,
+   "latar": "suapan",
    "kalimat": [
     "\"Tidaklah engkau memberi nafkah karena *mengharap wajah Allah*, kecuali engkau diberi pahala,\"",
     "\"bahkan *suapan* yang engkau letakkan di mulut istrimu.\""
-   ]
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
   },
   {
    "jenis": "pelajaran",
-   "latar": "fajar",
-   "badge": "Riyadus Shalihin No. 6",
-   "label_kartu": "DARI SATU KISAH",
+   "latar": "keluarga_senja",
    "kalimat": [
     "Nafkah untuk keluarga pun *berpahala.*",
     "Asal *diniatkan* karena Allah.",
     "Sedekah ada *batasnya*: jangan tinggalkan keluarga kekurangan."
-   ]
+   ],
+   "badge": "Riyadus Shalihin No. 6",
+   "label_kartu": "DARI SATU KISAH"
   }
  ]
 }

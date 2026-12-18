@@ -5,6 +5,7 @@ import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
   AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Jubah, Gelas, Pancuran, TiangJamrah, Sufrah, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
+import {latarNiat} from './adeganNiat';
 
 loadFonts();
 
@@ -1099,6 +1100,9 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
         <PemandanganRuangCahaya durasi={durasi} redup={redup}
           isi={<><Tokoh x={230} {...MAN} menunduk /><Tokoh x={410} {...YAZID} menunduk /></>} />
       );
+    case 'bertanya_cahaya':
+      // seorang sahabat bertanya kepada Rasulullah ﷺ (beliau hanya cahaya)
+      return <PemandanganRuangCahaya durasi={durasi} redup={redup} isi={<Tokoh x={330} {...LELAKI} gerak="angkat" />} />;
     case 'yazid_dinar':
       return <AdeganYazidDinar durasi={durasi} />;
     case 'titip_masjid':
@@ -1199,8 +1203,11 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
       return <PemandanganRumahMalam durasi={durasi} redup={redup} />;
     case 'jalan_kosong':
       return <PemandanganJalan durasi={durasi} tokoh="tidak" redup={redup} jalanMasuk={false} />;
-    default:
+    default: {
+      const baru = latarNiat(latar, durasi);
+      if (baru) return <>{baru}{redup && <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}><rect x={0} y={0} width={W} height={H} fill="#0E0B14" opacity={0.3} /></svg>}</>;
       return <PemandanganJalan durasi={durasi} cahayaMulai={-60} redup={redup} jalanMasuk={false} />;
+    }
   }
 };
 

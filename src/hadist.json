@@ -7191,26 +7191,32 @@
             "jenis": "pembuka",
             "mulai": 0.0,
             "selesai": 9.66,
-            "latar": "kamar",
+            "latar": "sakit_berbaring",
             "badge": "KISAH DALAM HADIST"
           },
           {
             "jenis": "ilustrasi",
             "mulai": 9.66,
+            "selesai": 18.74,
+            "latar": "jenguk_cahaya"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 18.74,
             "selesai": 23.46,
-            "latar": "kamar_padam"
+            "latar": "harta_putri"
           },
           {
             "jenis": "ilustrasi",
             "mulai": 23.46,
             "selesai": 36.21,
-            "latar": "dirham"
+            "latar": "bagi_harta"
           },
           {
             "jenis": "sabda",
             "mulai": 36.21,
             "selesai": 56.97,
-            "latar": "hidangan",
+            "latar": "suapan",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
@@ -7218,7 +7224,7 @@
             "jenis": "pelajaran",
             "mulai": 56.97,
             "selesai": 67.74,
-            "latar": "fajar",
+            "latar": "keluarga_senja",
             "badge": "Riyadus Shalihin No. 6",
             "label_kartu": "DARI SATU KISAH"
           },
@@ -7226,7 +7232,7 @@
             "jenis": "penutup",
             "mulai": 67.74,
             "selesai": 73.35,
-            "latar": "fajar",
+            "latar": "keluarga_senja",
             "follow_mulai": 69.27
           }
         ],
@@ -7408,15 +7414,21 @@
           {
             "jenis": "pembuka",
             "mulai": 0.0,
-            "selesai": 7.9,
-            "latar": "ruang_pakaian",
+            "selesai": 3.74,
+            "latar": "cermin",
             "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 3.74,
+            "selesai": 7.9,
+            "latar": "cermin_hati"
           },
           {
             "jenis": "sabda",
             "mulai": 7.9,
             "selesai": 35.25,
-            "latar": "ruang_sisir",
+            "latar": "tiga_rupa",
             "badge": "HR. Muslim",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
@@ -7424,13 +7436,13 @@
             "jenis": "ilustrasi",
             "mulai": 35.25,
             "selesai": 41.89,
-            "latar": "renung"
+            "latar": "amal_kecil"
           },
           {
             "jenis": "pelajaran",
             "mulai": 41.89,
             "selesai": 51.45,
-            "latar": "fajar",
+            "latar": "hati_besar",
             "badge": "Riyadus Shalihin No. 7",
             "label_kartu": "DARI SATU HADIST"
           },
@@ -7438,7 +7450,7 @@
             "jenis": "penutup",
             "mulai": 51.45,
             "selesai": 57.27,
-            "latar": "fajar",
+            "latar": "hati_besar",
             "follow_mulai": 53.09
           }
         ],
@@ -7589,21 +7601,39 @@
           {
             "jenis": "pembuka",
             "mulai": 0.0,
-            "selesai": 7.66,
-            "latar": "kafilah_kosong",
+            "selesai": 3.47,
+            "latar": "tiga_berangkat",
             "badge": "HADIST HARI INI"
           },
           {
             "jenis": "ilustrasi",
+            "mulai": 3.47,
+            "selesai": 7.66,
+            "latar": "tiga_satu"
+          },
+          {
+            "jenis": "ilustrasi",
             "mulai": 7.66,
+            "selesai": 14.46,
+            "latar": "bertanya_cahaya"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 14.46,
+            "selesai": 19.95,
+            "latar": "tiga_niat"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 19.95,
             "selesai": 22.14,
-            "latar": "lembah"
+            "latar": "tiga_niat_tanya"
           },
           {
             "jenis": "sabda",
             "mulai": 22.14,
             "selesai": 38.08,
-            "latar": "lembah_senja",
+            "latar": "kalimat_tinggi",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
@@ -7611,7 +7641,7 @@
             "jenis": "pelajaran",
             "mulai": 38.08,
             "selesai": 47.48,
-            "latar": "fajar",
+            "latar": "tiga_satu",
             "badge": "Riyadus Shalihin No. 8",
             "label_kartu": "DARI SATU HADIST"
           },
@@ -7619,7 +7649,7 @@
             "jenis": "penutup",
             "mulai": 47.48,
             "selesai": 53.18,
-            "latar": "fajar",
+            "latar": "tiga_satu",
             "follow_mulai": 49.04
           }
         ],
@@ -7768,28 +7798,34 @@
             "jenis": "pembuka",
             "mulai": 0.0,
             "selesai": 5.58,
-            "latar": "malam",
+            "latar": "dua_pedang",
             "badge": "HADIST HARI INI"
           },
           {
             "jenis": "sabda",
             "mulai": 5.58,
             "selesai": 25.2,
-            "latar": "batu",
+            "latar": "dua_pedang_malam",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
           {
             "jenis": "ilustrasi",
             "mulai": 25.2,
+            "selesai": 30.64,
+            "latar": "bertanya_cahaya"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 30.64,
             "selesai": 36.08,
-            "latar": "senja"
+            "latar": "niat_tersembunyi"
           },
           {
             "jenis": "pelajaran",
             "mulai": 36.08,
             "selesai": 45.2,
-            "latar": "fajar",
+            "latar": "berdamai",
             "badge": "Riyadus Shalihin No. 9",
             "label_kartu": "DARI SATU HADIST"
           },
@@ -7797,7 +7833,7 @@
             "jenis": "penutup",
             "mulai": 45.2,
             "selesai": 51.18,
-            "latar": "fajar",
+            "latar": "berdamai",
             "follow_mulai": 46.96
           }
         ],
@@ -7928,20 +7964,26 @@
             "jenis": "pembuka",
             "mulai": 0.0,
             "selesai": 6.3,
-            "latar": "jalan",
+            "latar": "langkah_masjid",
             "badge": "HADIST HARI INI"
           },
           {
             "jenis": "ilustrasi",
             "mulai": 6.3,
+            "selesai": 13.98,
+            "latar": "tangga_derajat"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 13.98,
             "selesai": 21.1,
-            "latar": "tempat_wudhu"
+            "latar": "wudhu_tokoh"
           },
           {
             "jenis": "sabda",
             "mulai": 21.1,
             "selesai": 37.77,
-            "latar": "masjid",
+            "latar": "langkah_derajat",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
@@ -7949,13 +7991,13 @@
             "jenis": "ilustrasi",
             "mulai": 37.77,
             "selesai": 47.35,
-            "latar": "masjid_shaf"
+            "latar": "menunggu_shalat"
           },
           {
             "jenis": "pelajaran",
             "mulai": 47.35,
             "selesai": 57.29,
-            "latar": "fajar",
+            "latar": "langkah_masjid",
             "badge": "Riyadus Shalihin No. 10",
             "label_kartu": "DARI SATU HADIST"
           },
@@ -7963,7 +8005,7 @@
             "jenis": "penutup",
             "mulai": 57.29,
             "selesai": 63.19,
-            "latar": "fajar",
+            "latar": "langkah_masjid",
             "follow_mulai": 59.03
           }
         ],
