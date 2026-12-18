@@ -25,6 +25,8 @@ ARAB_SEBELUM, ARAB_SESUDAH = 0.45, 0.7
 EKOR = 1.8           # setelah kata terakhir (kartu profil tetap tampil)
 PAD_A, PAD_B = 0.12, 0.18  # potongan suara sedikit melebar dari batas kata
 MAKS = 70.0  # batas 1 menit 10 detik (permintaan pemilik akun)
+# video pengantar (penulis & kitab): batas terpendek antara TikTok (10 menit) dan Instagram Reels (3 menit)
+MAKS_PENGANTAR = 180.0
 
 
 def durasi(f):
@@ -70,9 +72,10 @@ def buat(spec, jeda=JEDA):
             potong.append(("diam", jeda))
             t += jeda
     total = round(waktu["bagikan"]["selesai"] + EKOR, 2)
-    if total > MAKS and jeda > 0.3:
+    maks = MAKS_PENGANTAR if spec.get("pengantar") else MAKS
+    if total > maks and jeda > 0.3:
         return buat(spec, 0.3)  # rapatkan jeda antar kalimat sebelum menyerah
-    assert total <= MAKS, f"video {vid}: {total} dtk, lebih dari {MAKS}. Pecah jadi beberapa bagian."
+    assert total <= maks, f"video {vid}: {total} dtk, lebih dari {maks}. Pecah jadi beberapa bagian."
 
     # gabungkan dengan ffmpeg
     masuk, filt, label = ["-i", str(folder / "narasi.mp3"), "-i", str(folder / "arab.mp3")], [], []
