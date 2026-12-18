@@ -1,0 +1,342 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat 'Aisyah (HR Bukhari no. 1643, Muslim no. 1277; Shahih Asbab al-Nuzul; Al-Wahidi): ayat ini turun tentang kaum Anshar; sebelum Islam mereka berihlal (memulai ihram) untuk berhala Manat di Musyallal, dan siapa yang berihlal merasa berat (yatahharraj) thawaf antara Shafa dan Marwah. Setelah masuk Islam mereka bertanya kepada Rasulullah ﷺ, lalu turun ayat ini. 'Aisyah: Rasulullah ﷺ telah mencontohkan (sanna) thawaf/sa'i antara keduanya, maka tidak boleh seorang pun meninggalkannya. Riwayat Anas (HR Bukhari no. 4496): 'Kami memandang keduanya termasuk perkara jahiliyah, maka saat Islam datang kami menahan diri darinya.' Nama berhala tidak disebut di ayat, maka tidak ditulis. Narasi: 'sebagian kaum Anshar' (tidak menggeneralisasi). Riwayat tidak menyebut tempat bertanya; latar majelis di masjid Madinah. Adab: Nabi ﷺ hanya cahaya; 'Aisyah tidak digambarkan; berhala tidak digambarkan.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 158,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "'Aisyah; Shahih Bukhari & Muslim; Al-Wahidi, Asbab al-Nuzul",
+ "qari": "",
+ "arab": "إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ ۖ فَمَنْ حَجَّ ٱلْبَيْتَ أَوِ ٱعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًۭا فَإِنَّ ٱللَّهَ شَاكِرٌ عَلِيمٌ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "Sesungguhnya *Shafaa dan Marwa* adalah sebahagian dari *syi'ar Allah*."
+  },
+  {
+   "kata": 6,
+   "isi": "Maka barangsiapa yang beribadah haji ke Baitullah atau ber'umrah, maka *tidak ada dosa* baginya mengerjakan *sa'i* antara keduanya."
+  },
+  {
+   "kata": 17,
+   "isi": "Dan barangsiapa yang mengerjakan suatu kebajikan dengan kerelaan hati, maka sesungguhnya Allah *Maha Mensyukuri* kebaikan lagi *Maha Mengetahui*."
+  }
+ ],
+ "pelajaran": [
+  "Shafa & Marwah syiar Allah",
+  "Ragu? Tanya yang berilmu",
+  "Allah Maha Mensyukuri"
+ ],
+ "arab_penutup": "إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 38.28,
+   "rekaman": "narasi/asbab-2-158/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_shafa_marwah",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 11.13
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_yatsrib",
+     "badge": "MASA JAHILIYAH",
+     "mulai": 11.13,
+     "selesai": 17.33
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_shafa_marwah_redup",
+     "badge": "MERASA BERAT",
+     "mulai": 17.33,
+     "selesai": 22.73
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_majelis_tanya",
+     "badge": "SEBUAH PERTANYAAN",
+     "mulai": 22.73,
+     "selesai": 34.09
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Jawaban dari Allah",
+     "mulai": 34.09,
+     "selesai": 38.28
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 6.33,
+     "isi": "Berjalan antara *Shafa dan Marwah*, dulu membuat sebagian sahabat merasa *ragu*.",
+     "lama_ucap": 5.04
+    },
+    {
+     "mulai": 6.33,
+     "selesai": 11.13,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 158*.",
+     "lama_ucap": 3.52
+    },
+    {
+     "mulai": 11.13,
+     "selesai": 17.33,
+     "isi": "Sebelum masuk Islam, *sebagian kaum Anshar* biasa memulai ihram untuk *sebuah berhala*.",
+     "lama_ucap": 5.28
+    },
+    {
+     "mulai": 17.33,
+     "selesai": 22.73,
+     "isi": "Karena itu, mereka *merasa berat* berjalan antara bukit Shafa dan Marwah.",
+     "lama_ucap": 4.36
+    },
+    {
+     "mulai": 22.73,
+     "selesai": 28.21,
+     "isi": "Setelah masuk Islam, mereka *bertanya* kepada Rasulullah ﷺ:",
+     "lama_ucap": 4.72
+    },
+    {
+     "mulai": 28.21,
+     "selesai": 34.09,
+     "isi": "\"Wahai Rasulullah, dahulu kami *merasa berat* berjalan antara Shafa dan Marwah.\"",
+     "lama_ucap": 4.92
+    },
+    {
+     "mulai": 34.09,
+     "selesai": 38.28,
+     "isi": "Apa jawaban dari Allah? Simak di *part 2*.",
+     "lama_ucap": 2.84
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 54.7,
+   "rekaman": "narasi/asbab-2-158/part-2.mp3",
+   "bacaan": {
+    "mulai": 7.44,
+    "selesai": 31.77,
+    "kata": [
+     7.49,
+     8.24,
+     8.99,
+     9.74,
+     10.49,
+     11.25,
+     13.05,
+     13.77,
+     14.5,
+     15.22,
+     15.94,
+     16.67,
+     17.39,
+     18.12,
+     18.84,
+     19.56,
+     20.29,
+     22.21,
+     23.58,
+     24.94,
+     26.31,
+     27.67,
+     29.04,
+     30.4
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 23,
+    "adegan_mulai": 3.62,
+    "terjemah": [
+     [
+      4.05,
+      6.33
+     ],
+     [
+      7.49,
+      12.0
+     ],
+     [
+      13.05,
+      21.01
+     ],
+     [
+      22.21,
+      31.77
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 3.62
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis_shafa_marwah",
+     "badge": "QS AL-BAQARAH : 158",
+     "label_kartu": "QS AL-BAQARAH · AYAT 158",
+     "mulai": 3.62,
+     "selesai": 32.99
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_masjid",
+     "badge": "PENJELASAN AISYAH",
+     "mulai": 32.99,
+     "selesai": 39.87
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_sai_cahaya",
+     "badge": "SA'I",
+     "mulai": 39.87,
+     "selesai": 50.19
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_kabah_malam",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 50.19,
+     "selesai": 54.7
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.62,
+     "isi": "Maka, Allah menurunkan *ayat ini*.",
+     "lama_ucap": 2.68
+    },
+    {
+     "mulai": 3.95,
+     "selesai": 7.39,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.28
+    },
+    {
+     "mulai": 7.39,
+     "selesai": 12.95,
+     "isi": "Sesungguhnya *Shafaa dan Marwa* adalah sebahagian dari *syi'ar Allah*.",
+     "lama_ucap": 4.51
+    },
+    {
+     "mulai": 12.95,
+     "selesai": 22.11,
+     "isi": "Maka barangsiapa yang beribadah haji ke Baitullah atau ber'umrah, maka *tidak ada dosa* baginya mengerjakan *sa'i* antara keduanya.",
+     "lama_ucap": 7.96
+    },
+    {
+     "mulai": 22.11,
+     "selesai": 32.37,
+     "isi": "Dan barangsiapa yang mengerjakan suatu kebajikan dengan kerelaan hati, maka sesungguhnya Allah *Maha Mensyukuri* kebaikan lagi *Maha Mengetahui*.",
+     "lama_ucap": 9.56
+    },
+    {
+     "mulai": 32.99,
+     "selesai": 39.87,
+     "isi": "*Aisyah* radhiyallahu 'anha menjelaskan: ayat ini turun tentang mereka yang *merasa berat* itu.",
+     "lama_ucap": 5.7
+    },
+    {
+     "mulai": 39.87,
+     "selesai": 50.19,
+     "isi": "Beliau juga berkata: Rasulullah ﷺ telah *mencontohkan sa'i* antara keduanya, maka *tidak boleh* seorang pun meninggalkannya.",
+     "lama_ucap": 9.23
+    },
+    {
+     "mulai": 50.19,
+     "selesai": 54.7,
+     "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
+     "lama_ucap": 3.16
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 42.7,
+   "rekaman": "narasi/asbab-2-158/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_shafa_marwah",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 4.49
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_shafa_marwah",
+     "badge": "QS AL-BAQARAH : 158",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 4.49,
+     "selesai": 28.06,
+     "ceklis_mulai": [
+      4.49,
+      9.69,
+      19.57
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis_kabah_malam",
+     "mulai": 28.06,
+     "selesai": 42.7,
+     "follow_mulai": 37.65
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.49,
+     "isi": "Allah tidak pernah *menyia-nyiakan* kebaikan hamba-Nya.",
+     "lama_ucap": 3.28
+    },
+    {
+     "mulai": 4.49,
+     "selesai": 9.69,
+     "isi": "*Pertama*: Shafa dan Marwah adalah bagian dari *syiar Allah*.",
+     "lama_ucap": 4.24
+    },
+    {
+     "mulai": 9.69,
+     "selesai": 19.57,
+     "isi": "*Kedua*: saat ragu dalam ibadah, *bertanyalah* kepada yang berilmu, seperti para sahabat bertanya kepada Rasulullah ﷺ.",
+     "lama_ucap": 9.12
+    },
+    {
+     "mulai": 19.57,
+     "selesai": 28.06,
+     "isi": "*Ketiga*: siapa yang berbuat kebaikan dengan *kerelaan hati*, Allah *Maha Mensyukuri*, lagi Maha Mengetahui.",
+     "lama_ucap": 7.48
+    },
+    {
+     "mulai": 28.06,
+     "selesai": 37.65,
+     "isi": "Kisah ini diriwayatkan *Aisyah* radhiyallahu 'anha dalam *Shahih Bukhari dan Muslim*, dan disebutkan *Al-Wahidi* dalam kitab *Asbabun Nuzul*.",
+     "lama_ucap": 8.51
+    },
+    {
+     "mulai": 37.65,
+     "selesai": 42.7,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 2.7
+    }
+   ]
+  }
+ ]
+}

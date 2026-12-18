@@ -915,6 +915,55 @@ const AdeganLangitIbrahim: React.FC<{durasi: number; redup?: boolean}> = ({duras
   );
 };
 
+/* ---------- Adegan kisah QS Al-Baqarah 158 ---------- */
+
+// Bukit Shafa (kiri) & Marwah (kanan) dengan lembah di antaranya; redup = suasana "merasa berat"
+const AdeganShafaMarwah: React.FC<{durasi: number; redup?: boolean; berat?: boolean}> = ({durasi, redup, berat}) => {
+  const isi = (
+    <Panggung latar="shafa-marwah" durasi={durasi} redup={redup} zoom={berat ? [1.1, 1.04] : [1.0, 1.08]} titik="50% 50%" geser={berat ? [0, 0] : [-10, 10]}>
+      <Cahaya x={1060} y={560} r={420} warna="#FFD58A" kuat={berat ? 0.2 : 0.55} />
+      <Butiran jumlah={berat ? 10 : 20} atas={650} bawah={1250} />
+    </Panggung>
+  );
+  return berat ? <Malam kuat={0.62}>{isi}</Malam> : isi;
+};
+
+// Sa'i yang dicontohkan Rasulullah ﷺ: cahaya (bukan sosok) bergerak pelan dari Shafa ke Marwah
+const AdeganSaiCahaya: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const x = interpolate(f, [0, Math.max(1, durasi)], [230, 850], {...klem, easing: Easing.inOut(Easing.quad)});
+  return (
+    <Panggung latar="shafa-marwah" durasi={durasi} redup={redup} zoom={[1.04, 1.04]} geser={[0, 0]} titik="50% 50%">
+      <Cahaya x={1060} y={560} r={420} warna="#FFD58A" kuat={0.4} />
+      <Cahaya x={x} y={1010} r={330} warna="#FFD58A" kuat={0.75} denyut={0.06} />
+      <Sinar x={x} y={1010} r={360} warna="#FFE9B8" kuat={0.4} />
+      <Cahaya x={x} y={1010} r={110} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
+      <Butiran jumlah={18} atas={650} bawah={1250} warna="#FFEBC0" />
+    </Panggung>
+  );
+};
+
+// Sebagian kaum Anshar (tanpa nama, wajah gelap) bertanya di majelis; Nabi ﷺ hanya cahaya
+const AdeganMajelisTanya: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const posisi: [number, number, number, number, boolean][] = [
+    [0, 150, 1120, 0.37, false],
+    [2, 430, 1128, 0.37, false],
+    [3, 110, 1205, 0.44, false],
+    [1, 400, 1212, 0.44, true],
+  ];
+  return (
+    <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.06, 1.0]} geser={[-10, 10]}>
+      <Cahaya x={900} y={1000} r={520} warna="#FFD58A" kuat={0.9} denyut={0.06} />
+      <Sinar x={900} y={1000} r={560} warna="#FFE9B8" kuat={0.55} />
+      <Cahaya x={900} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
+      {posisi.map(([i, x, y, sk, b], k) => (
+        <TokohUrutan key={k} urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} goyang={0.7} tunda={k * 23} bicara={b} />
+      ))}
+      <Butiran jumlah={24} atas={600} bawah={1250} warna="#FFEBC0" />
+    </Panggung>
+  );
+};
+
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
     case 'lukis_baitul_maqdis':
@@ -995,6 +1044,14 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganJalanLurus durasi={durasi} redup={redup} />;
     case 'lukis_langit_ibrahim':
       return <AdeganLangitIbrahim durasi={durasi} redup={redup} />;
+    case 'lukis_shafa_marwah':
+      return <AdeganShafaMarwah durasi={durasi} redup={redup} />;
+    case 'lukis_shafa_marwah_redup':
+      return <AdeganShafaMarwah durasi={durasi} redup={redup} berat />;
+    case 'lukis_sai_cahaya':
+      return <AdeganSaiCahaya durasi={durasi} redup={redup} />;
+    case 'lukis_majelis_tanya':
+      return <AdeganMajelisTanya durasi={durasi} redup={redup} />;
     case 'lukis_usul_umar':
       return <AdeganUsulUmar durasi={durasi} redup={redup} />;
     case 'lukis_usul_madinah':
