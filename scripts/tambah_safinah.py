@@ -54,6 +54,12 @@ def buat(spec, jeda=None):
         k = kal[nama]
         a = max(0.0, k["mulai"] - PAD_A)
         b = min(lama_narasi, k["selesai"] + PAD_B)
+        # jangan sampai potongan bertumpuk dengan kalimat sebelah (suara terulang/tersendat):
+        # bila jedanya sempit, potong di tengah jeda
+        if i > 0:
+            a = max(a, (kal[urut[i - 1]]["selesai"] + k["mulai"]) / 2)
+        if i + 1 < len(urut):
+            b = min(b, (k["selesai"] + kal[urut[i + 1]]["mulai"]) / 2)
         potong.append(("narasi", a, b))
         geser = t - a  # waktu narasi -> waktu video
         waktu[nama] = {"mulai": round(k["mulai"] + geser, 2),
