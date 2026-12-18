@@ -6950,7 +6950,7 @@
       "makna": "Pahala sedekah mengikuti niat orang yang bersedekah. Yazid mendapat pahala sesuai niatnya, dan Ma'n boleh memiliki harta yang ia ambil.",
       "kisah": {
         "ada": true,
-        "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Ma'n sendiri). Tidak ada tambahan cerita. Yazid dan Ma'n tidak digambar; hanya dinar dan masjid. Nabi ﷺ hanya cahaya."
+        "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Ma'n sendiri). Tidak ada tambahan cerita. Atas permintaan pemilik akun, Yazid, Ma'n, dan laki-laki di masjid digambar sebagai siluet tanpa wajah (perlu dikonfirmasi ustadz). Nabi ﷺ hanya cahaya."
       },
       "sabda_arab": "لَكَ مَا نَوَيْتَ يَا يَزِيدُ، وَلَكَ مَا أَخَذْتَ يَا مَعْنُ",
       "sabda_arti": "\"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n.\"",
@@ -6974,14 +6974,26 @@
           {
             "jenis": "ilustrasi",
             "mulai": 9.02,
+            "selesai": 15.34,
+            "latar": "yazid_dinar"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 15.34,
             "selesai": 18.7,
-            "latar": "dirham"
+            "latar": "titip_masjid"
           },
           {
             "jenis": "ilustrasi",
             "mulai": 18.7,
+            "selesai": 23.72,
+            "latar": "man_ambil"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 23.72,
             "selesai": 28.3,
-            "latar": "masjid_kosong"
+            "latar": "ayah_anak"
           },
           {
             "jenis": "sabda",
@@ -7103,9 +7115,24 @@
           {
             "mulai": 10.28,
             "selesai": 15.34,
-            "isi": "dinar sedekah",
+            "isi": "Yazid (ayah)",
             "x": 540,
-            "y": 560,
+            "y": 520,
+            "warna": "emas"
+          },
+          {
+            "mulai": 16.01,
+            "selesai": 18.7,
+            "isi": "dititipkan untuk sedekah",
+            "x": 540,
+            "y": 520
+          },
+          {
+            "mulai": 19.7,
+            "selesai": 23.72,
+            "isi": "Ma'n (anak)",
+            "x": 540,
+            "y": 520,
             "warna": "emas"
           }
         ],

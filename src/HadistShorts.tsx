@@ -949,6 +949,97 @@ const PemandanganLapangan: React.FC<{durasi: number; redup?: boolean}> = ({duras
 };
 
 // Dirham: tumpukan uang perak di atas kain, segenggam demi segenggam jatuh — no. 690
+
+/* ---------- Kisah Ma'n bin Yazid (Riyadus Shalihin no. 5): tokoh tanpa wajah ---------- */
+const YAZID = {warna: '#5C4434', kainKepala: '#EDE3D0', tinggi: 375};
+const MAN = {warna: '#3F6A6A', kainKepala: '#D8CDB8', tinggi: 335};
+const LELAKI = {warna: '#6B5A3A', kainKepala: '#E4D7BC', tinggi: 350};
+
+// kantong dinar kecil yang berpindah dari (x1,y1) ke (x2,y2) antara frame mulai..mulai+lama
+const Kantong: React.FC<{x1: number; y1: number; x2?: number; y2?: number; mulai?: number; lama?: number}> = ({x1, y1, x2 = x1, y2 = y1, mulai = 0, lama = 30}) => {
+  const f = useCurrentFrame();
+  const t = interpolate(f, [mulai, mulai + lama], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.quad)});
+  const x = x1 + (x2 - x1) * t;
+  const y = y1 + (y2 - y1) * t - Math.sin(t * Math.PI) * 50;
+  const kilau = 0.6 + Math.sin(f / 6) * 0.25;
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <circle cx={0} cy={0} r={60} fill="#FFD98A" opacity={0.25 * kilau} />
+      <path d="M -26 -6 Q -34 30 0 34 Q 34 30 26 -6 Q 12 -16 0 -14 Q -12 -16 -26 -6 Z" fill="#B88A4A" />
+      <path d="M -12 -14 L -6 -26 L 6 -26 L 12 -14" fill="#9C7339" />
+      <path d="M -14 -13 H 14" stroke="#F2C46D" strokeWidth={5} strokeLinecap="round" />
+      <circle cx={-6} cy={12} r={6} fill="#E8C66A" opacity={0.8} />
+    </g>
+  );
+};
+
+const LatarRumahDinar: React.FC<{durasi: number; children?: React.ReactNode}> = ({durasi, children}) => (
+  <Kamera durasi={durasi} dari={1.05} ke={1}>
+    <rect x={-100} y={-100} width={W + 200} height={H + 200} fill="#3A2A20" />
+    <rect x={-100} y={HORIZON + 120} width={W + 200} height={900} fill="#2B1F18" />
+    <rect x={640} y={HORIZON - 420} width={230} height={260} rx={14} fill="#5D7FA3" opacity={0.55} />
+    <path d={`M 640 ${HORIZON - 290} H 870 M 755 ${HORIZON - 420} V ${HORIZON - 160}`} stroke="#3A2A20" strokeWidth={10} />
+    <Lentera x={150} y={HORIZON - 260} />
+    {children}
+    <AlasGelap />
+  </Kamera>
+);
+
+const LatarMasjidTanpaCahaya: React.FC<{durasi: number; children?: React.ReactNode}> = ({durasi, children}) => (
+  <Kamera durasi={durasi} dari={1.05} ke={1}>
+    <Langit suasana="siang" />
+    <Tanah suasana="siang" />
+    <MasjidSederhana />
+    {children}
+    <Partikel suasana="siang" />
+    <AlasGelap />
+  </Kamera>
+);
+
+const yKantong = (tinggi: number) => HORIZON + 150 - tinggi * 0.42;
+
+// 1. Yazid menyisihkan dinar untuk sedekah
+const AdeganYazidDinar: React.FC<{durasi: number}> = ({durasi}) => (
+  <LatarRumahDinar durasi={durasi}>
+    <path d={`M 470 ${HORIZON + 250} L 900 ${HORIZON + 250} L 860 ${HORIZON + 160} L 510 ${HORIZON + 160} Z`} fill="#7A2E38" />
+    {[560, 620, 680, 740, 800].map((x, i) => (
+      <g key={i}>
+        <ellipse cx={x} cy={HORIZON + 205 - (i % 2) * 14} rx={26} ry={9} fill="#8E8E92" />
+        <ellipse cx={x} cy={HORIZON + 201 - (i % 2) * 14} rx={26} ry={9} fill="#D8D8DE" />
+      </g>
+    ))}
+    <Tokoh x={360} {...YAZID} menunduk gerak="angkat" />
+    <Kantong x1={720} y1={HORIZON + 170} x2={430} y2={yKantong(YAZID.tinggi)} mulai={25} lama={40} />
+  </LatarRumahDinar>
+);
+
+// 2. Yazid menitipkannya kepada seorang laki-laki di masjid
+const AdeganTitipMasjid: React.FC<{durasi: number}> = ({durasi}) => (
+  <LatarMasjidTanpaCahaya durasi={durasi}>
+    <Tokoh x={380} masukDari={-140} {...YAZID} gerak="angkat" />
+    <Tokoh x={720} {...LELAKI} balik />
+    <Kantong x1={450} y1={yKantong(YAZID.tinggi)} x2={655} y2={yKantong(LELAKI.tinggi)} mulai={55} lama={35} />
+  </LatarMasjidTanpaCahaya>
+);
+
+// 3. Ma'n datang, mengambilnya, lalu membawanya kepada ayahnya
+const AdeganManAmbil: React.FC<{durasi: number}> = ({durasi}) => (
+  <LatarMasjidTanpaCahaya durasi={durasi}>
+    <Tokoh x={720} {...LELAKI} balik gerak="angkat" />
+    <Tokoh x={400} masukDari={-140} {...MAN} />
+    <Kantong x1={655} y1={yKantong(LELAKI.tinggi)} x2={465} y2={yKantong(MAN.tinggi)} mulai={55} lama={35} />
+  </LatarMasjidTanpaCahaya>
+);
+
+// 4. Yazid: "Demi Allah, bukan kamu yang aku maksud."
+const AdeganAyahAnak: React.FC<{durasi: number}> = ({durasi}) => (
+  <LatarRumahDinar durasi={durasi}>
+    <Tokoh x={360} {...YAZID} gerak="tegur" />
+    <Tokoh x={720} {...MAN} balik menunduk />
+    <Kantong x1={655} y1={yKantong(MAN.tinggi)} />
+  </LatarRumahDinar>
+);
+
 const PemandanganDirham: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
   const f = useCurrentFrame();
   const koin = Array.from({length: 42}, (_, i) => ({
@@ -1001,6 +1092,14 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
       return <PemandanganRuangCahaya durasi={durasi} redup={redup} malam cahaya={false} />;
     case 'lapangan':
       return <PemandanganLapangan durasi={durasi} redup={redup} />;
+    case 'yazid_dinar':
+      return <AdeganYazidDinar durasi={durasi} />;
+    case 'titip_masjid':
+      return <AdeganTitipMasjid durasi={durasi} />;
+    case 'man_ambil':
+      return <AdeganManAmbil durasi={durasi} />;
+    case 'ayah_anak':
+      return <AdeganAyahAnak durasi={durasi} />;
     case 'dirham':
       return <PemandanganDirham durasi={durasi} redup={redup} />;
     case 'ruang_pakaian':
