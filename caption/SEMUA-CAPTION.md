@@ -64,6 +64,29 @@ Simpan & bagikan 🤍
 #malu #rasamalu #imanislam #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Jangan remehkan orang yang pemalu 🌿 #Shorts
+```
+Deskripsi:
+```
+"Biarkan dia, karena malu itu sebagian dari iman."
+(Ibnu 'Umar radhiyallahu 'anhuma · Muttafaq 'alaih (Bukhari & Muslim))
+📖 Riyadus Shalihin no. 680
+
+Rasa malu untuk berbuat buruk adalah bagian dari iman. Jadi, jangan mencela orang yang punya rasa malu.
+
+Pelajaran:
+✅ Malu itu bagian dari iman
+✅ Malu menjaga dari perbuatan buruk
+✅ Jangan mencela orang yang pemalu
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+#Shorts #malu #rasamalu #imanislam #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Jangan remehkan orang yang pemalu 🌿
@@ -136,6 +159,29 @@ Malu itu tidak pernah membawa keburukan 🤍
 Simpan & bagikan 🤍
 
 #malu #rasamalu #akhlakmulia #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Malu itu tidak pernah membawa keburukan 🤍 #Shorts
+```
+Deskripsi:
+```
+"Malu itu tidak datang kecuali dengan kebaikan."
+('Imran bin Hushain radhiyallahu 'anhuma · Muttafaq 'alaih; tambahan riwayat Muslim)
+📖 Riyadus Shalihin no. 681
+
+Rasa malu selalu membawa kebaikan. Malu menjaga kita dari perbuatan yang tidak pantas.
+
+Pelajaran:
+✅ Malu selalu membawa kebaikan
+✅ Malu menahan dari yang tidak pantas
+✅ Jaga rasa malu, jangan dibuang
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+#Shorts #malu #rasamalu #akhlakmulia #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -212,6 +258,29 @@ Simpan & bagikan 🤍
 #cabangiman #iman #tauhid #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳 #Shorts
+```
+Deskripsi:
+```
+"Iman itu 70-an atau 60-an cabang. Yang paling utama: Laa ilaaha illallah. Yang paling rendah: menyingkirkan gangguan dari jalan. Dan malu adalah cabang iman."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+📖 Riyadus Shalihin no. 682
+
+Iman punya banyak cabang, dari kalimat tauhid sampai menyingkirkan gangguan di jalan. Rasa malu juga termasuk salah satu cabangnya.
+
+Pelajaran:
+✅ Tertinggi: Laa ilaaha illallah
+✅ Singkirkan gangguan dari jalan
+✅ Malu juga cabang iman
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+#Shorts #cabangiman #iman #tauhid #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Iman punya 70-an cabang. Kamu sudah di cabang mana? 🌳
@@ -284,6 +353,29 @@ Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸
 Simpan & bagikan 🤍
 
 #akhlaknabi #malu #teladanrasulullah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Rasulullah ﷺ lebih pemalu daripada gadis di balik tirai 🌸 #Shorts
+```
+Deskripsi:
+```
+"Rasulullah ﷺ lebih pemalu daripada seorang gadis di balik tirainya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih (Bukhari & Muslim))
+📖 Riyadus Shalihin no. 683
+
+Nabi ﷺ adalah orang yang sangat pemalu dan lembut. Kita bisa meneladani beliau dengan menjaga sikap dan perasaan.
+
+Pelajaran:
+✅ Nabi ﷺ sangat pemalu
+✅ Malu membuat beliau lembut
+✅ Teladani: jaga sikap & perasaan
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+#Shorts #akhlaknabi #malu #teladanrasulullah #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -364,6 +456,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #rumahtangga #suamiistri #rahasiapasangan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Rahasia rumah tangga itu amanah, bukan konten 🏠 #Shorts
+```
+Deskripsi:
+```
+"...lalu ia menyebarkan rahasia istrinya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 684
+
+Suami dan istri wajib saling menjaga rahasia. Menyebarkan rahasia pasangan adalah perbuatan yang sangat buruk di sisi Allah.
+
+Pelajaran:
+✅ Rahasia rumah tangga = amanah
+✅ Jangan diumbar, termasuk di medsos
+✅ Suami istri saling menjaga
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #rumahtangga #suamiistri #rahasiapasangan #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -448,6 +565,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #tandamunafik #jujur #amanah #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Tiga tanda munafik, semoga kita dijauhkan 🕯️ #Shorts
+```
+Deskripsi:
+```
+"Tanda munafik ada tiga: bila bicara ia dusta, bila berjanji ia ingkar, bila dipercaya ia khianat."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 688
+
+Dusta, ingkar janji, dan khianat adalah sifat orang munafik. Seorang muslim harus menjauhinya walaupun rajin ibadah.
+
+Pelajaran:
+✅ Jujur saat bicara
+✅ Tepati janji, sekecil apa pun
+✅ Jaga amanah yang dititipkan
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #tandamunafik #jujur #amanah #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Tiga tanda munafik, semoga kita dijauhkan 🕯️
@@ -528,6 +670,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #qiyamullail #shalatmalam #istiqomah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Jangan seperti si fulan: dulu rajin, lalu berhenti 🌙 #Shorts
+```
+Deskripsi:
+```
+"Wahai Abdullah, jangan seperti si fulan: dulu ia shalat malam, lalu meninggalkannya."
+('Abdullah bin 'Amr radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 691
+
+Kebaikan yang sudah dimulai sebaiknya dijaga terus. Lebih baik amal sedikit tapi rutin daripada banyak lalu ditinggalkan.
+
+Pelajaran:
+✅ Sedikit asal rutin
+✅ Jaga kebaikan yang sudah dimulai
+✅ Mulai lagi, walau dua rakaat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #qiyamullail #shalatmalam #istiqomah #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -612,6 +779,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #sedekah #sedekahsubuh #berbagi #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Separuh kurma pun bisa menyelamatkan 🌴 #Shorts
+```
+Deskripsi:
+```
+"Jagalah dirimu dari neraka, walau dengan separuh kurma. Jika tak punya, dengan kata yang baik."
+('Adi bin Hatim radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 692
+
+Sedekah sekecil apa pun bisa menjadi pelindung dari api neraka. Jika tidak punya harta, kata-kata yang baik pun bernilai sedekah.
+
+Pelajaran:
+✅ Sedekah tak harus besar
+✅ Yang kecil pun bisa menyelamatkan
+✅ Tak punya? Beri kata yang baik
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #sedekah #sedekahsubuh #berbagi #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Separuh kurma pun bisa menyelamatkan 🌴
@@ -692,6 +884,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #kalimatthayyibah #sedekah #jagalisan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Sedekah yang tidak butuh uang 💬 #Shorts
+```
+Deskripsi:
+```
+"Dan kata yang baik adalah sedekah."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 693
+
+Setiap kata yang baik bernilai sedekah. Sedekah tidak selalu berupa harta; lisan yang baik pun berpahala.
+
+Pelajaran:
+✅ Sapa dengan salam
+✅ Ucapkan terima kasih & maaf
+✅ Tahan kata yang menyakiti
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #kalimatthayyibah #sedekah #jagalisan #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -776,6 +993,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #senyum #senyumitusedekah #kebaikankecil #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Kebaikan paling ringan: wajah yang berseri ☀️ #Shorts
+```
+Deskripsi:
+```
+"Jangan remehkan kebaikan sedikit pun, walau bertemu saudaramu dengan wajah berseri."
+(Abu Dzar radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 694
+
+Tidak ada kebaikan yang terlalu kecil. Wajah yang ramah dan berseri saat bertemu saudara pun termasuk kebaikan.
+
+Pelajaran:
+✅ Senyum itu kebaikan
+✅ Tak ada kebaikan yang terlalu kecil
+✅ Mulai dari wajah yang ramah
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #senyum #senyumitusedekah #kebaikankecil #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Kebaikan paling ringan: wajah yang berseri ☀️
@@ -856,6 +1098,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #caraberbicara #komunikasi #salam #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Cara Rasulullah ﷺ bicara agar dipahami 🗣️ #Shorts
+```
+Deskripsi:
+```
+"Bila beliau berbicara, beliau ulangi tiga kali agar dipahami; bila memberi salam, tiga kali."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+📖 Riyadus Shalihin no. 695
+
+Rasulullah ﷺ berbicara dengan cara yang mudah dipahami dan sabar mengulang hal penting. Beliau juga menyebarkan salam dengan sungguh-sungguh.
+
+Pelajaran:
+✅ Bicara agar dipahami
+✅ Ulangi hal penting dengan sabar
+✅ Sebarkan salam dengan hangat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #caraberbicara #komunikasi #salam #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -940,6 +1207,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #caraberbicara #komunikasi #adabbicara #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨ #Shorts
+```
+Deskripsi:
+```
+"Ucapan Rasulullah ﷺ jelas dan terang, dipahami setiap orang yang mendengarnya."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+📖 Riyadus Shalihin no. 696
+
+Rasulullah ﷺ berbicara dengan jelas, tidak tergesa-gesa dan tidak berbelit. Kita dianjurkan meniru cara beliau agar ucapan kita mudah dipahami.
+
+Pelajaran:
+✅ Bicara jelas & tenang
+✅ Pilih kata yang mudah dipahami
+✅ Sampaikan, jangan membingungkan
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #caraberbicara #komunikasi #adabbicara #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Ucapan Rasulullah ﷺ: jelas, tenang, mudah dipahami ✨
@@ -1020,6 +1312,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #hajiwada #persaudaraan #ukhuwahislamiyah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Pesan Rasulullah ﷺ di Haji Wada' 🕋 #Shorts
+```
+Deskripsi:
+```
+"Jangan kembali kafir sepeninggalku, sebagian kalian memenggal leher sebagian yang lain."
+(Jarir bin 'Abdillah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 697
+
+Rasulullah ﷺ berpesan agar kaum muslimin tidak saling bermusuhan dan saling membunuh. Menjaga darah dan persaudaraan sesama muslim adalah kewajiban.
+
+Pelajaran:
+✅ Darah sesama muslim itu mulia
+✅ Selisih jangan jadi permusuhan
+✅ Jaga persaudaraan
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #hajiwada #persaudaraan #ukhuwahislamiyah #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -1104,6 +1421,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #shalat #khutbahjumat #khusyuk #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Tanda orang faham agama: shalat panjang, khutbah singkat 🕌 #Shorts
+```
+Deskripsi:
+```
+"...maka panjangkanlah shalat dan pendekkanlah khutbah."
+('Ammar bin Yasir radhiyallahu 'anhuma · HR. Muslim)
+📖 Riyadus Shalihin no. 699
+
+Orang yang faham agama memanjangkan shalatnya dan menyingkat khutbahnya. Nasihat yang ringkas lebih mudah diterima, sedangkan shalat adalah inti ibadah.
+
+Pelajaran:
+✅ Shalat itu inti, jangan terburu-buru
+✅ Nasihat singkat lebih mudah diingat
+✅ Faham agama tampak dari amal
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #shalat #khutbahjumat #khusyuk #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Tanda orang faham agama: shalat panjang, khutbah singkat 🕌
@@ -1184,6 +1526,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #sunnah #khulafaurrasyidin #nasihat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Nasihat yang membuat mata menangis 💧 #Shorts
+```
+Deskripsi:
+```
+"Berpegang teguhlah pada sunnahku dan sunnah khulafaur rasyidin yang mendapat petunjuk."
+(Al-'Irbadh bin Sariyah radhiyallahu 'anhu · HR. Abu Dawud & At-Tirmidzi)
+📖 Riyadus Shalihin no. 701
+
+Nasihat yang tulus bisa menggetarkan hati. Wasiat Rasulullah ﷺ adalah bertakwa dan berpegang teguh pada sunnah beliau serta sunnah khulafaur rasyidin.
+
+Pelajaran:
+✅ Nasihat tulus menyentuh hati
+✅ Sunnah adalah pegangan hidup
+✅ Ikuti jalan para sahabat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #sunnah #khulafaurrasyidin #nasihat #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -1268,6 +1635,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #senyum #akhlaknabi #sunnahsenyum #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Rasulullah ﷺ lebih banyak tersenyum 😊 #Shorts
+```
+Deskripsi:
+```
+"Aku tak pernah melihat beliau tertawa terbahak-bahak; beliau hanya tersenyum."
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 702
+
+Rasulullah ﷺ lebih banyak tersenyum daripada tertawa terbahak-bahak. Keceriaan beliau tenang dan menjaga wibawa.
+
+Pelajaran:
+✅ Senyum itu sunnah
+✅ Tertawa secukupnya
+✅ Ceria yang menenangkan
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #senyum #akhlaknabi #sunnahsenyum #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Rasulullah ﷺ lebih banyak tersenyum 😊
@@ -1348,6 +1740,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #memuliakantamu #silaturahim #jagalisan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Tiga tanda orang beriman dalam pergaulan 🤝 #Shorts
+```
+Deskripsi:
+```
+"...hendaklah memuliakan tamu, menyambung silaturahim, dan berkata baik atau diam."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 705
+
+Iman kepada Allah dan hari akhir tampak dalam pergaulan: memuliakan tamu, menyambung silaturahim, dan menjaga lisan. Jika tidak bisa berkata baik, lebih baik diam.
+
+Pelajaran:
+✅ Muliakan tamu
+✅ Sambung silaturahim
+✅ Berkata baik atau diam
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #memuliakantamu #silaturahim #jagalisan #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -1432,6 +1849,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #khadijah #ummulmukminin #wanitasurga #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Wanita yang dijanjikan rumah mutiara di surga 💎 #Shorts
+```
+Deskripsi:
+```
+"...rumah di surga dari mutiara, tanpa keributan dan tanpa kelelahan."
+('Abdullah bin Abi Aufa radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 707
+
+Khadijah radhiyallahu 'anha mendapat kabar gembira berupa rumah di surga. Kesetiaan dan pengorbanan yang tulus dibalas Allah dengan balasan terbaik.
+
+Pelajaran:
+✅ Setia di masa sulit
+✅ Pengorbanan tulus dibalas Allah
+✅ Rumah yang tenang & damai
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #khadijah #ummulmukminin #wanitasurga #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Wanita yang dijanjikan rumah mutiara di surga 💎
@@ -1512,6 +1954,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #doasafar #doamusafir #doaharian #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Doa melepas orang yang bepergian 🐪 #Shorts
+```
+Deskripsi:
+```
+"Aku titipkan kepada Allah agamamu, amanahmu, dan akhir amalmu."
+('Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu · HR. Abu Dawud)
+📖 Riyadus Shalihin no. 715
+
+Saat melepas orang yang bepergian, kita dianjurkan mendoakannya dan menitipkannya kepada Allah. Yang paling penting dijaga adalah agama, amanah, dan akhir amal.
+
+Pelajaran:
+✅ Lepas dengan doa
+✅ Titipkan pada Allah
+✅ Semoga akhirnya baik
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #doasafar #doamusafir #doaharian #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -1596,6 +2063,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #idulfitri #iduladha #sunnahhariraya #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Sunnah hari raya yang sering terlupa 🌙 #Shorts
+```
+Deskripsi:
+```
+"Pada hari raya, Nabi ﷺ pergi dan pulang lewat jalan yang berbeda."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · HR. Bukhari)
+📖 Riyadus Shalihin no. 718
+
+Pada hari raya, Rasulullah ﷺ pergi ke tempat shalat lewat satu jalan dan pulang lewat jalan lain. Di antara hikmahnya, lebih banyak orang yang disapa dan syiar Islam makin tampak.
+
+Pelajaran:
+✅ Pergi & pulang beda jalan
+✅ Sapa lebih banyak saudara
+✅ Syiar hari raya terasa
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #idulfitri #iduladha #sunnahhariraya #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Sunnah hari raya yang sering terlupa 🌙
@@ -1676,6 +2168,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #sunnahsafar #makkah #safar #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Masuk lewat satu jalan, keluar lewat jalan lain 🏔️ #Shorts
+```
+Deskripsi:
+```
+"Beliau keluar lewat jalan Syajarah dan masuk lewat jalan Mu'arras. Masuk Makkah dari celah atas, keluar dari celah bawah."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 719
+
+Dalam perjalanan, Rasulullah ﷺ biasa menempuh jalan berbeda saat pergi dan saat kembali. Para ulama menyebut ini termasuk sunnah membedakan jalan, seperti pada hari raya.
+
+Pelajaran:
+✅ Pergi & pulang beda jalan
+✅ Ikuti langkah Nabi ﷺ
+✅ Sunnah juga dalam safar
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #sunnahsafar #makkah #safar #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -1760,6 +2277,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #dahulukankanan #tayammun #sunnahharian #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Kanan atau kiri, apa bedanya? 👣 #Shorts
+```
+Deskripsi:
+```
+"Rasulullah ﷺ suka mendahulukan kanan dalam semua urusannya: saat bersuci, bersisir, dan memakai sandal."
+('Aisyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 720
+
+Rasulullah ﷺ suka memulai dengan bagian kanan untuk hal-hal yang baik dan mulia, seperti bersuci, bersisir, dan memakai alas kaki.
+
+Pelajaran:
+✅ Dahulukan yang kanan
+✅ Hal kecil bernilai sunnah
+✅ Biasakan sejak hari ini
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #dahulukankanan #tayammun #sunnahharian #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Kanan atau kiri, apa bedanya? 👣
@@ -1840,6 +2382,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #tangankanan #adabmakan #kebersihan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Tangan kanan dan kiri punya tugasnya masing-masing ✋ #Shorts
+```
+Deskripsi:
+```
+"Tangan kanan Rasulullah ﷺ untuk bersuci dan makan, tangan kiri untuk buang hajat dan kotoran."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud)
+📖 Riyadus Shalihin no. 721
+
+Tangan kanan dipakai untuk hal-hal yang mulia seperti bersuci dan makan. Tangan kiri dipakai untuk membersihkan kotoran.
+
+Pelajaran:
+✅ Makan dengan tangan kanan
+✅ Kotoran dengan tangan kiri
+✅ Adab menjaga kebersihan
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #tangankanan #adabmakan #kebersihan #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -1924,6 +2491,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #jenazah #memandikanjenazah #fikihjenazah #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Mendahulukan kanan, bahkan sampai akhir hayat 🤍 #Shorts
+```
+Deskripsi:
+```
+"Mulailah dari bagian kanannya dan anggota-anggota wudhunya."
+(Ummu 'Athiyyah radhiyallahu 'anha · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 722
+
+Saat memandikan jenazah, dimulai dari bagian kanan dan anggota wudhu. Mendahulukan kanan tetap dijaga, bahkan untuk orang yang sudah wafat.
+
+Pelajaran:
+✅ Kanan dijaga sampai akhir
+✅ Mulai dari anggota wudhu
+✅ Muliakan saudara yang wafat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #jenazah #memandikanjenazah #fikihjenazah #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Mendahulukan kanan, bahkan sampai akhir hayat 🤍
@@ -2004,6 +2596,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #adabmemakaisandal #dahulukankanan #sunnahharian #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Pakai sandal: kanan dulu atau kiri dulu? 🩴 #Shorts
+```
+Deskripsi:
+```
+"Jika memakai sandal, mulailah dengan yang kanan. Jika melepas, mulailah dengan yang kiri."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 723
+
+Memakai sandal dimulai dari kaki kanan, melepasnya dimulai dari kaki kiri. Dengan begitu, kaki kanan paling lama memakai alas kaki.
+
+Pelajaran:
+✅ Pakai: kanan dulu
+✅ Lepas: kiri dulu
+✅ Sunnah setiap hari
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #adabmemakaisandal #dahulukankanan #sunnahharian #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -2088,6 +2705,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #tangankanan #adabmakan #adabberpakaian #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Makan, minum, berpakaian: pakai tangan yang mana? 🥛 #Shorts
+```
+Deskripsi:
+```
+"Beliau menjadikan tangan kanannya untuk makan, minum, dan berpakaian, dan tangan kiri untuk selain itu."
+(Hafshah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+📖 Riyadus Shalihin no. 724
+
+Tangan kanan Rasulullah ﷺ dipakai untuk makan, minum, dan memakai pakaian. Tangan kiri untuk keperluan lainnya.
+
+Pelajaran:
+✅ Makan & minum dengan kanan
+✅ Berpakaian mulai dari kanan
+✅ Kiri untuk selainnya
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #tangankanan #adabmakan #adabberpakaian #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Makan, minum, berpakaian: pakai tangan yang mana? 🥛
@@ -2168,6 +2810,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #wudhu #tatacarawudhu #dahulukankanan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Saat wudhu, mana yang dibasuh dulu? 💦 #Shorts
+```
+Deskripsi:
+```
+"Jika kalian berpakaian dan berwudhu, mulailah dari bagian kanan."
+(Abu Hurairah radhiyallahu 'anhu · HR. Abu Dawud dan Tirmidzi)
+📖 Riyadus Shalihin no. 725
+
+Saat memakai pakaian dan saat berwudhu, dahulukan anggota tubuh bagian kanan.
+
+Pelajaran:
+✅ Wudhu: kanan dulu
+✅ Berpakaian: kanan dulu
+✅ Sunnah setiap hari
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #wudhu #tatacarawudhu #dahulukankanan #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -2252,6 +2919,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #haji #mina #manasikhaji #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋 #Shorts
+```
+Deskripsi:
+```
+"Beliau melempar jamrah, lalu menyembelih kurban, lalu berkata kepada tukang cukur: 'Ambillah,' sambil menunjuk sisi kanan, lalu kiri."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 726
+
+Saat mencukur rambut setelah melempar jamrah dan berkurban di Mina, Rasulullah ﷺ meminta sisi kanan kepala dicukur lebih dulu, baru sisi kiri.
+
+Pelajaran:
+✅ Cukur mulai dari kanan
+✅ Sunnah kanan juga saat haji
+✅ Ikuti Nabi ﷺ dalam ibadah
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #haji #mina #manasikhaji #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋
@@ -2332,6 +3024,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #adabmakan #bismillah #makantangankanan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Tiga adab makan dalam satu nasihat 🍽️ #Shorts
+```
+Deskripsi:
+```
+"Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang dekat denganmu."
+('Umar bin Abi Salamah radhiyallahu 'anhuma · HR. Bukhari dan Muslim)
+📖 Riyadus Shalihin no. 727
+
+Tiga adab makan: membaca bismillah, makan dengan tangan kanan, dan mengambil makanan dari bagian yang dekat dengan kita.
+
+Pelajaran:
+✅ Baca bismillah
+✅ Makan dengan tangan kanan
+✅ Ambil yang terdekat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #adabmakan #bismillah #makantangankanan #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -2416,6 +3133,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #doamakan #bismillah #adabmakan #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Lupa baca bismillah sebelum makan? Ini doanya 🤲 #Shorts
+```
+Deskripsi:
+```
+"Jika makan, sebutlah nama Allah. Jika lupa di awal, ucapkan: Bismillahi awwalahu wa akhirahu."
+('Aisyah radhiyallahu 'anha · HR. Abu Dawud dan Tirmidzi)
+📖 Riyadus Shalihin no. 728
+
+Membaca bismillah sebelum makan. Jika lupa di awal, ucapkan saat ingat: Bismillahi awwalahu wa akhirahu.
+
+Pelajaran:
+✅ Bismillah sebelum makan
+✅ Lupa? Tetap bisa diganti
+✅ Bismillahi awwalahu wa akhirahu
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #doamakan #bismillah #adabmakan #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Lupa baca bismillah sebelum makan? Ini doanya 🤲
@@ -2496,6 +3238,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #menjagarahasia #amanah #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Kenapa Abu Bakar diam saat ditawari menikah? 🤫 #Shorts
+```
+Deskripsi:
+```
+"Aku tidak akan membuka rahasia Rasulullah ﷺ."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari)
+📖 Riyadus Shalihin no. 685
+
+Abu Bakar memilih diam dan rela disalahpahami demi menjaga rahasia Rasulullah ﷺ. Ia baru menjelaskan setelah rahasia itu tidak lagi perlu dijaga.
+
+Pelajaran:
+✅ Rahasia orang lain = amanah
+✅ Lebih baik diam daripada membocorkan
+✅ Jelaskan saat sudah boleh
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #menjagarahasia #amanah #kisahsahabat #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -2580,6 +3347,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #menjagarahasia #fathimah #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Dibisiki Nabi ﷺ: menangis, lalu tersenyum. Apa rahasianya? 🤍 #Shorts
+```
+Deskripsi:
+```
+"Wahai Fathimah, tidakkah engkau ridha menjadi pemimpin wanita orang-orang beriman?"
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih (lafaz Muslim))
+📖 Riyadus Shalihin no. 686
+
+Fathimah menjaga rahasia Rasulullah ﷺ selama beliau masih hidup, walau ditanya oleh orang dekat. Ia baru menceritakannya setelah beliau wafat.
+
+Pelajaran:
+✅ Rahasia dijaga, walau ditanya
+✅ Sampaikan saat waktunya tepat
+✅ Kabar berat, sampaikan dengan lembut
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #menjagarahasia #fathimah #kisahsahabat #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Dibisiki Nabi ﷺ: menangis, lalu tersenyum. Apa rahasianya? 🤍
@@ -2660,6 +3452,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #menjagarahasia #anasbinmalik #pendidikananak #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Anak kecil yang menjaga rahasia Rasulullah ﷺ 🤫 #Shorts
+```
+Deskripsi:
+```
+"Jangan ceritakan rahasia Rasulullah ﷺ kepada siapa pun."
+(Anas bin Malik radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 687
+
+Anas sejak kecil menjaga rahasia Rasulullah ﷺ, bahkan dari ibunya sendiri, dan ibunya justru menguatkan sikap itu.
+
+Pelajaran:
+✅ Anak pun bisa menjaga amanah
+✅ Orang tua ajarkan menjaga rahasia
+✅ Rahasia tetap rahasia, walau ke orang dekat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #menjagarahasia #anasbinmalik #pendidikananak #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -2744,6 +3561,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #tandamunafik #amanah #tepatijanji #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Tanda munafik yang keempat ⚠️ #Shorts
+```
+Deskripsi:
+```
+"Empat sifat munafik: dipercaya khianat, bicara dusta, berjanji ingkar, bertengkar melampaui batas."
+('Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 689
+
+Khianat, dusta, ingkar janji, dan melampaui batas saat bertengkar adalah sifat munafik. Satu saja sudah menjadi cabang kemunafikan, sampai ditinggalkan.
+
+Pelajaran:
+✅ Jaga amanah & lisan
+✅ Tepati janji
+✅ Saat berselisih, tetap adil
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #tandamunafik #amanah #tepatijanji #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Tanda munafik yang keempat ⚠️
@@ -2824,6 +3666,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #tepatijanji #janjiadalahutang #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Janji Nabi ﷺ tetap ditepati, walau beliau sudah wafat 🤝 #Shorts
+```
+Deskripsi:
+```
+"Seandainya harta Bahrain datang, aku akan memberimu sekian, sekian, dan sekian."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 690
+
+Janji Rasulullah ﷺ tetap ditunaikan oleh Abu Bakar setelah beliau wafat. Janji adalah utang yang harus dilunasi.
+
+Pelajaran:
+✅ Janji adalah utang
+✅ Tunaikan janji orang yang telah wafat
+✅ Pemimpin melunasi janji pendahulunya
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #tepatijanji #janjiadalahutang #kisahsahabat #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -2908,6 +3775,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #niat #ikhlas #innamalamalubinniyat #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Hadist PERTAMA di Riyadhus Shalihin: tentang niat 🤍 #Shorts
+```
+Deskripsi:
+```
+"Sesungguhnya amal itu tergantung niatnya, dan setiap orang mendapat apa yang ia niatkan."
+('Umar bin Al-Khattab radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 1
+
+Nilai amal di sisi Allah ditentukan oleh niat. Dua orang bisa melakukan hal yang sama, tetapi pahalanya berbeda karena tujuan di hati mereka berbeda.
+
+Pelajaran:
+✅ Luruskan niat sebelum beramal
+✅ Amal kecil bisa besar karena niat
+✅ Tanya hati: ini untuk siapa?
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #niat #ikhlas #innamalamalubinniyat #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Hadist PERTAMA di Riyadhus Shalihin: tentang niat 🤍
@@ -2988,6 +3880,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #niat #ikhlas #akhirzaman #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Satu pasukan ditelan bumi. Lalu bagaimana yang tak berniat jahat? 🌍 #Shorts
+```
+Deskripsi:
+```
+"Mereka ditelan bumi semuanya, kemudian dibangkitkan sesuai niat masing-masing."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 2
+
+Azab di dunia bisa menimpa semua yang berada di satu tempat, tetapi di akhirat setiap orang dibangkitkan dan dibalas sesuai niatnya.
+
+Pelajaran:
+✅ Allah Maha Tahu isi hati
+✅ Jauhi barisan pelaku keburukan
+✅ Setiap orang dibalas sesuai niatnya
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #niat #ikhlas #akhirzaman #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -3072,6 +3989,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #niat #hijrah #ikhlas #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪 #Shorts
+```
+Deskripsi:
+```
+"Tidak ada hijrah setelah Fathu Makkah, tetapi jihad dan niat. Jika kalian diminta berangkat, berangkatlah."
+(Ummul Mukminin 'Aisyah radhiyallahu 'anha · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 3
+
+Setelah Makkah ditaklukkan, hijrah dari Makkah ke Madinah tidak ada lagi. Namun pahala besar tetap bisa diraih dengan jihad dan niat yang baik, serta bersegera ketika diminta berangkat.
+
+Pelajaran:
+✅ Pintu pahala tetap terbuka
+✅ Pasang niat baik dan siap
+✅ Saat dipanggil, bersegera
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #niat #hijrah #ikhlas #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪
@@ -3152,6 +4094,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #niat #ikhlas #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Tidak ikut berangkat, tapi pahalanya sama. Kok bisa? 🤔 #Shorts
+```
+Deskripsi:
+```
+"Di Madinah ada orang-orang yang selalu bersama kalian di setiap perjalanan dan lembah. Mereka tertahan oleh sakit."
+(Jabir bin 'Abdillah Al-Anshari radhiyallahu 'anhuma · HR. Muslim)
+📖 Riyadus Shalihin no. 4
+
+Orang yang sungguh-sungguh berniat beramal, tetapi terhalang uzur seperti sakit, tetap mendapat pahala seperti orang yang melakukannya.
+
+Pelajaran:
+✅ Niat tulus bisa menyamai amal
+✅ Uzur yang benar tak memutus pahala
+✅ Jangan mencari-cari alasan
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #niat #ikhlas #kisahsahabat #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -3236,6 +4203,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #sedekah #niat #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰 #Shorts
+```
+Deskripsi:
+```
+"Bagimu apa yang kamu niatkan, wahai Yazid. Dan bagimu apa yang kamu ambil, wahai Ma'n."
+(Ma'n bin Yazid bin Al-Akhnas radhiyallahu 'anhum · HR. Bukhari)
+📖 Riyadus Shalihin no. 5
+
+Pahala sedekah mengikuti niat orang yang bersedekah. Yazid mendapat pahala sesuai niatnya, dan Ma'n boleh memiliki harta yang ia ambil.
+
+Pelajaran:
+✅ Pahala sedekah mengikuti niat
+✅ Sedekah sampai ke anak sendiri pun sah
+✅ Bawa perselisihan kepada yang berilmu
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #sedekah #niat #kisahsahabat #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰
@@ -3316,6 +4308,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #nafkah #sedekah #niat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Sakit parah, ingin sedekahkan hampir semua harta. Apa kata Nabi ﷺ? 🤲 #Shorts
+```
+Deskripsi:
+```
+"Tidaklah engkau memberi nafkah karena mengharap wajah Allah, kecuali engkau diberi pahala, bahkan suapan di mulut istrimu."
+(Sa'd bin Abi Waqqash radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 6
+
+Nafkah yang diniatkan untuk mencari wajah Allah berpahala, termasuk nafkah untuk keluarga sendiri. Bersedekah pun ada batasnya, dan meninggalkan ahli waris berkecukupan itu lebih baik.
+
+Pelajaran:
+✅ Nafkah keluarga pun berpahala
+✅ Niatkan karena Allah
+✅ Sedekah ada batasnya
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #nafkah #sedekah #niat #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -3400,6 +4417,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #hati #amalshalih #niat #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Yang dilihat Allah bukan rupamu, tapi ini 🤍 #Shorts
+```
+Deskripsi:
+```
+"Allah tidak melihat tubuh dan rupa kalian, tetapi Dia melihat hati dan amal kalian."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 7
+
+Yang dinilai Allah bukan penampilan luar, tetapi isi hati dan amal perbuatan.
+
+Pelajaran:
+✅ Rapikan hati, bukan hanya rupa
+✅ Amal yang dinilai, bukan gaya
+✅ Jangan menilai orang dari luar
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #hati #amalshalih #niat #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Yang dilihat Allah bukan rupamu, tapi ini 🤍
@@ -3480,6 +4522,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #niat #ikhlas #lillahitaala #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+3 orang berangkat, hanya 1 yang di jalan Allah ⚖️ #Shorts
+```
+Deskripsi:
+```
+"Siapa yang berperang agar kalimat Allah menjadi yang paling tinggi, maka dia di jalan Allah."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 8
+
+Amal yang sama bisa bernilai berbeda karena niatnya. Yang dihitung di jalan Allah hanyalah yang tujuannya meninggikan kalimat Allah, bukan pamer, gengsi, atau sekadar berani.
+
+Pelajaran:
+✅ Satu amal, tiga niat berbeda
+✅ Hanya niat lillah yang dihitung
+✅ Cek niat sebelum beramal
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #niat #ikhlas #lillahitaala #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)
@@ -3564,6 +4631,31 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 #niat #jagahati #persaudaraan #hadist #hadistnabi #islam #fyp #dakwahislam
 ```
 
+### YouTube Shorts
+Judul:
+```
+Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️ #Shorts
+```
+Deskripsi:
+```
+"Apabila dua muslim bertemu dengan pedangnya, maka yang membunuh dan yang terbunuh di neraka."
+(Abu Bakrah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 9
+
+Niat yang sungguh-sungguh untuk berbuat dosa besar, disertai usaha, ikut dihitung. Yang terbunuh pun berdosa karena ia juga sangat ingin membunuh saudaranya.
+
+Pelajaran:
+✅ Niat buruk yang diusahakan ikut dihitung
+✅ Jaga hati dari dendam
+✅ Damaikan, jangan saling serang
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #niat #jagahati #persaudaraan #hadist #riyadusshalihin #santrilangit
+```
+
 ### Threads (maks. 500 huruf, 1 tagar)
 ```
 Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️
@@ -3644,6 +4736,31 @@ Simpan & bagikan 🤍
 Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
 
 #shalatberjamaah #masjid #niat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Setiap langkah ke masjid ternyata dihitung 👣 #Shorts
+```
+Deskripsi:
+```
+"Tidaklah ia melangkah satu langkah kecuali diangkat baginya satu derajat dan dihapus darinya satu kesalahan."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (lafaz Muslim))
+📖 Riyadus Shalihin no. 10
+
+Berangkat ke masjid dengan niat hanya untuk shalat membuat setiap langkah mengangkat derajat dan menghapus kesalahan, dan malaikat mendoakannya selama ia di tempat shalatnya.
+
+Pelajaran:
+✅ Berangkat ke masjid hanya untuk shalat
+✅ Tiap langkah: naik derajat, hapus dosa
+✅ Malaikat mendoakan yang menunggu shalat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #shalatberjamaah #masjid #niat #hadist #riyadusshalihin #santrilangit
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar)

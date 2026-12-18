@@ -103,6 +103,12 @@ for h in data:
     tt = (f"{judul}\n{arti}\n{rujukan}\n📖 Riyadus Shalihin no. {h['nomor_kitab']}\n\n{poin}\n\n"
           f"Simpan & bagikan 🤍\n\n"
           f"{tutup}{tagar(topik[:3] + ['hadist', 'hadistnabi', 'islam', 'fyp', 'dakwahislam'])}")
+    yt_judul = f"{judul} #Shorts"
+    if len(yt_judul) > 100:
+        raise SystemExit(f"Judul Shorts video {n} {len(yt_judul)} huruf")
+    yt = (f"{arti}\n{rujukan}\n📖 Riyadus Shalihin no. {h['nomor_kitab']}\n\n{rapi(h['makna'])}\n\n"
+          f"Pelajaran:\n{poin}\n\nSubscribe & bagikan, semoga jadi amal jariyah 🤍\n\n"
+          f"{tutup}{tagar(['Shorts'] + topik[:3] + ['hadist', 'riyadusshalihin', 'santrilangit'])}")
     th = f"{judul}\n\n{arti}\n{rujukan} · Riyadus Shalihin no. {h['nomor_kitab']}\n\n{poin}\n\n{tutup}#{topik[0]}"
     if len(th) > 500:  # poin dipangkas dulu, kalimat penutup tetap
         th = f"{judul}\n\n{arti}\n{rujukan} · Riyadus Shalihin no. {h['nomor_kitab']}\n\n{tutup}#{topik[0]}"
@@ -113,12 +119,14 @@ for h in data:
             f"### Instagram\n```\n{ig}\n```\n\n"
             f"### Facebook\n```\n{fb}\n```\n\n"
             f"### TikTok\n```\n{tt}\n```\n\n"
+            f"### YouTube Shorts\nJudul:\n```\n{yt_judul}\n```\nDeskripsi:\n```\n{yt}\n```\n\n"
             f"### Threads (maks. 500 huruf, 1 tagar)\n```\n{th}\n```\n")
     semua.append(blok)
     with open(f"{ROOT}/caption/video-{n:02d}.txt", "w", encoding="utf-8") as f:
         f.write(f"VIDEO {n}: {judul}\nFile video: {file_video(n)}\n\n"
                 f"===== INSTAGRAM =====\n{ig}\n\n===== FACEBOOK =====\n{fb}\n\n"
-                f"===== TIKTOK =====\n{tt}\n\n===== THREADS =====\n{th}\n")
+                f"===== TIKTOK =====\n{tt}\n\n"
+                f"===== YOUTUBE SHORTS =====\nJudul:\n{yt_judul}\n\nDeskripsi:\n{yt}\n\n===== THREADS =====\n{th}\n")
 
 with open(f"{ROOT}/caption/SEMUA-CAPTION.md", "w", encoding="utf-8") as f:
     f.write("\n".join(semua))
