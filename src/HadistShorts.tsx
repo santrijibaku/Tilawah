@@ -839,8 +839,170 @@ const PemandanganHidangan: React.FC<{durasi: number; redup?: boolean; malam?: bo
   );
 };
 
+// Deretan rumah Madinah; satu pintu disorot (kisah tanpa tokoh: no. 685, 687)
+const PemandanganPintu: React.FC<{durasi: number; redup?: boolean; sorot?: number; suasana?: Suasana}> = ({durasi, redup, sorot, suasana = 'siang'}) => {
+  const f = useCurrentFrame();
+  const malam = suasana === 'malam';
+  const rumah: Array<[number, number, number, string]> = [
+    [40, 300, 330, '#C9A271'],
+    [380, 320, 380, '#BF915C'],
+    [740, 300, 340, '#C9A271'],
+  ];
+  return (
+    <Kamera durasi={durasi} dari={1.06} ke={1}>
+      <Langit suasana={suasana} />
+      <Tanah suasana={suasana} />
+      {rumah.map(([x, w, h, warna], i) => {
+        const y = HORIZON + 20 - h;
+        const nyala = sorot === i ? 0.55 + 0.25 * Math.sin(f / 9) : 0;
+        return (
+          <g key={i}>
+            <rect x={x} y={y} width={w} height={h} fill={warna} rx={6} />
+            <rect x={x - 6} y={y - 10} width={w + 12} height={14} fill={warna} rx={4} opacity={0.85} />
+            {/* pintu kayu */}
+            <rect x={x + w * 0.34} y={y + h - 170} width={w * 0.32} height={170} rx={w * 0.16} fill="#6E4A2C" />
+            <path d={`M ${x + w * 0.5} ${y + h - 165} V ${y + h}`} stroke="#4E3220" strokeWidth={4} />
+            <circle cx={x + w * 0.56} cy={y + h - 80} r={5} fill="#D9B26A" />
+            {/* jendela */}
+            <rect x={x + w * 0.1} y={y + 50} width={34} height={42} rx={17} fill={malam ? '#F6D98B' : '#5B4029'} opacity={malam ? 0.85 : 0.55} />
+            <rect x={x + w * 0.9 - 34} y={y + 50} width={34} height={42} rx={17} fill={malam ? '#F6D98B' : '#5B4029'} opacity={malam ? 0.85 : 0.55} />
+            {nyala > 0 && (
+              <ellipse cx={x + w * 0.5} cy={y + h - 85} rx={w * 0.36} ry={120} fill="#FFE7A3" opacity={nyala * 0.6} />
+            )}
+          </g>
+        );
+      })}
+      <PohonKurma x={350} tinggi={300} skala={0.8} />
+      {malam && <Lentera x={540} y={HORIZON - 260} />}
+      {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.3} />}
+      <Partikel suasana={suasana} />
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
+// Ruangan dengan cahaya (Nabi ﷺ hanya ditandai cahaya; tanpa tokoh) — no. 686, 690
+const PemandanganRuangCahaya: React.FC<{durasi: number; redup?: boolean; malam?: boolean; cahaya?: boolean}> = ({durasi, redup, malam, cahaya = true}) => {
+  const f = useCurrentFrame();
+  const denyut = 1 + Math.sin(f / 10) * 0.04;
+  const kuat = interpolate(f, [0, 30], [0, 1], {extrapolateRight: 'clamp'});
+  return (
+    <Kamera durasi={durasi} dari={1.08} ke={1}>
+      <defs>
+        <linearGradient id={`dindingCahaya-${malam ? 'm' : 's'}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={malam ? '#2A2340' : '#C9A777'} />
+          <stop offset="1" stopColor={malam ? '#3B2F45' : '#D9BC8C'} />
+        </linearGradient>
+        <radialGradient id="nurRuang" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stopColor="#FFFBEA" stopOpacity="0.95" />
+          <stop offset="0.35" stopColor="#FFF0C2" stopOpacity="0.55" />
+          <stop offset="1" stopColor="#FFE7A3" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <rect x={-100} y={-100} width={W + 200} height={H + 200} fill={`url(#dindingCahaya-${malam ? 'm' : 's'})`} />
+      <path d="M 120 900 V 560 A 140 140 0 0 1 400 560 V 900 Z" fill={malam ? '#141A38' : '#9FD0E8'} stroke={malam ? '#5A4A5E' : '#8E6A4A'} strokeWidth={14} />
+      {malam && <circle cx={300} cy={600} r={40} fill="#F4E6B8" />}
+      {malam && <circle cx={318} cy={588} r={37} fill="#141A38" />}
+      <rect x={-100} y={1150} width={W + 200} height={900} fill={malam ? '#2B2130' : '#8E6A4A'} />
+      {/* bantal duduk & tikar */}
+      <rect x={160} y={1190} width={760} height={120} rx={20} fill={malam ? '#5A2E38' : '#7A2E38'} />
+      <rect x={185} y={1210} width={710} height={80} rx={14} fill="none" stroke="#D9B26A" strokeWidth={5} />
+      {[260, 820].map((x) => (
+        <ellipse key={x} cx={x} cy={1160} rx={80} ry={36} fill="#3F6A6A" />
+      ))}
+      {malam ? <Lentera x={900} y={820} /> : <Kendi x={900} y={1070} skala={0.6} tuang={false} />}
+      {cahaya && (
+        <ellipse cx={660} cy={900} rx={230 * denyut} ry={320 * denyut} fill="url(#nurRuang)" opacity={kuat} />
+      )}
+      {redup && <rect x={0} y={0} width={W} height={H} fill="#0E0B14" opacity={0.3} />}
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
+// Lapangan tempat anak-anak bermain (tanpa tokoh): bola kain menggelinding, garis permainan di pasir — no. 687
+const PemandanganLapangan: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const bx = 300 + 260 * Math.sin(f / 40);
+  const by = HORIZON + 230 - Math.abs(Math.sin(f / 12)) * 60;
+  return (
+    <Kamera durasi={durasi} dari={1.06} ke={1}>
+      <Langit suasana="pagi" />
+      <Tanah suasana="pagi" />
+      <Rumah x={40} w={220} h={260} warna="#C9A271" />
+      <Rumah x={800} w={240} h={300} warna="#BF915C" />
+      <PohonKurma x={560} tinggi={380} />
+      {/* garis-garis permainan di pasir */}
+      {[0, 1, 2, 3].map((k) => (
+        <rect key={k} x={330 + k * 110} y={HORIZON + 300} width={90} height={90} fill="none" stroke="#B08C5A" strokeWidth={6} rx={6} />
+      ))}
+      {/* bola kain */}
+      <ellipse cx={bx} cy={HORIZON + 290} rx={38} ry={10} fill="#000" opacity={0.15} />
+      <circle cx={bx} cy={by} r={34} fill="#A8483A" />
+      <path d={`M ${bx - 30} ${by} Q ${bx} ${by - 20} ${bx + 30} ${by}`} stroke="#F6E7C1" strokeWidth={5} fill="none" />
+      <Sandal x={760} y={HORIZON + 260} skala={0.7} mulai={0} />
+      {redup && <rect x={0} y={0} width={W} height={H} fill="#1A140F" opacity={0.3} />}
+      <Partikel suasana="pagi" />
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
+// Dirham: tumpukan uang perak di atas kain, segenggam demi segenggam jatuh — no. 690
+const PemandanganDirham: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const koin = Array.from({length: 42}, (_, i) => ({
+    x: 360 + ((i * 97) % 360),
+    y: 1240 - Math.floor(i / 7) * 16 - (i % 3) * 6,
+    t: 8 + i * 3,
+  }));
+  return (
+    <Kamera durasi={durasi} dari={1.08} ke={1}>
+      <rect x={-100} y={-100} width={W + 200} height={H + 200} fill="#3A2A20" />
+      <rect x={-100} y={1150} width={W + 200} height={900} fill="#2B1F18" />
+      {/* kain alas */}
+      <path d="M 200 1300 L 880 1300 L 820 1130 L 260 1130 Z" fill="#7A2E38" />
+      <path d="M 225 1285 L 855 1285 L 805 1145 L 275 1145 Z" fill="none" stroke="#D9B26A" strokeWidth={5} />
+      {koin.map((k, i) => {
+        const jatuh = interpolate(f - k.t, [0, 14], [-500, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.quad)});
+        const tampak = f >= k.t ? 1 : 0;
+        return (
+          <g key={i} opacity={tampak} transform={`translate(0 ${jatuh})`}>
+            <ellipse cx={k.x} cy={k.y} rx={30} ry={11} fill="#8E8E92" />
+            <ellipse cx={k.x} cy={k.y - 4} rx={30} ry={11} fill="#D8D8DE" />
+            <ellipse cx={k.x} cy={k.y - 4} rx={18} ry={6} fill="none" stroke="#A9A9B0" strokeWidth={3} />
+          </g>
+        );
+      })}
+      <Lentera x={160} y={760} />
+      {redup && <rect x={0} y={0} width={W} height={H} fill="#0E0B14" opacity={0.3} />}
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   switch (latar) {
+    case 'pintu':
+      return <PemandanganPintu durasi={durasi} redup={redup} />;
+    case 'pintu_kiri':
+      return <PemandanganPintu durasi={durasi} redup={redup} sorot={0} />;
+    case 'pintu_tengah':
+      return <PemandanganPintu durasi={durasi} redup={redup} sorot={1} />;
+    case 'pintu_kanan':
+      return <PemandanganPintu durasi={durasi} redup={redup} sorot={2} />;
+    case 'pintu_malam':
+      return <PemandanganPintu durasi={durasi} redup={redup} suasana="malam" />;
+    case 'ruang_cahaya':
+      return <PemandanganRuangCahaya durasi={durasi} redup={redup} />;
+    case 'ruang_cahaya_malam':
+      return <PemandanganRuangCahaya durasi={durasi} redup={redup} malam />;
+    case 'ruang_kosong_malam':
+      return <PemandanganRuangCahaya durasi={durasi} redup={redup} malam cahaya={false} />;
+    case 'lapangan':
+      return <PemandanganLapangan durasi={durasi} redup={redup} />;
+    case 'dirham':
+      return <PemandanganDirham durasi={durasi} redup={redup} />;
     case 'ruang_pakaian':
       return <PemandanganRuang durasi={durasi} redup={redup} isi="pakaian" />;
     case 'tempat_wudhu':
