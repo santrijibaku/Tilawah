@@ -65,8 +65,8 @@ def main():
 
     # titik potong bisa sedikit lebih awal dari t0 (mencari hening): kalimat yang melewati potong diakhiri di potong
     t0 = min(t0, potong)
-    for t in v["teks"]:
-        if t["mulai"] < potong < t["selesai"]:
+    for i, t in enumerate(v["teks"]):
+        if i != q and t["mulai"] < potong < t["selesai"]:
             t["selesai"] = round(potong - 0.01, 3)
     geser = lambda x: round(x + sisip, 2) if x >= potong else x
     def ubah(o, kunci):

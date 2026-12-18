@@ -2863,6 +2863,7 @@
     {
       "nomor": 17,
       "id_dataset": 26,
+      "nomor_kitab": 705,
       "bab": "The Book of Good Manners (كتاب الأدب)",
       "perawi": "Abu Hurairah radhiyallahu 'anhu",
       "perawi_en": "Abu Hurairah (May Allah be pleased with him) reported:",
@@ -3021,40 +3022,39 @@
         ],
         "rekaman": "narasi/hadist-17-elevenlabs/narasi-lengkap.mp3",
         "arab": {
-          "mulai": 13.66,
-          "selesai": 32.06,
+          "mulai": 13.62,
+          "selesai": 32.02,
           "kata": [
-            13.9,
-            14.38,
-            14.86,
-            15.5,
-            16.3,
-            17.1,
-            17.98,
-            18.94,
-            20.34,
-            20.74,
-            21.1,
-            21.66,
-            22.38,
-            23.1,
-            23.9,
-            24.66,
-            25.87,
-            26.27,
-            26.62,
-            27.1,
-            27.82,
-            28.54,
-            29.26,
-            30.06,
-            30.82,
-            31.02
+            13.86,
+            14.34,
+            14.82,
+            15.46,
+            16.26,
+            17.06,
+            17.94,
+            18.9,
+            20.3,
+            20.7,
+            21.06,
+            21.62,
+            22.34,
+            23.06,
+            23.86,
+            24.62,
+            25.83,
+            26.23,
+            26.58,
+            27.06,
+            27.78,
+            28.5,
+            29.22,
+            30.02,
+            30.78,
+            30.98
           ]
         }
       },
-      "naskah_perlu_diperiksa": true,
-      "nomor_kitab": 705
+      "naskah_perlu_diperiksa": true
     },
     {
       "nomor": 18,
@@ -3226,6 +3226,7 @@
     {
       "nomor": 19,
       "id_dataset": 36,
+      "nomor_kitab": 715,
       "bab": "The Book of Good Manners (كتاب الأدب)",
       "perawi": "'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu",
       "perawi_en": "'Abdullah bin Yazid Al-Khatmi (May Allah be pleased with him) reported:",
@@ -3359,21 +3360,20 @@
         "label": [],
         "rekaman": "narasi/hadist-19-elevenlabs/narasi-lengkap.mp3",
         "arab": {
-          "mulai": 13.56,
-          "selesai": 19.8,
+          "mulai": 13.52,
+          "selesai": 19.76,
           "kata": [
-            13.64,
-            14.36,
-            14.92,
-            16.12,
-            17.8,
-            18.68
+            13.6,
+            14.32,
+            14.88,
+            16.08,
+            17.76,
+            18.64
           ]
         }
       },
       "naskah_perlu_diperiksa": true,
-      "sabda_label_perawi": "dari 'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu",
-      "nomor_kitab": 715
+      "sabda_label_perawi": "dari 'Abdullah bin Yazid Al-Khathmi radhiyallahu 'anhu"
     },
     {
       "nomor": 20,
