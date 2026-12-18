@@ -1247,7 +1247,7 @@ export const LogoLangit: React.FC<{ukuran?: number}> = ({ukuran = 200}) => {
 
 /* ---------- Hiasan atas: badge & merek ---------- */
 
-const Badge: React.FC<{isi: string}> = ({isi}) => {
+export const Badge: React.FC<{isi: string}> = ({isi}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
   return (
@@ -1264,7 +1264,7 @@ const Badge: React.FC<{isi: string}> = ({isi}) => {
   );
 };
 
-const Merek: React.FC = () => (
+export const Merek: React.FC = () => (
   <div
     style={{
       position: 'absolute', top: 52, right: 56, display: 'flex', alignItems: 'center', gap: 14,

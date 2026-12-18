@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition} from 'remotion';
 import {HadistShorts, hadistDefaults, hitungDurasi} from './HadistShorts';
+import {Pembuka3D, DURASI_PEMBUKA_3D} from './Pembuka3D';
 import {HadistSederhana, hadistSchemaDefaults, TOTAL_FRAMES_SEDERHANA} from './HadistSederhana';
 
 export const RemotionRoot: React.FC = () => (
@@ -26,5 +27,7 @@ export const RemotionRoot: React.FC = () => (
       height={1920}
       defaultProps={hadistSchemaDefaults}
     />
+    {/* Pembuka 10 detik dengan tokoh 3D santri_langit (percobaan) */}
+    <Composition id="Pembuka3D" component={Pembuka3D} durationInFrames={DURASI_PEMBUKA_3D} fps={30} width={1080} height={1920} />
   </>
 );
