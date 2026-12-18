@@ -64,6 +64,13 @@ def rapi(t):
 def sumber(h):
     return rapi(h["sumber"].replace("Muttafaq 'alaih", "Muttafaq 'alaih"))
 
+# Video seri urutan kitab yang sudah disetujui (acc) untuk tayang
+DISETUJUI = [36, 37, 38, 39, 40]
+
+def file_video(n):
+    lengkap = f"out/hadist-{n}-lengkap.mp4"  # versi dengan pembuka 2 tokoh
+    return lengkap if os.path.exists(f"{ROOT}/{lengkap}") else f"out/hadist-{n}-kisah.mp4"
+
 semua = ["# Caption & Tagar Video Hadist (santri_langit.id)\n",
          "Satu bagian per video. Salin blok yang sesuai platform.\n",
          "Catatan: teks dibuat dengan bantuan AI. Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.\n"]
@@ -104,10 +111,18 @@ for h in data:
             f"### Threads (maks. 500 huruf, 1 tagar)\n```\n{th}\n```\n")
     semua.append(blok)
     with open(f"{ROOT}/caption/video-{n:02d}.txt", "w", encoding="utf-8") as f:
-        f.write(f"VIDEO {n}: {judul}\nFile video: out/hadist-{n}-kisah.mp4\n\n"
+        f.write(f"VIDEO {n}: {judul}\nFile video: {file_video(n)}\n\n"
                 f"===== INSTAGRAM =====\n{ig}\n\n===== FACEBOOK =====\n{fb}\n\n"
                 f"===== TIKTOK =====\n{tt}\n\n===== THREADS =====\n{th}\n")
 
 with open(f"{ROOT}/caption/SEMUA-CAPTION.md", "w", encoding="utf-8") as f:
     f.write("\n".join(semua))
+per_nomor = {h["nomor"]: h for h in data}
+siap = ["# Bahan Siap Tayang: Seri Urutan Kitab Riyadus Shalihin\n",
+        "Sudah disetujui (acc). Tayangkan berurutan dari atas.\n",
+        "| Urutan | No. kitab | Judul | File video | Caption |", "|---|---|---|---|---|"]
+for i, n in enumerate(DISETUJUI, 1):
+    siap.append(f"| {i} | {per_nomor[n]['nomor_kitab']} | {TOPIK[n][0]} | `{file_video(n)}` | `caption/video-{n:02d}.txt` |")
+with open(f"{ROOT}/caption/SIAP-TAYANG.md", "w", encoding="utf-8") as f:
+    f.write("\n".join(siap) + "\n")
 print(f"{len(data)} video selesai")
