@@ -1971,7 +1971,7 @@
    "nomor_poin_awal": 1,
    "tanpa_nomor": true,
    "arab_tanpa_angka": false,
-   "durasi": 76.38,
+   "durasi": 76.16,
    "rekaman": "narasi/safinah-pengantar-2/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -1988,10 +1988,10 @@
     ],
     "penutup": [
      69.79,
-     76.38
+     76.16
     ]
    },
-   "follow_mulai": 72.16,
+   "follow_mulai": 71.94,
    "bacaan_arab": {
     "mulai": 7.68,
     "selesai": 11.28,
@@ -2037,13 +2037,13 @@
    "teks": [
     {
      "mulai": 69.79,
-     "selesai": 72.16,
+     "selesai": 71.94,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.72
     },
     {
-     "mulai": 72.16,
-     "selesai": 76.38,
+     "mulai": 71.94,
+     "selesai": 76.16,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.32
     }
@@ -9725,7 +9725,7 @@
    "nomor_poin_awal": 1,
    "tanpa_nomor": true,
    "arab_tanpa_angka": false,
-   "durasi": 56.82,
+   "durasi": 56.6,
    "rekaman": "narasi/safinah-28-1/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -9738,14 +9738,14 @@
     ],
     "daftar": [
      25.23,
-     51.17
+     50.95
     ],
     "penutup": [
-     51.17,
-     56.82
+     50.95,
+     56.6
     ]
    },
-   "follow_mulai": 52.82,
+   "follow_mulai": 52.6,
    "bacaan_arab": {
     "mulai": 8.94,
     "selesai": 24.46,
@@ -9778,32 +9778,32 @@
    ],
    "waktu_poin": [
     [
-     29.84,
-     34.72
+     29.62,
+     34.5
     ],
     [
-     35.62,
-     39.94
+     35.4,
+     39.72
     ],
     [
-     40.84,
-     45.01
+     40.62,
+     44.79
     ],
     [
-     45.91,
-     50.42
+     45.69,
+     50.2
     ]
    ],
    "teks": [
     {
-     "mulai": 51.17,
-     "selesai": 52.82,
+     "mulai": 50.95,
+     "selesai": 52.6,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.0
     },
     {
-     "mulai": 52.82,
-     "selesai": 56.82,
+     "mulai": 52.6,
+     "selesai": 56.6,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.1
     }
@@ -9863,7 +9863,7 @@
    "nomor_poin_awal": 5,
    "tanpa_nomor": true,
    "arab_tanpa_angka": false,
-   "durasi": 57.56,
+   "durasi": 58.84,
    "rekaman": "narasi/safinah-28-2/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -9876,14 +9876,14 @@
     ],
     "daftar": [
      27.63,
-     52.0
+     53.28
     ],
     "penutup": [
-     52.0,
-     57.56
+     53.28,
+     58.84
     ]
    },
-   "follow_mulai": 53.64,
+   "follow_mulai": 54.92,
    "bacaan_arab": {
     "mulai": 8.78,
     "selesai": 26.86,
@@ -9916,32 +9916,32 @@
    ],
    "waktu_poin": [
     [
-     31.94,
-     36.74
+     32.02,
+     36.82
     ],
     [
-     37.34,
-     41.36
+     37.72,
+     41.74
     ],
     [
-     41.96,
-     45.91
+     42.64,
+     46.59
     ],
     [
-     46.51,
-     51.55
+     47.49,
+     52.53
     ]
    ],
    "teks": [
     {
-     "mulai": 52.0,
-     "selesai": 53.64,
+     "mulai": 53.28,
+     "selesai": 54.92,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 0.99
     },
     {
-     "mulai": 53.64,
-     "selesai": 57.56,
+     "mulai": 54.92,
+     "selesai": 58.84,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.02
     }
@@ -14051,7 +14051,7 @@
    "nomor_poin_awal": 1,
    "tanpa_nomor": false,
    "arab_tanpa_angka": false,
-   "durasi": 50.35,
+   "durasi": 50.13,
    "rekaman": "narasi/safinah-41/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -14064,14 +14064,14 @@
     ],
     "daftar": [
      20.05,
-     44.32
+     44.1
     ],
     "penutup": [
-     44.32,
-     50.35
+     44.1,
+     50.13
     ]
    },
-   "follow_mulai": 46.05,
+   "follow_mulai": 45.83,
    "bacaan_arab": {
     "mulai": 7.94,
     "selesai": 19.38,
@@ -14106,24 +14106,24 @@
      34.35
     ],
     [
-     35.25,
-     38.85
+     35.03,
+     38.63
     ],
     [
-     39.75,
-     43.57
+     39.53,
+     43.35
     ]
    ],
    "teks": [
     {
-     "mulai": 44.32,
-     "selesai": 46.05,
+     "mulai": 44.1,
+     "selesai": 45.83,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.08
     },
     {
-     "mulai": 46.05,
-     "selesai": 50.35,
+     "mulai": 45.83,
+     "selesai": 50.13,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.4
     }
@@ -14542,7 +14542,7 @@
    "nomor_poin_awal": 10,
    "tanpa_nomor": false,
    "arab_tanpa_angka": false,
-   "durasi": 43.26,
+   "durasi": 42.6,
    "rekaman": "narasi/safinah-42-4/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -14555,14 +14555,14 @@
     ],
     "daftar": [
      19.38,
-     36.63
+     36.19
     ],
     "penutup": [
-     36.63,
-     43.26
+     36.19,
+     42.6
     ]
    },
-   "follow_mulai": 38.88,
+   "follow_mulai": 38.22,
    "bacaan_arab": {
     "mulai": 9.1,
     "selesai": 18.7,
@@ -14593,20 +14593,20 @@
      31.3
     ],
     [
-     32.2,
-     35.88
+     31.98,
+     35.66
     ]
    ],
    "teks": [
     {
-     "mulai": 36.63,
-     "selesai": 38.88,
+     "mulai": 36.19,
+     "selesai": 38.22,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.6
     },
     {
-     "mulai": 38.88,
-     "selesai": 43.26,
+     "mulai": 38.22,
+     "selesai": 42.6,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.48
     }
