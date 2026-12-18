@@ -1,0 +1,43 @@
+{
+ "id": "pengantar-1",
+ "nomor": 0,
+ "bagian": null,
+ "pengantar": {
+  "ke": 1,
+  "dari": 2
+ },
+ "judul": "Mengenal Penulis Safinatun Najah",
+ "judul_arab": "التَّعْرِيفُ بِالْمُؤَلِّفِ",
+ "label_matan": "NAMA PENULIS",
+ "label_daftar": "PENGANTAR SERI",
+ "arab_di_daftar": false,
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "صَاحِبُ سَفِينَةِ النَّجَاةِ",
+  "pembuka": "",
+  "poin": [
+   "الشَّيْخُ سَالِمُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ سُمَيْرٍ الْحَضْرَمِيُّ"
+  ],
+  "sumber": "Nama penulis seperti yang lazim dikutip; halaman judul PDF Maktabah Ar Razin menulis: الشيخ سالم بن سمير الحضرمي.",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Mengenal penulis kitab Safinatun Najah:",
+  "poin": [
+   "Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.",
+   "Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.",
+   "Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.",
+   "Beliau merantau dan berdakwah hingga ke Nusantara.",
+   "Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M."
+  ]
+ },
+ "catatan_naskah": [
+  "VIDEO PENGANTAR: isinya bukan teks matan, melainkan data sejarah penulis/kitab yang disusun dari sumber umum (biografi yang lazim dikutip di Indonesia). WAJIB diperiksa ustadz sebelum ditayangkan."
+ ],
+ "catatan_periksa": "Periksa: nama lengkap (bin Abdullah bin Sa’ad), tempat lahir Dzi Ashbah, sifat 'pengajar Al-Qur’an', perjalanan ke Nusantara, dan tahun wafat 1271 H / 1855 M (sebagian sumber menyebut 1270 H).",
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pengantar seri, bagian satu: Mengenal Penulis Safinatun Najah. [long pause] Mengenal penulis kitab Safinatun Najah: [long pause] Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami. [long pause] Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman. [long pause] Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an. [long pause] Beliau merantau dan berdakwah hingga ke Nusantara. [long pause] Beliau wafat di Batavia, Jakarta, pada tahun seribu dua ratus tujuh puluh satu Hijriah, atau seribu delapan ratus lima puluh lima Masehi. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "صَاحِبُ سَفِينَةِ النَّجَاةِ. الشَّيْخُ سَالِمُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ سُمَيْرٍ الْحَضْرَمِيُّ."
+}

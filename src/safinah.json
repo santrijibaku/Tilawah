@@ -1808,6 +1808,259 @@
  ],
  "video": [
   {
+   "id": "pengantar-1",
+   "nomor": 0,
+   "bagian": null,
+   "judul": "Mengenal Penulis Safinatun Najah",
+   "judul_arab": "التَّعْرِيفُ بِالْمُؤَلِّفِ",
+   "arab": {
+    "fasal": "صَاحِبُ سَفِينَةِ النَّجَاةِ",
+    "pembuka": "",
+    "poin": [
+     "الشَّيْخُ سَالِمُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ سُمَيْرٍ الْحَضْرَمِيُّ"
+    ],
+    "sumber": "Nama penulis seperti yang lazim dikutip; halaman judul PDF Maktabah Ar Razin menulis: الشيخ سالم بن سمير الحضرمي.",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Mengenal penulis kitab Safinatun Najah:",
+    "poin": [
+     "Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.",
+     "Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.",
+     "Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.",
+     "Beliau merantau dan berdakwah hingga ke Nusantara.",
+     "Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M."
+    ]
+   },
+   "jumlah_bagian": null,
+   "nomor_poin_awal": 1,
+   "tanpa_nomor": true,
+   "arab_tanpa_angka": false,
+   "durasi": 53.99,
+   "rekaman": "narasi/safinah-pengantar-1/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     7.61
+    ],
+    "matan": [
+     7.61,
+     15.58
+    ],
+    "daftar": [
+     15.58,
+     47.94
+    ],
+    "penutup": [
+     47.94,
+     53.99
+    ]
+   },
+   "follow_mulai": 49.85,
+   "bacaan_arab": {
+    "mulai": 7.86,
+    "selesai": 14.9,
+    "kata": [
+     7.86,
+     8.5,
+     9.14,
+     10.34,
+     10.9,
+     11.38,
+     11.58,
+     11.9,
+     12.3,
+     12.58,
+     12.94,
+     13.14,
+     13.78
+    ]
+   },
+   "waktu_pembuka": [
+    15.68,
+    18.04
+   ],
+   "waktu_poin": [
+    [
+     18.94,
+     24.1
+    ],
+    [
+     25.0,
+     28.31
+    ],
+    [
+     29.21,
+     32.93
+    ],
+    [
+     33.83,
+     37.31
+    ],
+    [
+     38.21,
+     47.19
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 47.94,
+     "selesai": 49.85,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.26
+    },
+    {
+     "mulai": 49.85,
+     "selesai": 53.99,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.24
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": true,
+   "catatan_naskah": [
+    "VIDEO PENGANTAR: isinya bukan teks matan, melainkan data sejarah penulis/kitab yang disusun dari sumber umum (biografi yang lazim dikutip di Indonesia). WAJIB diperiksa ustadz sebelum ditayangkan."
+   ],
+   "catatan_periksa": "Periksa: nama lengkap (bin Abdullah bin Sa’ad), tempat lahir Dzi Ashbah, sifat 'pengajar Al-Qur’an', perjalanan ke Nusantara, dan tahun wafat 1271 H / 1855 M (sebagian sumber menyebut 1270 H).",
+   "pengantar": {
+    "ke": 1,
+    "dari": 2
+   },
+   "label_matan": "NAMA PENULIS",
+   "label_daftar": "PENGANTAR SERI",
+   "arab_di_daftar": false,
+   "bab": "",
+   "nama_bab": "Pengantar",
+   "nomor_bab": 0
+  },
+  {
+   "id": "pengantar-2",
+   "nomor": 0,
+   "bagian": null,
+   "judul": "Mengenal Kitab Safinatun Najah",
+   "judul_arab": "التَّعْرِيفُ بِالْكِتَابِ",
+   "arab": {
+    "fasal": "سَفِينَةُ النَّجَاةِ",
+    "pembuka": "فِي أُصُولِ الدِّينِ وَالْفِقْهِ",
+    "poin": [],
+    "sumber": "Judul di halaman judul PDF Maktabah Ar Razin: متن سفينة النجاة في أصول الدين والفقه.",
+    "perlu_diperiksa": true
+   },
+   "terjemah": {
+    "pembuka": "Mengenal kitab Safinatun Najah:",
+    "poin": [
+     "Safinatun Najah berarti “perahu keselamatan”.",
+     "Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.",
+     "Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.",
+     "Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.",
+     "Banyak dikaji para pemula di pesantren dan madrasah Nusantara."
+    ]
+   },
+   "jumlah_bagian": null,
+   "nomor_poin_awal": 1,
+   "tanpa_nomor": true,
+   "arab_tanpa_angka": false,
+   "durasi": 55.46,
+   "rekaman": "narasi/safinah-pengantar-2/narasi-lengkap.mp3",
+   "adegan": {
+    "judul": [
+     0.0,
+     7.76
+    ],
+    "matan": [
+     7.76,
+     12.28
+    ],
+    "daftar": [
+     12.28,
+     48.81
+    ],
+    "penutup": [
+     48.81,
+     55.46
+    ]
+   },
+   "follow_mulai": 51.08,
+   "bacaan_arab": {
+    "mulai": 8.01,
+    "selesai": 11.61,
+    "kata": [
+     8.01,
+     8.73,
+     9.37,
+     9.61,
+     10.17,
+     10.69
+    ]
+   },
+   "waktu_pembuka": [
+    12.38,
+    14.58
+   ],
+   "waktu_poin": [
+    [
+     15.48,
+     18.64
+    ],
+    [
+     19.54,
+     26.74
+    ],
+    [
+     27.64,
+     36.32
+    ],
+    [
+     37.22,
+     42.88
+    ],
+    [
+     43.78,
+     48.06
+    ]
+   ],
+   "teks": [
+    {
+     "mulai": 48.81,
+     "selesai": 51.08,
+     "isi": "*Simpan* video ini,",
+     "lama_ucap": 1.62
+    },
+    {
+     "mulai": 51.08,
+     "selesai": 55.46,
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "lama_ucap": 2.48
+    }
+   ],
+   "suara": {
+    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
+   },
+   "terjemah_perlu_diperiksa": true,
+   "naskah_perlu_diperiksa": true,
+   "perlu_diperiksa": true,
+   "catatan_naskah": [
+    "VIDEO PENGANTAR: isinya bukan teks matan, melainkan data sejarah penulis/kitab yang disusun dari sumber umum (biografi yang lazim dikutip di Indonesia). WAJIB diperiksa ustadz sebelum ditayangkan."
+   ],
+   "catatan_periksa": "Periksa: judul lengkap (versi PDF Maktabah Ar Razin; ada juga judul 'fima yajibu ‘alal ‘abdi li maulah'), urutan enam bab (mengikuti terjemah Abu Razin), dan syarah Kasyifatus Saja karya Syekh Nawawi al-Bantani.",
+   "pengantar": {
+    "ke": 2,
+    "dari": 2
+   },
+   "label_matan": "JUDUL KITAB",
+   "label_daftar": "PENGANTAR SERI",
+   "arab_di_daftar": false,
+   "bab": "",
+   "nama_bab": "Pengantar",
+   "nomor_bab": 0
+  },
+  {
    "id": "01",
    "nomor": 1,
    "bagian": null,

@@ -32,6 +32,11 @@ type Video = {
   tanpa_nomor?: boolean;
   // poin Arab sudah memuat kata urutan (الأول، الثاني ...): angka Arab di kartu matan disembunyikan
   arab_tanpa_angka?: boolean;
+  // video pengantar seri (penulis & kitab), bukan teks matan
+  pengantar?: {ke: number; dari: number};
+  label_matan?: string;
+  label_daftar?: string;
+  arab_di_daftar?: boolean;
   judul: string;
   judul_arab: string;
   bab: string;
@@ -128,6 +133,7 @@ const Latar: React.FC = () => (
 
 const Kepala: React.FC<{v: Video}> = ({v}) => {
   const bagian = v.bagian ? ` · BAGIAN ${v.bagian}/${v.jumlah_bagian}` : '';
+  const label = v.pengantar ? `SAFINATUN NAJAH · PENGANTAR ${v.pengantar.ke}/${v.pengantar.dari}` : `SAFINATUN NAJAH · NO. ${v.nomor}${bagian}`;
   return (
     <div style={{position: 'absolute', top: 396, left: 70, right: 70, display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
       <div
@@ -136,8 +142,7 @@ const Kepala: React.FC<{v: Video}> = ({v}) => {
           fontSize: 24, letterSpacing: 2,
         }}
       >
-        SAFINATUN NAJAH · NO. {v.nomor}
-        {bagian}
+        {label}
       </div>
       <div style={{display: 'flex', alignItems: 'center', gap: 10, fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 28, color: '#FFFFFF', textShadow: '0 2px 6px #000000AA'}}>
         <Img src={staticFile(brand.logo)} style={{width: 46, height: 46, borderRadius: 23, objectFit: 'cover', border: '2px solid #FFFFFFAA'}} />
@@ -171,7 +176,7 @@ const Judul: React.FC<{v: Video}> = ({v}) => {
       <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 40, marginTop: 4, ...naik(6)}}>Safinatun Najah</div>
       <div style={{width: 260, height: 2, background: alfa(EMAS, 0.6), margin: '34px auto', ...naik(10)}} />
       <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 30, letterSpacing: 3, color: alfa(KRIM, 0.85), ...naik(14)}}>
-        BAB {v.bab} · {v.nama_bab.toUpperCase()} · PEMBAHASAN {v.nomor_bab}
+        {v.pengantar ? `PENGANTAR SERI · ${v.pengantar.ke}/${v.pengantar.dari}` : `BAB ${v.bab} · ${v.nama_bab.toUpperCase()} · PEMBAHASAN ${v.nomor_bab}`}
       </div>
       <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: v.judul.length > 44 ? 64 : v.judul.length > 16 ? 80 : 96, lineHeight: 1.15, marginTop: 26, textShadow: '0 4px 24px #000000AA', ...naik(30)}}>
         {v.judul}
@@ -206,7 +211,7 @@ const Matan: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => {
     );
   };
   return (
-    <Kartu label="MATAN" top={480}>
+    <Kartu label={v.label_matan ?? 'MATAN'} top={480}>
       <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, direction: 'rtl', lineHeight: 1.75, fontSize: ukuran}}>
         <div style={{textAlign: 'center', fontSize: ukuran * 1.1}}>{baris[0].map(tampilKata)}</div>
         {baris[1].length > 0 && <div style={{textAlign: rata}}>{baris[1].map(tampilKata)}</div>}
@@ -250,8 +255,9 @@ const Daftar: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => 
   const pendek = v.tanpa_nomor && panjang <= 120;
   const ukuran = pendek ? 46 : panjang <= 200 ? 36 : panjang <= 320 ? 32 : panjang <= 420 ? 29 : 27;
   const ukuranArab = pendek ? 56 : ukuran - 2;
+  const ukuranTeks = v.arab_di_daftar === false ? ukuran + 8 : ukuran; // kartu pengantar: tanpa baris Arab, huruf lebih besar
   return (
-    <Kartu label="TERJEMAH MATAN" top={480}>
+    <Kartu label={v.label_daftar ?? 'TERJEMAH MATAN'} top={480}>
       {v.waktu_pembuka && (
         <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: v.terjemah.pembuka.length > 60 ? 36 : 44, color: '#3B2A1A', textAlign: 'left'}}>
           <KataMuncul isi={v.terjemah.pembuka} mulai={v.waktu_pembuka[0]} lama={v.waktu_pembuka[1] - v.waktu_pembuka[0]} t={t} />
@@ -281,10 +287,12 @@ const Daftar: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => 
               {(v.nomor_poin_awal ?? 1) + i}
             </div>}
             <div style={{flex: 1}}>
-              <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: ukuranArab, color: HIJAU, direction: 'rtl', textAlign: 'right', lineHeight: 1.5}}>
-                <span style={{opacity: m}}>{v.arab.poin[i]}</span>
-              </div>
-              <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: ukuran, lineHeight: 1.3}}>
+              {v.arab_di_daftar !== false && (
+                <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: ukuranArab, color: HIJAU, direction: 'rtl', textAlign: 'right', lineHeight: 1.5}}>
+                  <span style={{opacity: m}}>{v.arab.poin[i]}</span>
+                </div>
+              )}
+              <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: ukuranTeks, lineHeight: 1.3}}>
                 <KataMuncul isi={p} mulai={mulai} lama={selesai - mulai} t={t} />
               </div>
             </div>
@@ -306,13 +314,13 @@ const Penutup: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) =>
   return (
     <>
       <AbsoluteFill style={{opacity: redup}}>
-        <Kartu label={`SAFINATUN NAJAH · NO. ${v.nomor}`} top={480}>
+        <Kartu label={v.pengantar ? 'SAFINATUN NAJAH · PENGANTAR SERI' : `SAFINATUN NAJAH · NO. ${v.nomor}`} top={480}>
           <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 80, color: HIJAU, direction: 'rtl'}}>سَفِينَةُ النَّجَاةِ</div>
           <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 44, color: '#3B2A1A', marginTop: 4}}>{v.judul}</div>
           <div style={{fontFamily: SERIF_FONT, fontSize: 29, color: COKLAT, marginTop: 22, lineHeight: 1.45}}>
-            Sumber: Safinatun Najah, Syekh Salim bin Sumair <span style={{whiteSpace: 'nowrap'}}>al-Hadhrami.</span>
+            {v.pengantar ? 'Kitab' : 'Sumber'}: Safinatun Najah, Syekh Salim bin Sumair <span style={{whiteSpace: 'nowrap'}}>al-Hadhrami.</span>
             <br />
-            Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+            Terjemah{v.pengantar ? ' matan di seri ini' : ''}: Abu Razin Al Batawi (Maktabah Ar Razin)
           </div>
         </Kartu>
       </AbsoluteFill>

@@ -123,6 +123,10 @@ def buat(spec, jeda=JEDA):
     }
     if spec.get("catatan_periksa"):
         v["catatan_periksa"] = spec["catatan_periksa"]
+    # video pengantar seri (bukan teks matan): label kartu & tampilan khusus
+    for k in ("pengantar", "label_matan", "label_daftar", "arab_di_daftar"):
+        if k in spec:
+            v[k] = spec[k]
     n_kata = sum(len(x.split()) for x in [spec["arab"]["fasal"], spec["arab"]["pembuka"], *spec["arab"]["poin"]])
     assert n_kata == len(arab_kata), f"{n_kata} kata Arab di naskah vs {len(arab_kata)} timestamp"
     return v
@@ -134,13 +138,17 @@ def main():
     for f in sys.argv[1:]:
         spec = json.loads(Path(f).read_text(encoding="utf-8"))
         v = buat(spec)
-        p = next(x for x in d["pembahasan"] if x["nomor"] == v["nomor"])
-        v["bab"], v["nama_bab"], v["nomor_bab"] = p["bab"], p["nama_bab"], p["nomor_bab"]
-        if p.get("perlu_diperiksa"):
+        p = next((x for x in d["pembahasan"] if x["nomor"] == v["nomor"]), None)
+        if p is None:  # video pengantar (nomor 0): tidak terikat pembahasan
+            assert v.get("pengantar"), f"pembahasan no. {v['nomor']} tidak ada"
+            v["bab"], v["nama_bab"], v["nomor_bab"] = "", "Pengantar", 0
+        else:
+            v["bab"], v["nama_bab"], v["nomor_bab"] = p["bab"], p["nama_bab"], p["nomor_bab"]
+        if p and p.get("perlu_diperiksa"):
             v["perlu_diperiksa"] = True
             v.setdefault("catatan_periksa", p["catatan_periksa"])
         d["video"] = [x for x in d["video"] if x["id"] != v["id"]] + [v]
-        d["video"].sort(key=lambda x: (x["nomor"], x["bagian"] or 0))
+        d["video"].sort(key=lambda x: (x["nomor"], x["bagian"] or 0, x["id"]))
         print(f"safinah-{v['id']}: {v['durasi']} dtk, adegan {v['adegan']}")
     DATA.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 

@@ -8,6 +8,239 @@ Sampul tiap video: caption/safinah/safinah-<id>-sampul.jpg (dibuat oleh scripts/
 
 Suara narasi & bacaan Arab dibuat dengan AI (ElevenLabs). Di TikTok, aktifkan label "konten AI" saat unggah bila diminta.
 
+## Video safinah-pengantar-1: Mengenal Penulis Safinatun Najah (pengantar 1/2)
+
+### Instagram
+```
+Siapa penulis kitab Safinatun Najah? 📖
+
+📖 Pengantar seri Safinatun Najah (1/2): Mengenal Penulis Safinatun Najah
+
+صَاحِبُ سَفِينَةِ النَّجَاةِ
+الشَّيْخُ سَالِمُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ سُمَيْرٍ الْحَضْرَمِيُّ
+
+Mengenal penulis kitab Safinatun Najah:
+Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
+Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
+Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
+Beliau merantau dan berdakwah hingga ke Nusantara.
+Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah matan di seri ini: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syekhsalimbinsumair #ulamanusantara #biografiulama #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Siapa penulis kitab Safinatun Najah? 📖
+
+📖 Pengantar seri Safinatun Najah (1/2): Mengenal Penulis Safinatun Najah
+
+Mengenal penulis kitab Safinatun Najah:
+Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
+Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
+Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
+Beliau merantau dan berdakwah hingga ke Nusantara.
+Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah matan di seri ini: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syekhsalimbinsumair #ulamanusantara #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Siapa penulis kitab Safinatun Najah? 📖
+📖 Pengantar seri Safinatun Najah (1/2): Mengenal Penulis Safinatun Najah
+
+Mengenal penulis kitab Safinatun Najah:
+Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
+Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
+Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
+Beliau merantau dan berdakwah hingga ke Nusantara.
+Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
+
+Simpan & bagikan 🤍
+
+#syekhsalimbinsumair #ulamanusantara #biografiulama #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 464 huruf)
+```
+Siapa penulis kitab Safinatun Najah? 📖
+
+Mengenal penulis kitab Safinatun Najah:
+Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
+Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
+Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
+Beliau merantau dan berdakwah hingga ke Nusantara.
+Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
+
+📖 Pengantar seri Safinatun Najah (1/2): Mengenal Penulis Safinatun Najah
+
+#syekhsalimbinsumair
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Mengenal Penulis Safinatun Najah | Pengantar Seri Safinatun Najah 1/2 #Shorts
+
+DESKRIPSI:
+Siapa penulis kitab Safinatun Najah? 📖
+
+Pengantar seri Safinatun Najah (سفينة النجاة) 1/2: Mengenal Penulis Safinatun Najah.
+Seri ini menampilkan teks Arab matan & terjemahnya, satu pembahasan per video.
+
+صَاحِبُ سَفِينَةِ النَّجَاةِ
+الشَّيْخُ سَالِمُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ سُمَيْرٍ الْحَضْرَمِيُّ
+
+Mengenal penulis kitab Safinatun Najah:
+Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
+Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
+Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
+Beliau merantau dan berdakwah hingga ke Nusantara.
+Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #syekhsalimbinsumair
+
+TAG:
+penulis safinatun najah, syekh salim bin sumair, salim bin sumair al hadhrami, biografi ulama, سالم بن سمير الحضرمي, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-pengantar-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-pengantar-2: Mengenal Kitab Safinatun Najah (pengantar 2/2)
+
+### Instagram
+```
+Kenalan dulu dengan kitab Safinatun Najah 📖
+
+📖 Pengantar seri Safinatun Najah (2/2): Mengenal Kitab Safinatun Najah
+
+سَفِينَةُ النَّجَاةِ
+فِي أُصُولِ الدِّينِ وَالْفِقْهِ
+
+Mengenal kitab Safinatun Najah:
+Safinatun Najah berarti “perahu keselamatan”.
+Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.
+Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.
+Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
+Banyak dikaji para pemula di pesantren dan madrasah Nusantara.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah matan di seri ini: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#mengenalkitab #pesantren #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Kenalan dulu dengan kitab Safinatun Najah 📖
+
+📖 Pengantar seri Safinatun Najah (2/2): Mengenal Kitab Safinatun Najah
+
+Mengenal kitab Safinatun Najah:
+Safinatun Najah berarti “perahu keselamatan”.
+Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.
+Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.
+Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
+Banyak dikaji para pemula di pesantren dan madrasah Nusantara.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah matan di seri ini: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#mengenalkitab #pesantren #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Kenalan dulu dengan kitab Safinatun Najah 📖
+📖 Pengantar seri Safinatun Najah (2/2): Mengenal Kitab Safinatun Najah
+
+Mengenal kitab Safinatun Najah:
+Safinatun Najah berarti “perahu keselamatan”.
+Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.
+Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.
+Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
+Banyak dikaji para pemula di pesantren dan madrasah Nusantara.
+
+Simpan & bagikan 🤍
+
+#mengenalkitab #pesantren #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 131 huruf)
+```
+Kenalan dulu dengan kitab Safinatun Najah 📖
+
+📖 Pengantar seri Safinatun Najah (2/2): Mengenal Kitab Safinatun Najah
+
+#mengenalkitab
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Mengenal Kitab Safinatun Najah | Pengantar Seri Safinatun Najah 2/2 #Shorts
+
+DESKRIPSI:
+Kenalan dulu dengan kitab Safinatun Najah 📖
+
+Pengantar seri Safinatun Najah (سفينة النجاة) 2/2: Mengenal Kitab Safinatun Najah.
+Seri ini menampilkan teks Arab matan & terjemahnya, satu pembahasan per video.
+
+سَفِينَةُ النَّجَاةِ
+فِي أُصُولِ الدِّينِ وَالْفِقْهِ
+
+Mengenal kitab Safinatun Najah:
+Safinatun Najah berarti “perahu keselamatan”.
+Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.
+Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.
+Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
+Banyak dikaji para pemula di pesantren dan madrasah Nusantara.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #mengenalkitab
+
+TAG:
+kitab safinatun najah, mengenal safinatun najah, kitab fiqih dasar, kasyifatus saja, سفينة النجاة, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-pengantar-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
 ## Video safinah-01: Rukun Islam
 
 ### Instagram

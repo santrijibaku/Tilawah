@@ -55,6 +55,10 @@ TOPIK = {
            ["cara mensucikan najis", "cara menghilangkan najis", "najis anjing", "najis", "إزالة النجاسة", "thaharah"]),
     "21": ("Haid: paling sedikit, umumnya, paling lama 📖", ["haid", "fikihwanita", "thaharah", "belajarfikih"],
            ["darah haid", "masa haid", "lama haid", "fiqih wanita", "الحيض", "thaharah"]),
+    "pengantar-1": ("Siapa penulis kitab Safinatun Najah? 📖", ["syekhsalimbinsumair", "ulamanusantara", "biografiulama", "belajarfikih"],
+                    ["penulis safinatun najah", "syekh salim bin sumair", "salim bin sumair al hadhrami", "biografi ulama", "سالم بن سمير الحضرمي"]),
+    "pengantar-2": ("Kenalan dulu dengan kitab Safinatun Najah 📖", ["mengenalkitab", "pesantren", "fikihdasar", "belajarfikih"],
+                    ["kitab safinatun najah", "mengenal safinatun najah", "kitab fiqih dasar", "kasyifatus saja", "سفينة النجاة"]),
     "22": ("Udzur shalat ada dua. Ini teks matannya 📖", ["udzurshalat", "shalat", "fikihshalat", "belajarfikih"],
            ["udzur shalat", "tidur dan lupa shalat", "fiqih shalat", "أعذار الصلاة", "shalat"]),
     "23": ("Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖", ["syaratsahshalat", "shalat", "fikihshalat", "belajarfikih"],
@@ -144,14 +148,21 @@ for v in data:
     judul, topik, yt_topik = TOPIK[vid]
     awal = v.get("nomor_poin_awal", 1)
     bagian = f" (bagian {v['bagian']}/{v['jumlah_bagian']})" if v.get("bagian") else ""
-    rujukan = f"📖 Safinatun Najah no. {v['nomor']}{bagian}: {v['judul']}"
+    pg = v.get("pengantar")
+    if pg:
+        bagian = f" (pengantar {pg['ke']}/{pg['dari']})"
+    rujukan = (f"📖 Pengantar seri Safinatun Najah ({pg['ke']}/{pg['dari']}): {v['judul']}" if pg
+               else f"📖 Safinatun Najah no. {v['nomor']}{bagian}: {v['judul']}")
     no = (lambda i: "") if v.get("tanpa_nomor") else (lambda i: f"{awal + i}. ")
     arab = "\n".join(([rapi(v["arab"]["pembuka"])] if v["arab"]["pembuka"] else []) + [f"{no(i)}{rapi(a)}" for i, a in enumerate(v["arab"]["poin"])])
+    if pg:  # pengantar: tampilkan semua baris Arab (nama penulis / judul kitab)
+        arab = "\n".join(rapi(x) for x in [v["arab"]["fasal"], v["arab"]["pembuka"], *v["arab"]["poin"]] if x)
     arti = "\n".join(([rapi(v["terjemah"]["pembuka"])] if v["terjemah"]["pembuka"] else []) + [f"{no(i)}{rapi(p)}" for i, p in enumerate(v["terjemah"]["poin"])])
 
+    kredit = KREDIT.replace("Sumber:", "Kitab:").replace("Terjemah:", "Terjemah matan di seri ini:") if pg else KREDIT
     ig = (f"{judul}\n\n{rujukan}\n\n{arab}\n\n{arti}\n\n"
-          f"Simpan video ini & bagikan ke orang yang kamu sayang 🤍\n\n{KREDIT}\n\n{tagar(topik + UMUM)}")
-    fb = (f"{judul}\n\n{rujukan}\n\n{arti}\n\nBagikan, semoga jadi amal jariyah 🤍\n\n{KREDIT}\n\n"
+          f"Simpan video ini & bagikan ke orang yang kamu sayang 🤍\n\n{kredit}\n\n{tagar(topik + UMUM)}")
+    fb = (f"{judul}\n\n{rujukan}\n\n{arti}\n\nBagikan, semoga jadi amal jariyah 🤍\n\n{kredit}\n\n"
           f"{tagar(topik[:2] + ['safinatunnajah', 'fiqihsyafii', 'santrilangit'])}")
     tt = (f"{judul}\n{rujukan}\n\n{arti}\n\nSimpan & bagikan 🤍\n\n"
           f"{tagar(topik[:3] + ['safinatunnajah', 'kitabkuning', 'islam', 'fyp', 'dakwahislam'])}")
@@ -162,11 +173,15 @@ for v in data:
 
     # YouTube Shorts: judul maks. 100 huruf, tag maks. 500 huruf
     yt_judul = f"{v['judul']}{bagian} | Safinatun Najah no. {v['nomor']} | Teks Arab & Terjemah #Shorts"
+    if pg:
+        yt_judul = f"{v['judul']} | Pengantar Seri Safinatun Najah {pg['ke']}/{pg['dari']} #Shorts"
     if len(yt_judul) > 100:
         yt_judul = f"{v['judul']}{bagian} | Safinatun Najah no. {v['nomor']} #Shorts"
     if len(yt_judul) > 100:
         yt_judul = f"{v['judul']}{bagian} | Safinah {v['nomor']} #Shorts"
     assert len(yt_judul) <= 100, yt_judul
+    info = (f"Pengantar seri Safinatun Najah (سفينة النجاة) {pg['ke']}/{pg['dari']}: {v['judul']}.\n"
+            f"Seri ini menampilkan teks Arab matan & terjemahnya, satu pembahasan per video.\n\n") if pg else None
     yt_desk = (f"{judul}\n\nMatan Safinatun Najah (سفينة النجاة) no. {v['nomor']}{bagian}: {v['judul']}.\n"
                f"Bab {v['bab']} · {v['nama_bab']} · pembahasan {v['nomor_bab']}. Hanya teks matan: Arab & terjemah.\n\n"
                f"{arab}\n\n{arti}\n\n"
@@ -175,6 +190,9 @@ for v in data:
                f"🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)\n\n"
                f"Simpan & bagikan ke orang yang kamu sayang 🤍\nIkuti channel ini untuk pembahasan berikutnya.\n\n"
                f"#SafinatunNajah #FiqihSyafii #KitabKuning #{topik[0]}")
+    if pg:  # ganti baris "Matan ... no. / Bab ..." dengan keterangan pengantar
+        bagian_desk = yt_desk.split("\n\n", 2)
+        yt_desk = bagian_desk[0] + "\n\n" + info + bagian_desk[2]
     tag_yt = []
     for t in yt_topik + YT_UMUM:
         if len(", ".join(tag_yt + [t])) <= 480:
