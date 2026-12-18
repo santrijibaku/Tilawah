@@ -5306,18 +5306,18 @@
           },
           {
             "mulai": 36.28,
-            "selesai": 42.68,
+            "selesai": 42.61,
             "isi": "Abu Bakar lalu menjelaskan: \"Aku tahu Nabi ﷺ pernah *menyebut* Hafshah,",
             "lama_ucap": 5.78
           },
           {
-            "mulai": 42.68,
-            "selesai": 49.04,
+            "mulai": 42.62,
+            "selesai": 48.98,
             "isi": "",
             "bacaan_arab": true
           },
           {
-            "mulai": 49.04,
+            "mulai": 48.98,
             "selesai": 53.78,
             "isi": "dan aku *tidak akan membuka rahasia* Rasulullah ﷺ.\"",
             "lama_ucap": 4.26
@@ -5380,19 +5380,19 @@
         ],
         "rekaman": "narasi/hadist-31-elevenlabs/narasi-lengkap.mp3",
         "arab": {
-          "mulai": 43.08,
-          "selesai": 48.52,
+          "mulai": 42.97,
+          "selesai": 48.41,
           "kata": [
-            43.32,
-            43.72,
-            44.12,
-            44.84,
-            45.28,
-            45.72,
-            46.24,
-            46.6,
-            47.08,
-            47.56
+            43.21,
+            43.61,
+            44.01,
+            44.73,
+            45.17,
+            45.61,
+            46.13,
+            46.49,
+            46.97,
+            47.45
           ]
         }
       },
@@ -6491,18 +6491,18 @@
           },
           {
             "mulai": 29.14,
-            "selesai": 32.04,
+            "selesai": 31.99,
             "isi": "\"dan orang yang *bukan bagian* dari mereka?\"",
             "lama_ucap": 1.88
           },
           {
-            "mulai": 32.04,
-            "selesai": 40.3,
+            "mulai": 32.0,
+            "selesai": 40.26,
             "isi": "",
             "bacaan_arab": true
           },
           {
-            "mulai": 40.3,
+            "mulai": 40.26,
             "selesai": 47.01,
             "isi": "Beliau menjawab: \"Mereka ditelan semuanya, lalu *dibangkitkan sesuai niat* masing-masing.\"",
             "lama_ucap": 5.62
@@ -6550,16 +6550,16 @@
         ],
         "rekaman": "narasi/hadist-37-elevenlabs/narasi-lengkap.mp3",
         "arab": {
-          "mulai": 32.44,
-          "selesai": 39.8,
+          "mulai": 32.35,
+          "selesai": 39.71,
           "kata": [
-            32.6,
-            33.32,
-            34.6,
-            36.32,
-            37.04,
-            38.04,
-            38.52
+            32.51,
+            33.23,
+            34.51,
+            36.23,
+            36.95,
+            37.95,
+            38.43
           ]
         }
       },
@@ -6999,7 +6999,7 @@
             "jenis": "sabda",
             "mulai": 28.3,
             "selesai": 46.71,
-            "latar": "ruang_cahaya",
+            "latar": "mengadu_cahaya",
             "badge": "HR. Bukhari",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
@@ -7058,18 +7058,18 @@
           },
           {
             "mulai": 28.3,
-            "selesai": 34.33,
+            "selesai": 34.18,
             "isi": "Aku membawa perkara itu kepada *Rasulullah ﷺ.* Beliau bersabda:",
             "lama_ucap": 5.84
           },
           {
-            "mulai": 34.33,
-            "selesai": 40.19,
+            "mulai": 34.19,
+            "selesai": 40.05,
             "isi": "",
             "bacaan_arab": true
           },
           {
-            "mulai": 40.19,
+            "mulai": 40.05,
             "selesai": 43.19,
             "isi": "\"Bagimu *apa yang kamu niatkan*, wahai Yazid.\"",
             "lama_ucap": 2.93
@@ -7138,19 +7138,19 @@
         ],
         "rekaman": "narasi/hadist-40-elevenlabs/narasi-lengkap.mp3",
         "arab": {
-          "mulai": 34.73,
-          "selesai": 39.69,
+          "mulai": 34.54,
+          "selesai": 39.5,
           "kata": [
-            34.97,
-            35.29,
-            35.53,
-            36.09,
-            36.33,
-            37.53,
-            38.05,
-            38.37,
-            38.81,
-            38.97
+            34.78,
+            35.1,
+            35.34,
+            35.9,
+            36.14,
+            37.34,
+            37.86,
+            38.18,
+            38.62,
+            38.78
           ]
         }
       },

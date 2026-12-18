@@ -17,6 +17,21 @@ def durasi(f):
     out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)])
     return float(out)
 
+def titik_hening(f, t, mundur=0.8):
+    """Cari titik hening terakhir (<= t) agar awal kata berikutnya tidak ikut terpotong.
+    Catatan waktu kata dari ElevenLabs kadang terlambat 0,1-0,3 dtk."""
+    import math, struct
+    mulai = max(0.0, t - mundur)
+    raw = subprocess.check_output(["ffmpeg", "-v", "error", "-ss", str(mulai), "-t", str(t - mulai + 0.01), "-i", str(f),
+                                   "-ac", "1", "-ar", "8000", "-f", "s16le", "-"])
+    a = struct.unpack("<%dh" % (len(raw) // 2), raw)
+    blok = 80  # 10 ms
+    rms = [math.sqrt(sum(x * x for x in a[i:i + blok]) / max(1, len(a[i:i + blok]))) for i in range(0, len(a), blok)]
+    for i in range(len(rms) - 1, -1, -1):
+        if rms[i] < 60 and (i == 0 or rms[i - 1] < 60):
+            return round(mulai + i * blok / 8000, 3)
+    return t
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--nomor", type=int, required=True)
@@ -31,7 +46,7 @@ def main():
     assert "arab" not in v, "Bacaan Arab sudah disisipkan untuk hadist ini."
     q = info["sisip_sebelum"]
     t0 = v["teks"][q]["mulai"]           # 0.1 dtk sebelum terjemah sabda diucapkan
-    potong = round(t0 + 0.05, 3)
+    potong = titik_hening(narasi, round(t0 + 0.05, 3))
     lama_arab = durasi(arab)
     sisip = round(JEDA_AWAL + lama_arab + JEDA_AKHIR, 3)
 
@@ -48,6 +63,11 @@ def main():
         "-map", "[out]", "-c:a", "libmp3lame", "-q:a", "2", str(hasil),
     ])
 
+    # titik potong bisa sedikit lebih awal dari t0 (mencari hening): kalimat yang melewati potong diakhiri di potong
+    t0 = min(t0, potong)
+    for t in v["teks"]:
+        if t["mulai"] < potong < t["selesai"]:
+            t["selesai"] = round(potong - 0.01, 3)
     geser = lambda x: round(x + sisip, 2) if x >= potong else x
     def ubah(o, kunci):
         for k in kunci:

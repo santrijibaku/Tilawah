@@ -882,7 +882,7 @@ const PemandanganPintu: React.FC<{durasi: number; redup?: boolean; sorot?: numbe
 };
 
 // Ruangan dengan cahaya (Nabi ﷺ hanya ditandai cahaya; tanpa tokoh) — no. 686, 690
-const PemandanganRuangCahaya: React.FC<{durasi: number; redup?: boolean; malam?: boolean; cahaya?: boolean}> = ({durasi, redup, malam, cahaya = true}) => {
+const PemandanganRuangCahaya: React.FC<{durasi: number; redup?: boolean; malam?: boolean; cahaya?: boolean; isi?: React.ReactNode}> = ({durasi, redup, malam, cahaya = true, isi}) => {
   const f = useCurrentFrame();
   const denyut = 1 + Math.sin(f / 10) * 0.04;
   const kuat = interpolate(f, [0, 30], [0, 1], {extrapolateRight: 'clamp'});
@@ -911,6 +911,7 @@ const PemandanganRuangCahaya: React.FC<{durasi: number; redup?: boolean; malam?:
         <ellipse key={x} cx={x} cy={1160} rx={80} ry={36} fill="#3F6A6A" />
       ))}
       {malam ? <Lentera x={900} y={820} /> : <Kendi x={900} y={1070} skala={0.6} tuang={false} />}
+      {isi}
       {cahaya && (
         <ellipse cx={660} cy={900} rx={230 * denyut} ry={320 * denyut} fill="url(#nurRuang)" opacity={kuat} />
       )}
@@ -1092,6 +1093,12 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
       return <PemandanganRuangCahaya durasi={durasi} redup={redup} malam cahaya={false} />;
     case 'lapangan':
       return <PemandanganLapangan durasi={durasi} redup={redup} />;
+    case 'mengadu_cahaya':
+      // Yazid & Ma'n membawa perkara kepada Rasulullah ﷺ (beliau hanya cahaya)
+      return (
+        <PemandanganRuangCahaya durasi={durasi} redup={redup}
+          isi={<><Tokoh x={230} {...MAN} menunduk /><Tokoh x={410} {...YAZID} menunduk /></>} />
+      );
     case 'yazid_dinar':
       return <AdeganYazidDinar durasi={durasi} />;
     case 'titip_masjid':
