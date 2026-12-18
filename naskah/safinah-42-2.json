@@ -1,0 +1,37 @@
+{
+ "id": "42-2",
+ "nomor": 42,
+ "bagian": 2,
+ "jumlah_bagian": 4,
+ "nomor_poin_awal": 4,
+ "judul": "Syarat Makmum Mengikuti Imam",
+ "judul_arab": "شُرُوطُ الْقُدْوَةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:",
+  "poin": [
+   "وَلَا أُمِّيًّا",
+   "وَأَنْ لَا يَتَقَدَّمَ عَلَى إِمَامِهِ فِي الْمَوْقِفِ",
+   "وَأَنْ يَعْلَمَ انْتِقَالَاتِ إِمَامِهِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:",
+  "poin": [
+   "Seorang imam tidak buta huruf (harus baik bacaan Al Qur’annya).",
+   "Posisi makmum tidak melebihi tempat berdiri imam.",
+   "Makmum harus mengetahui perpindahan gerakan shalat imam."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Ejaan 'ma`mum', 'juma`t' dsb. diseragamkan (makmum, Jum’at)."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh dua: Syarat Makmum Mengikuti Imam. [short pause] Bagian dua. [long pause] Syarat-syarat makmum mengikuti imam ada sebelas, yaitu: [long pause] Empat. Seorang imam tidak buta huruf (harus baik bacaan Al Qur’annya). [long pause] Lima. Posisi makmum tidak melebihi tempat berdiri imam. [long pause] Enam. Makmum harus mengetahui perpindahan gerakan shalat imam. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ: وَلَا أُمِّيًّا. وَأَنْ لَا يَتَقَدَّمَ عَلَى إِمَامِهِ فِي الْمَوْقِفِ. وَأَنْ يَعْلَمَ انْتِقَالَاتِ إِمَامِهِ."
+}

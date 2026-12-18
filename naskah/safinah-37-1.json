@@ -1,0 +1,37 @@
+{
+ "id": "37-1",
+ "nomor": 37,
+ "bagian": 1,
+ "jumlah_bagian": 2,
+ "judul": "Rukun Shalat yang Diharuskan Thuma’ninah",
+ "judul_arab": "أَرْكَانُ الطُّمَأْنِينَةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "الْأَرْكَانُ الَّتِي تَلْزَمُ فِيهَا الطُّمَأْنِينَةُ أَرْبَعَةٌ:",
+  "poin": [
+   "الرُّكُوعُ",
+   "وَالِاعْتِدَالُ",
+   "وَالسُّجُودُ",
+   "وَالْجُلُوسُ بَيْنَ السَّجْدَتَيْنِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Rukun-rukun shalat yang diwajibkan mengerjakannya dengan thuma’ninah ada empat, yaitu:",
+  "poin": [
+   "Ketika ruku’.",
+   "Ketika i’tidal.",
+   "Ketika sujud.",
+   "Ketika duduk antara dua sujud."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh tujuh: Rukun Shalat yang Diharuskan Thuma’ninah. [short pause] Bagian satu. [long pause] Rukun-rukun shalat yang diwajibkan mengerjakannya dengan thuma’ninah ada empat, yaitu: [long pause] Satu. Ketika ruku’. [long pause] Dua. Ketika i’tidal. [long pause] Tiga. Ketika sujud. [long pause] Empat. Ketika duduk antara dua sujud. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. الْأَرْكَانُ الَّتِي تَلْزَمُ فِيهَا الطُّمَأْنِينَةُ أَرْبَعَةٌ: الرُّكُوعُ. وَالِاعْتِدَالُ. وَالسُّجُودُ. وَالْجُلُوسُ بَيْنَ السَّجْدَتَيْنِ."
+}

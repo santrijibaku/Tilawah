@@ -1,0 +1,33 @@
+{
+ "id": "45",
+ "nomor": 45,
+ "bagian": null,
+ "judul": "Syarat Sah Jamak Ta’khir",
+ "judul_arab": "شُرُوطُ جَمْعِ التَّأْخِيرِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ جَمْعِ التَّأْخِيرِ اثْنَانِ:",
+  "poin": [
+   "نِيَّةُ التَّأْخِيرِ وَقَدْ بَقِيَ مِنْ وَقْتِ الْأُولَى مَا يَسَعُهَا",
+   "وَدَوَامُ الْعُذْرِ إِلَى تَمَامِ الثَّانِيَةِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat sah jamak ta’khir ada dua, yaitu:",
+  "poin": [
+   "Niat ta’khir pada saat masih tersisa waktu shalat yang pertama sekedar lamanya waktu menyelesaikan shalat tersebut.",
+   "Udzurnya terus-menerus sampai selesai waktu shalat kedua."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Catatan kaki no. 5 (contoh maghrib-isya) dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh lima: Syarat Sah Jamak Ta’khir. [long pause] Syarat sah jamak ta’khir ada dua, yaitu: [long pause] Satu. Niat ta’khir pada saat masih tersisa waktu shalat yang pertama sekedar lamanya waktu menyelesaikan shalat tersebut. [long pause] Dua. Udzurnya terus-menerus sampai selesai waktu shalat kedua. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ جَمْعِ التَّأْخِيرِ اثْنَانِ: نِيَّةُ التَّأْخِيرِ وَقَدْ بَقِيَ مِنْ وَقْتِ الْأُولَى مَا يَسَعُهَا. وَدَوَامُ الْعُذْرِ إِلَى تَمَامِ الثَّانِيَةِ."
+}

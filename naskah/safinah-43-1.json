@@ -1,0 +1,39 @@
+{
+ "id": "43-1",
+ "nomor": 43,
+ "bagian": 1,
+ "jumlah_bagian": 2,
+ "judul": "Model Berjamaah yang Sah dan Tidak Sah",
+ "judul_arab": "صُوَرُ الْقُدْوَةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "صُوَرُ الْقُدْوَةِ تِسْعٌ، تَصِحُّ فِي خَمْسٍ:",
+  "poin": [
+   "قُدْوَةُ رَجُلٍ بِرَجُلٍ",
+   "وَقُدْوَةُ امْرَأَةٍ بِرَجُلٍ",
+   "وَقُدْوَةُ خُنْثَى بِرَجُلٍ",
+   "وَقُدْوَةُ امْرَأَةٍ بِخُنْثَى",
+   "وَقُدْوَةُ امْرَأَةٍ بِامْرَأَةٍ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Ada 9 model shalat berjamaah. Model berjamaah yang sah ada 5, yaitu:",
+  "poin": [
+   "Laki-laki mengikuti laki-laki.",
+   "Perempuan mengikuti laki-laki.",
+   "Banci mengikuti laki-laki.",
+   "Perempuan mengikuti banci.",
+   "Perempuan mengikuti perempuan."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh tiga: Model Berjamaah yang Sah dan Tidak Sah. [short pause] Bagian satu. [long pause] Ada 9 model shalat berjamaah. Model berjamaah yang sah ada 5, yaitu: [long pause] Satu. Laki-laki mengikuti laki-laki. [long pause] Dua. Perempuan mengikuti laki-laki. [long pause] Tiga. Banci mengikuti laki-laki. [long pause] Empat. Perempuan mengikuti banci. [long pause] Lima. Perempuan mengikuti perempuan. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. صُوَرُ الْقُدْوَةِ تِسْعٌ، تَصِحُّ فِي خَمْسٍ: قُدْوَةُ رَجُلٍ بِرَجُلٍ. وَقُدْوَةُ امْرَأَةٍ بِرَجُلٍ. وَقُدْوَةُ خُنْثَى بِرَجُلٍ. وَقُدْوَةُ امْرَأَةٍ بِخُنْثَى. وَقُدْوَةُ امْرَأَةٍ بِامْرَأَةٍ."
+}

@@ -1,0 +1,46 @@
+{
+ "id": "31-3",
+ "nomor": 31,
+ "bagian": 3,
+ "jumlah_bagian": 5,
+ "judul": "Tasydid pada Tasyahhud Akhir",
+ "judul_arab": "تَشْدِيدَاتُ التَّشَهُّدِ",
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "",
+  "poin": [
+   "عَلَيْكَ أَيُّهَا النَّبِيُّ: عَلَى الْيَاءِ، وَالنُّونِ، وَالْيَاءِ",
+   "وَرَحْمَةُ اللَّهِ: عَلَى لَامِ الْجَلَالَةِ",
+   "وَبَرَكَاتُهُ، السَّلَامُ: عَلَى السِّينِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "",
+  "poin": [
+   "8 & 9 & 10. “‘Alaika ayyuhan-nabiyyu”: di huruf “Ya’”, di huruf “Nun”, dan di huruf “Ya’”.",
+   "11. “Wa rahmatullah”: di “Lam” jalalah.",
+   "12. “Wa barakatuh, assalam”: di huruf “Sin”."
+  ],
+  "ucapan_poin": [
+   "Delapan, Sembilan dan sepuluh. “‘Alaika ayyuhan-nabiyyu”: di huruf “Ya’”, di huruf “Nun”, dan di huruf “Ya’”.",
+   "Sebelas. “Wa rahmatullah”: di “Lam” jalalah.",
+   "Dua belas. “Wa barakatuh, assalam”: di huruf “Sin”."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "PDF Arab baris 1 'على التاء والتاء' ditulis 'وَالْيَاءِ' (sesuai terjemah); baris 8 'السنن' ditulis 'السِّينِ'.",
+  "Ejaan Latin lafal tasyahud dirapikan (mis. 'A’laika ayyuhannabiyyu' -> '‘Alaika ayyuhan-nabiyyu').",
+  "Nomor ganda (mis. 1 & 2) mengikuti penomoran PDF; satu baris Arab memuat beberapa tasydid/anggota, jadi terjemah penerjemah untuk nomor-nomor itu digabung dalam satu baris (kata-katanya tetap).",
+  "Kalimat pembuka (21 tasydid) hanya di bagian 1 agar durasi < 59 detik; bagian ini langsung ke daftar."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Dua salah ketik Arab PDF diperbaiki (التاء->الياء, السنن->السين). Mohon dicek.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh satu: Tasydid pada Tasyahhud Akhir. [short pause] Bagian tiga. [long pause] Delapan, Sembilan dan sepuluh. ‘Alaika ayyuhan-nabiyyu: di huruf Ya’, di huruf Nun, dan di huruf Ya’. [long pause] Sebelas. Wa rahmatullah: di Lam jalalah. [long pause] Dua belas. Wa barakatuh, assalam: di huruf Sin. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. عَلَيْكَ أَيُّهَا النَّبِيُّ: عَلَى الْيَاءِ، وَالنُّونِ، وَالْيَاءِ. وَرَحْمَةُ اللَّهِ: عَلَى لَامِ الْجَلَالَةِ. وَبَرَكَاتُهُ، السَّلَامُ: عَلَى السِّينِ."
+}

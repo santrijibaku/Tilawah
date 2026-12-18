@@ -1,0 +1,40 @@
+{
+ "id": "23-2",
+ "nomor": 23,
+ "bagian": 2,
+ "jumlah_bagian": 5,
+ "nomor_poin_awal": 5,
+ "judul": "Syarat Sah Shalat",
+ "judul_arab": "شُرُوطُ الصَّلَاةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الصَّلَاةِ ثَمَانِيَةٌ:",
+  "poin": [
+   "وَدُخُولُ الْوَقْتِ",
+   "وَالْعِلْمُ بِفَرْضِيَّتِهَا",
+   "وَأَنْ لَا يَعْتَقِدَ فَرْضًا مِنْ فُرُوضِهَا سُنَّةً",
+   "وَاجْتِنَابُ الْمُبْطِلَاتِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat sah shalat ada delapan, yaitu:",
+  "poin": [
+   "Masuk waktu sholat.",
+   "Mengetahui rukun-rukun sholat.",
+   "Tidak meyakini bahwa di antara rukun-rukun sholat sebagai sunnah.",
+   "Menjauhi semua yang membatalkan sholat."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Salah ketik PDF 'rukun-rukan' ditulis 'rukun-rukun'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Poin 6: matan Arab 'وَالْعِلْمُ بِفَرْضِيَّتِهَا' (mengetahui kewajibannya), terjemah PDF 'Mengetahui rukun-rukun sholat'. Dibiarkan sesuai terjemah; mohon dicek ustadz.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh tiga: Syarat Sah Shalat. [short pause] Bagian dua. [long pause] Syarat sah shalat ada delapan, yaitu: [long pause] Lima. Masuk waktu sholat. [long pause] Enam. Mengetahui rukun-rukun sholat. [long pause] Tujuh. Tidak meyakini bahwa di antara rukun-rukun sholat sebagai sunnah. [long pause] Delapan. Menjauhi semua yang membatalkan sholat. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الصَّلَاةِ ثَمَانِيَةٌ: وَدُخُولُ الْوَقْتِ. وَالْعِلْمُ بِفَرْضِيَّتِهَا. وَأَنْ لَا يَعْتَقِدَ فَرْضًا مِنْ فُرُوضِهَا سُنَّةً. وَاجْتِنَابُ الْمُبْطِلَاتِ."
+}

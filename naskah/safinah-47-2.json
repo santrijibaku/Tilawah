@@ -1,0 +1,34 @@
+{
+ "id": "47-2",
+ "nomor": 47,
+ "bagian": 2,
+ "jumlah_bagian": 3,
+ "nomor_poin_awal": 3,
+ "judul": "Syarat Sah Shalat Jum’at",
+ "judul_arab": "شُرُوطُ الْجُمُعَةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْجُمُعَةِ سِتَّةٌ:",
+  "poin": [
+   "وَأَنْ تُصَلَّى جَمَاعَةً",
+   "وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat sah shalat Jum’at ada enam, yaitu:",
+  "poin": [
+   "Dilaksanakan secara berjamaah.",
+   "Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh tujuh: Syarat Sah Shalat Jum’at. [short pause] Bagian dua. [long pause] Syarat sah shalat Jum’at ada enam, yaitu: [long pause] Tiga. Dilaksanakan secara berjamaah. [long pause] Empat. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْجُمُعَةِ سِتَّةٌ: وَأَنْ تُصَلَّى جَمَاعَةً. وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ."
+}

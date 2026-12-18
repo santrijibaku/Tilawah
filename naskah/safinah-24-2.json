@@ -1,0 +1,39 @@
+{
+ "id": "24-2",
+ "nomor": 24,
+ "bagian": 2,
+ "jumlah_bagian": 4,
+ "nomor_poin_awal": 6,
+ "judul": "Rukun-rukun Shalat",
+ "judul_arab": "أَرْكَانُ الصَّلَاةِ",
+ "arab_tanpa_angka": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:",
+  "poin": [
+   "السَّادِسُ: الطُّمَأْنِينَةُ فِيهِ",
+   "السَّابِعُ: الِاعْتِدَالُ",
+   "الثَّامِنُ: الطُّمَأْنِينَةُ فِيهِ",
+   "التَّاسِعُ: السُّجُودُ مَرَّتَيْنِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Rukun sholat ada tujuh belas, yaitu:",
+  "poin": [
+   "Thuma’ninah (diam sejenak) waktu ruku’.",
+   "I’tidal (berdiri setelah ruku’).",
+   "Thuma’ninah (diam sejenak) waktu i’tidal.",
+   "Bersujud dua kali."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh empat: Rukun-rukun Shalat. [short pause] Bagian dua. [long pause] Rukun sholat ada tujuh belas, yaitu: [long pause] Enam. Thuma’ninah (diam sejenak) waktu ruku’. [long pause] Tujuh. I’tidal (berdiri setelah ruku’). [long pause] Delapan. Thuma’ninah (diam sejenak) waktu i’tidal. [long pause] Sembilan. Bersujud dua kali. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ: السَّادِسُ: الطُّمَأْنِينَةُ فِيهِ. السَّابِعُ: الِاعْتِدَالُ. الثَّامِنُ: الطُّمَأْنِينَةُ فِيهِ. التَّاسِعُ: السُّجُودُ مَرَّتَيْنِ."
+}

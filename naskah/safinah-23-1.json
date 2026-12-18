@@ -1,0 +1,37 @@
+{
+ "id": "23-1",
+ "nomor": 23,
+ "bagian": 1,
+ "jumlah_bagian": 5,
+ "judul": "Syarat Sah Shalat",
+ "judul_arab": "شُرُوطُ الصَّلَاةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الصَّلَاةِ ثَمَانِيَةٌ:",
+  "poin": [
+   "طَهَارَةُ الْحَدَثَيْنِ",
+   "وَالطَّهَارَةُ عَنِ النَّجَاسَةِ فِي الثَّوْبِ وَالْبَدَنِ وَالْمَكَانِ",
+   "وَسَتْرُ الْعَوْرَةِ",
+   "وَاسْتِقْبَالُ الْقِبْلَةِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat sah shalat ada delapan, yaitu:",
+  "poin": [
+   "Suci dari hadats besar dan kecil.",
+   "Suci pakaian, badan dan tempat dari najis.",
+   "Menutup aurat.",
+   "Menghadap kiblat."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh tiga: Syarat Sah Shalat. [short pause] Bagian satu. [long pause] Syarat sah shalat ada delapan, yaitu: [long pause] Satu. Suci dari hadats besar dan kecil. [long pause] Dua. Suci pakaian, badan dan tempat dari najis. [long pause] Tiga. Menutup aurat. [long pause] Empat. Menghadap kiblat. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الصَّلَاةِ ثَمَانِيَةٌ: طَهَارَةُ الْحَدَثَيْنِ. وَالطَّهَارَةُ عَنِ النَّجَاسَةِ فِي الثَّوْبِ وَالْبَدَنِ وَالْمَكَانِ. وَسَتْرُ الْعَوْرَةِ. وَاسْتِقْبَالُ الْقِبْلَةِ."
+}

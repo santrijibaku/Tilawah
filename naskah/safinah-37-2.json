@@ -1,0 +1,33 @@
+{
+ "id": "37-2",
+ "nomor": 37,
+ "bagian": 2,
+ "jumlah_bagian": 2,
+ "judul": "Rukun Shalat yang Diharuskan Thuma’ninah",
+ "judul_arab": "أَرْكَانُ الطُّمَأْنِينَةِ",
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "",
+  "poin": [
+   "الطُّمَأْنِينَةُ هِيَ: سُكُونٌ بَعْدَ حَرَكَةٍ، بِحَيْثُ يَسْتَقِرُّ كُلُّ عُضْوٍ مَحَلَّهُ بِقَدْرِ سُبْحَانَ اللَّهِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "",
+  "poin": [
+   "Thuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) sampai semua anggota badan tetap (tidak bergerak) dengan waktu kurang lebih seperti mengucapkan tasbih (subhanallah)."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "PDF Arab 'محلة' ditulis 'مَحَلَّهُ'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh tujuh: Rukun Shalat yang Diharuskan Thuma’ninah. [short pause] Bagian dua. [long pause] Thuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) sampai semua anggota badan tetap (tidak bergerak) dengan waktu kurang lebih seperti mengucapkan tasbih (subhanallah). [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. الطُّمَأْنِينَةُ هِيَ: سُكُونٌ بَعْدَ حَرَكَةٍ، بِحَيْثُ يَسْتَقِرُّ كُلُّ عُضْوٍ مَحَلَّهُ بِقَدْرِ سُبْحَانَ اللَّهِ."
+}

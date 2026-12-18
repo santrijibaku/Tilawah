@@ -1,0 +1,373 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.16,
+   "selesai": 8.4,
+   "kata": [
+    [
+     "Safinatun",
+     0.16,
+     0.88
+    ],
+    [
+     "Najah.",
+     0.92,
+     1.6
+    ],
+    [
+     "Pembahasan",
+     2.24,
+     2.8
+    ],
+    [
+     "ketiga",
+     2.88,
+     3.12
+    ],
+    [
+     "puluh",
+     3.2,
+     3.36
+    ],
+    [
+     "tujuh:",
+     3.44,
+     4.24
+    ],
+    [
+     "Rukun",
+     4.32,
+     4.56
+    ],
+    [
+     "Shalat",
+     4.64,
+     4.96
+    ],
+    [
+     "yang",
+     5.0,
+     5.04
+    ],
+    [
+     "Diharuskan",
+     5.12,
+     5.76
+    ],
+    [
+     "Thuma’ninah.",
+     6.0,
+     6.9
+    ],
+    [
+     "Bagian",
+     7.52,
+     7.84
+    ],
+    [
+     "satu.",
+     7.92,
+     8.4
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 10.0,
+   "selesai": 15.267,
+   "kata": [
+    [
+     "Rukun-rukun",
+     10.0,
+     10.48
+    ],
+    [
+     "shalat",
+     10.56,
+     10.8
+    ],
+    [
+     "yang",
+     10.88,
+     10.96
+    ],
+    [
+     "diwajibkan",
+     11.04,
+     11.6
+    ],
+    [
+     "mengerjakannya",
+     11.68,
+     12.32
+    ],
+    [
+     "dengan",
+     12.4,
+     12.64
+    ],
+    [
+     "thuma’ninah",
+     12.68,
+     13.52
+    ],
+    [
+     "ada",
+     13.6,
+     13.84
+    ],
+    [
+     "empat,",
+     13.96,
+     14.56
+    ],
+    [
+     "yaitu:",
+     14.6,
+     15.267
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 16.16,
+   "selesai": 17.84,
+   "kata": [
+    [
+     "Satu.",
+     16.16,
+     16.96
+    ],
+    [
+     "Ketika",
+     17.013,
+     17.28
+    ],
+    [
+     "ruku’.",
+     17.36,
+     17.84
+    ]
+   ]
+  },
+  {
+   "id": "poin2",
+   "mulai": 18.84,
+   "selesai": 20.88,
+   "kata": [
+    [
+     "Dua.",
+     18.84,
+     19.6
+    ],
+    [
+     "Ketika",
+     19.653,
+     20.0
+    ],
+    [
+     "i’tidal.",
+     20.08,
+     20.88
+    ]
+   ]
+  },
+  {
+   "id": "poin3",
+   "mulai": 21.76,
+   "selesai": 23.6,
+   "kata": [
+    [
+     "Tiga.",
+     21.76,
+     22.56
+    ],
+    [
+     "Ketika",
+     22.6,
+     22.96
+    ],
+    [
+     "sujud.",
+     23.04,
+     23.6
+    ]
+   ]
+  },
+  {
+   "id": "poin4",
+   "mulai": 24.446,
+   "selesai": 27.04,
+   "kata": [
+    [
+     "Empat.",
+     24.446,
+     25.12
+    ],
+    [
+     "Ketika",
+     25.173,
+     25.44
+    ],
+    [
+     "duduk",
+     25.52,
+     25.84
+    ],
+    [
+     "antara",
+     25.92,
+     26.24
+    ],
+    [
+     "dua",
+     26.32,
+     26.56
+    ],
+    [
+     "sujud.",
+     26.64,
+     27.04
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 28.126,
+   "selesai": 29.2,
+   "kata": [
+    [
+     "Simpan",
+     28.126,
+     28.32
+    ],
+    [
+     "video",
+     28.4,
+     28.64
+    ],
+    [
+     "ini,",
+     28.72,
+     29.2
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 29.76,
+   "selesai": 32.0,
+   "kata": [
+    [
+     "dan",
+     29.76,
+     29.84
+    ],
+    [
+     "bagikan",
+     29.92,
+     30.4
+    ],
+    [
+     "ke",
+     30.48,
+     30.56
+    ],
+    [
+     "orang",
+     30.64,
+     30.88
+    ],
+    [
+     "yang",
+     30.92,
+     30.96
+    ],
+    [
+     "kamu",
+     31.04,
+     31.2
+    ],
+    [
+     "sayang.",
+     31.28,
+     32.0
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 11.36,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0.0,
+    0.8
+   ],
+   [
+    "الْأَرْكَانُ",
+    1.36,
+    1.96
+   ],
+   [
+    "الَّتِي",
+    2.0,
+    2.32
+   ],
+   [
+    "تَلْزَمُ",
+    2.4,
+    2.88
+   ],
+   [
+    "فِيهَا",
+    2.96,
+    3.2
+   ],
+   [
+    "الطُّمَأْنِينَةُ",
+    3.28,
+    4.16
+   ],
+   [
+    "أَرْبَعَةٌ:",
+    4.24,
+    5.52
+   ],
+   [
+    "الرُّكُوعُ.",
+    5.6,
+    6.64
+   ],
+   [
+    "وَالِاعْتِدَالُ.",
+    6.68,
+    8.0
+   ],
+   [
+    "وَالسُّجُودُ.",
+    8.027,
+    9.2
+   ],
+   [
+    "وَالْجُلُوسُ",
+    9.24,
+    9.88
+   ],
+   [
+    "بَيْنَ",
+    9.92,
+    10.213
+   ],
+   [
+    "السَّجْدَتَيْنِ.",
+    10.267,
+    11.36
+   ]
+  ]
+ }
+}

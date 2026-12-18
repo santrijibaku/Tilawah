@@ -1,0 +1,31 @@
+{
+ "id": "25-1",
+ "nomor": 25,
+ "bagian": 1,
+ "jumlah_bagian": 4,
+ "judul": "Tata Cara Niat",
+ "judul_arab": "دَرَجَاتُ النِّيَّةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:",
+  "poin": [
+   "إِنْ كَانَتِ الصَّلَاةُ فَرْضًا وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ، وَالْفَرْضِيَّةِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Niat itu ada tiga derajat, yaitu:",
+  "poin": [
+   "Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh lima: Tata Cara Niat. [short pause] Bagian satu. [long pause] Niat itu ada tiga derajat, yaitu: [long pause] Satu. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. النِّيَّةُ ثَلَاثُ دَرَجَاتٍ: إِنْ كَانَتِ الصَّلَاةُ فَرْضًا وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ، وَالْفَرْضِيَّةِ."
+}

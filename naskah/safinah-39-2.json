@@ -1,0 +1,38 @@
+{
+ "id": "39-2",
+ "nomor": 39,
+ "bagian": 2,
+ "jumlah_bagian": 2,
+ "nomor_poin_awal": 5,
+ "judul": "Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh",
+ "judul_arab": "أَبْعَاضُ الصَّلَاةِ",
+ "judul_ucap": "Sunnah Ab’adh dalam Shalat",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "أَبْعَاضُ الصَّلَاةِ سَبْعَةٌ:",
+  "poin": [
+   "وَالْقُنُوتُ",
+   "وَقِيَامُهُ",
+   "وَالصَّلَاةُ وَالسَّلَامُ عَلَى النَّبِيِّ وَآلِهِ وَصَحْبِهِ فِيهِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Sunnah ab’adh ada enam, yaitu:",
+  "poin": [
+   "Doa qunut.",
+   "Berdiri untuk doa qunut.",
+   "Shalawat dan salam untuk Nabi Muhammad, keluarga dan sahabatnya ketika doa qunut."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Terjemah PDF 'Sunnah Ab'adh ada enam', tetapi daftar memuat 7 poin dan matan Arab PDF 'أبعاض الصلاة سبعة' (tujuh). Tidak diperbaiki; mohon diputuskan ustadz sebelum diunggah.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh sembilan: Sunnah Ab’adh dalam Shalat. [short pause] Bagian dua. [long pause] Sunnah ab’adh ada enam, yaitu: [long pause] Lima. Doa qunut. [long pause] Enam. Berdiri untuk doa qunut. [long pause] Tujuh. Shalawat dan salam untuk Nabi Muhammad, keluarga dan sahabatnya ketika doa qunut. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. أَبْعَاضُ الصَّلَاةِ سَبْعَةٌ: وَالْقُنُوتُ. وَقِيَامُهُ. وَالصَّلَاةُ وَالسَّلَامُ عَلَى النَّبِيِّ وَآلِهِ وَصَحْبِهِ فِيهِ."
+}

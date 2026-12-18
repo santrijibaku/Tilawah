@@ -1,0 +1,42 @@
+{
+ "id": "32",
+ "nomor": 32,
+ "bagian": null,
+ "judul": "Tasydid pada Ucapan Shalawat pada Tasyahhud",
+ "judul_arab": "تَشْدِيدَاتُ الصَّلَاةِ عَلَى النَّبِيِّ",
+ "judul_ucap": "Tasydid pada Ucapan Shalawat pada Tasyahhud",
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "تَشْدِيدَاتُ أَقَلِّ الصَّلَاةِ عَلَى النَّبِيِّ أَرْبَعٌ:",
+  "poin": [
+   "اللَّهُمَّ: عَلَى اللَّامِ وَالْمِيمِ",
+   "صَلِّ: عَلَى اللَّامِ",
+   "عَلَى مُحَمَّدٍ: عَلَى الْمِيمِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu:",
+  "poin": [
+   "1 & 2. “Lam” dan “Mim” di lafal “Allahumma”.",
+   "3. “Lam” di lafal “Shalli”.",
+   "4. “Mim” di lafal “Muhammad”."
+  ],
+  "ucapan_poin": [
+   "Satu dan dua. “Lam” dan “Mim” di lafal “Allahumma”.",
+   "Tiga. “Lam” di lafal “Shalli”.",
+   "Empat. “Mim” di lafal “Muhammad”."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Nomor ganda (mis. 1 & 2) mengikuti penomoran PDF; satu baris Arab memuat beberapa tasydid/anggota, jadi terjemah penerjemah untuk nomor-nomor itu digabung dalam satu baris (kata-katanya tetap)."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh dua: Tasydid pada Ucapan Shalawat pada Tasyahhud. [long pause] Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu: [long pause] Satu dan dua. Lam dan Mim di lafal Allahumma. [long pause] Tiga. Lam di lafal Shalli. [long pause] Empat. Mim di lafal Muhammad. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. تَشْدِيدَاتُ أَقَلِّ الصَّلَاةِ عَلَى النَّبِيِّ أَرْبَعٌ: اللَّهُمَّ: عَلَى اللَّامِ وَالْمِيمِ. صَلِّ: عَلَى اللَّامِ. عَلَى مُحَمَّدٍ: عَلَى الْمِيمِ."
+}

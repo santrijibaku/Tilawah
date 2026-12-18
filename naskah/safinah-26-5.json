@@ -1,0 +1,37 @@
+{
+ "id": "26-5",
+ "nomor": 26,
+ "bagian": 5,
+ "jumlah_bagian": 5,
+ "nomor_poin_awal": 14,
+ "judul": "Syarat Takbiratul Ihram",
+ "judul_arab": "شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:",
+  "poin": [
+   "وَإِيقَاعُهَا حَالَ الِاسْتِقْبَالِ",
+   "وَأَنْ لَا يُخِلَّ بِحَرْفٍ مِنْ حُرُوفِهَا",
+   "وَتَأْخِيرُ تَكْبِيرَةِ الْمَأْمُومِ عَنْ تَكْبِيرَةِ الْإِمَامِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat takbiratul ihram ada enam belas, yaitu:",
+  "poin": [
+   "Mengucapkan takbiratul ihram sambil menghadap kiblat.",
+   "Tidak salah dalam mengucapkan salah satu dari huruf kalimat tersebut.",
+   "Takbiratul ihram makmum harus dilakukan sesudah takbiratul ihram sang imam."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "PDF Arab menggabung poin 3 & 4 (وأن تكون بلفظ الجلالة ولفظ أكبر) dalam satu baris; di sini dipecah dua baris tanpa mengubah kata, agar sejajar dengan terjemah 3 dan 4. PDF Arab poin 9 'يريد' ditulis 'يَزِيدَ'. Salah ketik terjemah ('Diucakpkan', 'mentaysdidkan') dirapikan."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh enam: Syarat Takbiratul Ihram. [short pause] Bagian lima. [long pause] Syarat takbiratul ihram ada enam belas, yaitu: [long pause] Empat belas. Mengucapkan takbiratul ihram sambil menghadap kiblat. [long pause] Lima belas. Tidak salah dalam mengucapkan salah satu dari huruf kalimat tersebut. [long pause] Enam belas. Takbiratul ihram makmum harus dilakukan sesudah takbiratul ihram sang imam. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ: وَإِيقَاعُهَا حَالَ الِاسْتِقْبَالِ. وَأَنْ لَا يُخِلَّ بِحَرْفٍ مِنْ حُرُوفِهَا. وَتَأْخِيرُ تَكْبِيرَةِ الْمَأْمُومِ عَنْ تَكْبِيرَةِ الْإِمَامِ."
+}

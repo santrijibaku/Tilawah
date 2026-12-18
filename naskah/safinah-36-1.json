@@ -1,0 +1,37 @@
+{
+ "id": "36-1",
+ "nomor": 36,
+ "bagian": 1,
+ "jumlah_bagian": 2,
+ "judul": "Waktu-waktu Jeda saat Shalat",
+ "judul_arab": "سَكَتَاتُ الصَّلَاةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "سَكَتَاتُ الصَّلَاةِ سِتٌّ:",
+  "poin": [
+   "بَيْنَ تَكْبِيرَةِ الْإِحْرَامِ وَدُعَاءِ الِافْتِتَاحِ",
+   "وَبَيْنَ دُعَاءِ الِافْتِتَاحِ وَالتَّعَوُّذِ",
+   "وَبَيْنَ الْفَاتِحَةِ وَالتَّعَوُّذِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Tempat saktah pada waktu shalat ada enam tempat, yaitu:",
+  "poin": [
+   "Antara takbiratul ihram dan doa iftitah.",
+   "Antara doa iftitah dan ta’awudz.",
+   "Antara ta’awudz dan membaca Surat Al Fatihah."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Keterangan penerjemah '(berhenti sebagai jeda ... -pent.)' dibuang.",
+  "Baris Arab 3 mengikuti PDF: 'وبين الفاتحة والتعوذ'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh enam: Waktu-waktu Jeda saat Shalat. [short pause] Bagian satu. [long pause] Tempat saktah pada waktu shalat ada enam tempat, yaitu: [long pause] Satu. Antara takbiratul ihram dan doa iftitah. [long pause] Dua. Antara doa iftitah dan ta’awudz. [long pause] Tiga. Antara ta’awudz dan membaca Surat Al Fatihah. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. سَكَتَاتُ الصَّلَاةِ سِتٌّ: بَيْنَ تَكْبِيرَةِ الْإِحْرَامِ وَدُعَاءِ الِافْتِتَاحِ. وَبَيْنَ دُعَاءِ الِافْتِتَاحِ وَالتَّعَوُّذِ. وَبَيْنَ الْفَاتِحَةِ وَالتَّعَوُّذِ."
+}

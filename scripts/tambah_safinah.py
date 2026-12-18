@@ -31,7 +31,7 @@ def durasi(f):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]))
 
 
-def buat(spec):
+def buat(spec, jeda=JEDA):
     vid = spec["id"]
     folder = ROOT / f"public/narasi/safinah-{vid}"
     w = json.loads((folder / "waktu.json").read_text(encoding="utf-8"))
@@ -67,9 +67,11 @@ def buat(spec):
             potong.append(("diam", JEDA_PENUTUP))
             t += JEDA_PENUTUP
         elif nama != "bagikan":
-            potong.append(("diam", JEDA))
-            t += JEDA
+            potong.append(("diam", jeda))
+            t += jeda
     total = round(waktu["bagikan"]["selesai"] + EKOR, 2)
+    if total > MAKS and jeda > 0.3:
+        return buat(spec, 0.3)  # rapatkan jeda antar kalimat sebelum menyerah
     assert total <= MAKS, f"video {vid}: {total} dtk, lebih dari {MAKS}. Pecah jadi beberapa bagian."
 
     # gabungkan dengan ffmpeg

@@ -1,0 +1,33 @@
+{
+ "id": "34-5",
+ "nomor": 34,
+ "bagian": 5,
+ "jumlah_bagian": 5,
+ "judul": "Warna Mega (Syafaq)",
+ "judul_arab": "الْأَشْفَاقُ",
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "الْأَشْفَاقُ ثَلَاثَةٌ:",
+  "poin": [
+   "أَحْمَرُ، وَأَصْفَرُ، وَأَبْيَضُ. الْأَحْمَرُ: مَغْرِبٌ، وَالْأَصْفَرُ وَالْأَبْيَضُ: عِشَاءٌ. وَيُنْدَبُ تَأْخِيرُ صَلَاةِ الْعِشَاءِ إِلَى أَنْ يَغِيبَ الشَّفَقُ الْأَصْفَرُ وَالْأَبْيَضُ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Warna sinar matahari senja (mega) ada tiga, yaitu:",
+  "poin": [
+   "Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Sub-bagian PDF di bawah Waktu-waktu Shalat Wajib; judul video 'Warna Mega (Syafaq)' ditulis dari kalimat pembuka terjemah."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh empat: Warna Mega (Syafaq). [short pause] Bagian lima. [long pause] Warna sinar matahari senja (mega) ada tiga, yaitu: [long pause] Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. الْأَشْفَاقُ ثَلَاثَةٌ: أَحْمَرُ، وَأَصْفَرُ، وَأَبْيَضُ. الْأَحْمَرُ: مَغْرِبٌ، وَالْأَصْفَرُ وَالْأَبْيَضُ: عِشَاءٌ. وَيُنْدَبُ تَأْخِيرُ صَلَاةِ الْعِشَاءِ إِلَى أَنْ يَغِيبَ الشَّفَقُ الْأَصْفَرُ وَالْأَبْيَضُ."
+}

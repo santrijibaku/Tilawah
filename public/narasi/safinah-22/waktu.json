@@ -1,0 +1,214 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.16,
+   "selesai": 5.08,
+   "kata": [
+    [
+     "Safinatun",
+     0.16,
+     0.88
+    ],
+    [
+     "Najah.",
+     0.92,
+     1.56
+    ],
+    [
+     "Pembahasan",
+     2.32,
+     2.72
+    ],
+    [
+     "kedua",
+     2.8,
+     3.04
+    ],
+    [
+     "puluh",
+     3.12,
+     3.28
+    ],
+    [
+     "dua:",
+     3.36,
+     3.84
+    ],
+    [
+     "Udzur",
+     4.16,
+     4.48
+    ],
+    [
+     "Shalat.",
+     4.64,
+     5.08
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 6.0,
+   "selesai": 7.48,
+   "kata": [
+    [
+     "Udzur",
+     6.0,
+     6.24
+    ],
+    [
+     "shalat",
+     6.32,
+     6.72
+    ],
+    [
+     "ada",
+     6.88,
+     7.04
+    ],
+    [
+     "dua:",
+     7.12,
+     7.48
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 8.48,
+   "selesai": 9.88,
+   "kata": [
+    [
+     "Satu.",
+     8.48,
+     9.12
+    ],
+    [
+     "Tidur.",
+     9.36,
+     9.88
+    ]
+   ]
+  },
+  {
+   "id": "poin2",
+   "mulai": 10.853,
+   "selesai": 12.2,
+   "kata": [
+    [
+     "Dua.",
+     10.853,
+     11.52
+    ],
+    [
+     "Lupa.",
+     11.76,
+     12.2
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 13.2,
+   "selesai": 14.42,
+   "kata": [
+    [
+     "Simpan",
+     13.2,
+     13.52
+    ],
+    [
+     "video",
+     13.6,
+     13.92
+    ],
+    [
+     "ini,",
+     14.0,
+     14.42
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 15.12,
+   "selesai": 17.52,
+   "kata": [
+    [
+     "dan",
+     15.12,
+     15.28
+    ],
+    [
+     "bagikan",
+     15.36,
+     15.92
+    ],
+    [
+     "ke",
+     16.0,
+     16.08
+    ],
+    [
+     "orang",
+     16.16,
+     16.4
+    ],
+    [
+     "yang",
+     16.48,
+     16.56
+    ],
+    [
+     "kamu",
+     16.6,
+     16.8
+    ],
+    [
+     "sayang.",
+     16.88,
+     17.52
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 5.68,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0.0,
+    0.72
+   ],
+   [
+    "أَعْذَارُ",
+    1.28,
+    1.76
+   ],
+   [
+    "الصَّلَاةِ",
+    1.84,
+    2.293
+   ],
+   [
+    "اثْنَانِ:",
+    2.32,
+    3.36
+   ],
+   [
+    "النَّوْمُ.",
+    3.48,
+    4.48
+   ],
+   [
+    "وَالنِّسْيَانُ.",
+    4.52,
+    5.68
+   ]
+  ]
+ }
+}

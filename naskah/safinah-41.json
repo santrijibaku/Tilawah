@@ -1,0 +1,36 @@
+{
+ "id": "41",
+ "nomor": 41,
+ "bagian": null,
+ "judul": "Kapan Diwajibkan Berniat sebagai Imam Shalat?",
+ "judul_arab": "نِيَّةُ الْإِمَامَةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "الَّذِي يَلْزَمُ فِيهِ نِيَّةُ الْإِمَامَةِ أَرْبَعٌ:",
+  "poin": [
+   "الْجُمُعَةُ",
+   "وَالْمُعَادَةُ",
+   "وَالْمَنْذُورَةُ جَمَاعَةً",
+   "وَالْمُتَقَدِّمَةُ فِي الْمَطَرِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu:",
+  "poin": [
+   "Menjadi imam shalat Jum’at.",
+   "Menjadi imam dalam shalat i’adah (shalat yang diulang).",
+   "Menjadi imam shalat nadzar berjama’ah.",
+   "Menjadi imam shalat jamak taqdim dengan sebab hujan."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh satu: Kapan Diwajibkan Berniat sebagai Imam Shalat?. [long pause] Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu: [long pause] Satu. Menjadi imam shalat Jum’at. [long pause] Dua. Menjadi imam dalam shalat i’adah (shalat yang diulang). [long pause] Tiga. Menjadi imam shalat nadzar berjama’ah. [long pause] Empat. Menjadi imam shalat jamak taqdim dengan sebab hujan. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. الَّذِي يَلْزَمُ فِيهِ نِيَّةُ الْإِمَامَةِ أَرْبَعٌ: الْجُمُعَةُ. وَالْمُعَادَةُ. وَالْمَنْذُورَةُ جَمَاعَةً. وَالْمُتَقَدِّمَةُ فِي الْمَطَرِ."
+}

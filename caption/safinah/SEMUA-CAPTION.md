@@ -4669,3 +4669,8699 @@ PENGATURAN UPLOAD:
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
+
+## Video safinah-22: Udzur Shalat
+
+### Instagram
+```
+Udzur shalat ada dua. Ini teks matannya 📖
+
+📖 Safinatun Najah no. 22: Udzur Shalat
+
+أَعْذَارُ الصَّلَاةِ اثْنَانِ:
+1. النَّوْمُ
+2. وَالنِّسْيَانُ
+
+Udzur shalat ada dua:
+1. Tidur.
+2. Lupa.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#udzurshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Udzur shalat ada dua. Ini teks matannya 📖
+
+📖 Safinatun Najah no. 22: Udzur Shalat
+
+Udzur shalat ada dua:
+1. Tidur.
+2. Lupa.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#udzurshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Udzur shalat ada dua. Ini teks matannya 📖
+📖 Safinatun Najah no. 22: Udzur Shalat
+
+Udzur shalat ada dua:
+1. Tidur.
+2. Lupa.
+
+Simpan & bagikan 🤍
+
+#udzurshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 137 huruf)
+```
+Udzur shalat ada dua. Ini teks matannya 📖
+
+Udzur shalat ada dua:
+1. Tidur.
+2. Lupa.
+
+📖 Safinatun Najah no. 22: Udzur Shalat
+
+#udzurshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Udzur Shalat | Safinatun Najah no. 22 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Udzur shalat ada dua. Ini teks matannya 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 22: Udzur Shalat.
+Bab III · Shalat · pembahasan 1. Hanya teks matan: Arab & terjemah.
+
+أَعْذَارُ الصَّلَاةِ اثْنَانِ:
+1. النَّوْمُ
+2. وَالنِّسْيَانُ
+
+Udzur shalat ada dua:
+1. Tidur.
+2. Lupa.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #udzurshalat
+
+TAG:
+udzur shalat, tidur dan lupa shalat, fiqih shalat, أعذار الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-22-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-23-1: Syarat Sah Shalat (bagian 1/5)
+
+### Instagram
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 1/5): Syarat Sah Shalat
+
+شُرُوطُ الصَّلَاةِ ثَمَانِيَةٌ:
+1. طَهَارَةُ الْحَدَثَيْنِ
+2. وَالطَّهَارَةُ عَنِ النَّجَاسَةِ فِي الثَّوْبِ وَالْبَدَنِ وَالْمَكَانِ
+3. وَسَتْرُ الْعَوْرَةِ
+4. وَاسْتِقْبَالُ الْقِبْلَةِ
+
+Syarat sah shalat ada delapan, yaitu:
+1. Suci dari hadats besar dan kecil.
+2. Suci pakaian, badan dan tempat dari najis.
+3. Menutup aurat.
+4. Menghadap kiblat.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 1/5): Syarat Sah Shalat
+
+Syarat sah shalat ada delapan, yaitu:
+1. Suci dari hadats besar dan kecil.
+2. Suci pakaian, badan dan tempat dari najis.
+3. Menutup aurat.
+4. Menghadap kiblat.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+📖 Safinatun Najah no. 23 (bagian 1/5): Syarat Sah Shalat
+
+Syarat sah shalat ada delapan, yaitu:
+1. Suci dari hadats besar dan kecil.
+2. Suci pakaian, badan dan tempat dari najis.
+3. Menutup aurat.
+4. Menghadap kiblat.
+
+Simpan & bagikan 🤍
+
+#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 290 huruf)
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Syarat sah shalat ada delapan, yaitu:
+1. Suci dari hadats besar dan kecil.
+2. Suci pakaian, badan dan tempat dari najis.
+3. Menutup aurat.
+4. Menghadap kiblat.
+
+📖 Safinatun Najah no. 23 (bagian 1/5): Syarat Sah Shalat
+
+#syaratsahshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Shalat (bagian 1/5) | Safinatun Najah no. 23 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 23 (bagian 1/5): Syarat Sah Shalat.
+Bab III · Shalat · pembahasan 2. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الصَّلَاةِ ثَمَانِيَةٌ:
+1. طَهَارَةُ الْحَدَثَيْنِ
+2. وَالطَّهَارَةُ عَنِ النَّجَاسَةِ فِي الثَّوْبِ وَالْبَدَنِ وَالْمَكَانِ
+3. وَسَتْرُ الْعَوْرَةِ
+4. وَاسْتِقْبَالُ الْقِبْلَةِ
+
+Syarat sah shalat ada delapan, yaitu:
+1. Suci dari hadats besar dan kecil.
+2. Suci pakaian, badan dan tempat dari najis.
+3. Menutup aurat.
+4. Menghadap kiblat.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #syaratsahshalat
+
+TAG:
+syarat sah shalat, syarat shalat, fiqih shalat, شروط الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-23-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-23-2: Syarat Sah Shalat (bagian 2/5)
+
+### Instagram
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 2/5): Syarat Sah Shalat
+
+شُرُوطُ الصَّلَاةِ ثَمَانِيَةٌ:
+5. وَدُخُولُ الْوَقْتِ
+6. وَالْعِلْمُ بِفَرْضِيَّتِهَا
+7. وَأَنْ لَا يَعْتَقِدَ فَرْضًا مِنْ فُرُوضِهَا سُنَّةً
+8. وَاجْتِنَابُ الْمُبْطِلَاتِ
+
+Syarat sah shalat ada delapan, yaitu:
+5. Masuk waktu sholat.
+6. Mengetahui rukun-rukun sholat.
+7. Tidak meyakini bahwa di antara rukun-rukun sholat sebagai sunnah.
+8. Menjauhi semua yang membatalkan sholat.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 2/5): Syarat Sah Shalat
+
+Syarat sah shalat ada delapan, yaitu:
+5. Masuk waktu sholat.
+6. Mengetahui rukun-rukun sholat.
+7. Tidak meyakini bahwa di antara rukun-rukun sholat sebagai sunnah.
+8. Menjauhi semua yang membatalkan sholat.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+📖 Safinatun Najah no. 23 (bagian 2/5): Syarat Sah Shalat
+
+Syarat sah shalat ada delapan, yaitu:
+5. Masuk waktu sholat.
+6. Mengetahui rukun-rukun sholat.
+7. Tidak meyakini bahwa di antara rukun-rukun sholat sebagai sunnah.
+8. Menjauhi semua yang membatalkan sholat.
+
+Simpan & bagikan 🤍
+
+#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 337 huruf)
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Syarat sah shalat ada delapan, yaitu:
+5. Masuk waktu sholat.
+6. Mengetahui rukun-rukun sholat.
+7. Tidak meyakini bahwa di antara rukun-rukun sholat sebagai sunnah.
+8. Menjauhi semua yang membatalkan sholat.
+
+📖 Safinatun Najah no. 23 (bagian 2/5): Syarat Sah Shalat
+
+#syaratsahshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Shalat (bagian 2/5) | Safinatun Najah no. 23 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 23 (bagian 2/5): Syarat Sah Shalat.
+Bab III · Shalat · pembahasan 2. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الصَّلَاةِ ثَمَانِيَةٌ:
+5. وَدُخُولُ الْوَقْتِ
+6. وَالْعِلْمُ بِفَرْضِيَّتِهَا
+7. وَأَنْ لَا يَعْتَقِدَ فَرْضًا مِنْ فُرُوضِهَا سُنَّةً
+8. وَاجْتِنَابُ الْمُبْطِلَاتِ
+
+Syarat sah shalat ada delapan, yaitu:
+5. Masuk waktu sholat.
+6. Mengetahui rukun-rukun sholat.
+7. Tidak meyakini bahwa di antara rukun-rukun sholat sebagai sunnah.
+8. Menjauhi semua yang membatalkan sholat.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #syaratsahshalat
+
+TAG:
+syarat sah shalat, syarat shalat, fiqih shalat, شروط الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-23-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-23-3: Hadats Besar dan Hadats Kecil (bagian 3/5)
+
+### Instagram
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 3/5): Hadats Besar dan Hadats Kecil
+
+الْأَحْدَاثُ اثْنَانِ: أَصْغَرُ، وَأَكْبَرُ.
+فَالْأَصْغَرُ: مَا أَوْجَبَ الْوُضُوءَ، وَالْأَكْبَرُ: مَا أَوْجَبَ الْغُسْلَ
+
+Hadats ada dua macam, yaitu: hadats kecil dan hadats besar.
+Hadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu, sedangkan hadats besar adalah hadats yang mewajibkan seseorang untuk mandi.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 3/5): Hadats Besar dan Hadats Kecil
+
+Hadats ada dua macam, yaitu: hadats kecil dan hadats besar.
+Hadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu, sedangkan hadats besar adalah hadats yang mewajibkan seseorang untuk mandi.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+📖 Safinatun Najah no. 23 (bagian 3/5): Hadats Besar dan Hadats Kecil
+
+Hadats ada dua macam, yaitu: hadats kecil dan hadats besar.
+Hadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu, sedangkan hadats besar adalah hadats yang mewajibkan seseorang untuk mandi.
+
+Simpan & bagikan 🤍
+
+#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 347 huruf)
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Hadats ada dua macam, yaitu: hadats kecil dan hadats besar.
+Hadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu, sedangkan hadats besar adalah hadats yang mewajibkan seseorang untuk mandi.
+
+📖 Safinatun Najah no. 23 (bagian 3/5): Hadats Besar dan Hadats Kecil
+
+#syaratsahshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Hadats Besar dan Hadats Kecil (bagian 3/5) | Safinatun Najah no. 23 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 23 (bagian 3/5): Hadats Besar dan Hadats Kecil.
+Bab III · Shalat · pembahasan 2. Hanya teks matan: Arab & terjemah.
+
+الْأَحْدَاثُ اثْنَانِ: أَصْغَرُ، وَأَكْبَرُ.
+فَالْأَصْغَرُ: مَا أَوْجَبَ الْوُضُوءَ، وَالْأَكْبَرُ: مَا أَوْجَبَ الْغُسْلَ
+
+Hadats ada dua macam, yaitu: hadats kecil dan hadats besar.
+Hadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu, sedangkan hadats besar adalah hadats yang mewajibkan seseorang untuk mandi.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #syaratsahshalat
+
+TAG:
+syarat sah shalat, syarat shalat, fiqih shalat, شروط الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-23-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-23-4: Batasan Aurat Laki-laki dan Wanita (bagian 4/5)
+
+### Instagram
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 4/5): Batasan Aurat Laki-laki dan Wanita
+
+الْعَوْرَاتُ أَرْبَعٌ:
+1. عَوْرَةُ الرَّجُلِ مُطْلَقًا وَالْأَمَةِ فِي الصَّلَاةِ: مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ
+2. وَعَوْرَةُ الْحُرَّةِ فِي الصَّلَاةِ: جَمِيعُ بَدَنِهَا مَا سِوَى الْوَجْهِ وَالْكَفَّيْنِ
+
+Aurat ada empat macam, yaitu:
+1. Aurat semua laki-laki (merdeka atau budak) dan budak perempuan ketika sholat adalah antara pusar dan lutut.
+2. Aurat perempuan merdeka ketika sholat, yaitu seluruh badan kecuali muka dan telapak tangan.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 4/5): Batasan Aurat Laki-laki dan Wanita
+
+Aurat ada empat macam, yaitu:
+1. Aurat semua laki-laki (merdeka atau budak) dan budak perempuan ketika sholat adalah antara pusar dan lutut.
+2. Aurat perempuan merdeka ketika sholat, yaitu seluruh badan kecuali muka dan telapak tangan.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+📖 Safinatun Najah no. 23 (bagian 4/5): Batasan Aurat Laki-laki dan Wanita
+
+Aurat ada empat macam, yaitu:
+1. Aurat semua laki-laki (merdeka atau budak) dan budak perempuan ketika sholat adalah antara pusar dan lutut.
+2. Aurat perempuan merdeka ketika sholat, yaitu seluruh badan kecuali muka dan telapak tangan.
+
+Simpan & bagikan 🤍
+
+#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 383 huruf)
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Aurat ada empat macam, yaitu:
+1. Aurat semua laki-laki (merdeka atau budak) dan budak perempuan ketika sholat adalah antara pusar dan lutut.
+2. Aurat perempuan merdeka ketika sholat, yaitu seluruh badan kecuali muka dan telapak tangan.
+
+📖 Safinatun Najah no. 23 (bagian 4/5): Batasan Aurat Laki-laki dan Wanita
+
+#syaratsahshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Batasan Aurat Laki-laki dan Wanita (bagian 4/5) | Safinatun Najah no. 23 #Shorts
+
+DESKRIPSI:
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 23 (bagian 4/5): Batasan Aurat Laki-laki dan Wanita.
+Bab III · Shalat · pembahasan 2. Hanya teks matan: Arab & terjemah.
+
+الْعَوْرَاتُ أَرْبَعٌ:
+1. عَوْرَةُ الرَّجُلِ مُطْلَقًا وَالْأَمَةِ فِي الصَّلَاةِ: مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ
+2. وَعَوْرَةُ الْحُرَّةِ فِي الصَّلَاةِ: جَمِيعُ بَدَنِهَا مَا سِوَى الْوَجْهِ وَالْكَفَّيْنِ
+
+Aurat ada empat macam, yaitu:
+1. Aurat semua laki-laki (merdeka atau budak) dan budak perempuan ketika sholat adalah antara pusar dan lutut.
+2. Aurat perempuan merdeka ketika sholat, yaitu seluruh badan kecuali muka dan telapak tangan.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #syaratsahshalat
+
+TAG:
+syarat sah shalat, syarat shalat, fiqih shalat, شروط الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-23-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-23-5: Batasan Aurat Laki-laki dan Wanita (bagian 5/5)
+
+### Instagram
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 5/5): Batasan Aurat Laki-laki dan Wanita
+
+الْعَوْرَاتُ أَرْبَعٌ:
+3. وَعَوْرَةُ الْحُرَّةِ وَالْأَمَةِ عِنْدَ الْأَجَانِبِ: جَمِيعُ الْبَدَنِ
+4. وَعِنْدَ مَحَارِمِهِمَا وَالنِّسَاءِ: مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ
+
+Aurat ada empat macam, yaitu:
+3. Aurat perempuan merdeka dan budak terhadap laki-laki yang ajnabi (bukan mahram), yaitu seluruh badan.
+4. Aurat perempuan merdeka dan budak terhadap laki-laki mahramnya dan perempuan, yaitu antara pusar dan lutut.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+📖 Safinatun Najah no. 23 (bagian 5/5): Batasan Aurat Laki-laki dan Wanita
+
+Aurat ada empat macam, yaitu:
+3. Aurat perempuan merdeka dan budak terhadap laki-laki yang ajnabi (bukan mahram), yaitu seluruh badan.
+4. Aurat perempuan merdeka dan budak terhadap laki-laki mahramnya dan perempuan, yaitu antara pusar dan lutut.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+📖 Safinatun Najah no. 23 (bagian 5/5): Batasan Aurat Laki-laki dan Wanita
+
+Aurat ada empat macam, yaitu:
+3. Aurat perempuan merdeka dan budak terhadap laki-laki yang ajnabi (bukan mahram), yaitu seluruh badan.
+4. Aurat perempuan merdeka dan budak terhadap laki-laki mahramnya dan perempuan, yaitu antara pusar dan lutut.
+
+Simpan & bagikan 🤍
+
+#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 393 huruf)
+```
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Aurat ada empat macam, yaitu:
+3. Aurat perempuan merdeka dan budak terhadap laki-laki yang ajnabi (bukan mahram), yaitu seluruh badan.
+4. Aurat perempuan merdeka dan budak terhadap laki-laki mahramnya dan perempuan, yaitu antara pusar dan lutut.
+
+📖 Safinatun Najah no. 23 (bagian 5/5): Batasan Aurat Laki-laki dan Wanita
+
+#syaratsahshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Batasan Aurat Laki-laki dan Wanita (bagian 5/5) | Safinatun Najah no. 23 #Shorts
+
+DESKRIPSI:
+Syarat sah shalat ada delapan. Sudah tahu semuanya? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 23 (bagian 5/5): Batasan Aurat Laki-laki dan Wanita.
+Bab III · Shalat · pembahasan 2. Hanya teks matan: Arab & terjemah.
+
+الْعَوْرَاتُ أَرْبَعٌ:
+3. وَعَوْرَةُ الْحُرَّةِ وَالْأَمَةِ عِنْدَ الْأَجَانِبِ: جَمِيعُ الْبَدَنِ
+4. وَعِنْدَ مَحَارِمِهِمَا وَالنِّسَاءِ: مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ
+
+Aurat ada empat macam, yaitu:
+3. Aurat perempuan merdeka dan budak terhadap laki-laki yang ajnabi (bukan mahram), yaitu seluruh badan.
+4. Aurat perempuan merdeka dan budak terhadap laki-laki mahramnya dan perempuan, yaitu antara pusar dan lutut.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #syaratsahshalat
+
+TAG:
+syarat sah shalat, syarat shalat, fiqih shalat, شروط الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-23-5-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-24-1: Rukun-rukun Shalat (bagian 1/4)
+
+### Instagram
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+📖 Safinatun Najah no. 24 (bagian 1/4): Rukun-rukun Shalat
+
+أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:
+1. الْأَوَّلُ: النِّيَّةُ
+2. الثَّانِي: تَكْبِيرَةُ الْإِحْرَامِ
+3. الثَّالِثُ: الْقِيَامُ عَلَى الْقَادِرِ فِي الْفَرْضِ
+4. الرَّابِعُ: قِرَاءَةُ الْفَاتِحَةِ
+5. الْخَامِسُ: الرُّكُوعُ
+
+Rukun sholat ada tujuh belas, yaitu:
+1. Niat.
+2. Takbiratul ihram (mengucapkan “Allahu Akbar”).
+3. Berdiri bagi yang mampu pada shalat fardhu.
+4. Membaca Surat Al Fatihah.
+5. Ruku’.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukunshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+📖 Safinatun Najah no. 24 (bagian 1/4): Rukun-rukun Shalat
+
+Rukun sholat ada tujuh belas, yaitu:
+1. Niat.
+2. Takbiratul ihram (mengucapkan “Allahu Akbar”).
+3. Berdiri bagi yang mampu pada shalat fardhu.
+4. Membaca Surat Al Fatihah.
+5. Ruku’.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukunshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+📖 Safinatun Najah no. 24 (bagian 1/4): Rukun-rukun Shalat
+
+Rukun sholat ada tujuh belas, yaitu:
+1. Niat.
+2. Takbiratul ihram (mengucapkan “Allahu Akbar”).
+3. Berdiri bagi yang mampu pada shalat fardhu.
+4. Membaca Surat Al Fatihah.
+5. Ruku’.
+
+Simpan & bagikan 🤍
+
+#rukunshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 307 huruf)
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+Rukun sholat ada tujuh belas, yaitu:
+1. Niat.
+2. Takbiratul ihram (mengucapkan “Allahu Akbar”).
+3. Berdiri bagi yang mampu pada shalat fardhu.
+4. Membaca Surat Al Fatihah.
+5. Ruku’.
+
+📖 Safinatun Najah no. 24 (bagian 1/4): Rukun-rukun Shalat
+
+#rukunshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun-rukun Shalat (bagian 1/4) | Safinatun Najah no. 24 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 24 (bagian 1/4): Rukun-rukun Shalat.
+Bab III · Shalat · pembahasan 3. Hanya teks matan: Arab & terjemah.
+
+أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:
+1. الْأَوَّلُ: النِّيَّةُ
+2. الثَّانِي: تَكْبِيرَةُ الْإِحْرَامِ
+3. الثَّالِثُ: الْقِيَامُ عَلَى الْقَادِرِ فِي الْفَرْضِ
+4. الرَّابِعُ: قِرَاءَةُ الْفَاتِحَةِ
+5. الْخَامِسُ: الرُّكُوعُ
+
+Rukun sholat ada tujuh belas, yaitu:
+1. Niat.
+2. Takbiratul ihram (mengucapkan “Allahu Akbar”).
+3. Berdiri bagi yang mampu pada shalat fardhu.
+4. Membaca Surat Al Fatihah.
+5. Ruku’.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #rukunshalat
+
+TAG:
+rukun shalat, rukun shalat 17, fiqih shalat, أركان الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-24-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-24-2: Rukun-rukun Shalat (bagian 2/4)
+
+### Instagram
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+📖 Safinatun Najah no. 24 (bagian 2/4): Rukun-rukun Shalat
+
+أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:
+6. السَّادِسُ: الطُّمَأْنِينَةُ فِيهِ
+7. السَّابِعُ: الِاعْتِدَالُ
+8. الثَّامِنُ: الطُّمَأْنِينَةُ فِيهِ
+9. التَّاسِعُ: السُّجُودُ مَرَّتَيْنِ
+
+Rukun sholat ada tujuh belas, yaitu:
+6. Thuma’ninah (diam sejenak) waktu ruku’.
+7. I’tidal (berdiri setelah ruku’).
+8. Thuma’ninah (diam sejenak) waktu i’tidal.
+9. Bersujud dua kali.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukunshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+📖 Safinatun Najah no. 24 (bagian 2/4): Rukun-rukun Shalat
+
+Rukun sholat ada tujuh belas, yaitu:
+6. Thuma’ninah (diam sejenak) waktu ruku’.
+7. I’tidal (berdiri setelah ruku’).
+8. Thuma’ninah (diam sejenak) waktu i’tidal.
+9. Bersujud dua kali.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukunshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+📖 Safinatun Najah no. 24 (bagian 2/4): Rukun-rukun Shalat
+
+Rukun sholat ada tujuh belas, yaitu:
+6. Thuma’ninah (diam sejenak) waktu ruku’.
+7. I’tidal (berdiri setelah ruku’).
+8. Thuma’ninah (diam sejenak) waktu i’tidal.
+9. Bersujud dua kali.
+
+Simpan & bagikan 🤍
+
+#rukunshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 308 huruf)
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+Rukun sholat ada tujuh belas, yaitu:
+6. Thuma’ninah (diam sejenak) waktu ruku’.
+7. I’tidal (berdiri setelah ruku’).
+8. Thuma’ninah (diam sejenak) waktu i’tidal.
+9. Bersujud dua kali.
+
+📖 Safinatun Najah no. 24 (bagian 2/4): Rukun-rukun Shalat
+
+#rukunshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun-rukun Shalat (bagian 2/4) | Safinatun Najah no. 24 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 24 (bagian 2/4): Rukun-rukun Shalat.
+Bab III · Shalat · pembahasan 3. Hanya teks matan: Arab & terjemah.
+
+أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:
+6. السَّادِسُ: الطُّمَأْنِينَةُ فِيهِ
+7. السَّابِعُ: الِاعْتِدَالُ
+8. الثَّامِنُ: الطُّمَأْنِينَةُ فِيهِ
+9. التَّاسِعُ: السُّجُودُ مَرَّتَيْنِ
+
+Rukun sholat ada tujuh belas, yaitu:
+6. Thuma’ninah (diam sejenak) waktu ruku’.
+7. I’tidal (berdiri setelah ruku’).
+8. Thuma’ninah (diam sejenak) waktu i’tidal.
+9. Bersujud dua kali.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #rukunshalat
+
+TAG:
+rukun shalat, rukun shalat 17, fiqih shalat, أركان الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-24-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-24-3: Rukun-rukun Shalat (bagian 3/4)
+
+### Instagram
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+📖 Safinatun Najah no. 24 (bagian 3/4): Rukun-rukun Shalat
+
+أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:
+10. الْعَاشِرُ: الطُّمَأْنِينَةُ فِيهِ
+11. الْحَادِيَ عَشَرَ: الْجُلُوسُ بَيْنَ السَّجْدَتَيْنِ
+12. الثَّانِيَ عَشَرَ: الطُّمَأْنِينَةُ فِيهِ
+13. الثَّالِثَ عَشَرَ: التَّشَهُّدُ الْأَخِيرُ
+
+Rukun sholat ada tujuh belas, yaitu:
+10. Thuma’ninah (diam sejenak) waktu sujud.
+11. Duduk di antara dua sujud.
+12. Thuma’ninah (diam sejenak) ketika duduk.
+13. Tasyahud (tahiyyat) akhir.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukunshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+📖 Safinatun Najah no. 24 (bagian 3/4): Rukun-rukun Shalat
+
+Rukun sholat ada tujuh belas, yaitu:
+10. Thuma’ninah (diam sejenak) waktu sujud.
+11. Duduk di antara dua sujud.
+12. Thuma’ninah (diam sejenak) ketika duduk.
+13. Tasyahud (tahiyyat) akhir.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukunshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+📖 Safinatun Najah no. 24 (bagian 3/4): Rukun-rukun Shalat
+
+Rukun sholat ada tujuh belas, yaitu:
+10. Thuma’ninah (diam sejenak) waktu sujud.
+11. Duduk di antara dua sujud.
+12. Thuma’ninah (diam sejenak) ketika duduk.
+13. Tasyahud (tahiyyat) akhir.
+
+Simpan & bagikan 🤍
+
+#rukunshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 313 huruf)
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+Rukun sholat ada tujuh belas, yaitu:
+10. Thuma’ninah (diam sejenak) waktu sujud.
+11. Duduk di antara dua sujud.
+12. Thuma’ninah (diam sejenak) ketika duduk.
+13. Tasyahud (tahiyyat) akhir.
+
+📖 Safinatun Najah no. 24 (bagian 3/4): Rukun-rukun Shalat
+
+#rukunshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun-rukun Shalat (bagian 3/4) | Safinatun Najah no. 24 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 24 (bagian 3/4): Rukun-rukun Shalat.
+Bab III · Shalat · pembahasan 3. Hanya teks matan: Arab & terjemah.
+
+أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:
+10. الْعَاشِرُ: الطُّمَأْنِينَةُ فِيهِ
+11. الْحَادِيَ عَشَرَ: الْجُلُوسُ بَيْنَ السَّجْدَتَيْنِ
+12. الثَّانِيَ عَشَرَ: الطُّمَأْنِينَةُ فِيهِ
+13. الثَّالِثَ عَشَرَ: التَّشَهُّدُ الْأَخِيرُ
+
+Rukun sholat ada tujuh belas, yaitu:
+10. Thuma’ninah (diam sejenak) waktu sujud.
+11. Duduk di antara dua sujud.
+12. Thuma’ninah (diam sejenak) ketika duduk.
+13. Tasyahud (tahiyyat) akhir.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #rukunshalat
+
+TAG:
+rukun shalat, rukun shalat 17, fiqih shalat, أركان الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-24-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-24-4: Rukun-rukun Shalat (bagian 4/4)
+
+### Instagram
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+📖 Safinatun Najah no. 24 (bagian 4/4): Rukun-rukun Shalat
+
+أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:
+14. الرَّابِعَ عَشَرَ: الْقُعُودُ فِيهِ
+15. الْخَامِسَ عَشَرَ: الصَّلَاةُ عَلَى النَّبِيِّ فِيهِ
+16. السَّادِسَ عَشَرَ: السَّلَامُ
+17. السَّابِعَ عَشَرَ: التَّرْتِيبُ
+
+Rukun sholat ada tujuh belas, yaitu:
+14. Duduk di waktu tasyahud akhir.
+15. Bershalawat kepada Nabi ketika tasyahud akhir.
+16. Salam.
+17. Tertib (berurutan).
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukunshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+📖 Safinatun Najah no. 24 (bagian 4/4): Rukun-rukun Shalat
+
+Rukun sholat ada tujuh belas, yaitu:
+14. Duduk di waktu tasyahud akhir.
+15. Bershalawat kepada Nabi ketika tasyahud akhir.
+16. Salam.
+17. Tertib (berurutan).
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#rukunshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+📖 Safinatun Najah no. 24 (bagian 4/4): Rukun-rukun Shalat
+
+Rukun sholat ada tujuh belas, yaitu:
+14. Duduk di waktu tasyahud akhir.
+15. Bershalawat kepada Nabi ketika tasyahud akhir.
+16. Salam.
+17. Tertib (berurutan).
+
+Simpan & bagikan 🤍
+
+#rukunshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 283 huruf)
+```
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+Rukun sholat ada tujuh belas, yaitu:
+14. Duduk di waktu tasyahud akhir.
+15. Bershalawat kepada Nabi ketika tasyahud akhir.
+16. Salam.
+17. Tertib (berurutan).
+
+📖 Safinatun Najah no. 24 (bagian 4/4): Rukun-rukun Shalat
+
+#rukunshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun-rukun Shalat (bagian 4/4) | Safinatun Najah no. 24 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Rukun shalat ada tujuh belas. Simak teks matannya 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 24 (bagian 4/4): Rukun-rukun Shalat.
+Bab III · Shalat · pembahasan 3. Hanya teks matan: Arab & terjemah.
+
+أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:
+14. الرَّابِعَ عَشَرَ: الْقُعُودُ فِيهِ
+15. الْخَامِسَ عَشَرَ: الصَّلَاةُ عَلَى النَّبِيِّ فِيهِ
+16. السَّادِسَ عَشَرَ: السَّلَامُ
+17. السَّابِعَ عَشَرَ: التَّرْتِيبُ
+
+Rukun sholat ada tujuh belas, yaitu:
+14. Duduk di waktu tasyahud akhir.
+15. Bershalawat kepada Nabi ketika tasyahud akhir.
+16. Salam.
+17. Tertib (berurutan).
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #rukunshalat
+
+TAG:
+rukun shalat, rukun shalat 17, fiqih shalat, أركان الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-24-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-25-1: Tata Cara Niat (bagian 1/4)
+
+### Instagram
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 25 (bagian 1/4): Tata Cara Niat
+
+النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
+1. إِنْ كَانَتِ الصَّلَاةُ فَرْضًا وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ، وَالْفَرْضِيَّةِ
+
+Niat itu ada tiga derajat, yaitu:
+1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#niatshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 25 (bagian 1/4): Tata Cara Niat
+
+Niat itu ada tiga derajat, yaitu:
+1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+📖 Safinatun Najah no. 25 (bagian 1/4): Tata Cara Niat
+
+Niat itu ada tiga derajat, yaitu:
+1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+
+Simpan & bagikan 🤍
+
+#niatshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 268 huruf)
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+Niat itu ada tiga derajat, yaitu:
+1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+
+📖 Safinatun Najah no. 25 (bagian 1/4): Tata Cara Niat
+
+#niatshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tata Cara Niat (bagian 1/4) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 1/4): Tata Cara Niat.
+Bab III · Shalat · pembahasan 4. Hanya teks matan: Arab & terjemah.
+
+النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
+1. إِنْ كَانَتِ الصَّلَاةُ فَرْضًا وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ، وَالْفَرْضِيَّةِ
+
+Niat itu ada tiga derajat, yaitu:
+1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #niatshalat
+
+TAG:
+niat shalat, tata cara niat, fiqih shalat, النية في الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-25-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-25-2: Tata Cara Niat (bagian 2/4)
+
+### Instagram
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 25 (bagian 2/4): Tata Cara Niat
+
+النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
+2. وَإِنْ كَانَتْ نَافِلَةً مُؤَقَّتَةً كَرَاتِبَةٍ، أَوْ ذَاتَ سَبَبٍ، وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ
+
+Niat itu ada tiga derajat, yaitu:
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#niatshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 25 (bagian 2/4): Tata Cara Niat
+
+Niat itu ada tiga derajat, yaitu:
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+📖 Safinatun Najah no. 25 (bagian 2/4): Tata Cara Niat
+
+Niat itu ada tiga derajat, yaitu:
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+
+Simpan & bagikan 🤍
+
+#niatshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 343 huruf)
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+Niat itu ada tiga derajat, yaitu:
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+
+📖 Safinatun Najah no. 25 (bagian 2/4): Tata Cara Niat
+
+#niatshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tata Cara Niat (bagian 2/4) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 2/4): Tata Cara Niat.
+Bab III · Shalat · pembahasan 4. Hanya teks matan: Arab & terjemah.
+
+النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
+2. وَإِنْ كَانَتْ نَافِلَةً مُؤَقَّتَةً كَرَاتِبَةٍ، أَوْ ذَاتَ سَبَبٍ، وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ
+
+Niat itu ada tiga derajat, yaitu:
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #niatshalat
+
+TAG:
+niat shalat, tata cara niat, fiqih shalat, النية في الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-25-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-25-3: Tata Cara Niat (bagian 3/4)
+
+### Instagram
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 25 (bagian 3/4): Tata Cara Niat
+
+النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
+3. وَإِنْ كَانَتْ نَافِلَةً مُطْلَقَةً وَجَبَ قَصْدُ الْفِعْلِ فَقَطْ
+
+Niat itu ada tiga derajat, yaitu:
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#niatshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 25 (bagian 3/4): Tata Cara Niat
+
+Niat itu ada tiga derajat, yaitu:
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+📖 Safinatun Najah no. 25 (bagian 3/4): Tata Cara Niat
+
+Niat itu ada tiga derajat, yaitu:
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+
+Simpan & bagikan 🤍
+
+#niatshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 268 huruf)
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+Niat itu ada tiga derajat, yaitu:
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+
+📖 Safinatun Najah no. 25 (bagian 3/4): Tata Cara Niat
+
+#niatshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tata Cara Niat (bagian 3/4) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 3/4): Tata Cara Niat.
+Bab III · Shalat · pembahasan 4. Hanya teks matan: Arab & terjemah.
+
+النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
+3. وَإِنْ كَانَتْ نَافِلَةً مُطْلَقَةً وَجَبَ قَصْدُ الْفِعْلِ فَقَطْ
+
+Niat itu ada tiga derajat, yaitu:
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #niatshalat
+
+TAG:
+niat shalat, tata cara niat, fiqih shalat, النية في الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-25-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-25-4: Tata Cara Niat (bagian 4/4)
+
+### Instagram
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 25 (bagian 4/4): Tata Cara Niat
+
+الْفِعْلُ: أُصَلِّي، وَالتَّعْيِينُ: ظُهْرًا أَوْ عَصْرًا، وَالْفَرْضِيَّةُ: فَرْضًا
+
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#niatshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 25 (bagian 4/4): Tata Cara Niat
+
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+📖 Safinatun Najah no. 25 (bagian 4/4): Tata Cara Niat
+
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
+
+Simpan & bagikan 🤍
+
+#niatshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 312 huruf)
+```
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
+
+📖 Safinatun Najah no. 25 (bagian 4/4): Tata Cara Niat
+
+#niatshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tata Cara Niat (bagian 4/4) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Niat shalat ada tiga derajat. Ini teks matannya 🤍
+
+Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 4/4): Tata Cara Niat.
+Bab III · Shalat · pembahasan 4. Hanya teks matan: Arab & terjemah.
+
+الْفِعْلُ: أُصَلِّي، وَالتَّعْيِينُ: ظُهْرًا أَوْ عَصْرًا، وَالْفَرْضِيَّةُ: فَرْضًا
+
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #niatshalat
+
+TAG:
+niat shalat, tata cara niat, fiqih shalat, النية في الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-25-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-26-1: Syarat Takbiratul Ihram (bagian 1/5)
+
+### Instagram
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 1/5): Syarat Takbiratul Ihram
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+1. أَنْ تَقَعَ حَالَةَ الْقِيَامِ فِي الْفَرْضِ
+2. وَأَنْ تَكُونَ بِالْعَرَبِيَّةِ
+3. وَأَنْ تَكُونَ بِلَفْظِ الْجَلَالَةِ
+4. وَلَفْظِ أَكْبَرُ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+1. Dilakukan dalam keadaan berdiri jika shalat fardhu.
+2. Diucapkan dengan bahasa Arab.
+3. Menggunakan lafal “Allah”.
+4. Menggunakan lafal “Akbar”.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 1/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+1. Dilakukan dalam keadaan berdiri jika shalat fardhu.
+2. Diucapkan dengan bahasa Arab.
+3. Menggunakan lafal “Allah”.
+4. Menggunakan lafal “Akbar”.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat takbiratul ihram ada enam belas 📖
+📖 Safinatun Najah no. 26 (bagian 1/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+1. Dilakukan dalam keadaan berdiri jika shalat fardhu.
+2. Diucapkan dengan bahasa Arab.
+3. Menggunakan lafal “Allah”.
+4. Menggunakan lafal “Akbar”.
+
+Simpan & bagikan 🤍
+
+#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 318 huruf)
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+1. Dilakukan dalam keadaan berdiri jika shalat fardhu.
+2. Diucapkan dengan bahasa Arab.
+3. Menggunakan lafal “Allah”.
+4. Menggunakan lafal “Akbar”.
+
+📖 Safinatun Najah no. 26 (bagian 1/5): Syarat Takbiratul Ihram
+
+#takbiratulihram
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Takbiratul Ihram (bagian 1/5) | Safinatun Najah no. 26 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat takbiratul ihram ada enam belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 26 (bagian 1/5): Syarat Takbiratul Ihram.
+Bab III · Shalat · pembahasan 5. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+1. أَنْ تَقَعَ حَالَةَ الْقِيَامِ فِي الْفَرْضِ
+2. وَأَنْ تَكُونَ بِالْعَرَبِيَّةِ
+3. وَأَنْ تَكُونَ بِلَفْظِ الْجَلَالَةِ
+4. وَلَفْظِ أَكْبَرُ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+1. Dilakukan dalam keadaan berdiri jika shalat fardhu.
+2. Diucapkan dengan bahasa Arab.
+3. Menggunakan lafal “Allah”.
+4. Menggunakan lafal “Akbar”.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #takbiratulihram
+
+TAG:
+takbiratul ihram, syarat takbiratul ihram, fiqih shalat, تكبيرة الإحرام, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-26-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-26-2: Syarat Takbiratul Ihram (bagian 2/5)
+
+### Instagram
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 2/5): Syarat Takbiratul Ihram
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+5. وَالتَّرْتِيبُ بَيْنَ اللَّفْظَيْنِ
+6. وَأَنْ لَا يَمُدَّ هَمْزَةَ الْجَلَالَةِ
+7. وَعَدَمُ مَدِّ بَاءِ أَكْبَرُ
+8. وَأَنْ لَا يُشَدِّدَ الْبَاءَ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+5. Berurutan antara dua lafal tersebut.
+6. Tidak memanjangkan huruf “Hamzah” dari lafal “Allah”.
+7. Tidak memanjangkan huruf “Ba” dari lafal “Akbar”.
+8. Tidak mentasydidkan huruf “Ba” tersebut.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 2/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+5. Berurutan antara dua lafal tersebut.
+6. Tidak memanjangkan huruf “Hamzah” dari lafal “Allah”.
+7. Tidak memanjangkan huruf “Ba” dari lafal “Akbar”.
+8. Tidak mentasydidkan huruf “Ba” tersebut.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat takbiratul ihram ada enam belas 📖
+📖 Safinatun Najah no. 26 (bagian 2/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+5. Berurutan antara dua lafal tersebut.
+6. Tidak memanjangkan huruf “Hamzah” dari lafal “Allah”.
+7. Tidak memanjangkan huruf “Ba” dari lafal “Akbar”.
+8. Tidak mentasydidkan huruf “Ba” tersebut.
+
+Simpan & bagikan 🤍
+
+#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 364 huruf)
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+5. Berurutan antara dua lafal tersebut.
+6. Tidak memanjangkan huruf “Hamzah” dari lafal “Allah”.
+7. Tidak memanjangkan huruf “Ba” dari lafal “Akbar”.
+8. Tidak mentasydidkan huruf “Ba” tersebut.
+
+📖 Safinatun Najah no. 26 (bagian 2/5): Syarat Takbiratul Ihram
+
+#takbiratulihram
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Takbiratul Ihram (bagian 2/5) | Safinatun Najah no. 26 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat takbiratul ihram ada enam belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 26 (bagian 2/5): Syarat Takbiratul Ihram.
+Bab III · Shalat · pembahasan 5. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+5. وَالتَّرْتِيبُ بَيْنَ اللَّفْظَيْنِ
+6. وَأَنْ لَا يَمُدَّ هَمْزَةَ الْجَلَالَةِ
+7. وَعَدَمُ مَدِّ بَاءِ أَكْبَرُ
+8. وَأَنْ لَا يُشَدِّدَ الْبَاءَ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+5. Berurutan antara dua lafal tersebut.
+6. Tidak memanjangkan huruf “Hamzah” dari lafal “Allah”.
+7. Tidak memanjangkan huruf “Ba” dari lafal “Akbar”.
+8. Tidak mentasydidkan huruf “Ba” tersebut.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #takbiratulihram
+
+TAG:
+takbiratul ihram, syarat takbiratul ihram, fiqih shalat, تكبيرة الإحرام, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-26-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-26-3: Syarat Takbiratul Ihram (bagian 3/5)
+
+### Instagram
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 3/5): Syarat Takbiratul Ihram
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+9. وَأَنْ لَا يَزِيدَ وَاوًا سَاكِنَةً، أَوْ مُتَحَرِّكَةً بَيْنَ الْكَلِمَتَيْنِ
+10. وَأَنْ لَا يَزِيدَ وَاوًا قَبْلَ الْجَلَالَةِ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+9. Tidak menambahkan huruf “Waw berharakat” atau “waw sukun” di antara dua lafal tersebut.
+10. Tidak menambah huruf “Waw” sebelum lafal “Allah”.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 3/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+9. Tidak menambahkan huruf “Waw berharakat” atau “waw sukun” di antara dua lafal tersebut.
+10. Tidak menambah huruf “Waw” sebelum lafal “Allah”.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat takbiratul ihram ada enam belas 📖
+📖 Safinatun Najah no. 26 (bagian 3/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+9. Tidak menambahkan huruf “Waw berharakat” atau “waw sukun” di antara dua lafal tersebut.
+10. Tidak menambah huruf “Waw” sebelum lafal “Allah”.
+
+Simpan & bagikan 🤍
+
+#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 315 huruf)
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+9. Tidak menambahkan huruf “Waw berharakat” atau “waw sukun” di antara dua lafal tersebut.
+10. Tidak menambah huruf “Waw” sebelum lafal “Allah”.
+
+📖 Safinatun Najah no. 26 (bagian 3/5): Syarat Takbiratul Ihram
+
+#takbiratulihram
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Takbiratul Ihram (bagian 3/5) | Safinatun Najah no. 26 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat takbiratul ihram ada enam belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 26 (bagian 3/5): Syarat Takbiratul Ihram.
+Bab III · Shalat · pembahasan 5. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+9. وَأَنْ لَا يَزِيدَ وَاوًا سَاكِنَةً، أَوْ مُتَحَرِّكَةً بَيْنَ الْكَلِمَتَيْنِ
+10. وَأَنْ لَا يَزِيدَ وَاوًا قَبْلَ الْجَلَالَةِ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+9. Tidak menambahkan huruf “Waw berharakat” atau “waw sukun” di antara dua lafal tersebut.
+10. Tidak menambah huruf “Waw” sebelum lafal “Allah”.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #takbiratulihram
+
+TAG:
+takbiratul ihram, syarat takbiratul ihram, fiqih shalat, تكبيرة الإحرام, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-26-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-26-4: Syarat Takbiratul Ihram (bagian 4/5)
+
+### Instagram
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 4/5): Syarat Takbiratul Ihram
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+11. وَأَنْ لَا يَقِفَ بَيْنَ كَلِمَتَيِ التَّكْبِيرِ وَقْفَةً طَوِيلَةً وَلَا قَصِيرَةً
+12. وَأَنْ يُسْمِعَ نَفْسَهُ جَمِيعَ حُرُوفِهَا
+13. وَدُخُولُ الْوَقْتِ فِي الْمُؤَقَّتِ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+11. Tidak berhenti antara dua kata tersebut, baik lama maupun sebentar.
+12. Ucapan “Allahu Akbar” dapat didengar oleh dirinya sendiri.
+13. Masuk waktu sholat jika shalat tersebut memiliki waktu tertentu.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 4/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+11. Tidak berhenti antara dua kata tersebut, baik lama maupun sebentar.
+12. Ucapan “Allahu Akbar” dapat didengar oleh dirinya sendiri.
+13. Masuk waktu sholat jika shalat tersebut memiliki waktu tertentu.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat takbiratul ihram ada enam belas 📖
+📖 Safinatun Najah no. 26 (bagian 4/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+11. Tidak berhenti antara dua kata tersebut, baik lama maupun sebentar.
+12. Ucapan “Allahu Akbar” dapat didengar oleh dirinya sendiri.
+13. Masuk waktu sholat jika shalat tersebut memiliki waktu tertentu.
+
+Simpan & bagikan 🤍
+
+#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 374 huruf)
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+11. Tidak berhenti antara dua kata tersebut, baik lama maupun sebentar.
+12. Ucapan “Allahu Akbar” dapat didengar oleh dirinya sendiri.
+13. Masuk waktu sholat jika shalat tersebut memiliki waktu tertentu.
+
+📖 Safinatun Najah no. 26 (bagian 4/5): Syarat Takbiratul Ihram
+
+#takbiratulihram
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Takbiratul Ihram (bagian 4/5) | Safinatun Najah no. 26 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat takbiratul ihram ada enam belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 26 (bagian 4/5): Syarat Takbiratul Ihram.
+Bab III · Shalat · pembahasan 5. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+11. وَأَنْ لَا يَقِفَ بَيْنَ كَلِمَتَيِ التَّكْبِيرِ وَقْفَةً طَوِيلَةً وَلَا قَصِيرَةً
+12. وَأَنْ يُسْمِعَ نَفْسَهُ جَمِيعَ حُرُوفِهَا
+13. وَدُخُولُ الْوَقْتِ فِي الْمُؤَقَّتِ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+11. Tidak berhenti antara dua kata tersebut, baik lama maupun sebentar.
+12. Ucapan “Allahu Akbar” dapat didengar oleh dirinya sendiri.
+13. Masuk waktu sholat jika shalat tersebut memiliki waktu tertentu.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #takbiratulihram
+
+TAG:
+takbiratul ihram, syarat takbiratul ihram, fiqih shalat, تكبيرة الإحرام, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-26-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-26-5: Syarat Takbiratul Ihram (bagian 5/5)
+
+### Instagram
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 5/5): Syarat Takbiratul Ihram
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+14. وَإِيقَاعُهَا حَالَ الِاسْتِقْبَالِ
+15. وَأَنْ لَا يُخِلَّ بِحَرْفٍ مِنْ حُرُوفِهَا
+16. وَتَأْخِيرُ تَكْبِيرَةِ الْمَأْمُومِ عَنْ تَكْبِيرَةِ الْإِمَامِ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+14. Mengucapkan takbiratul ihram sambil menghadap kiblat.
+15. Tidak salah dalam mengucapkan salah satu dari huruf kalimat tersebut.
+16. Takbiratul ihram makmum harus dilakukan sesudah takbiratul ihram sang imam.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+📖 Safinatun Najah no. 26 (bagian 5/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+14. Mengucapkan takbiratul ihram sambil menghadap kiblat.
+15. Tidak salah dalam mengucapkan salah satu dari huruf kalimat tersebut.
+16. Takbiratul ihram makmum harus dilakukan sesudah takbiratul ihram sang imam.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat takbiratul ihram ada enam belas 📖
+📖 Safinatun Najah no. 26 (bagian 5/5): Syarat Takbiratul Ihram
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+14. Mengucapkan takbiratul ihram sambil menghadap kiblat.
+15. Tidak salah dalam mengucapkan salah satu dari huruf kalimat tersebut.
+16. Takbiratul ihram makmum harus dilakukan sesudah takbiratul ihram sang imam.
+
+Simpan & bagikan 🤍
+
+#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 382 huruf)
+```
+Syarat takbiratul ihram ada enam belas 📖
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+14. Mengucapkan takbiratul ihram sambil menghadap kiblat.
+15. Tidak salah dalam mengucapkan salah satu dari huruf kalimat tersebut.
+16. Takbiratul ihram makmum harus dilakukan sesudah takbiratul ihram sang imam.
+
+📖 Safinatun Najah no. 26 (bagian 5/5): Syarat Takbiratul Ihram
+
+#takbiratulihram
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Takbiratul Ihram (bagian 5/5) | Safinatun Najah no. 26 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat takbiratul ihram ada enam belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 26 (bagian 5/5): Syarat Takbiratul Ihram.
+Bab III · Shalat · pembahasan 5. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:
+14. وَإِيقَاعُهَا حَالَ الِاسْتِقْبَالِ
+15. وَأَنْ لَا يُخِلَّ بِحَرْفٍ مِنْ حُرُوفِهَا
+16. وَتَأْخِيرُ تَكْبِيرَةِ الْمَأْمُومِ عَنْ تَكْبِيرَةِ الْإِمَامِ
+
+Syarat takbiratul ihram ada enam belas, yaitu:
+14. Mengucapkan takbiratul ihram sambil menghadap kiblat.
+15. Tidak salah dalam mengucapkan salah satu dari huruf kalimat tersebut.
+16. Takbiratul ihram makmum harus dilakukan sesudah takbiratul ihram sang imam.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #takbiratulihram
+
+TAG:
+takbiratul ihram, syarat takbiratul ihram, fiqih shalat, تكبيرة الإحرام, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-26-5-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-27-1: Syarat Sah Membaca Surat Al Fatihah (bagian 1/4)
+
+### Instagram
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+📖 Safinatun Najah no. 27 (bagian 1/4): Syarat Sah Membaca Surat Al Fatihah
+
+شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ:
+1. التَّرْتِيبُ
+2. وَالْمُوَالَاةُ
+3. وَمُرَاعَاةُ حُرُوفِهَا
+4. وَمُرَاعَاةُ تَشْدِيدَاتِهَا
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+1. Tertib (sesuai urutan ayatnya).
+2. Terus-menerus (tanpa terputus oleh perbuatan lain).
+3. Memperhatikan huruf-hurufnya (makhraj) serta tempat-tempat tasydid.
+4. Memperhatikan tasydid-tasydidnya.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+📖 Safinatun Najah no. 27 (bagian 1/4): Syarat Sah Membaca Surat Al Fatihah
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+1. Tertib (sesuai urutan ayatnya).
+2. Terus-menerus (tanpa terputus oleh perbuatan lain).
+3. Memperhatikan huruf-hurufnya (makhraj) serta tempat-tempat tasydid.
+4. Memperhatikan tasydid-tasydidnya.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+📖 Safinatun Najah no. 27 (bagian 1/4): Syarat Sah Membaca Surat Al Fatihah
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+1. Tertib (sesuai urutan ayatnya).
+2. Terus-menerus (tanpa terputus oleh perbuatan lain).
+3. Memperhatikan huruf-hurufnya (makhraj) serta tempat-tempat tasydid.
+4. Memperhatikan tasydid-tasydidnya.
+
+Simpan & bagikan 🤍
+
+#alfatihah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 398 huruf)
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+1. Tertib (sesuai urutan ayatnya).
+2. Terus-menerus (tanpa terputus oleh perbuatan lain).
+3. Memperhatikan huruf-hurufnya (makhraj) serta tempat-tempat tasydid.
+4. Memperhatikan tasydid-tasydidnya.
+
+📖 Safinatun Najah no. 27 (bagian 1/4): Syarat Sah Membaca Surat Al Fatihah
+
+#alfatihah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Membaca Surat Al Fatihah (bagian 1/4) | Safinatun Najah no. 27 #Shorts
+
+DESKRIPSI:
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 27 (bagian 1/4): Syarat Sah Membaca Surat Al Fatihah.
+Bab III · Shalat · pembahasan 6. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ:
+1. التَّرْتِيبُ
+2. وَالْمُوَالَاةُ
+3. وَمُرَاعَاةُ حُرُوفِهَا
+4. وَمُرَاعَاةُ تَشْدِيدَاتِهَا
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+1. Tertib (sesuai urutan ayatnya).
+2. Terus-menerus (tanpa terputus oleh perbuatan lain).
+3. Memperhatikan huruf-hurufnya (makhraj) serta tempat-tempat tasydid.
+4. Memperhatikan tasydid-tasydidnya.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #alfatihah
+
+TAG:
+syarat membaca al fatihah, al fatihah dalam shalat, fiqih shalat, شروط الفاتحة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-27-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-27-2: Syarat Sah Membaca Surat Al Fatihah (bagian 2/4)
+
+### Instagram
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+📖 Safinatun Najah no. 27 (bagian 2/4): Syarat Sah Membaca Surat Al Fatihah
+
+شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ:
+5. وَأَنْ لَا يَسْكُتَ سَكْتَةً طَوِيلَةً، وَلَا قَصِيرَةً يَقْصِدُ بِهَا قَطْعَ الْقِرَاءَةِ
+6. وَقِرَاءَةُ كُلِّ آيَاتِهَا، وَمِنْهَا الْبَسْمَلَةُ
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+5. Tidak lama terputus antara ayat-ayat Al Fatihah ataupun terputus sebentar dengan niat memutuskan bacaan.
+6. Membaca semua ayat Al Fatihah, dan basmalah termasuk salah satu ayat Al Fatihah.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+📖 Safinatun Najah no. 27 (bagian 2/4): Syarat Sah Membaca Surat Al Fatihah
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+5. Tidak lama terputus antara ayat-ayat Al Fatihah ataupun terputus sebentar dengan niat memutuskan bacaan.
+6. Membaca semua ayat Al Fatihah, dan basmalah termasuk salah satu ayat Al Fatihah.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+📖 Safinatun Najah no. 27 (bagian 2/4): Syarat Sah Membaca Surat Al Fatihah
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+5. Tidak lama terputus antara ayat-ayat Al Fatihah ataupun terputus sebentar dengan niat memutuskan bacaan.
+6. Membaca semua ayat Al Fatihah, dan basmalah termasuk salah satu ayat Al Fatihah.
+
+Simpan & bagikan 🤍
+
+#alfatihah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 392 huruf)
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+5. Tidak lama terputus antara ayat-ayat Al Fatihah ataupun terputus sebentar dengan niat memutuskan bacaan.
+6. Membaca semua ayat Al Fatihah, dan basmalah termasuk salah satu ayat Al Fatihah.
+
+📖 Safinatun Najah no. 27 (bagian 2/4): Syarat Sah Membaca Surat Al Fatihah
+
+#alfatihah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Membaca Surat Al Fatihah (bagian 2/4) | Safinatun Najah no. 27 #Shorts
+
+DESKRIPSI:
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 27 (bagian 2/4): Syarat Sah Membaca Surat Al Fatihah.
+Bab III · Shalat · pembahasan 6. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ:
+5. وَأَنْ لَا يَسْكُتَ سَكْتَةً طَوِيلَةً، وَلَا قَصِيرَةً يَقْصِدُ بِهَا قَطْعَ الْقِرَاءَةِ
+6. وَقِرَاءَةُ كُلِّ آيَاتِهَا، وَمِنْهَا الْبَسْمَلَةُ
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+5. Tidak lama terputus antara ayat-ayat Al Fatihah ataupun terputus sebentar dengan niat memutuskan bacaan.
+6. Membaca semua ayat Al Fatihah, dan basmalah termasuk salah satu ayat Al Fatihah.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #alfatihah
+
+TAG:
+syarat membaca al fatihah, al fatihah dalam shalat, fiqih shalat, شروط الفاتحة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-27-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-27-3: Syarat Sah Membaca Surat Al Fatihah (bagian 3/4)
+
+### Instagram
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+📖 Safinatun Najah no. 27 (bagian 3/4): Syarat Sah Membaca Surat Al Fatihah
+
+شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ:
+7. وَعَدَمُ اللَّحْنِ الْمُخِلِّ بِالْمَعْنَى
+8. وَأَنْ تَكُونَ حَالَةَ الْقِيَامِ فِي الْفَرْضِ
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+7. Tidak menggunakan lahn (nada/irama bacaan) yang dapat merubah makna.
+8. Membaca surat Al Fatihah dalam keadaan berdiri ketika sholat fardhu.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+📖 Safinatun Najah no. 27 (bagian 3/4): Syarat Sah Membaca Surat Al Fatihah
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+7. Tidak menggunakan lahn (nada/irama bacaan) yang dapat merubah makna.
+8. Membaca surat Al Fatihah dalam keadaan berdiri ketika sholat fardhu.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+📖 Safinatun Najah no. 27 (bagian 3/4): Syarat Sah Membaca Surat Al Fatihah
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+7. Tidak menggunakan lahn (nada/irama bacaan) yang dapat merubah makna.
+8. Membaca surat Al Fatihah dalam keadaan berdiri ketika sholat fardhu.
+
+Simpan & bagikan 🤍
+
+#alfatihah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 344 huruf)
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+7. Tidak menggunakan lahn (nada/irama bacaan) yang dapat merubah makna.
+8. Membaca surat Al Fatihah dalam keadaan berdiri ketika sholat fardhu.
+
+📖 Safinatun Najah no. 27 (bagian 3/4): Syarat Sah Membaca Surat Al Fatihah
+
+#alfatihah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Membaca Surat Al Fatihah (bagian 3/4) | Safinatun Najah no. 27 #Shorts
+
+DESKRIPSI:
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 27 (bagian 3/4): Syarat Sah Membaca Surat Al Fatihah.
+Bab III · Shalat · pembahasan 6. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ:
+7. وَعَدَمُ اللَّحْنِ الْمُخِلِّ بِالْمَعْنَى
+8. وَأَنْ تَكُونَ حَالَةَ الْقِيَامِ فِي الْفَرْضِ
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+7. Tidak menggunakan lahn (nada/irama bacaan) yang dapat merubah makna.
+8. Membaca surat Al Fatihah dalam keadaan berdiri ketika sholat fardhu.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #alfatihah
+
+TAG:
+syarat membaca al fatihah, al fatihah dalam shalat, fiqih shalat, شروط الفاتحة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-27-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-27-4: Syarat Sah Membaca Surat Al Fatihah (bagian 4/4)
+
+### Instagram
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+📖 Safinatun Najah no. 27 (bagian 4/4): Syarat Sah Membaca Surat Al Fatihah
+
+شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ:
+9. وَأَنْ يُسْمِعَ نَفْسَهُ الْقِرَاءَةَ
+10. وَأَنْ لَا يَتَخَلَّلَهَا ذِكْرٌ أَجْنَبِيٌّ
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+9. Memperdengarkan bacaan Al Fatihah untuk dirinya sendiri.
+10. Tidak terganggu oleh dzikir orang lain.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+📖 Safinatun Najah no. 27 (bagian 4/4): Syarat Sah Membaca Surat Al Fatihah
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+9. Memperdengarkan bacaan Al Fatihah untuk dirinya sendiri.
+10. Tidak terganggu oleh dzikir orang lain.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+📖 Safinatun Najah no. 27 (bagian 4/4): Syarat Sah Membaca Surat Al Fatihah
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+9. Memperdengarkan bacaan Al Fatihah untuk dirinya sendiri.
+10. Tidak terganggu oleh dzikir orang lain.
+
+Simpan & bagikan 🤍
+
+#alfatihah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
+```
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+9. Memperdengarkan bacaan Al Fatihah untuk dirinya sendiri.
+10. Tidak terganggu oleh dzikir orang lain.
+
+📖 Safinatun Najah no. 27 (bagian 4/4): Syarat Sah Membaca Surat Al Fatihah
+
+#alfatihah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Membaca Surat Al Fatihah (bagian 4/4) | Safinatun Najah no. 27 #Shorts
+
+DESKRIPSI:
+Syarat membaca Al-Fatihah dalam shalat ada sepuluh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 27 (bagian 4/4): Syarat Sah Membaca Surat Al Fatihah.
+Bab III · Shalat · pembahasan 6. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ:
+9. وَأَنْ يُسْمِعَ نَفْسَهُ الْقِرَاءَةَ
+10. وَأَنْ لَا يَتَخَلَّلَهَا ذِكْرٌ أَجْنَبِيٌّ
+
+Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
+9. Memperdengarkan bacaan Al Fatihah untuk dirinya sendiri.
+10. Tidak terganggu oleh dzikir orang lain.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #alfatihah
+
+TAG:
+syarat membaca al fatihah, al fatihah dalam shalat, fiqih shalat, شروط الفاتحة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-27-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-28-1: Tasydid pada Surat Al Fatihah (bagian 1/4)
+
+### Instagram
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+📖 Safinatun Najah no. 28 (bagian 1/4): Tasydid pada Surat Al Fatihah
+
+تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ:
+بِسْمِ اللَّهِ: فَوْقَ اللَّامِ
+الرَّحْمٰنِ: فَوْقَ الرَّاءِ
+الرَّحِيمِ: فَوْقَ الرَّاءِ
+الْحَمْدُ لِلَّهِ: فَوْقَ لَامِ الْجَلَالَةِ
+
+Tasydid pada surat Al Fatihah ada empat belas:
+1. Tasydid huruf “Lam” jalalah pada lafal (Bismillah).
+2. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+3. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+4. Tasydid “Lam” jalalah pada lafal (Alhamdulillah).
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #tasydid #tajwid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+📖 Safinatun Najah no. 28 (bagian 1/4): Tasydid pada Surat Al Fatihah
+
+Tasydid pada surat Al Fatihah ada empat belas:
+1. Tasydid huruf “Lam” jalalah pada lafal (Bismillah).
+2. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+3. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+4. Tasydid “Lam” jalalah pada lafal (Alhamdulillah).
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #tasydid #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+📖 Safinatun Najah no. 28 (bagian 1/4): Tasydid pada Surat Al Fatihah
+
+Tasydid pada surat Al Fatihah ada empat belas:
+1. Tasydid huruf “Lam” jalalah pada lafal (Bismillah).
+2. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+3. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+4. Tasydid “Lam” jalalah pada lafal (Alhamdulillah).
+
+Simpan & bagikan 🤍
+
+#alfatihah #tasydid #tajwid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 378 huruf)
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+Tasydid pada surat Al Fatihah ada empat belas:
+1. Tasydid huruf “Lam” jalalah pada lafal (Bismillah).
+2. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+3. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+4. Tasydid “Lam” jalalah pada lafal (Alhamdulillah).
+
+📖 Safinatun Najah no. 28 (bagian 1/4): Tasydid pada Surat Al Fatihah
+
+#alfatihah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Surat Al Fatihah (bagian 1/4) | Safinatun Najah no. 28 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 28 (bagian 1/4): Tasydid pada Surat Al Fatihah.
+Bab III · Shalat · pembahasan 7. Hanya teks matan: Arab & terjemah.
+
+تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ:
+بِسْمِ اللَّهِ: فَوْقَ اللَّامِ
+الرَّحْمٰنِ: فَوْقَ الرَّاءِ
+الرَّحِيمِ: فَوْقَ الرَّاءِ
+الْحَمْدُ لِلَّهِ: فَوْقَ لَامِ الْجَلَالَةِ
+
+Tasydid pada surat Al Fatihah ada empat belas:
+1. Tasydid huruf “Lam” jalalah pada lafal (Bismillah).
+2. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+3. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+4. Tasydid “Lam” jalalah pada lafal (Alhamdulillah).
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #alfatihah
+
+TAG:
+tasydid al fatihah, 14 tasydid al fatihah, bacaan al fatihah, تشديدات الفاتحة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-28-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-28-2: Tasydid pada Surat Al Fatihah (bagian 2/4)
+
+### Instagram
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+📖 Safinatun Najah no. 28 (bagian 2/4): Tasydid pada Surat Al Fatihah
+
+تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ:
+رَبِّ الْعَالَمِينَ: فَوْقَ الْبَاءِ
+الرَّحْمٰنِ: فَوْقَ الرَّاءِ
+الرَّحِيمِ: فَوْقَ الرَّاءِ
+مَالِكِ يَوْمِ الدِّينِ: فَوْقَ الدَّالِ
+
+Tasydid pada surat Al Fatihah ada empat belas:
+5. Tasydid huruf “Ba’” pada kalimat (Rabbil ‘alamin).
+6. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+7. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+8. Tasydid huruf “Dal” pada lafal (Maliki yaumid-din).
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #tasydid #tajwid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+📖 Safinatun Najah no. 28 (bagian 2/4): Tasydid pada Surat Al Fatihah
+
+Tasydid pada surat Al Fatihah ada empat belas:
+5. Tasydid huruf “Ba’” pada kalimat (Rabbil ‘alamin).
+6. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+7. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+8. Tasydid huruf “Dal” pada lafal (Maliki yaumid-din).
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #tasydid #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+📖 Safinatun Najah no. 28 (bagian 2/4): Tasydid pada Surat Al Fatihah
+
+Tasydid pada surat Al Fatihah ada empat belas:
+5. Tasydid huruf “Ba’” pada kalimat (Rabbil ‘alamin).
+6. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+7. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+8. Tasydid huruf “Dal” pada lafal (Maliki yaumid-din).
+
+Simpan & bagikan 🤍
+
+#alfatihah #tasydid #tajwid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 379 huruf)
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+Tasydid pada surat Al Fatihah ada empat belas:
+5. Tasydid huruf “Ba’” pada kalimat (Rabbil ‘alamin).
+6. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+7. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+8. Tasydid huruf “Dal” pada lafal (Maliki yaumid-din).
+
+📖 Safinatun Najah no. 28 (bagian 2/4): Tasydid pada Surat Al Fatihah
+
+#alfatihah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Surat Al Fatihah (bagian 2/4) | Safinatun Najah no. 28 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 28 (bagian 2/4): Tasydid pada Surat Al Fatihah.
+Bab III · Shalat · pembahasan 7. Hanya teks matan: Arab & terjemah.
+
+تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ:
+رَبِّ الْعَالَمِينَ: فَوْقَ الْبَاءِ
+الرَّحْمٰنِ: فَوْقَ الرَّاءِ
+الرَّحِيمِ: فَوْقَ الرَّاءِ
+مَالِكِ يَوْمِ الدِّينِ: فَوْقَ الدَّالِ
+
+Tasydid pada surat Al Fatihah ada empat belas:
+5. Tasydid huruf “Ba’” pada kalimat (Rabbil ‘alamin).
+6. Tasydid huruf “Ra’” pada lafal (Ar-Rahman).
+7. Tasydid huruf “Ra’” pada lafal (Ar-Rahim).
+8. Tasydid huruf “Dal” pada lafal (Maliki yaumid-din).
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #alfatihah
+
+TAG:
+tasydid al fatihah, 14 tasydid al fatihah, bacaan al fatihah, تشديدات الفاتحة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-28-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-28-3: Tasydid pada Surat Al Fatihah (bagian 3/4)
+
+### Instagram
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+📖 Safinatun Najah no. 28 (bagian 3/4): Tasydid pada Surat Al Fatihah
+
+تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ:
+إِيَّاكَ نَعْبُدُ: فَوْقَ الْيَاءِ
+وَإِيَّاكَ نَسْتَعِينُ: فَوْقَ الْيَاءِ
+اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ: فَوْقَ الصَّادِ
+
+Tasydid pada surat Al Fatihah ada empat belas:
+9. Tasydid huruf “Ya’” pada kalimat (Iyyaka na’budu).
+10. Tasydid huruf “Ya’” pada kalimat (Wa iyyaka nasta’in).
+11. Tasydid huruf “Shad” pada kalimat (Ihdinash-shirathal mustaqim).
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #tasydid #tajwid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+📖 Safinatun Najah no. 28 (bagian 3/4): Tasydid pada Surat Al Fatihah
+
+Tasydid pada surat Al Fatihah ada empat belas:
+9. Tasydid huruf “Ya’” pada kalimat (Iyyaka na’budu).
+10. Tasydid huruf “Ya’” pada kalimat (Wa iyyaka nasta’in).
+11. Tasydid huruf “Shad” pada kalimat (Ihdinash-shirathal mustaqim).
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #tasydid #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+📖 Safinatun Najah no. 28 (bagian 3/4): Tasydid pada Surat Al Fatihah
+
+Tasydid pada surat Al Fatihah ada empat belas:
+9. Tasydid huruf “Ya’” pada kalimat (Iyyaka na’budu).
+10. Tasydid huruf “Ya’” pada kalimat (Wa iyyaka nasta’in).
+11. Tasydid huruf “Shad” pada kalimat (Ihdinash-shirathal mustaqim).
+
+Simpan & bagikan 🤍
+
+#alfatihah #tasydid #tajwid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 359 huruf)
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+Tasydid pada surat Al Fatihah ada empat belas:
+9. Tasydid huruf “Ya’” pada kalimat (Iyyaka na’budu).
+10. Tasydid huruf “Ya’” pada kalimat (Wa iyyaka nasta’in).
+11. Tasydid huruf “Shad” pada kalimat (Ihdinash-shirathal mustaqim).
+
+📖 Safinatun Najah no. 28 (bagian 3/4): Tasydid pada Surat Al Fatihah
+
+#alfatihah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Surat Al Fatihah (bagian 3/4) | Safinatun Najah no. 28 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 28 (bagian 3/4): Tasydid pada Surat Al Fatihah.
+Bab III · Shalat · pembahasan 7. Hanya teks matan: Arab & terjemah.
+
+تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ:
+إِيَّاكَ نَعْبُدُ: فَوْقَ الْيَاءِ
+وَإِيَّاكَ نَسْتَعِينُ: فَوْقَ الْيَاءِ
+اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ: فَوْقَ الصَّادِ
+
+Tasydid pada surat Al Fatihah ada empat belas:
+9. Tasydid huruf “Ya’” pada kalimat (Iyyaka na’budu).
+10. Tasydid huruf “Ya’” pada kalimat (Wa iyyaka nasta’in).
+11. Tasydid huruf “Shad” pada kalimat (Ihdinash-shirathal mustaqim).
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #alfatihah
+
+TAG:
+tasydid al fatihah, 14 tasydid al fatihah, bacaan al fatihah, تشديدات الفاتحة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-28-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-28-4: Tasydid pada Surat Al Fatihah (bagian 4/4)
+
+### Instagram
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+📖 Safinatun Najah no. 28 (bagian 4/4): Tasydid pada Surat Al Fatihah
+
+تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ:
+صِرَاطَ الَّذِينَ: فَوْقَ اللَّامِ
+أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ: فَوْقَ الضَّادِ وَاللَّامِ
+
+Tasydid pada surat Al Fatihah ada empat belas:
+12. Tasydid huruf “Lam” pada kalimat (Shirathal-ladzina).
+13 & 14. Tasydid “Dhad” dan “Lam” pada kalimat (An’amta ‘alaihim ghairil maghdhubi ‘alaihim waladh-dhallin).
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #tasydid #tajwid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+📖 Safinatun Najah no. 28 (bagian 4/4): Tasydid pada Surat Al Fatihah
+
+Tasydid pada surat Al Fatihah ada empat belas:
+12. Tasydid huruf “Lam” pada kalimat (Shirathal-ladzina).
+13 & 14. Tasydid “Dhad” dan “Lam” pada kalimat (An’amta ‘alaihim ghairil maghdhubi ‘alaihim waladh-dhallin).
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#alfatihah #tasydid #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+📖 Safinatun Najah no. 28 (bagian 4/4): Tasydid pada Surat Al Fatihah
+
+Tasydid pada surat Al Fatihah ada empat belas:
+12. Tasydid huruf “Lam” pada kalimat (Shirathal-ladzina).
+13 & 14. Tasydid “Dhad” dan “Lam” pada kalimat (An’amta ‘alaihim ghairil maghdhubi ‘alaihim waladh-dhallin).
+
+Simpan & bagikan 🤍
+
+#alfatihah #tasydid #tajwid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 344 huruf)
+```
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+Tasydid pada surat Al Fatihah ada empat belas:
+12. Tasydid huruf “Lam” pada kalimat (Shirathal-ladzina).
+13 & 14. Tasydid “Dhad” dan “Lam” pada kalimat (An’amta ‘alaihim ghairil maghdhubi ‘alaihim waladh-dhallin).
+
+📖 Safinatun Najah no. 28 (bagian 4/4): Tasydid pada Surat Al Fatihah
+
+#alfatihah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Surat Al Fatihah (bagian 4/4) | Safinatun Najah no. 28 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada surat Al-Fatihah ada empat belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 28 (bagian 4/4): Tasydid pada Surat Al Fatihah.
+Bab III · Shalat · pembahasan 7. Hanya teks matan: Arab & terjemah.
+
+تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ:
+صِرَاطَ الَّذِينَ: فَوْقَ اللَّامِ
+أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ: فَوْقَ الضَّادِ وَاللَّامِ
+
+Tasydid pada surat Al Fatihah ada empat belas:
+12. Tasydid huruf “Lam” pada kalimat (Shirathal-ladzina).
+13 & 14. Tasydid “Dhad” dan “Lam” pada kalimat (An’amta ‘alaihim ghairil maghdhubi ‘alaihim waladh-dhallin).
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #alfatihah
+
+TAG:
+tasydid al fatihah, 14 tasydid al fatihah, bacaan al fatihah, تشديدات الفاتحة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-28-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-29: Kapan Kita Mengangkat Tangan dalam Shalat?
+
+### Instagram
+```
+Kapan mengangkat tangan dalam shalat? Ini teks matannya 📖
+
+📖 Safinatun Najah no. 29: Kapan Kita Mengangkat Tangan dalam Shalat?
+
+يُسَنُّ رَفْعُ الْيَدَيْنِ فِي أَرْبَعَةِ مَوَاضِعَ:
+1. عِنْدَ تَكْبِيرَةِ الْإِحْرَامِ
+2. وَعِنْدَ الرُّكُوعِ
+3. وَعِنْدَ الِاعْتِدَالِ
+4. وَعِنْدَ الْقِيَامِ مِنَ التَّشَهُّدِ الْأَوَّلِ
+
+Tempat yang disunnahkan mengangkat tangan ketika shalat ada empat, yaitu:
+1. Ketika takbiratul ihram.
+2. Ketika ruku’.
+3. Ketika bangkit dari ruku’ (i’tidal).
+4. Ketika bangkit dari tasyahhud awal.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#angkattangan #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Kapan mengangkat tangan dalam shalat? Ini teks matannya 📖
+
+📖 Safinatun Najah no. 29: Kapan Kita Mengangkat Tangan dalam Shalat?
+
+Tempat yang disunnahkan mengangkat tangan ketika shalat ada empat, yaitu:
+1. Ketika takbiratul ihram.
+2. Ketika ruku’.
+3. Ketika bangkit dari ruku’ (i’tidal).
+4. Ketika bangkit dari tasyahhud awal.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#angkattangan #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Kapan mengangkat tangan dalam shalat? Ini teks matannya 📖
+📖 Safinatun Najah no. 29: Kapan Kita Mengangkat Tangan dalam Shalat?
+
+Tempat yang disunnahkan mengangkat tangan ketika shalat ada empat, yaitu:
+1. Ketika takbiratul ihram.
+2. Ketika ruku’.
+3. Ketika bangkit dari ruku’ (i’tidal).
+4. Ketika bangkit dari tasyahhud awal.
+
+Simpan & bagikan 🤍
+
+#angkattangan #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 341 huruf)
+```
+Kapan mengangkat tangan dalam shalat? Ini teks matannya 📖
+
+Tempat yang disunnahkan mengangkat tangan ketika shalat ada empat, yaitu:
+1. Ketika takbiratul ihram.
+2. Ketika ruku’.
+3. Ketika bangkit dari ruku’ (i’tidal).
+4. Ketika bangkit dari tasyahhud awal.
+
+📖 Safinatun Najah no. 29: Kapan Kita Mengangkat Tangan dalam Shalat?
+
+#angkattangan
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Kapan Kita Mengangkat Tangan dalam Shalat? | Safinatun Najah no. 29 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Kapan mengangkat tangan dalam shalat? Ini teks matannya 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 29: Kapan Kita Mengangkat Tangan dalam Shalat?.
+Bab III · Shalat · pembahasan 8. Hanya teks matan: Arab & terjemah.
+
+يُسَنُّ رَفْعُ الْيَدَيْنِ فِي أَرْبَعَةِ مَوَاضِعَ:
+1. عِنْدَ تَكْبِيرَةِ الْإِحْرَامِ
+2. وَعِنْدَ الرُّكُوعِ
+3. وَعِنْدَ الِاعْتِدَالِ
+4. وَعِنْدَ الْقِيَامِ مِنَ التَّشَهُّدِ الْأَوَّلِ
+
+Tempat yang disunnahkan mengangkat tangan ketika shalat ada empat, yaitu:
+1. Ketika takbiratul ihram.
+2. Ketika ruku’.
+3. Ketika bangkit dari ruku’ (i’tidal).
+4. Ketika bangkit dari tasyahhud awal.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #angkattangan
+
+TAG:
+mengangkat tangan dalam shalat, sunnah shalat, fiqih shalat, رفع اليدين, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-29-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-30-1: Syarat Sah Sujud (bagian 1/3)
+
+### Instagram
+```
+Syarat sah sujud ada tujuh 📖
+
+📖 Safinatun Najah no. 30 (bagian 1/3): Syarat Sah Sujud
+
+شُرُوطُ السُّجُودِ سَبْعَةٌ:
+1. أَنْ يَسْجُدَ عَلَى سَبْعَةِ أَعْضَاءٍ
+2. وَأَنْ تَكُونَ جَبْهَتُهُ مَكْشُوفَةً
+3. وَالتَّحَامُلُ بِرَأْسِهِ
+4. وَعَدَمُ الْهُوِيِّ لِغَيْرِهِ
+
+Syarat sah sujud ada tujuh, yaitu:
+1. Sujud dengan tujuh anggota sujud.
+2. Dahi terbuka (tidak ada yang menutupi dahi).
+3. Menekan berat ke kepala.
+4. Tidak ada maksud lain kecuali sujud.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujud #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah sujud ada tujuh 📖
+
+📖 Safinatun Najah no. 30 (bagian 1/3): Syarat Sah Sujud
+
+Syarat sah sujud ada tujuh, yaitu:
+1. Sujud dengan tujuh anggota sujud.
+2. Dahi terbuka (tidak ada yang menutupi dahi).
+3. Menekan berat ke kepala.
+4. Tidak ada maksud lain kecuali sujud.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujud #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah sujud ada tujuh 📖
+📖 Safinatun Najah no. 30 (bagian 1/3): Syarat Sah Sujud
+
+Syarat sah sujud ada tujuh, yaitu:
+1. Sujud dengan tujuh anggota sujud.
+2. Dahi terbuka (tidak ada yang menutupi dahi).
+3. Menekan berat ke kepala.
+4. Tidak ada maksud lain kecuali sujud.
+
+Simpan & bagikan 🤍
+
+#sujud #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 282 huruf)
+```
+Syarat sah sujud ada tujuh 📖
+
+Syarat sah sujud ada tujuh, yaitu:
+1. Sujud dengan tujuh anggota sujud.
+2. Dahi terbuka (tidak ada yang menutupi dahi).
+3. Menekan berat ke kepala.
+4. Tidak ada maksud lain kecuali sujud.
+
+📖 Safinatun Najah no. 30 (bagian 1/3): Syarat Sah Sujud
+
+#sujud
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Sujud (bagian 1/3) | Safinatun Najah no. 30 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah sujud ada tujuh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 30 (bagian 1/3): Syarat Sah Sujud.
+Bab III · Shalat · pembahasan 9. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ السُّجُودِ سَبْعَةٌ:
+1. أَنْ يَسْجُدَ عَلَى سَبْعَةِ أَعْضَاءٍ
+2. وَأَنْ تَكُونَ جَبْهَتُهُ مَكْشُوفَةً
+3. وَالتَّحَامُلُ بِرَأْسِهِ
+4. وَعَدَمُ الْهُوِيِّ لِغَيْرِهِ
+
+Syarat sah sujud ada tujuh, yaitu:
+1. Sujud dengan tujuh anggota sujud.
+2. Dahi terbuka (tidak ada yang menutupi dahi).
+3. Menekan berat ke kepala.
+4. Tidak ada maksud lain kecuali sujud.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #sujud
+
+TAG:
+syarat sah sujud, anggota sujud, fiqih shalat, شروط السجود, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-30-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-30-2: Syarat Sah Sujud (bagian 2/3)
+
+### Instagram
+```
+Syarat sah sujud ada tujuh 📖
+
+📖 Safinatun Najah no. 30 (bagian 2/3): Syarat Sah Sujud
+
+شُرُوطُ السُّجُودِ سَبْعَةٌ:
+5. وَأَنْ لَا يَسْجُدَ عَلَى شَيْءٍ يَتَحَرَّكُ بِحَرَكَتِهِ
+6. وَارْتِفَاعُ أَسَافِلِهِ عَلَى أَعَالِيهِ
+7. وَالطُّمَأْنِينَةُ فِيهِ
+
+Syarat sah sujud ada tujuh, yaitu:
+5. Tidak sujud ke tempat sujud yang bergerak jika ia bergerak.
+6. Mengangkat bagian bawah (punggung) melebihi bagian atas (kepala).
+7. Thuma’ninah (berhenti sejenak) pada sujud.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujud #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah sujud ada tujuh 📖
+
+📖 Safinatun Najah no. 30 (bagian 2/3): Syarat Sah Sujud
+
+Syarat sah sujud ada tujuh, yaitu:
+5. Tidak sujud ke tempat sujud yang bergerak jika ia bergerak.
+6. Mengangkat bagian bawah (punggung) melebihi bagian atas (kepala).
+7. Thuma’ninah (berhenti sejenak) pada sujud.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujud #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah sujud ada tujuh 📖
+📖 Safinatun Najah no. 30 (bagian 2/3): Syarat Sah Sujud
+
+Syarat sah sujud ada tujuh, yaitu:
+5. Tidak sujud ke tempat sujud yang bergerak jika ia bergerak.
+6. Mengangkat bagian bawah (punggung) melebihi bagian atas (kepala).
+7. Thuma’ninah (berhenti sejenak) pada sujud.
+
+Simpan & bagikan 🤍
+
+#sujud #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 307 huruf)
+```
+Syarat sah sujud ada tujuh 📖
+
+Syarat sah sujud ada tujuh, yaitu:
+5. Tidak sujud ke tempat sujud yang bergerak jika ia bergerak.
+6. Mengangkat bagian bawah (punggung) melebihi bagian atas (kepala).
+7. Thuma’ninah (berhenti sejenak) pada sujud.
+
+📖 Safinatun Najah no. 30 (bagian 2/3): Syarat Sah Sujud
+
+#sujud
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Sujud (bagian 2/3) | Safinatun Najah no. 30 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah sujud ada tujuh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 30 (bagian 2/3): Syarat Sah Sujud.
+Bab III · Shalat · pembahasan 9. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ السُّجُودِ سَبْعَةٌ:
+5. وَأَنْ لَا يَسْجُدَ عَلَى شَيْءٍ يَتَحَرَّكُ بِحَرَكَتِهِ
+6. وَارْتِفَاعُ أَسَافِلِهِ عَلَى أَعَالِيهِ
+7. وَالطُّمَأْنِينَةُ فِيهِ
+
+Syarat sah sujud ada tujuh, yaitu:
+5. Tidak sujud ke tempat sujud yang bergerak jika ia bergerak.
+6. Mengangkat bagian bawah (punggung) melebihi bagian atas (kepala).
+7. Thuma’ninah (berhenti sejenak) pada sujud.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #sujud
+
+TAG:
+syarat sah sujud, anggota sujud, fiqih shalat, شروط السجود, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-30-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-30-3: Penutup: Anggota Sujud (bagian 3/3)
+
+### Instagram
+```
+Syarat sah sujud ada tujuh 📖
+
+📖 Safinatun Najah no. 30 (bagian 3/3): Penutup: Anggota Sujud
+
+خَاتِمَةٌ: أَعْضَاءُ السُّجُودِ سَبْعَةٌ:
+الْجَبْهَةُ
+وَبُطُونُ الْكَفَّيْنِ
+وَالرُّكْبَتَانِ
+وَبُطُونُ أَصَابِعِ الرِّجْلَيْنِ
+
+Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu:
+1. Dahi.
+2 & 3. Telapak tangan kanan. Telapak tangan kiri.
+4 & 5. Lutut kaki kanan. Lutut kaki kiri.
+6 & 7. Telapak jari-jari kaki kanan. Telapak jari-jari kaki kiri.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujud #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah sujud ada tujuh 📖
+
+📖 Safinatun Najah no. 30 (bagian 3/3): Penutup: Anggota Sujud
+
+Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu:
+1. Dahi.
+2 & 3. Telapak tangan kanan. Telapak tangan kiri.
+4 & 5. Lutut kaki kanan. Lutut kaki kiri.
+6 & 7. Telapak jari-jari kaki kanan. Telapak jari-jari kaki kiri.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujud #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah sujud ada tujuh 📖
+📖 Safinatun Najah no. 30 (bagian 3/3): Penutup: Anggota Sujud
+
+Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu:
+1. Dahi.
+2 & 3. Telapak tangan kanan. Telapak tangan kiri.
+4 & 5. Lutut kaki kanan. Lutut kaki kiri.
+6 & 7. Telapak jari-jari kaki kanan. Telapak jari-jari kaki kiri.
+
+Simpan & bagikan 🤍
+
+#sujud #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 337 huruf)
+```
+Syarat sah sujud ada tujuh 📖
+
+Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu:
+1. Dahi.
+2 & 3. Telapak tangan kanan. Telapak tangan kiri.
+4 & 5. Lutut kaki kanan. Lutut kaki kiri.
+6 & 7. Telapak jari-jari kaki kanan. Telapak jari-jari kaki kiri.
+
+📖 Safinatun Najah no. 30 (bagian 3/3): Penutup: Anggota Sujud
+
+#sujud
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Penutup: Anggota Sujud (bagian 3/3) | Safinatun Najah no. 30 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah sujud ada tujuh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 30 (bagian 3/3): Penutup: Anggota Sujud.
+Bab III · Shalat · pembahasan 9. Hanya teks matan: Arab & terjemah.
+
+خَاتِمَةٌ: أَعْضَاءُ السُّجُودِ سَبْعَةٌ:
+الْجَبْهَةُ
+وَبُطُونُ الْكَفَّيْنِ
+وَالرُّكْبَتَانِ
+وَبُطُونُ أَصَابِعِ الرِّجْلَيْنِ
+
+Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu:
+1. Dahi.
+2 & 3. Telapak tangan kanan. Telapak tangan kiri.
+4 & 5. Lutut kaki kanan. Lutut kaki kiri.
+6 & 7. Telapak jari-jari kaki kanan. Telapak jari-jari kaki kiri.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #sujud
+
+TAG:
+syarat sah sujud, anggota sujud, fiqih shalat, شروط السجود, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-30-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-31-1: Tasydid pada Tasyahhud Akhir (bagian 1/5)
+
+### Instagram
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 1/5): Tasydid pada Tasyahhud Akhir
+
+تَشْدِيدَاتُ التَّشَهُّدِ إِحْدَى وَعِشْرُونَ: خَمْسٌ فِي أَكْمَلِهِ، وَسِتَّ عَشْرَةَ فِي أَقَلِّهِ:
+التَّحِيَّاتُ: عَلَى التَّاءِ وَالْيَاءِ
+
+Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima di antaranya ada pada bacaan tasyahhud yang sempurna (termasuk bacaan sunnah) dan enam belas di antaranya ada pada bacaan tasyahhud yang minimal harus dibaca (wajib), yaitu:
+1 & 2. “Attahiyyat”: tasydid terletak di huruf “Ta’” dan di huruf “Ya’”.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 1/5): Tasydid pada Tasyahhud Akhir
+
+Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima di antaranya ada pada bacaan tasyahhud yang sempurna (termasuk bacaan sunnah) dan enam belas di antaranya ada pada bacaan tasyahhud yang minimal harus dibaca (wajib), yaitu:
+1 & 2. “Attahiyyat”: tasydid terletak di huruf “Ta’” dan di huruf “Ya’”.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+📖 Safinatun Najah no. 31 (bagian 1/5): Tasydid pada Tasyahhud Akhir
+
+Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima di antaranya ada pada bacaan tasyahhud yang sempurna (termasuk bacaan sunnah) dan enam belas di antaranya ada pada bacaan tasyahhud yang minimal harus dibaca (wajib), yaitu:
+1 & 2. “Attahiyyat”: tasydid terletak di huruf “Ta’” dan di huruf “Ya’”.
+
+Simpan & bagikan 🤍
+
+#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 444 huruf)
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima di antaranya ada pada bacaan tasyahhud yang sempurna (termasuk bacaan sunnah) dan enam belas di antaranya ada pada bacaan tasyahhud yang minimal harus dibaca (wajib), yaitu:
+1 & 2. “Attahiyyat”: tasydid terletak di huruf “Ta’” dan di huruf “Ya’”.
+
+📖 Safinatun Najah no. 31 (bagian 1/5): Tasydid pada Tasyahhud Akhir
+
+#tasyahhud
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Tasyahhud Akhir (bagian 1/5) | Safinatun Najah no. 31 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 31 (bagian 1/5): Tasydid pada Tasyahhud Akhir.
+Bab III · Shalat · pembahasan 10. Hanya teks matan: Arab & terjemah.
+
+تَشْدِيدَاتُ التَّشَهُّدِ إِحْدَى وَعِشْرُونَ: خَمْسٌ فِي أَكْمَلِهِ، وَسِتَّ عَشْرَةَ فِي أَقَلِّهِ:
+التَّحِيَّاتُ: عَلَى التَّاءِ وَالْيَاءِ
+
+Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima di antaranya ada pada bacaan tasyahhud yang sempurna (termasuk bacaan sunnah) dan enam belas di antaranya ada pada bacaan tasyahhud yang minimal harus dibaca (wajib), yaitu:
+1 & 2. “Attahiyyat”: tasydid terletak di huruf “Ta’” dan di huruf “Ya’”.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #tasyahhud
+
+TAG:
+tasydid tasyahud, bacaan tasyahud akhir, fiqih shalat, تشديدات التشهد, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-31-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-31-2: Tasydid pada Tasyahhud Akhir (bagian 2/5)
+
+### Instagram
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 2/5): Tasydid pada Tasyahhud Akhir
+
+الْمُبَارَكَاتُ الصَّلَوَاتُ: عَلَى الصَّادِ
+الطَّيِّبَاتُ: عَلَى الطَّاءِ وَالْيَاءِ
+لِلَّهِ: عَلَى لَامِ الْجَلَالَةِ
+السَّلَامُ: عَلَى السِّينِ
+
+3. “Almubarakatush-shalawat”: di huruf “Shad”.
+4 & 5. “Ath-thayyibat”: di huruf “Tha’” dan di huruf “Ya’”.
+6. “Lillah”: di “Lam” jalalah.
+7. “Assalam”: di huruf “Sin”.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 2/5): Tasydid pada Tasyahhud Akhir
+
+3. “Almubarakatush-shalawat”: di huruf “Shad”.
+4 & 5. “Ath-thayyibat”: di huruf “Tha’” dan di huruf “Ya’”.
+6. “Lillah”: di “Lam” jalalah.
+7. “Assalam”: di huruf “Sin”.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+📖 Safinatun Najah no. 31 (bagian 2/5): Tasydid pada Tasyahhud Akhir
+
+3. “Almubarakatush-shalawat”: di huruf “Shad”.
+4 & 5. “Ath-thayyibat”: di huruf “Tha’” dan di huruf “Ya’”.
+6. “Lillah”: di “Lam” jalalah.
+7. “Assalam”: di huruf “Sin”.
+
+Simpan & bagikan 🤍
+
+#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+3. “Almubarakatush-shalawat”: di huruf “Shad”.
+4 & 5. “Ath-thayyibat”: di huruf “Tha’” dan di huruf “Ya’”.
+6. “Lillah”: di “Lam” jalalah.
+7. “Assalam”: di huruf “Sin”.
+
+📖 Safinatun Najah no. 31 (bagian 2/5): Tasydid pada Tasyahhud Akhir
+
+#tasyahhud
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Tasyahhud Akhir (bagian 2/5) | Safinatun Najah no. 31 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 31 (bagian 2/5): Tasydid pada Tasyahhud Akhir.
+Bab III · Shalat · pembahasan 10. Hanya teks matan: Arab & terjemah.
+
+الْمُبَارَكَاتُ الصَّلَوَاتُ: عَلَى الصَّادِ
+الطَّيِّبَاتُ: عَلَى الطَّاءِ وَالْيَاءِ
+لِلَّهِ: عَلَى لَامِ الْجَلَالَةِ
+السَّلَامُ: عَلَى السِّينِ
+
+3. “Almubarakatush-shalawat”: di huruf “Shad”.
+4 & 5. “Ath-thayyibat”: di huruf “Tha’” dan di huruf “Ya’”.
+6. “Lillah”: di “Lam” jalalah.
+7. “Assalam”: di huruf “Sin”.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #tasyahhud
+
+TAG:
+tasydid tasyahud, bacaan tasyahud akhir, fiqih shalat, تشديدات التشهد, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-31-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-31-3: Tasydid pada Tasyahhud Akhir (bagian 3/5)
+
+### Instagram
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 3/5): Tasydid pada Tasyahhud Akhir
+
+عَلَيْكَ أَيُّهَا النَّبِيُّ: عَلَى الْيَاءِ، وَالنُّونِ، وَالْيَاءِ
+وَرَحْمَةُ اللَّهِ: عَلَى لَامِ الْجَلَالَةِ
+وَبَرَكَاتُهُ، السَّلَامُ: عَلَى السِّينِ
+
+8 & 9 & 10. “‘Alaika ayyuhan-nabiyyu”: di huruf “Ya’”, di huruf “Nun”, dan di huruf “Ya’”.
+11. “Wa rahmatullah”: di “Lam” jalalah.
+12. “Wa barakatuh, assalam”: di huruf “Sin”.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 3/5): Tasydid pada Tasyahhud Akhir
+
+8 & 9 & 10. “‘Alaika ayyuhan-nabiyyu”: di huruf “Ya’”, di huruf “Nun”, dan di huruf “Ya’”.
+11. “Wa rahmatullah”: di “Lam” jalalah.
+12. “Wa barakatuh, assalam”: di huruf “Sin”.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+📖 Safinatun Najah no. 31 (bagian 3/5): Tasydid pada Tasyahhud Akhir
+
+8 & 9 & 10. “‘Alaika ayyuhan-nabiyyu”: di huruf “Ya’”, di huruf “Nun”, dan di huruf “Ya’”.
+11. “Wa rahmatullah”: di “Lam” jalalah.
+12. “Wa barakatuh, assalam”: di huruf “Sin”.
+
+Simpan & bagikan 🤍
+
+#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 312 huruf)
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+8 & 9 & 10. “‘Alaika ayyuhan-nabiyyu”: di huruf “Ya’”, di huruf “Nun”, dan di huruf “Ya’”.
+11. “Wa rahmatullah”: di “Lam” jalalah.
+12. “Wa barakatuh, assalam”: di huruf “Sin”.
+
+📖 Safinatun Najah no. 31 (bagian 3/5): Tasydid pada Tasyahhud Akhir
+
+#tasyahhud
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Tasyahhud Akhir (bagian 3/5) | Safinatun Najah no. 31 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 31 (bagian 3/5): Tasydid pada Tasyahhud Akhir.
+Bab III · Shalat · pembahasan 10. Hanya teks matan: Arab & terjemah.
+
+عَلَيْكَ أَيُّهَا النَّبِيُّ: عَلَى الْيَاءِ، وَالنُّونِ، وَالْيَاءِ
+وَرَحْمَةُ اللَّهِ: عَلَى لَامِ الْجَلَالَةِ
+وَبَرَكَاتُهُ، السَّلَامُ: عَلَى السِّينِ
+
+8 & 9 & 10. “‘Alaika ayyuhan-nabiyyu”: di huruf “Ya’”, di huruf “Nun”, dan di huruf “Ya’”.
+11. “Wa rahmatullah”: di “Lam” jalalah.
+12. “Wa barakatuh, assalam”: di huruf “Sin”.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #tasyahhud
+
+TAG:
+tasydid tasyahud, bacaan tasyahud akhir, fiqih shalat, تشديدات التشهد, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-31-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-31-4: Tasydid pada Tasyahhud Akhir (bagian 4/5)
+
+### Instagram
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 4/5): Tasydid pada Tasyahhud Akhir
+
+عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ: عَلَى لَامِ الْجَلَالَةِ
+الصَّالِحِينَ: عَلَى الصَّادِ
+أَشْهَدُ أَنْ لَا إِلٰهَ: عَلَى لَامِ أَلِفٍ
+
+13. “‘Alaina wa ‘ala ‘ibadillah”: di “Lam” jalalah.
+14. “Ash-shalihin”: di huruf “Shad”.
+15. “Asyhadu alla”: di “Lam alif”.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 4/5): Tasydid pada Tasyahhud Akhir
+
+13. “‘Alaina wa ‘ala ‘ibadillah”: di “Lam” jalalah.
+14. “Ash-shalihin”: di huruf “Shad”.
+15. “Asyhadu alla”: di “Lam alif”.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+📖 Safinatun Najah no. 31 (bagian 4/5): Tasydid pada Tasyahhud Akhir
+
+13. “‘Alaina wa ‘ala ‘ibadillah”: di “Lam” jalalah.
+14. “Ash-shalihin”: di huruf “Shad”.
+15. “Asyhadu alla”: di “Lam alif”.
+
+Simpan & bagikan 🤍
+
+#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 260 huruf)
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+13. “‘Alaina wa ‘ala ‘ibadillah”: di “Lam” jalalah.
+14. “Ash-shalihin”: di huruf “Shad”.
+15. “Asyhadu alla”: di “Lam alif”.
+
+📖 Safinatun Najah no. 31 (bagian 4/5): Tasydid pada Tasyahhud Akhir
+
+#tasyahhud
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Tasyahhud Akhir (bagian 4/5) | Safinatun Najah no. 31 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 31 (bagian 4/5): Tasydid pada Tasyahhud Akhir.
+Bab III · Shalat · pembahasan 10. Hanya teks matan: Arab & terjemah.
+
+عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ: عَلَى لَامِ الْجَلَالَةِ
+الصَّالِحِينَ: عَلَى الصَّادِ
+أَشْهَدُ أَنْ لَا إِلٰهَ: عَلَى لَامِ أَلِفٍ
+
+13. “‘Alaina wa ‘ala ‘ibadillah”: di “Lam” jalalah.
+14. “Ash-shalihin”: di huruf “Shad”.
+15. “Asyhadu alla”: di “Lam alif”.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #tasyahhud
+
+TAG:
+tasydid tasyahud, bacaan tasyahud akhir, fiqih shalat, تشديدات التشهد, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-31-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-31-5: Tasydid pada Tasyahhud Akhir (bagian 5/5)
+
+### Instagram
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 5/5): Tasydid pada Tasyahhud Akhir
+
+إِلَّا اللَّهُ: عَلَى لَامِ أَلِفٍ، وَلَامِ الْجَلَالَةِ
+وَأَشْهَدُ أَنَّ: عَلَى النُّونِ
+مُحَمَّدًا رَسُولُ اللَّهِ: عَلَى مِيمِ مُحَمَّدٍ، وَعَلَى الرَّاءِ، وَعَلَى لَامِ الْجَلَالَةِ
+
+16 & 17. “Ilaha illallah”: di “Lam alif”. “Illallah”: di “Lam” jalalah.
+18. “Wa asyhadu anna”: di huruf “Nun”.
+19 & 20 & 21. “Muhammadar rasulullah”: di huruf “Mim”, di huruf “Ra’”, dan di huruf “Lam” jalalah.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+📖 Safinatun Najah no. 31 (bagian 5/5): Tasydid pada Tasyahhud Akhir
+
+16 & 17. “Ilaha illallah”: di “Lam alif”. “Illallah”: di “Lam” jalalah.
+18. “Wa asyhadu anna”: di huruf “Nun”.
+19 & 20 & 21. “Muhammadar rasulullah”: di huruf “Mim”, di huruf “Ra’”, dan di huruf “Lam” jalalah.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+📖 Safinatun Najah no. 31 (bagian 5/5): Tasydid pada Tasyahhud Akhir
+
+16 & 17. “Ilaha illallah”: di “Lam alif”. “Illallah”: di “Lam” jalalah.
+18. “Wa asyhadu anna”: di huruf “Nun”.
+19 & 20 & 21. “Muhammadar rasulullah”: di huruf “Mim”, di huruf “Ra’”, dan di huruf “Lam” jalalah.
+
+Simpan & bagikan 🤍
+
+#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 346 huruf)
+```
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+16 & 17. “Ilaha illallah”: di “Lam alif”. “Illallah”: di “Lam” jalalah.
+18. “Wa asyhadu anna”: di huruf “Nun”.
+19 & 20 & 21. “Muhammadar rasulullah”: di huruf “Mim”, di huruf “Ra’”, dan di huruf “Lam” jalalah.
+
+📖 Safinatun Najah no. 31 (bagian 5/5): Tasydid pada Tasyahhud Akhir
+
+#tasyahhud
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Tasyahhud Akhir (bagian 5/5) | Safinatun Najah no. 31 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 31 (bagian 5/5): Tasydid pada Tasyahhud Akhir.
+Bab III · Shalat · pembahasan 10. Hanya teks matan: Arab & terjemah.
+
+إِلَّا اللَّهُ: عَلَى لَامِ أَلِفٍ، وَلَامِ الْجَلَالَةِ
+وَأَشْهَدُ أَنَّ: عَلَى النُّونِ
+مُحَمَّدًا رَسُولُ اللَّهِ: عَلَى مِيمِ مُحَمَّدٍ، وَعَلَى الرَّاءِ، وَعَلَى لَامِ الْجَلَالَةِ
+
+16 & 17. “Ilaha illallah”: di “Lam alif”. “Illallah”: di “Lam” jalalah.
+18. “Wa asyhadu anna”: di huruf “Nun”.
+19 & 20 & 21. “Muhammadar rasulullah”: di huruf “Mim”, di huruf “Ra’”, dan di huruf “Lam” jalalah.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #tasyahhud
+
+TAG:
+tasydid tasyahud, bacaan tasyahud akhir, fiqih shalat, تشديدات التشهد, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-31-5-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-32: Tasydid pada Ucapan Shalawat pada Tasyahhud
+
+### Instagram
+```
+Tasydid pada bacaan shalawat dalam tasyahhud 📖
+
+📖 Safinatun Najah no. 32: Tasydid pada Ucapan Shalawat pada Tasyahhud
+
+تَشْدِيدَاتُ أَقَلِّ الصَّلَاةِ عَلَى النَّبِيِّ أَرْبَعٌ:
+اللَّهُمَّ: عَلَى اللَّامِ وَالْمِيمِ
+صَلِّ: عَلَى اللَّامِ
+عَلَى مُحَمَّدٍ: عَلَى الْمِيمِ
+
+Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu:
+1 & 2. “Lam” dan “Mim” di lafal “Allahumma”.
+3. “Lam” di lafal “Shalli”.
+4. “Mim” di lafal “Muhammad”.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalawat #tasyahhud #tasydid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tasydid pada bacaan shalawat dalam tasyahhud 📖
+
+📖 Safinatun Najah no. 32: Tasydid pada Ucapan Shalawat pada Tasyahhud
+
+Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu:
+1 & 2. “Lam” dan “Mim” di lafal “Allahumma”.
+3. “Lam” di lafal “Shalli”.
+4. “Mim” di lafal “Muhammad”.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalawat #tasyahhud #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tasydid pada bacaan shalawat dalam tasyahhud 📖
+📖 Safinatun Najah no. 32: Tasydid pada Ucapan Shalawat pada Tasyahhud
+
+Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu:
+1 & 2. “Lam” dan “Mim” di lafal “Allahumma”.
+3. “Lam” di lafal “Shalli”.
+4. “Mim” di lafal “Muhammad”.
+
+Simpan & bagikan 🤍
+
+#shalawat #tasyahhud #tasydid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 311 huruf)
+```
+Tasydid pada bacaan shalawat dalam tasyahhud 📖
+
+Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu:
+1 & 2. “Lam” dan “Mim” di lafal “Allahumma”.
+3. “Lam” di lafal “Shalli”.
+4. “Mim” di lafal “Muhammad”.
+
+📖 Safinatun Najah no. 32: Tasydid pada Ucapan Shalawat pada Tasyahhud
+
+#shalawat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Tasydid pada Ucapan Shalawat pada Tasyahhud | Safinatun Najah no. 32 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tasydid pada bacaan shalawat dalam tasyahhud 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 32: Tasydid pada Ucapan Shalawat pada Tasyahhud.
+Bab III · Shalat · pembahasan 11. Hanya teks matan: Arab & terjemah.
+
+تَشْدِيدَاتُ أَقَلِّ الصَّلَاةِ عَلَى النَّبِيِّ أَرْبَعٌ:
+اللَّهُمَّ: عَلَى اللَّامِ وَالْمِيمِ
+صَلِّ: عَلَى اللَّامِ
+عَلَى مُحَمَّدٍ: عَلَى الْمِيمِ
+
+Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu:
+1 & 2. “Lam” dan “Mim” di lafal “Allahumma”.
+3. “Lam” di lafal “Shalli”.
+4. “Mim” di lafal “Muhammad”.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #shalawat
+
+TAG:
+tasydid shalawat, shalawat tasyahud, fiqih shalat, تشديدات الصلاة على النبي, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-32-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-33: Lafal Salam pada Tasyahhud Akhir
+
+### Instagram
+```
+Lafal salam pada akhir shalat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 33: Lafal Salam pada Tasyahhud Akhir
+
+أَقَلُّ السَّلَامِ: السَّلَامُ عَلَيْكُمْ، تَشْدِيدُ السَّلَامِ عَلَى السِّينِ
+
+Lafal salam pada tasyahhud akhir yang paling minimal adalah “Assalamu ‘alaikum”. Terdapat tasydid pada huruf sin dari lafal “Assalamu”.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#salam #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Lafal salam pada akhir shalat. Ini teks matannya 🤍
+
+📖 Safinatun Najah no. 33: Lafal Salam pada Tasyahhud Akhir
+
+Lafal salam pada tasyahhud akhir yang paling minimal adalah “Assalamu ‘alaikum”. Terdapat tasydid pada huruf sin dari lafal “Assalamu”.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#salam #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Lafal salam pada akhir shalat. Ini teks matannya 🤍
+📖 Safinatun Najah no. 33: Lafal Salam pada Tasyahhud Akhir
+
+Lafal salam pada tasyahhud akhir yang paling minimal adalah “Assalamu ‘alaikum”. Terdapat tasydid pada huruf sin dari lafal “Assalamu”.
+
+Simpan & bagikan 🤍
+
+#salam #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 255 huruf)
+```
+Lafal salam pada akhir shalat. Ini teks matannya 🤍
+
+Lafal salam pada tasyahhud akhir yang paling minimal adalah “Assalamu ‘alaikum”. Terdapat tasydid pada huruf sin dari lafal “Assalamu”.
+
+📖 Safinatun Najah no. 33: Lafal Salam pada Tasyahhud Akhir
+
+#salam
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Lafal Salam pada Tasyahhud Akhir | Safinatun Najah no. 33 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Lafal salam pada akhir shalat. Ini teks matannya 🤍
+
+Matan Safinatun Najah (سفينة النجاة) no. 33: Lafal Salam pada Tasyahhud Akhir.
+Bab III · Shalat · pembahasan 12. Hanya teks matan: Arab & terjemah.
+
+أَقَلُّ السَّلَامِ: السَّلَامُ عَلَيْكُمْ، تَشْدِيدُ السَّلَامِ عَلَى السِّينِ
+
+Lafal salam pada tasyahhud akhir yang paling minimal adalah “Assalamu ‘alaikum”. Terdapat tasydid pada huruf sin dari lafal “Assalamu”.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #salam
+
+TAG:
+lafal salam shalat, salam tasyahud akhir, fiqih shalat, السلام في الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-33-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-34-1: Waktu-waktu Shalat Wajib (bagian 1/5)
+
+### Instagram
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib
+
+أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
+1. أَوَّلُ وَقْتِ الظُّهْرِ: زَوَالُ الشَّمْسِ، وَآخِرُهُ: مَصِيرُ ظِلِّ الشَّيْءِ مِثْلَهُ، غَيْرَ ظِلِّ الِاسْتِوَاءِ
+
+Waktu-waktu shalat wajib ada lima:
+1. Waktu shalat Dzuhur: dimulai dari tergelincirnya matahari (dari tengah-tengah langit ke arah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib
+
+Waktu-waktu shalat wajib ada lima:
+1. Waktu shalat Dzuhur: dimulai dari tergelincirnya matahari (dari tengah-tengah langit ke arah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Waktu-waktu shalat wajib ada lima 📖
+📖 Safinatun Najah no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib
+
+Waktu-waktu shalat wajib ada lima:
+1. Waktu shalat Dzuhur: dimulai dari tergelincirnya matahari (dari tengah-tengah langit ke arah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.
+
+Simpan & bagikan 🤍
+
+#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 338 huruf)
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+Waktu-waktu shalat wajib ada lima:
+1. Waktu shalat Dzuhur: dimulai dari tergelincirnya matahari (dari tengah-tengah langit ke arah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.
+
+📖 Safinatun Najah no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib
+
+#waktushalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Waktu-waktu Shalat Wajib (bagian 1/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Waktu-waktu shalat wajib ada lima 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib.
+Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
+
+أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
+1. أَوَّلُ وَقْتِ الظُّهْرِ: زَوَالُ الشَّمْسِ، وَآخِرُهُ: مَصِيرُ ظِلِّ الشَّيْءِ مِثْلَهُ، غَيْرَ ظِلِّ الِاسْتِوَاءِ
+
+Waktu-waktu shalat wajib ada lima:
+1. Waktu shalat Dzuhur: dimulai dari tergelincirnya matahari (dari tengah-tengah langit ke arah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #waktushalat
+
+TAG:
+waktu shalat, waktu shalat wajib, fiqih shalat, أوقات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-34-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-34-2: Waktu-waktu Shalat Wajib (bagian 2/5)
+
+### Instagram
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib
+
+أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
+2. وَأَوَّلُ وَقْتِ الْعَصْرِ: إِذَا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلَهُ وَزَادَ قَلِيلًا، وَآخِرُهُ: عِنْدَ غُرُوبِ الشَّمْسِ
+
+Waktu-waktu shalat wajib ada lima:
+2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib
+
+Waktu-waktu shalat wajib ada lima:
+2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Waktu-waktu shalat wajib ada lima 📖
+📖 Safinatun Najah no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib
+
+Waktu-waktu shalat wajib ada lima:
+2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+
+Simpan & bagikan 🤍
+
+#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+Waktu-waktu shalat wajib ada lima:
+2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+
+📖 Safinatun Najah no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib
+
+#waktushalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Waktu-waktu Shalat Wajib (bagian 2/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Waktu-waktu shalat wajib ada lima 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib.
+Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
+
+أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
+2. وَأَوَّلُ وَقْتِ الْعَصْرِ: إِذَا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلَهُ وَزَادَ قَلِيلًا، وَآخِرُهُ: عِنْدَ غُرُوبِ الشَّمْسِ
+
+Waktu-waktu shalat wajib ada lima:
+2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #waktushalat
+
+TAG:
+waktu shalat, waktu shalat wajib, fiqih shalat, أوقات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-34-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-34-3: Waktu-waktu Shalat Wajib (bagian 3/5)
+
+### Instagram
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib
+
+أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
+3. وَأَوَّلُ وَقْتِ الْمَغْرِبِ: غُرُوبُ الشَّمْسِ، وَآخِرُهُ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ
+
+Waktu-waktu shalat wajib ada lima:
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib
+
+Waktu-waktu shalat wajib ada lima:
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Waktu-waktu shalat wajib ada lima 📖
+📖 Safinatun Najah no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib
+
+Waktu-waktu shalat wajib ada lima:
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+
+Simpan & bagikan 🤍
+
+#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 273 huruf)
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+Waktu-waktu shalat wajib ada lima:
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+
+📖 Safinatun Najah no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib
+
+#waktushalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Waktu-waktu Shalat Wajib (bagian 3/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Waktu-waktu shalat wajib ada lima 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib.
+Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
+
+أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
+3. وَأَوَّلُ وَقْتِ الْمَغْرِبِ: غُرُوبُ الشَّمْسِ، وَآخِرُهُ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ
+
+Waktu-waktu shalat wajib ada lima:
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #waktushalat
+
+TAG:
+waktu shalat, waktu shalat wajib, fiqih shalat, أوقات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-34-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-34-4: Waktu-waktu Shalat Wajib (bagian 4/5)
+
+### Instagram
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib
+
+أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
+4. وَأَوَّلُ وَقْتِ الْعِشَاءِ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ، وَآخِرُهُ: طُلُوعُ الْفَجْرِ الصَّادِقِ
+5. وَأَوَّلُ وَقْتِ الصُّبْحِ: طُلُوعُ الْفَجْرِ الصَّادِقِ، وَآخِرُهُ: طُلُوعُ الشَّمْسِ
+
+Waktu-waktu shalat wajib ada lima:
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib
+
+Waktu-waktu shalat wajib ada lima:
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Waktu-waktu shalat wajib ada lima 📖
+📖 Safinatun Najah no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib
+
+Waktu-waktu shalat wajib ada lima:
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
+
+Simpan & bagikan 🤍
+
+#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 349 huruf)
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+Waktu-waktu shalat wajib ada lima:
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
+
+📖 Safinatun Najah no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib
+
+#waktushalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Waktu-waktu Shalat Wajib (bagian 4/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Waktu-waktu shalat wajib ada lima 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib.
+Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
+
+أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
+4. وَأَوَّلُ وَقْتِ الْعِشَاءِ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ، وَآخِرُهُ: طُلُوعُ الْفَجْرِ الصَّادِقِ
+5. وَأَوَّلُ وَقْتِ الصُّبْحِ: طُلُوعُ الْفَجْرِ الصَّادِقِ، وَآخِرُهُ: طُلُوعُ الشَّمْسِ
+
+Waktu-waktu shalat wajib ada lima:
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #waktushalat
+
+TAG:
+waktu shalat, waktu shalat wajib, fiqih shalat, أوقات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-34-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-34-5: Warna Mega (Syafaq) (bagian 5/5)
+
+### Instagram
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 5/5): Warna Mega (Syafaq)
+
+الْأَشْفَاقُ ثَلَاثَةٌ:
+أَحْمَرُ، وَأَصْفَرُ، وَأَبْيَضُ. الْأَحْمَرُ: مَغْرِبٌ، وَالْأَصْفَرُ وَالْأَبْيَضُ: عِشَاءٌ. وَيُنْدَبُ تَأْخِيرُ صَلَاةِ الْعِشَاءِ إِلَى أَنْ يَغِيبَ الشَّفَقُ الْأَصْفَرُ وَالْأَبْيَضُ
+
+Warna sinar matahari senja (mega) ada tiga, yaitu:
+Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+📖 Safinatun Najah no. 34 (bagian 5/5): Warna Mega (Syafaq)
+
+Warna sinar matahari senja (mega) ada tiga, yaitu:
+Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Waktu-waktu shalat wajib ada lima 📖
+📖 Safinatun Najah no. 34 (bagian 5/5): Warna Mega (Syafaq)
+
+Warna sinar matahari senja (mega) ada tiga, yaitu:
+Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih.
+
+Simpan & bagikan 🤍
+
+#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 373 huruf)
+```
+Waktu-waktu shalat wajib ada lima 📖
+
+Warna sinar matahari senja (mega) ada tiga, yaitu:
+Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih.
+
+📖 Safinatun Najah no. 34 (bagian 5/5): Warna Mega (Syafaq)
+
+#waktushalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Warna Mega (Syafaq) (bagian 5/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Waktu-waktu shalat wajib ada lima 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 5/5): Warna Mega (Syafaq).
+Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
+
+الْأَشْفَاقُ ثَلَاثَةٌ:
+أَحْمَرُ، وَأَصْفَرُ، وَأَبْيَضُ. الْأَحْمَرُ: مَغْرِبٌ، وَالْأَصْفَرُ وَالْأَبْيَضُ: عِشَاءٌ. وَيُنْدَبُ تَأْخِيرُ صَلَاةِ الْعِشَاءِ إِلَى أَنْ يَغِيبَ الشَّفَقُ الْأَصْفَرُ وَالْأَبْيَضُ
+
+Warna sinar matahari senja (mega) ada tiga, yaitu:
+Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #waktushalat
+
+TAG:
+waktu shalat, waktu shalat wajib, fiqih shalat, أوقات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-34-5-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-35-1: Waktu-waktu yang Tidak Diperbolehkan untuk Shalat (bagian 1/3)
+
+### Instagram
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+📖 Safinatun Najah no. 35 (bagian 1/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+تَحْرُمُ الصَّلَاةُ الَّتِي لَيْسَ لَهَا سَبَبٌ مُتَقَدِّمٌ وَلَا مُقَارِنٌ فِي خَمْسَةِ أَوْقَاتٍ:
+1. عِنْدَ طُلُوعِ الشَّمْسِ حَتَّى تَرْتَفِعَ قَدْرَ رُمْحٍ
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+1. Ketika matahari terbit sampai naik kira-kira seukuran tombak.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktuterlarang #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+📖 Safinatun Najah no. 35 (bagian 1/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+1. Ketika matahari terbit sampai naik kira-kira seukuran tombak.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktuterlarang #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+📖 Safinatun Najah no. 35 (bagian 1/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+1. Ketika matahari terbit sampai naik kira-kira seukuran tombak.
+
+Simpan & bagikan 🤍
+
+#waktuterlarang #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 336 huruf)
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+1. Ketika matahari terbit sampai naik kira-kira seukuran tombak.
+
+📖 Safinatun Najah no. 35 (bagian 1/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+#waktuterlarang
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Waktu-waktu yang Tidak Diperbolehkan untuk Shalat (bagian 1/3) | Safinatun Najah no. 35 #Shorts
+
+DESKRIPSI:
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 35 (bagian 1/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat.
+Bab III · Shalat · pembahasan 14. Hanya teks matan: Arab & terjemah.
+
+تَحْرُمُ الصَّلَاةُ الَّتِي لَيْسَ لَهَا سَبَبٌ مُتَقَدِّمٌ وَلَا مُقَارِنٌ فِي خَمْسَةِ أَوْقَاتٍ:
+1. عِنْدَ طُلُوعِ الشَّمْسِ حَتَّى تَرْتَفِعَ قَدْرَ رُمْحٍ
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+1. Ketika matahari terbit sampai naik kira-kira seukuran tombak.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #waktuterlarang
+
+TAG:
+waktu terlarang shalat, waktu haram shalat, fiqih shalat, أوقات النهي, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-35-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-35-2: Waktu-waktu yang Tidak Diperbolehkan untuk Shalat (bagian 2/3)
+
+### Instagram
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+📖 Safinatun Najah no. 35 (bagian 2/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+تَحْرُمُ الصَّلَاةُ الَّتِي لَيْسَ لَهَا سَبَبٌ مُتَقَدِّمٌ وَلَا مُقَارِنٌ فِي خَمْسَةِ أَوْقَاتٍ:
+2. وَعِنْدَ الِاسْتِوَاءِ فِي غَيْرِ يَوْمِ الْجُمُعَةِ حَتَّى تَزُولَ
+3. وَعِنْدَ الِاصْفِرَارِ حَتَّى تَغْرُبَ
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+2. Ketika matahari berada tepat di tengah-tengah langit sampai bergeser sedikit, kecuali pada hari Jum’at.
+3. Ketika matahari kekuning-kuningan sampai tenggelam.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktuterlarang #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+📖 Safinatun Najah no. 35 (bagian 2/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+2. Ketika matahari berada tepat di tengah-tengah langit sampai bergeser sedikit, kecuali pada hari Jum’at.
+3. Ketika matahari kekuning-kuningan sampai tenggelam.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktuterlarang #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+📖 Safinatun Najah no. 35 (bagian 2/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+2. Ketika matahari berada tepat di tengah-tengah langit sampai bergeser sedikit, kecuali pada hari Jum’at.
+3. Ketika matahari kekuning-kuningan sampai tenggelam.
+
+Simpan & bagikan 🤍
+
+#waktuterlarang #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 433 huruf)
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+2. Ketika matahari berada tepat di tengah-tengah langit sampai bergeser sedikit, kecuali pada hari Jum’at.
+3. Ketika matahari kekuning-kuningan sampai tenggelam.
+
+📖 Safinatun Najah no. 35 (bagian 2/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+#waktuterlarang
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Waktu-waktu yang Tidak Diperbolehkan untuk Shalat (bagian 2/3) | Safinatun Najah no. 35 #Shorts
+
+DESKRIPSI:
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 35 (bagian 2/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat.
+Bab III · Shalat · pembahasan 14. Hanya teks matan: Arab & terjemah.
+
+تَحْرُمُ الصَّلَاةُ الَّتِي لَيْسَ لَهَا سَبَبٌ مُتَقَدِّمٌ وَلَا مُقَارِنٌ فِي خَمْسَةِ أَوْقَاتٍ:
+2. وَعِنْدَ الِاسْتِوَاءِ فِي غَيْرِ يَوْمِ الْجُمُعَةِ حَتَّى تَزُولَ
+3. وَعِنْدَ الِاصْفِرَارِ حَتَّى تَغْرُبَ
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+2. Ketika matahari berada tepat di tengah-tengah langit sampai bergeser sedikit, kecuali pada hari Jum’at.
+3. Ketika matahari kekuning-kuningan sampai tenggelam.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #waktuterlarang
+
+TAG:
+waktu terlarang shalat, waktu haram shalat, fiqih shalat, أوقات النهي, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-35-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-35-3: Waktu-waktu yang Tidak Diperbolehkan untuk Shalat (bagian 3/3)
+
+### Instagram
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+📖 Safinatun Najah no. 35 (bagian 3/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+تَحْرُمُ الصَّلَاةُ الَّتِي لَيْسَ لَهَا سَبَبٌ مُتَقَدِّمٌ وَلَا مُقَارِنٌ فِي خَمْسَةِ أَوْقَاتٍ:
+4. وَبَعْدَ صَلَاةِ الصُّبْحِ حَتَّى تَطْلُعَ الشَّمْسُ
+5. وَبَعْدَ صَلَاةِ الْعَصْرِ حَتَّى تَغْرُبَ
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+4. Sesudah shalat Shubuh sampai matahari terbit.
+5. Sesudah shalat Ashar sampai matahari terbenam.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktuterlarang #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+📖 Safinatun Najah no. 35 (bagian 3/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+4. Sesudah shalat Shubuh sampai matahari terbit.
+5. Sesudah shalat Ashar sampai matahari terbenam.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#waktuterlarang #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+📖 Safinatun Najah no. 35 (bagian 3/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+4. Sesudah shalat Shubuh sampai matahari terbit.
+5. Sesudah shalat Ashar sampai matahari terbenam.
+
+Simpan & bagikan 🤍
+
+#waktuterlarang #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 370 huruf)
+```
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+4. Sesudah shalat Shubuh sampai matahari terbit.
+5. Sesudah shalat Ashar sampai matahari terbenam.
+
+📖 Safinatun Najah no. 35 (bagian 3/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat
+
+#waktuterlarang
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Waktu-waktu yang Tidak Diperbolehkan untuk Shalat (bagian 3/3) | Safinatun Najah no. 35 #Shorts
+
+DESKRIPSI:
+Waktu-waktu yang tidak boleh untuk shalat 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 35 (bagian 3/3): Waktu-waktu yang Tidak Diperbolehkan untuk Shalat.
+Bab III · Shalat · pembahasan 14. Hanya teks matan: Arab & terjemah.
+
+تَحْرُمُ الصَّلَاةُ الَّتِي لَيْسَ لَهَا سَبَبٌ مُتَقَدِّمٌ وَلَا مُقَارِنٌ فِي خَمْسَةِ أَوْقَاتٍ:
+4. وَبَعْدَ صَلَاةِ الصُّبْحِ حَتَّى تَطْلُعَ الشَّمْسُ
+5. وَبَعْدَ صَلَاةِ الْعَصْرِ حَتَّى تَغْرُبَ
+
+Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:
+4. Sesudah shalat Shubuh sampai matahari terbit.
+5. Sesudah shalat Ashar sampai matahari terbenam.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #waktuterlarang
+
+TAG:
+waktu terlarang shalat, waktu haram shalat, fiqih shalat, أوقات النهي, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-35-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-36-1: Waktu-waktu Jeda saat Shalat (bagian 1/2)
+
+### Instagram
+```
+Tempat saktah (jeda) dalam shalat ada enam 📖
+
+📖 Safinatun Najah no. 36 (bagian 1/2): Waktu-waktu Jeda saat Shalat
+
+سَكَتَاتُ الصَّلَاةِ سِتٌّ:
+1. بَيْنَ تَكْبِيرَةِ الْإِحْرَامِ وَدُعَاءِ الِافْتِتَاحِ
+2. وَبَيْنَ دُعَاءِ الِافْتِتَاحِ وَالتَّعَوُّذِ
+3. وَبَيْنَ الْفَاتِحَةِ وَالتَّعَوُّذِ
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+1. Antara takbiratul ihram dan doa iftitah.
+2. Antara doa iftitah dan ta’awudz.
+3. Antara ta’awudz dan membaca Surat Al Fatihah.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#saktah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tempat saktah (jeda) dalam shalat ada enam 📖
+
+📖 Safinatun Najah no. 36 (bagian 1/2): Waktu-waktu Jeda saat Shalat
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+1. Antara takbiratul ihram dan doa iftitah.
+2. Antara doa iftitah dan ta’awudz.
+3. Antara ta’awudz dan membaca Surat Al Fatihah.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#saktah #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tempat saktah (jeda) dalam shalat ada enam 📖
+📖 Safinatun Najah no. 36 (bagian 1/2): Waktu-waktu Jeda saat Shalat
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+1. Antara takbiratul ihram dan doa iftitah.
+2. Antara doa iftitah dan ta’awudz.
+3. Antara ta’awudz dan membaca Surat Al Fatihah.
+
+Simpan & bagikan 🤍
+
+#saktah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 308 huruf)
+```
+Tempat saktah (jeda) dalam shalat ada enam 📖
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+1. Antara takbiratul ihram dan doa iftitah.
+2. Antara doa iftitah dan ta’awudz.
+3. Antara ta’awudz dan membaca Surat Al Fatihah.
+
+📖 Safinatun Najah no. 36 (bagian 1/2): Waktu-waktu Jeda saat Shalat
+
+#saktah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Waktu-waktu Jeda saat Shalat (bagian 1/2) | Safinatun Najah no. 36 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tempat saktah (jeda) dalam shalat ada enam 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 36 (bagian 1/2): Waktu-waktu Jeda saat Shalat.
+Bab III · Shalat · pembahasan 15. Hanya teks matan: Arab & terjemah.
+
+سَكَتَاتُ الصَّلَاةِ سِتٌّ:
+1. بَيْنَ تَكْبِيرَةِ الْإِحْرَامِ وَدُعَاءِ الِافْتِتَاحِ
+2. وَبَيْنَ دُعَاءِ الِافْتِتَاحِ وَالتَّعَوُّذِ
+3. وَبَيْنَ الْفَاتِحَةِ وَالتَّعَوُّذِ
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+1. Antara takbiratul ihram dan doa iftitah.
+2. Antara doa iftitah dan ta’awudz.
+3. Antara ta’awudz dan membaca Surat Al Fatihah.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #saktah
+
+TAG:
+saktah dalam shalat, jeda dalam shalat, fiqih shalat, السكتات في الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-36-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-36-2: Waktu-waktu Jeda saat Shalat (bagian 2/2)
+
+### Instagram
+```
+Tempat saktah (jeda) dalam shalat ada enam 📖
+
+📖 Safinatun Najah no. 36 (bagian 2/2): Waktu-waktu Jeda saat Shalat
+
+سَكَتَاتُ الصَّلَاةِ سِتٌّ:
+4. وَبَيْنَ آخِرِ الْفَاتِحَةِ وَآمِينَ
+5. وَبَيْنَ آمِينَ وَالسُّورَةِ
+6. وَبَيْنَ السُّورَةِ وَالرُّكُوعِ
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+4. Antara akhir Surat Al Fatihah dan mengucapkan amin.
+5. Antara mengucapkan amin dan membaca surat Al Qur’an.
+6. Antara membaca surat Al Qur’an dan ruku’.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#saktah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tempat saktah (jeda) dalam shalat ada enam 📖
+
+📖 Safinatun Najah no. 36 (bagian 2/2): Waktu-waktu Jeda saat Shalat
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+4. Antara akhir Surat Al Fatihah dan mengucapkan amin.
+5. Antara mengucapkan amin dan membaca surat Al Qur’an.
+6. Antara membaca surat Al Qur’an dan ruku’.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#saktah #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Tempat saktah (jeda) dalam shalat ada enam 📖
+📖 Safinatun Najah no. 36 (bagian 2/2): Waktu-waktu Jeda saat Shalat
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+4. Antara akhir Surat Al Fatihah dan mengucapkan amin.
+5. Antara mengucapkan amin dan membaca surat Al Qur’an.
+6. Antara membaca surat Al Qur’an dan ruku’.
+
+Simpan & bagikan 🤍
+
+#saktah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 335 huruf)
+```
+Tempat saktah (jeda) dalam shalat ada enam 📖
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+4. Antara akhir Surat Al Fatihah dan mengucapkan amin.
+5. Antara mengucapkan amin dan membaca surat Al Qur’an.
+6. Antara membaca surat Al Qur’an dan ruku’.
+
+📖 Safinatun Najah no. 36 (bagian 2/2): Waktu-waktu Jeda saat Shalat
+
+#saktah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Waktu-waktu Jeda saat Shalat (bagian 2/2) | Safinatun Najah no. 36 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Tempat saktah (jeda) dalam shalat ada enam 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 36 (bagian 2/2): Waktu-waktu Jeda saat Shalat.
+Bab III · Shalat · pembahasan 15. Hanya teks matan: Arab & terjemah.
+
+سَكَتَاتُ الصَّلَاةِ سِتٌّ:
+4. وَبَيْنَ آخِرِ الْفَاتِحَةِ وَآمِينَ
+5. وَبَيْنَ آمِينَ وَالسُّورَةِ
+6. وَبَيْنَ السُّورَةِ وَالرُّكُوعِ
+
+Tempat saktah pada waktu shalat ada enam tempat, yaitu:
+4. Antara akhir Surat Al Fatihah dan mengucapkan amin.
+5. Antara mengucapkan amin dan membaca surat Al Qur’an.
+6. Antara membaca surat Al Qur’an dan ruku’.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #saktah
+
+TAG:
+saktah dalam shalat, jeda dalam shalat, fiqih shalat, السكتات في الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-36-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-37-1: Rukun Shalat yang Diharuskan Thuma’ninah (bagian 1/2)
+
+### Instagram
+```
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+
+📖 Safinatun Najah no. 37 (bagian 1/2): Rukun Shalat yang Diharuskan Thuma’ninah
+
+الْأَرْكَانُ الَّتِي تَلْزَمُ فِيهَا الطُّمَأْنِينَةُ أَرْبَعَةٌ:
+1. الرُّكُوعُ
+2. وَالِاعْتِدَالُ
+3. وَالسُّجُودُ
+4. وَالْجُلُوسُ بَيْنَ السَّجْدَتَيْنِ
+
+Rukun-rukun shalat yang diwajibkan mengerjakannya dengan thuma’ninah ada empat, yaitu:
+1. Ketika ruku’.
+2. Ketika i’tidal.
+3. Ketika sujud.
+4. Ketika duduk antara dua sujud.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#thumaninah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+
+📖 Safinatun Najah no. 37 (bagian 1/2): Rukun Shalat yang Diharuskan Thuma’ninah
+
+Rukun-rukun shalat yang diwajibkan mengerjakannya dengan thuma’ninah ada empat, yaitu:
+1. Ketika ruku’.
+2. Ketika i’tidal.
+3. Ketika sujud.
+4. Ketika duduk antara dua sujud.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#thumaninah #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+📖 Safinatun Najah no. 37 (bagian 1/2): Rukun Shalat yang Diharuskan Thuma’ninah
+
+Rukun-rukun shalat yang diwajibkan mengerjakannya dengan thuma’ninah ada empat, yaitu:
+1. Ketika ruku’.
+2. Ketika i’tidal.
+3. Ketika sujud.
+4. Ketika duduk antara dua sujud.
+
+Simpan & bagikan 🤍
+
+#thumaninah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 316 huruf)
+```
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+
+Rukun-rukun shalat yang diwajibkan mengerjakannya dengan thuma’ninah ada empat, yaitu:
+1. Ketika ruku’.
+2. Ketika i’tidal.
+3. Ketika sujud.
+4. Ketika duduk antara dua sujud.
+
+📖 Safinatun Najah no. 37 (bagian 1/2): Rukun Shalat yang Diharuskan Thuma’ninah
+
+#thumaninah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun Shalat yang Diharuskan Thuma’ninah (bagian 1/2) | Safinatun Najah no. 37 #Shorts
+
+DESKRIPSI:
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 37 (bagian 1/2): Rukun Shalat yang Diharuskan Thuma’ninah.
+Bab III · Shalat · pembahasan 16. Hanya teks matan: Arab & terjemah.
+
+الْأَرْكَانُ الَّتِي تَلْزَمُ فِيهَا الطُّمَأْنِينَةُ أَرْبَعَةٌ:
+1. الرُّكُوعُ
+2. وَالِاعْتِدَالُ
+3. وَالسُّجُودُ
+4. وَالْجُلُوسُ بَيْنَ السَّجْدَتَيْنِ
+
+Rukun-rukun shalat yang diwajibkan mengerjakannya dengan thuma’ninah ada empat, yaitu:
+1. Ketika ruku’.
+2. Ketika i’tidal.
+3. Ketika sujud.
+4. Ketika duduk antara dua sujud.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #thumaninah
+
+TAG:
+thumaninah, rukun thumaninah, fiqih shalat, الطمأنينة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-37-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-37-2: Rukun Shalat yang Diharuskan Thuma’ninah (bagian 2/2)
+
+### Instagram
+```
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+
+📖 Safinatun Najah no. 37 (bagian 2/2): Rukun Shalat yang Diharuskan Thuma’ninah
+
+الطُّمَأْنِينَةُ هِيَ: سُكُونٌ بَعْدَ حَرَكَةٍ، بِحَيْثُ يَسْتَقِرُّ كُلُّ عُضْوٍ مَحَلَّهُ بِقَدْرِ سُبْحَانَ اللَّهِ
+
+Thuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) sampai semua anggota badan tetap (tidak bergerak) dengan waktu kurang lebih seperti mengucapkan tasbih (subhanallah).
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#thumaninah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+
+📖 Safinatun Najah no. 37 (bagian 2/2): Rukun Shalat yang Diharuskan Thuma’ninah
+
+Thuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) sampai semua anggota badan tetap (tidak bergerak) dengan waktu kurang lebih seperti mengucapkan tasbih (subhanallah).
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#thumaninah #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+📖 Safinatun Najah no. 37 (bagian 2/2): Rukun Shalat yang Diharuskan Thuma’ninah
+
+Thuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) sampai semua anggota badan tetap (tidak bergerak) dengan waktu kurang lebih seperti mengucapkan tasbih (subhanallah).
+
+Simpan & bagikan 🤍
+
+#thumaninah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 334 huruf)
+```
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+
+Thuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) sampai semua anggota badan tetap (tidak bergerak) dengan waktu kurang lebih seperti mengucapkan tasbih (subhanallah).
+
+📖 Safinatun Najah no. 37 (bagian 2/2): Rukun Shalat yang Diharuskan Thuma’ninah
+
+#thumaninah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun Shalat yang Diharuskan Thuma’ninah (bagian 2/2) | Safinatun Najah no. 37 #Shorts
+
+DESKRIPSI:
+Rukun shalat yang wajib thuma'ninah ada empat 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 37 (bagian 2/2): Rukun Shalat yang Diharuskan Thuma’ninah.
+Bab III · Shalat · pembahasan 16. Hanya teks matan: Arab & terjemah.
+
+الطُّمَأْنِينَةُ هِيَ: سُكُونٌ بَعْدَ حَرَكَةٍ، بِحَيْثُ يَسْتَقِرُّ كُلُّ عُضْوٍ مَحَلَّهُ بِقَدْرِ سُبْحَانَ اللَّهِ
+
+Thuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) sampai semua anggota badan tetap (tidak bergerak) dengan waktu kurang lebih seperti mengucapkan tasbih (subhanallah).
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #thumaninah
+
+TAG:
+thumaninah, rukun thumaninah, fiqih shalat, الطمأنينة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-37-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-38-1: Sebab-sebab yang Mengharuskan Sujud Sahwi (bagian 1/2)
+
+### Instagram
+```
+Sebab sujud sahwi ada empat 📖
+
+📖 Safinatun Najah no. 38 (bagian 1/2): Sebab-sebab yang Mengharuskan Sujud Sahwi
+
+أَسْبَابُ سُجُودِ السَّهْوِ أَرْبَعَةٌ:
+1. الْأَوَّلُ: تَرْكُ بَعْضٍ مِنْ أَبْعَاضِ الصَّلَاةِ، أَوْ بَعْضِ الْبَعْضِ
+2. الثَّانِي: فِعْلُ مَا يُبْطِلُ عَمْدُهُ وَلَا يُبْطِلُ سَهْوُهُ، إِذَا فَعَلَهُ نَاسِيًا
+
+Sebab sujud sahwi ada empat, yaitu:
+1. Meninggalkan sebagian dari sunnah-sunnah ab’adh.
+2. Mengerjakan sesuatu yang membatalkan (jika dikerjakan dengan sengaja dan tidak membatalkan jika dalam keadaan lupa) dalam keadaan lupa.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujudsahwi #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Sebab sujud sahwi ada empat 📖
+
+📖 Safinatun Najah no. 38 (bagian 1/2): Sebab-sebab yang Mengharuskan Sujud Sahwi
+
+Sebab sujud sahwi ada empat, yaitu:
+1. Meninggalkan sebagian dari sunnah-sunnah ab’adh.
+2. Mengerjakan sesuatu yang membatalkan (jika dikerjakan dengan sengaja dan tidak membatalkan jika dalam keadaan lupa) dalam keadaan lupa.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujudsahwi #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Sebab sujud sahwi ada empat 📖
+📖 Safinatun Najah no. 38 (bagian 1/2): Sebab-sebab yang Mengharuskan Sujud Sahwi
+
+Sebab sujud sahwi ada empat, yaitu:
+1. Meninggalkan sebagian dari sunnah-sunnah ab’adh.
+2. Mengerjakan sesuatu yang membatalkan (jika dikerjakan dengan sengaja dan tidak membatalkan jika dalam keadaan lupa) dalam keadaan lupa.
+
+Simpan & bagikan 🤍
+
+#sujudsahwi #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 352 huruf)
+```
+Sebab sujud sahwi ada empat 📖
+
+Sebab sujud sahwi ada empat, yaitu:
+1. Meninggalkan sebagian dari sunnah-sunnah ab’adh.
+2. Mengerjakan sesuatu yang membatalkan (jika dikerjakan dengan sengaja dan tidak membatalkan jika dalam keadaan lupa) dalam keadaan lupa.
+
+📖 Safinatun Najah no. 38 (bagian 1/2): Sebab-sebab yang Mengharuskan Sujud Sahwi
+
+#sujudsahwi
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Sebab-sebab yang Mengharuskan Sujud Sahwi (bagian 1/2) | Safinatun Najah no. 38 #Shorts
+
+DESKRIPSI:
+Sebab sujud sahwi ada empat 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 38 (bagian 1/2): Sebab-sebab yang Mengharuskan Sujud Sahwi.
+Bab III · Shalat · pembahasan 17. Hanya teks matan: Arab & terjemah.
+
+أَسْبَابُ سُجُودِ السَّهْوِ أَرْبَعَةٌ:
+1. الْأَوَّلُ: تَرْكُ بَعْضٍ مِنْ أَبْعَاضِ الصَّلَاةِ، أَوْ بَعْضِ الْبَعْضِ
+2. الثَّانِي: فِعْلُ مَا يُبْطِلُ عَمْدُهُ وَلَا يُبْطِلُ سَهْوُهُ، إِذَا فَعَلَهُ نَاسِيًا
+
+Sebab sujud sahwi ada empat, yaitu:
+1. Meninggalkan sebagian dari sunnah-sunnah ab’adh.
+2. Mengerjakan sesuatu yang membatalkan (jika dikerjakan dengan sengaja dan tidak membatalkan jika dalam keadaan lupa) dalam keadaan lupa.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #sujudsahwi
+
+TAG:
+sujud sahwi, sebab sujud sahwi, fiqih shalat, سجود السهو, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-38-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-38-2: Sebab-sebab yang Mengharuskan Sujud Sahwi (bagian 2/2)
+
+### Instagram
+```
+Sebab sujud sahwi ada empat 📖
+
+📖 Safinatun Najah no. 38 (bagian 2/2): Sebab-sebab yang Mengharuskan Sujud Sahwi
+
+أَسْبَابُ سُجُودِ السَّهْوِ أَرْبَعَةٌ:
+3. الثَّالِثُ: نَقْلُ رُكْنٍ قَوْلِيٍّ إِلَى غَيْرِ مَحَلِّهِ
+4. الرَّابِعُ: إِيقَاعُ رُكْنٍ فِعْلِيٍّ مَعَ احْتِمَالِ الزِّيَادَةِ
+
+Sebab sujud sahwi ada empat, yaitu:
+3. Memindahkan rukun qauli ke bukan tempatnya.
+4. Mengerjakan rukun fi’li dengan kemungkinan melebihkan.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujudsahwi #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Sebab sujud sahwi ada empat 📖
+
+📖 Safinatun Najah no. 38 (bagian 2/2): Sebab-sebab yang Mengharuskan Sujud Sahwi
+
+Sebab sujud sahwi ada empat, yaitu:
+3. Memindahkan rukun qauli ke bukan tempatnya.
+4. Mengerjakan rukun fi’li dengan kemungkinan melebihkan.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sujudsahwi #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Sebab sujud sahwi ada empat 📖
+📖 Safinatun Najah no. 38 (bagian 2/2): Sebab-sebab yang Mengharuskan Sujud Sahwi
+
+Sebab sujud sahwi ada empat, yaitu:
+3. Memindahkan rukun qauli ke bukan tempatnya.
+4. Mengerjakan rukun fi’li dengan kemungkinan melebihkan.
+
+Simpan & bagikan 🤍
+
+#sujudsahwi #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 266 huruf)
+```
+Sebab sujud sahwi ada empat 📖
+
+Sebab sujud sahwi ada empat, yaitu:
+3. Memindahkan rukun qauli ke bukan tempatnya.
+4. Mengerjakan rukun fi’li dengan kemungkinan melebihkan.
+
+📖 Safinatun Najah no. 38 (bagian 2/2): Sebab-sebab yang Mengharuskan Sujud Sahwi
+
+#sujudsahwi
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Sebab-sebab yang Mengharuskan Sujud Sahwi (bagian 2/2) | Safinatun Najah no. 38 #Shorts
+
+DESKRIPSI:
+Sebab sujud sahwi ada empat 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 38 (bagian 2/2): Sebab-sebab yang Mengharuskan Sujud Sahwi.
+Bab III · Shalat · pembahasan 17. Hanya teks matan: Arab & terjemah.
+
+أَسْبَابُ سُجُودِ السَّهْوِ أَرْبَعَةٌ:
+3. الثَّالِثُ: نَقْلُ رُكْنٍ قَوْلِيٍّ إِلَى غَيْرِ مَحَلِّهِ
+4. الرَّابِعُ: إِيقَاعُ رُكْنٍ فِعْلِيٍّ مَعَ احْتِمَالِ الزِّيَادَةِ
+
+Sebab sujud sahwi ada empat, yaitu:
+3. Memindahkan rukun qauli ke bukan tempatnya.
+4. Mengerjakan rukun fi’li dengan kemungkinan melebihkan.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #sujudsahwi
+
+TAG:
+sujud sahwi, sebab sujud sahwi, fiqih shalat, سجود السهو, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-38-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-39-1: Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh (bagian 1/2)
+
+### Instagram
+```
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+
+📖 Safinatun Najah no. 39 (bagian 1/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh
+
+أَبْعَاضُ الصَّلَاةِ سَبْعَةٌ:
+1. التَّشَهُّدُ الْأَوَّلُ
+2. وَقُعُودُهُ
+3. وَالصَّلَاةُ عَلَى النَّبِيِّ فِيهِ
+4. وَالصَّلَاةُ عَلَى الْآلِ فِي التَّشَهُّدِ الْأَخِيرِ
+
+Sunnah ab’adh ada enam, yaitu:
+1. Tasyahhud awal.
+2. Duduk tasyahud awal.
+3. Shalawat untuk Nabi Muhammad ketika tasyahud awal.
+4. Shalawat untuk keluarga Nabi ketika tasyahud akhir.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sunnahabadh #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+
+📖 Safinatun Najah no. 39 (bagian 1/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh
+
+Sunnah ab’adh ada enam, yaitu:
+1. Tasyahhud awal.
+2. Duduk tasyahud awal.
+3. Shalawat untuk Nabi Muhammad ketika tasyahud awal.
+4. Shalawat untuk keluarga Nabi ketika tasyahud akhir.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sunnahabadh #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+📖 Safinatun Najah no. 39 (bagian 1/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh
+
+Sunnah ab’adh ada enam, yaitu:
+1. Tasyahhud awal.
+2. Duduk tasyahud awal.
+3. Shalawat untuk Nabi Muhammad ketika tasyahud awal.
+4. Shalawat untuk keluarga Nabi ketika tasyahud akhir.
+
+Simpan & bagikan 🤍
+
+#sunnahabadh #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 336 huruf)
+```
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+
+Sunnah ab’adh ada enam, yaitu:
+1. Tasyahhud awal.
+2. Duduk tasyahud awal.
+3. Shalawat untuk Nabi Muhammad ketika tasyahud awal.
+4. Shalawat untuk keluarga Nabi ketika tasyahud akhir.
+
+📖 Safinatun Najah no. 39 (bagian 1/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh
+
+#sunnahabadh
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh (bagian 1/2) | Safinatun Najah no. 39 #Shorts
+
+DESKRIPSI:
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 39 (bagian 1/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh.
+Bab III · Shalat · pembahasan 18. Hanya teks matan: Arab & terjemah.
+
+أَبْعَاضُ الصَّلَاةِ سَبْعَةٌ:
+1. التَّشَهُّدُ الْأَوَّلُ
+2. وَقُعُودُهُ
+3. وَالصَّلَاةُ عَلَى النَّبِيِّ فِيهِ
+4. وَالصَّلَاةُ عَلَى الْآلِ فِي التَّشَهُّدِ الْأَخِيرِ
+
+Sunnah ab’adh ada enam, yaitu:
+1. Tasyahhud awal.
+2. Duduk tasyahud awal.
+3. Shalawat untuk Nabi Muhammad ketika tasyahud awal.
+4. Shalawat untuk keluarga Nabi ketika tasyahud akhir.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #sunnahabadh
+
+TAG:
+sunnah abadh, sunnah ab'adh shalat, fiqih shalat, أبعاض الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-39-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-39-2: Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh (bagian 2/2)
+
+### Instagram
+```
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+
+📖 Safinatun Najah no. 39 (bagian 2/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh
+
+أَبْعَاضُ الصَّلَاةِ سَبْعَةٌ:
+5. وَالْقُنُوتُ
+6. وَقِيَامُهُ
+7. وَالصَّلَاةُ وَالسَّلَامُ عَلَى النَّبِيِّ وَآلِهِ وَصَحْبِهِ فِيهِ
+
+Sunnah ab’adh ada enam, yaitu:
+5. Doa qunut.
+6. Berdiri untuk doa qunut.
+7. Shalawat dan salam untuk Nabi Muhammad, keluarga dan sahabatnya ketika doa qunut.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sunnahabadh #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+
+📖 Safinatun Najah no. 39 (bagian 2/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh
+
+Sunnah ab’adh ada enam, yaitu:
+5. Doa qunut.
+6. Berdiri untuk doa qunut.
+7. Shalawat dan salam untuk Nabi Muhammad, keluarga dan sahabatnya ketika doa qunut.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#sunnahabadh #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+📖 Safinatun Najah no. 39 (bagian 2/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh
+
+Sunnah ab’adh ada enam, yaitu:
+5. Doa qunut.
+6. Berdiri untuk doa qunut.
+7. Shalawat dan salam untuk Nabi Muhammad, keluarga dan sahabatnya ketika doa qunut.
+
+Simpan & bagikan 🤍
+
+#sunnahabadh #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 311 huruf)
+```
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+
+Sunnah ab’adh ada enam, yaitu:
+5. Doa qunut.
+6. Berdiri untuk doa qunut.
+7. Shalawat dan salam untuk Nabi Muhammad, keluarga dan sahabatnya ketika doa qunut.
+
+📖 Safinatun Najah no. 39 (bagian 2/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh
+
+#sunnahabadh
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh (bagian 2/2) | Safinatun Najah no. 39 #Shorts
+
+DESKRIPSI:
+Sunnah ab'adh dalam shalat. Ini teks matannya 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 39 (bagian 2/2): Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh.
+Bab III · Shalat · pembahasan 18. Hanya teks matan: Arab & terjemah.
+
+أَبْعَاضُ الصَّلَاةِ سَبْعَةٌ:
+5. وَالْقُنُوتُ
+6. وَقِيَامُهُ
+7. وَالصَّلَاةُ وَالسَّلَامُ عَلَى النَّبِيِّ وَآلِهِ وَصَحْبِهِ فِيهِ
+
+Sunnah ab’adh ada enam, yaitu:
+5. Doa qunut.
+6. Berdiri untuk doa qunut.
+7. Shalawat dan salam untuk Nabi Muhammad, keluarga dan sahabatnya ketika doa qunut.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #sunnahabadh
+
+TAG:
+sunnah abadh, sunnah ab'adh shalat, fiqih shalat, أبعاض الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-39-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-40-1: Pembatal Shalat (bagian 1/5)
+
+### Instagram
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 1/5): Pembatal Shalat
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+1. بِالْحَدَثِ
+2. وَبِوُقُوعِ النَّجَاسَةِ إِنْ لَمْ تُلْقَ حَالًا مِنْ غَيْرِ حَمْلٍ
+3. وَانْكِشَافِ الْعَوْرَةِ إِنْ لَمْ تُسْتَرْ حَالًا
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+1. Berhadats.
+2. Terkena najis, jika tidak dihilangkan seketika, tanpa memegang najis tersebut.
+3. Terbuka aurat, jika tidak ditutup seketika.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 1/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+1. Berhadats.
+2. Terkena najis, jika tidak dihilangkan seketika, tanpa memegang najis tersebut.
+3. Terbuka aurat, jika tidak ditutup seketika.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+📖 Safinatun Najah no. 40 (bagian 1/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+1. Berhadats.
+2. Terkena najis, jika tidak dihilangkan seketika, tanpa memegang najis tersebut.
+3. Terbuka aurat, jika tidak ditutup seketika.
+
+Simpan & bagikan 🤍
+
+#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 322 huruf)
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+1. Berhadats.
+2. Terkena najis, jika tidak dihilangkan seketika, tanpa memegang najis tersebut.
+3. Terbuka aurat, jika tidak ditutup seketika.
+
+📖 Safinatun Najah no. 40 (bagian 1/5): Pembatal Shalat
+
+#pembatalshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Pembatal Shalat (bagian 1/5) | Safinatun Najah no. 40 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 40 (bagian 1/5): Pembatal Shalat.
+Bab III · Shalat · pembahasan 19. Hanya teks matan: Arab & terjemah.
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+1. بِالْحَدَثِ
+2. وَبِوُقُوعِ النَّجَاسَةِ إِنْ لَمْ تُلْقَ حَالًا مِنْ غَيْرِ حَمْلٍ
+3. وَانْكِشَافِ الْعَوْرَةِ إِنْ لَمْ تُسْتَرْ حَالًا
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+1. Berhadats.
+2. Terkena najis, jika tidak dihilangkan seketika, tanpa memegang najis tersebut.
+3. Terbuka aurat, jika tidak ditutup seketika.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #pembatalshalat
+
+TAG:
+pembatal shalat, yang membatalkan shalat, fiqih shalat, مبطلات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-40-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-40-2: Pembatal Shalat (bagian 2/5)
+
+### Instagram
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 2/5): Pembatal Shalat
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+4. وَالنُّطْقِ بِحَرْفَيْنِ أَوْ حَرْفٍ مُفْهِمٍ عَمْدًا
+5. وَبِالْمُفَطِّرِ عَمْدًا
+6. وَبِالْأَكْلِ الْكَثِيرِ نَاسِيًا
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+4. Mengucapkan dua huruf atau satu huruf yang dapat difahami dengan sengaja.
+5. Makan (sedikit) dengan sengaja.
+6. Makan yang banyak sekalipun lupa.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 2/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+4. Mengucapkan dua huruf atau satu huruf yang dapat difahami dengan sengaja.
+5. Makan (sedikit) dengan sengaja.
+6. Makan yang banyak sekalipun lupa.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+📖 Safinatun Najah no. 40 (bagian 2/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+4. Mengucapkan dua huruf atau satu huruf yang dapat difahami dengan sengaja.
+5. Makan (sedikit) dengan sengaja.
+6. Makan yang banyak sekalipun lupa.
+
+Simpan & bagikan 🤍
+
+#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 328 huruf)
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+4. Mengucapkan dua huruf atau satu huruf yang dapat difahami dengan sengaja.
+5. Makan (sedikit) dengan sengaja.
+6. Makan yang banyak sekalipun lupa.
+
+📖 Safinatun Najah no. 40 (bagian 2/5): Pembatal Shalat
+
+#pembatalshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Pembatal Shalat (bagian 2/5) | Safinatun Najah no. 40 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 40 (bagian 2/5): Pembatal Shalat.
+Bab III · Shalat · pembahasan 19. Hanya teks matan: Arab & terjemah.
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+4. وَالنُّطْقِ بِحَرْفَيْنِ أَوْ حَرْفٍ مُفْهِمٍ عَمْدًا
+5. وَبِالْمُفَطِّرِ عَمْدًا
+6. وَبِالْأَكْلِ الْكَثِيرِ نَاسِيًا
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+4. Mengucapkan dua huruf atau satu huruf yang dapat difahami dengan sengaja.
+5. Makan (sedikit) dengan sengaja.
+6. Makan yang banyak sekalipun lupa.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #pembatalshalat
+
+TAG:
+pembatal shalat, yang membatalkan shalat, fiqih shalat, مبطلات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-40-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-40-3: Pembatal Shalat (bagian 3/5)
+
+### Instagram
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 3/5): Pembatal Shalat
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+7. وَثَلَاثِ حَرَكَاتٍ مُتَوَالِيَاتٍ وَلَوْ سَهْوًا
+8. وَالْوَثْبَةِ الْفَاحِشَةِ
+9. وَالضَّرْبَةِ الْمُفْرِطَةِ
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+7. Bergerak dengan tiga gerakan berturut-turut sekalipun lupa.
+8. Melompat yang merusak shalat.
+9. Memukul yang melampaui batas.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 3/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+7. Bergerak dengan tiga gerakan berturut-turut sekalipun lupa.
+8. Melompat yang merusak shalat.
+9. Memukul yang melampaui batas.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+📖 Safinatun Najah no. 40 (bagian 3/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+7. Bergerak dengan tiga gerakan berturut-turut sekalipun lupa.
+8. Melompat yang merusak shalat.
+9. Memukul yang melampaui batas.
+
+Simpan & bagikan 🤍
+
+#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 308 huruf)
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+7. Bergerak dengan tiga gerakan berturut-turut sekalipun lupa.
+8. Melompat yang merusak shalat.
+9. Memukul yang melampaui batas.
+
+📖 Safinatun Najah no. 40 (bagian 3/5): Pembatal Shalat
+
+#pembatalshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Pembatal Shalat (bagian 3/5) | Safinatun Najah no. 40 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 40 (bagian 3/5): Pembatal Shalat.
+Bab III · Shalat · pembahasan 19. Hanya teks matan: Arab & terjemah.
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+7. وَثَلَاثِ حَرَكَاتٍ مُتَوَالِيَاتٍ وَلَوْ سَهْوًا
+8. وَالْوَثْبَةِ الْفَاحِشَةِ
+9. وَالضَّرْبَةِ الْمُفْرِطَةِ
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+7. Bergerak dengan tiga gerakan berturut-turut sekalipun lupa.
+8. Melompat yang merusak shalat.
+9. Memukul yang melampaui batas.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #pembatalshalat
+
+TAG:
+pembatal shalat, yang membatalkan shalat, fiqih shalat, مبطلات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-40-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-40-4: Pembatal Shalat (bagian 4/5)
+
+### Instagram
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 4/5): Pembatal Shalat
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+10. وَزِيَادَةِ رُكْنٍ فِعْلِيٍّ عَمْدًا
+11. وَالتَّقَدُّمِ عَلَى إِمَامِهِ بِرُكْنَيْنِ، وَالتَّخَلُّفِ بِهِمَا بِغَيْرِ عُذْرٍ
+12. وَنِيَّةِ قَطْعِ الصَّلَاةِ
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+10. Menambah rukun fi’li dengan sengaja.
+11. Lebih cepat atau lebih lambat dua rukun shalat dari imam dengan tanpa udzur.
+12. Berniat menghentikan shalat.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 4/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+10. Menambah rukun fi’li dengan sengaja.
+11. Lebih cepat atau lebih lambat dua rukun shalat dari imam dengan tanpa udzur.
+12. Berniat menghentikan shalat.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+📖 Safinatun Najah no. 40 (bagian 4/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+10. Menambah rukun fi’li dengan sengaja.
+11. Lebih cepat atau lebih lambat dua rukun shalat dari imam dengan tanpa udzur.
+12. Berniat menghentikan shalat.
+
+Simpan & bagikan 🤍
+
+#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 334 huruf)
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+10. Menambah rukun fi’li dengan sengaja.
+11. Lebih cepat atau lebih lambat dua rukun shalat dari imam dengan tanpa udzur.
+12. Berniat menghentikan shalat.
+
+📖 Safinatun Najah no. 40 (bagian 4/5): Pembatal Shalat
+
+#pembatalshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Pembatal Shalat (bagian 4/5) | Safinatun Najah no. 40 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 40 (bagian 4/5): Pembatal Shalat.
+Bab III · Shalat · pembahasan 19. Hanya teks matan: Arab & terjemah.
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+10. وَزِيَادَةِ رُكْنٍ فِعْلِيٍّ عَمْدًا
+11. وَالتَّقَدُّمِ عَلَى إِمَامِهِ بِرُكْنَيْنِ، وَالتَّخَلُّفِ بِهِمَا بِغَيْرِ عُذْرٍ
+12. وَنِيَّةِ قَطْعِ الصَّلَاةِ
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+10. Menambah rukun fi’li dengan sengaja.
+11. Lebih cepat atau lebih lambat dua rukun shalat dari imam dengan tanpa udzur.
+12. Berniat menghentikan shalat.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #pembatalshalat
+
+TAG:
+pembatal shalat, yang membatalkan shalat, fiqih shalat, مبطلات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-40-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-40-5: Pembatal Shalat (bagian 5/5)
+
+### Instagram
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 5/5): Pembatal Shalat
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+13. وَتَعْلِيقِ قَطْعِهَا بِشَيْءٍ
+14. وَالتَّرَدُّدِ فِي قَطْعِهَا
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+13. Menggantungkan shalatnya dengan suatu hal.
+14. Ragu-ragu dalam menghentikan shalat (antara diteruskan atau dihentikan).
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+📖 Safinatun Najah no. 40 (bagian 5/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+13. Menggantungkan shalatnya dengan suatu hal.
+14. Ragu-ragu dalam menghentikan shalat (antara diteruskan atau dihentikan).
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+📖 Safinatun Najah no. 40 (bagian 5/5): Pembatal Shalat
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+13. Menggantungkan shalatnya dengan suatu hal.
+14. Ragu-ragu dalam menghentikan shalat (antara diteruskan atau dihentikan).
+
+Simpan & bagikan 🤍
+
+#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 303 huruf)
+```
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+13. Menggantungkan shalatnya dengan suatu hal.
+14. Ragu-ragu dalam menghentikan shalat (antara diteruskan atau dihentikan).
+
+📖 Safinatun Najah no. 40 (bagian 5/5): Pembatal Shalat
+
+#pembatalshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Pembatal Shalat (bagian 5/5) | Safinatun Najah no. 40 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Perkara yang membatalkan shalat ada empat belas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 40 (bagian 5/5): Pembatal Shalat.
+Bab III · Shalat · pembahasan 19. Hanya teks matan: Arab & terjemah.
+
+تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:
+13. وَتَعْلِيقِ قَطْعِهَا بِشَيْءٍ
+14. وَالتَّرَدُّدِ فِي قَطْعِهَا
+
+Perkara yang membatalkan shalat ada empat belas, yaitu:
+13. Menggantungkan shalatnya dengan suatu hal.
+14. Ragu-ragu dalam menghentikan shalat (antara diteruskan atau dihentikan).
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #pembatalshalat
+
+TAG:
+pembatal shalat, yang membatalkan shalat, fiqih shalat, مبطلات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-40-5-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-41: Kapan Diwajibkan Berniat sebagai Imam Shalat?
+
+### Instagram
+```
+Kapan imam wajib berniat menjadi imam? 📖
+
+📖 Safinatun Najah no. 41: Kapan Diwajibkan Berniat sebagai Imam Shalat?
+
+الَّذِي يَلْزَمُ فِيهِ نِيَّةُ الْإِمَامَةِ أَرْبَعٌ:
+1. الْجُمُعَةُ
+2. وَالْمُعَادَةُ
+3. وَالْمَنْذُورَةُ جَمَاعَةً
+4. وَالْمُتَقَدِّمَةُ فِي الْمَطَرِ
+
+Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu:
+1. Menjadi imam shalat Jum’at.
+2. Menjadi imam dalam shalat i’adah (shalat yang diulang).
+3. Menjadi imam shalat nadzar berjama’ah.
+4. Menjadi imam shalat jamak taqdim dengan sebab hujan.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#imamshalat #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Kapan imam wajib berniat menjadi imam? 📖
+
+📖 Safinatun Najah no. 41: Kapan Diwajibkan Berniat sebagai Imam Shalat?
+
+Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu:
+1. Menjadi imam shalat Jum’at.
+2. Menjadi imam dalam shalat i’adah (shalat yang diulang).
+3. Menjadi imam shalat nadzar berjama’ah.
+4. Menjadi imam shalat jamak taqdim dengan sebab hujan.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#imamshalat #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Kapan imam wajib berniat menjadi imam? 📖
+📖 Safinatun Najah no. 41: Kapan Diwajibkan Berniat sebagai Imam Shalat?
+
+Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu:
+1. Menjadi imam shalat Jum’at.
+2. Menjadi imam dalam shalat i’adah (shalat yang diulang).
+3. Menjadi imam shalat nadzar berjama’ah.
+4. Menjadi imam shalat jamak taqdim dengan sebab hujan.
+
+Simpan & bagikan 🤍
+
+#imamshalat #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 387 huruf)
+```
+Kapan imam wajib berniat menjadi imam? 📖
+
+Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu:
+1. Menjadi imam shalat Jum’at.
+2. Menjadi imam dalam shalat i’adah (shalat yang diulang).
+3. Menjadi imam shalat nadzar berjama’ah.
+4. Menjadi imam shalat jamak taqdim dengan sebab hujan.
+
+📖 Safinatun Najah no. 41: Kapan Diwajibkan Berniat sebagai Imam Shalat?
+
+#imamshalat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Kapan Diwajibkan Berniat sebagai Imam Shalat? | Safinatun Najah no. 41 #Shorts
+
+DESKRIPSI:
+Kapan imam wajib berniat menjadi imam? 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 41: Kapan Diwajibkan Berniat sebagai Imam Shalat?.
+Bab III · Shalat · pembahasan 20. Hanya teks matan: Arab & terjemah.
+
+الَّذِي يَلْزَمُ فِيهِ نِيَّةُ الْإِمَامَةِ أَرْبَعٌ:
+1. الْجُمُعَةُ
+2. وَالْمُعَادَةُ
+3. وَالْمَنْذُورَةُ جَمَاعَةً
+4. وَالْمُتَقَدِّمَةُ فِي الْمَطَرِ
+
+Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu:
+1. Menjadi imam shalat Jum’at.
+2. Menjadi imam dalam shalat i’adah (shalat yang diulang).
+3. Menjadi imam shalat nadzar berjama’ah.
+4. Menjadi imam shalat jamak taqdim dengan sebab hujan.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #imamshalat
+
+TAG:
+niat imam, niat menjadi imam, shalat berjamaah, نية الإمامة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-41-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-42-1: Syarat Makmum Mengikuti Imam (bagian 1/4)
+
+### Instagram
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+📖 Safinatun Najah no. 42 (bagian 1/4): Syarat Makmum Mengikuti Imam
+
+شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:
+1. أَنْ لَا يَعْلَمَ بُطْلَانَ صَلَاةِ إِمَامِهِ بِحَدَثٍ أَوْ غَيْرِهِ
+2. وَأَنْ لَا يَعْتَقِدَ وُجُوبَ قَضَائِهَا عَلَيْهِ
+3. وَأَنْ لَا يَكُونَ مَأْمُومًا
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+1. Tidak mengetahui batalnya shalat imam dengan sebab hadats atau yang lainnya.
+2. Tidak meyakini bahwa imam wajib mengqadha’ (mengganti) shalat tersebut.
+3. Seorang imam tidak sedang menjadi makmum.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#makmum #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+📖 Safinatun Najah no. 42 (bagian 1/4): Syarat Makmum Mengikuti Imam
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+1. Tidak mengetahui batalnya shalat imam dengan sebab hadats atau yang lainnya.
+2. Tidak meyakini bahwa imam wajib mengqadha’ (mengganti) shalat tersebut.
+3. Seorang imam tidak sedang menjadi makmum.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#makmum #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+📖 Safinatun Najah no. 42 (bagian 1/4): Syarat Makmum Mengikuti Imam
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+1. Tidak mengetahui batalnya shalat imam dengan sebab hadats atau yang lainnya.
+2. Tidak meyakini bahwa imam wajib mengqadha’ (mengganti) shalat tersebut.
+3. Seorang imam tidak sedang menjadi makmum.
+
+Simpan & bagikan 🤍
+
+#makmum #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 377 huruf)
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+1. Tidak mengetahui batalnya shalat imam dengan sebab hadats atau yang lainnya.
+2. Tidak meyakini bahwa imam wajib mengqadha’ (mengganti) shalat tersebut.
+3. Seorang imam tidak sedang menjadi makmum.
+
+📖 Safinatun Najah no. 42 (bagian 1/4): Syarat Makmum Mengikuti Imam
+
+#makmum
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Makmum Mengikuti Imam (bagian 1/4) | Safinatun Najah no. 42 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat makmum mengikuti imam ada sebelas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 42 (bagian 1/4): Syarat Makmum Mengikuti Imam.
+Bab III · Shalat · pembahasan 21. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:
+1. أَنْ لَا يَعْلَمَ بُطْلَانَ صَلَاةِ إِمَامِهِ بِحَدَثٍ أَوْ غَيْرِهِ
+2. وَأَنْ لَا يَعْتَقِدَ وُجُوبَ قَضَائِهَا عَلَيْهِ
+3. وَأَنْ لَا يَكُونَ مَأْمُومًا
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+1. Tidak mengetahui batalnya shalat imam dengan sebab hadats atau yang lainnya.
+2. Tidak meyakini bahwa imam wajib mengqadha’ (mengganti) shalat tersebut.
+3. Seorang imam tidak sedang menjadi makmum.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #makmum
+
+TAG:
+syarat makmum, syarat mengikuti imam, shalat berjamaah, شروط القدوة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-42-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-42-2: Syarat Makmum Mengikuti Imam (bagian 2/4)
+
+### Instagram
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+📖 Safinatun Najah no. 42 (bagian 2/4): Syarat Makmum Mengikuti Imam
+
+شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:
+4. وَلَا أُمِّيًّا
+5. وَأَنْ لَا يَتَقَدَّمَ عَلَى إِمَامِهِ فِي الْمَوْقِفِ
+6. وَأَنْ يَعْلَمَ انْتِقَالَاتِ إِمَامِهِ
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+4. Seorang imam tidak buta huruf (harus baik bacaan Al Qur’annya).
+5. Posisi makmum tidak melebihi tempat berdiri imam.
+6. Makmum harus mengetahui perpindahan gerakan shalat imam.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#makmum #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+📖 Safinatun Najah no. 42 (bagian 2/4): Syarat Makmum Mengikuti Imam
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+4. Seorang imam tidak buta huruf (harus baik bacaan Al Qur’annya).
+5. Posisi makmum tidak melebihi tempat berdiri imam.
+6. Makmum harus mengetahui perpindahan gerakan shalat imam.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#makmum #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+📖 Safinatun Najah no. 42 (bagian 2/4): Syarat Makmum Mengikuti Imam
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+4. Seorang imam tidak buta huruf (harus baik bacaan Al Qur’annya).
+5. Posisi makmum tidak melebihi tempat berdiri imam.
+6. Makmum harus mengetahui perpindahan gerakan shalat imam.
+
+Simpan & bagikan 🤍
+
+#makmum #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 357 huruf)
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+4. Seorang imam tidak buta huruf (harus baik bacaan Al Qur’annya).
+5. Posisi makmum tidak melebihi tempat berdiri imam.
+6. Makmum harus mengetahui perpindahan gerakan shalat imam.
+
+📖 Safinatun Najah no. 42 (bagian 2/4): Syarat Makmum Mengikuti Imam
+
+#makmum
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Makmum Mengikuti Imam (bagian 2/4) | Safinatun Najah no. 42 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat makmum mengikuti imam ada sebelas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 42 (bagian 2/4): Syarat Makmum Mengikuti Imam.
+Bab III · Shalat · pembahasan 21. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:
+4. وَلَا أُمِّيًّا
+5. وَأَنْ لَا يَتَقَدَّمَ عَلَى إِمَامِهِ فِي الْمَوْقِفِ
+6. وَأَنْ يَعْلَمَ انْتِقَالَاتِ إِمَامِهِ
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+4. Seorang imam tidak buta huruf (harus baik bacaan Al Qur’annya).
+5. Posisi makmum tidak melebihi tempat berdiri imam.
+6. Makmum harus mengetahui perpindahan gerakan shalat imam.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #makmum
+
+TAG:
+syarat makmum, syarat mengikuti imam, shalat berjamaah, شروط القدوة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-42-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-42-3: Syarat Makmum Mengikuti Imam (bagian 3/4)
+
+### Instagram
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+📖 Safinatun Najah no. 42 (bagian 3/4): Syarat Makmum Mengikuti Imam
+
+شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:
+7. وَأَنْ يَجْتَمِعَا فِي مَسْجِدٍ، أَوْ ثَلَاثِمِائَةِ ذِرَاعٍ تَقْرِيبًا
+8. وَأَنْ يَنْوِيَ الْقُدْوَةَ أَوِ الْجَمَاعَةَ
+9. وَأَنْ يَتَوَافَقَ نَظْمُ صَلَاتَيْهِمَا
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+7. Berada dalam satu masjid (tempat) atau berada dalam jarak kurang lebih tiga ratus hasta.
+8. Makmum berniat mengikuti imam atau niat berjama’ah.
+9. Shalat imam dan makmum harus sama cara dan kaifiyatnya.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#makmum #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+📖 Safinatun Najah no. 42 (bagian 3/4): Syarat Makmum Mengikuti Imam
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+7. Berada dalam satu masjid (tempat) atau berada dalam jarak kurang lebih tiga ratus hasta.
+8. Makmum berniat mengikuti imam atau niat berjama’ah.
+9. Shalat imam dan makmum harus sama cara dan kaifiyatnya.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#makmum #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+📖 Safinatun Najah no. 42 (bagian 3/4): Syarat Makmum Mengikuti Imam
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+7. Berada dalam satu masjid (tempat) atau berada dalam jarak kurang lebih tiga ratus hasta.
+8. Makmum berniat mengikuti imam atau niat berjama’ah.
+9. Shalat imam dan makmum harus sama cara dan kaifiyatnya.
+
+Simpan & bagikan 🤍
+
+#makmum #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 383 huruf)
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+7. Berada dalam satu masjid (tempat) atau berada dalam jarak kurang lebih tiga ratus hasta.
+8. Makmum berniat mengikuti imam atau niat berjama’ah.
+9. Shalat imam dan makmum harus sama cara dan kaifiyatnya.
+
+📖 Safinatun Najah no. 42 (bagian 3/4): Syarat Makmum Mengikuti Imam
+
+#makmum
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Makmum Mengikuti Imam (bagian 3/4) | Safinatun Najah no. 42 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat makmum mengikuti imam ada sebelas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 42 (bagian 3/4): Syarat Makmum Mengikuti Imam.
+Bab III · Shalat · pembahasan 21. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:
+7. وَأَنْ يَجْتَمِعَا فِي مَسْجِدٍ، أَوْ ثَلَاثِمِائَةِ ذِرَاعٍ تَقْرِيبًا
+8. وَأَنْ يَنْوِيَ الْقُدْوَةَ أَوِ الْجَمَاعَةَ
+9. وَأَنْ يَتَوَافَقَ نَظْمُ صَلَاتَيْهِمَا
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+7. Berada dalam satu masjid (tempat) atau berada dalam jarak kurang lebih tiga ratus hasta.
+8. Makmum berniat mengikuti imam atau niat berjama’ah.
+9. Shalat imam dan makmum harus sama cara dan kaifiyatnya.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #makmum
+
+TAG:
+syarat makmum, syarat mengikuti imam, shalat berjamaah, شروط القدوة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-42-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-42-4: Syarat Makmum Mengikuti Imam (bagian 4/4)
+
+### Instagram
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+📖 Safinatun Najah no. 42 (bagian 4/4): Syarat Makmum Mengikuti Imam
+
+شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:
+10. وَأَنْ لَا يُخَالِفَهُ فِي سُنَّةٍ فَاحِشَةِ الْمُخَالَفَةِ
+11. وَأَنْ يُتَابِعَهُ
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+10. Makmum tidak menyelisihi imam dengan perbuatan sunnah yang sangat berlainan atau sangat berbeda.
+11. Makmum harus mengikuti imam.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#makmum #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+📖 Safinatun Najah no. 42 (bagian 4/4): Syarat Makmum Mengikuti Imam
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+10. Makmum tidak menyelisihi imam dengan perbuatan sunnah yang sangat berlainan atau sangat berbeda.
+11. Makmum harus mengikuti imam.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#makmum #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+📖 Safinatun Najah no. 42 (bagian 4/4): Syarat Makmum Mengikuti Imam
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+10. Makmum tidak menyelisihi imam dengan perbuatan sunnah yang sangat berlainan atau sangat berbeda.
+11. Makmum harus mengikuti imam.
+
+Simpan & bagikan 🤍
+
+#makmum #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 311 huruf)
+```
+Syarat makmum mengikuti imam ada sebelas 📖
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+10. Makmum tidak menyelisihi imam dengan perbuatan sunnah yang sangat berlainan atau sangat berbeda.
+11. Makmum harus mengikuti imam.
+
+📖 Safinatun Najah no. 42 (bagian 4/4): Syarat Makmum Mengikuti Imam
+
+#makmum
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Makmum Mengikuti Imam (bagian 4/4) | Safinatun Najah no. 42 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat makmum mengikuti imam ada sebelas 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 42 (bagian 4/4): Syarat Makmum Mengikuti Imam.
+Bab III · Shalat · pembahasan 21. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:
+10. وَأَنْ لَا يُخَالِفَهُ فِي سُنَّةٍ فَاحِشَةِ الْمُخَالَفَةِ
+11. وَأَنْ يُتَابِعَهُ
+
+Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
+10. Makmum tidak menyelisihi imam dengan perbuatan sunnah yang sangat berlainan atau sangat berbeda.
+11. Makmum harus mengikuti imam.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #makmum
+
+TAG:
+syarat makmum, syarat mengikuti imam, shalat berjamaah, شروط القدوة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-42-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-43-1: Model Berjamaah yang Sah dan Tidak Sah (bagian 1/2)
+
+### Instagram
+```
+Model shalat berjamaah yang sah dan tidak sah 📖
+
+📖 Safinatun Najah no. 43 (bagian 1/2): Model Berjamaah yang Sah dan Tidak Sah
+
+صُوَرُ الْقُدْوَةِ تِسْعٌ، تَصِحُّ فِي خَمْسٍ:
+1. قُدْوَةُ رَجُلٍ بِرَجُلٍ
+2. وَقُدْوَةُ امْرَأَةٍ بِرَجُلٍ
+3. وَقُدْوَةُ خُنْثَى بِرَجُلٍ
+4. وَقُدْوَةُ امْرَأَةٍ بِخُنْثَى
+5. وَقُدْوَةُ امْرَأَةٍ بِامْرَأَةٍ
+
+Ada 9 model shalat berjamaah. Model berjamaah yang sah ada 5, yaitu:
+1. Laki-laki mengikuti laki-laki.
+2. Perempuan mengikuti laki-laki.
+3. Banci mengikuti laki-laki.
+4. Perempuan mengikuti banci.
+5. Perempuan mengikuti perempuan.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatberjamaah #imam #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Model shalat berjamaah yang sah dan tidak sah 📖
+
+📖 Safinatun Najah no. 43 (bagian 1/2): Model Berjamaah yang Sah dan Tidak Sah
+
+Ada 9 model shalat berjamaah. Model berjamaah yang sah ada 5, yaitu:
+1. Laki-laki mengikuti laki-laki.
+2. Perempuan mengikuti laki-laki.
+3. Banci mengikuti laki-laki.
+4. Perempuan mengikuti banci.
+5. Perempuan mengikuti perempuan.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatberjamaah #imam #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Model shalat berjamaah yang sah dan tidak sah 📖
+📖 Safinatun Najah no. 43 (bagian 1/2): Model Berjamaah yang Sah dan Tidak Sah
+
+Ada 9 model shalat berjamaah. Model berjamaah yang sah ada 5, yaitu:
+1. Laki-laki mengikuti laki-laki.
+2. Perempuan mengikuti laki-laki.
+3. Banci mengikuti laki-laki.
+4. Perempuan mengikuti banci.
+5. Perempuan mengikuti perempuan.
+
+Simpan & bagikan 🤍
+
+#shalatberjamaah #imam #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 376 huruf)
+```
+Model shalat berjamaah yang sah dan tidak sah 📖
+
+Ada 9 model shalat berjamaah. Model berjamaah yang sah ada 5, yaitu:
+1. Laki-laki mengikuti laki-laki.
+2. Perempuan mengikuti laki-laki.
+3. Banci mengikuti laki-laki.
+4. Perempuan mengikuti banci.
+5. Perempuan mengikuti perempuan.
+
+📖 Safinatun Najah no. 43 (bagian 1/2): Model Berjamaah yang Sah dan Tidak Sah
+
+#shalatberjamaah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Model Berjamaah yang Sah dan Tidak Sah (bagian 1/2) | Safinatun Najah no. 43 #Shorts
+
+DESKRIPSI:
+Model shalat berjamaah yang sah dan tidak sah 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 43 (bagian 1/2): Model Berjamaah yang Sah dan Tidak Sah.
+Bab III · Shalat · pembahasan 22. Hanya teks matan: Arab & terjemah.
+
+صُوَرُ الْقُدْوَةِ تِسْعٌ، تَصِحُّ فِي خَمْسٍ:
+1. قُدْوَةُ رَجُلٍ بِرَجُلٍ
+2. وَقُدْوَةُ امْرَأَةٍ بِرَجُلٍ
+3. وَقُدْوَةُ خُنْثَى بِرَجُلٍ
+4. وَقُدْوَةُ امْرَأَةٍ بِخُنْثَى
+5. وَقُدْوَةُ امْرَأَةٍ بِامْرَأَةٍ
+
+Ada 9 model shalat berjamaah. Model berjamaah yang sah ada 5, yaitu:
+1. Laki-laki mengikuti laki-laki.
+2. Perempuan mengikuti laki-laki.
+3. Banci mengikuti laki-laki.
+4. Perempuan mengikuti banci.
+5. Perempuan mengikuti perempuan.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #shalatberjamaah
+
+TAG:
+shalat berjamaah, makmum dan imam, fiqih shalat, صور القدوة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-43-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-43-2: Model Berjamaah yang Sah dan Tidak Sah (bagian 2/2)
+
+### Instagram
+```
+Model shalat berjamaah yang sah dan tidak sah 📖
+
+📖 Safinatun Najah no. 43 (bagian 2/2): Model Berjamaah yang Sah dan Tidak Sah
+
+وَتَبْطُلُ فِي أَرْبَعٍ:
+1. قُدْوَةُ رَجُلٍ بِامْرَأَةٍ
+2. وَقُدْوَةُ رَجُلٍ بِخُنْثَى
+3. وَقُدْوَةُ خُنْثَى بِامْرَأَةٍ
+4. وَقُدْوَةُ خُنْثَى بِخُنْثَى
+
+Model berjamaah yang tidak sah ada empat, yaitu:
+1. Laki-laki mengikuti perempuan.
+2. Laki-laki mengikuti banci.
+3. Banci mengikuti perempuan.
+4. Banci mengikuti banci.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatberjamaah #imam #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Model shalat berjamaah yang sah dan tidak sah 📖
+
+📖 Safinatun Najah no. 43 (bagian 2/2): Model Berjamaah yang Sah dan Tidak Sah
+
+Model berjamaah yang tidak sah ada empat, yaitu:
+1. Laki-laki mengikuti perempuan.
+2. Laki-laki mengikuti banci.
+3. Banci mengikuti perempuan.
+4. Banci mengikuti banci.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatberjamaah #imam #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Model shalat berjamaah yang sah dan tidak sah 📖
+📖 Safinatun Najah no. 43 (bagian 2/2): Model Berjamaah yang Sah dan Tidak Sah
+
+Model berjamaah yang tidak sah ada empat, yaitu:
+1. Laki-laki mengikuti perempuan.
+2. Laki-laki mengikuti banci.
+3. Banci mengikuti perempuan.
+4. Banci mengikuti banci.
+
+Simpan & bagikan 🤍
+
+#shalatberjamaah #imam #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 314 huruf)
+```
+Model shalat berjamaah yang sah dan tidak sah 📖
+
+Model berjamaah yang tidak sah ada empat, yaitu:
+1. Laki-laki mengikuti perempuan.
+2. Laki-laki mengikuti banci.
+3. Banci mengikuti perempuan.
+4. Banci mengikuti banci.
+
+📖 Safinatun Najah no. 43 (bagian 2/2): Model Berjamaah yang Sah dan Tidak Sah
+
+#shalatberjamaah
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Model Berjamaah yang Sah dan Tidak Sah (bagian 2/2) | Safinatun Najah no. 43 #Shorts
+
+DESKRIPSI:
+Model shalat berjamaah yang sah dan tidak sah 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 43 (bagian 2/2): Model Berjamaah yang Sah dan Tidak Sah.
+Bab III · Shalat · pembahasan 22. Hanya teks matan: Arab & terjemah.
+
+وَتَبْطُلُ فِي أَرْبَعٍ:
+1. قُدْوَةُ رَجُلٍ بِامْرَأَةٍ
+2. وَقُدْوَةُ رَجُلٍ بِخُنْثَى
+3. وَقُدْوَةُ خُنْثَى بِامْرَأَةٍ
+4. وَقُدْوَةُ خُنْثَى بِخُنْثَى
+
+Model berjamaah yang tidak sah ada empat, yaitu:
+1. Laki-laki mengikuti perempuan.
+2. Laki-laki mengikuti banci.
+3. Banci mengikuti perempuan.
+4. Banci mengikuti banci.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #shalatberjamaah
+
+TAG:
+shalat berjamaah, makmum dan imam, fiqih shalat, صور القدوة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-43-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-44: Syarat Sah Jamak Taqdim
+
+### Instagram
+```
+Syarat sah jamak taqdim ada empat 📖
+
+📖 Safinatun Najah no. 44: Syarat Sah Jamak Taqdim
+
+شُرُوطُ جَمْعِ التَّقْدِيمِ أَرْبَعَةٌ:
+1. الْبُدَاءَةُ بِالْأُولَى
+2. وَنِيَّةُ الْجَمْعِ فِيهَا
+3. وَالْمُوَالَاةُ بَيْنَهُمَا
+4. وَدَوَامُ الْعُذْرِ
+
+Ada empat syarat sah jamak taqdim (menggabung dua shalat di waktu yang pertama), yaitu:
+1. Dimulai dari shalat yang lebih dulu waktunya.
+2. Niat jamak.
+3. Berturut-turut.
+4. Udzurnya terus-menerus.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#jamaktaqdim #shalatjamak #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah jamak taqdim ada empat 📖
+
+📖 Safinatun Najah no. 44: Syarat Sah Jamak Taqdim
+
+Ada empat syarat sah jamak taqdim (menggabung dua shalat di waktu yang pertama), yaitu:
+1. Dimulai dari shalat yang lebih dulu waktunya.
+2. Niat jamak.
+3. Berturut-turut.
+4. Udzurnya terus-menerus.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#jamaktaqdim #shalatjamak #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah jamak taqdim ada empat 📖
+📖 Safinatun Najah no. 44: Syarat Sah Jamak Taqdim
+
+Ada empat syarat sah jamak taqdim (menggabung dua shalat di waktu yang pertama), yaitu:
+1. Dimulai dari shalat yang lebih dulu waktunya.
+2. Niat jamak.
+3. Berturut-turut.
+4. Udzurnya terus-menerus.
+
+Simpan & bagikan 🤍
+
+#jamaktaqdim #shalatjamak #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 299 huruf)
+```
+Syarat sah jamak taqdim ada empat 📖
+
+Ada empat syarat sah jamak taqdim (menggabung dua shalat di waktu yang pertama), yaitu:
+1. Dimulai dari shalat yang lebih dulu waktunya.
+2. Niat jamak.
+3. Berturut-turut.
+4. Udzurnya terus-menerus.
+
+📖 Safinatun Najah no. 44: Syarat Sah Jamak Taqdim
+
+#jamaktaqdim
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Jamak Taqdim | Safinatun Najah no. 44 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah jamak taqdim ada empat 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 44: Syarat Sah Jamak Taqdim.
+Bab III · Shalat · pembahasan 23. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ جَمْعِ التَّقْدِيمِ أَرْبَعَةٌ:
+1. الْبُدَاءَةُ بِالْأُولَى
+2. وَنِيَّةُ الْجَمْعِ فِيهَا
+3. وَالْمُوَالَاةُ بَيْنَهُمَا
+4. وَدَوَامُ الْعُذْرِ
+
+Ada empat syarat sah jamak taqdim (menggabung dua shalat di waktu yang pertama), yaitu:
+1. Dimulai dari shalat yang lebih dulu waktunya.
+2. Niat jamak.
+3. Berturut-turut.
+4. Udzurnya terus-menerus.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #jamaktaqdim
+
+TAG:
+jamak taqdim, syarat jamak taqdim, shalat jamak, جمع التقديم, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-44-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-45: Syarat Sah Jamak Ta’khir
+
+### Instagram
+```
+Syarat sah jamak ta'khir ada dua 📖
+
+📖 Safinatun Najah no. 45: Syarat Sah Jamak Ta’khir
+
+شُرُوطُ جَمْعِ التَّأْخِيرِ اثْنَانِ:
+1. نِيَّةُ التَّأْخِيرِ وَقَدْ بَقِيَ مِنْ وَقْتِ الْأُولَى مَا يَسَعُهَا
+2. وَدَوَامُ الْعُذْرِ إِلَى تَمَامِ الثَّانِيَةِ
+
+Syarat sah jamak ta’khir ada dua, yaitu:
+1. Niat ta’khir pada saat masih tersisa waktu shalat yang pertama sekedar lamanya waktu menyelesaikan shalat tersebut.
+2. Udzurnya terus-menerus sampai selesai waktu shalat kedua.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#jamaktakhir #shalatjamak #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah jamak ta'khir ada dua 📖
+
+📖 Safinatun Najah no. 45: Syarat Sah Jamak Ta’khir
+
+Syarat sah jamak ta’khir ada dua, yaitu:
+1. Niat ta’khir pada saat masih tersisa waktu shalat yang pertama sekedar lamanya waktu menyelesaikan shalat tersebut.
+2. Udzurnya terus-menerus sampai selesai waktu shalat kedua.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#jamaktakhir #shalatjamak #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah jamak ta'khir ada dua 📖
+📖 Safinatun Najah no. 45: Syarat Sah Jamak Ta’khir
+
+Syarat sah jamak ta’khir ada dua, yaitu:
+1. Niat ta’khir pada saat masih tersisa waktu shalat yang pertama sekedar lamanya waktu menyelesaikan shalat tersebut.
+2. Udzurnya terus-menerus sampai selesai waktu shalat kedua.
+
+Simpan & bagikan 🤍
+
+#jamaktakhir #shalatjamak #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 322 huruf)
+```
+Syarat sah jamak ta'khir ada dua 📖
+
+Syarat sah jamak ta’khir ada dua, yaitu:
+1. Niat ta’khir pada saat masih tersisa waktu shalat yang pertama sekedar lamanya waktu menyelesaikan shalat tersebut.
+2. Udzurnya terus-menerus sampai selesai waktu shalat kedua.
+
+📖 Safinatun Najah no. 45: Syarat Sah Jamak Ta’khir
+
+#jamaktakhir
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Jamak Ta’khir | Safinatun Najah no. 45 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah jamak ta'khir ada dua 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 45: Syarat Sah Jamak Ta’khir.
+Bab III · Shalat · pembahasan 24. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ جَمْعِ التَّأْخِيرِ اثْنَانِ:
+1. نِيَّةُ التَّأْخِيرِ وَقَدْ بَقِيَ مِنْ وَقْتِ الْأُولَى مَا يَسَعُهَا
+2. وَدَوَامُ الْعُذْرِ إِلَى تَمَامِ الثَّانِيَةِ
+
+Syarat sah jamak ta’khir ada dua, yaitu:
+1. Niat ta’khir pada saat masih tersisa waktu shalat yang pertama sekedar lamanya waktu menyelesaikan shalat tersebut.
+2. Udzurnya terus-menerus sampai selesai waktu shalat kedua.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #jamaktakhir
+
+TAG:
+jamak takhir, syarat jamak takhir, shalat jamak, جمع التأخير, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-45-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-46-1: Syarat Meng-qashar (Meringkas) Shalat (bagian 1/2)
+
+### Instagram
+```
+Syarat qashar shalat ada tujuh 📖
+
+📖 Safinatun Najah no. 46 (bagian 1/2): Syarat Meng-qashar (Meringkas) Shalat
+
+شُرُوطُ الْقَصْرِ سَبْعَةٌ:
+1. أَنْ يَكُونَ سَفَرُهُ مَرْحَلَتَيْنِ
+2. وَأَنْ يَكُونَ مُبَاحًا
+3. وَالْعِلْمُ بِجَوَازِ الْقَصْرِ
+4. وَنِيَّةُ الْقَصْرِ عِنْدَ الْإِحْرَامِ
+
+Syarat qashar ada tujuh, yaitu:
+1. Jarak perjalanan mencapai dua marhalah atau lebih.
+2. Perjalanan yang dilakukan adalah perjalanan yang mubah.
+3. Mengetahui hukum kebolehan qashar.
+4. Niat qashar ketika takbiratul ihram.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#qashar #shalatmusafir #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat qashar shalat ada tujuh 📖
+
+📖 Safinatun Najah no. 46 (bagian 1/2): Syarat Meng-qashar (Meringkas) Shalat
+
+Syarat qashar ada tujuh, yaitu:
+1. Jarak perjalanan mencapai dua marhalah atau lebih.
+2. Perjalanan yang dilakukan adalah perjalanan yang mubah.
+3. Mengetahui hukum kebolehan qashar.
+4. Niat qashar ketika takbiratul ihram.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#qashar #shalatmusafir #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat qashar shalat ada tujuh 📖
+📖 Safinatun Najah no. 46 (bagian 1/2): Syarat Meng-qashar (Meringkas) Shalat
+
+Syarat qashar ada tujuh, yaitu:
+1. Jarak perjalanan mencapai dua marhalah atau lebih.
+2. Perjalanan yang dilakukan adalah perjalanan yang mubah.
+3. Mengetahui hukum kebolehan qashar.
+4. Niat qashar ketika takbiratul ihram.
+
+Simpan & bagikan 🤍
+
+#qashar #shalatmusafir #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 343 huruf)
+```
+Syarat qashar shalat ada tujuh 📖
+
+Syarat qashar ada tujuh, yaitu:
+1. Jarak perjalanan mencapai dua marhalah atau lebih.
+2. Perjalanan yang dilakukan adalah perjalanan yang mubah.
+3. Mengetahui hukum kebolehan qashar.
+4. Niat qashar ketika takbiratul ihram.
+
+📖 Safinatun Najah no. 46 (bagian 1/2): Syarat Meng-qashar (Meringkas) Shalat
+
+#qashar
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Meng-qashar (Meringkas) Shalat (bagian 1/2) | Safinatun Najah no. 46 #Shorts
+
+DESKRIPSI:
+Syarat qashar shalat ada tujuh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 46 (bagian 1/2): Syarat Meng-qashar (Meringkas) Shalat.
+Bab III · Shalat · pembahasan 25. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْقَصْرِ سَبْعَةٌ:
+1. أَنْ يَكُونَ سَفَرُهُ مَرْحَلَتَيْنِ
+2. وَأَنْ يَكُونَ مُبَاحًا
+3. وَالْعِلْمُ بِجَوَازِ الْقَصْرِ
+4. وَنِيَّةُ الْقَصْرِ عِنْدَ الْإِحْرَامِ
+
+Syarat qashar ada tujuh, yaitu:
+1. Jarak perjalanan mencapai dua marhalah atau lebih.
+2. Perjalanan yang dilakukan adalah perjalanan yang mubah.
+3. Mengetahui hukum kebolehan qashar.
+4. Niat qashar ketika takbiratul ihram.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #qashar
+
+TAG:
+shalat qashar, syarat qashar, shalat musafir, شروط القصر, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-46-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-46-2: Syarat Meng-qashar (Meringkas) Shalat (bagian 2/2)
+
+### Instagram
+```
+Syarat qashar shalat ada tujuh 📖
+
+📖 Safinatun Najah no. 46 (bagian 2/2): Syarat Meng-qashar (Meringkas) Shalat
+
+شُرُوطُ الْقَصْرِ سَبْعَةٌ:
+5. وَأَنْ تَكُونَ الصَّلَاةُ رُبَاعِيَّةً
+6. وَدَوَامُ السَّفَرِ إِلَى تَمَامِهَا
+7. وَأَنْ لَا يَقْتَدِيَ بِمُتِمٍّ فِي جُزْءٍ مِنْ صَلَاتِهِ
+
+Syarat qashar ada tujuh, yaitu:
+5. Shalat yang di-qashar adalah shalat ruba’iyah (shalat yang berjumlah empat rakaat).
+6. Perjalanan dilakukan terus-menerus sampai selesai shalat tersebut.
+7. Tidak mengikuti orang yang itmam (orang yang shalatnya tidak di-qashar) dalam sebagian shalatnya.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#qashar #shalatmusafir #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat qashar shalat ada tujuh 📖
+
+📖 Safinatun Najah no. 46 (bagian 2/2): Syarat Meng-qashar (Meringkas) Shalat
+
+Syarat qashar ada tujuh, yaitu:
+5. Shalat yang di-qashar adalah shalat ruba’iyah (shalat yang berjumlah empat rakaat).
+6. Perjalanan dilakukan terus-menerus sampai selesai shalat tersebut.
+7. Tidak mengikuti orang yang itmam (orang yang shalatnya tidak di-qashar) dalam sebagian shalatnya.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#qashar #shalatmusafir #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat qashar shalat ada tujuh 📖
+📖 Safinatun Najah no. 46 (bagian 2/2): Syarat Meng-qashar (Meringkas) Shalat
+
+Syarat qashar ada tujuh, yaitu:
+5. Shalat yang di-qashar adalah shalat ruba’iyah (shalat yang berjumlah empat rakaat).
+6. Perjalanan dilakukan terus-menerus sampai selesai shalat tersebut.
+7. Tidak mengikuti orang yang itmam (orang yang shalatnya tidak di-qashar) dalam sebagian shalatnya.
+
+Simpan & bagikan 🤍
+
+#qashar #shalatmusafir #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 410 huruf)
+```
+Syarat qashar shalat ada tujuh 📖
+
+Syarat qashar ada tujuh, yaitu:
+5. Shalat yang di-qashar adalah shalat ruba’iyah (shalat yang berjumlah empat rakaat).
+6. Perjalanan dilakukan terus-menerus sampai selesai shalat tersebut.
+7. Tidak mengikuti orang yang itmam (orang yang shalatnya tidak di-qashar) dalam sebagian shalatnya.
+
+📖 Safinatun Najah no. 46 (bagian 2/2): Syarat Meng-qashar (Meringkas) Shalat
+
+#qashar
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Meng-qashar (Meringkas) Shalat (bagian 2/2) | Safinatun Najah no. 46 #Shorts
+
+DESKRIPSI:
+Syarat qashar shalat ada tujuh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 46 (bagian 2/2): Syarat Meng-qashar (Meringkas) Shalat.
+Bab III · Shalat · pembahasan 25. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْقَصْرِ سَبْعَةٌ:
+5. وَأَنْ تَكُونَ الصَّلَاةُ رُبَاعِيَّةً
+6. وَدَوَامُ السَّفَرِ إِلَى تَمَامِهَا
+7. وَأَنْ لَا يَقْتَدِيَ بِمُتِمٍّ فِي جُزْءٍ مِنْ صَلَاتِهِ
+
+Syarat qashar ada tujuh, yaitu:
+5. Shalat yang di-qashar adalah shalat ruba’iyah (shalat yang berjumlah empat rakaat).
+6. Perjalanan dilakukan terus-menerus sampai selesai shalat tersebut.
+7. Tidak mengikuti orang yang itmam (orang yang shalatnya tidak di-qashar) dalam sebagian shalatnya.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #qashar
+
+TAG:
+shalat qashar, syarat qashar, shalat musafir, شروط القصر, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-46-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-47-1: Syarat Sah Shalat Jum’at (bagian 1/3)
+
+### Instagram
+```
+Syarat sah shalat Jum'at ada enam 📖
+
+📖 Safinatun Najah no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at
+
+شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
+1. أَنْ تَكُونَ كُلُّهَا فِي وَقْتِ الظُّهْرِ
+2. وَأَنْ تُقَامَ فِي خِطَّةِ الْبَلَدِ
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
+2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah shalat Jum'at ada enam 📖
+
+📖 Safinatun Najah no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
+2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah shalat Jum'at ada enam 📖
+📖 Safinatun Najah no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
+2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+
+Simpan & bagikan 🤍
+
+#shalatjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 280 huruf)
+```
+Syarat sah shalat Jum'at ada enam 📖
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
+2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+
+📖 Safinatun Najah no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at
+
+#shalatjumat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Shalat Jum’at (bagian 1/3) | Safinatun Najah no. 47 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah shalat Jum'at ada enam 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at.
+Bab III · Shalat · pembahasan 26. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
+1. أَنْ تَكُونَ كُلُّهَا فِي وَقْتِ الظُّهْرِ
+2. وَأَنْ تُقَامَ فِي خِطَّةِ الْبَلَدِ
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
+2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #shalatjumat
+
+TAG:
+syarat sah shalat jumat, shalat jumat, fiqih shalat, شروط الجمعة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-47-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-47-2: Syarat Sah Shalat Jum’at (bagian 2/3)
+
+### Instagram
+```
+Syarat sah shalat Jum'at ada enam 📖
+
+📖 Safinatun Najah no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at
+
+شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
+3. وَأَنْ تُصَلَّى جَمَاعَةً
+4. وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah shalat Jum'at ada enam 📖
+
+📖 Safinatun Najah no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah shalat Jum'at ada enam 📖
+📖 Safinatun Najah no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
+
+Simpan & bagikan 🤍
+
+#shalatjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
+```
+Syarat sah shalat Jum'at ada enam 📖
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
+
+📖 Safinatun Najah no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at
+
+#shalatjumat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Shalat Jum’at (bagian 2/3) | Safinatun Najah no. 47 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah shalat Jum'at ada enam 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at.
+Bab III · Shalat · pembahasan 26. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
+3. وَأَنْ تُصَلَّى جَمَاعَةً
+4. وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #shalatjumat
+
+TAG:
+syarat sah shalat jumat, shalat jumat, fiqih shalat, شروط الجمعة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-47-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-47-3: Syarat Sah Shalat Jum’at (bagian 3/3)
+
+### Instagram
+```
+Syarat sah shalat Jum'at ada enam 📖
+
+📖 Safinatun Najah no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at
+
+شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
+5. وَأَنْ لَا تَسْبِقَهَا وَلَا تُقَارِنَهَا جُمُعَةٌ فِي تِلْكَ الْبَلَدِ
+6. وَأَنْ يَتَقَدَّمَهَا خُطْبَتَانِ
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+5. Tidak ada jamaah Jum’at lain yang mendahului dan menandingi pada satu wilayah yang sama.
+6. Shalat Jum’at dilaksanakan setelah dua khutbah Jum’at.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah shalat Jum'at ada enam 📖
+
+📖 Safinatun Najah no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+5. Tidak ada jamaah Jum’at lain yang mendahului dan menandingi pada satu wilayah yang sama.
+6. Shalat Jum’at dilaksanakan setelah dua khutbah Jum’at.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#shalatjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah shalat Jum'at ada enam 📖
+📖 Safinatun Najah no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+5. Tidak ada jamaah Jum’at lain yang mendahului dan menandingi pada satu wilayah yang sama.
+6. Shalat Jum’at dilaksanakan setelah dua khutbah Jum’at.
+
+Simpan & bagikan 🤍
+
+#shalatjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 307 huruf)
+```
+Syarat sah shalat Jum'at ada enam 📖
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+5. Tidak ada jamaah Jum’at lain yang mendahului dan menandingi pada satu wilayah yang sama.
+6. Shalat Jum’at dilaksanakan setelah dua khutbah Jum’at.
+
+📖 Safinatun Najah no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at
+
+#shalatjumat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Shalat Jum’at (bagian 3/3) | Safinatun Najah no. 47 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah shalat Jum'at ada enam 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at.
+Bab III · Shalat · pembahasan 26. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
+5. وَأَنْ لَا تَسْبِقَهَا وَلَا تُقَارِنَهَا جُمُعَةٌ فِي تِلْكَ الْبَلَدِ
+6. وَأَنْ يَتَقَدَّمَهَا خُطْبَتَانِ
+
+Syarat sah shalat Jum’at ada enam, yaitu:
+5. Tidak ada jamaah Jum’at lain yang mendahului dan menandingi pada satu wilayah yang sama.
+6. Shalat Jum’at dilaksanakan setelah dua khutbah Jum’at.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #shalatjumat
+
+TAG:
+syarat sah shalat jumat, shalat jumat, fiqih shalat, شروط الجمعة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-47-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-48-1: Rukun Khutbah Jum’at (bagian 1/2)
+
+### Instagram
+```
+Rukun khutbah Jum'at ada lima 📖
+
+📖 Safinatun Najah no. 48 (bagian 1/2): Rukun Khutbah Jum’at
+
+أَرْكَانُ الْخُطْبَتَيْنِ خَمْسَةٌ:
+1. حَمْدُ اللَّهِ فِيهِمَا
+2. وَالصَّلَاةُ عَلَى النَّبِيِّ فِيهِمَا
+3. وَالْوَصِيَّةُ بِالتَّقْوَى فِيهِمَا
+
+Rukun khutbah Jum’at ada lima, yaitu:
+1. Memuji Allah (mengucapkan Alhamdulillah) dalam dua khutbah tersebut.
+2. Bershalawat kepada Nabi Muhammad dalam dua khutbah tersebut.
+3. Mewasiatkan jamaah untuk bertaqwa kepada Allah.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rukun khutbah Jum'at ada lima 📖
+
+📖 Safinatun Najah no. 48 (bagian 1/2): Rukun Khutbah Jum’at
+
+Rukun khutbah Jum’at ada lima, yaitu:
+1. Memuji Allah (mengucapkan Alhamdulillah) dalam dua khutbah tersebut.
+2. Bershalawat kepada Nabi Muhammad dalam dua khutbah tersebut.
+3. Mewasiatkan jamaah untuk bertaqwa kepada Allah.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Rukun khutbah Jum'at ada lima 📖
+📖 Safinatun Najah no. 48 (bagian 1/2): Rukun Khutbah Jum’at
+
+Rukun khutbah Jum’at ada lima, yaitu:
+1. Memuji Allah (mengucapkan Alhamdulillah) dalam dua khutbah tersebut.
+2. Bershalawat kepada Nabi Muhammad dalam dua khutbah tersebut.
+3. Mewasiatkan jamaah untuk bertaqwa kepada Allah.
+
+Simpan & bagikan 🤍
+
+#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 333 huruf)
+```
+Rukun khutbah Jum'at ada lima 📖
+
+Rukun khutbah Jum’at ada lima, yaitu:
+1. Memuji Allah (mengucapkan Alhamdulillah) dalam dua khutbah tersebut.
+2. Bershalawat kepada Nabi Muhammad dalam dua khutbah tersebut.
+3. Mewasiatkan jamaah untuk bertaqwa kepada Allah.
+
+📖 Safinatun Najah no. 48 (bagian 1/2): Rukun Khutbah Jum’at
+
+#khutbahjumat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun Khutbah Jum’at (bagian 1/2) | Safinatun Najah no. 48 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Rukun khutbah Jum'at ada lima 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 48 (bagian 1/2): Rukun Khutbah Jum’at.
+Bab III · Shalat · pembahasan 27. Hanya teks matan: Arab & terjemah.
+
+أَرْكَانُ الْخُطْبَتَيْنِ خَمْسَةٌ:
+1. حَمْدُ اللَّهِ فِيهِمَا
+2. وَالصَّلَاةُ عَلَى النَّبِيِّ فِيهِمَا
+3. وَالْوَصِيَّةُ بِالتَّقْوَى فِيهِمَا
+
+Rukun khutbah Jum’at ada lima, yaitu:
+1. Memuji Allah (mengucapkan Alhamdulillah) dalam dua khutbah tersebut.
+2. Bershalawat kepada Nabi Muhammad dalam dua khutbah tersebut.
+3. Mewasiatkan jamaah untuk bertaqwa kepada Allah.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #khutbahjumat
+
+TAG:
+rukun khutbah jumat, khutbah jumat, fiqih shalat, أركان الخطبتين, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-48-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-48-2: Rukun Khutbah Jum’at (bagian 2/2)
+
+### Instagram
+```
+Rukun khutbah Jum'at ada lima 📖
+
+📖 Safinatun Najah no. 48 (bagian 2/2): Rukun Khutbah Jum’at
+
+أَرْكَانُ الْخُطْبَتَيْنِ خَمْسَةٌ:
+4. وَقِرَاءَةُ آيَةٍ مِنَ الْقُرْآنِ فِي إِحْدَاهُمَا
+5. وَالدُّعَاءُ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ فِي الْأَخِيرَةِ
+
+Rukun khutbah Jum’at ada lima, yaitu:
+4. Membaca ayat Al-Qur’an dalam salah satu khutbah.
+5. Mendoakan seluruh umat muslim pada akhir khutbah.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rukun khutbah Jum'at ada lima 📖
+
+📖 Safinatun Najah no. 48 (bagian 2/2): Rukun Khutbah Jum’at
+
+Rukun khutbah Jum’at ada lima, yaitu:
+4. Membaca ayat Al-Qur’an dalam salah satu khutbah.
+5. Mendoakan seluruh umat muslim pada akhir khutbah.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Rukun khutbah Jum'at ada lima 📖
+📖 Safinatun Najah no. 48 (bagian 2/2): Rukun Khutbah Jum’at
+
+Rukun khutbah Jum’at ada lima, yaitu:
+4. Membaca ayat Al-Qur’an dalam salah satu khutbah.
+5. Mendoakan seluruh umat muslim pada akhir khutbah.
+
+Simpan & bagikan 🤍
+
+#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 251 huruf)
+```
+Rukun khutbah Jum'at ada lima 📖
+
+Rukun khutbah Jum’at ada lima, yaitu:
+4. Membaca ayat Al-Qur’an dalam salah satu khutbah.
+5. Mendoakan seluruh umat muslim pada akhir khutbah.
+
+📖 Safinatun Najah no. 48 (bagian 2/2): Rukun Khutbah Jum’at
+
+#khutbahjumat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Rukun Khutbah Jum’at (bagian 2/2) | Safinatun Najah no. 48 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Rukun khutbah Jum'at ada lima 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 48 (bagian 2/2): Rukun Khutbah Jum’at.
+Bab III · Shalat · pembahasan 27. Hanya teks matan: Arab & terjemah.
+
+أَرْكَانُ الْخُطْبَتَيْنِ خَمْسَةٌ:
+4. وَقِرَاءَةُ آيَةٍ مِنَ الْقُرْآنِ فِي إِحْدَاهُمَا
+5. وَالدُّعَاءُ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ فِي الْأَخِيرَةِ
+
+Rukun khutbah Jum’at ada lima, yaitu:
+4. Membaca ayat Al-Qur’an dalam salah satu khutbah.
+5. Mendoakan seluruh umat muslim pada akhir khutbah.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #khutbahjumat
+
+TAG:
+rukun khutbah jumat, khutbah jumat, fiqih shalat, أركان الخطبتين, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-48-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-49-1: Syarat Sah Khutbah Jum’at (bagian 1/3)
+
+### Instagram
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+📖 Safinatun Najah no. 49 (bagian 1/3): Syarat Sah Khutbah Jum’at
+
+شُرُوطُ الْخُطْبَتَيْنِ عَشَرَةٌ:
+1. الطَّهَارَةُ عَنِ الْحَدَثَيْنِ الْأَصْغَرِ وَالْأَكْبَرِ
+2. وَالطَّهَارَةُ عَنِ النَّجَاسَةِ فِي الثَّوْبِ، وَالْبَدَنِ، وَالْمَكَانِ
+3. وَسَتْرُ الْعَوْرَةِ
+4. وَالْقِيَامُ عَلَى الْقَادِرِ
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+1. Suci dari hadats kecil dan hadats besar.
+2. Pakaian, badan dan tempat harus bersih dari semua najis.
+3. Menutup aurat.
+4. Khutbah disampaikan dengan berdiri bagi yang mampu.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+📖 Safinatun Najah no. 49 (bagian 1/3): Syarat Sah Khutbah Jum’at
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+1. Suci dari hadats kecil dan hadats besar.
+2. Pakaian, badan dan tempat harus bersih dari semua najis.
+3. Menutup aurat.
+4. Khutbah disampaikan dengan berdiri bagi yang mampu.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+📖 Safinatun Najah no. 49 (bagian 1/3): Syarat Sah Khutbah Jum’at
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+1. Suci dari hadats kecil dan hadats besar.
+2. Pakaian, badan dan tempat harus bersih dari semua najis.
+3. Menutup aurat.
+4. Khutbah disampaikan dengan berdiri bagi yang mampu.
+
+Simpan & bagikan 🤍
+
+#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 344 huruf)
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+1. Suci dari hadats kecil dan hadats besar.
+2. Pakaian, badan dan tempat harus bersih dari semua najis.
+3. Menutup aurat.
+4. Khutbah disampaikan dengan berdiri bagi yang mampu.
+
+📖 Safinatun Najah no. 49 (bagian 1/3): Syarat Sah Khutbah Jum’at
+
+#khutbahjumat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Khutbah Jum’at (bagian 1/3) | Safinatun Najah no. 49 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 49 (bagian 1/3): Syarat Sah Khutbah Jum’at.
+Bab III · Shalat · pembahasan 28. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْخُطْبَتَيْنِ عَشَرَةٌ:
+1. الطَّهَارَةُ عَنِ الْحَدَثَيْنِ الْأَصْغَرِ وَالْأَكْبَرِ
+2. وَالطَّهَارَةُ عَنِ النَّجَاسَةِ فِي الثَّوْبِ، وَالْبَدَنِ، وَالْمَكَانِ
+3. وَسَتْرُ الْعَوْرَةِ
+4. وَالْقِيَامُ عَلَى الْقَادِرِ
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+1. Suci dari hadats kecil dan hadats besar.
+2. Pakaian, badan dan tempat harus bersih dari semua najis.
+3. Menutup aurat.
+4. Khutbah disampaikan dengan berdiri bagi yang mampu.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #khutbahjumat
+
+TAG:
+syarat khutbah jumat, khutbah jumat, fiqih shalat, شروط الخطبتين, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-49-1-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-49-2: Syarat Sah Khutbah Jum’at (bagian 2/3)
+
+### Instagram
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+📖 Safinatun Najah no. 49 (bagian 2/3): Syarat Sah Khutbah Jum’at
+
+شُرُوطُ الْخُطْبَتَيْنِ عَشَرَةٌ:
+5. وَالْجُلُوسُ بَيْنَهُمَا فَوْقَ طُمَأْنِينَةِ الصَّلَاةِ
+6. وَالْمُوَالَاةُ بَيْنَهُمَا
+7. وَالْمُوَالَاةُ بَيْنَهُمَا وَبَيْنَ الصَّلَاةِ
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+5. Kedua khutbah dipisahkan dengan duduk dengan lama seperti thuma’ninah dalam shalat namun lebih lama sedikit.
+6. Kedua khutbah dilaksanakan dengan berurutan.
+7. Khutbah dan shalat Jum’at dilaksanakan secara berurutan.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+📖 Safinatun Najah no. 49 (bagian 2/3): Syarat Sah Khutbah Jum’at
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+5. Kedua khutbah dipisahkan dengan duduk dengan lama seperti thuma’ninah dalam shalat namun lebih lama sedikit.
+6. Kedua khutbah dilaksanakan dengan berurutan.
+7. Khutbah dan shalat Jum’at dilaksanakan secara berurutan.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+📖 Safinatun Najah no. 49 (bagian 2/3): Syarat Sah Khutbah Jum’at
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+5. Kedua khutbah dipisahkan dengan duduk dengan lama seperti thuma’ninah dalam shalat namun lebih lama sedikit.
+6. Kedua khutbah dilaksanakan dengan berurutan.
+7. Khutbah dan shalat Jum’at dilaksanakan secara berurutan.
+
+Simpan & bagikan 🤍
+
+#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 387 huruf)
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+5. Kedua khutbah dipisahkan dengan duduk dengan lama seperti thuma’ninah dalam shalat namun lebih lama sedikit.
+6. Kedua khutbah dilaksanakan dengan berurutan.
+7. Khutbah dan shalat Jum’at dilaksanakan secara berurutan.
+
+📖 Safinatun Najah no. 49 (bagian 2/3): Syarat Sah Khutbah Jum’at
+
+#khutbahjumat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Khutbah Jum’at (bagian 2/3) | Safinatun Najah no. 49 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 49 (bagian 2/3): Syarat Sah Khutbah Jum’at.
+Bab III · Shalat · pembahasan 28. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْخُطْبَتَيْنِ عَشَرَةٌ:
+5. وَالْجُلُوسُ بَيْنَهُمَا فَوْقَ طُمَأْنِينَةِ الصَّلَاةِ
+6. وَالْمُوَالَاةُ بَيْنَهُمَا
+7. وَالْمُوَالَاةُ بَيْنَهُمَا وَبَيْنَ الصَّلَاةِ
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+5. Kedua khutbah dipisahkan dengan duduk dengan lama seperti thuma’ninah dalam shalat namun lebih lama sedikit.
+6. Kedua khutbah dilaksanakan dengan berurutan.
+7. Khutbah dan shalat Jum’at dilaksanakan secara berurutan.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #khutbahjumat
+
+TAG:
+syarat khutbah jumat, khutbah jumat, fiqih shalat, شروط الخطبتين, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-49-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```
+
+## Video safinah-49-3: Syarat Sah Khutbah Jum’at (bagian 3/3)
+
+### Instagram
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+📖 Safinatun Najah no. 49 (bagian 3/3): Syarat Sah Khutbah Jum’at
+
+شُرُوطُ الْخُطْبَتَيْنِ عَشَرَةٌ:
+8. وَأَنْ تَكُونَا بِالْعَرَبِيَّةِ
+9. وَأَنْ يَسْمَعَهَا أَرْبَعُونَ
+10. وَأَنْ تَكُونَ كُلُّهَا فِي وَقْتِ الظُّهْرِ
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+8. Kedua khutbah disampaikan dengan bahasa Arab.
+9. Khutbah Jum’at didengarkan oleh 40 orang laki-laki (yang merdeka, baligh serta penduduk asli daerah tersebut).
+10. Semuanya dilaksanakan setelah masuk waktu shalat Dzuhur.
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+📖 Safinatun Najah no. 49 (bagian 3/3): Syarat Sah Khutbah Jum’at
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+8. Kedua khutbah disampaikan dengan bahasa Arab.
+9. Khutbah Jum’at didengarkan oleh 40 orang laki-laki (yang merdeka, baligh serta penduduk asli daerah tersebut).
+10. Semuanya dilaksanakan setelah masuk waktu shalat Dzuhur.
+
+Bagikan, semoga jadi amal jariyah 🤍
+
+Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
+
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
+```
+
+### TikTok
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+📖 Safinatun Najah no. 49 (bagian 3/3): Syarat Sah Khutbah Jum’at
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+8. Kedua khutbah disampaikan dengan bahasa Arab.
+9. Khutbah Jum’at didengarkan oleh 40 orang laki-laki (yang merdeka, baligh serta penduduk asli daerah tersebut).
+10. Semuanya dilaksanakan setelah masuk waktu shalat Dzuhur.
+
+Simpan & bagikan 🤍
+
+#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar; 391 huruf)
+```
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+8. Kedua khutbah disampaikan dengan bahasa Arab.
+9. Khutbah Jum’at didengarkan oleh 40 orang laki-laki (yang merdeka, baligh serta penduduk asli daerah tersebut).
+10. Semuanya dilaksanakan setelah masuk waktu shalat Dzuhur.
+
+📖 Safinatun Najah no. 49 (bagian 3/3): Syarat Sah Khutbah Jum’at
+
+#khutbahjumat
+```
+
+### YouTube Shorts
+```
+JUDUL:
+Syarat Sah Khutbah Jum’at (bagian 3/3) | Safinatun Najah no. 49 | Teks Arab & Terjemah #Shorts
+
+DESKRIPSI:
+Syarat sah khutbah Jum'at ada sepuluh 📖
+
+Matan Safinatun Najah (سفينة النجاة) no. 49 (bagian 3/3): Syarat Sah Khutbah Jum’at.
+Bab III · Shalat · pembahasan 28. Hanya teks matan: Arab & terjemah.
+
+شُرُوطُ الْخُطْبَتَيْنِ عَشَرَةٌ:
+8. وَأَنْ تَكُونَا بِالْعَرَبِيَّةِ
+9. وَأَنْ يَسْمَعَهَا أَرْبَعُونَ
+10. وَأَنْ تَكُونَ كُلُّهَا فِي وَقْتِ الظُّهْرِ
+
+Syarat sah khutbah Jum’at ada sepuluh, yaitu:
+8. Kedua khutbah disampaikan dengan bahasa Arab.
+9. Khutbah Jum’at didengarkan oleh 40 orang laki-laki (yang merdeka, baligh serta penduduk asli daerah tersebut).
+10. Semuanya dilaksanakan setelah masuk waktu shalat Dzuhur.
+
+📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
+
+Simpan & bagikan ke orang yang kamu sayang 🤍
+Ikuti channel ini untuk pembahasan berikutnya.
+
+#SafinatunNajah #FiqihSyafii #KitabKuning #khutbahjumat
+
+TAG:
+syarat khutbah jumat, khutbah jumat, fiqih shalat, شروط الخطبتين, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
+
+PENGATURAN UPLOAD:
+• Thumbnail        → caption/safinah/safinah-49-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
+• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
+• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
+• Kategori         → Pendidikan;  Bahasa video → Indonesia
+• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+```

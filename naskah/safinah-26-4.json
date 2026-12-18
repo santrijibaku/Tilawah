@@ -1,0 +1,37 @@
+{
+ "id": "26-4",
+ "nomor": 26,
+ "bagian": 4,
+ "jumlah_bagian": 5,
+ "nomor_poin_awal": 11,
+ "judul": "Syarat Takbiratul Ihram",
+ "judul_arab": "شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ:",
+  "poin": [
+   "وَأَنْ لَا يَقِفَ بَيْنَ كَلِمَتَيِ التَّكْبِيرِ وَقْفَةً طَوِيلَةً وَلَا قَصِيرَةً",
+   "وَأَنْ يُسْمِعَ نَفْسَهُ جَمِيعَ حُرُوفِهَا",
+   "وَدُخُولُ الْوَقْتِ فِي الْمُؤَقَّتِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat takbiratul ihram ada enam belas, yaitu:",
+  "poin": [
+   "Tidak berhenti antara dua kata tersebut, baik lama maupun sebentar.",
+   "Ucapan “Allahu Akbar” dapat didengar oleh dirinya sendiri.",
+   "Masuk waktu sholat jika shalat tersebut memiliki waktu tertentu."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "PDF Arab menggabung poin 3 & 4 (وأن تكون بلفظ الجلالة ولفظ أكبر) dalam satu baris; di sini dipecah dua baris tanpa mengubah kata, agar sejajar dengan terjemah 3 dan 4. PDF Arab poin 9 'يريد' ditulis 'يَزِيدَ'. Salah ketik terjemah ('Diucakpkan', 'mentaysdidkan') dirapikan."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh enam: Syarat Takbiratul Ihram. [short pause] Bagian empat. [long pause] Syarat takbiratul ihram ada enam belas, yaitu: [long pause] Sebelas. Tidak berhenti antara dua kata tersebut, baik lama maupun sebentar. [long pause] Dua belas. Ucapan Allahu Akbar dapat didengar oleh dirinya sendiri. [long pause] Tiga belas. Masuk waktu sholat jika shalat tersebut memiliki waktu tertentu. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ تَكْبِيرَةِ الْإِحْرَامِ سِتَّةَ عَشَرَ: وَأَنْ لَا يَقِفَ بَيْنَ كَلِمَتَيِ التَّكْبِيرِ وَقْفَةً طَوِيلَةً وَلَا قَصِيرَةً. وَأَنْ يُسْمِعَ نَفْسَهُ جَمِيعَ حُرُوفِهَا. وَدُخُولُ الْوَقْتِ فِي الْمُؤَقَّتِ."
+}

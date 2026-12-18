@@ -1,0 +1,39 @@
+{
+ "id": "24-4",
+ "nomor": 24,
+ "bagian": 4,
+ "jumlah_bagian": 4,
+ "nomor_poin_awal": 14,
+ "judul": "Rukun-rukun Shalat",
+ "judul_arab": "أَرْكَانُ الصَّلَاةِ",
+ "arab_tanpa_angka": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ:",
+  "poin": [
+   "الرَّابِعَ عَشَرَ: الْقُعُودُ فِيهِ",
+   "الْخَامِسَ عَشَرَ: الصَّلَاةُ عَلَى النَّبِيِّ فِيهِ",
+   "السَّادِسَ عَشَرَ: السَّلَامُ",
+   "السَّابِعَ عَشَرَ: التَّرْتِيبُ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Rukun sholat ada tujuh belas, yaitu:",
+  "poin": [
+   "Duduk di waktu tasyahud akhir.",
+   "Bershalawat kepada Nabi ketika tasyahud akhir.",
+   "Salam.",
+   "Tertib (berurutan)."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh empat: Rukun-rukun Shalat. [short pause] Bagian empat. [long pause] Rukun sholat ada tujuh belas, yaitu: [long pause] Empat belas. Duduk di waktu tasyahud akhir. [long pause] Lima belas. Bershalawat kepada Nabi ketika tasyahud akhir. [long pause] Enam belas. Salam. [long pause] Tujuh belas. Tertib (berurutan). [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. أَرْكَانُ الصَّلَاةِ سَبْعَةَ عَشَرَ: الرَّابِعَ عَشَرَ: الْقُعُودُ فِيهِ. الْخَامِسَ عَشَرَ: الصَّلَاةُ عَلَى النَّبِيِّ فِيهِ. السَّادِسَ عَشَرَ: السَّلَامُ. السَّابِعَ عَشَرَ: التَّرْتِيبُ."
+}

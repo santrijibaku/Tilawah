@@ -1,0 +1,47 @@
+{
+ "id": "30-3",
+ "nomor": 30,
+ "bagian": 3,
+ "jumlah_bagian": 3,
+ "judul": "Penutup: Anggota Sujud",
+ "judul_arab": "أَعْضَاءُ السُّجُودِ",
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "خَاتِمَةٌ: أَعْضَاءُ السُّجُودِ سَبْعَةٌ:",
+  "poin": [
+   "الْجَبْهَةُ",
+   "وَبُطُونُ الْكَفَّيْنِ",
+   "وَالرُّكْبَتَانِ",
+   "وَبُطُونُ أَصَابِعِ الرِّجْلَيْنِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu:",
+  "poin": [
+   "1. Dahi.",
+   "2 & 3. Telapak tangan kanan. Telapak tangan kiri.",
+   "4 & 5. Lutut kaki kanan. Lutut kaki kiri.",
+   "6 & 7. Telapak jari-jari kaki kanan. Telapak jari-jari kaki kiri."
+  ],
+  "ucapan_poin": [
+   "Satu. Dahi.",
+   "Dua dan tiga. Telapak tangan kanan. Telapak tangan kiri.",
+   "Empat dan lima. Lutut kaki kanan. Lutut kaki kiri.",
+   "Enam dan tujuh. Telapak jari-jari kaki kanan. Telapak jari-jari kaki kiri."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Judul PDF 'Penutup (Masalah Sujud)'. Sampah teks '[TERJEMAH MATAN ...]' (kepala halaman PDF) dibuang.",
+  "Nomor ganda (mis. 1 & 2) mengikuti penomoran PDF; satu baris Arab memuat beberapa tasydid/anggota, jadi terjemah penerjemah untuk nomor-nomor itu digabung dalam satu baris (kata-katanya tetap)."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Baris Arab 2 & 3: PDF tertulis 'بطون أصابع الكفين', terjemah 'telapak tangan'. Ditulis 'وَبُطُونُ الْكَفَّيْنِ' (lafal yang umum). Mohon dicek.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh: Penutup: Anggota Sujud. [short pause] Bagian tiga. [long pause] Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu: [long pause] Satu. Dahi. [long pause] Dua dan tiga. Telapak tangan kanan. Telapak tangan kiri. [long pause] Empat dan lima. Lutut kaki kanan. Lutut kaki kiri. [long pause] Enam dan tujuh. Telapak jari-jari kaki kanan. Telapak jari-jari kaki kiri. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. خَاتِمَةٌ: أَعْضَاءُ السُّجُودِ سَبْعَةٌ: الْجَبْهَةُ. وَبُطُونُ الْكَفَّيْنِ. وَالرُّكْبَتَانِ. وَبُطُونُ أَصَابِعِ الرِّجْلَيْنِ."
+}

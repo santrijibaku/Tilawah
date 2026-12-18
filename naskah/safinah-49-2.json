@@ -1,0 +1,37 @@
+{
+ "id": "49-2",
+ "nomor": 49,
+ "bagian": 2,
+ "jumlah_bagian": 3,
+ "nomor_poin_awal": 5,
+ "judul": "Syarat Sah Khutbah Jum’at",
+ "judul_arab": "شُرُوطُ الْخُطْبَتَيْنِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْخُطْبَتَيْنِ عَشَرَةٌ:",
+  "poin": [
+   "وَالْجُلُوسُ بَيْنَهُمَا فَوْقَ طُمَأْنِينَةِ الصَّلَاةِ",
+   "وَالْمُوَالَاةُ بَيْنَهُمَا",
+   "وَالْمُوَالَاةُ بَيْنَهُمَا وَبَيْنَ الصَّلَاةِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat sah khutbah Jum’at ada sepuluh, yaitu:",
+  "poin": [
+   "Kedua khutbah dipisahkan dengan duduk dengan lama seperti thuma’ninah dalam shalat namun lebih lama sedikit.",
+   "Kedua khutbah dilaksanakan dengan berurutan.",
+   "Khutbah dan shalat Jum’at dilaksanakan secara berurutan."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "PDF Arab poin 9 'أربعين' ditulis 'أَرْبَعُونَ' (fa'il)."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh sembilan: Syarat Sah Khutbah Jum’at. [short pause] Bagian dua. [long pause] Syarat sah khutbah Jum’at ada sepuluh, yaitu: [long pause] Lima. Kedua khutbah dipisahkan dengan duduk dengan lama seperti thuma’ninah dalam shalat namun lebih lama sedikit. [long pause] Enam. Kedua khutbah dilaksanakan dengan berurutan. [long pause] Tujuh. Khutbah dan shalat Jum’at dilaksanakan secara berurutan. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْخُطْبَتَيْنِ عَشَرَةٌ: وَالْجُلُوسُ بَيْنَهُمَا فَوْقَ طُمَأْنِينَةِ الصَّلَاةِ. وَالْمُوَالَاةُ بَيْنَهُمَا. وَالْمُوَالَاةُ بَيْنَهُمَا وَبَيْنَ الصَّلَاةِ."
+}

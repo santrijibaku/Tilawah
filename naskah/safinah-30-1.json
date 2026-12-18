@@ -1,0 +1,38 @@
+{
+ "id": "30-1",
+ "nomor": 30,
+ "bagian": 1,
+ "jumlah_bagian": 3,
+ "judul": "Syarat Sah Sujud",
+ "judul_arab": "شُرُوطُ السُّجُودِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ السُّجُودِ سَبْعَةٌ:",
+  "poin": [
+   "أَنْ يَسْجُدَ عَلَى سَبْعَةِ أَعْضَاءٍ",
+   "وَأَنْ تَكُونَ جَبْهَتُهُ مَكْشُوفَةً",
+   "وَالتَّحَامُلُ بِرَأْسِهِ",
+   "وَعَدَمُ الْهُوِيِّ لِغَيْرِهِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat sah sujud ada tujuh, yaitu:",
+  "poin": [
+   "Sujud dengan tujuh anggota sujud.",
+   "Dahi terbuka (tidak ada yang menutupi dahi).",
+   "Menekan berat ke kepala.",
+   "Tidak ada maksud lain kecuali sujud."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Salah ketik terjemah 'Mengankat' ditulis 'Mengangkat'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh: Syarat Sah Sujud. [short pause] Bagian satu. [long pause] Syarat sah sujud ada tujuh, yaitu: [long pause] Satu. Sujud dengan tujuh anggota sujud. [long pause] Dua. Dahi terbuka (tidak ada yang menutupi dahi). [long pause] Tiga. Menekan berat ke kepala. [long pause] Empat. Tidak ada maksud lain kecuali sujud. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ السُّجُودِ سَبْعَةٌ: أَنْ يَسْجُدَ عَلَى سَبْعَةِ أَعْضَاءٍ. وَأَنْ تَكُونَ جَبْهَتُهُ مَكْشُوفَةً. وَالتَّحَامُلُ بِرَأْسِهِ. وَعَدَمُ الْهُوِيِّ لِغَيْرِهِ."
+}

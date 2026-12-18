@@ -1,0 +1,361 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.16,
+   "selesai": 6.56,
+   "kata": [
+    [
+     "Safinatun",
+     0.16,
+     0.88
+    ],
+    [
+     "Najah.",
+     0.92,
+     1.56
+    ],
+    [
+     "Pembahasan",
+     2.213,
+     2.72
+    ],
+    [
+     "keempat",
+     2.8,
+     3.12
+    ],
+    [
+     "puluh:",
+     3.2,
+     3.92
+    ],
+    [
+     "Pembatal",
+     4.0,
+     4.56
+    ],
+    [
+     "Shalat.",
+     4.64,
+     5.08
+    ],
+    [
+     "Bagian",
+     5.68,
+     6.08
+    ],
+    [
+     "tiga.",
+     6.16,
+     6.56
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 7.68,
+   "selesai": 11.68,
+   "kata": [
+    [
+     "Perkara",
+     7.68,
+     8.08
+    ],
+    [
+     "yang",
+     8.12,
+     8.16
+    ],
+    [
+     "membatalkan",
+     8.24,
+     8.8
+    ],
+    [
+     "shalat",
+     8.88,
+     9.36
+    ],
+    [
+     "ada",
+     9.44,
+     9.6
+    ],
+    [
+     "empat",
+     9.68,
+     9.84
+    ],
+    [
+     "belas,",
+     9.92,
+     10.52
+    ],
+    [
+     "yaitu:",
+     10.72,
+     11.68
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 12.297,
+   "selesai": 16.96,
+   "kata": [
+    [
+     "Tujuh.",
+     12.297,
+     12.84
+    ],
+    [
+     "Bergerak",
+     13.12,
+     13.6
+    ],
+    [
+     "dengan",
+     13.68,
+     13.84
+    ],
+    [
+     "tiga",
+     13.92,
+     14.08
+    ],
+    [
+     "gerakan",
+     14.16,
+     14.48
+    ],
+    [
+     "berturut-turut",
+     14.56,
+     15.36
+    ],
+    [
+     "sekalipun",
+     15.44,
+     16.0
+    ],
+    [
+     "lupa.",
+     16.08,
+     16.96
+    ]
+   ]
+  },
+  {
+   "id": "poin2",
+   "mulai": 17.52,
+   "selesai": 20.72,
+   "kata": [
+    [
+     "Delapan.",
+     17.52,
+     18.28
+    ],
+    [
+     "Melompat",
+     18.56,
+     19.12
+    ],
+    [
+     "yang",
+     19.2,
+     19.36
+    ],
+    [
+     "merusak",
+     19.44,
+     19.84
+    ],
+    [
+     "shalat.",
+     19.96,
+     20.72
+    ]
+   ]
+  },
+  {
+   "id": "poin3",
+   "mulai": 21.189,
+   "selesai": 24.68,
+   "kata": [
+    [
+     "Sembilan.",
+     21.189,
+     21.92
+    ],
+    [
+     "Memukul",
+     22.16,
+     22.72
+    ],
+    [
+     "yang",
+     22.88,
+     22.96
+    ],
+    [
+     "melampaui",
+     23.04,
+     23.6
+    ],
+    [
+     "batas.",
+     23.68,
+     24.68
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 25.2,
+   "selesai": 26.427,
+   "kata": [
+    [
+     "Simpan",
+     25.2,
+     25.52
+    ],
+    [
+     "video",
+     25.6,
+     25.84
+    ],
+    [
+     "ini,",
+     25.92,
+     26.427
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 27.12,
+   "selesai": 29.6,
+   "kata": [
+    [
+     "dan",
+     27.12,
+     27.28
+    ],
+    [
+     "bagikan",
+     27.36,
+     27.92
+    ],
+    [
+     "ke",
+     28.08,
+     28.16
+    ],
+    [
+     "orang",
+     28.24,
+     28.48
+    ],
+    [
+     "yang",
+     28.56,
+     28.64
+    ],
+    [
+     "kamu",
+     28.72,
+     28.88
+    ],
+    [
+     "sayang.",
+     29.0,
+     29.6
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 12.64,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0.0,
+    1.0
+   ],
+   [
+    "تَبْطُلُ",
+    1.28,
+    1.68
+   ],
+   [
+    "الصَّلَاةُ",
+    1.72,
+    2.28
+   ],
+   [
+    "بِأَرْبَعَ",
+    2.32,
+    2.96
+   ],
+   [
+    "عَشْرَةَ",
+    3.04,
+    3.52
+   ],
+   [
+    "خَصْلَةً:",
+    3.6,
+    4.56
+   ],
+   [
+    "وَثَلَاثِ",
+    4.6,
+    5.12
+   ],
+   [
+    "حَرَكَاتٍ",
+    5.2,
+    5.84
+   ],
+   [
+    "مُتَوَالِيَاتٍ",
+    5.92,
+    7.12
+   ],
+   [
+    "وَلَوْ",
+    7.36,
+    7.72
+   ],
+   [
+    "سَهْوًا.",
+    7.76,
+    8.8
+   ],
+   [
+    "وَالْوَثْبَةِ",
+    8.84,
+    9.56
+   ],
+   [
+    "الْفَاحِشَةِ.",
+    9.6,
+    10.88
+   ],
+   [
+    "وَالضَّرْبَةِ",
+    10.96,
+    11.68
+   ],
+   [
+    "الْمُفْرِطَةِ.",
+    11.72,
+    12.64
+   ]
+  ]
+ }
+}

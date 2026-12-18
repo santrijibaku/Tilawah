@@ -1,0 +1,46 @@
+{
+ "id": "31-4",
+ "nomor": 31,
+ "bagian": 4,
+ "jumlah_bagian": 5,
+ "judul": "Tasydid pada Tasyahhud Akhir",
+ "judul_arab": "تَشْدِيدَاتُ التَّشَهُّدِ",
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "",
+  "poin": [
+   "عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ: عَلَى لَامِ الْجَلَالَةِ",
+   "الصَّالِحِينَ: عَلَى الصَّادِ",
+   "أَشْهَدُ أَنْ لَا إِلٰهَ: عَلَى لَامِ أَلِفٍ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "",
+  "poin": [
+   "13. “‘Alaina wa ‘ala ‘ibadillah”: di “Lam” jalalah.",
+   "14. “Ash-shalihin”: di huruf “Shad”.",
+   "15. “Asyhadu alla”: di “Lam alif”."
+  ],
+  "ucapan_poin": [
+   "Tiga belas. “‘Alaina wa ‘ala ‘ibadillah”: di “Lam” jalalah.",
+   "Empat belas. “Ash-shalihin”: di huruf “Shad”.",
+   "Lima belas. “Asyhadu alla”: di “Lam alif”."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "PDF Arab baris 1 'على التاء والتاء' ditulis 'وَالْيَاءِ' (sesuai terjemah); baris 8 'السنن' ditulis 'السِّينِ'.",
+  "Ejaan Latin lafal tasyahud dirapikan (mis. 'A’laika ayyuhannabiyyu' -> '‘Alaika ayyuhan-nabiyyu').",
+  "Nomor ganda (mis. 1 & 2) mengikuti penomoran PDF; satu baris Arab memuat beberapa tasydid/anggota, jadi terjemah penerjemah untuk nomor-nomor itu digabung dalam satu baris (kata-katanya tetap).",
+  "Kalimat pembuka (21 tasydid) hanya di bagian 1 agar durasi < 59 detik; bagian ini langsung ke daftar."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Dua salah ketik Arab PDF diperbaiki (التاء->الياء, السنن->السين). Mohon dicek.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh satu: Tasydid pada Tasyahhud Akhir. [short pause] Bagian empat. [long pause] Tiga belas. ‘Alaina wa ‘ala ‘ibadillah: di Lam jalalah. [long pause] Empat belas. Ash-shalihin: di huruf Shad. [long pause] Lima belas. Asyhadu alla: di Lam alif. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ: عَلَى لَامِ الْجَلَالَةِ. الصَّالِحِينَ: عَلَى الصَّادِ. أَشْهَدُ أَنْ لَا إِلَهَ: عَلَى لَامِ أَلِفٍ."
+}

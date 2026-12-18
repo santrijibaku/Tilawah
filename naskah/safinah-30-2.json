@@ -1,0 +1,37 @@
+{
+ "id": "30-2",
+ "nomor": 30,
+ "bagian": 2,
+ "jumlah_bagian": 3,
+ "nomor_poin_awal": 5,
+ "judul": "Syarat Sah Sujud",
+ "judul_arab": "شُرُوطُ السُّجُودِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ السُّجُودِ سَبْعَةٌ:",
+  "poin": [
+   "وَأَنْ لَا يَسْجُدَ عَلَى شَيْءٍ يَتَحَرَّكُ بِحَرَكَتِهِ",
+   "وَارْتِفَاعُ أَسَافِلِهِ عَلَى أَعَالِيهِ",
+   "وَالطُّمَأْنِينَةُ فِيهِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat sah sujud ada tujuh, yaitu:",
+  "poin": [
+   "Tidak sujud ke tempat sujud yang bergerak jika ia bergerak.",
+   "Mengangkat bagian bawah (punggung) melebihi bagian atas (kepala).",
+   "Thuma’ninah (berhenti sejenak) pada sujud."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Salah ketik terjemah 'Mengankat' ditulis 'Mengangkat'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh: Syarat Sah Sujud. [short pause] Bagian dua. [long pause] Syarat sah sujud ada tujuh, yaitu: [long pause] Lima. Tidak sujud ke tempat sujud yang bergerak jika ia bergerak. [long pause] Enam. Mengangkat bagian bawah (punggung) melebihi bagian atas (kepala). [long pause] Tujuh. Thuma’ninah (berhenti sejenak) pada sujud. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ السُّجُودِ سَبْعَةٌ: وَأَنْ لَا يَسْجُدَ عَلَى شَيْءٍ يَتَحَرَّكُ بِحَرَكَتِهِ. وَارْتِفَاعُ أَسَافِلِهِ عَلَى أَعَالِيهِ. وَالطُّمَأْنِينَةُ فِيهِ."
+}

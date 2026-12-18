@@ -1,0 +1,35 @@
+{
+ "id": "48-1",
+ "nomor": 48,
+ "bagian": 1,
+ "jumlah_bagian": 2,
+ "judul": "Rukun Khutbah Jum’at",
+ "judul_arab": "أَرْكَانُ الْخُطْبَتَيْنِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "أَرْكَانُ الْخُطْبَتَيْنِ خَمْسَةٌ:",
+  "poin": [
+   "حَمْدُ اللَّهِ فِيهِمَا",
+   "وَالصَّلَاةُ عَلَى النَّبِيِّ فِيهِمَا",
+   "وَالْوَصِيَّةُ بِالتَّقْوَى فِيهِمَا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Rukun khutbah Jum’at ada lima, yaitu:",
+  "poin": [
+   "Memuji Allah (mengucapkan Alhamdulillah) dalam dua khutbah tersebut.",
+   "Bershalawat kepada Nabi Muhammad dalam dua khutbah tersebut.",
+   "Mewasiatkan jamaah untuk bertaqwa kepada Allah."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh delapan: Rukun Khutbah Jum’at. [short pause] Bagian satu. [long pause] Rukun khutbah Jum’at ada lima, yaitu: [long pause] Satu. Memuji Allah (mengucapkan Alhamdulillah) dalam dua khutbah tersebut. [long pause] Dua. Bershalawat kepada Nabi Muhammad dalam dua khutbah tersebut. [long pause] Tiga. Mewasiatkan jamaah untuk bertaqwa kepada Allah. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. أَرْكَانُ الْخُطْبَتَيْنِ خَمْسَةٌ: حَمْدُ اللَّهِ فِيهِمَا. وَالصَّلَاةُ عَلَى النَّبِيِّ فِيهِمَا. وَالْوَصِيَّةُ بِالتَّقْوَى فِيهِمَا."
+}

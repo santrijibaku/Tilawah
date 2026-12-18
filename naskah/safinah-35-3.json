@@ -1,0 +1,35 @@
+{
+ "id": "35-3",
+ "nomor": 35,
+ "bagian": 3,
+ "jumlah_bagian": 3,
+ "nomor_poin_awal": 4,
+ "judul": "Waktu-waktu yang Tidak Diperbolehkan untuk Shalat",
+ "judul_arab": "الْأَوْقَاتُ الْمَنْهِيُّ عَنْهَا",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "تَحْرُمُ الصَّلَاةُ الَّتِي لَيْسَ لَهَا سَبَبٌ مُتَقَدِّمٌ وَلَا مُقَارِنٌ فِي خَمْسَةِ أَوْقَاتٍ:",
+  "poin": [
+   "وَبَعْدَ صَلَاةِ الصُّبْحِ حَتَّى تَطْلُعَ الشَّمْسُ",
+   "وَبَعْدَ صَلَاةِ الْعَصْرِ حَتَّى تَغْرُبَ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini:",
+  "poin": [
+   "Sesudah shalat Shubuh sampai matahari terbit.",
+   "Sesudah shalat Ashar sampai matahari terbenam."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "'sekira-kira sama dengan ukuran tombak' dirapikan menjadi 'kira-kira seukuran tombak'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh lima: Waktu-waktu yang Tidak Diperbolehkan untuk Shalat. [short pause] Bagian tiga. [long pause] Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunnah muthlaq pada waktu-waktu berikut ini: [long pause] Empat. Sesudah shalat Shubuh sampai matahari terbit. [long pause] Lima. Sesudah shalat Ashar sampai matahari terbenam. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. تَحْرُمُ الصَّلَاةُ الَّتِي لَيْسَ لَهَا سَبَبٌ مُتَقَدِّمٌ وَلَا مُقَارِنٌ فِي خَمْسَةِ أَوْقَاتٍ: وَبَعْدَ صَلَاةِ الصُّبْحِ حَتَّى تَطْلُعَ الشَّمْسُ. وَبَعْدَ صَلَاةِ الْعَصْرِ حَتَّى تَغْرُبَ."
+}

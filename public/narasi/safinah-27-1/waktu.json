@@ -1,0 +1,388 @@
+{
+ "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "kalimat": [
+  {
+   "id": "judul",
+   "mulai": 0.16,
+   "selesai": 8.08,
+   "kata": [
+    [
+     "Safinatun",
+     0.16,
+     0.8
+    ],
+    [
+     "Najah.",
+     0.88,
+     1.48
+    ],
+    [
+     "Pembahasan",
+     2.24,
+     2.72
+    ],
+    [
+     "kedua",
+     2.8,
+     3.04
+    ],
+    [
+     "puluh",
+     3.12,
+     3.28
+    ],
+    [
+     "tujuh:",
+     3.36,
+     4.16
+    ],
+    [
+     "Syarat",
+     4.24,
+     4.56
+    ],
+    [
+     "Sah",
+     4.64,
+     4.88
+    ],
+    [
+     "Membaca",
+     4.96,
+     5.36
+    ],
+    [
+     "Surat",
+     5.44,
+     5.68
+    ],
+    [
+     "Al",
+     5.76,
+     5.84
+    ],
+    [
+     "Fatihah.",
+     5.92,
+     6.52
+    ],
+    [
+     "Bagian",
+     7.2,
+     7.52
+    ],
+    [
+     "satu.",
+     7.6,
+     8.08
+    ]
+   ]
+  },
+  {
+   "id": "pembuka",
+   "mulai": 9.6,
+   "selesai": 13.2,
+   "kata": [
+    [
+     "Syarat-syarat",
+     9.6,
+     10.16
+    ],
+    [
+     "membaca",
+     10.2,
+     10.56
+    ],
+    [
+     "surat",
+     10.64,
+     10.8
+    ],
+    [
+     "Al",
+     10.88,
+     10.96
+    ],
+    [
+     "Fatihah",
+     11.04,
+     11.6
+    ],
+    [
+     "ada",
+     11.68,
+     11.84
+    ],
+    [
+     "sepuluh,",
+     11.92,
+     12.4
+    ],
+    [
+     "yaitu:",
+     12.72,
+     13.2
+    ]
+   ]
+  },
+  {
+   "id": "poin1",
+   "mulai": 14.0,
+   "selesai": 17.2,
+   "kata": [
+    [
+     "Satu.",
+     14.0,
+     14.64
+    ],
+    [
+     "Tertib",
+     14.88,
+     15.44
+    ],
+    [
+     "(sesuai",
+     15.68,
+     16.16
+    ],
+    [
+     "urutan",
+     16.24,
+     16.56
+    ],
+    [
+     "ayatnya).",
+     16.64,
+     17.2
+    ]
+   ]
+  },
+  {
+   "id": "poin2",
+   "mulai": 17.989,
+   "selesai": 22.0,
+   "kata": [
+    [
+     "Dua.",
+     17.989,
+     18.56
+    ],
+    [
+     "Terus-menerus",
+     18.8,
+     19.6
+    ],
+    [
+     "(tanpa",
+     19.84,
+     20.16
+    ],
+    [
+     "terputus",
+     20.24,
+     20.8
+    ],
+    [
+     "oleh",
+     20.88,
+     21.0
+    ],
+    [
+     "perbuatan",
+     21.04,
+     21.52
+    ],
+    [
+     "lain).",
+     21.68,
+     22.0
+    ]
+   ]
+  },
+  {
+   "id": "poin3",
+   "mulai": 22.709,
+   "selesai": 28.24,
+   "kata": [
+    [
+     "Tiga.",
+     22.709,
+     23.28
+    ],
+    [
+     "Memperhatikan",
+     23.52,
+     24.24
+    ],
+    [
+     "huruf-hurufnya",
+     24.32,
+     25.2
+    ],
+    [
+     "(makhraj)",
+     25.44,
+     26.08
+    ],
+    [
+     "serta",
+     26.32,
+     26.72
+    ],
+    [
+     "tempat-tempat",
+     26.8,
+     27.36
+    ],
+    [
+     "tasydid.",
+     27.4,
+     28.24
+    ]
+   ]
+  },
+  {
+   "id": "poin4",
+   "mulai": 28.766,
+   "selesai": 31.573,
+   "kata": [
+    [
+     "Empat.",
+     28.766,
+     29.2
+    ],
+    [
+     "Memperhatikan",
+     29.36,
+     30.16
+    ],
+    [
+     "tasydid-tasydidnya.",
+     30.24,
+     31.573
+    ]
+   ]
+  },
+  {
+   "id": "simpan",
+   "mulai": 32.52,
+   "selesai": 33.64,
+   "kata": [
+    [
+     "Simpan",
+     32.52,
+     32.8
+    ],
+    [
+     "video",
+     32.88,
+     33.12
+    ],
+    [
+     "ini,",
+     33.2,
+     33.64
+    ]
+   ]
+  },
+  {
+   "id": "bagikan",
+   "mulai": 34.48,
+   "selesai": 36.8,
+   "kata": [
+    [
+     "dan",
+     34.48,
+     34.64
+    ],
+    [
+     "bagikan",
+     34.76,
+     35.2
+    ],
+    [
+     "ke",
+     35.28,
+     35.36
+    ],
+    [
+     "orang",
+     35.44,
+     35.68
+    ],
+    [
+     "yang",
+     35.72,
+     35.76
+    ],
+    [
+     "kamu",
+     35.84,
+     36.0
+    ],
+    [
+     "sayang.",
+     36.08,
+     36.8
+    ]
+   ]
+  }
+ ],
+ "arab": {
+  "selesai": 10.24,
+  "kata": [
+   [
+    "فَصْلٌ.",
+    0.0,
+    0.72
+   ],
+   [
+    "شُرُوطُ",
+    1.28,
+    1.68
+   ],
+   [
+    "الْفَاتِحَةِ",
+    1.76,
+    2.48
+   ],
+   [
+    "عَشَرَةٌ:",
+    2.52,
+    3.52
+   ],
+   [
+    "التَّرْتِيبُ.",
+    3.64,
+    4.8
+   ],
+   [
+    "وَالْمُوَالَاةُ.",
+    4.84,
+    6.16
+   ],
+   [
+    "وَمُرَاعَاةُ",
+    6.187,
+    6.96
+   ],
+   [
+    "حُرُوفِهَا.",
+    7.0,
+    8.08
+   ],
+   [
+    "وَمُرَاعَاةُ",
+    8.133,
+    8.88
+   ],
+   [
+    "تَشْدِيدَاتِهَا.",
+    8.96,
+    10.24
+   ]
+  ]
+ }
+}

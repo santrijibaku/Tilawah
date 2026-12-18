@@ -1,0 +1,37 @@
+{
+ "id": "42-3",
+ "nomor": 42,
+ "bagian": 3,
+ "jumlah_bagian": 4,
+ "nomor_poin_awal": 7,
+ "judul": "Syarat Makmum Mengikuti Imam",
+ "judul_arab": "شُرُوطُ الْقُدْوَةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ:",
+  "poin": [
+   "وَأَنْ يَجْتَمِعَا فِي مَسْجِدٍ، أَوْ ثَلَاثِمِائَةِ ذِرَاعٍ تَقْرِيبًا",
+   "وَأَنْ يَنْوِيَ الْقُدْوَةَ أَوِ الْجَمَاعَةَ",
+   "وَأَنْ يَتَوَافَقَ نَظْمُ صَلَاتَيْهِمَا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:",
+  "poin": [
+   "Berada dalam satu masjid (tempat) atau berada dalam jarak kurang lebih tiga ratus hasta.",
+   "Makmum berniat mengikuti imam atau niat berjama’ah.",
+   "Shalat imam dan makmum harus sama cara dan kaifiyatnya."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Ejaan 'ma`mum', 'juma`t' dsb. diseragamkan (makmum, Jum’at)."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh dua: Syarat Makmum Mengikuti Imam. [short pause] Bagian tiga. [long pause] Syarat-syarat makmum mengikuti imam ada sebelas, yaitu: [long pause] Tujuh. Berada dalam satu masjid (tempat) atau berada dalam jarak kurang lebih tiga ratus hasta. [long pause] Delapan. Makmum berniat mengikuti imam atau niat berjama’ah. [long pause] Sembilan. Shalat imam dan makmum harus sama cara dan kaifiyatnya. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ: وَأَنْ يَجْتَمِعَا فِي مَسْجِدٍ، أَوْ ثَلَاثِمِائَةِ ذِرَاعٍ تَقْرِيبًا. وَأَنْ يَنْوِيَ الْقُدْوَةَ أَوِ الْجَمَاعَةَ. وَأَنْ يَتَوَافَقَ نَظْمُ صَلَاتَيْهِمَا."
+}

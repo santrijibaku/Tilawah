@@ -1,0 +1,35 @@
+{
+ "id": "23-5",
+ "nomor": 23,
+ "bagian": 5,
+ "jumlah_bagian": 5,
+ "nomor_poin_awal": 3,
+ "judul": "Batasan Aurat Laki-laki dan Wanita",
+ "judul_arab": "الْعَوْرَاتُ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "الْعَوْرَاتُ أَرْبَعٌ:",
+  "poin": [
+   "وَعَوْرَةُ الْحُرَّةِ وَالْأَمَةِ عِنْدَ الْأَجَانِبِ: جَمِيعُ الْبَدَنِ",
+   "وَعِنْدَ مَحَارِمِهِمَا وَالنِّسَاءِ: مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Aurat ada empat macam, yaitu:",
+  "poin": [
+   "Aurat perempuan merdeka dan budak terhadap laki-laki yang ajnabi (bukan mahram), yaitu seluruh badan.",
+   "Aurat perempuan merdeka dan budak terhadap laki-laki mahramnya dan perempuan, yaitu antara pusar dan lutut."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Sub-judul PDF di bawah Syarat Sah Shalat. PDF 'muhrim/muhrimya' ditulis 'mahram/mahramnya'."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh tiga: Batasan Aurat Laki-laki dan Wanita. [short pause] Bagian lima. [long pause] Aurat ada empat macam, yaitu: [long pause] Tiga. Aurat perempuan merdeka dan budak terhadap laki-laki yang ajnabi (bukan mahram), yaitu seluruh badan. [long pause] Empat. Aurat perempuan merdeka dan budak terhadap laki-laki mahramnya dan perempuan, yaitu antara pusar dan lutut. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. الْعَوْرَاتُ أَرْبَعٌ: وَعَوْرَةُ الْحُرَّةِ وَالْأَمَةِ عِنْدَ الْأَجَانِبِ: جَمِيعُ الْبَدَنِ. وَعِنْدَ مَحَارِمِهِمَا وَالنِّسَاءِ: مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ."
+}

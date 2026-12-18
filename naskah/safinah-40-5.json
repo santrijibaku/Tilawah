@@ -1,0 +1,35 @@
+{
+ "id": "40-5",
+ "nomor": 40,
+ "bagian": 5,
+ "jumlah_bagian": 5,
+ "nomor_poin_awal": 13,
+ "judul": "Pembatal Shalat",
+ "judul_arab": "مُبْطِلَاتُ الصَّلَاةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:",
+  "poin": [
+   "وَتَعْلِيقِ قَطْعِهَا بِشَيْءٍ",
+   "وَالتَّرَدُّدِ فِي قَطْعِهَا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Perkara yang membatalkan shalat ada empat belas, yaitu:",
+  "poin": [
+   "Menggantungkan shalatnya dengan suatu hal.",
+   "Ragu-ragu dalam menghentikan shalat (antara diteruskan atau dihentikan)."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Keterangan penerjemah '(seperti kencing dan buang air besar-pent.)' pada poin 1 dan catatan kaki no. 4 (poin 13) dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh: Pembatal Shalat. [short pause] Bagian lima. [long pause] Perkara yang membatalkan shalat ada empat belas, yaitu: [long pause] Tiga belas. Menggantungkan shalatnya dengan suatu hal. [long pause] Empat belas. Ragu-ragu dalam menghentikan shalat (antara diteruskan atau dihentikan). [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً: وَتَعْلِيقِ قَطْعِهَا بِشَيْءٍ. وَالتَّرَدُّدِ فِي قَطْعِهَا."
+}

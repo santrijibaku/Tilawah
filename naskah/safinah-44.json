@@ -1,0 +1,37 @@
+{
+ "id": "44",
+ "nomor": 44,
+ "bagian": null,
+ "judul": "Syarat Sah Jamak Taqdim",
+ "judul_arab": "شُرُوطُ جَمْعِ التَّقْدِيمِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ جَمْعِ التَّقْدِيمِ أَرْبَعَةٌ:",
+  "poin": [
+   "الْبُدَاءَةُ بِالْأُولَى",
+   "وَنِيَّةُ الْجَمْعِ فِيهَا",
+   "وَالْمُوَالَاةُ بَيْنَهُمَا",
+   "وَدَوَامُ الْعُذْرِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Ada empat syarat sah jamak taqdim (menggabung dua shalat di waktu yang pertama), yaitu:",
+  "poin": [
+   "Dimulai dari shalat yang lebih dulu waktunya.",
+   "Niat jamak.",
+   "Berturut-turut.",
+   "Udzurnya terus-menerus."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Salah ketik PDF ('mengabung', 'diwaktu', 'Di mulai') dirapikan."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh empat: Syarat Sah Jamak Taqdim. [long pause] Ada empat syarat sah jamak taqdim (menggabung dua shalat di waktu yang pertama), yaitu: [long pause] Satu. Dimulai dari shalat yang lebih dulu waktunya. [long pause] Dua. Niat jamak. [long pause] Tiga. Berturut-turut. [long pause] Empat. Udzurnya terus-menerus. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ جَمْعِ التَّقْدِيمِ أَرْبَعَةٌ: الْبُدَاءَةُ بِالْأُولَى. وَنِيَّةُ الْجَمْعِ فِيهَا. وَالْمُوَالَاةُ بَيْنَهُمَا. وَدَوَامُ الْعُذْرِ."
+}

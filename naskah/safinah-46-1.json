@@ -1,0 +1,39 @@
+{
+ "id": "46-1",
+ "nomor": 46,
+ "bagian": 1,
+ "jumlah_bagian": 2,
+ "judul": "Syarat Meng-qashar (Meringkas) Shalat",
+ "judul_arab": "شُرُوطُ الْقَصْرِ",
+ "judul_ucap": "Syarat Mengqashar Shalat",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْقَصْرِ سَبْعَةٌ:",
+  "poin": [
+   "أَنْ يَكُونَ سَفَرُهُ مَرْحَلَتَيْنِ",
+   "وَأَنْ يَكُونَ مُبَاحًا",
+   "وَالْعِلْمُ بِجَوَازِ الْقَصْرِ",
+   "وَنِيَّةُ الْقَصْرِ عِنْدَ الْإِحْرَامِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat qashar ada tujuh, yaitu:",
+  "poin": [
+   "Jarak perjalanan mencapai dua marhalah atau lebih.",
+   "Perjalanan yang dilakukan adalah perjalanan yang mubah.",
+   "Mengetahui hukum kebolehan qashar.",
+   "Niat qashar ketika takbiratul ihram."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Keterangan penerjemah '(Sekitar 80 Km -pent.)' dan '(bukan perjalanan untuk mengerjakan maksiat-pent.)' dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh enam: Syarat Mengqashar Shalat. [short pause] Bagian satu. [long pause] Syarat qashar ada tujuh, yaitu: [long pause] Satu. Jarak perjalanan mencapai dua marhalah atau lebih. [long pause] Dua. Perjalanan yang dilakukan adalah perjalanan yang mubah. [long pause] Tiga. Mengetahui hukum kebolehan qashar. [long pause] Empat. Niat qashar ketika takbiratul ihram. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْقَصْرِ سَبْعَةٌ: أَنْ يَكُونَ سَفَرُهُ مَرْحَلَتَيْنِ. وَأَنْ يَكُونَ مُبَاحًا. وَالْعِلْمُ بِجَوَازِ الْقَصْرِ. وَنِيَّةُ الْقَصْرِ عِنْدَ الْإِحْرَامِ."
+}

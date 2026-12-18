@@ -1,0 +1,37 @@
+{
+ "id": "40-2",
+ "nomor": 40,
+ "bagian": 2,
+ "jumlah_bagian": 5,
+ "nomor_poin_awal": 4,
+ "judul": "Pembatal Shalat",
+ "judul_arab": "مُبْطِلَاتُ الصَّلَاةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:",
+  "poin": [
+   "وَالنُّطْقِ بِحَرْفَيْنِ أَوْ حَرْفٍ مُفْهِمٍ عَمْدًا",
+   "وَبِالْمُفَطِّرِ عَمْدًا",
+   "وَبِالْأَكْلِ الْكَثِيرِ نَاسِيًا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Perkara yang membatalkan shalat ada empat belas, yaitu:",
+  "poin": [
+   "Mengucapkan dua huruf atau satu huruf yang dapat difahami dengan sengaja.",
+   "Makan (sedikit) dengan sengaja.",
+   "Makan yang banyak sekalipun lupa."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Keterangan penerjemah '(seperti kencing dan buang air besar-pent.)' pada poin 1 dan catatan kaki no. 4 (poin 13) dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh: Pembatal Shalat. [short pause] Bagian dua. [long pause] Perkara yang membatalkan shalat ada empat belas, yaitu: [long pause] Empat. Mengucapkan dua huruf atau satu huruf yang dapat difahami dengan sengaja. [long pause] Lima. Makan (sedikit) dengan sengaja. [long pause] Enam. Makan yang banyak sekalipun lupa. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً: وَالنُّطْقِ بِحَرْفَيْنِ أَوْ حَرْفٍ مُفْهِمٍ عَمْدًا. وَبِالْمُفَطِّرِ عَمْدًا. وَبِالْأَكْلِ الْكَثِيرِ نَاسِيًا."
+}

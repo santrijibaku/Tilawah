@@ -1,0 +1,37 @@
+{
+ "id": "40-1",
+ "nomor": 40,
+ "bagian": 1,
+ "jumlah_bagian": 5,
+ "judul": "Pembatal Shalat",
+ "judul_arab": "مُبْطِلَاتُ الصَّلَاةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً:",
+  "poin": [
+   "بِالْحَدَثِ",
+   "وَبِوُقُوعِ النَّجَاسَةِ إِنْ لَمْ تُلْقَ حَالًا مِنْ غَيْرِ حَمْلٍ",
+   "وَانْكِشَافِ الْعَوْرَةِ إِنْ لَمْ تُسْتَرْ حَالًا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Perkara yang membatalkan shalat ada empat belas, yaitu:",
+  "poin": [
+   "Berhadats.",
+   "Terkena najis, jika tidak dihilangkan seketika, tanpa memegang najis tersebut.",
+   "Terbuka aurat, jika tidak ditutup seketika."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Keterangan penerjemah '(seperti kencing dan buang air besar-pent.)' pada poin 1 dan catatan kaki no. 4 (poin 13) dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": true,
+ "catatan_periksa": "Poin 5: matan Arab 'وَبِالْمُفَطِّرِ عَمْدًا' (sesuatu yang membatalkan puasa, sengaja), terjemah PDF 'Makan (sedikit) dengan sengaja'. Dibiarkan; mohon dicek.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh: Pembatal Shalat. [short pause] Bagian satu. [long pause] Perkara yang membatalkan shalat ada empat belas, yaitu: [long pause] Satu. Berhadats. [long pause] Dua. Terkena najis, jika tidak dihilangkan seketika, tanpa memegang najis tersebut. [long pause] Tiga. Terbuka aurat, jika tidak ditutup seketika. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. تَبْطُلُ الصَّلَاةُ بِأَرْبَعَ عَشْرَةَ خَصْلَةً: بِالْحَدَثِ. وَبِوُقُوعِ النَّجَاسَةِ إِنْ لَمْ تُلْقَ حَالًا مِنْ غَيْرِ حَمْلٍ. وَانْكِشَافِ الْعَوْرَةِ إِنْ لَمْ تُسْتَرْ حَالًا."
+}

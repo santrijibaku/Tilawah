@@ -1,0 +1,38 @@
+{
+ "id": "27-1",
+ "nomor": 27,
+ "bagian": 1,
+ "jumlah_bagian": 4,
+ "judul": "Syarat Sah Membaca Surat Al Fatihah",
+ "judul_arab": "شُرُوطُ الْفَاتِحَةِ",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ:",
+  "poin": [
+   "التَّرْتِيبُ",
+   "وَالْمُوَالَاةُ",
+   "وَمُرَاعَاةُ حُرُوفِهَا",
+   "وَمُرَاعَاةُ تَشْدِيدَاتِهَا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:",
+  "poin": [
+   "Tertib (sesuai urutan ayatnya).",
+   "Terus-menerus (tanpa terputus oleh perbuatan lain).",
+   "Memperhatikan huruf-hurufnya (makhraj) serta tempat-tempat tasydid.",
+   "Memperhatikan tasydid-tasydidnya."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Salah ketik terjemah ('Memabaca', 'keaadaan') dirapikan."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh tujuh: Syarat Sah Membaca Surat Al Fatihah. [short pause] Bagian satu. [long pause] Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu: [long pause] Satu. Tertib (sesuai urutan ayatnya). [long pause] Dua. Terus-menerus (tanpa terputus oleh perbuatan lain). [long pause] Tiga. Memperhatikan huruf-hurufnya (makhraj) serta tempat-tempat tasydid. [long pause] Empat. Memperhatikan tasydid-tasydidnya. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْفَاتِحَةِ عَشَرَةٌ: التَّرْتِيبُ. وَالْمُوَالَاةُ. وَمُرَاعَاةُ حُرُوفِهَا. وَمُرَاعَاةُ تَشْدِيدَاتِهَا."
+}

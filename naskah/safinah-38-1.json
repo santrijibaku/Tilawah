@@ -1,0 +1,36 @@
+{
+ "id": "38-1",
+ "nomor": 38,
+ "bagian": 1,
+ "jumlah_bagian": 2,
+ "judul": "Sebab-sebab yang Mengharuskan Sujud Sahwi",
+ "judul_arab": "أَسْبَابُ سُجُودِ السَّهْوِ",
+ "arab_tanpa_angka": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "أَسْبَابُ سُجُودِ السَّهْوِ أَرْبَعَةٌ:",
+  "poin": [
+   "الْأَوَّلُ: تَرْكُ بَعْضٍ مِنْ أَبْعَاضِ الصَّلَاةِ، أَوْ بَعْضِ الْبَعْضِ",
+   "الثَّانِي: فِعْلُ مَا يُبْطِلُ عَمْدُهُ وَلَا يُبْطِلُ سَهْوُهُ، إِذَا فَعَلَهُ نَاسِيًا"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Sebab sujud sahwi ada empat, yaitu:",
+  "poin": [
+   "Meninggalkan sebagian dari sunnah-sunnah ab’adh.",
+   "Mengerjakan sesuatu yang membatalkan (jika dikerjakan dengan sengaja dan tidak membatalkan jika dalam keadaan lupa) dalam keadaan lupa."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Keterangan penerjemah '(ucapan shalat-pent.)', '(perbuatan shalat-pent.)', '(dari yang seharusnya seperti menambah rakaat shalat-pent.)' dibuang.",
+  "Poin 1: matan 'أو بعض البعض' tidak diterjemahkan di PDF; dibiarkan."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh delapan: Sebab-sebab yang Mengharuskan Sujud Sahwi. [short pause] Bagian satu. [long pause] Sebab sujud sahwi ada empat, yaitu: [long pause] Satu. Meninggalkan sebagian dari sunnah-sunnah ab’adh. [long pause] Dua. Mengerjakan sesuatu yang membatalkan (jika dikerjakan dengan sengaja dan tidak membatalkan jika dalam keadaan lupa) dalam keadaan lupa. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. أَسْبَابُ سُجُودِ السَّهْوِ أَرْبَعَةٌ: الْأَوَّلُ: تَرْكُ بَعْضٍ مِنْ أَبْعَاضِ الصَّلَاةِ، أَوْ بَعْضِ الْبَعْضِ. الثَّانِي: فِعْلُ مَا يُبْطِلُ عَمْدُهُ وَلَا يُبْطِلُ سَهْوُهُ، إِذَا فَعَلَهُ نَاسِيًا."
+}

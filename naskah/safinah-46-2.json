@@ -1,0 +1,38 @@
+{
+ "id": "46-2",
+ "nomor": 46,
+ "bagian": 2,
+ "jumlah_bagian": 2,
+ "nomor_poin_awal": 5,
+ "judul": "Syarat Meng-qashar (Meringkas) Shalat",
+ "judul_arab": "شُرُوطُ الْقَصْرِ",
+ "judul_ucap": "Syarat Mengqashar Shalat",
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "شُرُوطُ الْقَصْرِ سَبْعَةٌ:",
+  "poin": [
+   "وَأَنْ تَكُونَ الصَّلَاةُ رُبَاعِيَّةً",
+   "وَدَوَامُ السَّفَرِ إِلَى تَمَامِهَا",
+   "وَأَنْ لَا يَقْتَدِيَ بِمُتِمٍّ فِي جُزْءٍ مِنْ صَلَاتِهِ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Syarat qashar ada tujuh, yaitu:",
+  "poin": [
+   "Shalat yang di-qashar adalah shalat ruba’iyah (shalat yang berjumlah empat rakaat).",
+   "Perjalanan dilakukan terus-menerus sampai selesai shalat tersebut.",
+   "Tidak mengikuti orang yang itmam (orang yang shalatnya tidak di-qashar) dalam sebagian shalatnya."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Keterangan penerjemah '(Sekitar 80 Km -pent.)' dan '(bukan perjalanan untuk mengerjakan maksiat-pent.)' dibuang."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh enam: Syarat Mengqashar Shalat. [short pause] Bagian dua. [long pause] Syarat qashar ada tujuh, yaitu: [long pause] Lima. Shalat yang di-qashar adalah shalat ruba’iyah (shalat yang berjumlah empat rakaat). [long pause] Enam. Perjalanan dilakukan terus-menerus sampai selesai shalat tersebut. [long pause] Tujuh. Tidak mengikuti orang yang itmam (orang yang shalatnya tidak di-qashar) dalam sebagian shalatnya. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْقَصْرِ سَبْعَةٌ: وَأَنْ تَكُونَ الصَّلَاةُ رُبَاعِيَّةً. وَدَوَامُ السَّفَرِ إِلَى تَمَامِهَا. وَأَنْ لَا يَقْتَدِيَ بِمُتِمٍّ فِي جُزْءٍ مِنْ صَلَاتِهِ."
+}

@@ -1,0 +1,33 @@
+{
+ "id": "23-3",
+ "nomor": 23,
+ "bagian": 3,
+ "jumlah_bagian": 5,
+ "judul": "Hadats Besar dan Hadats Kecil",
+ "judul_arab": "الْأَحْدَاثُ",
+ "tanpa_nomor": true,
+ "arab": {
+  "fasal": "فَصْلٌ",
+  "pembuka": "الْأَحْدَاثُ اثْنَانِ: أَصْغَرُ، وَأَكْبَرُ.",
+  "poin": [
+   "فَالْأَصْغَرُ: مَا أَوْجَبَ الْوُضُوءَ، وَالْأَكْبَرُ: مَا أَوْجَبَ الْغُسْلَ"
+  ],
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
+  "perlu_diperiksa": true
+ },
+ "terjemah": {
+  "pembuka": "Hadats ada dua macam, yaitu: hadats kecil dan hadats besar.",
+  "poin": [
+   "Hadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu, sedangkan hadats besar adalah hadats yang mewajibkan seseorang untuk mandi."
+  ]
+ },
+ "catatan_naskah": [
+  "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
+  "Sub-judul PDF di bawah Syarat Sah Shalat (fasal tersendiri di matan Arab)."
+ ],
+ "terjemah_perlu_diperiksa": true,
+ "naskah_perlu_diperiksa": true,
+ "perlu_diperiksa": false,
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh tiga: Hadats Besar dan Hadats Kecil. [short pause] Bagian tiga. [long pause] Hadats ada dua macam, yaitu: hadats kecil dan hadats besar. [long pause] Hadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu, sedangkan hadats besar adalah hadats yang mewajibkan seseorang untuk mandi. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_arab": "فَصْلٌ. الْأَحْدَاثُ اثْنَانِ: أَصْغَرُ، وَأَكْبَرُ. فَالْأَصْغَرُ: مَا أَوْجَبَ الْوُضُوءَ، وَالْأَكْبَرُ: مَا أَوْجَبَ الْغُسْلَ."
+}
