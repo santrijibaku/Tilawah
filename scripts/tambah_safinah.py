@@ -24,7 +24,7 @@ JEDA_PENUTUP = 0.3   # antara "Simpan video ini," dan "dan bagikan ..."
 ARAB_SEBELUM, ARAB_SESUDAH = 0.45, 0.7
 EKOR = 1.8           # setelah kata terakhir (kartu profil tetap tampil)
 PAD_A, PAD_B = 0.12, 0.18  # potongan suara sedikit melebar dari batas kata
-MAKS = 180.0  # batas YouTube Shorts 3 menit (sebelumnya 59 dtk; pemilik akun: lebih dari 1 menit tidak apa-apa)
+MAKS = 70.0  # batas 1 menit 10 detik (permintaan pemilik akun)
 
 
 def durasi(f):
