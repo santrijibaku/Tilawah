@@ -31,7 +31,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah matan di seri ini: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syekhsalimbinsumair #ulamanusantara #biografiulama #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syekhsalimbinsumair #ulamanusantara #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -70,7 +70,7 @@ Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M. Semoga Allah merah
 
 Simpan & bagikan 🤍
 
-#syekhsalimbinsumair #ulamanusantara #biografiulama #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syekhsalimbinsumair #ulamanusantara #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 134 huruf)
@@ -148,7 +148,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah matan di seri ini: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#mengenalkitab #pesantren #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#mengenalkitab #pesantren #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -187,7 +187,7 @@ Hingga kini, kitab ini menjadi pelajaran fiqih pertama bagi banyak santri di pes
 
 Simpan & bagikan 🤍
 
-#mengenalkitab #pesantren #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#mengenalkitab #pesantren #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 131 huruf)
@@ -268,7 +268,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#rukunislam #syahadat #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#rukunislam #syahadat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -305,7 +305,7 @@ Rukun Islam ada lima, yaitu:
 
 Simpan & bagikan 🤍
 
-#rukunislam #syahadat #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#rukunislam #syahadat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 337 huruf)
@@ -398,7 +398,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#rukuniman #iman #aqidah #belajartauhid #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#rukuniman #iman #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -437,7 +437,7 @@ Rukun iman ada enam, yaitu:
 
 Simpan & bagikan 🤍
 
-#rukuniman #iman #aqidah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#rukuniman #iman #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 338 huruf)
@@ -523,7 +523,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#laailahaillallah #tauhid #kalimattauhid #aqidah #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#laailahaillallah #tauhid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -552,7 +552,7 @@ Tidak ada Tuhan yang berhak disembah dalam kenyataan selain Allah.
 
 Simpan & bagikan 🤍
 
-#laailahaillallah #tauhid #kalimattauhid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#laailahaillallah #tauhid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 221 huruf)
@@ -627,7 +627,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#baligh #tandabaligh #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#baligh #tandabaligh #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -660,7 +660,7 @@ Tanda-tanda baligh ada tiga, yaitu:
 
 Simpan & bagikan 🤍
 
-#baligh #tandabaligh #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#baligh #tandabaligh #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 371 huruf)
@@ -741,7 +741,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#istinja #thaharah #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#istinja #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -774,7 +774,7 @@ Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:
 
 Simpan & bagikan 🤍
 
-#istinja #thaharah #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#istinja #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 319 huruf)
@@ -855,7 +855,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#istinja #thaharah #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#istinja #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -888,7 +888,7 @@ Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:
 
 Simpan & bagikan 🤍
 
-#istinja #thaharah #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#istinja #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 423 huruf)
@@ -967,7 +967,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#istinja #thaharah #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#istinja #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -998,7 +998,7 @@ Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:
 
 Simpan & bagikan 🤍
 
-#istinja #thaharah #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#istinja #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 277 huruf)
@@ -1082,7 +1082,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#rukunwudhu #wudhu #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#rukunwudhu #wudhu #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -1121,7 +1121,7 @@ Rukun wudhu ada enam, yaitu:
 
 Simpan & bagikan 🤍
 
-#rukunwudhu #wudhu #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#rukunwudhu #wudhu #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 274 huruf)
@@ -1207,7 +1207,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#niatwudhu #wudhu #niat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#niatwudhu #wudhu #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -1236,7 +1236,7 @@ Adapun tertib yang dimaksud adalah tidak mendahulukan satu anggota wudhu terhada
 
 Simpan & bagikan 🤍
 
-#niatwudhu #wudhu #niat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#niatwudhu #wudhu #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 400 huruf)
@@ -1305,7 +1305,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#macamair #thaharah #airmutlak #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#macamair #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -1332,7 +1332,7 @@ Air ada dua macam: air yang sedikit dan air yang banyak. Air yang sedikit adalah
 
 Simpan & bagikan 🤍
 
-#macamair #thaharah #airmutlak #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#macamair #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 273 huruf)
@@ -1398,7 +1398,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#macamair #thaharah #airmutlak #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#macamair #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -1425,7 +1425,7 @@ Air yang sedikit akan menjadi najis jika kejatuhan najis ke dalamnya, sekalipun 
 
 Simpan & bagikan 🤍
 
-#macamair #thaharah #airmutlak #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#macamair #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 306 huruf)
@@ -1503,7 +1503,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#mandiwajib #mandijunub #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#mandiwajib #mandijunub #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -1542,7 +1542,7 @@ Perkara yang mewajibkan mandi ada enam, yaitu:
 
 Simpan & bagikan 🤍
 
-#mandiwajib #mandijunub #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#mandiwajib #mandijunub #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 388 huruf)
@@ -1630,7 +1630,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#rukunmandi #mandiwajib #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#rukunmandi #mandiwajib #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -1661,7 +1661,7 @@ Kewajiban dalam mandi wajib ada dua, yaitu:
 
 Simpan & bagikan 🤍
 
-#rukunmandi #mandiwajib #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#rukunmandi #mandiwajib #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 204 huruf)
@@ -1741,7 +1741,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syaratwudhu #wudhu #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syaratwudhu #wudhu #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -1776,7 +1776,7 @@ Syarat-syarat wudhu ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#syaratwudhu #wudhu #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syaratwudhu #wudhu #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 294 huruf)
@@ -1860,7 +1860,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syaratwudhu #wudhu #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syaratwudhu #wudhu #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -1893,7 +1893,7 @@ Syarat-syarat wudhu ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#syaratwudhu #wudhu #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syaratwudhu #wudhu #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 373 huruf)
@@ -1974,7 +1974,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syaratwudhu #wudhu #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syaratwudhu #wudhu #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -2007,7 +2007,7 @@ Syarat-syarat wudhu ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#syaratwudhu #wudhu #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syaratwudhu #wudhu #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 286 huruf)
@@ -2084,7 +2084,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#batalwudhu #wudhu #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#batalwudhu #wudhu #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -2113,7 +2113,7 @@ Perkara yang membatalkan wudhu ada empat, yaitu:
 
 Simpan & bagikan 🤍
 
-#batalwudhu #wudhu #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#batalwudhu #wudhu #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 295 huruf)
@@ -2184,7 +2184,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#batalwudhu #wudhu #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#batalwudhu #wudhu #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -2213,7 +2213,7 @@ Perkara yang membatalkan wudhu ada empat, yaitu:
 
 Simpan & bagikan 🤍
 
-#batalwudhu #wudhu #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#batalwudhu #wudhu #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 279 huruf)
@@ -2284,7 +2284,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#batalwudhu #wudhu #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#batalwudhu #wudhu #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -2313,7 +2313,7 @@ Perkara yang membatalkan wudhu ada empat, yaitu:
 
 Simpan & bagikan 🤍
 
-#batalwudhu #wudhu #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#batalwudhu #wudhu #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 260 huruf)
@@ -2384,7 +2384,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#batalwudhu #wudhu #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#batalwudhu #wudhu #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -2413,7 +2413,7 @@ Perkara yang membatalkan wudhu ada empat, yaitu:
 
 Simpan & bagikan 🤍
 
-#batalwudhu #wudhu #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#batalwudhu #wudhu #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 248 huruf)
@@ -2490,7 +2490,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#hadats #haid #junub #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#hadats #haid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -2525,7 +2525,7 @@ Orang yang batal wudhunya (hadats kecil), dilarang melakukan empat hal berikut:
 
 Simpan & bagikan 🤍
 
-#hadats #haid #junub #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#hadats #haid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 311 huruf)
@@ -2615,7 +2615,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#hadats #haid #junub #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#hadats #haid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -2654,7 +2654,7 @@ Orang yang junub (hadats besar) dilarang untuk melakukan enam hal berikut:
 
 Simpan & bagikan 🤍
 
-#hadats #haid #junub #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#hadats #haid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 365 huruf)
@@ -2746,7 +2746,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#hadats #haid #junub #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#hadats #haid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -2781,7 +2781,7 @@ Wanita yang sedang haid tidak boleh melakukan sepuluh hal berikut:
 
 Simpan & bagikan 🤍
 
-#hadats #haid #junub #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#hadats #haid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 298 huruf)
@@ -2865,7 +2865,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#hadats #haid #junub #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#hadats #haid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -2898,7 +2898,7 @@ Wanita yang sedang haid tidak boleh melakukan sepuluh hal berikut:
 
 Simpan & bagikan 🤍
 
-#hadats #haid #junub #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#hadats #haid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 284 huruf)
@@ -2979,7 +2979,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#hadats #haid #junub #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#hadats #haid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -3012,7 +3012,7 @@ Wanita yang sedang haid tidak boleh melakukan sepuluh hal berikut:
 
 Simpan & bagikan 🤍
 
-#hadats #haid #junub #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#hadats #haid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 348 huruf)
@@ -3093,7 +3093,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#tayammum #thaharah #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#tayammum #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -3126,7 +3126,7 @@ Sebab-sebab yang membolehkan tayammum ada tiga hal, yaitu:
 
 Simpan & bagikan 🤍
 
-#tayammum #thaharah #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#tayammum #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 365 huruf)
@@ -3213,7 +3213,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#tayammum #thaharah #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#tayammum #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -3252,7 +3252,7 @@ Manusia atau hewan yang tidak dihormati ada enam macam, yaitu:
 
 Simpan & bagikan 🤍
 
-#tayammum #thaharah #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#tayammum #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 306 huruf)
@@ -3344,7 +3344,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syarattayammum #tayammum #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syarattayammum #tayammum #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -3379,7 +3379,7 @@ Syarat-syarat mengerjakan tayammum ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#syarattayammum #tayammum #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syarattayammum #tayammum #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 356 huruf)
@@ -3463,7 +3463,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syarattayammum #tayammum #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syarattayammum #tayammum #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -3496,7 +3496,7 @@ Syarat-syarat mengerjakan tayammum ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#syarattayammum #tayammum #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syarattayammum #tayammum #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 305 huruf)
@@ -3577,7 +3577,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syarattayammum #tayammum #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syarattayammum #tayammum #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -3610,7 +3610,7 @@ Syarat-syarat mengerjakan tayammum ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#syarattayammum #tayammum #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syarattayammum #tayammum #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 321 huruf)
@@ -3695,7 +3695,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#rukuntayammum #tayammum #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#rukuntayammum #tayammum #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -3732,7 +3732,7 @@ Rukun-rukun tayammum ada lima, yaitu:
 
 Simpan & bagikan 🤍
 
-#rukuntayammum #tayammum #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#rukuntayammum #tayammum #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 254 huruf)
@@ -3819,7 +3819,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#bataltayammum #tayammum #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#bataltayammum #tayammum #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -3852,7 +3852,7 @@ Pembatal tayammum ada tiga, yaitu:
 
 Simpan & bagikan 🤍
 
-#bataltayammum #tayammum #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#bataltayammum #tayammum #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 249 huruf)
@@ -3933,7 +3933,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#najis #thaharah #fikihdasar #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#najis #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -3966,7 +3966,7 @@ Najis-najis yang bisa menjadi suci ada tiga, yaitu:
 
 Simpan & bagikan 🤍
 
-#najis #thaharah #fikihdasar #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#najis #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 325 huruf)
@@ -4043,7 +4043,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#najis #thaharah #macamnajis #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#najis #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4072,7 +4072,7 @@ Najis ada tiga, yaitu:
 
 Simpan & bagikan 🤍
 
-#najis #thaharah #macamnajis #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#najis #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 198 huruf)
@@ -4143,7 +4143,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#najis #thaharah #macamnajis #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#najis #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4172,7 +4172,7 @@ Najis ada tiga, yaitu:
 
 Simpan & bagikan 🤍
 
-#najis #thaharah #macamnajis #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#najis #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 252 huruf)
@@ -4243,7 +4243,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#najis #thaharah #macamnajis #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#najis #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4272,7 +4272,7 @@ Najis ada tiga, yaitu:
 
 Simpan & bagikan 🤍
 
-#najis #thaharah #macamnajis #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#najis #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 203 huruf)
@@ -4343,7 +4343,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#najis #thaharah #carasucikannajis #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#najis #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4372,7 +4372,7 @@ Najis ringan (mukhaffafah), menyucikannya dengan memercikkan air secara menyelur
 
 Simpan & bagikan 🤍
 
-#najis #thaharah #carasucikannajis #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#najis #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 368 huruf)
@@ -4443,7 +4443,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#najis #thaharah #carasucikannajis #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#najis #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4472,7 +4472,7 @@ Najis sedang (mutawassithah) terbagi dua bagian, yaitu:
 
 Simpan & bagikan 🤍
 
-#najis #thaharah #carasucikannajis #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#najis #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 313 huruf)
@@ -4543,7 +4543,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#najis #thaharah #carasucikannajis #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#najis #thaharah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4572,7 +4572,7 @@ Najis sedang (mutawassithah) terbagi dua bagian, yaitu:
 
 Simpan & bagikan 🤍
 
-#najis #thaharah #carasucikannajis #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#najis #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 334 huruf)
@@ -4641,7 +4641,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#haid #fikihwanita #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#haid #fikihwanita #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4668,7 +4668,7 @@ Masa menstruasi yang paling cepat adalah sehari semalam, namun pada umumnya sela
 
 Simpan & bagikan 🤍
 
-#haid #fikihwanita #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#haid #fikihwanita #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 240 huruf)
@@ -4734,7 +4734,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#haid #fikihwanita #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#haid #fikihwanita #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4761,7 +4761,7 @@ Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 ata
 
 Simpan & bagikan 🤍
 
-#haid #fikihwanita #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#haid #fikihwanita #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 237 huruf)
@@ -4827,7 +4827,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#haid #fikihwanita #thaharah #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#haid #fikihwanita #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4854,7 +4854,7 @@ Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama ad
 
 Simpan & bagikan 🤍
 
-#haid #fikihwanita #thaharah #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#haid #fikihwanita #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 197 huruf)
@@ -4924,7 +4924,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#udzurshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#udzurshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -4955,7 +4955,7 @@ Udzur shalat ada dua:
 
 Simpan & bagikan 🤍
 
-#udzurshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#udzurshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 137 huruf)
@@ -5035,7 +5035,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -5070,7 +5070,7 @@ Syarat sah shalat ada delapan, yaitu:
 
 Simpan & bagikan 🤍
 
-#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syaratsahshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 290 huruf)
@@ -5156,7 +5156,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -5191,7 +5191,7 @@ Syarat sah shalat ada delapan, yaitu:
 
 Simpan & bagikan 🤍
 
-#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syaratsahshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 337 huruf)
@@ -5271,7 +5271,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -5300,7 +5300,7 @@ Hadats kecil adalah hadats yang mewajibkan seseorang untuk berwudhu, sedangkan h
 
 Simpan & bagikan 🤍
 
-#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syaratsahshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 347 huruf)
@@ -5373,7 +5373,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -5404,7 +5404,7 @@ Aurat ada empat macam, yaitu:
 
 Simpan & bagikan 🤍
 
-#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syaratsahshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 383 huruf)
@@ -5480,7 +5480,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#syaratsahshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#syaratsahshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -5511,7 +5511,7 @@ Aurat ada empat macam, yaitu:
 
 Simpan & bagikan 🤍
 
-#syaratsahshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#syaratsahshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 393 huruf)
@@ -5593,7 +5593,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#rukunshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#rukunshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -5630,7 +5630,7 @@ Rukun sholat ada tujuh belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#rukunshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#rukunshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 307 huruf)
@@ -5719,7 +5719,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#rukunshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#rukunshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -5754,7 +5754,7 @@ Rukun sholat ada tujuh belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#rukunshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#rukunshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 308 huruf)
@@ -5840,7 +5840,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#rukunshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#rukunshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -5875,7 +5875,7 @@ Rukun sholat ada tujuh belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#rukunshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#rukunshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 313 huruf)
@@ -5961,7 +5961,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#rukunshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#rukunshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -5996,7 +5996,7 @@ Rukun sholat ada tujuh belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#rukunshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#rukunshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 283 huruf)
@@ -6076,7 +6076,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#niatshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -6105,7 +6105,7 @@ Niat itu ada tiga derajat, yaitu:
 
 Simpan & bagikan 🤍
 
-#niatshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#niatshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 268 huruf)
@@ -6176,7 +6176,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#niatshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -6205,7 +6205,7 @@ Niat itu ada tiga derajat, yaitu:
 
 Simpan & bagikan 🤍
 
-#niatshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#niatshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 343 huruf)
@@ -6276,7 +6276,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#niatshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -6305,7 +6305,7 @@ Niat itu ada tiga derajat, yaitu:
 
 Simpan & bagikan 🤍
 
-#niatshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#niatshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 268 huruf)
@@ -6374,7 +6374,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#niatshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -6401,7 +6401,7 @@ Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adala
 
 Simpan & bagikan 🤍
 
-#niatshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#niatshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 312 huruf)
@@ -6475,7 +6475,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -6510,7 +6510,7 @@ Syarat takbiratul ihram ada enam belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#takbiratulihram #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 318 huruf)
@@ -6596,7 +6596,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -6631,7 +6631,7 @@ Syarat takbiratul ihram ada enam belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#takbiratulihram #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 364 huruf)
@@ -6713,7 +6713,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -6744,7 +6744,7 @@ Syarat takbiratul ihram ada enam belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#takbiratulihram #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 315 huruf)
@@ -6822,7 +6822,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -6855,7 +6855,7 @@ Syarat takbiratul ihram ada enam belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#takbiratulihram #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 374 huruf)
@@ -6936,7 +6936,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#takbiratulihram #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#takbiratulihram #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -6969,7 +6969,7 @@ Syarat takbiratul ihram ada enam belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#takbiratulihram #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#takbiratulihram #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 382 huruf)
@@ -7052,7 +7052,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#alfatihah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#alfatihah #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -7087,7 +7087,7 @@ Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#alfatihah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#alfatihah #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 398 huruf)
@@ -7169,7 +7169,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#alfatihah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#alfatihah #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -7200,7 +7200,7 @@ Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#alfatihah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#alfatihah #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 392 huruf)
@@ -7276,7 +7276,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#alfatihah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#alfatihah #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -7307,7 +7307,7 @@ Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#alfatihah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#alfatihah #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 344 huruf)
@@ -7383,7 +7383,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#alfatihah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#alfatihah #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -7414,7 +7414,7 @@ Syarat-syarat membaca surat Al Fatihah ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#alfatihah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#alfatihah #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
@@ -7494,7 +7494,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#alfatihah #tasydid #tajwid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#alfatihah #tasydid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -7529,7 +7529,7 @@ Tasydid pada surat Al Fatihah ada empat belas:
 
 Simpan & bagikan 🤍
 
-#alfatihah #tasydid #tajwid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#alfatihah #tasydid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 378 huruf)
@@ -7615,7 +7615,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#alfatihah #tasydid #tajwid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#alfatihah #tasydid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -7650,7 +7650,7 @@ Tasydid pada surat Al Fatihah ada empat belas:
 
 Simpan & bagikan 🤍
 
-#alfatihah #tasydid #tajwid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#alfatihah #tasydid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 379 huruf)
@@ -7734,7 +7734,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#alfatihah #tasydid #tajwid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#alfatihah #tasydid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -7767,7 +7767,7 @@ Tasydid pada surat Al Fatihah ada empat belas:
 
 Simpan & bagikan 🤍
 
-#alfatihah #tasydid #tajwid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#alfatihah #tasydid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 359 huruf)
@@ -7846,7 +7846,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#alfatihah #tasydid #tajwid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#alfatihah #tasydid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -7877,7 +7877,7 @@ Tasydid pada surat Al Fatihah ada empat belas:
 
 Simpan & bagikan 🤍
 
-#alfatihah #tasydid #tajwid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#alfatihah #tasydid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 344 huruf)
@@ -7957,7 +7957,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#angkattangan #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#angkattangan #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -7992,7 +7992,7 @@ Tempat yang disunnahkan mengangkat tangan ketika shalat ada empat, yaitu:
 
 Simpan & bagikan 🤍
 
-#angkattangan #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#angkattangan #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 341 huruf)
@@ -8078,7 +8078,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#sujud #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#sujud #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -8113,7 +8113,7 @@ Syarat sah sujud ada tujuh, yaitu:
 
 Simpan & bagikan 🤍
 
-#sujud #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#sujud #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 282 huruf)
@@ -8197,7 +8197,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#sujud #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#sujud #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -8230,7 +8230,7 @@ Syarat sah sujud ada tujuh, yaitu:
 
 Simpan & bagikan 🤍
 
-#sujud #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#sujud #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 307 huruf)
@@ -8313,7 +8313,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#sujud #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#sujud #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -8348,7 +8348,7 @@ Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu:
 
 Simpan & bagikan 🤍
 
-#sujud #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#sujud #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 337 huruf)
@@ -8428,7 +8428,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -8457,7 +8457,7 @@ Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima di antaranya ada pa
 
 Simpan & bagikan 🤍
 
-#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#tasyahhud #tasydid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 444 huruf)
@@ -8532,7 +8532,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -8565,7 +8565,7 @@ Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
 
 Simpan & bagikan 🤍
 
-#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#tasyahhud #tasydid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
@@ -8644,7 +8644,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -8675,7 +8675,7 @@ Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
 
 Simpan & bagikan 🤍
 
-#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#tasyahhud #tasydid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 312 huruf)
@@ -8751,7 +8751,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -8782,7 +8782,7 @@ Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
 
 Simpan & bagikan 🤍
 
-#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#tasyahhud #tasydid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 260 huruf)
@@ -8858,7 +8858,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#tasyahhud #tasydid #shalat #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#tasyahhud #tasydid #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -8889,7 +8889,7 @@ Tasydid pada bacaan tasyahhud. Sudah tepat bacaanmu? 📖
 
 Simpan & bagikan 🤍
 
-#tasyahhud #tasydid #shalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#tasyahhud #tasydid #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 346 huruf)
@@ -8967,7 +8967,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#shalawat #tasyahhud #tasydid #fikihshalat #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#shalawat #tasyahhud #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9000,7 +9000,7 @@ Harakat tasydid yang ada di kalimat shalawat nabi yang wajib ada empat, yaitu:
 
 Simpan & bagikan 🤍
 
-#shalawat #tasyahhud #tasydid #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#shalawat #tasyahhud #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 311 huruf)
@@ -9075,7 +9075,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#salam #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#salam #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9102,7 +9102,7 @@ Lafal salam pada tasyahhud akhir yang paling minimal adalah “Assalamu ‘alaik
 
 Simpan & bagikan 🤍
 
-#salam #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#salam #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 255 huruf)
@@ -9170,7 +9170,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9199,7 +9199,7 @@ Waktu-waktu shalat wajib ada lima:
 
 Simpan & bagikan 🤍
 
-#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#waktushalat #shalatwajib #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 338 huruf)
@@ -9270,7 +9270,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9299,7 +9299,7 @@ Waktu-waktu shalat wajib ada lima:
 
 Simpan & bagikan 🤍
 
-#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#waktushalat #shalatwajib #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
@@ -9370,7 +9370,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9399,7 +9399,7 @@ Waktu-waktu shalat wajib ada lima:
 
 Simpan & bagikan 🤍
 
-#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#waktushalat #shalatwajib #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 273 huruf)
@@ -9472,7 +9472,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9503,7 +9503,7 @@ Waktu-waktu shalat wajib ada lima:
 
 Simpan & bagikan 🤍
 
-#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#waktushalat #shalatwajib #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 349 huruf)
@@ -9577,7 +9577,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#waktushalat #shalatwajib #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9606,7 +9606,7 @@ Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega k
 
 Simpan & bagikan 🤍
 
-#waktushalat #shalatwajib #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#waktushalat #shalatwajib #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 373 huruf)
@@ -9677,7 +9677,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#waktuterlarang #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#waktuterlarang #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9706,7 +9706,7 @@ Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunna
 
 Simpan & bagikan 🤍
 
-#waktuterlarang #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#waktuterlarang #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 336 huruf)
@@ -9779,7 +9779,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#waktuterlarang #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#waktuterlarang #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9810,7 +9810,7 @@ Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunna
 
 Simpan & bagikan 🤍
 
-#waktuterlarang #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#waktuterlarang #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 433 huruf)
@@ -9886,7 +9886,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#waktuterlarang #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#waktuterlarang #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -9917,7 +9917,7 @@ Seseorang tidak boleh melakukan shalat sunnah yang tanpa sebab atau shalat sunna
 
 Simpan & bagikan 🤍
 
-#waktuterlarang #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#waktuterlarang #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 370 huruf)
@@ -9995,7 +9995,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#saktah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#saktah #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -10028,7 +10028,7 @@ Tempat saktah pada waktu shalat ada enam tempat, yaitu:
 
 Simpan & bagikan 🤍
 
-#saktah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#saktah #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 308 huruf)
@@ -10109,7 +10109,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#saktah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#saktah #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -10142,7 +10142,7 @@ Tempat saktah pada waktu shalat ada enam tempat, yaitu:
 
 Simpan & bagikan 🤍
 
-#saktah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#saktah #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 335 huruf)
@@ -10225,7 +10225,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#thumaninah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#thumaninah #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -10260,7 +10260,7 @@ Rukun-rukun shalat yang diwajibkan mengerjakannya dengan thuma’ninah ada empat
 
 Simpan & bagikan 🤍
 
-#thumaninah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#thumaninah #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 316 huruf)
@@ -10338,7 +10338,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#thumaninah #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#thumaninah #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -10365,7 +10365,7 @@ Thuma’ninah adalah diam sejenak setelah bergerak (dari posisi sebelumnya) samp
 
 Simpan & bagikan 🤍
 
-#thumaninah #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#thumaninah #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 334 huruf)
@@ -10435,7 +10435,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#sujudsahwi #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#sujudsahwi #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -10466,7 +10466,7 @@ Sebab sujud sahwi ada empat, yaitu:
 
 Simpan & bagikan 🤍
 
-#sujudsahwi #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#sujudsahwi #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 352 huruf)
@@ -10542,7 +10542,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#sujudsahwi #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#sujudsahwi #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -10573,7 +10573,7 @@ Sebab sujud sahwi ada empat, yaitu:
 
 Simpan & bagikan 🤍
 
-#sujudsahwi #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#sujudsahwi #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 266 huruf)
@@ -10653,7 +10653,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#sunnahabadh #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#sunnahabadh #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -10688,7 +10688,7 @@ Sunnah ab’adh ada enam, yaitu:
 
 Simpan & bagikan 🤍
 
-#sunnahabadh #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#sunnahabadh #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 336 huruf)
@@ -10772,7 +10772,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#sunnahabadh #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#sunnahabadh #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -10805,7 +10805,7 @@ Sunnah ab’adh ada enam, yaitu:
 
 Simpan & bagikan 🤍
 
-#sunnahabadh #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#sunnahabadh #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 311 huruf)
@@ -10886,7 +10886,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -10919,7 +10919,7 @@ Perkara yang membatalkan shalat ada empat belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#pembatalshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 322 huruf)
@@ -11000,7 +11000,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -11033,7 +11033,7 @@ Perkara yang membatalkan shalat ada empat belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#pembatalshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 328 huruf)
@@ -11114,7 +11114,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -11147,7 +11147,7 @@ Perkara yang membatalkan shalat ada empat belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#pembatalshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 308 huruf)
@@ -11228,7 +11228,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -11261,7 +11261,7 @@ Perkara yang membatalkan shalat ada empat belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#pembatalshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 334 huruf)
@@ -11340,7 +11340,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#pembatalshalat #shalat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#pembatalshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -11371,7 +11371,7 @@ Perkara yang membatalkan shalat ada empat belas, yaitu:
 
 Simpan & bagikan 🤍
 
-#pembatalshalat #shalat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#pembatalshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 303 huruf)
@@ -11451,7 +11451,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#imamshalat #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#imamshalat #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -11486,7 +11486,7 @@ Seorang imam diwajibkan berniat menjadi imam pada empat keadaan, yaitu:
 
 Simpan & bagikan 🤍
 
-#imamshalat #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#imamshalat #shalatberjamaah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 387 huruf)
@@ -11570,7 +11570,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#makmum #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#makmum #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -11603,7 +11603,7 @@ Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
 
 Simpan & bagikan 🤍
 
-#makmum #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#makmum #shalatberjamaah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 377 huruf)
@@ -11684,7 +11684,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#makmum #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#makmum #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -11717,7 +11717,7 @@ Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
 
 Simpan & bagikan 🤍
 
-#makmum #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#makmum #shalatberjamaah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 357 huruf)
@@ -11798,7 +11798,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#makmum #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#makmum #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -11831,7 +11831,7 @@ Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
 
 Simpan & bagikan 🤍
 
-#makmum #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#makmum #shalatberjamaah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 383 huruf)
@@ -11910,7 +11910,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#makmum #shalatberjamaah #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#makmum #shalatberjamaah #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -11941,7 +11941,7 @@ Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:
 
 Simpan & bagikan 🤍
 
-#makmum #shalatberjamaah #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#makmum #shalatberjamaah #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 311 huruf)
@@ -12023,7 +12023,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#shalatberjamaah #imam #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#shalatberjamaah #imam #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -12060,7 +12060,7 @@ Ada 9 model shalat berjamaah. Model berjamaah yang sah ada 5, yaitu:
 
 Simpan & bagikan 🤍
 
-#shalatberjamaah #imam #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#shalatberjamaah #imam #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 376 huruf)
@@ -12149,7 +12149,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#shalatberjamaah #imam #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#shalatberjamaah #imam #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -12184,7 +12184,7 @@ Model berjamaah yang tidak sah ada empat, yaitu:
 
 Simpan & bagikan 🤍
 
-#shalatberjamaah #imam #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#shalatberjamaah #imam #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 314 huruf)
@@ -12270,7 +12270,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#jamaktaqdim #shalatjamak #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#jamaktaqdim #shalatjamak #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -12305,7 +12305,7 @@ Ada empat syarat sah jamak taqdim (menggabung dua shalat di waktu yang pertama),
 
 Simpan & bagikan 🤍
 
-#jamaktaqdim #shalatjamak #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#jamaktaqdim #shalatjamak #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 299 huruf)
@@ -12387,7 +12387,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#jamaktakhir #shalatjamak #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#jamaktakhir #shalatjamak #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -12418,7 +12418,7 @@ Syarat sah jamak ta’khir ada dua, yaitu:
 
 Simpan & bagikan 🤍
 
-#jamaktakhir #shalatjamak #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#jamaktakhir #shalatjamak #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 322 huruf)
@@ -12498,7 +12498,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#qashar #shalatmusafir #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#qashar #shalatmusafir #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -12533,7 +12533,7 @@ Syarat qashar ada tujuh, yaitu:
 
 Simpan & bagikan 🤍
 
-#qashar #shalatmusafir #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#qashar #shalatmusafir #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 343 huruf)
@@ -12617,7 +12617,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#qashar #shalatmusafir #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#qashar #shalatmusafir #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -12650,7 +12650,7 @@ Syarat qashar ada tujuh, yaitu:
 
 Simpan & bagikan 🤍
 
-#qashar #shalatmusafir #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#qashar #shalatmusafir #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 410 huruf)
@@ -12729,7 +12729,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#shalatjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#shalatjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -12760,7 +12760,7 @@ Syarat sah shalat Jum’at ada enam, yaitu:
 
 Simpan & bagikan 🤍
 
-#shalatjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#shalatjumat #jumat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 280 huruf)
@@ -12836,7 +12836,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#shalatjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#shalatjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -12867,7 +12867,7 @@ Syarat sah shalat Jum’at ada enam, yaitu:
 
 Simpan & bagikan 🤍
 
-#shalatjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#shalatjumat #jumat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
@@ -12943,7 +12943,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#shalatjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#shalatjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -12974,7 +12974,7 @@ Syarat sah shalat Jum’at ada enam, yaitu:
 
 Simpan & bagikan 🤍
 
-#shalatjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#shalatjumat #jumat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 307 huruf)
@@ -13052,7 +13052,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -13085,7 +13085,7 @@ Rukun khutbah Jum’at ada lima, yaitu:
 
 Simpan & bagikan 🤍
 
-#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#khutbahjumat #jumat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 333 huruf)
@@ -13164,7 +13164,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -13195,7 +13195,7 @@ Rukun khutbah Jum’at ada lima, yaitu:
 
 Simpan & bagikan 🤍
 
-#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#khutbahjumat #jumat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 251 huruf)
@@ -13275,7 +13275,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -13310,7 +13310,7 @@ Syarat sah khutbah Jum’at ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#khutbahjumat #jumat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 344 huruf)
@@ -13394,7 +13394,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -13427,7 +13427,7 @@ Syarat sah khutbah Jum’at ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#khutbahjumat #jumat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 387 huruf)
@@ -13508,7 +13508,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
 Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
 
-#khutbahjumat #jumat #fikihshalat #belajarfikih #safinatunnajah #safinah #fiqihsyafii #kitabkuning #ngajikitab #santri #kajianislam #belajarislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+#khutbahjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
 ```
 
 ### Facebook
@@ -13541,7 +13541,7 @@ Syarat sah khutbah Jum’at ada sepuluh, yaitu:
 
 Simpan & bagikan 🤍
 
-#khutbahjumat #jumat #fikihshalat #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
+#khutbahjumat #jumat #safinatunnajah #kitabkuning #fyp
 ```
 
 ### Threads (maks. 500 huruf, 1 tagar; 391 huruf)

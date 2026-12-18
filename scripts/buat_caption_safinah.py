@@ -123,8 +123,12 @@ UMUM = ["safinatunnajah", "safinah", "fiqihsyafii", "kitabkuning", "ngajikitab",
 KREDIT = "Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)"
 
 
-def tagar(daftar):
-    return " ".join("#" + t for t in daftar)
+MAKS_TAGAR = 5  # Instagram (sejak Des 2025) & TikTok (sejak Agu 2025) membatasi 5 tagar per postingan
+
+
+def tagar(daftar, maks=None):
+    unik = list(dict.fromkeys(daftar))[:maks]
+    return " ".join("#" + t for t in unik)
 
 
 def rapi(t):
@@ -161,11 +165,11 @@ for v in data:
 
     kredit = KREDIT.replace("Sumber:", "Kitab:").replace("Terjemah:", "Terjemah matan di seri ini:") if pg else KREDIT
     ig = (f"{judul}\n\n{rujukan}\n\n{arab}\n\n{arti}\n\n"
-          f"Simpan video ini & bagikan ke orang yang kamu sayang 🤍\n\n{kredit}\n\n{tagar(topik + UMUM)}")
+          f"Simpan video ini & bagikan ke orang yang kamu sayang 🤍\n\n{kredit}\n\n{tagar(topik[:2] + ['safinatunnajah', 'fiqihsyafii', 'santrilangit'], MAKS_TAGAR)}")
     fb = (f"{judul}\n\n{rujukan}\n\n{arti}\n\nBagikan, semoga jadi amal jariyah 🤍\n\n{kredit}\n\n"
           f"{tagar(topik[:2] + ['safinatunnajah', 'fiqihsyafii', 'santrilangit'])}")
     tt = (f"{judul}\n{rujukan}\n\n{arti}\n\nSimpan & bagikan 🤍\n\n"
-          f"{tagar(topik[:3] + ['safinatunnajah', 'kitabkuning', 'islam', 'fyp', 'dakwahislam'])}")
+          f"{tagar(topik[:2] + ['safinatunnajah', 'kitabkuning', 'fyp'], MAKS_TAGAR)}")
     th = f"{judul}\n\n{arti}\n\n{rujukan}\n\n#{topik[0]}"
     if len(th) > 500:
         th = f"{judul}\n\n{rujukan}\n\n#{topik[0]}"
