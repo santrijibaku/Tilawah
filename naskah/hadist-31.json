@@ -1,0 +1,100 @@
+{
+ "nomor": 31,
+ "bab_file": 1,
+ "id_dataset": 6,
+ "perawi": "'Abdullah bin 'Umar radhiyallahu 'anhuma",
+ "sumber": "HR. Bukhari",
+ "terjemah_id": "Umar radhiyallahu 'anhu bercerita: Ketika Hafshah menjanda, aku menemui Utsman bin Affan dan menawarkan Hafshah kepadanya. Ia berkata, \"Akan kupikirkan dulu.\" Beberapa malam kemudian ia berkata, \"Aku memutuskan untuk tidak menikah saat ini.\" Lalu aku menemui Abu Bakar, tetapi ia diam tidak menjawab sedikit pun, dan aku lebih kesal kepadanya daripada kepada Utsman. Beberapa malam kemudian Nabi ﷺ meminang Hafshah, dan aku menikahkannya dengan beliau. Abu Bakar lalu berkata, \"Tidak ada yang menghalangiku untuk menjawab tawaranmu, kecuali aku tahu Nabi ﷺ pernah menyebut-nyebut Hafshah, dan aku tidak akan membuka rahasia Rasulullah ﷺ. Seandainya beliau meninggalkannya, tentu aku menerimanya.\"",
+ "makna": "Abu Bakar memilih diam dan rela disalahpahami demi menjaga rahasia Rasulullah ﷺ. Ia baru menjelaskan setelah rahasia itu tidak lagi perlu dijaga.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Umar sendiri). Tidak ada tambahan cerita. Tokoh bernama (Umar, Utsman, Abu Bakar, Hafshah) tidak digambar; hanya rumah dan pintu. Nabi ﷺ hanya cahaya."
+ },
+ "sabda_arab": "فَلَمْ أَكُنْ لِأُفْشِيَ سِرَّ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+ "sabda_arti": "\"Aku tidak akan membuka rahasia Rasulullah ﷺ.\"",
+ "sabda_penutup": "سِرَّ رَسُولِ اللَّهِ",
+ "sabda_label_perawi": "ucapan Abu Bakar Ash-Shiddiq",
+ "pelajaran": [
+  "Rahasia orang lain = amanah",
+  "Lebih baik diam daripada membocorkan",
+  "Jelaskan saat sudah boleh"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "pintu",
+   "badge": "KISAH DALAM HADIST",
+   "kalimat": [
+    "Kenapa Abu Bakar *diam saja* saat ditawari menikah?",
+    "Ternyata, ia sedang *menjaga rahasia.*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "pintu_kiri",
+   "kalimat": [
+    "Saat Hafshah menjanda, ayahnya, Umar, menawarkannya kepada *Utsman.*",
+    "Utsman berkata: \"Aku pikirkan dulu.\" Lalu ia memutuskan *belum ingin menikah.*"
+   ],
+   "label": [
+    {
+     "k": 0,
+     "isi": "Umar → Utsman",
+     "warna": "emas",
+     "y": 520
+    }
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "pintu_kanan",
+   "kalimat": [
+    "Umar lalu menawarkannya kepada *Abu Bakar.*",
+    "Abu Bakar *diam*, tidak menjawab sepatah kata pun.",
+    "Umar pun lebih *kesal* kepadanya daripada kepada Utsman."
+   ],
+   "label": [
+    {
+     "k": 0,
+     "isi": "Umar → Abu Bakar",
+     "warna": "emas",
+     "y": 520
+    },
+    {
+     "k": 1,
+     "isi": "diam…",
+     "y": 520
+    }
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "ruang_cahaya",
+   "kalimat": [
+    "Beberapa hari kemudian, *Rasulullah ﷺ* meminang Hafshah, dan Umar menikahkannya."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "pintu",
+   "badge": "HR. Bukhari",
+   "label_kartu": "UCAPAN ABU BAKAR",
+   "sisip": 1,
+   "kalimat": [
+    "Abu Bakar lalu menjelaskan: \"Aku tahu Nabi ﷺ pernah *menyebut* Hafshah,",
+    "dan aku *tidak akan membuka rahasia* Rasulullah ﷺ.\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "pintu_malam",
+   "badge": "Riyadus Shalihin No. 685",
+   "label_kartu": "DARI SATU KISAH",
+   "kalimat": [
+    "Rahasia orang lain adalah *amanah.*",
+    "Lebih baik *diam* daripada membocorkan.",
+    "Jelaskan baik-baik saat sudah *boleh.*"
+   ]
+  }
+ ]
+}

@@ -5176,6 +5176,845 @@
       "naskah_perlu_diperiksa": true,
       "bab_singkat": "ADAB MAKAN",
       "nomor_kitab": 728
+    },
+    {
+      "nomor": 31,
+      "id_dataset": 6,
+      "nomor_kitab": 685,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Abdullah bin 'Umar radhiyallahu 'anhuma",
+      "perawi_en": "'Abdullah bin 'Umar (May Allah be pleased with them) reported:",
+      "sumber": "HR. Bukhari",
+      "arab": "وعن عبد الله بن عمر رضي الله عنهما أن عمر رضي الله عنه حين تأيمت بنته حفصة قال‏:‏ لقيت عثمان بن عفان رضي الله عنه ، فعرضت عليه حفصة فقلت‏:‏ إن شئت أنكحتك حفصة بنت عمر‏؟‏ قال‏:‏ سأنظر في أمري‏.‏ فلبثت ليالي، ثم لقيني فقال ‎‏:‏ قد بدا لي أن لا أتزوج يومي هذا‏.‏ فلقيت أبا بكر الصديق رضي الله عنه، فلم يرجع إلى شيئاً‏!‏ فكنت عليه أوجد مني على عثمان، فلبثت ليالي، ثم خطبها النبي صلى الله عليه وسلم، فأنكحتها إياه‏.‏ فلقيني أبو بكر فقال‏:‏ لعلك وجدت حين عرضت على حفصة فلم أرجع إليك شيئاً‏؟‏ فقلت‏:‏ نعم‏.‏ قال‏:‏ فإنه لم يمنعني أن أرجع إليك فيما عرضت على إلا أني كنت علمت أن النبي صلى الله عليه وسلم ذكرها، فلم أكن لأفشي سر رسول الله صلى الله عليه وسلم، ولوتركها النبى صلى الله عليه وسلم لقبلتها ‏.‏ ‏(‏‏(‏رواه البخارى‏)‏‏)‏‏.‏",
+      "terjemah_en": "My father 'Umar (May Allah be pleased with him) said: When (his daughter) Hafsah (May Allah be pleased with her) became a widow, I met 'Uthman bin 'Affan (May Allah be pleased with him) and offered Hafsah for marriage to him. 'Uthman said: \"I shall think over the matter.\" I waited for a few days and then 'Uthman met me and said: \"It occurred to me that I should not marry at present.\" Then I met Abu Bakr (May Allah be pleased with him) and said to him: \"If you are willing, I shall marry my daughter Hafsah to you.\" Abu Bakr (May Allah be pleased with him) remained silent and did not utter any word to me in reply. I grew more angry with him than with 'Uthman. I had waited for only a few days when Messenger of Allah (ﷺ) asked for her hand in marriage and I married her to him. Thereafter, I met Abu Bakr (May Allah be pleased with him) who said, \"Perhaps you were angry with me when you offered Hafsah to me and I said nothing in reply.\" I said, \"Yes, that is so.\" He said, \"Nothing stopped me to respond to your offer except that I knew that Messenger of Allah (ﷺ) had mentioned her and I could not disclose the secret of Messenger of Allah (ﷺ). Had Messenger of Allah (ﷺ) left her, I would have accepted her.\".",
+      "terjemah_id": "Umar radhiyallahu 'anhu bercerita: Ketika Hafshah menjanda, aku menemui Utsman bin Affan dan menawarkan Hafshah kepadanya. Ia berkata, \"Akan kupikirkan dulu.\" Beberapa malam kemudian ia berkata, \"Aku memutuskan untuk tidak menikah saat ini.\" Lalu aku menemui Abu Bakar, tetapi ia diam tidak menjawab sedikit pun, dan aku lebih kesal kepadanya daripada kepada Utsman. Beberapa malam kemudian Nabi ﷺ meminang Hafshah, dan aku menikahkannya dengan beliau. Abu Bakar lalu berkata, \"Tidak ada yang menghalangiku untuk menjawab tawaranmu, kecuali aku tahu Nabi ﷺ pernah menyebut-nyebut Hafshah, dan aku tidak akan membuka rahasia Rasulullah ﷺ. Seandainya beliau meninggalkannya, tentu aku menerimanya.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Abu Bakar memilih diam dan rela disalahpahami demi menjaga rahasia Rasulullah ﷺ. Ia baru menjelaskan setelah rahasia itu tidak lagi perlu dijaga.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Umar sendiri). Tidak ada tambahan cerita. Tokoh bernama (Umar, Utsman, Abu Bakar, Hafshah) tidak digambar; hanya rumah dan pintu. Nabi ﷺ hanya cahaya."
+      },
+      "sabda_arab": "فَلَمْ أَكُنْ لِأُفْشِيَ سِرَّ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+      "sabda_arti": "\"Aku tidak akan membuka rahasia Rasulullah ﷺ.\"",
+      "sabda_sumber": "HR. Bukhari",
+      "sabda_penutup": "سِرَّ رَسُولِ اللَّهِ",
+      "pelajaran": [
+        "Rahasia orang lain = amanah",
+        "Lebih baik diam daripada membocorkan",
+        "Jelaskan saat sudah boleh"
+      ],
+      "video": {
+        "durasi": 45.0,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.0,
+            "latar": "pintu",
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 6.0,
+            "selesai": 12.0,
+            "latar": "pintu_kiri"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 12.0,
+            "selesai": 21.0,
+            "latar": "pintu_kanan"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 21.0,
+            "selesai": 24.0,
+            "latar": "ruang_cahaya"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 24.0,
+            "selesai": 30.0,
+            "latar": "pintu",
+            "badge": "HR. Bukhari",
+            "label_kartu": "UCAPAN ABU BAKAR"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 30.0,
+            "selesai": 39.0,
+            "latar": "pintu_malam",
+            "badge": "Riyadus Shalihin No. 685",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 39.0,
+            "selesai": 45.0,
+            "latar": "pintu_malam",
+            "follow_mulai": 42.0
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.0,
+            "isi": "Kenapa Abu Bakar *diam saja* saat ditawari menikah?"
+          },
+          {
+            "mulai": 3.0,
+            "selesai": 6.0,
+            "isi": "Ternyata, ia sedang *menjaga rahasia.*"
+          },
+          {
+            "mulai": 6.0,
+            "selesai": 9.0,
+            "isi": "Saat Hafshah menjanda, ayahnya, Umar, menawarkannya kepada *Utsman.*"
+          },
+          {
+            "mulai": 9.0,
+            "selesai": 12.0,
+            "isi": "Utsman berkata: \"Aku pikirkan dulu.\" Lalu ia memutuskan *belum ingin menikah.*"
+          },
+          {
+            "mulai": 12.0,
+            "selesai": 15.0,
+            "isi": "Umar lalu menawarkannya kepada *Abu Bakar.*"
+          },
+          {
+            "mulai": 15.0,
+            "selesai": 18.0,
+            "isi": "Abu Bakar *diam*, tidak menjawab sepatah kata pun."
+          },
+          {
+            "mulai": 18.0,
+            "selesai": 21.0,
+            "isi": "Umar pun lebih *kesal* kepadanya daripada kepada Utsman."
+          },
+          {
+            "mulai": 21.0,
+            "selesai": 24.0,
+            "isi": "Beberapa hari kemudian, *Rasulullah ﷺ* meminang Hafshah, dan Umar menikahkannya."
+          },
+          {
+            "mulai": 24.0,
+            "selesai": 27.0,
+            "isi": "Abu Bakar lalu menjelaskan: \"Aku tahu Nabi ﷺ pernah *menyebut* Hafshah,"
+          },
+          {
+            "mulai": 27.0,
+            "selesai": 30.0,
+            "isi": "dan aku *tidak akan membuka rahasia* Rasulullah ﷺ.\""
+          },
+          {
+            "mulai": 30.0,
+            "selesai": 33.0,
+            "isi": "Rahasia orang lain adalah *amanah.*"
+          },
+          {
+            "mulai": 33.0,
+            "selesai": 36.0,
+            "isi": "Lebih baik *diam* daripada membocorkan."
+          },
+          {
+            "mulai": 36.0,
+            "selesai": 39.0,
+            "isi": "Jelaskan baik-baik saat sudah *boleh.*"
+          },
+          {
+            "mulai": 39.0,
+            "selesai": 42.0,
+            "isi": "*Simpan* video ini,"
+          },
+          {
+            "mulai": 42.0,
+            "selesai": 45.0,
+            "isi": "dan *bagikan* ke orang yang kamu sayang."
+          }
+        ],
+        "label": [
+          {
+            "mulai": 6.6,
+            "selesai": 9.0,
+            "isi": "Umar → Utsman",
+            "x": 540,
+            "y": 520,
+            "warna": "emas"
+          },
+          {
+            "mulai": 12.6,
+            "selesai": 15.0,
+            "isi": "Umar → Abu Bakar",
+            "x": 540,
+            "y": 520,
+            "warna": "emas"
+          },
+          {
+            "mulai": 15.6,
+            "selesai": 18.0,
+            "isi": "diam…",
+            "x": 540,
+            "y": 520
+          }
+        ]
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "ucapan Abu Bakar Ash-Shiddiq"
+    },
+    {
+      "nomor": 32,
+      "id_dataset": 7,
+      "nomor_kitab": 686,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Aisyah radhiyallahu 'anha",
+      "perawi_en": "'Aishah (May Allah be pleased with her) reported:",
+      "sumber": "Muttafaq 'alaih (lafaz Muslim)",
+      "arab": "وعن عائشة رضي الله عنها قالت‏:‏ كن أزواج النبى صلى الله عليه وسلم عنده، فأقبلت فاطمة رضي الله عنها تمشى، ما تخطئ من مشية رسول الله صلى الله عليه وسلم شيئاً، فلما رآها رحب بها وقال‏:‏ “مرحباً بابنتى” ثم أجلسها عن يمينه أو عن شماله، ثم سارها فبكت بكاء شديداً، فلما رأى جزعها سارها الثانية فضحكت، فقلت لها‏:‏ خصك رسول الله صلى الله عليه وسلم من بين نسائه بالسرار، ثم أنت تبكين ‏!‏ فلما قام رسول الله صلى الله عليه وسلم سألتها‏:‏ ما قال لك رسول الله صلى الله عليه وسلم ‏؟‏ قالت‏:‏ ما كنت لأفشي على رسول الله صلى الله عليه وسلم سره‏.‏ فلما توفي رسول الله صلى الله عليه وسلم قلت‏:‏ عزمت عليك بما لي عليك من الحق، لما حدثتني ما قال لك رسول الله صلى الله عليه وسلم‏؟‏ فقالت‏:‏ أما الآن فنعم، أما حين سارني في المرة الأولى فأخبرني “أن جبريل كان يعارضه القرآن في كل سنة مرة أو مرتين، وأنه عارضه الآن مرتين، وإني لا أرى الأجل إلا قد اقترب، فاتقى الله واصبرى، فغنه نعم السلف أنا لك” فبكيت بكائى الذى رأيت‏.‏ فلما رأى جزعى سارنى الثانية، فقال‏:‏ ‏\n\"‏يا فاطمة أما ترضين أن تكونى سيدة نساء المؤمنين، أو سيدة نساء هذه الأمة” فضحكت ضحكى الذى رأيت‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏(‏‏(‏وهذا لفظ مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "On one occasion all the wives of the Prophet (ﷺ) were with him when his daughter, Fatimah (May Allah be pleased with her) who walked after the style of her father, came there. He (ﷺ) welcomed her saying, \"Welcome, O my daughter\", and made her sit on his right side, or on his left side and then whispered something to her at which she wept bitterly. When he perceived her grief, he talked secretly to her again and she smiled (with happiness). I said to her: \"Messenger of Allah (ﷺ chose you from amongst all his wives to speak secretly to you and yet you cried.\" When he left, I asked her, \"What did Messenger of Allah (ﷺ) say to you?\" She said, \"I will not divulge the secret of Messenger of Allah (ﷺ).\" When Messenger of Allah (ﷺ) passed away, I said to her: \"I adjure you by the right I have in respect of you to tell me what Messenger of Allah (ﷺ) had told you.\" She said: \"Now (when Messenger of Allah (ﷺ) has died), I will tell you. When he whispered to me the first time, he told me, 'Jibril (Gabriel) used to listen to my recitation of the Qur'an and then recite it back to me once or twice a year, and this time he has done it twice; and so I perceive that my death is approaching. Then be mindful of your duty to Allah and be patient and steadfast, for I shall be an excellent predecessor for you.' On this I wept as you saw. When he perceived my distress he talked to me secretly the second time and said, 'O Fatimah, are you not pleased that you will be the chief among the believing women or of this Ummah?' This made me smile as you saw.\".",
+      "terjemah_id": "'Aisyah radhiyallahu 'anha berkata: Para istri Nabi ﷺ sedang bersama beliau. Lalu datang Fathimah, cara berjalannya tidak berbeda sedikit pun dari cara berjalan Rasulullah ﷺ. Ketika melihatnya, beliau menyambutnya: \"Selamat datang, putriku,\" lalu mendudukkannya di samping beliau dan membisikinya. Fathimah menangis tersedu. Melihat kesedihannya, beliau membisikinya lagi, dan ia tertawa. Aku bertanya, tetapi ia berkata, \"Aku tidak akan membuka rahasia Rasulullah ﷺ.\" Setelah Rasulullah ﷺ wafat, ia bercerita: \"Bisikan pertama: Jibril biasa memperdengarkan Al-Qur'an kepada beliau sekali atau dua kali setahun, dan tahun ini dua kali, maka beliau melihat ajalnya sudah dekat; beliau berpesan agar aku bertakwa dan bersabar. Maka aku menangis. Bisikan kedua: 'Wahai Fathimah, tidakkah engkau ridha menjadi pemimpin wanita orang-orang beriman, atau pemimpin wanita umat ini?' Maka aku tertawa.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Fathimah menjaga rahasia Rasulullah ﷺ selama beliau masih hidup, walau ditanya oleh orang dekat. Ia baru menceritakannya setelah beliau wafat.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat 'Aisyah). Tidak ada tambahan cerita. Fathimah, para istri Nabi, dan Nabi ﷺ tidak digambar; Nabi ﷺ hanya cahaya, ruangan tanpa tokoh."
+      },
+      "sabda_arab": "يَا فَاطِمَةُ، أَمَا تَرْضَيْنَ أَنْ تَكُونِي سَيِّدَةَ نِسَاءِ الْمُؤْمِنِينَ",
+      "sabda_arti": "\"Wahai Fathimah, tidakkah engkau ridha menjadi pemimpin wanita orang-orang beriman?\"",
+      "sabda_sumber": "Muttafaq 'alaih (lafaz Muslim)",
+      "sabda_penutup": "سَيِّدَةَ نِسَاءِ الْمُؤْمِنِينَ",
+      "pelajaran": [
+        "Rahasia dijaga, walau ditanya",
+        "Sampaikan saat waktunya tepat",
+        "Kabar berat, sampaikan dengan lembut"
+      ],
+      "video": {
+        "durasi": 48.0,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.0,
+            "latar": "ruang_cahaya",
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 6.0,
+            "selesai": 15.0,
+            "latar": "ruang_cahaya"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 15.0,
+            "selesai": 21.0,
+            "latar": "ruang_cahaya"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 21.0,
+            "selesai": 27.0,
+            "latar": "ruang_kosong_malam"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 27.0,
+            "selesai": 33.0,
+            "latar": "ruang_kosong_malam",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 33.0,
+            "selesai": 42.0,
+            "latar": "ruang_kosong_malam",
+            "badge": "Riyadus Shalihin No. 686",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 42.0,
+            "selesai": 48.0,
+            "latar": "ruang_kosong_malam",
+            "follow_mulai": 45.0
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.0,
+            "isi": "Dibisiki Nabi ﷺ dua kali: pertama ia *menangis*, kedua ia *tersenyum.*"
+          },
+          {
+            "mulai": 3.0,
+            "selesai": 6.0,
+            "isi": "Apa *rahasianya?*"
+          },
+          {
+            "mulai": 6.0,
+            "selesai": 9.0,
+            "isi": "Aisyah bercerita: para istri Nabi ﷺ sedang bersama beliau."
+          },
+          {
+            "mulai": 9.0,
+            "selesai": 12.0,
+            "isi": "Lalu datanglah *Fathimah*, cara berjalannya persis seperti ayahnya."
+          },
+          {
+            "mulai": 12.0,
+            "selesai": 15.0,
+            "isi": "Nabi ﷺ menyambut: \"Selamat datang, *putriku.*\""
+          },
+          {
+            "mulai": 15.0,
+            "selesai": 18.0,
+            "isi": "Beliau membisikinya, Fathimah *menangis.* Dibisiki lagi, ia *tersenyum.*"
+          },
+          {
+            "mulai": 18.0,
+            "selesai": 21.0,
+            "isi": "Aisyah bertanya. Fathimah menjawab: \"Aku *tidak akan membuka* rahasia Rasulullah ﷺ.\""
+          },
+          {
+            "mulai": 21.0,
+            "selesai": 24.0,
+            "isi": "Setelah Rasulullah ﷺ *wafat*, barulah ia bercerita."
+          },
+          {
+            "mulai": 24.0,
+            "selesai": 27.0,
+            "isi": "Bisikan pertama: ajal beliau sudah *dekat.* Beliau berpesan: bertakwalah dan bersabarlah."
+          },
+          {
+            "mulai": 27.0,
+            "selesai": 30.0,
+            "isi": "Bisikan kedua:"
+          },
+          {
+            "mulai": 30.0,
+            "selesai": 33.0,
+            "isi": "\"Wahai Fathimah, tidakkah engkau ridha menjadi *pemimpin wanita* orang-orang beriman?\""
+          },
+          {
+            "mulai": 33.0,
+            "selesai": 36.0,
+            "isi": "Rahasia tetap dijaga, walau *ditanya.*"
+          },
+          {
+            "mulai": 36.0,
+            "selesai": 39.0,
+            "isi": "Sampaikan saat waktunya *tepat.*"
+          },
+          {
+            "mulai": 39.0,
+            "selesai": 42.0,
+            "isi": "Kabar berat, sampaikan dengan *lembut.*"
+          },
+          {
+            "mulai": 42.0,
+            "selesai": 45.0,
+            "isi": "*Simpan* video ini,"
+          },
+          {
+            "mulai": 45.0,
+            "selesai": 48.0,
+            "isi": "dan *bagikan* ke orang yang kamu sayang."
+          }
+        ],
+        "label": [
+          {
+            "mulai": 15.6,
+            "selesai": 18.0,
+            "isi": "menangis → tersenyum",
+            "x": 540,
+            "y": 520,
+            "warna": "emas"
+          }
+        ]
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 33,
+      "id_dataset": 8,
+      "nomor_kitab": 687,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Anas bin Malik radhiyallahu 'anhu",
+      "perawi_en": "Thabit (May Allah be pleased with him) reported:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن ثابت عن أنس، رضي الله عنه قال‏:‏ أتى على رسول الله صلى الله عليه وسلم وأنا ألعب مع الغلمان، فسلم علينا، فبعثنى في حاجةٍ، فأبطأت على أمي‏.‏ فلما جئت قالت‏:‏ ما حبسك‏؟‏ فقلت‏:‏ بعثنى رسول الله صلى الله عليه وسلم لحاجة، قالت‏:‏ ما حاجته‏؟‏ قلت‏:‏ إنها سر‏.‏قالت‏:‏ لا تخبرن بسر رسول الله صلى الله عليه وسلم أحداً‏.‏ قال أنس‏:‏ والله لو حدثت به أحداً لحدثتك به يا ثابت‏.‏ ‏(‏‏(‏رواه مسلم، وروى البخارى بعضه مختصراً‏)‏‏)‏‏.‏",
+      "terjemah_en": "Anas (May Allah be pleased with him) said: Messenger of Allah (ﷺ) came to me while I was playing with the boys. He greeted us and sent me on an errand. This delayed my return to my mother. When I came to her, she asked, \"What detained you?\" I said; \"Messenger of Allah (ﷺ) sent me on an errand.\" She asked, \"What was it?\" I said, \"It is a secret.\" My mother said; \"Do not disclose to anyone the secret of Messenger of Allah (ﷺ).\" Anas (May Allah be pleased with him) said to Thabit (May Allah be pleased with him): By Allah, were I to tell it to anyone I would have told you..",
+      "terjemah_id": "Tsabit meriwayatkan dari Anas radhiyallahu 'anhu: Rasulullah ﷺ datang kepadaku saat aku bermain bersama anak-anak. Beliau memberi salam kepada kami, lalu mengutusku untuk suatu keperluan, sehingga aku terlambat pulang kepada ibuku. Ketika aku datang, ibu bertanya, \"Apa yang menahanmu?\" Aku menjawab, \"Rasulullah ﷺ mengutusku untuk suatu keperluan.\" Ibu bertanya, \"Keperluan apa?\" Aku menjawab, \"Itu rahasia.\" Ibu berkata, \"Jangan sekali-kali kamu ceritakan rahasia Rasulullah ﷺ kepada siapa pun.\" Anas berkata: Demi Allah, seandainya aku menceritakannya kepada seseorang, tentu aku ceritakan kepadamu, wahai Tsabit.",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Anas sejak kecil menjaga rahasia Rasulullah ﷺ, bahkan dari ibunya sendiri, dan ibunya justru menguatkan sikap itu.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Anas kepada Tsabit). Tidak ada tambahan cerita. Anas dan ibunya tidak digambar; hanya lapangan dan rumah."
+      },
+      "sabda_arab": "لَا تُخْبِرَنَّ بِسِرِّ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَحَدًا",
+      "sabda_arti": "\"Jangan ceritakan rahasia Rasulullah ﷺ kepada siapa pun.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "إِنَّهَا سِرٌّ",
+      "pelajaran": [
+        "Anak pun bisa menjaga amanah",
+        "Orang tua ajarkan menjaga rahasia",
+        "Rahasia tetap rahasia, walau ke orang dekat"
+      ],
+      "video": {
+        "durasi": 48.0,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.0,
+            "latar": "lapangan",
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 6.0,
+            "selesai": 12.0,
+            "latar": "lapangan"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 12.0,
+            "selesai": 21.0,
+            "latar": "pintu_tengah"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 21.0,
+            "selesai": 27.0,
+            "latar": "pintu_tengah",
+            "badge": "HR. Muslim",
+            "label_kartu": "PESAN IBU ANAS"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 27.0,
+            "selesai": 33.0,
+            "latar": "pintu_malam"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 33.0,
+            "selesai": 42.0,
+            "latar": "pintu_malam",
+            "badge": "Riyadus Shalihin No. 687",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 42.0,
+            "selesai": 48.0,
+            "latar": "pintu_malam",
+            "follow_mulai": 45.0
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.0,
+            "isi": "Seorang anak kecil membawa *rahasia* Rasulullah ﷺ."
+          },
+          {
+            "mulai": 3.0,
+            "selesai": 6.0,
+            "isi": "Ibunya bertanya. Apa *jawabnya?*"
+          },
+          {
+            "mulai": 6.0,
+            "selesai": 9.0,
+            "isi": "Anas bin Malik sedang *bermain* bersama anak-anak."
+          },
+          {
+            "mulai": 9.0,
+            "selesai": 12.0,
+            "isi": "Rasulullah ﷺ datang, memberi *salam*, lalu menyuruh Anas untuk suatu keperluan."
+          },
+          {
+            "mulai": 12.0,
+            "selesai": 15.0,
+            "isi": "Anas pulang *terlambat.* Ibunya bertanya: \"Kenapa lama?\""
+          },
+          {
+            "mulai": 15.0,
+            "selesai": 18.0,
+            "isi": "\"Aku diutus Rasulullah ﷺ.\" \"Untuk keperluan *apa?*\""
+          },
+          {
+            "mulai": 18.0,
+            "selesai": 21.0,
+            "isi": "Anas menjawab: \"Itu *rahasia.*\""
+          },
+          {
+            "mulai": 21.0,
+            "selesai": 24.0,
+            "isi": "Ibunya *berpesan*:"
+          },
+          {
+            "mulai": 24.0,
+            "selesai": 27.0,
+            "isi": "\"Jangan ceritakan rahasia Rasulullah ﷺ kepada *siapa pun.*\""
+          },
+          {
+            "mulai": 27.0,
+            "selesai": 30.0,
+            "isi": "Bertahun-tahun kemudian, Anas berkata kepada muridnya, Tsabit:"
+          },
+          {
+            "mulai": 30.0,
+            "selesai": 33.0,
+            "isi": "\"Demi Allah, seandainya kuceritakan kepada seseorang, pasti kuceritakan *kepadamu.*\""
+          },
+          {
+            "mulai": 33.0,
+            "selesai": 36.0,
+            "isi": "Anak pun bisa *menjaga amanah.*"
+          },
+          {
+            "mulai": 36.0,
+            "selesai": 39.0,
+            "isi": "Orang tua mengajarkan *menjaga rahasia.*"
+          },
+          {
+            "mulai": 39.0,
+            "selesai": 42.0,
+            "isi": "Rahasia tetap rahasia, walau kepada *orang dekat.*"
+          },
+          {
+            "mulai": 42.0,
+            "selesai": 45.0,
+            "isi": "*Simpan* video ini,"
+          },
+          {
+            "mulai": 45.0,
+            "selesai": 48.0,
+            "isi": "dan *bagikan* ke orang yang kamu sayang."
+          }
+        ],
+        "label": [
+          {
+            "mulai": 18.6,
+            "selesai": 21.0,
+            "isi": "rahasia",
+            "x": 540,
+            "y": 520,
+            "warna": "emas"
+          }
+        ]
+      },
+      "naskah_perlu_diperiksa": true,
+      "sabda_label_perawi": "pesan ibu Anas"
+    },
+    {
+      "nomor": 34,
+      "id_dataset": 10,
+      "nomor_kitab": 689,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "'Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma",
+      "perawi_en": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\n\"‏أربع من كن فيه كان منافقا خالصاً‏.‏ ومن كانت فيه خصلة منهن كانت فيه خصلة من النفاق حتى يدعها ‏:‏ إذا اؤتمن خان ، وإذا حدث كذب، وإذا عاهد غدر، وإذا خاصم فجر‏\"‏‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+      "terjemah_en": "The Messenger of Allah (ﷺ) said, \"Four are the qualities which, when found in a person, make him a sheer hypocrite, and one who possesses one of them, possesses one characteristic of hypocrisy until he abandons it. These are: When he is entrusted with something, he betrays trust; when he speaks, he lies; when he promises, he acts treacherously; and when he argues, he behaves in a very imprudent, insulting manner.\".",
+      "terjemah_id": "Rasulullah ﷺ bersabda: \"Empat sifat, siapa yang memilikinya maka ia munafik tulen. Siapa yang memiliki salah satunya, ada padanya satu sifat kemunafikan sampai ia meninggalkannya: jika dipercaya ia berkhianat, jika berbicara ia berdusta, jika berjanji ia mengingkari, dan jika bertengkar ia melampaui batas.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Khianat, dusta, ingkar janji, dan melampaui batas saat bertengkar adalah sifat munafik. Satu saja sudah menjadi cabang kemunafikan, sampai ditinggalkan.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "أَرْبَعٌ مَنْ كُنَّ فِيهِ كَانَ مُنَافِقًا خَالِصًا: إِذَا اؤْتُمِنَ خَانَ، وَإِذَا حَدَّثَ كَذَبَ، وَإِذَا عَاهَدَ غَدَرَ، وَإِذَا خَاصَمَ فَجَرَ",
+      "sabda_arti": "\"Empat sifat munafik: dipercaya khianat, bicara dusta, berjanji ingkar, bertengkar melampaui batas.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "مُنَافِقًا خَالِصًا",
+      "pelajaran": [
+        "Jaga amanah & lisan",
+        "Tepati janji",
+        "Saat berselisih, tetap adil"
+      ],
+      "video": {
+        "durasi": 36.0,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.0,
+            "latar": "pasar",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 6.0,
+            "selesai": 21.0,
+            "latar": "pasar_kosong",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 21.0,
+            "selesai": 30.0,
+            "latar": "pasar_kosong",
+            "badge": "Riyadus Shalihin No. 689",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 30.0,
+            "selesai": 36.0,
+            "latar": "pasar_kosong",
+            "follow_mulai": 33.0
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.0,
+            "isi": "Tiga tanda munafik sudah kita bahas. Ternyata ada *yang keempat.*"
+          },
+          {
+            "mulai": 3.0,
+            "selesai": 6.0,
+            "isi": "Siapa punya keempatnya, ia *munafik tulen.*"
+          },
+          {
+            "mulai": 6.0,
+            "selesai": 9.0,
+            "isi": "Rasulullah ﷺ *bersabda*:"
+          },
+          {
+            "mulai": 9.0,
+            "selesai": 12.0,
+            "isi": "\"Empat sifat, siapa memilikinya, ia *munafik tulen.*\""
+          },
+          {
+            "mulai": 12.0,
+            "selesai": 15.0,
+            "isi": "\"Siapa punya salah satunya, ada padanya *satu sifat munafik*, sampai ia meninggalkannya:\""
+          },
+          {
+            "mulai": 15.0,
+            "selesai": 18.0,
+            "isi": "\"jika dipercaya ia *khianat*, jika bicara ia *dusta*,\""
+          },
+          {
+            "mulai": 18.0,
+            "selesai": 21.0,
+            "isi": "\"jika berjanji ia *ingkar*, dan jika bertengkar ia *melampaui batas.*\""
+          },
+          {
+            "mulai": 21.0,
+            "selesai": 24.0,
+            "isi": "Jaga *amanah* dan *lisan.*"
+          },
+          {
+            "mulai": 24.0,
+            "selesai": 27.0,
+            "isi": "*Tepati* janji yang sudah dibuat."
+          },
+          {
+            "mulai": 27.0,
+            "selesai": 30.0,
+            "isi": "Saat berselisih, tetap *adil.*"
+          },
+          {
+            "mulai": 30.0,
+            "selesai": 33.0,
+            "isi": "*Simpan* video ini,"
+          },
+          {
+            "mulai": 33.0,
+            "selesai": 36.0,
+            "isi": "dan *bagikan* ke orang yang kamu sayang."
+          }
+        ],
+        "label": [
+          {
+            "mulai": 0.6,
+            "selesai": 3.0,
+            "isi": "4 sifat",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          },
+          {
+            "mulai": 15.6,
+            "selesai": 18.0,
+            "isi": "khianat · dusta",
+            "x": 540,
+            "y": 1140,
+            "silang": true
+          },
+          {
+            "mulai": 18.6,
+            "selesai": 21.0,
+            "isi": "ingkar · melampaui batas",
+            "x": 540,
+            "y": 1140,
+            "silang": true
+          }
+        ]
+      },
+      "naskah_perlu_diperiksa": true
+    },
+    {
+      "nomor": 35,
+      "id_dataset": 11,
+      "nomor_kitab": 690,
+      "bab": "The Book of Good Manners (كتاب الأدب)",
+      "perawi": "Jabir bin 'Abdillah radhiyallahu 'anhuma",
+      "perawi_en": "Jabir (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن جابر رضي الله عنه قال‏:‏ قال لي النبى صلى الله عليه وسلم‏:‏ ‏\n\"‏لو قد جاء مال البحرين أعطيتك هكذا وهكذا وهكذا‏\"‏ فلم يجئ مال البحرين حتى قبض النبى صلى الله عليه وسلم، فلما جاء مال البحرين أمر أبو بكر رضي الله عنه فنادي‏:‏ من كان له عند رسول صلى الله عليه وسلم عدة أو دين فليأتنا‏.‏ فأتيته وقلت له‏:‏ إن النبى صلى الله عليه وسلم قال لى كذا وكذا، فحثى لى حثية، فعددتها، فإذا هى خمسمائة، فقال لى‏:‏ خذ مثلها‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "The Prophet (ﷺ) said to me, \"When the revenues of Bahrain will arrive, I shall give you such and such and such.\" He passed away before the revenues were received. When they arrive during the caliphate of Abu Bakr (May Allah be pleased with him), he ordered to be announced: \"Anyone whom Messenger of Allah (ﷺ) promised or owed anything, should come to him.\" I went to him and said: \"Messenger of Allah (ﷺ) had said to me such and such.\" He took a double handful out of the money and gave it to me. I counted it and found that it was five hundred dirham. Then Abu Bakr (May Allah be pleased with him) said to me: \"Take twice as much more of that amount.\".",
+      "terjemah_id": "Jabir radhiyallahu 'anhu berkata: Nabi ﷺ berkata kepadaku, \"Seandainya harta Bahrain telah datang, aku akan memberimu sekian, sekian, dan sekian.\" Harta Bahrain belum datang hingga Nabi ﷺ wafat. Ketika harta Bahrain datang, Abu Bakar memerintahkan untuk diumumkan: \"Siapa yang mempunyai janji atau utang dari Rasulullah ﷺ, hendaklah datang kepada kami.\" Aku mendatanginya dan berkata, \"Nabi ﷺ pernah berkata kepadaku begini dan begini.\" Ia pun menciduk segenggam untukku. Aku menghitungnya, ternyata lima ratus. Ia berkata, \"Ambillah dua kali lipatnya lagi.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Janji Rasulullah ﷺ tetap ditunaikan oleh Abu Bakar setelah beliau wafat. Janji adalah utang yang harus dilunasi.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Jabir). Tidak ada tambahan cerita. Jabir dan Abu Bakar tidak digambar; Nabi ﷺ hanya cahaya. 'Dua kali lipat' mengikuti lafaz Bukhari (مثليها) dan terjemah Inggris; perlu dicek ustadz."
+      },
+      "sabda_arab": "لَوْ قَدْ جَاءَ مَالُ الْبَحْرَيْنِ أَعْطَيْتُكَ هَكَذَا وَهَكَذَا وَهَكَذَا",
+      "sabda_arti": "\"Seandainya harta Bahrain datang, aku akan memberimu sekian, sekian, dan sekian.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "هَكَذَا وَهَكَذَا وَهَكَذَا",
+      "pelajaran": [
+        "Janji adalah utang",
+        "Tunaikan janji orang yang telah wafat",
+        "Pemimpin melunasi janji pendahulunya"
+      ],
+      "video": {
+        "durasi": 42.0,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.0,
+            "latar": "kafilah",
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 6.0,
+            "selesai": 12.0,
+            "latar": "ruang_cahaya",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 12.0,
+            "selesai": 18.0,
+            "latar": "kafilah"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 18.0,
+            "selesai": 27.0,
+            "latar": "dirham"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 27.0,
+            "selesai": 36.0,
+            "latar": "dirham",
+            "badge": "Riyadus Shalihin No. 690",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 36.0,
+            "selesai": 42.0,
+            "latar": "dirham",
+            "follow_mulai": 39.0
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.0,
+            "isi": "Janji Nabi ﷺ tetap *ditepati*, walau beliau sudah wafat."
+          },
+          {
+            "mulai": 3.0,
+            "selesai": 6.0,
+            "isi": "Inilah kisah Jabir dan *harta Bahrain.*"
+          },
+          {
+            "mulai": 6.0,
+            "selesai": 9.0,
+            "isi": "Rasulullah ﷺ pernah *berjanji* kepada Jabir:"
+          },
+          {
+            "mulai": 9.0,
+            "selesai": 12.0,
+            "isi": "\"Seandainya harta Bahrain datang, aku akan memberimu *sekian, sekian, dan sekian.*\""
+          },
+          {
+            "mulai": 12.0,
+            "selesai": 15.0,
+            "isi": "Namun harta itu baru tiba setelah Nabi ﷺ *wafat.*"
+          },
+          {
+            "mulai": 15.0,
+            "selesai": 18.0,
+            "isi": "Abu Bakar lalu mengumumkan: \"Siapa punya *janji* atau utang dari Rasulullah ﷺ, datanglah kepada kami.\""
+          },
+          {
+            "mulai": 18.0,
+            "selesai": 21.0,
+            "isi": "Jabir datang dan menyampaikan janji itu."
+          },
+          {
+            "mulai": 21.0,
+            "selesai": 24.0,
+            "isi": "Abu Bakar memberinya *segenggam* dirham. Jabir menghitungnya: *lima ratus.*"
+          },
+          {
+            "mulai": 24.0,
+            "selesai": 27.0,
+            "isi": "Abu Bakar berkata: \"Ambillah lagi *dua kali* sebanyak itu.\""
+          },
+          {
+            "mulai": 27.0,
+            "selesai": 30.0,
+            "isi": "Janji adalah *utang.*"
+          },
+          {
+            "mulai": 30.0,
+            "selesai": 33.0,
+            "isi": "Tunaikan janji orang yang sudah *wafat.*"
+          },
+          {
+            "mulai": 33.0,
+            "selesai": 36.0,
+            "isi": "Pemimpin yang baik *melunasi* janji pendahulunya."
+          },
+          {
+            "mulai": 36.0,
+            "selesai": 39.0,
+            "isi": "*Simpan* video ini,"
+          },
+          {
+            "mulai": 39.0,
+            "selesai": 42.0,
+            "isi": "dan *bagikan* ke orang yang kamu sayang."
+          }
+        ],
+        "label": [
+          {
+            "mulai": 21.6,
+            "selesai": 24.0,
+            "isi": "500 dirham",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ]
+      },
+      "naskah_perlu_diperiksa": true
     }
   ],
   "brand": {
