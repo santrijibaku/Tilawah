@@ -14,7 +14,7 @@ Catatan:
 - Yang turun menurut riwayat: "Dan jadikanlah sebahagian maqam Ibrahim tempat shalat" (bagian dari ayat 125). Karena itu
   narasi berbunyi "turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini", lalu ayat 125 dibacakan lengkap.
 - Riwayat tidak menyebut di mana Umar menyampaikan usulannya. Surah Al-Baqarah turun di Madinah, jadi adegan usulan
-  berlatar masjid Madinah (tanpa tokoh, hanya cahaya Nabi ﷺ); narasi tidak menyebut tempat.
+  berlatar masjid Madinah (Nabi ﷺ hanya cahaya); narasi tidak menyebut tempat.
 - Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah: HR Bukhari no. 3364 (Ibnu 'Abbas).
 - Setelah thawaf, Nabi ﷺ menuju Maqam Ibrahim, membaca "Wattakhidzu min maqami Ibrahima mushalla", lalu shalat dua
   rakaat dengan maqam di antara beliau dan Ka'bah: HR Muslim no. 1218 (Jabir, haji wada').
@@ -23,8 +23,8 @@ Catatan:
 
 Video: ilustrasi lukis, kartu ayat dibacakan terjemahnya oleh narator (tanpa murattal).
 Adab ilustrasi:
-- Tidak ada tokoh manusia sama sekali di video ini.
-- Umar bin Khattab (sahabat yang disebut namanya) tidak digambarkan; usulannya hanya muncul di teks.
+- Umar bin Khattab tampil sebagai ilustrasi dengan sprite khusus miliknya (tidak dipakai untuk tokoh lain), wajah gelap tanpa rupa.
+- Di luar itu tidak ada tokoh manusia.
 - Nabi ﷺ, Nabi Ibrahim dan Nabi Ismail, serta wahyu hanya digambarkan sebagai cahaya.
 
 Urutan unggah: Part 1, lalu Part 2, lalu Part 3. Lanjutan seri sesuai urutan kitab (setelah QS Al-Baqarah 115).
@@ -47,7 +47,7 @@ Suatu hari, Umar bin Khattab berkata kepada Nabi ﷺ:
 Lalu, apa jawaban dari langit? Tonton Part 2 👉
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-🎨 Ilustrasi tanpa tokoh; Nabi ﷺ digambarkan sebagai cahaya.
+🎨 Ilustrasi tanpa wajah; Nabi ﷺ digambarkan sebagai cahaya.
 📖 Riwayat Anas bin Malik dari Umar bin Khattab (HR Bukhari) · QS Al-Baqarah: 125
 
 #asbabunnuzul #albaqarah125 #maqamibrahim #kabah #umarbinkhattab #sirahnabawiyah #kisahsahabat #tafsirquran #alquran #kajianislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
@@ -65,7 +65,7 @@ Suatu hari, Umar bin Khattab berkata kepada Nabi ﷺ:
 Lalu, apa jawaban dari langit? Tonton Part 2 👉
 
 Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
-🎨 Ilustrasi tanpa tokoh; Nabi ﷺ digambarkan sebagai cahaya.
+🎨 Ilustrasi tanpa wajah; Nabi ﷺ digambarkan sebagai cahaya.
 📖 Riwayat Anas bin Malik dari Umar bin Khattab (HR Bukhari) · QS Al-Baqarah: 125
 
 #asbabunnuzul #albaqarah125 #maqamibrahim #alquran #islam #santrilangit

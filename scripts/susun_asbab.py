@@ -200,7 +200,47 @@ def tulis_indeks():
     baris += ["", "export const KISAH = {"] + [f"  '{s}': {var(s)}," for s in nama] + ["};", ""]
     (KISAH / "index.ts").write_text("\n".join(baris), encoding="utf-8")
 
+def cek_sahabat():
+    """Pengaman: lembar sprite sahabat hanya untuk sahabat itu, di adegan yang terdaftar."""
+    import re
+    reg = json.loads((ROOT / "src/data/sahabat.json").read_text(encoding="utf-8"))
+    tsx = (ROOT / "src/ilustrasi-lukis.tsx").read_text(encoding="utf-8")
+    blok = re.split(r"\n(?=const |export )", tsx)
+    galat = []
+    folder_sahabat = {v["folder"]: k for k, v in reg.items() if not k.startswith("_")}
+    for kunci, d in reg.items():
+        if kunci.startswith("_"):
+            continue
+        konst = d["konstanta"]
+        for b in blok:
+            m = re.match(r"const (\w+)", b)
+            nama_blok = m.group(1) if m else ""
+            if nama_blok == konst:
+                if f"'{d['folder']}'" not in b:
+                    galat.append(f"{konst} harus memakai folder {d['folder']}")
+                continue
+            if re.search(rf"\b{konst}\b", b) and nama_blok not in d["adegan"] and not b.startswith("export {"):
+                galat.append(f"{konst} ({d['nama']}) dipakai di {nama_blok or 'blok lain'}, bukan adegan terdaftar")
+    for m in re.finditer(r"const (\w+): Lembar = \{folder: '([^']+)'", tsx):
+        if m.group(2).startswith("sahabat/") and folder_sahabat.get(m.group(2)) is None:
+            galat.append(f"folder {m.group(2)} belum terdaftar di src/data/sahabat.json")
+        k = folder_sahabat.get(m.group(2))
+        if k and m.group(1) != reg[k]["konstanta"]:
+            galat.append(f"folder {m.group(2)} hanya boleh lewat konstanta {reg[k]['konstanta']}")
+    latar_ke = {lt: k for k, d in reg.items() if not k.startswith("_") for lt in d["adegan"].values()}
+    for f in NASKAH.glob("*.json"):
+        n = json.loads(f.read_text(encoding="utf-8"))
+        boleh = set(n.get("tokoh_sahabat", []))
+        for p in n["part"]:
+            for a in p["adegan"]:
+                k = latar_ke.get(a.get("latar"))
+                if k and k not in boleh:
+                    galat.append(f"{f.stem}: latar {a['latar']} menampilkan {reg[k]['nama']}, tapi naskah tidak mencantumkan '{k}' di tokoh_sahabat")
+    if galat:
+        sys.exit("PENGAMAN SAHABAT GAGAL:\n- " + "\n- ".join(galat))
+
 if __name__ == "__main__":
+    cek_sahabat()
     daftar = sys.argv[1:] or sorted(p.stem for p in NASKAH.glob("*.json"))
     for nama in daftar:
         susun(nama)

@@ -11,9 +11,11 @@ import infoJalanTua from '../public/latar-ai/jalan-tua/info.json';
 import infoWarga from '../public/latar-ai/warga/info.json';
 import infoBerbisik from '../public/latar-ai/berbisik/info.json';
 import infoNajran from '../public/latar-ai/najran/info.json';
+import infoUmar from '../public/latar-ai/sahabat/umar/info.json';
 
 // Ilustrasi "lukis": latar lukisan AI + tokoh sprite lukisan yang dianimasikan per frame.
-// Adab: Rasulullah ﷺ dan Jibril hanya berupa cahaya; sahabat yang disebut namanya tidak digambarkan;
+// Adab: Rasulullah ﷺ, para nabi dan Jibril hanya berupa cahaya. Sahabat yang disebut namanya hanya boleh
+// tampil lewat lembar sprite KHUSUS miliknya (daftar & pengaman: src/data/sahabat.json, dicek scripts/susun_asbab.py);
 // orang-orang biasa ditampilkan dengan wajah tertutup bayangan (sudah begitu dari gambarnya).
 // Kunci latar diawali "lukis_" agar ilustrasi lama (2:144 dsb.) tidak berubah.
 
@@ -41,6 +43,8 @@ const WARGA: Lembar = {folder: 'warga', info: infoWarga};
 const BISIK: Lembar = {folder: 'berbisik', info: infoBerbisik};
 // Rombongan Nasrani Najran (semua menghadap kiri): 0 bicara, 1 bersedekap, 2 menunjuk, 3 tangan tertaut, 4 tangan di dada
 const NAJRAN: Lembar = {folder: 'najran', info: infoNajran};
+// Lembar khusus sahabat: HANYA untuk tokoh itu, HANYA di adegan yang terdaftar di src/data/sahabat.json
+const UMAR: Lembar = {folder: 'sahabat/umar', info: infoUmar};
 
 type Gambar = {l: Lembar; i: number};
 
@@ -847,6 +851,24 @@ const AdeganUsulMadinah: React.FC<{durasi: number; redup?: boolean}> = ({durasi,
   </Panggung>
 );
 
+// Umar bin Khattab menyampaikan usulan dengan sopan di hadapan Nabi ﷺ (cahaya). Latar Madinah:
+// riwayat tidak menyebut tempat, Al-Baqarah turun di Madinah. Pose: 0 berdiri, 1 bicara sopan, 2 hormat.
+const AdeganUsulUmar: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const bicara = Math.round(durasi * 0.42);
+  return (
+    <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} geser={[-10, 10]}>
+      <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.9} denyut={0.06} />
+      <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.55} />
+      <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
+      <TokohUrutan
+        urutan={[{g: {l: UMAR, i: 2}, mulai: 0}, {g: {l: UMAR, i: 1}, mulai: bicara}]}
+        x={680} y={1215} skala={0.5} jangkar="tengah" bicara
+      />
+      <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
+    </Panggung>
+  );
+};
+
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
     case 'lukis_baitul_maqdis':
@@ -919,6 +941,8 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganMaqam durasi={durasi} redup={redup} />;
     case 'lukis_kabah_dibangun':
       return <AdeganKabahDibangun durasi={durasi} redup={redup} />;
+    case 'lukis_usul_umar':
+      return <AdeganUsulUmar durasi={durasi} redup={redup} />;
     case 'lukis_usul_madinah':
       return <AdeganUsulMadinah durasi={durasi} redup={redup} />;
     default:

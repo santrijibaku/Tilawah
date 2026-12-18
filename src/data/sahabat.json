@@ -1,0 +1,17 @@
+{
+ "_aturan": [
+  "Satu sahabat yang disebut namanya = satu lembar sprite khusus di public/latar-ai/sahabat/<kunci>/. Lembar itu TIDAK boleh dipakai untuk tokoh lain atau figuran.",
+  "Figuran (lembar biasa) TIDAK boleh dipakai untuk sahabat yang disebut namanya.",
+  "Nabi Muhammad ﷺ dan para nabi lain tetap hanya cahaya; tidak pernah dibuat sprite.",
+  "Wajah selalu gelap/tanpa rupa. Ciri di bawah harus sama setiap kali sprite dibuat ulang.",
+  "Di src/ilustrasi-lukis.tsx, konstanta lembar sahabat hanya boleh dipakai di komponen adegan yang tercantum di 'adegan'. Naskah yang memakai latar adegan itu wajib mencantumkan kunci sahabat di 'tokoh_sahabat'. Dicek otomatis oleh scripts/susun_asbab.py."
+ ],
+ "umar": {
+  "nama": "Umar bin Khattab",
+  "folder": "sahabat/umar",
+  "konstanta": "UMAR",
+  "ciri": "tinggi & tegap; jubah putih panjang, kain luar cokelat tanah, sorban putih berekor pendek, janggut gelap, sandal kulit; menghadap kiri",
+  "pose": ["berdiri tenang", "bicara sopan (telapak terbuka)", "menunduk hormat, tangan di dada", "duduk bersimpuh mendengar"],
+  "adegan": {"AdeganUsulUmar": "lukis_usul_umar"}
+ }
+}

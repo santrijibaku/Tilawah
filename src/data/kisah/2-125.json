@@ -1,6 +1,9 @@
 {
- "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Anas bin Malik dari 'Umar bin al-Khaththab: 'Aku bersesuaian dengan Rabbku dalam tiga hal': maqam Ibrahim sebagai tempat shalat (lalu turun ayat ini), ayat hijab, dan QS At-Tahrim 5 (HR Bukhari; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Catatan: entri 2:125 tidak ada di terjemahan Inggris Asbab al-Nuzul al-Wahidi yang kami pakai, jadi sumber yang disebut: Shahih Bukhari. Riwayat menyebut yang turun: 'wattakhidzu min maqami Ibrahima mushalla' (bagian dari ayat 125), maka narasi: 'turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini'. Tempat percakapan tidak disebut riwayat; latar masjid Madinah karena Al-Baqarah surah Madaniyyah. Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah (HR Bukhari no. 3364 dari Ibnu 'Abbas). Setelah thawaf Nabi ﷺ menuju Maqam Ibrahim, membaca ayat ini, lalu shalat dua rakaat dengan maqam di antara beliau dan Ka'bah (HR Muslim no. 1218 dari Jabir). Adab: Umar (sahabat yang disebut namanya) tidak digambarkan; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.",
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Anas bin Malik dari 'Umar bin al-Khaththab: 'Aku bersesuaian dengan Rabbku dalam tiga hal': maqam Ibrahim sebagai tempat shalat (lalu turun ayat ini), ayat hijab, dan QS At-Tahrim 5 (HR Bukhari; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Catatan: entri 2:125 tidak ada di terjemahan Inggris Asbab al-Nuzul al-Wahidi yang kami pakai, jadi sumber yang disebut: Shahih Bukhari. Riwayat menyebut yang turun: 'wattakhidzu min maqami Ibrahima mushalla' (bagian dari ayat 125), maka narasi: 'turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini'. Tempat percakapan tidak disebut riwayat; latar masjid Madinah karena Al-Baqarah surah Madaniyyah. Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah (HR Bukhari no. 3364 dari Ibnu 'Abbas). Setelah thawaf Nabi ﷺ menuju Maqam Ibrahim, membaca ayat ini, lalu shalat dua rakaat dengan maqam di antara beliau dan Ka'bah (HR Muslim no. 1218 dari Jabir). Adab: Umar tampil lewat lembar sprite khusus miliknya (src/data/sahabat.json), wajah gelap; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.",
  "perlu_diperiksa": true,
+ "tokoh_sahabat": [
+  "umar"
+ ],
  "surah": 2,
  "ayat": 125,
  "nama_surah": "Al-Baqarah",
@@ -63,7 +66,7 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_usul_madinah",
+     "latar": "lukis_usul_umar",
      "badge": "SEBUAH USULAN",
      "mulai": 24.31,
      "selesai": 35.6
