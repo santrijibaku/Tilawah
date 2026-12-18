@@ -5,6 +5,7 @@ import dataAyat from "./data/ayat.json";
 import { ringkasan } from "./data/ringkasan";
 import { AsbabKisah, asbabKisahDefaults, hitungDurasiAsbab } from "./AsbabKisah";
 import { ContohSiluet } from "./ContohSiluet";
+import { PengantarAsbab, pengantarAsbabDefaults, hitungDurasiPengantarAsbab } from "./PengantarAsbab";
 
 export const FPS = 30;
 
@@ -28,6 +29,17 @@ export const RemotionRoot: React.FC = () => {
       width={1080}
       height={1920}
       defaultProps={asbabKisahDefaults}
+    />
+    {/* Video pengantar seri: --props='{"nomor":1}' (penulis) atau 2 (kitab) */}
+    <Composition
+      id="PengantarAsbab"
+      component={PengantarAsbab}
+      durationInFrames={1800}
+      calculateMetadata={hitungDurasiPengantarAsbab}
+      fps={FPS}
+      width={1080}
+      height={1920}
+      defaultProps={pengantarAsbabDefaults}
     />
     {/* Contoh adegan: latar AI realistis + tokoh siluet */}
     <Composition id="ContohSiluet" component={ContohSiluet} durationInFrames={390} fps={FPS} width={1080} height={1920} defaultProps={{ gaya: "siluet" as const }} />

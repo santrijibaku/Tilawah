@@ -1,0 +1,50 @@
+{
+ "_catatan": "Naskah 2 video pengantar seri Asbabun Nuzul. Teks layar: '|' = pindah potongan, *...* = emas. Sumber biografi: Siyar A'lam an-Nubala' (adz-Dzahabi) & Wafayat al-A'yan (Ibnu Khallikan); kutipan muqaddimah: Asbab Nuzul al-Qur'an, al-Wahidi.",
+ "video": [
+  {
+   "nomor": 1,
+   "judul": "Siapa Penulisnya?",
+   "rekaman": "narasi/pengantar-asbab/video-1.mp3",
+   "jeda_dalam": [1, 8, 10],
+   "prompt_narasi": "[warmly] Pengantar seri Asbabun Nuzul. [short pause] Bagian pertama: siapa penulis kitabnya? [long pause] Kisah-kisah turunnya ayat yang kita bahas di akun ini, urutannya mengikuti kitab Asbabun Nuzul karya Imam Al-Wahidi. [long pause] Nama lengkapnya, Abul Hasan, Ali bin Ahmad Al-Wahidi. [long pause] Beliau tinggal di kota Naisabur, di negeri Khurasan, salah satu pusat ilmu pada zamannya. [long pause] Beliau berguru kepada banyak ulama, di antaranya ahli tafsir terkenal, Abu Ishaq Ats-Tsa'labi. [long pause] Beliau dikenal menguasai tafsir, bahasa Arab, dan sastra. [long pause] Dalam tafsir, beliau menulis tiga kitab: Al-Basith yang luas, Al-Wasith yang sedang, dan Al-Wajiz yang ringkas. [long pause] Beliau juga menulis satu kitab khusus tentang sebab turunnya ayat: Asbabun Nuzul. [long pause] Beliau wafat di Naisabur, tahun empat ratus enam puluh delapan Hijriyah. [long pause] Di video berikutnya, kita lihat isi kitabnya. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+   "kalimat": [
+    "Pengantar seri *Asbabun Nuzul*.",
+    "Bagian pertama: siapa penulis kitabnya?",
+    "Kisah-kisah turunnya ayat yang kita bahas di akun ini,|urutannya mengikuti kitab *Asbabun Nuzul*|karya *Imam Al-Wahidi*.",
+    "Nama lengkapnya,|*Abul Hasan, Ali bin Ahmad Al-Wahidi*.",
+    "Beliau tinggal di kota *Naisabur*, di negeri Khurasan,|salah satu pusat ilmu pada zamannya.",
+    "Beliau berguru kepada banyak ulama,|di antaranya ahli tafsir terkenal,|*Abu Ishaq Ats-Tsa'labi*.",
+    "Beliau dikenal menguasai *tafsir*, *bahasa Arab*, dan *sastra*.",
+    "Dalam tafsir, beliau menulis tiga kitab:|*Al-Basith* yang luas, *Al-Wasith* yang sedang,|dan *Al-Wajiz* yang ringkas.",
+    "Beliau juga menulis satu kitab khusus|tentang sebab turunnya ayat: *Asbabun Nuzul*.",
+    "Beliau wafat di Naisabur,|tahun *468 Hijriyah*.",
+    "Di video berikutnya, kita lihat isi kitabnya.",
+    "Simpan video ini,",
+    "dan bagikan ke orang yang kamu sayang."
+   ]
+  },
+  {
+   "nomor": 2,
+   "judul": "Mengenal Kitabnya",
+   "rekaman": "narasi/pengantar-asbab/video-2.mp3",
+   "jeda_dalam": [1, 5],
+   "prompt_narasi": "[warmly] Pengantar seri Asbabun Nuzul. [short pause] Bagian kedua: mengenal kitabnya. [long pause] Asbabun Nuzul artinya, sebab-sebab turunnya ayat. [long pause] Yaitu peristiwa atau pertanyaan di masa Nabi shallallahu 'alaihi wasallam, lalu Allah menurunkan ayat tentangnya. [long pause] Tidak semua ayat punya sebab turun. Banyak ayat turun tanpa didahului peristiwa. [long pause] Di awal kitabnya, Imam Al-Wahidi menulis: [short pause] tidak boleh berbicara tentang sebab turunnya ayat, kecuali dengan riwayat, dan mendengar dari orang-orang yang menyaksikan turunnya wahyu. [long pause] Karena itu, kitab ini berisi riwayat-riwayat lengkap dengan sanadnya, disusun mengikuti urutan surat dalam mushaf. [long pause] Kitab ini termasuk yang paling terkenal di bidangnya, dan banyak dirujuk ulama sesudahnya. [long pause] Tapi tidak semua riwayatnya shahih. [short pause] Karena itu, di seri ini, setiap kisah kami cocokkan dulu dengan kitab Shahih Asbabun Nuzul. [long pause] Ayatnya kami sampaikan dengan terjemahan Kemenag. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+   "kalimat": [
+    "Pengantar seri *Asbabun Nuzul*.",
+    "Bagian kedua: mengenal kitabnya.",
+    "*Asbabun Nuzul* artinya,|*sebab-sebab turunnya ayat*.",
+    "Yaitu *peristiwa* atau *pertanyaan* di masa Nabi ﷺ,|lalu Allah menurunkan ayat tentangnya.",
+    "Tidak semua ayat punya sebab turun.|Banyak ayat turun tanpa didahului peristiwa.",
+    "Di awal kitabnya, Imam Al-Wahidi menulis:",
+    "\"Tidak boleh berbicara tentang sebab turunnya ayat,|kecuali dengan *riwayat*, dan mendengar|dari orang-orang yang *menyaksikan* turunnya wahyu.\"",
+    "Karena itu, kitab ini berisi riwayat-riwayat|lengkap dengan *sanadnya*,|disusun mengikuti *urutan surat* dalam mushaf.",
+    "Kitab ini termasuk yang *paling terkenal* di bidangnya,|dan banyak dirujuk ulama sesudahnya.",
+    "Tapi *tidak semua* riwayatnya shahih.",
+    "Karena itu, di seri ini, setiap kisah|kami cocokkan dulu dengan kitab|*Shahih Asbabun Nuzul*.",
+    "Ayatnya kami sampaikan dengan *terjemahan Kemenag*.",
+    "Simpan video ini,",
+    "dan bagikan ke orang yang kamu sayang."
+   ]
+  }
+ ]
+}

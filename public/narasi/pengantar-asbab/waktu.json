@@ -1,0 +1,504 @@
+{
+ "sumber": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+ "keterangan": "kalimat = [mulai, selesai] ucapan tiap kalimat naskah (dari jeda hening). teks = potongan teks layar.",
+ "video": {
+  "1": {
+   "durasi": 62.68,
+   "kalimat": [
+    [
+     0.08,
+     2.232
+    ],
+    [
+     2.986,
+     5.726
+    ],
+    [
+     7.451,
+     14.616
+    ],
+    [
+     15.246,
+     19.197
+    ],
+    [
+     19.921,
+     25.097
+    ],
+    [
+     25.76,
+     31.986
+    ],
+    [
+     32.56,
+     36.219
+    ],
+    [
+     36.794,
+     44.406
+    ],
+    [
+     44.92,
+     49.772
+    ],
+    [
+     50.291,
+     54.299
+    ],
+    [
+     54.855,
+     57.315
+    ],
+    [
+     57.885,
+     58.935
+    ],
+    [
+     59.581,
+     61.784
+    ]
+   ],
+   "teks": [
+    {
+     "isi": "Pengantar seri *Asbabun Nuzul*.",
+     "kalimat": 0,
+     "ucap_mulai": 0.08,
+     "lama_ucap": 2.152,
+     "mulai": 0,
+     "selesai": 2.866
+    },
+    {
+     "isi": "Bagian pertama: siapa penulis kitabnya?",
+     "kalimat": 1,
+     "ucap_mulai": 2.986,
+     "lama_ucap": 2.74,
+     "mulai": 2.866,
+     "selesai": 7.331
+    },
+    {
+     "isi": "Kisah-kisah turunnya ayat yang kita bahas di akun ini,",
+     "kalimat": 2,
+     "ucap_mulai": 7.451,
+     "lama_ucap": 3.394,
+     "mulai": 7.331,
+     "selesai": 10.725
+    },
+    {
+     "isi": "urutannya mengikuti kitab *Asbabun Nuzul*",
+     "kalimat": 2,
+     "ucap_mulai": 10.845,
+     "lama_ucap": 2.451,
+     "mulai": 10.725,
+     "selesai": 13.176
+    },
+    {
+     "isi": "karya *Imam Al-Wahidi*.",
+     "kalimat": 2,
+     "ucap_mulai": 13.296,
+     "lama_ucap": 1.32,
+     "mulai": 13.176,
+     "selesai": 15.126
+    },
+    {
+     "isi": "Nama lengkapnya,",
+     "kalimat": 3,
+     "ucap_mulai": 15.246,
+     "lama_ucap": 1.216,
+     "mulai": 15.126,
+     "selesai": 16.342
+    },
+    {
+     "isi": "*Abul Hasan, Ali bin Ahmad Al-Wahidi*.",
+     "kalimat": 3,
+     "ucap_mulai": 16.462,
+     "lama_ucap": 2.735,
+     "mulai": 16.342,
+     "selesai": 19.801
+    },
+    {
+     "isi": "Beliau tinggal di kota *Naisabur*, di negeri Khurasan,",
+     "kalimat": 4,
+     "ucap_mulai": 19.921,
+     "lama_ucap": 3.059,
+     "mulai": 19.801,
+     "selesai": 22.86
+    },
+    {
+     "isi": "salah satu pusat ilmu pada zamannya.",
+     "kalimat": 4,
+     "ucap_mulai": 22.98,
+     "lama_ucap": 2.117,
+     "mulai": 22.86,
+     "selesai": 25.64
+    },
+    {
+     "isi": "Beliau berguru kepada banyak ulama,",
+     "kalimat": 5,
+     "ucap_mulai": 25.76,
+     "lama_ucap": 2.369,
+     "mulai": 25.64,
+     "selesai": 28.009
+    },
+    {
+     "isi": "di antaranya ahli tafsir terkenal,",
+     "kalimat": 5,
+     "ucap_mulai": 28.129,
+     "lama_ucap": 2.301,
+     "mulai": 28.009,
+     "selesai": 30.31
+    },
+    {
+     "isi": "*Abu Ishaq Ats-Tsa'labi*.",
+     "kalimat": 5,
+     "ucap_mulai": 30.43,
+     "lama_ucap": 1.556,
+     "mulai": 30.31,
+     "selesai": 32.44
+    },
+    {
+     "isi": "Beliau dikenal menguasai *tafsir*, *bahasa Arab*, dan *sastra*.",
+     "kalimat": 6,
+     "ucap_mulai": 32.56,
+     "lama_ucap": 3.659,
+     "mulai": 32.44,
+     "selesai": 36.674
+    },
+    {
+     "isi": "Dalam tafsir, beliau menulis tiga kitab:",
+     "kalimat": 7,
+     "ucap_mulai": 36.794,
+     "lama_ucap": 2.793,
+     "mulai": 36.674,
+     "selesai": 39.467
+    },
+    {
+     "isi": "*Al-Basith* yang luas, *Al-Wasith* yang sedang,",
+     "kalimat": 7,
+     "ucap_mulai": 39.587,
+     "lama_ucap": 3.003,
+     "mulai": 39.467,
+     "selesai": 42.47
+    },
+    {
+     "isi": "dan *Al-Wajiz* yang ringkas.",
+     "kalimat": 7,
+     "ucap_mulai": 42.59,
+     "lama_ucap": 1.816,
+     "mulai": 42.47,
+     "selesai": 44.8
+    },
+    {
+     "isi": "Beliau juga menulis satu kitab khusus",
+     "kalimat": 8,
+     "ucap_mulai": 44.92,
+     "lama_ucap": 2.244,
+     "mulai": 44.8,
+     "selesai": 47.044
+    },
+    {
+     "isi": "tentang sebab turunnya ayat: *Asbabun Nuzul*.",
+     "kalimat": 8,
+     "ucap_mulai": 47.164,
+     "lama_ucap": 2.608,
+     "mulai": 47.044,
+     "selesai": 50.171
+    },
+    {
+     "isi": "Beliau wafat di Naisabur,",
+     "kalimat": 9,
+     "ucap_mulai": 50.291,
+     "lama_ucap": 2.277,
+     "mulai": 50.171,
+     "selesai": 52.448
+    },
+    {
+     "isi": "tahun *468 Hijriyah*.",
+     "kalimat": 9,
+     "ucap_mulai": 52.568,
+     "lama_ucap": 1.731,
+     "mulai": 52.448,
+     "selesai": 54.735
+    },
+    {
+     "isi": "Di video berikutnya, kita lihat isi kitabnya.",
+     "kalimat": 10,
+     "ucap_mulai": 54.855,
+     "lama_ucap": 2.46,
+     "mulai": 54.735,
+     "selesai": 57.765
+    },
+    {
+     "isi": "Simpan video ini,",
+     "kalimat": 11,
+     "ucap_mulai": 57.885,
+     "lama_ucap": 1.05,
+     "mulai": 57.765,
+     "selesai": 59.461
+    },
+    {
+     "isi": "dan bagikan ke orang yang kamu sayang.",
+     "kalimat": 12,
+     "ucap_mulai": 59.581,
+     "lama_ucap": 2.203,
+     "mulai": 59.461,
+     "selesai": 62.484
+    }
+   ]
+  },
+  "2": {
+   "durasi": 68.59,
+   "kalimat": [
+    [
+     0.08,
+     2.213
+    ],
+    [
+     2.823,
+     5.206
+    ],
+    [
+     6.504,
+     10.001
+    ],
+    [
+     11.271,
+     17.895
+    ],
+    [
+     19.023,
+     24.009
+    ],
+    [
+     25.047,
+     27.652
+    ],
+    [
+     28.349,
+     35.958
+    ],
+    [
+     36.907,
+     43.788
+    ],
+    [
+     44.714,
+     49.658
+    ],
+    [
+     50.608,
+     52.865
+    ],
+    [
+     53.585,
+     59.387
+    ],
+    [
+     60.2,
+     62.857
+    ],
+    [
+     63.654,
+     64.845
+    ],
+    [
+     65.501,
+     67.688
+    ]
+   ],
+   "teks": [
+    {
+     "isi": "Pengantar seri *Asbabun Nuzul*.",
+     "kalimat": 0,
+     "ucap_mulai": 0.08,
+     "lama_ucap": 2.133,
+     "mulai": 0,
+     "selesai": 2.703
+    },
+    {
+     "isi": "Bagian kedua: mengenal kitabnya.",
+     "kalimat": 1,
+     "ucap_mulai": 2.823,
+     "lama_ucap": 2.383,
+     "mulai": 2.703,
+     "selesai": 6.384
+    },
+    {
+     "isi": "*Asbabun Nuzul* artinya,",
+     "kalimat": 2,
+     "ucap_mulai": 6.504,
+     "lama_ucap": 1.603,
+     "mulai": 6.384,
+     "selesai": 7.987
+    },
+    {
+     "isi": "*sebab-sebab turunnya ayat*.",
+     "kalimat": 2,
+     "ucap_mulai": 8.107,
+     "lama_ucap": 1.894,
+     "mulai": 7.987,
+     "selesai": 11.151
+    },
+    {
+     "isi": "Yaitu *peristiwa* atau *pertanyaan* di masa Nabi ﷺ,",
+     "kalimat": 3,
+     "ucap_mulai": 11.271,
+     "lama_ucap": 3.663,
+     "mulai": 11.151,
+     "selesai": 14.814
+    },
+    {
+     "isi": "lalu Allah menurunkan ayat tentangnya.",
+     "kalimat": 3,
+     "ucap_mulai": 14.934,
+     "lama_ucap": 2.961,
+     "mulai": 14.814,
+     "selesai": 18.903
+    },
+    {
+     "isi": "Tidak semua ayat punya sebab turun.",
+     "kalimat": 4,
+     "ucap_mulai": 19.023,
+     "lama_ucap": 2.209,
+     "mulai": 18.903,
+     "selesai": 21.112
+    },
+    {
+     "isi": "Banyak ayat turun tanpa didahului peristiwa.",
+     "kalimat": 4,
+     "ucap_mulai": 21.232,
+     "lama_ucap": 2.777,
+     "mulai": 21.112,
+     "selesai": 24.927
+    },
+    {
+     "isi": "Di awal kitabnya, Imam Al-Wahidi menulis:",
+     "kalimat": 5,
+     "ucap_mulai": 25.047,
+     "lama_ucap": 2.605,
+     "mulai": 24.927,
+     "selesai": 28.229
+    },
+    {
+     "isi": "\"Tidak boleh berbicara tentang sebab turunnya ayat,",
+     "kalimat": 6,
+     "ucap_mulai": 28.349,
+     "lama_ucap": 2.812,
+     "mulai": 28.229,
+     "selesai": 31.041
+    },
+    {
+     "isi": "kecuali dengan *riwayat*, dan mendengar",
+     "kalimat": 6,
+     "ucap_mulai": 31.161,
+     "lama_ucap": 2.04,
+     "mulai": 31.041,
+     "selesai": 33.081
+    },
+    {
+     "isi": "dari orang-orang yang *menyaksikan* turunnya wahyu.\"",
+     "kalimat": 6,
+     "ucap_mulai": 33.201,
+     "lama_ucap": 2.757,
+     "mulai": 33.081,
+     "selesai": 36.787
+    },
+    {
+     "isi": "Karena itu, kitab ini berisi riwayat-riwayat",
+     "kalimat": 7,
+     "ucap_mulai": 36.907,
+     "lama_ucap": 2.703,
+     "mulai": 36.787,
+     "selesai": 39.49
+    },
+    {
+     "isi": "lengkap dengan *sanadnya*,",
+     "kalimat": 7,
+     "ucap_mulai": 39.61,
+     "lama_ucap": 1.475,
+     "mulai": 39.49,
+     "selesai": 40.965
+    },
+    {
+     "isi": "disusun mengikuti *urutan surat* dalam mushaf.",
+     "kalimat": 7,
+     "ucap_mulai": 41.085,
+     "lama_ucap": 2.703,
+     "mulai": 40.965,
+     "selesai": 44.594
+    },
+    {
+     "isi": "Kitab ini termasuk yang *paling terkenal* di bidangnya,",
+     "kalimat": 8,
+     "ucap_mulai": 44.714,
+     "lama_ucap": 2.944,
+     "mulai": 44.594,
+     "selesai": 47.538
+    },
+    {
+     "isi": "dan banyak dirujuk ulama sesudahnya.",
+     "kalimat": 8,
+     "ucap_mulai": 47.658,
+     "lama_ucap": 2.0,
+     "mulai": 47.538,
+     "selesai": 50.488
+    },
+    {
+     "isi": "Tapi *tidak semua* riwayatnya shahih.",
+     "kalimat": 9,
+     "ucap_mulai": 50.608,
+     "lama_ucap": 2.257,
+     "mulai": 50.488,
+     "selesai": 53.465
+    },
+    {
+     "isi": "Karena itu, di seri ini, setiap kisah",
+     "kalimat": 10,
+     "ucap_mulai": 53.585,
+     "lama_ucap": 2.412,
+     "mulai": 53.465,
+     "selesai": 55.877
+    },
+    {
+     "isi": "kami cocokkan dulu dengan kitab",
+     "kalimat": 10,
+     "ucap_mulai": 55.997,
+     "lama_ucap": 2.021,
+     "mulai": 55.877,
+     "selesai": 57.898
+    },
+    {
+     "isi": "*Shahih Asbabun Nuzul*.",
+     "kalimat": 10,
+     "ucap_mulai": 58.018,
+     "lama_ucap": 1.369,
+     "mulai": 57.898,
+     "selesai": 60.08
+    },
+    {
+     "isi": "Ayatnya kami sampaikan dengan *terjemahan Kemenag*.",
+     "kalimat": 11,
+     "ucap_mulai": 60.2,
+     "lama_ucap": 2.657,
+     "mulai": 60.08,
+     "selesai": 63.534
+    },
+    {
+     "isi": "Simpan video ini,",
+     "kalimat": 12,
+     "ucap_mulai": 63.654,
+     "lama_ucap": 1.191,
+     "mulai": 63.534,
+     "selesai": 65.381
+    },
+    {
+     "isi": "dan bagikan ke orang yang kamu sayang.",
+     "kalimat": 13,
+     "ucap_mulai": 65.501,
+     "lama_ucap": 2.187,
+     "mulai": 65.381,
+     "selesai": 68.388
+    }
+   ]
+  }
+ }
+}
