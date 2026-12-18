@@ -9,7 +9,7 @@ Butuh di public/narasi/safinah-<id>/:
 
 Hasil:
   narasi-lengkap.mp3  judul -> bacaan Arab -> terjemah per poin -> penutup,
-                      jeda antar kalimat dirapatkan supaya video < 59 detik
+                      jeda antar kalimat dirapatkan bila video lebih dari MAKS detik
   src/safinah.json    entri "video" (waktu adegan, waktu kata Arab, waktu poin)
 """
 import json, subprocess, sys
@@ -24,7 +24,7 @@ JEDA_PENUTUP = 0.3   # antara "Simpan video ini," dan "dan bagikan ..."
 ARAB_SEBELUM, ARAB_SESUDAH = 0.45, 0.7
 EKOR = 1.8           # setelah kata terakhir (kartu profil tetap tampil)
 PAD_A, PAD_B = 0.12, 0.18  # potongan suara sedikit melebar dari batas kata
-MAKS = 59.0
+MAKS = 180.0  # batas YouTube Shorts 3 menit (sebelumnya 59 dtk; pemilik akun: lebih dari 1 menit tidak apa-apa)
 
 
 def durasi(f):
