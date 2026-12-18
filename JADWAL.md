@@ -16,3 +16,21 @@ Diperbarui: 18 Des 2026. Video yang sudah tayang **tidak diubah lagi**.
 | 2:143 | tayang | tayang | tayang |
 | 2:144 | tayang | tayang | tayang |
 | 2:158 | belum | belum | belum |
+
+## Urutan tayang yang disepakati (sesuai urutan kitab)
+
+Urutan kitab = urut nomor ayat Al-Baqarah (Al-Wahidi & *Shahih Asbab an-Nuzul*).
+2:143 & 2:144 sudah tayang lebih dulu, jadi dilewati.
+
+1. 2:89 part 3 (menuntaskan kisah)
+2. 2:97 (part 1–3)
+3. 2:104
+4. 2:113
+5. 2:115
+6. 2:125
+7. 2:135
+8. 2:142 (caption part 3 sudah diberi ajakan: "lanjutan kisah kiblat 143 & 144 sudah tayang")
+9. 2:158
+10. Kisah baru berikutnya: 2:187, 2:189, 2:195, … (lanjut urutan kitab)
+
+Tiap kisah diunggah berurutan: Part 1, lalu Part 2, lalu Part 3.

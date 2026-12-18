@@ -203,6 +203,7 @@ Pelajaran dari QS Al-Baqarah: 142:
 ✅ Taat seketika saat perintah datang, seperti sahabat yang berputar di tengah shalat.
 ✅ Tidak goyah oleh cemoohan terhadap perintah Allah.
 
+🎬 Lanjutan kisah kiblat (QS Al-Baqarah 143 & 144) sudah tayang, cek di profil 👆
 Follow supaya tidak ketinggalan kisah berikutnya 🔔
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 📖 Shahih Bukhari, dari Al-Bara' bin 'Azib
@@ -219,6 +220,7 @@ Pelajaran dari QS Al-Baqarah: 142:
 ✅ Taat seketika saat perintah datang, seperti sahabat yang berputar di tengah shalat.
 ✅ Tidak goyah oleh cemoohan terhadap perintah Allah.
 
+🎬 Lanjutan kisah kiblat (QS Al-Baqarah 143 & 144) sudah tayang, cek di profil 👆
 Ikuti halaman ini supaya tidak ketinggalan kisah berikutnya 🔔
 Bagikan ke keluarga & teman, semoga jadi amal jariyah 🤍
 📖 Shahih Bukhari, dari Al-Bara' bin 'Azib
@@ -235,6 +237,7 @@ Kiblat berpindah, tapi yang disembah tetap sama: Allah 🤍 (Part 3/3)
 ✅ Taat seketika saat perintah datang
 ✅ Tak goyah oleh cemoohan
 
+🎬 Lanjutan kisah kiblat (QS Al-Baqarah 143 & 144) sudah tayang, cek di profil 👆
 Follow untuk kisah berikutnya 🔔
 Simpan & bagikan 🤍
 
@@ -253,6 +256,7 @@ Pelajaran dari kisah pindahnya kiblat (QS Al-Baqarah: 142):
 ✅ Taat seketika saat perintah datang.
 ✅ Tidak goyah oleh cemoohan terhadap perintah Allah.
 
+🎬 Lanjutan kisah kiblat (QS Al-Baqarah 143 & 144) sudah tayang, cek di channel 👆
 Subscribe supaya tidak ketinggalan kisah berikutnya 🔔
 
 📖 Sumber kisah: Shahih Bukhari, dari Al-Bara' bin 'Azib
@@ -271,6 +275,7 @@ Kiblat berpindah, tapi yang disembah tetap sama: Allah 🤍
 ✅ Tak goyah oleh cemoohan
 
 (Asbabun Nuzul QS Al-Baqarah: 142)
+🎬 Lanjutan kisah kiblat (QS Al-Baqarah 143 & 144) sudah tayang, cek di profil 👆
 
 #asbabunnuzul
 ```
