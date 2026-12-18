@@ -960,6 +960,53 @@ const AdeganKampungSenja: React.FC<{durasi: number; redup?: boolean}> = ({durasi
   );
 };
 
+// 2:89 P3: para sahabat Anshar bercerita di lapangan kampung saat senja (sosok umum, wajah gelap)
+const AdeganAnsharSenja: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const kedip = (k: number) => 0.5 + 0.12 * Math.sin(f / 11 + k);
+  return (
+    <Panggung latar="kampung-senja" durasi={durasi} redup={redup} zoom={[1.0, 1.06]} titik="50% 60%" geser={[8, -8]}>
+      <Cahaya x={826} y={197} r={150} warna="#FFF6DC" kuat={0.45} />
+      <Cahaya x={126} y={956} r={130} warna="#FFC870" kuat={kedip(0)} />
+      <Cahaya x={668} y={984} r={110} warna="#FFC870" kuat={kedip(3.1)} />
+      <Cahaya x={931} y={998} r={110} warna="#FFC870" kuat={kedip(4.4)} />
+      <TokohUrutan urutan={[{g: {l: MAJELIS, i: 1}, mulai: 0}]} x={140} y={1245} skala={0.44} bicara />
+      <TokohUrutan urutan={[{g: {l: MAJELIS, i: 3}, mulai: 0}]} x={820} y={1245} skala={0.44} goyang={0.7} tunda={20} cermin />
+      <TokohUrutan urutan={[{g: {l: MAJELIS, i: 2}, mulai: 0}]} x={1000} y={1205} skala={0.38} goyang={0.7} tunda={40} cermin />
+      <Butiran jumlah={22} warna="#FFFFFF" atas={60} bawah={600} ukuran={3} />
+    </Panggung>
+  );
+};
+
+// 2:104 P1: warga Anshar bercakap di dekat sumur & kebun kurma (bahasa sehari-hari)
+const AdeganWargaSumur: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="kampung-sumur" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} titik="50% 60%" geser={[-8, 8]}>
+    <Cahaya x={190} y={422} r={420} warna="#FFD58A" kuat={0.5} />
+    <Sinar x={190} y={422} r={640} warna="#FFE9B8" kuat={0.22} />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={560} y={1250} skala={0.47} jangkar="tengah" bicara />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={830} y={1250} skala={0.47} jangkar="tengah" goyang={0.7} />
+    <Butiran jumlah={18} atas={500} bawah={1300} naik />
+  </Panggung>
+);
+
+// 2:142 P2: sebagian orang saat itu berbisik mempertanyakan, di gang kampung
+const AdeganBisikGang: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const tawa: {g: Gambar; mulai: number}[] = [];
+  for (let t = 0, n = 0; t < durasi + 60; n++) {
+    tawa.push({g: {l: BISIK, i: n % 2 === 0 ? 1 : 2}, mulai: t});
+    t += n % 2 === 0 ? 34 : 22;
+  }
+  return (
+    <Panggung latar="kampung-gang" durasi={durasi} redup={redup} zoom={[1.03, 1.1]} titik="50% 60%" geser={[10, -10]}>
+      <Cahaya x={913} y={562} r={420} warna="#FFE2A8" kuat={0.35} />
+      <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={250} y={1235} skala={0.45} jangkar="tengah" goyang={0.5} />
+      <TokohUrutan urutan={[{g: {l: BISIK, i: 0}, mulai: 0}]} x={500} y={1245} skala={0.47} jangkar="tengah" bicara />
+      <TokohUrutan urutan={tawa} x={760} y={1245} skala={0.47} jangkar="tengah" pudar={5} goyang={0.8} />
+      <Butiran jumlah={14} atas={600} bawah={1250} ukuran={4} />
+    </Panggung>
+  );
+};
+
 /* ---------- Adegan kisah QS Al-Baqarah 158 ---------- */
 
 // Bukit Shafa (kiri) & Marwah (kanan) dengan lembah di antaranya; redup = suasana "merasa berat"
@@ -1107,6 +1154,12 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganKampungSumur durasi={durasi} redup={redup} />;
     case 'lukis_kampung_senja':
       return <AdeganKampungSenja durasi={durasi} redup={redup} />;
+    case 'lukis_anshar_senja':
+      return <AdeganAnsharSenja durasi={durasi} redup={redup} />;
+    case 'lukis_warga_sumur':
+      return <AdeganWargaSumur durasi={durasi} redup={redup} />;
+    case 'lukis_bisik_gang':
+      return <AdeganBisikGang durasi={durasi} redup={redup} />;
     case 'lukis_usul_madinah':
       return <AdeganUsulMadinah durasi={durasi} redup={redup} />;
     default:
