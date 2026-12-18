@@ -1,0 +1,347 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Anas bin Malik dari 'Umar bin al-Khaththab: 'Aku bersesuaian dengan Rabbku dalam tiga hal': maqam Ibrahim sebagai tempat shalat (lalu turun ayat ini), ayat hijab, dan QS At-Tahrim 5 (HR Bukhari; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Catatan: entri 2:125 tidak ada di terjemahan Inggris Asbab al-Nuzul al-Wahidi yang kami pakai, jadi sumber yang disebut: Shahih Bukhari. Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah (HR Bukhari dari Ibnu 'Abbas). Shalat dua rakaat di belakang maqam setelah thawaf sambil membaca ayat ini: hadits Jabir (HR Muslim). Adab: Umar (sahabat yang disebut namanya) tidak digambarkan; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 125,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "Anas bin Malik dari 'Umar bin Khattab; Shahih Bukhari",
+ "qari": "",
+ "arab": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "Dan (ingatlah), ketika Kami menjadikan rumah itu (Baitullah) *tempat berkumpul* bagi manusia dan *tempat yang aman*."
+  },
+  {
+   "kata": 6,
+   "isi": "Dan jadikanlah sebahagian *maqam Ibrahim* tempat shalat."
+  },
+  {
+   "kata": 11,
+   "isi": "Dan telah Kami perintahkan kepada Ibrahim dan Ismail:"
+  },
+  {
+   "kata": 15,
+   "isi": "\"Bersihkanlah rumah-Ku untuk orang-orang yang *thawaf*, yang *i'tikaf*, yang *ruku'* dan yang *sujud*\"."
+  }
+ ],
+ "pelajaran": [
+  "Ka'bah tempat berkumpul & aman",
+  "Shalat di belakang Maqam Ibrahim",
+  "Mengusulkan dengan adab"
+ ],
+ "arab_penutup": "وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 40.56,
+   "rekaman": "narasi/asbab-2-125/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_kabah_siang",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 10.37
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_kabah_dibangun",
+     "badge": "KA'BAH",
+     "mulai": 10.37,
+     "selesai": 16.77
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_maqam",
+     "badge": "MAQAM IBRAHIM",
+     "mulai": 16.77,
+     "selesai": 24.31
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_usul_kabah",
+     "badge": "SEBUAH USULAN",
+     "mulai": 24.31,
+     "selesai": 35.6
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Jawaban dari langit",
+     "mulai": 35.6,
+     "selesai": 40.56
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 5.13,
+     "isi": "Usulan seorang sahabat, ternyata *sama* dengan wahyu yang turun.",
+     "lama_ucap": 3.74
+    },
+    {
+     "mulai": 5.13,
+     "selesai": 10.37,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 125*.",
+     "lama_ucap": 4.13
+    },
+    {
+     "mulai": 10.37,
+     "selesai": 16.77,
+     "isi": "Di Makkah ada *Ka'bah*, rumah Allah yang dibangun oleh Nabi *Ibrahim* dan Nabi *Ismail*.",
+     "lama_ucap": 5.35
+    },
+    {
+     "mulai": 16.77,
+     "selesai": 24.31,
+     "isi": "Di dekatnya ada sebuah batu: *Maqam Ibrahim*, tempat Nabi Ibrahim berdiri saat membangun Ka'bah.",
+     "lama_ucap": 6.44
+    },
+    {
+     "mulai": 24.31,
+     "selesai": 29.65,
+     "isi": "Suatu hari, *Umar bin Khattab* berkata kepada Nabi ﷺ:",
+     "lama_ucap": 4.66
+    },
+    {
+     "mulai": 29.65,
+     "selesai": 35.6,
+     "isi": "\"Wahai Rasulullah, bagaimana jika kita jadikan *Maqam Ibrahim* sebagai *tempat shalat*?\"",
+     "lama_ucap": 4.84
+    },
+    {
+     "mulai": 35.6,
+     "selesai": 40.56,
+     "isi": "Lalu, apa jawaban dari langit? Simak di *part 2*.",
+     "lama_ucap": 3.61
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 47.08,
+   "rekaman": "narasi/asbab-2-125/part-2.mp3",
+   "bacaan": {
+    "mulai": 6.76,
+    "selesai": 30.41,
+    "kata": [
+     6.81,
+     8.08,
+     9.35,
+     10.62,
+     11.89,
+     13.15,
+     15.45,
+     16.11,
+     16.78,
+     17.44,
+     18.11,
+     19.93,
+     20.73,
+     21.52,
+     22.32,
+     23.93,
+     24.86,
+     25.78,
+     26.71,
+     27.63,
+     28.56,
+     29.48
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 21,
+    "adegan_mulai": 2.86,
+    "terjemah": [
+     [
+      3.29,
+      5.65
+     ],
+     [
+      6.81,
+      14.42
+     ],
+     [
+      15.45,
+      18.77
+     ],
+     [
+      19.93,
+      23.12
+     ],
+     [
+      23.93,
+      30.41
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_wahyu_turun",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 2.86
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis_kabah_siang",
+     "badge": "QS AL-BAQARAH : 125",
+     "label_kartu": "QS AL-BAQARAH · AYAT 125",
+     "mulai": 2.86,
+     "selesai": 31.49
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_maqam",
+     "badge": "TIGA HAL",
+     "mulai": 31.49,
+     "selesai": 42.37
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_kabah_malam",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 42.37,
+     "selesai": 47.08
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 2.86,
+     "isi": "Maka, turunlah *ayat ini*.",
+     "lama_ucap": 2.06
+    },
+    {
+     "mulai": 3.19,
+     "selesai": 6.71,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.36
+    },
+    {
+     "mulai": 6.71,
+     "selesai": 15.35,
+     "isi": "Dan (ingatlah), ketika Kami menjadikan rumah itu (Baitullah) *tempat berkumpul* bagi manusia dan *tempat yang aman*.",
+     "lama_ucap": 7.61
+    },
+    {
+     "mulai": 15.35,
+     "selesai": 19.83,
+     "isi": "Dan jadikanlah sebahagian *maqam Ibrahim* tempat shalat.",
+     "lama_ucap": 3.32
+    },
+    {
+     "mulai": 19.83,
+     "selesai": 23.83,
+     "isi": "Dan telah Kami perintahkan kepada Ibrahim dan Ismail:",
+     "lama_ucap": 3.19
+    },
+    {
+     "mulai": 23.83,
+     "selesai": 31.01,
+     "isi": "\"Bersihkanlah rumah-Ku untuk orang-orang yang *thawaf*, yang *i'tikaf*, yang *ruku'* dan yang *sujud*\".",
+     "lama_ucap": 6.48
+    },
+    {
+     "mulai": 31.49,
+     "selesai": 38.21,
+     "isi": "Umar berkata: \"Aku bersesuaian dengan Rabbku dalam *tiga hal*.\" Ini salah satunya.",
+     "lama_ucap": 5.76
+    },
+    {
+     "mulai": 38.21,
+     "selesai": 42.37,
+     "isi": "Yang lain, di antaranya, ayat tentang *hijab*.",
+     "lama_ucap": 3.12
+    },
+    {
+     "mulai": 42.37,
+     "selesai": 47.08,
+     "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
+     "lama_ucap": 3.36
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 39.0,
+   "rekaman": "narasi/asbab-2-125/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_kabah_siang",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 5.53
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_maqam",
+     "badge": "QS AL-BAQARAH : 125",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 5.53,
+     "selesai": 27.84,
+     "ceklis_mulai": [
+      5.53,
+      11.69,
+      20.89
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis_kabah_malam",
+     "mulai": 27.84,
+     "selesai": 39.0,
+     "follow_mulai": 33.77
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 5.53,
+     "isi": "Usulan yang baik, disampaikan dengan *adab*, bisa membawa kebaikan.",
+     "lama_ucap": 4.36
+    },
+    {
+     "mulai": 5.53,
+     "selesai": 11.69,
+     "isi": "*Pertama*: Ka'bah dijadikan Allah *tempat berkumpul*, dan *tempat yang aman*.",
+     "lama_ucap": 5.08
+    },
+    {
+     "mulai": 11.69,
+     "selesai": 20.89,
+     "isi": "*Kedua*: Nabi ﷺ shalat *dua rakaat* di belakang Maqam Ibrahim setelah thawaf, sambil membaca ayat ini.",
+     "lama_ucap": 8.12
+    },
+    {
+     "mulai": 20.89,
+     "selesai": 27.84,
+     "isi": "*Ketiga*: menyampaikan usulan kepada yang lebih berilmu, dengan *sopan* dan penuh *hormat*.",
+     "lama_ucap": 6.4
+    },
+    {
+     "mulai": 27.84,
+     "selesai": 33.77,
+     "isi": "Kisah ini diriwayatkan *Anas bin Malik* dari *Umar bin Khattab*, dalam *Shahih Bukhari*.",
+     "lama_ucap": 5.33
+    },
+    {
+     "mulai": 33.77,
+     "selesai": 39.0,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 2.88
+    }
+   ]
+  }
+ ]
+}

@@ -799,6 +799,54 @@ const AdeganLorong: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redu
   );
 };
 
+/* ---------- Adegan kisah QS Al-Baqarah 125 ---------- */
+// Tanpa tokoh: Umar (sahabat yang disebut namanya) tidak digambarkan; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.
+
+// Ka'bah siang menjelang sore, Maqam Ibrahim kecil di kiri depan berpendar
+const AdeganKabahSiang: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  return (
+    <Panggung latar="kabah-siang" durasi={durasi} redup={redup} zoom={[1.0, 1.08]} titik="45% 48%" geser={[-10, 10]}>
+      <Cahaya x={110} y={450} r={300} warna="#FFE2A8" kuat={0.55} />
+      <Cahaya x={272} y={900} r={150} warna="#FFE9B8" kuat={0.45 + 0.1 * Math.sin(f / 18)} />
+      <Burung y={330} dari={20} />
+      <Butiran jumlah={18} atas={600} bawah={1250} />
+    </Panggung>
+  );
+};
+
+// Close-up Maqam Ibrahim: batu dengan bekas telapak kaki, cahaya lembut dari atas
+const AdeganMaqam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  return (
+    <Panggung latar="maqam-ibrahim" durasi={durasi} redup={redup} zoom={[1.0, 1.1]} titik="50% 50%" geser={[0, 0]}>
+      <Cahaya x={540} y={830} r={330} warna="#FFE6B0" kuat={0.32 + 0.08 * Math.sin(f / 16)} />
+      <Butiran jumlah={26} warna="#FFF0CC" atas={300} bawah={1200} ukuran={4} naik />
+    </Panggung>
+  );
+};
+
+// Masa lampau: Ka'bah setengah dibangun, dua cahaya lembut (Nabi Ibrahim & Ismail, tidak digambarkan)
+const AdeganKabahDibangun: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="kabah-dibangun" durasi={durasi} redup={redup} zoom={[1.1, 1.0]} titik="50% 45%" geser={[12, -12]}>
+    <Cahaya x={830} y={465} r={360} warna="#FFE2A8" kuat={0.55} />
+    <Cahaya x={420} y={960} r={170} warna="#FFF3D6" kuat={0.55} denyut={0.12} />
+    <Cahaya x={760} y={990} r={150} warna="#FFF3D6" kuat={0.5} denyut={0.12} />
+    <Butiran jumlah={20} atas={600} bawah={1250} />
+  </Panggung>
+);
+
+// Usulan di dekat Ka'bah: hanya cahaya Nabi ﷺ di halaman; usulan tampil di teks saja
+const AdeganUsulKabah: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="kabah-siang" durasi={durasi} redup={redup} zoom={[1.06, 1.12]} titik="45% 55%" geser={[0, -16]}>
+    <Cahaya x={272} y={900} r={160} warna="#FFE9B8" kuat={0.5} />
+    <Cahaya x={800} y={1060} r={500} warna="#FFD58A" kuat={0.8} denyut={0.06} />
+    <Sinar x={800} y={1060} r={540} warna="#FFE9B8" kuat={0.5} />
+    <Cahaya x={800} y={1060} r={160} warna="#FFFBEA" kuat={0.92} denyut={0.04} />
+    <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
+  </Panggung>
+);
+
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
     case 'lukis_baitul_maqdis':
@@ -865,6 +913,14 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganLorong durasi={durasi} redup={redup} />;
     case 'lukis_kabah_malam':
       return <AdeganKabahMalam durasi={durasi} redup={redup} />;
+    case 'lukis_kabah_siang':
+      return <AdeganKabahSiang durasi={durasi} redup={redup} />;
+    case 'lukis_maqam':
+      return <AdeganMaqam durasi={durasi} redup={redup} />;
+    case 'lukis_kabah_dibangun':
+      return <AdeganKabahDibangun durasi={durasi} redup={redup} />;
+    case 'lukis_usul_kabah':
+      return <AdeganUsulKabah durasi={durasi} redup={redup} />;
     default:
       return null;
   }
