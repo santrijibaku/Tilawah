@@ -122,7 +122,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-pengantar-2: Mengenal Kitab Safinatun Najah (pengantar 2/2)
@@ -239,7 +239,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-01: Rukun Islam
@@ -367,7 +367,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-02: Rukun Iman
@@ -502,7 +502,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-03: Makna Laa Ilaaha Illallah
@@ -602,7 +602,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-04: Tanda-tanda Baligh
@@ -716,7 +716,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-05-1: Syarat Menggunakan Batu untuk Beristinja (bagian 1/3)
@@ -830,7 +830,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-05-2: Syarat Menggunakan Batu untuk Beristinja (bagian 2/3)
@@ -944,7 +944,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-05-3: Syarat Menggunakan Batu untuk Beristinja (bagian 3/3)
@@ -1051,7 +1051,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-06: Rukun Wudhu
@@ -1186,7 +1186,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-07: Niat Wudhu
@@ -1286,7 +1286,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-08-1: Macam-macam Air (bagian 1/2)
@@ -1379,7 +1379,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-08-2: Macam-macam Air (bagian 2/2)
@@ -1472,7 +1472,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-09: Sebab-sebab yang Mewajibkan Mandi
@@ -1607,7 +1607,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-10: Rukun Mandi
@@ -1714,7 +1714,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-11-1: Syarat Sah Wudhu (bagian 1/3)
@@ -1835,7 +1835,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-11-2: Syarat Sah Wudhu (bagian 2/3)
@@ -1949,7 +1949,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-11-3: Syarat Sah Wudhu (bagian 3/3)
@@ -2063,7 +2063,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-12-1: Pembatal Wudhu (bagian 1/4)
@@ -2163,7 +2163,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-12-2: Pembatal Wudhu (bagian 2/4)
@@ -2263,7 +2263,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-12-3: Pembatal Wudhu (bagian 3/4)
@@ -2363,7 +2363,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-12-4: Pembatal Wudhu (bagian 4/4)
@@ -2463,7 +2463,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-13-1: Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats (bagian 1/5)
@@ -2584,7 +2584,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-13-2: Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats (bagian 2/5)
@@ -2719,7 +2719,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-13-3: Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats (bagian 3/5)
@@ -2840,7 +2840,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-13-4: Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats (bagian 4/5)
@@ -2954,7 +2954,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-13-5: Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats (bagian 5/5)
@@ -3068,7 +3068,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-14-1: Kondisi yang Dibolehkan Tayammum (bagian 1/2)
@@ -3182,7 +3182,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-14-2: Kondisi yang Dibolehkan Tayammum (bagian 2/2)
@@ -3317,7 +3317,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-15-1: Syarat-syarat Tayammum (bagian 1/3)
@@ -3438,7 +3438,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-15-2: Syarat-syarat Tayammum (bagian 2/3)
@@ -3552,7 +3552,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-15-3: Syarat-syarat Tayammum (bagian 3/3)
@@ -3666,7 +3666,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-16: Kewajiban dalam Tayammum
@@ -3794,7 +3794,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-17: Pembatal Tayammum
@@ -3908,7 +3908,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-18: Najis yang Bisa Menjadi Suci
@@ -4022,7 +4022,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-19-1: Jenis-jenis Najis (bagian 1/3)
@@ -4122,7 +4122,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-19-2: Jenis-jenis Najis (bagian 2/3)
@@ -4222,7 +4222,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-19-3: Jenis-jenis Najis (bagian 3/3)
@@ -4322,7 +4322,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-20-1: Cara Mensucikan Najis (bagian 1/3)
@@ -4422,7 +4422,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-20-2: Cara Mensucikan Najis (bagian 2/3)
@@ -4522,7 +4522,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-20-3: Cara Mensucikan Najis (bagian 3/3)
@@ -4622,7 +4622,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-21-1: Darah Haid (bagian 1/3)
@@ -4715,7 +4715,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-21-2: Darah Haid (bagian 2/3)
@@ -4808,7 +4808,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-21-3: Darah Haid (bagian 3/3)
@@ -4901,7 +4901,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-22: Udzur Shalat
@@ -5008,7 +5008,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-23-1: Syarat Sah Shalat (bagian 1/5)
@@ -5129,7 +5129,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-23-2: Syarat Sah Shalat (bagian 2/5)
@@ -5250,7 +5250,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-23-3: Hadats Besar dan Hadats Kecil (bagian 3/5)
@@ -5350,7 +5350,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-23-4: Batasan Aurat Laki-laki dan Wanita (bagian 4/5)
@@ -5457,7 +5457,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-23-5: Batasan Aurat Laki-laki dan Wanita (bagian 5/5)
@@ -5564,7 +5564,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-24-1: Rukun-rukun Shalat (bagian 1/4)
@@ -5692,7 +5692,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-24-2: Rukun-rukun Shalat (bagian 2/4)
@@ -5813,7 +5813,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-24-3: Rukun-rukun Shalat (bagian 3/4)
@@ -5934,7 +5934,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-24-4: Rukun-rukun Shalat (bagian 4/4)
@@ -6055,7 +6055,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-25-1: Tata Cara Niat (bagian 1/4)
@@ -6155,7 +6155,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-25-2: Tata Cara Niat (bagian 2/4)
@@ -6255,7 +6255,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-25-3: Tata Cara Niat (bagian 3/4)
@@ -6355,7 +6355,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-25-4: Tata Cara Niat (bagian 4/4)
@@ -6448,7 +6448,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-26-1: Syarat Takbiratul Ihram (bagian 1/5)
@@ -6569,7 +6569,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-26-2: Syarat Takbiratul Ihram (bagian 2/5)
@@ -6690,7 +6690,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-26-3: Syarat Takbiratul Ihram (bagian 3/5)
@@ -6797,7 +6797,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-26-4: Syarat Takbiratul Ihram (bagian 4/5)
@@ -6911,7 +6911,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-26-5: Syarat Takbiratul Ihram (bagian 5/5)
@@ -7025,7 +7025,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-27-1: Syarat Sah Membaca Surat Al Fatihah (bagian 1/4)
@@ -7146,7 +7146,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-27-2: Syarat Sah Membaca Surat Al Fatihah (bagian 2/4)
@@ -7253,7 +7253,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-27-3: Syarat Sah Membaca Surat Al Fatihah (bagian 3/4)
@@ -7360,7 +7360,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-27-4: Syarat Sah Membaca Surat Al Fatihah (bagian 4/4)
@@ -7467,7 +7467,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-28-1: Tasydid pada Surat Al Fatihah (bagian 1/4)
@@ -7588,7 +7588,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-28-2: Tasydid pada Surat Al Fatihah (bagian 2/4)
@@ -7709,7 +7709,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-28-3: Tasydid pada Surat Al Fatihah (bagian 3/4)
@@ -7823,7 +7823,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-28-4: Tasydid pada Surat Al Fatihah (bagian 4/4)
@@ -7930,7 +7930,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-29: Kapan Kita Mengangkat Tangan dalam Shalat?
@@ -8051,7 +8051,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-30-1: Syarat Sah Sujud (bagian 1/3)
@@ -8172,7 +8172,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-30-2: Syarat Sah Sujud (bagian 2/3)
@@ -8286,7 +8286,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-30-3: Penutup: Anggota Sujud (bagian 3/3)
@@ -8407,7 +8407,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-31-1: Tasydid pada Tasyahhud Akhir (bagian 1/5)
@@ -8507,7 +8507,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-31-2: Tasydid pada Tasyahhud Akhir (bagian 2/5)
@@ -8621,7 +8621,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-31-3: Tasydid pada Tasyahhud Akhir (bagian 3/5)
@@ -8728,7 +8728,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-31-4: Tasydid pada Tasyahhud Akhir (bagian 4/5)
@@ -8835,7 +8835,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-31-5: Tasydid pada Tasyahhud Akhir (bagian 5/5)
@@ -8942,7 +8942,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-32: Tasydid pada Ucapan Shalawat pada Tasyahhud
@@ -9056,7 +9056,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-33: Lafal Salam pada Tasyahhud Akhir
@@ -9149,7 +9149,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-34-1: Waktu-waktu Shalat Wajib (bagian 1/5)
@@ -9249,7 +9249,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-34-2: Waktu-waktu Shalat Wajib (bagian 2/5)
@@ -9349,7 +9349,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-34-3: Waktu-waktu Shalat Wajib (bagian 3/5)
@@ -9449,7 +9449,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-34-4: Waktu-waktu Shalat Wajib (bagian 4/5)
@@ -9556,7 +9556,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-34-5: Warna Mega (Syafaq) (bagian 5/5)
@@ -9656,7 +9656,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-35-1: Waktu-waktu yang Tidak Diperbolehkan untuk Shalat (bagian 1/3)
@@ -9756,7 +9756,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-35-2: Waktu-waktu yang Tidak Diperbolehkan untuk Shalat (bagian 2/3)
@@ -9863,7 +9863,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-35-3: Waktu-waktu yang Tidak Diperbolehkan untuk Shalat (bagian 3/3)
@@ -9970,7 +9970,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-36-1: Waktu-waktu Jeda saat Shalat (bagian 1/2)
@@ -10084,7 +10084,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-36-2: Waktu-waktu Jeda saat Shalat (bagian 2/2)
@@ -10198,7 +10198,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-37-1: Rukun Shalat yang Diharuskan Thuma’ninah (bagian 1/2)
@@ -10319,7 +10319,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-37-2: Rukun Shalat yang Diharuskan Thuma’ninah (bagian 2/2)
@@ -10412,7 +10412,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-38-1: Sebab-sebab yang Mengharuskan Sujud Sahwi (bagian 1/2)
@@ -10519,7 +10519,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-38-2: Sebab-sebab yang Mengharuskan Sujud Sahwi (bagian 2/2)
@@ -10626,7 +10626,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-39-1: Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh (bagian 1/2)
@@ -10747,7 +10747,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-39-2: Perbuatan dalam Shalat yang Termasuk Sunnah Ab’adh (bagian 2/2)
@@ -10861,7 +10861,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-40-1: Pembatal Shalat (bagian 1/5)
@@ -10975,7 +10975,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-40-2: Pembatal Shalat (bagian 2/5)
@@ -11089,7 +11089,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-40-3: Pembatal Shalat (bagian 3/5)
@@ -11203,7 +11203,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-40-4: Pembatal Shalat (bagian 4/5)
@@ -11317,7 +11317,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-40-5: Pembatal Shalat (bagian 5/5)
@@ -11424,7 +11424,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-41: Kapan Diwajibkan Berniat sebagai Imam Shalat?
@@ -11545,7 +11545,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-42-1: Syarat Makmum Mengikuti Imam (bagian 1/4)
@@ -11659,7 +11659,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-42-2: Syarat Makmum Mengikuti Imam (bagian 2/4)
@@ -11773,7 +11773,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-42-3: Syarat Makmum Mengikuti Imam (bagian 3/4)
@@ -11887,7 +11887,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-42-4: Syarat Makmum Mengikuti Imam (bagian 4/4)
@@ -11994,7 +11994,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-43-1: Model Berjamaah yang Sah dan Tidak Sah (bagian 1/2)
@@ -12122,7 +12122,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-43-2: Model Berjamaah yang Sah dan Tidak Sah (bagian 2/2)
@@ -12243,7 +12243,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-44: Syarat Sah Jamak Taqdim
@@ -12364,7 +12364,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-45: Syarat Sah Jamak Ta’khir
@@ -12471,7 +12471,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-46-1: Syarat Meng-qashar (Meringkas) Shalat (bagian 1/2)
@@ -12592,7 +12592,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-46-2: Syarat Meng-qashar (Meringkas) Shalat (bagian 2/2)
@@ -12706,7 +12706,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-47-1: Syarat Sah Shalat Jum’at (bagian 1/3)
@@ -12813,7 +12813,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-47-2: Syarat Sah Shalat Jum’at (bagian 2/3)
@@ -12920,7 +12920,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-47-3: Syarat Sah Shalat Jum’at (bagian 3/3)
@@ -13027,7 +13027,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-48-1: Rukun Khutbah Jum’at (bagian 1/2)
@@ -13141,7 +13141,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-48-2: Rukun Khutbah Jum’at (bagian 2/2)
@@ -13248,7 +13248,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-49-1: Syarat Sah Khutbah Jum’at (bagian 1/3)
@@ -13369,7 +13369,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-49-2: Syarat Sah Khutbah Jum’at (bagian 2/3)
@@ -13483,7 +13483,7 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```
 
 ## Video safinah-49-3: Syarat Sah Khutbah Jum’at (bagian 3/3)
@@ -13597,5 +13597,5 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
 ```

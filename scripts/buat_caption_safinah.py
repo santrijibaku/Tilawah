@@ -204,7 +204,7 @@ for v in data:
           f"• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak\n"
           f"• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi\n"
           f"• Kategori         → Pendidikan;  Bahasa video → Indonesia\n"
-          f"• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan")
+          f"• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md")
 
     blok = (f"## Video safinah-{vid}: {v['judul']}{bagian}\n\n"
             f"### Instagram\n```\n{ig}\n```\n\n### Facebook\n```\n{fb}\n```\n\n"

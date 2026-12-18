@@ -108,4 +108,4 @@ PENGATURAN UPLOAD:
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
 • Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
+• Visibilitas      → Jadwalkan sesuai jadwal/safinah-jadwal-tayang.md
