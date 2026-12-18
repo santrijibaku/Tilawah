@@ -836,13 +836,13 @@ const AdeganKabahDibangun: React.FC<{durasi: number; redup?: boolean}> = ({duras
   </Panggung>
 );
 
-// Usulan di dekat Ka'bah: hanya cahaya Nabi ﷺ di halaman; usulan tampil di teks saja
-const AdeganUsulKabah: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
-  <Panggung latar="kabah-siang" durasi={durasi} redup={redup} zoom={[1.06, 1.12]} titik="45% 55%" geser={[0, -16]}>
-    <Cahaya x={272} y={900} r={160} warna="#FFE9B8" kuat={0.5} />
-    <Cahaya x={800} y={1060} r={500} warna="#FFD58A" kuat={0.8} denyut={0.06} />
-    <Sinar x={800} y={1060} r={540} warna="#FFE9B8" kuat={0.5} />
-    <Cahaya x={800} y={1060} r={160} warna="#FFFBEA" kuat={0.92} denyut={0.04} />
+// Usulan Umar: riwayat tidak menyebut tempatnya; Al-Baqarah turun di Madinah, jadi latar masjid Madinah.
+// Hanya cahaya Nabi ﷺ; Umar tidak digambarkan, usulannya tampil di teks saja.
+const AdeganUsulMadinah: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} geser={[-10, 10]}>
+    <Cahaya x={180} y={1000} r={520} warna="#FFD58A" kuat={0.9} denyut={0.06} />
+    <Sinar x={180} y={1000} r={560} warna="#FFE9B8" kuat={0.55} />
+    <Cahaya x={180} y={1000} r={170} warna="#FFFBEA" kuat={0.95} denyut={0.04} />
     <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
   </Panggung>
 );
@@ -919,8 +919,8 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganMaqam durasi={durasi} redup={redup} />;
     case 'lukis_kabah_dibangun':
       return <AdeganKabahDibangun durasi={durasi} redup={redup} />;
-    case 'lukis_usul_kabah':
-      return <AdeganUsulKabah durasi={durasi} redup={redup} />;
+    case 'lukis_usul_madinah':
+      return <AdeganUsulMadinah durasi={durasi} redup={redup} />;
     default:
       return null;
   }

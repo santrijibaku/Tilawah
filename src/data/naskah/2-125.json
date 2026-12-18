@@ -1,5 +1,5 @@
 {
- "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Anas bin Malik dari 'Umar bin al-Khaththab: 'Aku bersesuaian dengan Rabbku dalam tiga hal': maqam Ibrahim sebagai tempat shalat (lalu turun ayat ini), ayat hijab, dan QS At-Tahrim 5 (HR Bukhari; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Catatan: entri 2:125 tidak ada di terjemahan Inggris Asbab al-Nuzul al-Wahidi yang kami pakai, jadi sumber yang disebut: Shahih Bukhari. Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah (HR Bukhari dari Ibnu 'Abbas). Shalat dua rakaat di belakang maqam setelah thawaf sambil membaca ayat ini: hadits Jabir (HR Muslim). Adab: Umar (sahabat yang disebut namanya) tidak digambarkan; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.",
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Anas bin Malik dari 'Umar bin al-Khaththab: 'Aku bersesuaian dengan Rabbku dalam tiga hal': maqam Ibrahim sebagai tempat shalat (lalu turun ayat ini), ayat hijab, dan QS At-Tahrim 5 (HR Bukhari; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Catatan: entri 2:125 tidak ada di terjemahan Inggris Asbab al-Nuzul al-Wahidi yang kami pakai, jadi sumber yang disebut: Shahih Bukhari. Riwayat menyebut yang turun: 'wattakhidzu min maqami Ibrahima mushalla' (bagian dari ayat 125), maka narasi: 'turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini'. Tempat percakapan tidak disebut riwayat; latar masjid Madinah karena Al-Baqarah surah Madaniyyah. Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah (HR Bukhari no. 3364 dari Ibnu 'Abbas). Setelah thawaf Nabi ﷺ menuju Maqam Ibrahim, membaca ayat ini, lalu shalat dua rakaat dengan maqam di antara beliau dan Ka'bah (HR Muslim no. 1218 dari Jabir). Adab: Umar (sahabat yang disebut namanya) tidak digambarkan; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.",
  "perlu_diperiksa": true,
  "surah": 2,
  "ayat": 125,
@@ -34,7 +34,7 @@
     {"jenis": "pembuka", "dari": 0, "latar": "lukis_kabah_siang", "badge": "ASBABUN NUZUL · PART 1"},
     {"jenis": "ilustrasi", "dari": 2, "latar": "lukis_kabah_dibangun", "badge": "KA'BAH"},
     {"jenis": "ilustrasi", "dari": 3, "latar": "lukis_maqam", "badge": "MAQAM IBRAHIM"},
-    {"jenis": "ilustrasi", "dari": 4, "latar": "lukis_usul_kabah", "badge": "SEBUAH USULAN"},
+    {"jenis": "ilustrasi", "dari": 4, "latar": "lukis_usul_madinah", "badge": "SEBUAH USULAN"},
     {"jenis": "bersambung", "dari": 6, "latar": "lukis_wahyu_turun", "badge": "ASBABUN NUZUL · PART 1", "judul": "PART 2", "isi": "Jawaban dari langit"}
    ]
   },
@@ -45,7 +45,7 @@
    "bacaan_kata": [0, 21],
    "ekor": 1.2,
    "kalimat": [
-    "Maka, turunlah *ayat ini*.",
+    "Maka, turunlah firman Allah tentang *Maqam Ibrahim*, dalam ayat ini.",
     "Umar berkata: \"Aku bersesuaian dengan Rabbku dalam *tiga hal*.\" Ini salah satunya.",
     "Yang lain, di antaranya, ayat tentang *hijab*.",
     "Apa pelajarannya untuk kita? Simak di *part 3*."
@@ -64,7 +64,7 @@
    "kalimat": [
     "Usulan yang baik, disampaikan dengan *adab*, bisa membawa kebaikan.",
     "*Pertama*: Ka'bah dijadikan Allah *tempat berkumpul*, dan *tempat yang aman*.",
-    "*Kedua*: Nabi ﷺ shalat *dua rakaat* di belakang Maqam Ibrahim setelah thawaf, sambil membaca ayat ini.",
+    "*Kedua*: setelah thawaf, Nabi ﷺ *membaca ayat ini*, lalu shalat *dua rakaat* di belakang Maqam Ibrahim.",
     "*Ketiga*: menyampaikan usulan kepada yang lebih berilmu, dengan *sopan* dan penuh *hormat*.",
     "Kisah ini diriwayatkan *Anas bin Malik* dari *Umar bin Khattab*, dalam *Shahih Bukhari*.",
     "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."

@@ -1,5 +1,5 @@
 {
- "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Anas bin Malik dari 'Umar bin al-Khaththab: 'Aku bersesuaian dengan Rabbku dalam tiga hal': maqam Ibrahim sebagai tempat shalat (lalu turun ayat ini), ayat hijab, dan QS At-Tahrim 5 (HR Bukhari; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Catatan: entri 2:125 tidak ada di terjemahan Inggris Asbab al-Nuzul al-Wahidi yang kami pakai, jadi sumber yang disebut: Shahih Bukhari. Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah (HR Bukhari dari Ibnu 'Abbas). Shalat dua rakaat di belakang maqam setelah thawaf sambil membaca ayat ini: hadits Jabir (HR Muslim). Adab: Umar (sahabat yang disebut namanya) tidak digambarkan; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.",
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Anas bin Malik dari 'Umar bin al-Khaththab: 'Aku bersesuaian dengan Rabbku dalam tiga hal': maqam Ibrahim sebagai tempat shalat (lalu turun ayat ini), ayat hijab, dan QS At-Tahrim 5 (HR Bukhari; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Catatan: entri 2:125 tidak ada di terjemahan Inggris Asbab al-Nuzul al-Wahidi yang kami pakai, jadi sumber yang disebut: Shahih Bukhari. Riwayat menyebut yang turun: 'wattakhidzu min maqami Ibrahima mushalla' (bagian dari ayat 125), maka narasi: 'turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini'. Tempat percakapan tidak disebut riwayat; latar masjid Madinah karena Al-Baqarah surah Madaniyyah. Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah (HR Bukhari no. 3364 dari Ibnu 'Abbas). Setelah thawaf Nabi ﷺ menuju Maqam Ibrahim, membaca ayat ini, lalu shalat dua rakaat dengan maqam di antara beliau dan Ka'bah (HR Muslim no. 1218 dari Jabir). Adab: Umar (sahabat yang disebut namanya) tidak digambarkan; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.",
  "perlu_diperiksa": true,
  "surah": 2,
  "ayat": 125,
@@ -63,7 +63,7 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_usul_kabah",
+     "latar": "lukis_usul_madinah",
      "badge": "SEBUAH USULAN",
      "mulai": 24.31,
      "selesai": 35.6
@@ -125,58 +125,58 @@
   },
   {
    "nomor": 2,
-   "durasi": 47.08,
+   "durasi": 49.2,
    "rekaman": "narasi/asbab-2-125/part-2.mp3",
    "bacaan": {
-    "mulai": 6.76,
-    "selesai": 30.41,
+    "mulai": 9.23,
+    "selesai": 32.88,
     "kata": [
-     6.81,
-     8.08,
-     9.35,
-     10.62,
-     11.89,
-     13.15,
-     15.45,
-     16.11,
-     16.78,
-     17.44,
-     18.11,
-     19.93,
-     20.73,
-     21.52,
-     22.32,
-     23.93,
-     24.86,
-     25.78,
-     26.71,
-     27.63,
-     28.56,
-     29.48
+     9.28,
+     10.55,
+     11.82,
+     13.09,
+     14.36,
+     15.62,
+     17.92,
+     18.58,
+     19.25,
+     19.91,
+     20.58,
+     22.4,
+     23.2,
+     23.99,
+     24.79,
+     26.4,
+     27.33,
+     28.25,
+     29.18,
+     30.1,
+     31.03,
+     31.95
     ],
     "dari_kata": 0,
     "sampai_kata": 21,
-    "adegan_mulai": 2.86,
+    "adegan_mulai": 5.33,
     "terjemah": [
      [
-      3.29,
-      5.65
+      5.76,
+      8.12
      ],
      [
-      6.81,
-      14.42
+      9.28,
+      16.89
      ],
      [
-      15.45,
-      18.77
+      17.92,
+      21.24
      ],
      [
-      19.93,
-      23.12
+      22.4,
+      25.59
      ],
      [
-      23.93,
-      30.41
+      26.4,
+      32.88
      ]
     ]
    },
@@ -186,22 +186,22 @@
      "latar": "lukis_wahyu_turun",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
-     "selesai": 2.86
+     "selesai": 5.33
     },
     {
      "jenis": "ayat",
      "latar": "lukis_kabah_siang",
      "badge": "QS AL-BAQARAH : 125",
      "label_kartu": "QS AL-BAQARAH · AYAT 125",
-     "mulai": 2.86,
-     "selesai": 31.49
+     "mulai": 5.33,
+     "selesai": 33.67
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_maqam",
      "badge": "TIGA HAL",
-     "mulai": 31.49,
-     "selesai": 42.37
+     "mulai": 33.67,
+     "selesai": 44.55
     },
     {
      "jenis": "bersambung",
@@ -209,70 +209,70 @@
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
-     "mulai": 42.37,
-     "selesai": 47.08
+     "mulai": 44.55,
+     "selesai": 49.2
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 2.86,
-     "isi": "Maka, turunlah *ayat ini*.",
-     "lama_ucap": 2.06
+     "selesai": 5.33,
+     "isi": "Maka, turunlah firman Allah tentang *Maqam Ibrahim*, dalam ayat ini.",
+     "lama_ucap": 4.61
     },
     {
-     "mulai": 3.19,
-     "selesai": 6.71,
+     "mulai": 5.66,
+     "selesai": 9.18,
      "isi": "Allah berfirman, yang artinya:",
      "lama_ucap": 2.36
     },
     {
-     "mulai": 6.71,
-     "selesai": 15.35,
+     "mulai": 9.18,
+     "selesai": 17.82,
      "isi": "Dan (ingatlah), ketika Kami menjadikan rumah itu (Baitullah) *tempat berkumpul* bagi manusia dan *tempat yang aman*.",
      "lama_ucap": 7.61
     },
     {
-     "mulai": 15.35,
-     "selesai": 19.83,
+     "mulai": 17.82,
+     "selesai": 22.3,
      "isi": "Dan jadikanlah sebahagian *maqam Ibrahim* tempat shalat.",
      "lama_ucap": 3.32
     },
     {
-     "mulai": 19.83,
-     "selesai": 23.83,
+     "mulai": 22.3,
+     "selesai": 26.3,
      "isi": "Dan telah Kami perintahkan kepada Ibrahim dan Ismail:",
      "lama_ucap": 3.19
     },
     {
-     "mulai": 23.83,
-     "selesai": 31.01,
+     "mulai": 26.3,
+     "selesai": 33.48,
      "isi": "\"Bersihkanlah rumah-Ku untuk orang-orang yang *thawaf*, yang *i'tikaf*, yang *ruku'* dan yang *sujud*\".",
      "lama_ucap": 6.48
     },
     {
-     "mulai": 31.49,
-     "selesai": 38.21,
+     "mulai": 33.67,
+     "selesai": 40.39,
      "isi": "Umar berkata: \"Aku bersesuaian dengan Rabbku dalam *tiga hal*.\" Ini salah satunya.",
      "lama_ucap": 5.76
     },
     {
-     "mulai": 38.21,
-     "selesai": 42.37,
+     "mulai": 40.39,
+     "selesai": 44.55,
      "isi": "Yang lain, di antaranya, ayat tentang *hijab*.",
      "lama_ucap": 3.12
     },
     {
-     "mulai": 42.37,
-     "selesai": 47.08,
+     "mulai": 44.55,
+     "selesai": 49.2,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
-     "lama_ucap": 3.36
+     "lama_ucap": 3.3
     }
    ]
   },
   {
    "nomor": 3,
-   "durasi": 39.0,
+   "durasi": 38.65,
    "rekaman": "narasi/asbab-2-125/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -289,19 +289,19 @@
      "badge": "QS AL-BAQARAH : 125",
      "label_kartu": "TIGA PELAJARAN",
      "mulai": 5.53,
-     "selesai": 27.84,
+     "selesai": 27.56,
      "ceklis_mulai": [
       5.53,
-      11.69,
-      20.89
+      11.52,
+      20.61
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_kabah_malam",
-     "mulai": 27.84,
-     "selesai": 39.0,
-     "follow_mulai": 33.77
+     "mulai": 27.56,
+     "selesai": 38.65,
+     "follow_mulai": 33.49
     }
    ],
    "teks": [
@@ -313,33 +313,33 @@
     },
     {
      "mulai": 5.53,
-     "selesai": 11.69,
+     "selesai": 11.52,
      "isi": "*Pertama*: Ka'bah dijadikan Allah *tempat berkumpul*, dan *tempat yang aman*.",
      "lama_ucap": 5.08
     },
     {
-     "mulai": 11.69,
-     "selesai": 20.89,
-     "isi": "*Kedua*: Nabi ﷺ shalat *dua rakaat* di belakang Maqam Ibrahim setelah thawaf, sambil membaca ayat ini.",
-     "lama_ucap": 8.12
+     "mulai": 11.52,
+     "selesai": 20.61,
+     "isi": "*Kedua*: setelah thawaf, Nabi ﷺ *membaca ayat ini*, lalu shalat *dua rakaat* di belakang Maqam Ibrahim.",
+     "lama_ucap": 8.25
     },
     {
-     "mulai": 20.89,
-     "selesai": 27.84,
+     "mulai": 20.61,
+     "selesai": 27.56,
      "isi": "*Ketiga*: menyampaikan usulan kepada yang lebih berilmu, dengan *sopan* dan penuh *hormat*.",
      "lama_ucap": 6.4
     },
     {
-     "mulai": 27.84,
-     "selesai": 33.77,
+     "mulai": 27.56,
+     "selesai": 33.49,
      "isi": "Kisah ini diriwayatkan *Anas bin Malik* dari *Umar bin Khattab*, dalam *Shahih Bukhari*.",
      "lama_ucap": 5.33
     },
     {
-     "mulai": 33.77,
-     "selesai": 39.0,
+     "mulai": 33.49,
+     "selesai": 38.65,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 2.88
+     "lama_ucap": 2.81
     }
    ]
   }

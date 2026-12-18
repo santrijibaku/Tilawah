@@ -11,7 +11,14 @@ Catatan:
   (HR Bukhari; lihat *Shahih Asbab al-Nuzul*, Ibrahim Muhammad al-'Ali.)
 - Ayat ini TIDAK ada di terjemahan *Asbab al-Nuzul* al-Wahidi yang kami pakai. Karena itu sumber yang disebut di video
   dan caption adalah Shahih Bukhari, bukan al-Wahidi.
-- Nabi ﷺ shalat dua rakaat di belakang Maqam Ibrahim setelah thawaf sambil membaca ayat ini: hadits Jabir (HR Muslim).
+- Yang turun menurut riwayat: "Dan jadikanlah sebahagian maqam Ibrahim tempat shalat" (bagian dari ayat 125). Karena itu
+  narasi berbunyi "turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini", lalu ayat 125 dibacakan lengkap.
+- Riwayat tidak menyebut di mana Umar menyampaikan usulannya. Surah Al-Baqarah turun di Madinah, jadi adegan usulan
+  berlatar masjid Madinah (tanpa tokoh, hanya cahaya Nabi ﷺ); narasi tidak menyebut tempat.
+- Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah: HR Bukhari no. 3364 (Ibnu 'Abbas).
+- Setelah thawaf, Nabi ﷺ menuju Maqam Ibrahim, membaca "Wattakhidzu min maqami Ibrahima mushalla", lalu shalat dua
+  rakaat dengan maqam di antara beliau dan Ka'bah: HR Muslim no. 1218 (Jabir, haji wada').
+- Riwayat Umar: HR Bukhari no. 402 dan 4483. Dalam versi lain, hal ketiga adalah QS At-Taubah: 84.
 - Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.
 
 Video: ilustrasi lukis, kartu ayat dibacakan terjemahnya oleh narator (tanpa murattal).
@@ -24,7 +31,7 @@ Urutan unggah: Part 1, lalu Part 2, lalu Part 3. Lanjutan seri sesuai urutan kit
 
 ---
 
-## Part 1: Sebuah usulan di dekat Ka'bah 🕋
+## Part 1: Sebuah usulan untuk Rasulullah ﷺ 🕋
 
 File video: `out/asbab-2-125-part-1.mp4`
 
@@ -115,7 +122,7 @@ File video: `out/asbab-2-125-part-2.mp4`
 ```
 "Dan jadikanlah sebahagian maqam Ibrahim tempat shalat" ✨ (Part 2/3)
 
-Maka, Allah menurunkan ayat ini:
+Maka, turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini:
 
 وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ
 
@@ -136,7 +143,7 @@ Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 ```
 "Dan jadikanlah sebahagian maqam Ibrahim tempat shalat" ✨ (Part 2/3)
 
-Maka, Allah menurunkan ayat ini:
+Maka, turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini:
 
 وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ
 
@@ -171,7 +178,7 @@ Jadikan Maqam Ibrahim Tempat Shalat | Al-Baqarah 125 (Part 2) #Shorts
 ```
 Deskripsi:
 ```
-Setelah usulan Umar bin Khattab, turunlah QS Al-Baqarah ayat 125:
+Setelah usulan Umar bin Khattab, turunlah firman Allah tentang Maqam Ibrahim, dalam QS Al-Baqarah ayat 125:
 
 "Dan (ingatlah), ketika Kami menjadikan rumah itu (Baitullah) tempat berkumpul bagi manusia dan tempat yang aman. Dan jadikanlah sebahagian maqam Ibrahim tempat shalat. Dan telah Kami perintahkan kepada Ibrahim dan Ismail: "Bersihkanlah rumah-Ku untuk orang-orang yang thawaf, yang i'tikaf, yang ruku' dan yang sujud"." (terjemah Kemenag RI)
 
@@ -209,7 +216,7 @@ Usulan yang baik, disampaikan dengan adab, bisa membawa kebaikan 🤍 (Part 3/3)
 
 Pelajaran dari QS Al-Baqarah: 125:
 ✅ Ka'bah dijadikan Allah tempat berkumpul dan tempat yang aman.
-✅ Nabi ﷺ shalat dua rakaat di belakang Maqam Ibrahim setelah thawaf, sambil membaca ayat ini.
+✅ Setelah thawaf, Nabi ﷺ membaca ayat ini, lalu shalat dua rakaat di belakang Maqam Ibrahim.
 ✅ Menyampaikan usulan kepada yang lebih berilmu, dengan sopan dan penuh hormat.
 
 Follow supaya tidak ketinggalan kisah berikutnya 🔔
@@ -225,7 +232,7 @@ Usulan yang baik, disampaikan dengan adab, bisa membawa kebaikan 🤍 (Part 3/3)
 
 Pelajaran dari QS Al-Baqarah: 125:
 ✅ Ka'bah dijadikan Allah tempat berkumpul dan tempat yang aman.
-✅ Nabi ﷺ shalat dua rakaat di belakang Maqam Ibrahim setelah thawaf, sambil membaca ayat ini.
+✅ Setelah thawaf, Nabi ﷺ membaca ayat ini, lalu shalat dua rakaat di belakang Maqam Ibrahim.
 ✅ Menyampaikan usulan kepada yang lebih berilmu, dengan sopan dan penuh hormat.
 
 Ikuti halaman ini supaya tidak ketinggalan kisah berikutnya 🔔
@@ -261,7 +268,7 @@ Usulan yang baik, disampaikan dengan adab, bisa membawa kebaikan.
 
 Pelajaran dari QS Al-Baqarah: 125:
 ✅ Ka'bah dijadikan Allah tempat berkumpul dan tempat yang aman.
-✅ Nabi ﷺ shalat dua rakaat di belakang Maqam Ibrahim setelah thawaf, sambil membaca ayat ini.
+✅ Setelah thawaf, Nabi ﷺ membaca ayat ini, lalu shalat dua rakaat di belakang Maqam Ibrahim.
 ✅ Menyampaikan usulan kepada yang lebih berilmu, dengan sopan dan penuh hormat.
 
 Subscribe supaya tidak ketinggalan kisah berikutnya 🔔
