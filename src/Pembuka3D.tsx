@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Freeze, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {SERIF_FONT, loadFonts} from './fonts';
 import {Badge, LogoLangit, Merek} from './HadistShorts';
 import teks from '../public/tokoh/pembuka-3d.json';
@@ -63,9 +63,8 @@ export const Pembuka3D: React.FC = () => {
         <OffthreadVideo src={staticFile(KLIP[1].file)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom(fA)})`}} />
       </Sequence>
       <Sequence from={akhir}>
-        <Freeze frame={fB - 2}>
-          <OffthreadVideo src={staticFile(KLIP[1].file)} muted style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom(fA)})`}} />
-        </Freeze>
+        {/* frame terakhir asli klip ke-2 (Freeze pada OffthreadVideo mengambil pose yang salah) */}
+        <Img src={staticFile('tokoh/akhir-kanan.png')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom(fA)})`}} />
       </Sequence>
       <Sequence durationInFrames={akhir + 4}><Subtitle /></Sequence>
       <Badge isi="KISAH DALAM HADIST" />
