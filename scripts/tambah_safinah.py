@@ -33,6 +33,61 @@ JEDA_PENGANTAR = 1.2
 def durasi(f):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]))
 
+LANGKAH = 0.01      # resolusi peta sunyi (detik)
+AMBANG_DB = -58.0   # di bawah ini dianggap sunyi (dBFS)
+
+
+def peta_sunyi(f):
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.int16).astype(float) / 32768
+    n = int(16000 * LANGKAH)
+    m = len(x) // n
+    rms = np.sqrt((x[: m * n].reshape(m, n) ** 2).mean(axis=1)) + 1e-9
+    return list(20 * np.log10(rms) < AMBANG_DB)
+
+
+def _idx(t, sunyi):
+    return min(max(int(round(t / LANGKAH)), 0), len(sunyi) - 1)
+
+
+def awal_suara(sunyi, t, cari=0.6):
+    """Mundur dari t sampai ketemu sunyi: awal suara yang sebenarnya."""
+    i, batas = _idx(t, sunyi), _idx(t - cari, sunyi)
+    while i > batas and not sunyi[i - 1]:
+        i -= 1
+    return i * LANGKAH
+
+
+def akhir_suara(sunyi, t, cari=0.6):
+    i, batas = _idx(t, sunyi), _idx(t + cari, sunyi)
+    while i < batas and not sunyi[i]:
+        i += 1
+    return i * LANGKAH
+
+
+def potong_jeda(sunyi, selesai, mulai_berikut):
+    """(akhir potongan ini, awal potongan berikut) di dalam jeda sunyi terpanjang di antara dua kalimat."""
+    lo, hi = _idx(min(selesai, mulai_berikut) - 0.4, sunyi), _idx(max(selesai, mulai_berikut) + 0.4, sunyi)
+    best, i = None, lo
+    while i < hi:
+        if sunyi[i]:
+            j = i
+            while j < hi and sunyi[j]:
+                j += 1
+            if best is None or j - i > best[1] - best[0]:
+                best = (i, j)
+            i = j
+        else:
+            i += 1
+    if best is None or best[1] - best[0] < 4:  # tak ada jeda jelas: potong di tengah
+        m = (selesai + mulai_berikut) / 2
+        return m, m
+    s0, s1 = best[0] * LANGKAH, best[1] * LANGKAH
+    tengah = (s0 + s1) / 2
+    return min(s0 + PAD_B, tengah), max(s1 - PAD_A, tengah)
+
 
 def buat(spec, jeda=None):
     if jeda is None:  # pengantar: jeda lebih lega, poinnya panjang untuk dibaca
@@ -50,21 +105,26 @@ def buat(spec, jeda=None):
 
     # susun potongan: (sumber, dari, sampai) atau ("diam", lama)
     potong, t, waktu = [("diam", AWAL)], AWAL, {}
+    sunyi = peta_sunyi(folder / "narasi.mp3")
     for i, nama in enumerate(urut):
         k = kal[nama]
-        a = max(0.0, k["mulai"] - PAD_A)
-        b = min(lama_narasi, k["selesai"] + PAD_B)
-        # jangan sampai potongan bertumpuk dengan kalimat sebelah (suara terulang/tersendat):
-        # bila jedanya sempit, potong di tengah jeda
-        if i > 0:
-            a = max(a, (kal[urut[i - 1]]["selesai"] + k["mulai"]) / 2)
+        # batas potongan dicari dari suara aslinya (bagian sunyi), bukan hanya dari timestamp:
+        # timestamp ElevenLabs kadang meleset beberapa ratus milidetik sehingga awal/akhir kata terpotong
+        if i == 0:
+            a = max(0.0, awal_suara(sunyi, k["mulai"]) - PAD_A)
+        else:
+            a = batas[1]
         if i + 1 < len(urut):
-            b = min(b, (k["selesai"] + kal[urut[i + 1]]["mulai"]) / 2)
+            batas = potong_jeda(sunyi, k["selesai"], kal[urut[i + 1]]["mulai"])
+            b = batas[0]
+        else:
+            b = min(lama_narasi, akhir_suara(sunyi, k["selesai"]) + PAD_B)
         potong.append(("narasi", a, b))
         geser = t - a  # waktu narasi -> waktu video
         waktu[nama] = {"mulai": round(k["mulai"] + geser, 2),
                        "selesai": round(k["selesai"] + geser, 2),
-                       "kata": [round(x[1] + geser, 2) for x in k["kata"]]}
+                       "kata": [round(x[1] + geser, 2) for x in k["kata"]],
+                       "potong": round(t, 2)}  # awal potongan suara di video
         t += b - a
         if nama == "judul":
             potong.append(("diam", ARAB_SEBELUM))
@@ -103,6 +163,8 @@ def buat(spec, jeda=None):
 
     arab_kata = [round(arab_mulai + x[1], 2) for x in w["arab"]["kata"]]
     akhir_judul = waktu["pembuka" if ada_pembuka else "poin1"]["mulai"]
+    # kartu penutup muncul bersamaan dengan suara "Simpan", walau timestamp kata meleset
+    mulai_penutup = round(min(waktu["simpan"]["mulai"] - 0.15, waktu["simpan"]["potong"] + PAD_A - 0.05), 2)
     v = {
         **{k: spec[k] for k in ("id", "nomor", "bagian", "judul", "judul_arab", "arab", "terjemah")},
         "jumlah_bagian": spec.get("jumlah_bagian"),
@@ -114,15 +176,15 @@ def buat(spec, jeda=None):
         "adegan": {
             "judul": [0.0, round(arab_mulai - 0.25, 2)],
             "matan": [round(arab_mulai - 0.25, 2), round(akhir_judul - 0.1, 2)],
-            "daftar": [round(akhir_judul - 0.1, 2), round(waktu["simpan"]["mulai"] - 0.15, 2)],
-            "penutup": [round(waktu["simpan"]["mulai"] - 0.15, 2), total],
+            "daftar": [round(akhir_judul - 0.1, 2), mulai_penutup],
+            "penutup": [mulai_penutup, total],
         },
         "follow_mulai": round(waktu["bagikan"]["mulai"] - 0.1, 2),
         "bacaan_arab": {"mulai": round(arab_mulai, 2), "selesai": round(arab_mulai + w["arab"]["selesai"], 2), "kata": arab_kata},
         "waktu_pembuka": [waktu["pembuka"]["mulai"], waktu["pembuka"]["selesai"]] if ada_pembuka else None,
         "waktu_poin": [[waktu[f"poin{i + 1}"]["mulai"], waktu[f"poin{i + 1}"]["selesai"]] for i in range(n_poin)],
         "teks": [
-            {"mulai": round(waktu["simpan"]["mulai"] - 0.15, 2), "selesai": round(waktu["bagikan"]["mulai"] - 0.1, 2),
+            {"mulai": mulai_penutup, "selesai": round(waktu["bagikan"]["mulai"] - 0.1, 2),
              "isi": "*Simpan* video ini,", "lama_ucap": round(waktu["simpan"]["selesai"] - waktu["simpan"]["mulai"], 2)},
             {"mulai": round(waktu["bagikan"]["mulai"] - 0.1, 2), "selesai": total,
              "isi": "dan *bagikan* ke orang yang kamu sayang.", "lama_ucap": round(waktu["bagikan"]["selesai"] - waktu["bagikan"]["mulai"], 2)},
