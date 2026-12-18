@@ -7,8 +7,8 @@ import teks from '../public/tokoh/pembuka-3d.json';
 loadFonts();
 const EMAS = '#F2C46D';
 const KRIM = '#FBF3E2';
-const KLIP = 'tokoh/pembuka-3d-mentah.mp4';
-const LAMA_KLIP = 7.88;
+const KLIP = teks.klip;
+const LAMA_KLIP = KLIP.reduce((a, k) => a + k.lama, 0);
 export const DURASI_PEMBUKA_3D = 300;
 
 const Subtitle: React.FC = () => {
@@ -48,18 +48,26 @@ const KartuAkhir: React.FC = () => {
 };
 
 export const Pembuka3D: React.FC = () => {
-  const akhir = Math.round(LAMA_KLIP * 30);
+  const fA = Math.round(KLIP[0].lama * 30);
+  const fB = Math.round(KLIP[1].lama * 30);
+  const akhir = fA + fB;
+  const f = useCurrentFrame();
+  // sedikit zoom pelan supaya potongan terasa hidup
+  const zoom = (mulai: number) => 1 + 0.04 * Math.min(1, Math.max(0, (f - mulai) / 140));
   return (
     <AbsoluteFill style={{background: '#000'}}>
-      <Sequence durationInFrames={akhir}>
-        <OffthreadVideo src={staticFile(KLIP)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      <Sequence durationInFrames={fA}>
+        <OffthreadVideo src={staticFile(KLIP[0].file)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom(0)})`}} />
+      </Sequence>
+      <Sequence from={fA} durationInFrames={fB}>
+        <OffthreadVideo src={staticFile(KLIP[1].file)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom(fA)})`}} />
       </Sequence>
       <Sequence from={akhir}>
-        <Freeze frame={akhir - 2}>
-          <OffthreadVideo src={staticFile(KLIP)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+        <Freeze frame={fB - 2}>
+          <OffthreadVideo src={staticFile(KLIP[1].file)} muted style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom(fA)})`}} />
         </Freeze>
       </Sequence>
-      <Sequence durationInFrames={akhir + 6}><Subtitle /></Sequence>
+      <Sequence durationInFrames={akhir + 4}><Subtitle /></Sequence>
       <Badge isi="KISAH DALAM HADIST" />
       <Merek />
       <Sequence from={akhir - 6}><KartuAkhir /></Sequence>
