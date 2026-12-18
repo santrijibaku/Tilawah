@@ -21,7 +21,7 @@
  "adegan": [
   {
    "jenis": "pembuka",
-   "latar": "kafilah",
+   "latar": "kafilah_kosong",
    "badge": "KISAH DALAM HADIST",
    "kalimat": [
     "Janji Nabi ﷺ tetap *ditepati*, walau beliau sudah wafat.",
@@ -41,7 +41,7 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "kafilah",
+   "latar": "kafilah_kosong",
    "kalimat": [
     "Namun harta itu baru tiba setelah Nabi ﷺ *wafat.*",
     "Abu Bakar lalu mengumumkan: \"Siapa punya *janji* atau utang dari Rasulullah ﷺ, datanglah kepada kami.\""

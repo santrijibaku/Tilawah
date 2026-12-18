@@ -5204,159 +5204,197 @@
         "Jelaskan saat sudah boleh"
       ],
       "video": {
-        "durasi": 45.0,
+        "durasi": 67.52,
         "adegan": [
           {
             "jenis": "pembuka",
-            "mulai": 0.0,
-            "selesai": 6.0,
+            "mulai": 0.11,
+            "selesai": 7.78,
             "latar": "pintu",
             "badge": "KISAH DALAM HADIST"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 6.0,
-            "selesai": 12.0,
+            "mulai": 7.78,
+            "selesai": 19.4,
             "latar": "pintu_kiri"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 12.0,
-            "selesai": 21.0,
+            "mulai": 19.4,
+            "selesai": 29.33,
             "latar": "pintu_kanan"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 21.0,
-            "selesai": 24.0,
+            "mulai": 29.33,
+            "selesai": 36.28,
             "latar": "ruang_cahaya"
           },
           {
             "jenis": "sabda",
-            "mulai": 24.0,
-            "selesai": 30.0,
+            "mulai": 36.28,
+            "selesai": 53.78,
             "latar": "pintu",
             "badge": "HR. Bukhari",
             "label_kartu": "UCAPAN ABU BAKAR"
           },
           {
             "jenis": "pelajaran",
-            "mulai": 30.0,
-            "selesai": 39.0,
+            "mulai": 53.78,
+            "selesai": 61.91,
             "latar": "pintu_malam",
             "badge": "Riyadus Shalihin No. 685",
             "label_kartu": "DARI SATU KISAH"
           },
           {
             "jenis": "penutup",
-            "mulai": 39.0,
-            "selesai": 45.0,
+            "mulai": 61.91,
+            "selesai": 67.52,
             "latar": "pintu_malam",
-            "follow_mulai": 42.0
+            "follow_mulai": 63.44
           }
         ],
         "teks": [
           {
-            "mulai": 0.0,
-            "selesai": 3.0,
-            "isi": "Kenapa Abu Bakar *diam saja* saat ditawari menikah?"
+            "mulai": 0.11,
+            "selesai": 4.02,
+            "isi": "Kenapa Abu Bakar *diam saja* saat ditawari menikah?",
+            "lama_ucap": 2.67
           },
           {
-            "mulai": 3.0,
-            "selesai": 6.0,
-            "isi": "Ternyata, ia sedang *menjaga rahasia.*"
+            "mulai": 4.02,
+            "selesai": 7.78,
+            "isi": "Ternyata, ia sedang *menjaga rahasia.*",
+            "lama_ucap": 2.83
           },
           {
-            "mulai": 6.0,
-            "selesai": 9.0,
-            "isi": "Saat Hafshah menjanda, ayahnya, Umar, menawarkannya kepada *Utsman.*"
+            "mulai": 7.78,
+            "selesai": 13.34,
+            "isi": "Saat Hafshah menjanda, ayahnya, Umar, menawarkannya kepada *Utsman.*",
+            "lama_ucap": 5.0
           },
           {
-            "mulai": 9.0,
-            "selesai": 12.0,
-            "isi": "Utsman berkata: \"Aku pikirkan dulu.\" Lalu ia memutuskan *belum ingin menikah.*"
+            "mulai": 13.34,
+            "selesai": 19.4,
+            "isi": "Utsman berkata: \"Aku pikirkan dulu.\" Lalu ia memutuskan *belum ingin menikah.*",
+            "lama_ucap": 5.44
           },
           {
-            "mulai": 12.0,
-            "selesai": 15.0,
-            "isi": "Umar lalu menawarkannya kepada *Abu Bakar.*"
+            "mulai": 19.4,
+            "selesai": 22.28,
+            "isi": "Umar lalu menawarkannya kepada *Abu Bakar.*",
+            "lama_ucap": 2.26
           },
           {
-            "mulai": 15.0,
-            "selesai": 18.0,
-            "isi": "Abu Bakar *diam*, tidak menjawab sepatah kata pun."
+            "mulai": 22.28,
+            "selesai": 25.96,
+            "isi": "Abu Bakar *diam*, tidak menjawab sepatah kata pun.",
+            "lama_ucap": 3.34
           },
           {
-            "mulai": 18.0,
-            "selesai": 21.0,
-            "isi": "Umar pun lebih *kesal* kepadanya daripada kepada Utsman."
+            "mulai": 25.96,
+            "selesai": 29.33,
+            "isi": "Umar pun lebih *kesal* kepadanya daripada kepada Utsman.",
+            "lama_ucap": 2.9
           },
           {
-            "mulai": 21.0,
-            "selesai": 24.0,
-            "isi": "Beberapa hari kemudian, *Rasulullah ﷺ* meminang Hafshah, dan Umar menikahkannya."
+            "mulai": 29.33,
+            "selesai": 36.28,
+            "isi": "Beberapa hari kemudian, *Rasulullah ﷺ* meminang Hafshah, dan Umar menikahkannya.",
+            "lama_ucap": 6.41
           },
           {
-            "mulai": 24.0,
-            "selesai": 27.0,
-            "isi": "Abu Bakar lalu menjelaskan: \"Aku tahu Nabi ﷺ pernah *menyebut* Hafshah,"
+            "mulai": 36.28,
+            "selesai": 42.68,
+            "isi": "Abu Bakar lalu menjelaskan: \"Aku tahu Nabi ﷺ pernah *menyebut* Hafshah,",
+            "lama_ucap": 5.78
           },
           {
-            "mulai": 27.0,
-            "selesai": 30.0,
-            "isi": "dan aku *tidak akan membuka rahasia* Rasulullah ﷺ.\""
+            "mulai": 42.68,
+            "selesai": 49.04,
+            "isi": "",
+            "bacaan_arab": true
           },
           {
-            "mulai": 30.0,
-            "selesai": 33.0,
-            "isi": "Rahasia orang lain adalah *amanah.*"
+            "mulai": 49.04,
+            "selesai": 53.78,
+            "isi": "dan aku *tidak akan membuka rahasia* Rasulullah ﷺ.\"",
+            "lama_ucap": 4.26
           },
           {
-            "mulai": 33.0,
-            "selesai": 36.0,
-            "isi": "Lebih baik *diam* daripada membocorkan."
+            "mulai": 53.78,
+            "selesai": 56.48,
+            "isi": "Rahasia orang lain adalah *amanah.*",
+            "lama_ucap": 2.36
           },
           {
-            "mulai": 36.0,
-            "selesai": 39.0,
-            "isi": "Jelaskan baik-baik saat sudah *boleh.*"
+            "mulai": 56.48,
+            "selesai": 59.14,
+            "isi": "Lebih baik *diam* daripada membocorkan.",
+            "lama_ucap": 2.26
           },
           {
-            "mulai": 39.0,
-            "selesai": 42.0,
-            "isi": "*Simpan* video ini,"
+            "mulai": 59.14,
+            "selesai": 61.91,
+            "isi": "Jelaskan baik-baik saat sudah *boleh.*",
+            "lama_ucap": 2.36
           },
           {
-            "mulai": 42.0,
-            "selesai": 45.0,
-            "isi": "dan *bagikan* ke orang yang kamu sayang."
+            "mulai": 61.91,
+            "selesai": 63.44,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.99
+          },
+          {
+            "mulai": 63.44,
+            "selesai": 67.52,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.18
           }
         ],
         "label": [
           {
-            "mulai": 6.6,
-            "selesai": 9.0,
+            "mulai": 8.89,
+            "selesai": 13.34,
             "isi": "Umar → Utsman",
             "x": 540,
             "y": 520,
             "warna": "emas"
           },
           {
-            "mulai": 12.6,
-            "selesai": 15.0,
+            "mulai": 19.98,
+            "selesai": 22.28,
             "isi": "Umar → Abu Bakar",
             "x": 540,
             "y": 520,
             "warna": "emas"
           },
           {
-            "mulai": 15.6,
-            "selesai": 18.0,
+            "mulai": 23.02,
+            "selesai": 25.96,
             "isi": "diam…",
             "x": 540,
             "y": 520
           }
-        ]
+        ],
+        "rekaman": "narasi/hadist-31-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 43.08,
+          "selesai": 48.52,
+          "kata": [
+            43.32,
+            43.72,
+            44.12,
+            44.84,
+            45.28,
+            45.72,
+            46.24,
+            46.6,
+            47.08,
+            47.56
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true,
       "sabda_label_perawi": "ucapan Abu Bakar Ash-Shiddiq"
@@ -5388,149 +5426,187 @@
         "Kabar berat, sampaikan dengan lembut"
       ],
       "video": {
-        "durasi": 48.0,
+        "durasi": 83.28,
         "adegan": [
           {
             "jenis": "pembuka",
             "mulai": 0.0,
-            "selesai": 6.0,
+            "selesai": 10.3,
             "latar": "ruang_cahaya",
             "badge": "KISAH DALAM HADIST"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 6.0,
-            "selesai": 15.0,
+            "mulai": 10.3,
+            "selesai": 27.18,
             "latar": "ruang_cahaya"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 15.0,
-            "selesai": 21.0,
+            "mulai": 27.18,
+            "selesai": 41.16,
             "latar": "ruang_cahaya"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 21.0,
-            "selesai": 27.0,
+            "mulai": 41.16,
+            "selesai": 54.37,
             "latar": "ruang_kosong_malam"
           },
           {
             "jenis": "sabda",
-            "mulai": 27.0,
-            "selesai": 33.0,
+            "mulai": 54.37,
+            "selesai": 68.17,
             "latar": "ruang_kosong_malam",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
           {
             "jenis": "pelajaran",
-            "mulai": 33.0,
-            "selesai": 42.0,
+            "mulai": 68.17,
+            "selesai": 77.67,
             "latar": "ruang_kosong_malam",
             "badge": "Riyadus Shalihin No. 686",
             "label_kartu": "DARI SATU KISAH"
           },
           {
             "jenis": "penutup",
-            "mulai": 42.0,
-            "selesai": 48.0,
+            "mulai": 77.67,
+            "selesai": 83.28,
             "latar": "ruang_kosong_malam",
-            "follow_mulai": 45.0
+            "follow_mulai": 79.2
           }
         ],
         "teks": [
           {
             "mulai": 0.0,
-            "selesai": 3.0,
-            "isi": "Dibisiki Nabi ﷺ dua kali: pertama ia *menangis*, kedua ia *tersenyum.*"
+            "selesai": 7.86,
+            "isi": "Dibisiki Nabi ﷺ dua kali: pertama ia *menangis*, kedua ia *tersenyum.*",
+            "lama_ucap": 6.88
           },
           {
-            "mulai": 3.0,
-            "selesai": 6.0,
-            "isi": "Apa *rahasianya?*"
+            "mulai": 7.86,
+            "selesai": 10.3,
+            "isi": "Apa *rahasianya?*",
+            "lama_ucap": 1.0
           },
           {
-            "mulai": 6.0,
-            "selesai": 9.0,
-            "isi": "Aisyah bercerita: para istri Nabi ﷺ sedang bersama beliau."
+            "mulai": 10.3,
+            "selesai": 16.66,
+            "isi": "Aisyah bercerita: para istri Nabi ﷺ sedang bersama beliau.",
+            "lama_ucap": 5.3
           },
           {
-            "mulai": 9.0,
-            "selesai": 12.0,
-            "isi": "Lalu datanglah *Fathimah*, cara berjalannya persis seperti ayahnya."
+            "mulai": 16.66,
+            "selesai": 22.1,
+            "isi": "Lalu datanglah *Fathimah*, cara berjalannya persis seperti ayahnya.",
+            "lama_ucap": 4.65
           },
           {
-            "mulai": 12.0,
-            "selesai": 15.0,
-            "isi": "Nabi ﷺ menyambut: \"Selamat datang, *putriku.*\""
+            "mulai": 22.1,
+            "selesai": 27.18,
+            "isi": "Nabi ﷺ menyambut: \"Selamat datang, *putriku.*\"",
+            "lama_ucap": 4.12
           },
           {
-            "mulai": 15.0,
-            "selesai": 18.0,
-            "isi": "Beliau membisikinya, Fathimah *menangis.* Dibisiki lagi, ia *tersenyum.*"
+            "mulai": 27.18,
+            "selesai": 33.56,
+            "isi": "Beliau membisikinya, Fathimah *menangis.* Dibisiki lagi, ia *tersenyum.*",
+            "lama_ucap": 5.52
           },
           {
-            "mulai": 18.0,
-            "selesai": 21.0,
-            "isi": "Aisyah bertanya. Fathimah menjawab: \"Aku *tidak akan membuka* rahasia Rasulullah ﷺ.\""
+            "mulai": 33.56,
+            "selesai": 41.16,
+            "isi": "Aisyah bertanya. Fathimah menjawab: \"Aku *tidak akan membuka* rahasia Rasulullah ﷺ.\"",
+            "lama_ucap": 6.58
           },
           {
-            "mulai": 21.0,
-            "selesai": 24.0,
-            "isi": "Setelah Rasulullah ﷺ *wafat*, barulah ia bercerita."
+            "mulai": 41.16,
+            "selesai": 46.61,
+            "isi": "Setelah Rasulullah ﷺ *wafat*, barulah ia bercerita.",
+            "lama_ucap": 4.42
           },
           {
-            "mulai": 24.0,
-            "selesai": 27.0,
-            "isi": "Bisikan pertama: ajal beliau sudah *dekat.* Beliau berpesan: bertakwalah dan bersabarlah."
+            "mulai": 46.61,
+            "selesai": 54.37,
+            "isi": "Bisikan pertama: ajal beliau sudah *dekat.* Beliau berpesan: bertakwalah dan bersabarlah.",
+            "lama_ucap": 7.21
           },
           {
-            "mulai": 27.0,
-            "selesai": 30.0,
-            "isi": "Bisikan kedua:"
+            "mulai": 54.37,
+            "selesai": 56.13,
+            "isi": "Bisikan kedua:",
+            "lama_ucap": 1.69
           },
           {
-            "mulai": 30.0,
-            "selesai": 33.0,
-            "isi": "\"Wahai Fathimah, tidakkah engkau ridha menjadi *pemimpin wanita* orang-orang beriman?\""
+            "mulai": 56.13,
+            "selesai": 62.49,
+            "isi": "",
+            "bacaan_arab": true
           },
           {
-            "mulai": 33.0,
-            "selesai": 36.0,
-            "isi": "Rahasia tetap dijaga, walau *ditanya.*"
+            "mulai": 62.49,
+            "selesai": 68.17,
+            "isi": "\"Wahai Fathimah, tidakkah engkau ridha menjadi *pemimpin wanita* orang-orang beriman?\"",
+            "lama_ucap": 4.65
           },
           {
-            "mulai": 36.0,
-            "selesai": 39.0,
-            "isi": "Sampaikan saat waktunya *tepat.*"
+            "mulai": 68.17,
+            "selesai": 71.85,
+            "isi": "Rahasia tetap dijaga, walau *ditanya.*",
+            "lama_ucap": 2.73
           },
           {
-            "mulai": 39.0,
-            "selesai": 42.0,
-            "isi": "Kabar berat, sampaikan dengan *lembut.*"
+            "mulai": 71.85,
+            "selesai": 74.49,
+            "isi": "Sampaikan saat waktunya *tepat.*",
+            "lama_ucap": 1.85
           },
           {
-            "mulai": 42.0,
-            "selesai": 45.0,
-            "isi": "*Simpan* video ini,"
+            "mulai": 74.49,
+            "selesai": 77.67,
+            "isi": "Kabar berat, sampaikan dengan *lembut.*",
+            "lama_ucap": 2.25
           },
           {
-            "mulai": 45.0,
-            "selesai": 48.0,
-            "isi": "dan *bagikan* ke orang yang kamu sayang."
+            "mulai": 77.67,
+            "selesai": 79.2,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.11
+          },
+          {
+            "mulai": 79.2,
+            "selesai": 83.28,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.18
           }
         ],
         "label": [
           {
-            "mulai": 15.6,
-            "selesai": 18.0,
+            "mulai": 28.46,
+            "selesai": 33.56,
             "isi": "menangis → tersenyum",
             "x": 540,
             "y": 520,
             "warna": "emas"
           }
-        ]
+        ],
+        "rekaman": "narasi/hadist-32-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 56.53,
+          "selesai": 61.97,
+          "kata": [
+            56.69,
+            56.93,
+            58.21,
+            58.53,
+            59.09,
+            59.25,
+            59.81,
+            60.57,
+            61.01
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true
     },
@@ -5561,149 +5637,188 @@
         "Rahasia tetap rahasia, walau ke orang dekat"
       ],
       "video": {
-        "durasi": 48.0,
+        "durasi": 73.43,
         "adegan": [
           {
             "jenis": "pembuka",
-            "mulai": 0.0,
-            "selesai": 6.0,
+            "mulai": 0.04,
+            "selesai": 8.94,
             "latar": "lapangan",
             "badge": "KISAH DALAM HADIST"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 6.0,
-            "selesai": 12.0,
+            "mulai": 8.94,
+            "selesai": 19.9,
             "latar": "lapangan"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 12.0,
-            "selesai": 21.0,
+            "mulai": 19.9,
+            "selesai": 32.86,
             "latar": "pintu_tengah"
           },
           {
             "jenis": "sabda",
-            "mulai": 21.0,
-            "selesai": 27.0,
+            "mulai": 32.86,
+            "selesai": 47.05,
             "latar": "pintu_tengah",
             "badge": "HR. Muslim",
             "label_kartu": "PESAN IBU ANAS"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 27.0,
-            "selesai": 33.0,
+            "mulai": 47.05,
+            "selesai": 57.85,
             "latar": "pintu_malam"
           },
           {
             "jenis": "pelajaran",
-            "mulai": 33.0,
-            "selesai": 42.0,
+            "mulai": 57.85,
+            "selesai": 67.65,
             "latar": "pintu_malam",
             "badge": "Riyadus Shalihin No. 687",
             "label_kartu": "DARI SATU KISAH"
           },
           {
             "jenis": "penutup",
-            "mulai": 42.0,
-            "selesai": 48.0,
+            "mulai": 67.65,
+            "selesai": 73.43,
             "latar": "pintu_malam",
-            "follow_mulai": 45.0
+            "follow_mulai": 69.21
           }
         ],
         "teks": [
           {
-            "mulai": 0.0,
-            "selesai": 3.0,
-            "isi": "Seorang anak kecil membawa *rahasia* Rasulullah ﷺ."
+            "mulai": 0.04,
+            "selesai": 5.58,
+            "isi": "Seorang anak kecil membawa *rahasia* Rasulullah ﷺ.",
+            "lama_ucap": 4.66
           },
           {
-            "mulai": 3.0,
-            "selesai": 6.0,
-            "isi": "Ibunya bertanya. Apa *jawabnya?*"
+            "mulai": 5.58,
+            "selesai": 8.94,
+            "isi": "Ibunya bertanya. Apa *jawabnya?*",
+            "lama_ucap": 2.18
           },
           {
-            "mulai": 6.0,
-            "selesai": 9.0,
-            "isi": "Anas bin Malik sedang *bermain* bersama anak-anak."
+            "mulai": 8.94,
+            "selesai": 12.46,
+            "isi": "Anas bin Malik sedang *bermain* bersama anak-anak.",
+            "lama_ucap": 2.72
           },
           {
-            "mulai": 9.0,
-            "selesai": 12.0,
-            "isi": "Rasulullah ﷺ datang, memberi *salam*, lalu menyuruh Anas untuk suatu keperluan."
+            "mulai": 12.46,
+            "selesai": 19.9,
+            "isi": "Rasulullah ﷺ datang, memberi *salam*, lalu menyuruh Anas untuk suatu keperluan.",
+            "lama_ucap": 6.65
           },
           {
-            "mulai": 12.0,
-            "selesai": 15.0,
-            "isi": "Anas pulang *terlambat.* Ibunya bertanya: \"Kenapa lama?\""
+            "mulai": 19.9,
+            "selesai": 24.46,
+            "isi": "Anas pulang *terlambat.* Ibunya bertanya: \"Kenapa lama?\"",
+            "lama_ucap": 3.68
           },
           {
-            "mulai": 15.0,
-            "selesai": 18.0,
-            "isi": "\"Aku diutus Rasulullah ﷺ.\" \"Untuk keperluan *apa?*\""
+            "mulai": 24.46,
+            "selesai": 29.82,
+            "isi": "\"Aku diutus Rasulullah ﷺ.\" \"Untuk keperluan *apa?*\"",
+            "lama_ucap": 4.65
           },
           {
-            "mulai": 18.0,
-            "selesai": 21.0,
-            "isi": "Anas menjawab: \"Itu *rahasia.*\""
+            "mulai": 29.82,
+            "selesai": 32.86,
+            "isi": "Anas menjawab: \"Itu *rahasia.*\"",
+            "lama_ucap": 2.24
           },
           {
-            "mulai": 21.0,
-            "selesai": 24.0,
-            "isi": "Ibunya *berpesan*:"
+            "mulai": 32.86,
+            "selesai": 34.54,
+            "isi": "Ibunya *berpesan*:",
+            "lama_ucap": 1.04
           },
           {
-            "mulai": 24.0,
-            "selesai": 27.0,
-            "isi": "\"Jangan ceritakan rahasia Rasulullah ﷺ kepada *siapa pun.*\""
+            "mulai": 34.54,
+            "selesai": 41.21,
+            "isi": "",
+            "bacaan_arab": true
           },
           {
-            "mulai": 27.0,
-            "selesai": 30.0,
-            "isi": "Bertahun-tahun kemudian, Anas berkata kepada muridnya, Tsabit:"
+            "mulai": 41.21,
+            "selesai": 47.05,
+            "isi": "\"Jangan ceritakan rahasia Rasulullah ﷺ kepada *siapa pun.*\"",
+            "lama_ucap": 5.12
           },
           {
-            "mulai": 30.0,
-            "selesai": 33.0,
-            "isi": "\"Demi Allah, seandainya kuceritakan kepada seseorang, pasti kuceritakan *kepadamu.*\""
+            "mulai": 47.05,
+            "selesai": 51.68,
+            "isi": "Bertahun-tahun kemudian, Anas berkata kepada muridnya, Tsabit:",
+            "lama_ucap": 4.08
           },
           {
-            "mulai": 33.0,
-            "selesai": 36.0,
-            "isi": "Anak pun bisa *menjaga amanah.*"
+            "mulai": 51.68,
+            "selesai": 57.85,
+            "isi": "\"Demi Allah, seandainya kuceritakan kepada seseorang, pasti kuceritakan *kepadamu.*\"",
+            "lama_ucap": 5.21
           },
           {
-            "mulai": 36.0,
-            "selesai": 39.0,
-            "isi": "Orang tua mengajarkan *menjaga rahasia.*"
+            "mulai": 57.85,
+            "selesai": 60.41,
+            "isi": "Anak pun bisa *menjaga amanah.*",
+            "lama_ucap": 1.84
           },
           {
-            "mulai": 39.0,
-            "selesai": 42.0,
-            "isi": "Rahasia tetap rahasia, walau kepada *orang dekat.*"
+            "mulai": 60.41,
+            "selesai": 63.65,
+            "isi": "Orang tua mengajarkan *menjaga rahasia.*",
+            "lama_ucap": 2.5
           },
           {
-            "mulai": 42.0,
-            "selesai": 45.0,
-            "isi": "*Simpan* video ini,"
+            "mulai": 63.65,
+            "selesai": 67.65,
+            "isi": "Rahasia tetap rahasia, walau kepada *orang dekat.*",
+            "lama_ucap": 3.33
           },
           {
-            "mulai": 45.0,
-            "selesai": 48.0,
-            "isi": "dan *bagikan* ke orang yang kamu sayang."
+            "mulai": 67.65,
+            "selesai": 69.21,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.07
+          },
+          {
+            "mulai": 69.21,
+            "selesai": 73.43,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
           }
         ],
         "label": [
           {
-            "mulai": 18.6,
-            "selesai": 21.0,
+            "mulai": 30.43,
+            "selesai": 32.86,
             "isi": "rahasia",
             "x": 540,
             "y": 520,
             "warna": "emas"
           }
-        ]
+        ],
+        "rekaman": "narasi/hadist-33-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 34.94,
+          "selesai": 40.7,
+          "kata": [
+            35.1,
+            35.34,
+            36.14,
+            36.7,
+            37.18,
+            37.74,
+            38.06,
+            38.54,
+            39.14,
+            39.82
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true,
       "sabda_label_perawi": "pesan ibu Anas"
@@ -5735,127 +5850,171 @@
         "Saat berselisih, tetap adil"
       ],
       "video": {
-        "durasi": 36.0,
+        "durasi": 62.79,
         "adegan": [
           {
             "jenis": "pembuka",
             "mulai": 0.0,
-            "selesai": 6.0,
+            "selesai": 9.9,
             "latar": "pasar",
             "badge": "HADIST HARI INI"
           },
           {
             "jenis": "sabda",
-            "mulai": 6.0,
-            "selesai": 21.0,
+            "mulai": 9.9,
+            "selesai": 48.73,
             "latar": "pasar_kosong",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
           {
             "jenis": "pelajaran",
-            "mulai": 21.0,
-            "selesai": 30.0,
+            "mulai": 48.73,
+            "selesai": 57.18,
             "latar": "pasar_kosong",
             "badge": "Riyadus Shalihin No. 689",
             "label_kartu": "DARI SATU HADIST"
           },
           {
             "jenis": "penutup",
-            "mulai": 30.0,
-            "selesai": 36.0,
+            "mulai": 57.18,
+            "selesai": 62.79,
             "latar": "pasar_kosong",
-            "follow_mulai": 33.0
+            "follow_mulai": 58.71
           }
         ],
         "teks": [
           {
             "mulai": 0.0,
-            "selesai": 3.0,
-            "isi": "Tiga tanda munafik sudah kita bahas. Ternyata ada *yang keempat.*"
+            "selesai": 5.5,
+            "isi": "Tiga tanda munafik sudah kita bahas. Ternyata ada *yang keempat.*",
+            "lama_ucap": 4.49
           },
           {
-            "mulai": 3.0,
-            "selesai": 6.0,
-            "isi": "Siapa punya keempatnya, ia *munafik tulen.*"
+            "mulai": 5.5,
+            "selesai": 9.9,
+            "isi": "Siapa punya keempatnya, ia *munafik tulen.*",
+            "lama_ucap": 3.6
           },
           {
-            "mulai": 6.0,
-            "selesai": 9.0,
-            "isi": "Rasulullah ﷺ *bersabda*:"
+            "mulai": 9.9,
+            "selesai": 13.58,
+            "isi": "Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 3.04
           },
           {
-            "mulai": 9.0,
-            "selesai": 12.0,
-            "isi": "\"Empat sifat, siapa memilikinya, ia *munafik tulen.*\""
+            "mulai": 13.58,
+            "selesai": 26.65,
+            "isi": "",
+            "bacaan_arab": true
           },
           {
-            "mulai": 12.0,
-            "selesai": 15.0,
-            "isi": "\"Siapa punya salah satunya, ada padanya *satu sifat munafik*, sampai ia meninggalkannya:\""
+            "mulai": 26.65,
+            "selesai": 31.58,
+            "isi": "\"Empat sifat, siapa memilikinya, ia *munafik tulen.*\"",
+            "lama_ucap": 4.0
           },
           {
-            "mulai": 15.0,
-            "selesai": 18.0,
-            "isi": "\"jika dipercaya ia *khianat*, jika bicara ia *dusta*,\""
+            "mulai": 31.58,
+            "selesai": 38.39,
+            "isi": "\"Siapa punya salah satunya, ada padanya *satu sifat munafik*, sampai ia meninggalkannya:\"",
+            "lama_ucap": 5.71
           },
           {
-            "mulai": 18.0,
-            "selesai": 21.0,
-            "isi": "\"jika berjanji ia *ingkar*, dan jika bertengkar ia *melampaui batas.*\""
+            "mulai": 38.39,
+            "selesai": 43.16,
+            "isi": "\"jika dipercaya ia *khianat*, jika bicara ia *dusta*,\"",
+            "lama_ucap": 4.02
           },
           {
-            "mulai": 21.0,
-            "selesai": 24.0,
-            "isi": "Jaga *amanah* dan *lisan.*"
+            "mulai": 43.16,
+            "selesai": 48.73,
+            "isi": "\"jika berjanji ia *ingkar*, dan jika bertengkar ia *melampaui batas.*\"",
+            "lama_ucap": 5.01
           },
           {
-            "mulai": 24.0,
-            "selesai": 27.0,
-            "isi": "*Tepati* janji yang sudah dibuat."
+            "mulai": 48.73,
+            "selesai": 51.57,
+            "isi": "Jaga *amanah* dan *lisan.*",
+            "lama_ucap": 1.76
           },
           {
-            "mulai": 27.0,
-            "selesai": 30.0,
-            "isi": "Saat berselisih, tetap *adil.*"
+            "mulai": 51.57,
+            "selesai": 54.0,
+            "isi": "*Tepati* janji yang sudah dibuat.",
+            "lama_ucap": 1.72
           },
           {
-            "mulai": 30.0,
-            "selesai": 33.0,
-            "isi": "*Simpan* video ini,"
+            "mulai": 54.0,
+            "selesai": 57.18,
+            "isi": "Saat berselisih, tetap *adil.*",
+            "lama_ucap": 2.01
           },
           {
-            "mulai": 33.0,
-            "selesai": 36.0,
-            "isi": "dan *bagikan* ke orang yang kamu sayang."
+            "mulai": 57.18,
+            "selesai": 58.71,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.15
+          },
+          {
+            "mulai": 58.71,
+            "selesai": 62.79,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.18
           }
         ],
         "label": [
           {
-            "mulai": 0.6,
-            "selesai": 3.0,
+            "mulai": 1.1,
+            "selesai": 5.5,
             "isi": "4 sifat",
             "x": 540,
             "y": 560,
             "warna": "emas"
           },
           {
-            "mulai": 15.6,
-            "selesai": 18.0,
+            "mulai": 39.34,
+            "selesai": 43.16,
             "isi": "khianat · dusta",
             "x": 540,
             "y": 1140,
             "silang": true
           },
           {
-            "mulai": 18.6,
-            "selesai": 21.0,
+            "mulai": 44.27,
+            "selesai": 48.73,
             "isi": "ingkar · melampaui batas",
             "x": 540,
             "y": 1140,
             "silang": true
           }
-        ]
+        ],
+        "rekaman": "narasi/hadist-34-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 13.98,
+          "selesai": 26.14,
+          "kata": [
+            14.06,
+            14.62,
+            14.94,
+            15.34,
+            16.1,
+            16.38,
+            17.34,
+            18.58,
+            18.83,
+            19.42,
+            20.3,
+            20.78,
+            21.34,
+            22.22,
+            22.78,
+            23.34,
+            24.22,
+            24.78,
+            25.42
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true
     },
@@ -5886,133 +6045,169 @@
         "Pemimpin melunasi janji pendahulunya"
       ],
       "video": {
-        "durasi": 42.0,
+        "durasi": 67.5,
         "adegan": [
           {
             "jenis": "pembuka",
             "mulai": 0.0,
-            "selesai": 6.0,
-            "latar": "kafilah",
+            "selesai": 9.9,
+            "latar": "kafilah_kosong",
             "badge": "KISAH DALAM HADIST"
           },
           {
             "jenis": "sabda",
-            "mulai": 6.0,
-            "selesai": 12.0,
+            "mulai": 9.9,
+            "selesai": 27.64,
             "latar": "ruang_cahaya",
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 12.0,
-            "selesai": 18.0,
-            "latar": "kafilah"
+            "mulai": 27.64,
+            "selesai": 41.24,
+            "latar": "kafilah_kosong"
           },
           {
             "jenis": "ilustrasi",
-            "mulai": 18.0,
-            "selesai": 27.0,
+            "mulai": 41.24,
+            "selesai": 53.68,
             "latar": "dirham"
           },
           {
             "jenis": "pelajaran",
-            "mulai": 27.0,
-            "selesai": 36.0,
+            "mulai": 53.68,
+            "selesai": 61.8,
             "latar": "dirham",
             "badge": "Riyadus Shalihin No. 690",
             "label_kartu": "DARI SATU KISAH"
           },
           {
             "jenis": "penutup",
-            "mulai": 36.0,
-            "selesai": 42.0,
+            "mulai": 61.8,
+            "selesai": 67.5,
             "latar": "dirham",
-            "follow_mulai": 39.0
+            "follow_mulai": 63.44
           }
         ],
         "teks": [
           {
             "mulai": 0.0,
-            "selesai": 3.0,
-            "isi": "Janji Nabi ﷺ tetap *ditepati*, walau beliau sudah wafat."
+            "selesai": 6.14,
+            "isi": "Janji Nabi ﷺ tetap *ditepati*, walau beliau sudah wafat.",
+            "lama_ucap": 5.28
           },
           {
-            "mulai": 3.0,
-            "selesai": 6.0,
-            "isi": "Inilah kisah Jabir dan *harta Bahrain.*"
+            "mulai": 6.14,
+            "selesai": 9.9,
+            "isi": "Inilah kisah Jabir dan *harta Bahrain.*",
+            "lama_ucap": 2.72
           },
           {
-            "mulai": 6.0,
-            "selesai": 9.0,
-            "isi": "Rasulullah ﷺ pernah *berjanji* kepada Jabir:"
+            "mulai": 9.9,
+            "selesai": 14.51,
+            "isi": "Rasulullah ﷺ pernah *berjanji* kepada Jabir:",
+            "lama_ucap": 3.92
           },
           {
-            "mulai": 9.0,
-            "selesai": 12.0,
-            "isi": "\"Seandainya harta Bahrain datang, aku akan memberimu *sekian, sekian, dan sekian.*\""
+            "mulai": 14.51,
+            "selesai": 21.49,
+            "isi": "",
+            "bacaan_arab": true
           },
           {
-            "mulai": 12.0,
-            "selesai": 15.0,
-            "isi": "Namun harta itu baru tiba setelah Nabi ﷺ *wafat.*"
+            "mulai": 21.49,
+            "selesai": 27.64,
+            "isi": "\"Seandainya harta Bahrain datang, aku akan memberimu *sekian, sekian, dan sekian.*\"",
+            "lama_ucap": 5.39
           },
           {
-            "mulai": 15.0,
-            "selesai": 18.0,
-            "isi": "Abu Bakar lalu mengumumkan: \"Siapa punya *janji* atau utang dari Rasulullah ﷺ, datanglah kepada kami.\""
+            "mulai": 27.64,
+            "selesai": 32.96,
+            "isi": "Namun harta itu baru tiba setelah Nabi ﷺ *wafat.*",
+            "lama_ucap": 4.76
           },
           {
-            "mulai": 18.0,
-            "selesai": 21.0,
-            "isi": "Jabir datang dan menyampaikan janji itu."
+            "mulai": 32.96,
+            "selesai": 41.24,
+            "isi": "Abu Bakar lalu mengumumkan: \"Siapa punya *janji* atau utang dari Rasulullah ﷺ, datanglah kepada kami.\"",
+            "lama_ucap": 7.68
           },
           {
-            "mulai": 21.0,
-            "selesai": 24.0,
-            "isi": "Abu Bakar memberinya *segenggam* dirham. Jabir menghitungnya: *lima ratus.*"
+            "mulai": 41.24,
+            "selesai": 44.46,
+            "isi": "Jabir datang dan menyampaikan janji itu.",
+            "lama_ucap": 2.6
           },
           {
-            "mulai": 24.0,
-            "selesai": 27.0,
-            "isi": "Abu Bakar berkata: \"Ambillah lagi *dua kali* sebanyak itu.\""
+            "mulai": 44.46,
+            "selesai": 49.6,
+            "isi": "Abu Bakar memberinya *segenggam* dirham. Jabir menghitungnya: *lima ratus.*",
+            "lama_ucap": 4.58
           },
           {
-            "mulai": 27.0,
-            "selesai": 30.0,
-            "isi": "Janji adalah *utang.*"
+            "mulai": 49.6,
+            "selesai": 53.68,
+            "isi": "Abu Bakar berkata: \"Ambillah lagi *dua kali* sebanyak itu.\"",
+            "lama_ucap": 3.52
           },
           {
-            "mulai": 30.0,
-            "selesai": 33.0,
-            "isi": "Tunaikan janji orang yang sudah *wafat.*"
+            "mulai": 53.68,
+            "selesai": 55.94,
+            "isi": "Janji adalah *utang.*",
+            "lama_ucap": 1.6
           },
           {
-            "mulai": 33.0,
-            "selesai": 36.0,
-            "isi": "Pemimpin yang baik *melunasi* janji pendahulunya."
+            "mulai": 55.94,
+            "selesai": 58.44,
+            "isi": "Tunaikan janji orang yang sudah *wafat.*",
+            "lama_ucap": 1.98
           },
           {
-            "mulai": 36.0,
-            "selesai": 39.0,
-            "isi": "*Simpan* video ini,"
+            "mulai": 58.44,
+            "selesai": 61.8,
+            "isi": "Pemimpin yang baik *melunasi* janji pendahulunya.",
+            "lama_ucap": 2.71
           },
           {
-            "mulai": 39.0,
-            "selesai": 42.0,
-            "isi": "dan *bagikan* ke orang yang kamu sayang."
+            "mulai": 61.8,
+            "selesai": 63.44,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.03
+          },
+          {
+            "mulai": 63.44,
+            "selesai": 67.5,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.16
           }
         ],
         "label": [
           {
-            "mulai": 21.6,
-            "selesai": 24.0,
+            "mulai": 45.49,
+            "selesai": 49.6,
             "isi": "500 dirham",
             "x": 540,
             "y": 560,
             "warna": "emas"
           }
-        ]
+        ],
+        "rekaman": "narasi/hadist-35-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 14.91,
+          "selesai": 20.99,
+          "kata": [
+            15.07,
+            15.31,
+            15.55,
+            15.95,
+            16.27,
+            17.15,
+            18.11,
+            18.91,
+            20.03
+          ]
+        }
       },
       "naskah_perlu_diperiksa": true
     }

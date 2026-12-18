@@ -2431,3 +2431,413 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 
 #doamakan
 ```
+
+## Video 31: Kenapa Abu Bakar diam saat ditawari menikah? 🤫
+
+### Instagram
+```
+Kenapa Abu Bakar diam saat ditawari menikah? 🤫
+
+فَلَمْ أَكُنْ لِأُفْشِيَ سِرَّ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ
+
+"Aku tidak akan membuka rahasia Rasulullah ﷺ."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari)
+
+Abu Bakar memilih diam dan rela disalahpahami demi menjaga rahasia Rasulullah ﷺ. Ia baru menjelaskan setelah rahasia itu tidak lagi perlu dijaga.
+
+Pelajaran:
+✅ Rahasia orang lain = amanah
+✅ Lebih baik diam daripada membocorkan
+✅ Jelaskan saat sudah boleh
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 685
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia #amanah #kisahsahabat #abubakar #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Kenapa Abu Bakar diam saat ditawari menikah? 🤫
+
+"Aku tidak akan membuka rahasia Rasulullah ﷺ."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari)
+
+Abu Bakar memilih diam dan rela disalahpahami demi menjaga rahasia Rasulullah ﷺ. Ia baru menjelaskan setelah rahasia itu tidak lagi perlu dijaga.
+
+Pelajaran:
+✅ Rahasia orang lain = amanah
+✅ Lebih baik diam daripada membocorkan
+✅ Jelaskan saat sudah boleh
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 685
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia #amanah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Kenapa Abu Bakar diam saat ditawari menikah? 🤫
+"Aku tidak akan membuka rahasia Rasulullah ﷺ."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari)
+📖 Riyadus Shalihin no. 685
+
+✅ Rahasia orang lain = amanah
+✅ Lebih baik diam daripada membocorkan
+✅ Jelaskan saat sudah boleh
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia #amanah #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Kenapa Abu Bakar diam saat ditawari menikah? 🤫
+
+"Aku tidak akan membuka rahasia Rasulullah ﷺ."
+('Abdullah bin 'Umar radhiyallahu 'anhuma · HR. Bukhari) · Riyadus Shalihin no. 685
+
+✅ Rahasia orang lain = amanah
+✅ Lebih baik diam daripada membocorkan
+✅ Jelaskan saat sudah boleh
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia
+```
+
+## Video 32: Dibisiki Nabi ﷺ: menangis, lalu tersenyum. Apa rahasianya? 🤍
+
+### Instagram
+```
+Dibisiki Nabi ﷺ: menangis, lalu tersenyum. Apa rahasianya? 🤍
+
+يَا فَاطِمَةُ، أَمَا تَرْضَيْنَ أَنْ تَكُونِي سَيِّدَةَ نِسَاءِ الْمُؤْمِنِينَ
+
+"Wahai Fathimah, tidakkah engkau ridha menjadi pemimpin wanita orang-orang beriman?"
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih (lafaz Muslim))
+
+Fathimah menjaga rahasia Rasulullah ﷺ selama beliau masih hidup, walau ditanya oleh orang dekat. Ia baru menceritakannya setelah beliau wafat.
+
+Pelajaran:
+✅ Rahasia dijaga, walau ditanya
+✅ Sampaikan saat waktunya tepat
+✅ Kabar berat, sampaikan dengan lembut
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 686
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia #fathimah #kisahsahabat #amanah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Dibisiki Nabi ﷺ: menangis, lalu tersenyum. Apa rahasianya? 🤍
+
+"Wahai Fathimah, tidakkah engkau ridha menjadi pemimpin wanita orang-orang beriman?"
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih (lafaz Muslim))
+
+Fathimah menjaga rahasia Rasulullah ﷺ selama beliau masih hidup, walau ditanya oleh orang dekat. Ia baru menceritakannya setelah beliau wafat.
+
+Pelajaran:
+✅ Rahasia dijaga, walau ditanya
+✅ Sampaikan saat waktunya tepat
+✅ Kabar berat, sampaikan dengan lembut
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 686
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia #fathimah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Dibisiki Nabi ﷺ: menangis, lalu tersenyum. Apa rahasianya? 🤍
+"Wahai Fathimah, tidakkah engkau ridha menjadi pemimpin wanita orang-orang beriman?"
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih (lafaz Muslim))
+📖 Riyadus Shalihin no. 686
+
+✅ Rahasia dijaga, walau ditanya
+✅ Sampaikan saat waktunya tepat
+✅ Kabar berat, sampaikan dengan lembut
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia #fathimah #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Dibisiki Nabi ﷺ: menangis, lalu tersenyum. Apa rahasianya? 🤍
+
+"Wahai Fathimah, tidakkah engkau ridha menjadi pemimpin wanita orang-orang beriman?"
+('Aisyah radhiyallahu 'anha · Muttafaq 'alaih (lafaz Muslim)) · Riyadus Shalihin no. 686
+
+✅ Rahasia dijaga, walau ditanya
+✅ Sampaikan saat waktunya tepat
+✅ Kabar berat, sampaikan dengan lembut
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia
+```
+
+## Video 33: Anak kecil yang menjaga rahasia Rasulullah ﷺ 🤫
+
+### Instagram
+```
+Anak kecil yang menjaga rahasia Rasulullah ﷺ 🤫
+
+لَا تُخْبِرَنَّ بِسِرِّ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَحَدًا
+
+"Jangan ceritakan rahasia Rasulullah ﷺ kepada siapa pun."
+(Anas bin Malik radhiyallahu 'anhu · HR. Muslim)
+
+Anas sejak kecil menjaga rahasia Rasulullah ﷺ, bahkan dari ibunya sendiri, dan ibunya justru menguatkan sikap itu.
+
+Pelajaran:
+✅ Anak pun bisa menjaga amanah
+✅ Orang tua ajarkan menjaga rahasia
+✅ Rahasia tetap rahasia, walau ke orang dekat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 687
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia #anasbinmalik #pendidikananak #amanah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Anak kecil yang menjaga rahasia Rasulullah ﷺ 🤫
+
+"Jangan ceritakan rahasia Rasulullah ﷺ kepada siapa pun."
+(Anas bin Malik radhiyallahu 'anhu · HR. Muslim)
+
+Anas sejak kecil menjaga rahasia Rasulullah ﷺ, bahkan dari ibunya sendiri, dan ibunya justru menguatkan sikap itu.
+
+Pelajaran:
+✅ Anak pun bisa menjaga amanah
+✅ Orang tua ajarkan menjaga rahasia
+✅ Rahasia tetap rahasia, walau ke orang dekat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 687
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia #anasbinmalik #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Anak kecil yang menjaga rahasia Rasulullah ﷺ 🤫
+"Jangan ceritakan rahasia Rasulullah ﷺ kepada siapa pun."
+(Anas bin Malik radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 687
+
+✅ Anak pun bisa menjaga amanah
+✅ Orang tua ajarkan menjaga rahasia
+✅ Rahasia tetap rahasia, walau ke orang dekat
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia #anasbinmalik #pendidikananak #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Anak kecil yang menjaga rahasia Rasulullah ﷺ 🤫
+
+"Jangan ceritakan rahasia Rasulullah ﷺ kepada siapa pun."
+(Anas bin Malik radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 687
+
+✅ Anak pun bisa menjaga amanah
+✅ Orang tua ajarkan menjaga rahasia
+✅ Rahasia tetap rahasia, walau ke orang dekat
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#menjagarahasia
+```
+
+## Video 34: Tanda munafik yang keempat ⚠️
+
+### Instagram
+```
+Tanda munafik yang keempat ⚠️
+
+أَرْبَعٌ مَنْ كُنَّ فِيهِ كَانَ مُنَافِقًا خَالِصًا: إِذَا اؤْتُمِنَ خَانَ، وَإِذَا حَدَّثَ كَذَبَ، وَإِذَا عَاهَدَ غَدَرَ، وَإِذَا خَاصَمَ فَجَرَ
+
+"Empat sifat munafik: dipercaya khianat, bicara dusta, berjanji ingkar, bertengkar melampaui batas."
+('Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Khianat, dusta, ingkar janji, dan melampaui batas saat bertengkar adalah sifat munafik. Satu saja sudah menjadi cabang kemunafikan, sampai ditinggalkan.
+
+Pelajaran:
+✅ Jaga amanah & lisan
+✅ Tepati janji
+✅ Saat berselisih, tetap adil
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 689
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#tandamunafik #amanah #tepatijanji #akhlakmulia #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Tanda munafik yang keempat ⚠️
+
+"Empat sifat munafik: dipercaya khianat, bicara dusta, berjanji ingkar, bertengkar melampaui batas."
+('Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Khianat, dusta, ingkar janji, dan melampaui batas saat bertengkar adalah sifat munafik. Satu saja sudah menjadi cabang kemunafikan, sampai ditinggalkan.
+
+Pelajaran:
+✅ Jaga amanah & lisan
+✅ Tepati janji
+✅ Saat berselisih, tetap adil
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 689
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#tandamunafik #amanah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Tanda munafik yang keempat ⚠️
+"Empat sifat munafik: dipercaya khianat, bicara dusta, berjanji ingkar, bertengkar melampaui batas."
+('Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 689
+
+✅ Jaga amanah & lisan
+✅ Tepati janji
+✅ Saat berselisih, tetap adil
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#tandamunafik #amanah #tepatijanji #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Tanda munafik yang keempat ⚠️
+
+"Empat sifat munafik: dipercaya khianat, bicara dusta, berjanji ingkar, bertengkar melampaui batas."
+('Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma · Muttafaq 'alaih) · Riyadus Shalihin no. 689
+
+✅ Jaga amanah & lisan
+✅ Tepati janji
+✅ Saat berselisih, tetap adil
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#tandamunafik
+```
+
+## Video 35: Janji Nabi ﷺ tetap ditepati, walau beliau sudah wafat 🤝
+
+### Instagram
+```
+Janji Nabi ﷺ tetap ditepati, walau beliau sudah wafat 🤝
+
+لَوْ قَدْ جَاءَ مَالُ الْبَحْرَيْنِ أَعْطَيْتُكَ هَكَذَا وَهَكَذَا وَهَكَذَا
+
+"Seandainya harta Bahrain datang, aku akan memberimu sekian, sekian, dan sekian."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Janji Rasulullah ﷺ tetap ditunaikan oleh Abu Bakar setelah beliau wafat. Janji adalah utang yang harus dilunasi.
+
+Pelajaran:
+✅ Janji adalah utang
+✅ Tunaikan janji orang yang telah wafat
+✅ Pemimpin melunasi janji pendahulunya
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 690
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#tepatijanji #janjiadalahutang #kisahsahabat #amanah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Janji Nabi ﷺ tetap ditepati, walau beliau sudah wafat 🤝
+
+"Seandainya harta Bahrain datang, aku akan memberimu sekian, sekian, dan sekian."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Janji Rasulullah ﷺ tetap ditunaikan oleh Abu Bakar setelah beliau wafat. Janji adalah utang yang harus dilunasi.
+
+Pelajaran:
+✅ Janji adalah utang
+✅ Tunaikan janji orang yang telah wafat
+✅ Pemimpin melunasi janji pendahulunya
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 690
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#tepatijanji #janjiadalahutang #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Janji Nabi ﷺ tetap ditepati, walau beliau sudah wafat 🤝
+"Seandainya harta Bahrain datang, aku akan memberimu sekian, sekian, dan sekian."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 690
+
+✅ Janji adalah utang
+✅ Tunaikan janji orang yang telah wafat
+✅ Pemimpin melunasi janji pendahulunya
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#tepatijanji #janjiadalahutang #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Janji Nabi ﷺ tetap ditepati, walau beliau sudah wafat 🤝
+
+"Seandainya harta Bahrain datang, aku akan memberimu sekian, sekian, dan sekian."
+(Jabir bin 'Abdillah radhiyallahu 'anhuma · Muttafaq 'alaih) · Riyadus Shalihin no. 690
+
+✅ Janji adalah utang
+✅ Tunaikan janji orang yang telah wafat
+✅ Pemimpin melunasi janji pendahulunya
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#tepatijanji
+```

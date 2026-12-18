@@ -638,7 +638,7 @@ const PemandanganMutiara: React.FC<{durasi: number; redup?: boolean}> = ({durasi
 );
 
 // Kafilah unta berangkat saat fajar (hadist no. 19)
-const PemandanganKafilah: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+const PemandanganKafilah: React.FC<{durasi: number; redup?: boolean; tokoh?: boolean}> = ({durasi, redup, tokoh = true}) => (
   <Kamera durasi={durasi} dari={1} ke={1.06}>
     <Langit suasana="pagi" />
     <SinarPagi cx={820} cy={HORIZON - 20} />
@@ -647,7 +647,7 @@ const PemandanganKafilah: React.FC<{durasi: number; redup?: boolean}> = ({durasi
     <PohonKurma x={230} tinggi={420} />
     <Unta x={300} y={HORIZON + 40} skala={0.8} muatan="#A8483A" jalan={1.2} />
     <Unta x={560} y={HORIZON + 60} skala={0.9} muatan="#3F6A6A" jalan={1.2} />
-    <Tokoh x={160} warna="#5C4434" kainKepala="#EDE3D0" gerak="angkat" tinggi={360} />
+    {tokoh && <Tokoh x={160} warna="#5C4434" kainKepala="#EDE3D0" gerak="angkat" tinggi={360} />}
     {redup && <rect x={0} y={0} width={W} height={H} fill="#0F1A18" opacity={0.3} />}
     <Partikel suasana="pagi" />
     <AlasGelap />
@@ -1037,6 +1037,8 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
       return <PemandanganMutiara durasi={durasi} redup={redup} />;
     case 'kafilah':
       return <PemandanganKafilah durasi={durasi} redup={redup} />;
+    case 'kafilah_kosong':
+      return <PemandanganKafilah durasi={durasi} redup={redup} tokoh={false} />;
     case 'ied':
       return <PemandanganIed durasi={durasi} redup={redup} />;
     case 'majelis':

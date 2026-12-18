@@ -37,6 +37,11 @@ TOPIK = {
     28: ("Saat haji pun, Rasulullah ﷺ mendahulukan kanan 🕋", ["haji", "mina", "manasikhaji", "tahallul"]),
     29: ("Tiga adab makan dalam satu nasihat 🍽️", ["adabmakan", "bismillah", "makantangankanan", "adabanak"]),
     30: ("Lupa baca bismillah sebelum makan? Ini doanya 🤲", ["doamakan", "bismillah", "adabmakan", "doaharian"]),
+    31: ("Kenapa Abu Bakar diam saat ditawari menikah? 🤫", ["menjagarahasia", "amanah", "kisahsahabat", "abubakar"]),
+    32: ("Dibisiki Nabi ﷺ: menangis, lalu tersenyum. Apa rahasianya? 🤍", ["menjagarahasia", "fathimah", "kisahsahabat", "amanah"]),
+    33: ("Anak kecil yang menjaga rahasia Rasulullah ﷺ 🤫", ["menjagarahasia", "anasbinmalik", "pendidikananak", "amanah"]),
+    34: ("Tanda munafik yang keempat ⚠️", ["tandamunafik", "amanah", "tepatijanji", "akhlakmulia"]),
+    35: ("Janji Nabi ﷺ tetap ditepati, walau beliau sudah wafat 🤝", ["tepatijanji", "janjiadalahutang", "kisahsahabat", "amanah"]),
 }
 UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
         "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]
