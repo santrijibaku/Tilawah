@@ -29,7 +29,7 @@
     "Lalu, bagaimana Allah menjawabnya? Simak di *part 2*."
    ],
    "adegan": [
-    {"jenis": "pembuka", "dari": 0, "latar": "lukis_yatsrib", "badge": "ASBABUN NUZUL · PART 1"},
+    {"jenis": "pembuka", "dari": 0, "latar": "lukis_kampung_gang", "badge": "ASBABUN NUZUL · PART 1"},
     {"jenis": "ilustrasi", "dari": 2, "latar": "lukis_ajakan_yahudi", "badge": "SEBUAH AJAKAN"},
     {"jenis": "ilustrasi", "dari": 4, "latar": "lukis_ajakan_nasrani", "badge": "AJAKAN SERUPA"},
     {"jenis": "bersambung", "dari": 5, "latar": "lukis_wahyu_turun", "badge": "ASBABUN NUZUL · PART 1", "judul": "PART 2", "isi": "Jawaban dari Allah"}

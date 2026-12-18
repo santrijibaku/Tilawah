@@ -915,6 +915,51 @@ const AdeganLangitIbrahim: React.FC<{durasi: number; redup?: boolean}> = ({duras
   );
 };
 
+/* ---------- Latar kampung Madinah: empat sudut pandang baru ---------- */
+
+// Gang sempit di dalam kampung, cahaya pagi menyerong
+const AdeganKampungGang: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="kampung-gang" durasi={durasi} redup={redup} zoom={[1.0, 1.14]} titik="58% 48%">
+    <Cahaya x={913} y={562} r={460} warna="#FFE2A8" kuat={0.45} />
+    <Sinar x={913} y={420} r={700} warna="#FFF0C8" kuat={0.22} />
+    <Butiran jumlah={18} atas={600} bawah={1400} />
+  </Panggung>
+);
+
+// Pemandangan oasis Madinah dari atas bukit batu hitam
+const AdeganKampungBukit: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="kampung-bukit" durasi={durasi} redup={redup} zoom={[1.12, 1.0]} titik="50% 35%" geser={[-12, 12]}>
+    <Cahaya x={709} y={300} r={520} warna="#FFD9A0" kuat={0.45} />
+    <Burung y={380} />
+    <Butiran jumlah={12} atas={500} bawah={1100} />
+  </Panggung>
+);
+
+// Sumur batu & kebun kurma di tepi kampung, kabut pagi
+const AdeganKampungSumur: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="kampung-sumur" durasi={durasi} redup={redup} zoom={[1.04, 1.12]} titik="40% 45%" geser={[10, -10]}>
+    <Cahaya x={190} y={422} r={420} warna="#FFD58A" kuat={0.55} />
+    <Sinar x={190} y={422} r={640} warna="#FFE9B8" kuat={0.25} />
+    <Butiran jumlah={20} atas={500} bawah={1300} naik />
+  </Panggung>
+);
+
+// Lapangan kecil kampung saat senja, lampu minyak menyala di pintu-pintu
+const AdeganKampungSenja: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  const kedip = (k: number) => 0.5 + 0.12 * Math.sin(f / 11 + k);
+  return (
+    <Panggung latar="kampung-senja" durasi={durasi} redup={redup} zoom={[1.1, 1.0]} titik="50% 50%" geser={[-8, 8]}>
+      <Cahaya x={826} y={197} r={150} warna="#FFF6DC" kuat={0.45} />
+      <Cahaya x={126} y={956} r={130} warna="#FFC870" kuat={kedip(0)} />
+      <Cahaya x={347} y={956} r={110} warna="#FFC870" kuat={kedip(1.7)} />
+      <Cahaya x={668} y={984} r={110} warna="#FFC870" kuat={kedip(3.1)} />
+      <Cahaya x={931} y={998} r={110} warna="#FFC870" kuat={kedip(4.4)} />
+      <Butiran jumlah={26} warna="#FFFFFF" atas={60} bawah={600} ukuran={3} />
+    </Panggung>
+  );
+};
+
 /* ---------- Adegan kisah QS Al-Baqarah 158 ---------- */
 
 // Bukit Shafa (kiri) & Marwah (kanan) dengan lembah di antaranya; redup = suasana "merasa berat"
@@ -1054,6 +1099,14 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganMajelisTanya durasi={durasi} redup={redup} />;
     case 'lukis_usul_umar':
       return <AdeganUsulUmar durasi={durasi} redup={redup} />;
+    case 'lukis_kampung_gang':
+      return <AdeganKampungGang durasi={durasi} redup={redup} />;
+    case 'lukis_kampung_bukit':
+      return <AdeganKampungBukit durasi={durasi} redup={redup} />;
+    case 'lukis_kampung_sumur':
+      return <AdeganKampungSumur durasi={durasi} redup={redup} />;
+    case 'lukis_kampung_senja':
+      return <AdeganKampungSenja durasi={durasi} redup={redup} />;
     case 'lukis_usul_madinah':
       return <AdeganUsulMadinah durasi={durasi} redup={redup} />;
     default:

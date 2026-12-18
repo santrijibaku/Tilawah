@@ -31,7 +31,7 @@
    ],
    "adegan": [
     {"jenis": "pembuka", "dari": 0, "latar": "lukis_shafa_marwah", "badge": "ASBABUN NUZUL · PART 1"},
-    {"jenis": "ilustrasi", "dari": 2, "latar": "lukis_yatsrib", "badge": "MASA JAHILIYAH"},
+    {"jenis": "ilustrasi", "dari": 2, "latar": "lukis_kampung_bukit", "badge": "MASA JAHILIYAH"},
     {"jenis": "ilustrasi", "dari": 3, "latar": "lukis_shafa_marwah_redup", "badge": "MERASA BERAT"},
     {"jenis": "ilustrasi", "dari": 4, "latar": "lukis_majelis_tanya", "badge": "SEBUAH PERTANYAAN"},
     {"jenis": "bersambung", "dari": 6, "latar": "lukis_wahyu_turun", "badge": "ASBABUN NUZUL · PART 1", "judul": "PART 2", "isi": "Jawaban dari Allah"}
