@@ -2,16 +2,29 @@ import React from 'react';
 import {AbsoluteFill, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {SERIF_FONT, loadFonts} from './fonts';
 import {Badge, LogoLangit, Merek} from './HadistShorts';
-import teks from '../public/tokoh/pembuka-3d.json';
+import umum from '../public/tokoh/pembuka-3d.json';
+import v36 from '../public/tokoh/pembuka-36.json';
+import v39 from '../public/tokoh/pembuka-39.json';
+import v40 from '../public/tokoh/pembuka-40.json';
+
+type Data = {klip: {file: string; lama: number}[]; akhir?: string; kata: {t: string; m: number; s: number}[]; kalimat: number[][]};
+// varian: pembuka umum, atau peci rajut dengan kalimat khusus untuk video tertentu
+const VARIAN: Record<string, Data> = {umum, '36': v36, '39': v39, '40': v40};
+export type Pembuka3DProps = {varian?: string};
+const data = (v?: string): Data => VARIAN[v ?? 'umum'] ?? umum;
+const SISA_KARTU = 44; // frame setelah tokoh ke-2 selesai bicara (kartu judul)
+export const durasiPembuka3D = (v?: string) => {
+  const k = data(v).klip;
+  return Math.round(k[0].lama * 30) + Math.round(k[1].lama * 30) + SISA_KARTU - 1;
+};
 
 loadFonts();
 const EMAS = '#F2C46D';
 const KRIM = '#FBF3E2';
-const KLIP = teks.klip;
-const LAMA_KLIP = KLIP.reduce((a, k) => a + k.lama, 0);
 export const DURASI_PEMBUKA_3D = 300;
 
-const Subtitle: React.FC = () => {
+const Subtitle: React.FC<{teks: Data}> = ({teks}) => {
+  const LAMA_KLIP = teks.klip.reduce((a, k) => a + k.lama, 0);
   const f = useCurrentFrame();
   const t = f / 30;
   const kal = teks.kalimat.find(([a, b]) => t >= teks.kata[a].m - 0.15 && t <= (teks.kata[b + 1]?.m ?? LAMA_KLIP + 0.3) - 0.05);
@@ -47,7 +60,9 @@ const KartuAkhir: React.FC = () => {
   );
 };
 
-export const Pembuka3D: React.FC = () => {
+export const Pembuka3D: React.FC<Pembuka3DProps> = ({varian}) => {
+  const teks = data(varian);
+  const KLIP = teks.klip;
   const fA = Math.round(KLIP[0].lama * 30);
   const fB = Math.round(KLIP[1].lama * 30);
   const akhir = fA + fB;
@@ -64,9 +79,9 @@ export const Pembuka3D: React.FC = () => {
       </Sequence>
       <Sequence from={akhir}>
         {/* frame terakhir asli klip ke-2 (Freeze pada OffthreadVideo mengambil pose yang salah) */}
-        <Img src={staticFile('tokoh/akhir-kanan.png')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom(fA)})`}} />
+        <Img src={staticFile(teks.akhir ?? 'tokoh/akhir-kanan.png')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom(fA)})`}} />
       </Sequence>
-      <Sequence durationInFrames={akhir + 4}><Subtitle /></Sequence>
+      <Sequence durationInFrames={akhir + 4}><Subtitle teks={teks} /></Sequence>
       <Badge isi="KISAH DALAM HADIST" />
       <Merek />
       <Sequence from={akhir - 6}><KartuAkhir /></Sequence>
