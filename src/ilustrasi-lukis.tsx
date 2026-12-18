@@ -869,3 +869,7 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return null;
   }
 };
+
+// Dipakai juga oleh video pengantar (src/PengantarLukis.tsx)
+export {Panggung, TokohUrutan, Cahaya, Sinar, Butiran, Malam, Sprite, MAJELIS};
+export type {Lembar, Gambar, Info};

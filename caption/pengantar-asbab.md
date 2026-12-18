@@ -12,7 +12,11 @@ Catatan:
 - Pemeriksaan riwayat: *Shahih Asbab an-Nuzul*, Ibrahim Muhammad al-'Ali. Terjemah ayat: Kemenag RI.
 - Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.
 
-Video: tanpa gambar manusia (kartu, peta, kitab).
+Ada dua versi video (caption sama):
+- Gaya Safinah (kartu, peta, kitab, tanpa gambar manusia): `out/pengantar-asbab-1.mp4`, `out/pengantar-asbab-2.mp4`
+- Gaya lukis seperti video kisah: `out/pengantar-asbab-lukis-1.mp4`, `out/pengantar-asbab-lukis-2.mp4`
+  Imam Al-Wahidi & gurunya hanya ilustrasi, wajah dalam bayangan tanpa detail. Latar kisah beliau memakai
+  lukisan Naisabur (kota, masjid, ruang kerja ulama), bukan Madinah. Madinah hanya di bagian masa Nabi ﷺ (video 2).
 
 ---
 

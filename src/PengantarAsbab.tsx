@@ -40,7 +40,7 @@ export const hitungDurasiPengantarAsbab: CalculateMetadataFunction<PengantarAsba
   durationInFrames: s(ambilWaktu(props.nomor).durasi),
 });
 
-const alfa = (hex: string, a: number) => {
+export const alfa = (hex: string, a: number) => {
   const n = parseInt(hex.replace('#', '').slice(0, 6), 16);
   return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a.toFixed(3)})`;
 };
@@ -118,7 +118,7 @@ const ProgressBar: React.FC<{durasi: number}> = ({durasi}) => {
 };
 
 type Potong = {teks: string; emas: boolean};
-const pecah = (isi: string) => {
+export const pecah = (isi: string) => {
   const kata: Potong[][] = [];
   let emas = false;
   for (const token of isi.split(/\s+/).filter(Boolean)) {
@@ -164,14 +164,14 @@ const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap: number; tunda: n
 
 /* ---------- Komponen kecil ---------- */
 
-const Muncul: React.FC<{pada: number; children: React.ReactNode; dari?: number; style?: React.CSSProperties}> = ({pada, children, dari = 40, style}) => {
+export const Muncul: React.FC<{pada: number; children: React.ReactNode; dari?: number; style?: React.CSSProperties}> = ({pada, children, dari = 40, style}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const m = spring({frame: f - pada, fps, config: {damping: 15}});
   return <div style={{opacity: m, transform: `translateY(${(1 - m) * dari}px)`, ...style}}>{children}</div>;
 };
 
-const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> = ({label, children, top = 500}) => {
+export const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> = ({label, children, top = 500}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const m = spring({frame: f - 4, fps, config: {damping: 16}});
@@ -188,13 +188,13 @@ const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> 
   );
 };
 
-const Pil: React.FC<{isi: React.ReactNode; warna?: string; besar?: number}> = ({isi, warna = MARUN, besar = 36}) => (
+export const Pil: React.FC<{isi: React.ReactNode; warna?: string; besar?: number}> = ({isi, warna = MARUN, besar = 36}) => (
   <div style={{display: 'inline-block', background: warna, color: KRIM, borderRadius: 999, padding: '12px 32px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: besar, boxShadow: '0 12px 30px #00000055'}}>
     {isi}
   </div>
 );
 
-const Ceklis: React.FC<{isi: string; pada: number; ket?: string}> = ({isi, pada, ket}) => {
+export const Ceklis: React.FC<{isi: string; pada: number; ket?: string}> = ({isi, pada, ket}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const m = spring({frame: f - pada, fps, config: {damping: 14}});
@@ -209,7 +209,7 @@ const Ceklis: React.FC<{isi: string; pada: number; ket?: string}> = ({isi, pada,
   );
 };
 
-const Buku: React.FC<{judul: string; sub?: string; warna: string; lebar?: number; tinggi?: number; emas?: boolean; besar?: number}> = ({judul, sub, warna, lebar = 760, tinggi = 110, emas, besar = 48}) => {
+export const Buku: React.FC<{judul: string; sub?: string; warna: string; lebar?: number; tinggi?: number; emas?: boolean; besar?: number}> = ({judul, sub, warna, lebar = 760, tinggi = 110, emas, besar = 48}) => {
   const f = useCurrentFrame();
   return (
     <div
@@ -248,7 +248,7 @@ const Judul: React.FC<{bagian: number; judul: string; judulPada: number}> = ({ba
   );
 };
 
-const Penutup: React.FC<{kartu: React.ReactNode; followPada: number}> = ({kartu, followPada}) => {
+export const Penutup: React.FC<{kartu: React.ReactNode; followPada: number}> = ({kartu, followPada}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const pop = spring({frame: f - followPada, fps, config: {damping: 13}});
@@ -540,7 +540,7 @@ const TidakSemua: React.FC<{banyakPada: number}> = ({banyakPada}) => {
   );
 };
 
-const KUTIPAN = 'وَلَا يَحِلُّ الْقَوْلُ فِي أَسْبَابِ نُزُولِ الْكِتَابِ إِلَّا بِالرِّوَايَةِ وَالسَّمَاعِ مِمَّنْ شَاهَدُوا التَّنْزِيلَ';
+export const KUTIPAN = 'وَلَا يَحِلُّ الْقَوْلُ فِي أَسْبَابِ نُزُولِ الْكِتَابِ إِلَّا بِالرِّوَايَةِ وَالسَّمَاعِ مِمَّنْ شَاهَدُوا التَّنْزِيلَ';
 
 const Kutipan: React.FC<{bacaMulai: number; bacaSelesai: number}> = ({bacaMulai, bacaSelesai}) => {
   const f = useCurrentFrame();
