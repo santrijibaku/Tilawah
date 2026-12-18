@@ -27,13 +27,16 @@ PAD_A, PAD_B = 0.12, 0.18  # potongan suara sedikit melebar dari batas kata
 MAKS = 70.0  # batas 1 menit 10 detik (permintaan pemilik akun)
 # video pengantar (penulis & kitab): batas terpendek antara TikTok (10 menit) dan Instagram Reels (3 menit)
 MAKS_PENGANTAR = 180.0
+JEDA_PENGANTAR = 1.2
 
 
 def durasi(f):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]))
 
 
-def buat(spec, jeda=JEDA):
+def buat(spec, jeda=None):
+    if jeda is None:  # pengantar: jeda lebih lega, poinnya panjang untuk dibaca
+        jeda = JEDA_PENGANTAR if spec.get("pengantar") else JEDA
     vid = spec["id"]
     folder = ROOT / f"public/narasi/safinah-{vid}"
     w = json.loads((folder / "waktu.json").read_text(encoding="utf-8"))

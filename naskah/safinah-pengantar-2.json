@@ -22,20 +22,21 @@
  "terjemah": {
   "pembuka": "Mengenal kitab Safinatun Najah:",
   "poin": [
-   "Safinatun Najah berarti “perahu keselamatan”.",
-   "Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.",
-   "Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.",
-   "Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.",
-   "Banyak dikaji para pemula di pesantren dan madrasah Nusantara."
+   "Safinatun Najah berarti “perahu keselamatan”: ilmu agama diibaratkan perahu yang menyelamatkan.",
+   "Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: tentang dasar-dasar agama dan fiqih.",
+   "Kitab ini ringkas dan mudah dipelajari: dimulai dari dasar akidah, seperti rukun Islam dan rukun iman, lalu fiqih ibadah mazhab Syafi’i.",
+   "Isinya enam bab: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa, yang dalam terjemah ini terbagi menjadi 65 pembahasan.",
+   "Para ulama menulis syarahnya, antara lain Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.",
+   "Hingga kini, kitab ini menjadi pelajaran fiqih pertama bagi banyak santri di pesantren dan madrasah Nusantara."
   ]
  },
  "catatan_naskah": [
   "VIDEO PENGANTAR: isinya bukan teks matan, melainkan data sejarah penulis/kitab yang disusun dari sumber umum (biografi yang lazim dikutip di Indonesia). WAJIB diperiksa ustadz sebelum ditayangkan."
  ],
- "catatan_periksa": "Periksa: judul lengkap (versi PDF Maktabah Ar Razin; ada juga judul 'fima yajibu ‘alal ‘abdi li maulah'), urutan enam bab (mengikuti terjemah Abu Razin), dan syarah Kasyifatus Saja karya Syekh Nawawi al-Bantani.",
+ "catatan_periksa": "Periksa: makna nama (perahu keselamatan; pengibaratan ilmu sebagai perahu), judul lengkap (versi PDF Maktabah Ar Razin; ada juga 'fima yajibu ‘alal ‘abdi li maulah'), urutan enam bab (mengikuti terjemah Abu Razin), syarah Kasyifatus Saja (Syekh Nawawi al-Bantani), dan klaim 'pelajaran fiqih pertama' di pesantren.",
  "terjemah_perlu_diperiksa": true,
  "naskah_perlu_diperiksa": true,
  "perlu_diperiksa": true,
- "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pengantar seri, bagian dua: Mengenal Kitab Safinatun Najah. [long pause] Mengenal kitab Safinatun Najah: [long pause] Safinatun Najah berarti perahu keselamatan. [long pause] Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih. [long pause] Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa. [long pause] Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja. [long pause] Banyak dikaji para pemula di pesantren dan madrasah Nusantara. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pengantar seri, bagian dua: Mengenal Kitab Safinatun Najah. [long pause] Mengenal kitab Safinatun Najah: [long pause] Safinatun Najah berarti perahu keselamatan: ilmu agama diibaratkan perahu yang menyelamatkan. [long pause] Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: tentang dasar-dasar agama dan fiqih. [long pause] Kitab ini ringkas dan mudah dipelajari: dimulai dari dasar akidah, seperti rukun Islam dan rukun iman, lalu fiqih ibadah mazhab Syafi’i. [long pause] Isinya enam bab: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa, yang dalam terjemah ini terbagi menjadi 65 pembahasan. [long pause] Para ulama menulis syarahnya, antara lain Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja. [long pause] Hingga kini, kitab ini menjadi pelajaran fiqih pertama bagi banyak santri di pesantren dan madrasah Nusantara. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
  "prompt_arab": "سَفِينَةُ النَّجَاةِ فِي أُصُولِ الدِّينِ وَالْفِقْهِ."
 }

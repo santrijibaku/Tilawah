@@ -24,20 +24,21 @@
  "terjemah": {
   "pembuka": "Mengenal penulis kitab Safinatun Najah:",
   "poin": [
-   "Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.",
-   "Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.",
-   "Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.",
-   "Beliau merantau dan berdakwah hingga ke Nusantara.",
-   "Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M."
+   "Nama lengkap beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami, seorang ulama bermazhab Syafi’i.",
+   "Beliau lahir di Dzi Ashbah, sebuah daerah di Hadhramaut, Yaman, negeri yang banyak melahirkan ulama.",
+   "Beliau menuntut ilmu agama hingga menguasai fiqih, dan dikenal pula sebagai pengajar Al-Qur’an.",
+   "Beliau merantau untuk berdakwah, hingga akhirnya menetap di Batavia, Nusantara.",
+   "Karya beliau, Safinatun Najah, menjadi bekal dasar agama bagi para pemula.",
+   "Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M. Semoga Allah merahmati beliau."
   ]
  },
  "catatan_naskah": [
   "VIDEO PENGANTAR: isinya bukan teks matan, melainkan data sejarah penulis/kitab yang disusun dari sumber umum (biografi yang lazim dikutip di Indonesia). WAJIB diperiksa ustadz sebelum ditayangkan."
  ],
- "catatan_periksa": "Periksa: nama lengkap (bin Abdullah bin Sa’ad), tempat lahir Dzi Ashbah, sifat 'pengajar Al-Qur’an', perjalanan ke Nusantara, dan tahun wafat 1271 H / 1855 M (sebagian sumber menyebut 1270 H).",
+ "catatan_periksa": "Periksa: nama lengkap (bin Abdullah bin Sa’ad), tempat lahir Dzi Ashbah, 'menguasai fiqih & pengajar Al-Qur’an', perjalanan dakwah hingga menetap di Batavia, dan tahun wafat 1271 H / 1855 M (sebagian sumber menyebut 1270 H).",
  "terjemah_perlu_diperiksa": true,
  "naskah_perlu_diperiksa": true,
  "perlu_diperiksa": true,
- "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pengantar seri, bagian satu: Mengenal Penulis Safinatun Najah. [long pause] Mengenal penulis kitab Safinatun Najah: [long pause] Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami. [long pause] Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman. [long pause] Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an. [long pause] Beliau merantau dan berdakwah hingga ke Nusantara. [long pause] Beliau wafat di Batavia, Jakarta, pada tahun seribu dua ratus tujuh puluh satu Hijriah, atau seribu delapan ratus lima puluh lima Masehi. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
+ "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pengantar seri, bagian satu: Mengenal Penulis Safinatun Najah. [long pause] Mengenal penulis kitab Safinatun Najah: [long pause] Nama lengkap beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami, seorang ulama bermazhab Syafi’i. [long pause] Beliau lahir di Dzi Ashbah, sebuah daerah di Hadhramaut, Yaman, negeri yang banyak melahirkan ulama. [long pause] Beliau menuntut ilmu agama hingga menguasai fiqih, dan dikenal pula sebagai pengajar Al-Qur’an. [long pause] Beliau merantau untuk berdakwah, hingga akhirnya menetap di Batavia, Nusantara. [long pause] Karya beliau, Safinatun Najah, menjadi bekal dasar agama bagi para pemula. [long pause] Beliau wafat di Batavia, Jakarta, pada tahun seribu dua ratus tujuh puluh satu Hijriah, atau seribu delapan ratus lima puluh lima Masehi. Semoga Allah merahmati beliau. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
  "prompt_arab": "صَاحِبُ سَفِينَةِ النَّجَاةِ. الشَّيْخُ سَالِمُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ سُمَيْرٍ الْحَضْرَمِيُّ."
 }

@@ -20,11 +20,12 @@ Siapa penulis kitab Safinatun Najah? 📖
 الشَّيْخُ سَالِمُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ سُمَيْرٍ الْحَضْرَمِيُّ
 
 Mengenal penulis kitab Safinatun Najah:
-Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
-Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
-Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
-Beliau merantau dan berdakwah hingga ke Nusantara.
-Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
+Nama lengkap beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami, seorang ulama bermazhab Syafi’i.
+Beliau lahir di Dzi Ashbah, sebuah daerah di Hadhramaut, Yaman, negeri yang banyak melahirkan ulama.
+Beliau menuntut ilmu agama hingga menguasai fiqih, dan dikenal pula sebagai pengajar Al-Qur’an.
+Beliau merantau untuk berdakwah, hingga akhirnya menetap di Batavia, Nusantara.
+Karya beliau, Safinatun Najah, menjadi bekal dasar agama bagi para pemula.
+Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M. Semoga Allah merahmati beliau.
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -40,11 +41,12 @@ Siapa penulis kitab Safinatun Najah? 📖
 📖 Pengantar seri Safinatun Najah (1/2): Mengenal Penulis Safinatun Najah
 
 Mengenal penulis kitab Safinatun Najah:
-Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
-Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
-Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
-Beliau merantau dan berdakwah hingga ke Nusantara.
-Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
+Nama lengkap beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami, seorang ulama bermazhab Syafi’i.
+Beliau lahir di Dzi Ashbah, sebuah daerah di Hadhramaut, Yaman, negeri yang banyak melahirkan ulama.
+Beliau menuntut ilmu agama hingga menguasai fiqih, dan dikenal pula sebagai pengajar Al-Qur’an.
+Beliau merantau untuk berdakwah, hingga akhirnya menetap di Batavia, Nusantara.
+Karya beliau, Safinatun Najah, menjadi bekal dasar agama bagi para pemula.
+Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M. Semoga Allah merahmati beliau.
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -59,27 +61,21 @@ Siapa penulis kitab Safinatun Najah? 📖
 📖 Pengantar seri Safinatun Najah (1/2): Mengenal Penulis Safinatun Najah
 
 Mengenal penulis kitab Safinatun Najah:
-Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
-Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
-Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
-Beliau merantau dan berdakwah hingga ke Nusantara.
-Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
+Nama lengkap beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami, seorang ulama bermazhab Syafi’i.
+Beliau lahir di Dzi Ashbah, sebuah daerah di Hadhramaut, Yaman, negeri yang banyak melahirkan ulama.
+Beliau menuntut ilmu agama hingga menguasai fiqih, dan dikenal pula sebagai pengajar Al-Qur’an.
+Beliau merantau untuk berdakwah, hingga akhirnya menetap di Batavia, Nusantara.
+Karya beliau, Safinatun Najah, menjadi bekal dasar agama bagi para pemula.
+Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M. Semoga Allah merahmati beliau.
 
 Simpan & bagikan 🤍
 
 #syekhsalimbinsumair #ulamanusantara #biografiulama #safinatunnajah #kitabkuning #islam #fyp #dakwahislam
 ```
 
-### Threads (maks. 500 huruf, 1 tagar; 464 huruf)
+### Threads (maks. 500 huruf, 1 tagar; 134 huruf)
 ```
 Siapa penulis kitab Safinatun Najah? 📖
-
-Mengenal penulis kitab Safinatun Najah:
-Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
-Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
-Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
-Beliau merantau dan berdakwah hingga ke Nusantara.
-Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
 
 📖 Pengantar seri Safinatun Najah (1/2): Mengenal Penulis Safinatun Najah
 
@@ -101,11 +97,12 @@ Seri ini menampilkan teks Arab matan & terjemahnya, satu pembahasan per video.
 الشَّيْخُ سَالِمُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ سُمَيْرٍ الْحَضْرَمِيُّ
 
 Mengenal penulis kitab Safinatun Najah:
-Nama beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami.
-Beliau lahir di Dzi Ashbah, Hadhramaut, Yaman.
-Beliau ulama fiqih mazhab Syafi’i dan pengajar Al-Qur’an.
-Beliau merantau dan berdakwah hingga ke Nusantara.
-Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M.
+Nama lengkap beliau Syekh Salim bin Abdullah bin Sa’ad bin Sumair al-Hadhrami, seorang ulama bermazhab Syafi’i.
+Beliau lahir di Dzi Ashbah, sebuah daerah di Hadhramaut, Yaman, negeri yang banyak melahirkan ulama.
+Beliau menuntut ilmu agama hingga menguasai fiqih, dan dikenal pula sebagai pengajar Al-Qur’an.
+Beliau merantau untuk berdakwah, hingga akhirnya menetap di Batavia, Nusantara.
+Karya beliau, Safinatun Najah, menjadi bekal dasar agama bagi para pemula.
+Beliau wafat di Batavia (Jakarta) pada tahun 1271 H / 1855 M. Semoga Allah merahmati beliau.
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
@@ -140,11 +137,12 @@ Kenalan dulu dengan kitab Safinatun Najah 📖
 فِي أُصُولِ الدِّينِ وَالْفِقْهِ
 
 Mengenal kitab Safinatun Najah:
-Safinatun Najah berarti “perahu keselamatan”.
-Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.
-Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.
-Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
-Banyak dikaji para pemula di pesantren dan madrasah Nusantara.
+Safinatun Najah berarti “perahu keselamatan”: ilmu agama diibaratkan perahu yang menyelamatkan.
+Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: tentang dasar-dasar agama dan fiqih.
+Kitab ini ringkas dan mudah dipelajari: dimulai dari dasar akidah, seperti rukun Islam dan rukun iman, lalu fiqih ibadah mazhab Syafi’i.
+Isinya enam bab: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa, yang dalam terjemah ini terbagi menjadi 65 pembahasan.
+Para ulama menulis syarahnya, antara lain Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
+Hingga kini, kitab ini menjadi pelajaran fiqih pertama bagi banyak santri di pesantren dan madrasah Nusantara.
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -160,11 +158,12 @@ Kenalan dulu dengan kitab Safinatun Najah 📖
 📖 Pengantar seri Safinatun Najah (2/2): Mengenal Kitab Safinatun Najah
 
 Mengenal kitab Safinatun Najah:
-Safinatun Najah berarti “perahu keselamatan”.
-Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.
-Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.
-Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
-Banyak dikaji para pemula di pesantren dan madrasah Nusantara.
+Safinatun Najah berarti “perahu keselamatan”: ilmu agama diibaratkan perahu yang menyelamatkan.
+Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: tentang dasar-dasar agama dan fiqih.
+Kitab ini ringkas dan mudah dipelajari: dimulai dari dasar akidah, seperti rukun Islam dan rukun iman, lalu fiqih ibadah mazhab Syafi’i.
+Isinya enam bab: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa, yang dalam terjemah ini terbagi menjadi 65 pembahasan.
+Para ulama menulis syarahnya, antara lain Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
+Hingga kini, kitab ini menjadi pelajaran fiqih pertama bagi banyak santri di pesantren dan madrasah Nusantara.
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -179,11 +178,12 @@ Kenalan dulu dengan kitab Safinatun Najah 📖
 📖 Pengantar seri Safinatun Najah (2/2): Mengenal Kitab Safinatun Najah
 
 Mengenal kitab Safinatun Najah:
-Safinatun Najah berarti “perahu keselamatan”.
-Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.
-Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.
-Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
-Banyak dikaji para pemula di pesantren dan madrasah Nusantara.
+Safinatun Najah berarti “perahu keselamatan”: ilmu agama diibaratkan perahu yang menyelamatkan.
+Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: tentang dasar-dasar agama dan fiqih.
+Kitab ini ringkas dan mudah dipelajari: dimulai dari dasar akidah, seperti rukun Islam dan rukun iman, lalu fiqih ibadah mazhab Syafi’i.
+Isinya enam bab: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa, yang dalam terjemah ini terbagi menjadi 65 pembahasan.
+Para ulama menulis syarahnya, antara lain Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
+Hingga kini, kitab ini menjadi pelajaran fiqih pertama bagi banyak santri di pesantren dan madrasah Nusantara.
 
 Simpan & bagikan 🤍
 
@@ -214,11 +214,12 @@ Seri ini menampilkan teks Arab matan & terjemahnya, satu pembahasan per video.
 فِي أُصُولِ الدِّينِ وَالْفِقْهِ
 
 Mengenal kitab Safinatun Najah:
-Safinatun Najah berarti “perahu keselamatan”.
-Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: dasar-dasar agama dan fiqih.
-Kitab ringkas fiqih mazhab Syafi’i: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa.
-Disyarah antara lain oleh Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
-Banyak dikaji para pemula di pesantren dan madrasah Nusantara.
+Safinatun Najah berarti “perahu keselamatan”: ilmu agama diibaratkan perahu yang menyelamatkan.
+Judul lengkapnya Safinatun Najah fi Ushuliddin wal Fiqh: tentang dasar-dasar agama dan fiqih.
+Kitab ini ringkas dan mudah dipelajari: dimulai dari dasar akidah, seperti rukun Islam dan rukun iman, lalu fiqih ibadah mazhab Syafi’i.
+Isinya enam bab: Pendahuluan, Thaharah, Shalat, Jenazah, Zakat, dan Puasa, yang dalam terjemah ini terbagi menjadi 65 pembahasan.
+Para ulama menulis syarahnya, antara lain Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja.
+Hingga kini, kitab ini menjadi pelajaran fiqih pertama bagi banyak santri di pesantren dan madrasah Nusantara.
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)

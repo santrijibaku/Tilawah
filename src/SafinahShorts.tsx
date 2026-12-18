@@ -255,7 +255,8 @@ const Daftar: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) => 
   const pendek = v.tanpa_nomor && panjang <= 120;
   const ukuran = pendek ? 46 : panjang <= 200 ? 36 : panjang <= 320 ? 32 : panjang <= 420 ? 29 : 27;
   const ukuranArab = pendek ? 56 : ukuran - 2;
-  const ukuranTeks = v.arab_di_daftar === false ? ukuran + 8 : ukuran; // kartu pengantar: tanpa baris Arab, huruf lebih besar
+  // kartu pengantar: tanpa baris Arab, huruf lebih besar (kecuali poinnya panjang, agar tetap di area aman)
+  const ukuranTeks = v.arab_di_daftar === false ? (panjang > 450 ? 29 : ukuran + 8) : ukuran;
   return (
     <Kartu label={v.label_daftar ?? 'TERJEMAH MATAN'} top={480}>
       {v.waktu_pembuka && (
