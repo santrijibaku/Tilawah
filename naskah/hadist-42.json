@@ -1,0 +1,68 @@
+{
+ "nomor": 42,
+ "bab_file": 0,
+ "id_dataset": 7,
+ "perawi": "Abu Hurairah radhiyallahu 'anhu",
+ "sumber": "HR. Muslim",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Abu Hurairah radhiyallahu 'anhu berkata: Rasulullah ﷺ bersabda, \"Sesungguhnya Allah tidak melihat kepada tubuh kalian, tidak pula kepada rupa kalian, tetapi Dia melihat kepada hati dan amal kalian.\"",
+ "makna": "Yang dinilai Allah bukan penampilan luar, tetapi isi hati dan amal perbuatan.",
+ "sabda_arab": "إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى أَجْسَامِكُمْ، وَلَا إِلَى صُوَرِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+ "sabda_arti": "\"Allah tidak melihat tubuh dan rupa kalian, tetapi Dia melihat hati dan amal kalian.\"",
+ "sabda_penutup": "يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+ "pelajaran": [
+  "Rapikan hati, bukan hanya rupa",
+  "Amal yang dinilai, bukan gaya",
+  "Jangan menilai orang dari luar"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "ruang_pakaian",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Kita sering sibuk *merapikan penampilan.*",
+    "Padahal ada yang *lebih dilihat* oleh Allah."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "ruang_sisir",
+   "badge": "HR. Muslim",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Abu Hurairah meriwayatkan, Rasulullah ﷺ *bersabda*:",
+    "\"Sesungguhnya Allah tidak melihat kepada *tubuh* kalian, tidak pula kepada *rupa* kalian,\"",
+    "\"tetapi Dia melihat kepada *hati dan amal* kalian.\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "hati · amal",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "renung",
+   "kalimat": [
+    "Tubuh dan rupa *pemberian* Allah.",
+    "Hati dan amal, itulah yang *kita usahakan.*"
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "fajar",
+   "badge": "Riyadus Shalihin No. 7",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Rapikan *hati*, bukan hanya rupa.",
+    "Yang dinilai adalah *amal*, bukan gaya.",
+    "Jangan *menilai orang* dari luarnya saja."
+   ]
+  }
+ ]
+}

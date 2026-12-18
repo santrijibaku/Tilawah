@@ -47,6 +47,11 @@ TOPIK = {
     38: ("Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪", ["niat", "hijrah", "ikhlas", "semangatkebaikan"]),
     39: ("Tidak ikut berangkat, tapi pahalanya sama. Kok bisa? 🤔", ["niat", "ikhlas", "kisahsahabat", "pahala"]),
     40: ("Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰", ["sedekah", "niat", "kisahsahabat", "ikhlas"]),
+    41: ("Sakit parah, ingin sedekahkan hampir semua harta. Apa kata Nabi ﷺ? 🤲", ["nafkah", "sedekah", "niat", "kisahsahabat"]),
+    42: ("Yang dilihat Allah bukan rupamu, tapi ini 🤍", ["hati", "amalshalih", "niat", "ikhlas"]),
+    43: ("3 orang berangkat, hanya 1 yang di jalan Allah ⚖️", ["niat", "ikhlas", "lillahitaala", "jalanallah"]),
+    44: ("Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️", ["niat", "jagahati", "persaudaraan", "damai"]),
+    45: ("Setiap langkah ke masjid ternyata dihitung 👣", ["shalatberjamaah", "masjid", "niat", "keutamaanshalat"]),
 }
 UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
         "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]

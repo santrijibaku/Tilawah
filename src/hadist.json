@@ -7157,6 +7157,934 @@
       "naskah_perlu_diperiksa": true,
       "bab_singkat": "Bab Ikhlas & Niat",
       "sabda_label_perawi": "sabda Rasulullah ﷺ"
+    },
+    {
+      "nomor": 41,
+      "id_dataset": 6,
+      "nomor_kitab": 6,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Sa'd bin Abi Waqqash radhiyallahu 'anhu",
+      "perawi_en": "Abu Ishaq Sa'd bin Abu Waqqas (May Allah be pleased with him) (one of the ten who had been given the glad tidings of entry into Jannah) narrated:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي إسحاق سعد بن أبي وقاص مالك بن أهيب بن عبد مناف بن زهرة بن كلاب بن مرة بن كعب بن لؤى القرش الزهرى رضي الله عنه، أحد العشرة المشهود لهم بالجنة، رضي الله عنهم، قال‏:‏ ‏\n\"‏ جاءنى رسول الله صلى الله عليه وسلم يعودنى عام حجة الوداع من وجع اشتد بى فقلت‏:‏ يارسول الله  إني قد بلغ بى من الوجع ما ترى، وأنا ذو مال ولا يرثنى إلا ابنة لي، أفاتصدق بثلثى ما لي‏؟‏ قال‏:‏ لا، قلت‏:‏ فالشطر يارسول الله‏؟‏ فقال‏:‏ لا، قلت‏:‏ فالثلث يا رسول الله‏؟‏ قال الثلث والثلث كثير- أو كبير- إنك أن تذر ورثتك أغنياء خير من أن تذرهم عالة يتكففون الناس، وإنك لن تنفق نفقة تبتغى بها وجه الله إلا أجرت عليها حتى ما تجعل في  فيّ امرأتك قال‏:‏ فقلت‏:‏ يارسول الله أخلف بعد أصحابي‏؟‏ قال‏:‏ إنك لن تخلف فتعمل عملا تبتغي بهوجه الله إلا ازددت به درجة ورفعةً، ولعلك أن تخلف حتى ينتفع بك أقوام ويضرّ بك آخرون‏.‏ اللهم امض لآصحابى هجرتهم، ولا تردهم على أعقابهم، لكن البائس سعد بن خولة‏\"‏ يرثى له رسول الله صلى الله عليه وسلم أن مات بمكة‏.‏‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) visited me in my illness which became severe in the year of Hajjat-ul-Wada' (Farewell Pilgrimage). I said, \"O Messenger of Allah, you can see the pain which I am suffering and I am a man of means and there is none to inherit from me except one daughter. Should I give two-thirds of my property in charity?\" He (ﷺ) said, \"No\". I asked him, \"Then half?\" He said, \"No\". Then I asked, \"Can I give away one-third\". He said, \"Give away one-third, and that is still too much. It is better to leave your heirs well-off than to leave them poor, begging people. You will not expend a thing in charity for the sake of Allah, but you will be rewarded for it; even the morsel of food which you feed your wife\". I said, \"O Messenger of Allah, would I survive my companions?\" He said, \"If you survive others and accomplish a thing for the sake of Allah, you would gain higher ranking and standing. You will survive them ... your survival will be beneficial to people (the Muslim) and harmful to others (the enemies of Islam). You will survive others till the people will derive benefit from you, and others would be harmed by you.\" Messenger of Allah (ﷺ) further said, \"O Allah, complete for my Companions their emigration and do not cause them to retract.\" Sa'd bin Khaulah was unfortunate. Messenger of Allah (ﷺ) lamented his death as he died in Makkah..",
+      "terjemah_id": "Sa'd bin Abi Waqqash radhiyallahu 'anhu berkata: Rasulullah ﷺ menjengukku pada tahun Haji Wada' karena sakit yang sangat berat. Aku berkata, \"Wahai Rasulullah, sakitku sudah seperti yang engkau lihat. Aku punya harta, dan tidak ada yang mewarisiku kecuali seorang putriku. Bolehkah aku bersedekah dengan dua pertiga hartaku?\" Beliau menjawab, \"Tidak.\" Aku bertanya, \"Separuhnya, wahai Rasulullah?\" Beliau menjawab, \"Tidak.\" Aku bertanya, \"Sepertiga, wahai Rasulullah?\" Beliau bersabda, \"Sepertiga, dan sepertiga itu banyak. Sesungguhnya engkau meninggalkan ahli warismu dalam keadaan berkecukupan lebih baik daripada meninggalkan mereka miskin, meminta-minta kepada manusia. Dan sesungguhnya tidaklah engkau mengeluarkan suatu nafkah yang dengannya engkau mengharap wajah Allah, kecuali engkau diberi pahala karenanya, bahkan suapan yang engkau letakkan di mulut istrimu.\" (Hadist ini masih berlanjut; yang ditampilkan di video hanya bagian ini.)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Nafkah yang diniatkan untuk mencari wajah Allah berpahala, termasuk nafkah untuk keluarga sendiri. Bersedekah pun ada batasnya, dan meninggalkan ahli waris berkecukupan itu lebih baik.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Kejadian ada di dalam teks hadist (Sa'd sakit dan dijenguk Nabi ﷺ). Tidak ada tambahan cerita. Tokoh bernama tidak digambar; Nabi ﷺ tidak digambar. Hanya kamar, harta, dan hidangan."
+      },
+      "sabda_arab": "إِنَّكَ لَنْ تُنْفِقَ نَفَقَةً تَبْتَغِي بِهَا وَجْهَ اللَّهِ إِلَّا أُجِرْتَ عَلَيْهَا، حَتَّى مَا تَجْعَلُ فِي فِي امْرَأَتِكَ",
+      "sabda_arti": "\"Tidaklah engkau memberi nafkah karena mengharap wajah Allah, kecuali engkau diberi pahala, bahkan suapan di mulut istrimu.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "حَتَّى مَا تَجْعَلُ فِي فِي امْرَأَتِكَ",
+      "pelajaran": [
+        "Nafkah keluarga pun berpahala",
+        "Niatkan karena Allah",
+        "Sedekah ada batasnya"
+      ],
+      "video": {
+        "durasi": 73.35,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.66,
+            "latar": "kamar",
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 9.66,
+            "selesai": 23.46,
+            "latar": "kamar_padam"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 23.46,
+            "selesai": 36.21,
+            "latar": "dirham"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 36.21,
+            "selesai": 56.97,
+            "latar": "hidangan",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 56.97,
+            "selesai": 67.74,
+            "latar": "fajar",
+            "badge": "Riyadus Shalihin No. 6",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 67.74,
+            "selesai": 73.35,
+            "latar": "fajar",
+            "follow_mulai": 69.27
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 5.9,
+            "isi": "Sedang sakit parah, seorang sahabat ingin menyedekahkan *hampir semua hartanya.*",
+            "lama_ucap": 4.8
+          },
+          {
+            "mulai": 5.9,
+            "selesai": 9.66,
+            "isi": "Apa jawaban Nabi ﷺ?",
+            "lama_ucap": 2.24
+          },
+          {
+            "mulai": 9.66,
+            "selesai": 18.74,
+            "isi": "Sa'd bin Abi Waqqash bercerita: Nabi ﷺ *menjengukku* saat Haji Wada', ketika sakitku sangat berat.",
+            "lama_ucap": 7.84
+          },
+          {
+            "mulai": 18.74,
+            "selesai": 23.46,
+            "isi": "Aku punya harta, dan ahli warisku hanya *seorang putri.*",
+            "lama_ucap": 3.56
+          },
+          {
+            "mulai": 23.46,
+            "selesai": 28.78,
+            "isi": "\"Bolehkah aku sedekahkan *dua pertiga*?\" Beliau menjawab: *tidak.*",
+            "lama_ucap": 4.28
+          },
+          {
+            "mulai": 28.78,
+            "selesai": 32.5,
+            "isi": "\"Separuh?\" *Tidak.* \"Sepertiga?\"",
+            "lama_ucap": 3.28
+          },
+          {
+            "mulai": 32.5,
+            "selesai": 36.21,
+            "isi": "\"Sepertiga, dan sepertiga itu *banyak.*\"",
+            "lama_ucap": 3.16
+          },
+          {
+            "mulai": 36.21,
+            "selesai": 46.96,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 46.96,
+            "selesai": 53.07,
+            "isi": "\"Tidaklah engkau memberi nafkah karena *mengharap wajah Allah*, kecuali engkau diberi pahala,\"",
+            "lama_ucap": 5.29
+          },
+          {
+            "mulai": 53.07,
+            "selesai": 56.97,
+            "isi": "\"bahkan *suapan* yang engkau letakkan di mulut istrimu.\"",
+            "lama_ucap": 2.86
+          },
+          {
+            "mulai": 56.97,
+            "selesai": 59.88,
+            "isi": "Nafkah untuk keluarga pun *berpahala.*",
+            "lama_ucap": 2.08
+          },
+          {
+            "mulai": 59.88,
+            "selesai": 62.56,
+            "isi": "Asal *diniatkan* karena Allah.",
+            "lama_ucap": 1.81
+          },
+          {
+            "mulai": 62.56,
+            "selesai": 67.74,
+            "isi": "Sedekah ada *batasnya*: jangan tinggalkan keluarga kekurangan.",
+            "lama_ucap": 4.09
+          },
+          {
+            "mulai": 67.74,
+            "selesai": 69.27,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.11
+          },
+          {
+            "mulai": 69.27,
+            "selesai": 73.35,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.18
+          }
+        ],
+        "label": [
+          {
+            "mulai": 24.52,
+            "selesai": 28.78,
+            "isi": "2/3",
+            "x": 540,
+            "y": 560,
+            "silang": true
+          },
+          {
+            "mulai": 29.52,
+            "selesai": 32.5,
+            "isi": "1/2",
+            "x": 540,
+            "y": 560,
+            "silang": true
+          },
+          {
+            "mulai": 33.24,
+            "selesai": 36.21,
+            "isi": "1/3",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-41-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 36.61,
+          "selesai": 46.45,
+          "kata": [
+            36.69,
+            37.41,
+            37.73,
+            38.45,
+            39.25,
+            39.97,
+            40.45,
+            40.93,
+            41.57,
+            42.13,
+            42.81,
+            43.89,
+            44.45,
+            44.69,
+            45.25,
+            45.41,
+            45.61
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 42,
+      "id_dataset": 7,
+      "nomor_kitab": 7,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) narrated:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن أبي هريرة عبد الرحمن بن صخر رضي الله عنه قال قال رسول الله صلى الله عليه وسلم‏:‏  \n‏\n\"‏ إن الله لا ينظر إلى أجسامكم ، ولا إلى صوركم، ولكن ينظر إلى قلوبكم وأعمالكم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"Allah does not look at your figures, nor at your attire but He looks at your hearts and accomplishments\"..",
+      "terjemah_id": "Abu Hurairah radhiyallahu 'anhu berkata: Rasulullah ﷺ bersabda, \"Sesungguhnya Allah tidak melihat kepada tubuh kalian, tidak pula kepada rupa kalian, tetapi Dia melihat kepada hati dan amal kalian.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Yang dinilai Allah bukan penampilan luar, tetapi isi hati dan amal perbuatan.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى أَجْسَامِكُمْ، وَلَا إِلَى صُوَرِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+      "sabda_arti": "\"Allah tidak melihat tubuh dan rupa kalian, tetapi Dia melihat hati dan amal kalian.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+      "pelajaran": [
+        "Rapikan hati, bukan hanya rupa",
+        "Amal yang dinilai, bukan gaya",
+        "Jangan menilai orang dari luar"
+      ],
+      "video": {
+        "durasi": 57.27,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 7.9,
+            "latar": "ruang_pakaian",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 7.9,
+            "selesai": 35.25,
+            "latar": "ruang_sisir",
+            "badge": "HR. Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 35.25,
+            "selesai": 41.89,
+            "latar": "renung"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 41.89,
+            "selesai": 51.45,
+            "latar": "fajar",
+            "badge": "Riyadus Shalihin No. 7",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 51.45,
+            "selesai": 57.27,
+            "latar": "fajar",
+            "follow_mulai": 53.09
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.74,
+            "isi": "Kita sering sibuk *merapikan penampilan.*",
+            "lama_ucap": 2.28
+          },
+          {
+            "mulai": 3.74,
+            "selesai": 7.9,
+            "isi": "Padahal ada yang *lebih dilihat* oleh Allah.",
+            "lama_ucap": 2.76
+          },
+          {
+            "mulai": 7.9,
+            "selesai": 13.46,
+            "isi": "Abu Hurairah meriwayatkan, Rasulullah ﷺ *bersabda*:",
+            "lama_ucap": 4.88
+          },
+          {
+            "mulai": 13.46,
+            "selesai": 24.05,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 24.05,
+            "selesai": 30.38,
+            "isi": "\"Sesungguhnya Allah tidak melihat kepada *tubuh* kalian, tidak pula kepada *rupa* kalian,\"",
+            "lama_ucap": 5.75
+          },
+          {
+            "mulai": 30.38,
+            "selesai": 35.25,
+            "isi": "\"tetapi Dia melihat kepada *hati dan amal* kalian.\"",
+            "lama_ucap": 3.82
+          },
+          {
+            "mulai": 35.25,
+            "selesai": 38.21,
+            "isi": "Tubuh dan rupa *pemberian* Allah.",
+            "lama_ucap": 2.28
+          },
+          {
+            "mulai": 38.21,
+            "selesai": 41.89,
+            "isi": "Hati dan amal, itulah yang *kita usahakan.*",
+            "lama_ucap": 2.79
+          },
+          {
+            "mulai": 41.89,
+            "selesai": 44.89,
+            "isi": "Rapikan *hati*, bukan hanya rupa.",
+            "lama_ucap": 2.31
+          },
+          {
+            "mulai": 44.89,
+            "selesai": 48.49,
+            "isi": "Yang dinilai adalah *amal*, bukan gaya.",
+            "lama_ucap": 2.89
+          },
+          {
+            "mulai": 48.49,
+            "selesai": 51.45,
+            "isi": "Jangan *menilai orang* dari luarnya saja.",
+            "lama_ucap": 2.26
+          },
+          {
+            "mulai": 51.45,
+            "selesai": 53.09,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.04
+          },
+          {
+            "mulai": 53.09,
+            "selesai": 57.27,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.28
+          }
+        ],
+        "label": [
+          {
+            "mulai": 31.35,
+            "selesai": 35.25,
+            "isi": "hati · amal",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-42-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 13.86,
+          "selesai": 23.54,
+          "kata": [
+            13.94,
+            14.34,
+            14.98,
+            15.3,
+            15.94,
+            16.34,
+            17.94,
+            18.26,
+            18.66,
+            20.02,
+            20.66,
+            21.14,
+            21.46,
+            22.34
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 43,
+      "id_dataset": 8,
+      "nomor_kitab": 8,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abu Musa Al-Asy'ari radhiyallahu 'anhu",
+      "perawi_en": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported that Messenger of Allah (ﷺ) was asked about who fights in the battlefield out of valour, or out of zeal, or out of hypocrisy, which of this is considered as fighting in the cause of Allah? He said:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي موسى عبد الله بن قيس الأشعرى رضي الله عنه قال‏:‏ سئل رسول الله صلى الله عليه وسلم عن الرجل يقاتل شجاعة، ويقاتل حميةً، ويقاتل رياء، أى ذلك في  سبيل الله‏؟‏ فقال رسول الله صلى الله عليه وسلم‏:‏ ‏\n\"‏ من قاتل لتكون كلمة الله هى العليا فهو في  سبيل الله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+      "terjemah_en": "\"He who fights in order that the Word of Allah remains the supreme, is considered as fighting in the cause of Allah\"..",
+      "terjemah_id": "Abu Musa 'Abdullah bin Qais Al-Asy'ari radhiyallahu 'anhu berkata: Rasulullah ﷺ ditanya tentang seseorang yang berperang karena keberanian, yang berperang karena fanatisme, dan yang berperang karena riya', manakah yang di jalan Allah? Rasulullah ﷺ bersabda, \"Siapa yang berperang agar kalimat Allah menjadi yang paling tinggi, maka dia di jalan Allah.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Amal yang sama bisa bernilai berbeda karena niatnya. Yang dihitung di jalan Allah hanyalah yang tujuannya meninggikan kalimat Allah, bukan pamer, gengsi, atau sekadar berani.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "مَنْ قَاتَلَ لِتَكُونَ كَلِمَةُ اللَّهِ هِيَ الْعُلْيَا، فَهُوَ فِي سَبِيلِ اللَّهِ",
+      "sabda_arti": "\"Siapa yang berperang agar kalimat Allah menjadi yang paling tinggi, maka dia di jalan Allah.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "لِتَكُونَ كَلِمَةُ اللَّهِ هِيَ الْعُلْيَا",
+      "pelajaran": [
+        "Satu amal, tiga niat berbeda",
+        "Hanya niat lillah yang dihitung",
+        "Cek niat sebelum beramal"
+      ],
+      "video": {
+        "durasi": 53.18,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 7.66,
+            "latar": "kafilah_kosong",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 7.66,
+            "selesai": 22.14,
+            "latar": "lembah"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 22.14,
+            "selesai": 38.08,
+            "latar": "lembah_senja",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 38.08,
+            "selesai": 47.48,
+            "latar": "fajar",
+            "badge": "Riyadus Shalihin No. 8",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 47.48,
+            "selesai": 53.18,
+            "latar": "fajar",
+            "follow_mulai": 49.04
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.47,
+            "isi": "Tiga orang berangkat ke medan yang *sama.*",
+            "lama_ucap": 2.32
+          },
+          {
+            "mulai": 3.47,
+            "selesai": 7.66,
+            "isi": "Tapi hanya satu yang *di jalan Allah.*",
+            "lama_ucap": 2.72
+          },
+          {
+            "mulai": 7.66,
+            "selesai": 14.46,
+            "isi": "Abu Musa bercerita: Rasulullah ﷺ *ditanya* tentang orang yang berperang:",
+            "lama_ucap": 5.76
+          },
+          {
+            "mulai": 14.46,
+            "selesai": 19.95,
+            "isi": "karena *berani*, karena *fanatik golongan*, dan karena *ingin dilihat.*",
+            "lama_ucap": 4.24
+          },
+          {
+            "mulai": 19.95,
+            "selesai": 22.14,
+            "isi": "Mana yang di jalan Allah?",
+            "lama_ucap": 1.02
+          },
+          {
+            "mulai": 22.14,
+            "selesai": 23.87,
+            "isi": "Beliau *bersabda*:",
+            "lama_ucap": 0.88
+          },
+          {
+            "mulai": 23.87,
+            "selesai": 31.01,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 31.01,
+            "selesai": 38.08,
+            "isi": "\"Siapa yang berperang agar *kalimat Allah* menjadi yang paling tinggi, maka dia *di jalan Allah.*\"",
+            "lama_ucap": 5.76
+          },
+          {
+            "mulai": 38.08,
+            "selesai": 41.23,
+            "isi": "Satu amal bisa punya *niat berbeda.*",
+            "lama_ucap": 2.11
+          },
+          {
+            "mulai": 41.23,
+            "selesai": 44.51,
+            "isi": "Yang dihitung hanya yang *karena Allah.*",
+            "lama_ucap": 2.44
+          },
+          {
+            "mulai": 44.51,
+            "selesai": 47.48,
+            "isi": "Sebelum beramal, *cek niat* dulu.",
+            "lama_ucap": 1.99
+          },
+          {
+            "mulai": 47.48,
+            "selesai": 49.04,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.86
+          },
+          {
+            "mulai": 49.04,
+            "selesai": 53.18,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.24
+          }
+        ],
+        "label": [
+          {
+            "mulai": 0.69,
+            "selesai": 3.47,
+            "isi": "3 orang",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-43-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 24.26,
+          "selesai": 30.5,
+          "kata": [
+            24.5,
+            24.82,
+            25.54,
+            26.1,
+            26.66,
+            27.22,
+            27.54,
+            28.66,
+            29.14,
+            29.38,
+            29.78
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 44,
+      "id_dataset": 9,
+      "nomor_kitab": 9,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abu Bakrah radhiyallahu 'anhu",
+      "perawi_en": "Abu Bakrah Ath-Thaqafi (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي بكرة نفيع بن الحارث الثقفى رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏إذ التقى المسلمان بسيفيهما فالقاتل والمقتول في  النار‏\"‏ قلت يارسول الله، هذا القاتل فما بال المقتول‏؟‏ قال‏:‏ ‏\"‏إنه كان حريصاً على قتل صاحبه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+      "terjemah_en": "The Prophet (ﷺ) said: \"When two Muslims are engaged in a combat against each other with their sword's and one is killed, both are doomed to Hell\". I said, \"O Messenger of Allah! As to the one who kills, it is understandable, but why the slain one?\" He (ﷺ) replied: \"He was eager to kill his opponent\"..",
+      "terjemah_id": "Abu Bakrah Nufai' bin Al-Harits Ats-Tsaqafi radhiyallahu 'anhu berkata: Nabi ﷺ bersabda, \"Apabila dua orang muslim bertemu dengan pedang masing-masing, maka yang membunuh dan yang terbunuh sama-sama di neraka.\" Aku bertanya, \"Wahai Rasulullah, ini yang membunuh, lalu bagaimana dengan yang terbunuh?\" Beliau menjawab, \"Sesungguhnya dia juga sangat ingin membunuh temannya.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Niat yang sungguh-sungguh untuk berbuat dosa besar, disertai usaha, ikut dihitung. Yang terbunuh pun berdosa karena ia juga sangat ingin membunuh saudaranya.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "إِذَا الْتَقَى الْمُسْلِمَانِ بِسَيْفَيْهِمَا فَالْقَاتِلُ وَالْمَقْتُولُ فِي النَّارِ",
+      "sabda_arti": "\"Apabila dua muslim bertemu dengan pedangnya, maka yang membunuh dan yang terbunuh di neraka.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "فَالْقَاتِلُ وَالْمَقْتُولُ فِي النَّارِ",
+      "pelajaran": [
+        "Niat buruk yang diusahakan ikut dihitung",
+        "Jaga hati dari dendam",
+        "Damaikan, jangan saling serang"
+      ],
+      "video": {
+        "durasi": 51.18,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 5.58,
+            "latar": "malam",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 5.58,
+            "selesai": 25.2,
+            "latar": "batu",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 25.2,
+            "selesai": 36.08,
+            "latar": "senja"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 36.08,
+            "selesai": 45.2,
+            "latar": "fajar",
+            "badge": "Riyadus Shalihin No. 9",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 45.2,
+            "selesai": 51.18,
+            "latar": "fajar",
+            "follow_mulai": 46.96
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.34,
+            "isi": "Yang *terbunuh* pun bisa ikut berdosa.",
+            "lama_ucap": 2.52
+          },
+          {
+            "mulai": 3.34,
+            "selesai": 5.58,
+            "isi": "Kok bisa?",
+            "lama_ucap": 0.76
+          },
+          {
+            "mulai": 5.58,
+            "selesai": 11.1,
+            "isi": "Abu Bakrah meriwayatkan, Nabi ﷺ *bersabda*:",
+            "lama_ucap": 4.64
+          },
+          {
+            "mulai": 11.1,
+            "selesai": 18.08,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 18.08,
+            "selesai": 25.2,
+            "isi": "\"Apabila dua muslim bertemu dengan *pedangnya*, maka yang membunuh dan yang terbunuh *di neraka.*\"",
+            "lama_ucap": 6.24
+          },
+          {
+            "mulai": 25.2,
+            "selesai": 30.64,
+            "isi": "Abu Bakrah bertanya: \"Itu yang membunuh. Lalu mengapa *yang terbunuh*?\"",
+            "lama_ucap": 4.64
+          },
+          {
+            "mulai": 30.64,
+            "selesai": 36.08,
+            "isi": "Beliau menjawab: \"Karena dia juga *sangat ingin* membunuh temannya.\"",
+            "lama_ucap": 4.34
+          },
+          {
+            "mulai": 36.08,
+            "selesai": 39.64,
+            "isi": "Niat buruk yang *diusahakan* ikut dihitung.",
+            "lama_ucap": 2.67
+          },
+          {
+            "mulai": 39.64,
+            "selesai": 42.0,
+            "isi": "Jaga hati dari *dendam.*",
+            "lama_ucap": 1.59
+          },
+          {
+            "mulai": 42.0,
+            "selesai": 45.2,
+            "isi": "Damaikan saudara, *jangan saling serang.*",
+            "lama_ucap": 2.41
+          },
+          {
+            "mulai": 45.2,
+            "selesai": 46.96,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.12
+          },
+          {
+            "mulai": 46.96,
+            "selesai": 51.18,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-44-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 11.5,
+          "selesai": 17.58,
+          "kata": [
+            11.58,
+            11.98,
+            12.43,
+            13.18,
+            14.78,
+            15.7,
+            16.62,
+            16.78
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 45,
+      "id_dataset": 10,
+      "nomor_kitab": 10,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) reported that:",
+      "sumber": "Muttafaq 'alaih (lafaz Muslim)",
+      "arab": "وعن أبي هريرة رضي الله عنه قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\n\"‏صلاة الرجل في  جماعة تزيد على صلاته في  سوقه وبيته بضعاً وعشرين درجه وذلك أن أحدهم إذا توضأ فأحسن الوضوء ثم أتى المسجد لا يريد إلا الصلاة، لا ينهزه إلا الصلاة، لم يخط خطوة إلا رفع له بها درجة، وحط عنه بها خطيئة حتى يدخل المسجد، فإذا دخل المسجد كان في  الصلاة ما كانت الصلاة هى تحبسه، والملائكة يصلون على أحدكم ما دام في  مجلسه الذى صلى فيه، ما لم يحدث فيه‏\"‏ ‏(‏‏(‏متفق عليه، وهذا لفظ مسلم‏)‏‏)‏‏.‏\n\n وقوله صلى الله عليه وسلم‏:‏ '‏‏ ‏ينهزه‏ ‏ هو بفتح الياء والهاء وبالزاى‏:‏ أى يخرجه وينهضه     ‏'",
+      "terjemah_en": "The Messenger of Allah (ﷺ) said: \"The reward for Salat performed by a person in congregation is more than 20 times greater than that of the Salat performed in one's house or shop. When one performs Wudu' perfectly and then proceeds to the mosque with the sole intention of performing Salat, then for every step he takes towards the mosque, he is upgraded one degree in reward and one of his sins is eliminated until he enters the mosque, and when he enters the mosque, he is considered as performing Salat as long as it is the Salat which prevents him (from leaving the mosque); and the angels keep on supplicating Allah for him as long as he remains in his place of prayer. They say: 'O Allah! have mercy on him; O Allah! forgive his sins; O Allah! accept his repentance'. This will carry on as long as he does not pass wind\"..",
+      "terjemah_id": "Abu Hurairah radhiyallahu 'anhu berkata: Rasulullah ﷺ bersabda, \"Shalat seseorang secara berjamaah lebih banyak dua puluh sekian derajat daripada shalatnya di pasar dan di rumahnya. Hal itu karena apabila salah seorang dari mereka berwudhu dan membaguskan wudhunya, kemudian mendatangi masjid, tidak ada yang ia inginkan kecuali shalat, tidak ada yang menggerakkannya kecuali shalat, maka tidaklah ia melangkah satu langkah kecuali diangkat baginya satu derajat dan dihapus darinya satu kesalahan, sampai ia masuk masjid. Apabila ia telah masuk masjid, ia dihitung dalam shalat selama shalat yang menahannya. Dan para malaikat mendoakan salah seorang dari kalian selama ia berada di tempat ia shalat, mereka berkata: Ya Allah, rahmatilah dia; ya Allah, ampunilah dia; ya Allah, terimalah taubatnya, selama ia tidak menyakiti dan tidak berhadats di sana.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Berangkat ke masjid dengan niat hanya untuk shalat membuat setiap langkah mengangkat derajat dan menghapus kesalahan, dan malaikat mendoakannya selama ia di tempat shalatnya.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "لَمْ يَخْطُ خُطْوَةً إِلَّا رُفِعَ لَهُ بِهَا دَرَجَةٌ، وَحُطَّ عَنْهُ بِهَا خَطِيئَةٌ",
+      "sabda_arti": "\"Tidaklah ia melangkah satu langkah kecuali diangkat baginya satu derajat dan dihapus darinya satu kesalahan.\"",
+      "sabda_sumber": "Muttafaq 'alaih (lafaz Muslim)",
+      "sabda_penutup": "رُفِعَ لَهُ بِهَا دَرَجَةٌ",
+      "pelajaran": [
+        "Berangkat ke masjid hanya untuk shalat",
+        "Tiap langkah: naik derajat, hapus dosa",
+        "Malaikat mendoakan yang menunggu shalat"
+      ],
+      "video": {
+        "durasi": 63.19,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.3,
+            "latar": "jalan",
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 6.3,
+            "selesai": 21.1,
+            "latar": "tempat_wudhu"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 21.1,
+            "selesai": 37.77,
+            "latar": "masjid",
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 37.77,
+            "selesai": 47.35,
+            "latar": "masjid_shaf"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 47.35,
+            "selesai": 57.29,
+            "latar": "fajar",
+            "badge": "Riyadus Shalihin No. 10",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 57.29,
+            "selesai": 63.19,
+            "latar": "fajar",
+            "follow_mulai": 59.03
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.9,
+            "isi": "Setiap *langkah* ke masjid ternyata dihitung.",
+            "lama_ucap": 2.8
+          },
+          {
+            "mulai": 3.9,
+            "selesai": 6.3,
+            "isi": "Asal *niatnya* benar.",
+            "lama_ucap": 1.36
+          },
+          {
+            "mulai": 6.3,
+            "selesai": 13.98,
+            "isi": "Rasulullah ﷺ bersabda: shalat berjamaah lebih utama *dua puluh sekian derajat.*",
+            "lama_ucap": 6.96
+          },
+          {
+            "mulai": 13.98,
+            "selesai": 21.1,
+            "isi": "Yaitu orang yang berwudhu dengan baik, lalu ke masjid, *tidak menginginkan* apa pun kecuali shalat.",
+            "lama_ucap": 6.56
+          },
+          {
+            "mulai": 21.1,
+            "selesai": 29.21,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 29.21,
+            "selesai": 34.77,
+            "isi": "\"Tidaklah ia melangkah satu langkah, kecuali *diangkat* baginya satu derajat,\"",
+            "lama_ucap": 4.96
+          },
+          {
+            "mulai": 34.77,
+            "selesai": 37.77,
+            "isi": "\"dan *dihapus* darinya satu kesalahan.\"",
+            "lama_ucap": 2.23
+          },
+          {
+            "mulai": 37.77,
+            "selesai": 41.73,
+            "isi": "Selama ia di tempat shalatnya, *malaikat mendoakannya*:",
+            "lama_ucap": 3.2
+          },
+          {
+            "mulai": 41.73,
+            "selesai": 47.35,
+            "isi": "\"Ya Allah, rahmatilah dia. Ya Allah, *ampunilah* dia.\"",
+            "lama_ucap": 4.6
+          },
+          {
+            "mulai": 47.35,
+            "selesai": 50.38,
+            "isi": "Berangkat ke masjid *hanya untuk shalat.*",
+            "lama_ucap": 2.26
+          },
+          {
+            "mulai": 50.38,
+            "selesai": 54.24,
+            "isi": "Setiap langkah: *naik derajat*, hapus kesalahan.",
+            "lama_ucap": 3.23
+          },
+          {
+            "mulai": 54.24,
+            "selesai": 57.29,
+            "isi": "Malaikat *mendoakan* yang menunggu shalat.",
+            "lama_ucap": 2.33
+          },
+          {
+            "mulai": 57.29,
+            "selesai": 59.03,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.6
+          },
+          {
+            "mulai": 59.03,
+            "selesai": 63.19,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.26
+          }
+        ],
+        "label": [
+          {
+            "mulai": 7.84,
+            "selesai": 13.98,
+            "isi": "20+ derajat",
+            "x": 540,
+            "y": 560,
+            "warna": "emas"
+          }
+        ],
+        "rekaman": "narasi/hadist-45-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 21.5,
+          "selesai": 28.7,
+          "kata": [
+            21.74,
+            21.98,
+            22.54,
+            23.58,
+            24.06,
+            24.54,
+            24.94,
+            25.34,
+            26.38,
+            27.02,
+            27.42,
+            27.82
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
     }
   ],
   "brand": {

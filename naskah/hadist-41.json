@@ -1,0 +1,92 @@
+{
+ "nomor": 41,
+ "bab_file": 0,
+ "id_dataset": 6,
+ "perawi": "Sa'd bin Abi Waqqash radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Sa'd bin Abi Waqqash radhiyallahu 'anhu berkata: Rasulullah ﷺ menjengukku pada tahun Haji Wada' karena sakit yang sangat berat. Aku berkata, \"Wahai Rasulullah, sakitku sudah seperti yang engkau lihat. Aku punya harta, dan tidak ada yang mewarisiku kecuali seorang putriku. Bolehkah aku bersedekah dengan dua pertiga hartaku?\" Beliau menjawab, \"Tidak.\" Aku bertanya, \"Separuhnya, wahai Rasulullah?\" Beliau menjawab, \"Tidak.\" Aku bertanya, \"Sepertiga, wahai Rasulullah?\" Beliau bersabda, \"Sepertiga, dan sepertiga itu banyak. Sesungguhnya engkau meninggalkan ahli warismu dalam keadaan berkecukupan lebih baik daripada meninggalkan mereka miskin, meminta-minta kepada manusia. Dan sesungguhnya tidaklah engkau mengeluarkan suatu nafkah yang dengannya engkau mengharap wajah Allah, kecuali engkau diberi pahala karenanya, bahkan suapan yang engkau letakkan di mulut istrimu.\" (Hadist ini masih berlanjut; yang ditampilkan di video hanya bagian ini.)",
+ "makna": "Nafkah yang diniatkan untuk mencari wajah Allah berpahala, termasuk nafkah untuk keluarga sendiri. Bersedekah pun ada batasnya, dan meninggalkan ahli waris berkecukupan itu lebih baik.",
+ "sabda_arab": "إِنَّكَ لَنْ تُنْفِقَ نَفَقَةً تَبْتَغِي بِهَا وَجْهَ اللَّهِ إِلَّا أُجِرْتَ عَلَيْهَا، حَتَّى مَا تَجْعَلُ فِي فِي امْرَأَتِكَ",
+ "sabda_arti": "\"Tidaklah engkau memberi nafkah karena mengharap wajah Allah, kecuali engkau diberi pahala, bahkan suapan di mulut istrimu.\"",
+ "sabda_penutup": "حَتَّى مَا تَجْعَلُ فِي فِي امْرَأَتِكَ",
+ "pelajaran": [
+  "Nafkah keluarga pun berpahala",
+  "Niatkan karena Allah",
+  "Sedekah ada batasnya"
+ ],
+ "kisah": {
+  "ada": true,
+  "catatan": "Kejadian ada di dalam teks hadist (Sa'd sakit dan dijenguk Nabi ﷺ). Tidak ada tambahan cerita. Tokoh bernama tidak digambar; Nabi ﷺ tidak digambar. Hanya kamar, harta, dan hidangan."
+ },
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "kamar",
+   "badge": "KISAH DALAM HADIST",
+   "kalimat": [
+    "Sedang sakit parah, seorang sahabat ingin menyedekahkan *hampir semua hartanya.*",
+    "Apa jawaban Nabi ﷺ?"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "kamar_padam",
+   "kalimat": [
+    "Sa'd bin Abi Waqqash bercerita: Nabi ﷺ *menjengukku* saat Haji Wada', ketika sakitku sangat berat.",
+    "Aku punya harta, dan ahli warisku hanya *seorang putri.*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "dirham",
+   "kalimat": [
+    "\"Bolehkah aku sedekahkan *dua pertiga*?\" Beliau menjawab: *tidak.*",
+    "\"Separuh?\" *Tidak.* \"Sepertiga?\"",
+    "\"Sepertiga, dan sepertiga itu *banyak.*\""
+   ],
+   "label": [
+    {
+     "k": 0,
+     "isi": "2/3",
+     "silang": true,
+     "y": 560
+    },
+    {
+     "k": 1,
+     "isi": "1/2",
+     "silang": true,
+     "y": 560
+    },
+    {
+     "k": 2,
+     "isi": "1/3",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "hidangan",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0,
+   "kalimat": [
+    "\"Tidaklah engkau memberi nafkah karena *mengharap wajah Allah*, kecuali engkau diberi pahala,\"",
+    "\"bahkan *suapan* yang engkau letakkan di mulut istrimu.\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "fajar",
+   "badge": "Riyadus Shalihin No. 6",
+   "label_kartu": "DARI SATU KISAH",
+   "kalimat": [
+    "Nafkah untuk keluarga pun *berpahala.*",
+    "Asal *diniatkan* karena Allah.",
+    "Sedekah ada *batasnya*: jangan tinggalkan keluarga kekurangan."
+   ]
+  }
+ ]
+}

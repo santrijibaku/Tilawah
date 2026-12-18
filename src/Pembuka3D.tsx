@@ -6,10 +6,11 @@ import umum from '../public/tokoh/pembuka-3d.json';
 import v36 from '../public/tokoh/pembuka-36.json';
 import v39 from '../public/tokoh/pembuka-39.json';
 import v40 from '../public/tokoh/pembuka-40.json';
+import v41 from '../public/tokoh/pembuka-41.json';
 
 type Data = {klip: {file: string; lama: number}[]; akhir?: string; kata: {t: string; m: number; s: number}[]; kalimat: number[][]};
 // varian: pembuka umum, atau peci rajut dengan kalimat khusus untuk video tertentu
-const VARIAN: Record<string, Data> = {umum, '36': v36, '39': v39, '40': v40};
+const VARIAN: Record<string, Data> = {umum, '36': v36, '39': v39, '40': v40, '41': v41};
 export type Pembuka3DProps = {varian?: string};
 const data = (v?: string): Data => VARIAN[v ?? 'umum'] ?? umum;
 const SISA_KARTU = 44; // frame setelah tokoh ke-2 selesai bicara (kartu judul)
