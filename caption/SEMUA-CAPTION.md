@@ -3251,3 +3251,409 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 
 #sedekah
 ```
+
+## Video 41: Sakit parah, ingin sedekahkan hampir semua harta. Apa kata Nabi ﷺ? 🤲
+
+### Instagram
+```
+Sakit parah, ingin sedekahkan hampir semua harta. Apa kata Nabi ﷺ? 🤲
+
+إِنَّكَ لَنْ تُنْفِقَ نَفَقَةً تَبْتَغِي بِهَا وَجْهَ اللَّهِ إِلَّا أُجِرْتَ عَلَيْهَا، حَتَّى مَا تَجْعَلُ فِي فِي امْرَأَتِكَ
+
+"Tidaklah engkau memberi nafkah karena mengharap wajah Allah, kecuali engkau diberi pahala, bahkan suapan di mulut istrimu."
+(Sa'd bin Abi Waqqash radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Nafkah yang diniatkan untuk mencari wajah Allah berpahala, termasuk nafkah untuk keluarga sendiri. Bersedekah pun ada batasnya, dan meninggalkan ahli waris berkecukupan itu lebih baik.
+
+Pelajaran:
+✅ Nafkah keluarga pun berpahala
+✅ Niatkan karena Allah
+✅ Sedekah ada batasnya
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 6
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#nafkah #sedekah #niat #kisahsahabat #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Sakit parah, ingin sedekahkan hampir semua harta. Apa kata Nabi ﷺ? 🤲
+
+"Tidaklah engkau memberi nafkah karena mengharap wajah Allah, kecuali engkau diberi pahala, bahkan suapan di mulut istrimu."
+(Sa'd bin Abi Waqqash radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Nafkah yang diniatkan untuk mencari wajah Allah berpahala, termasuk nafkah untuk keluarga sendiri. Bersedekah pun ada batasnya, dan meninggalkan ahli waris berkecukupan itu lebih baik.
+
+Pelajaran:
+✅ Nafkah keluarga pun berpahala
+✅ Niatkan karena Allah
+✅ Sedekah ada batasnya
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 6
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#nafkah #sedekah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Sakit parah, ingin sedekahkan hampir semua harta. Apa kata Nabi ﷺ? 🤲
+"Tidaklah engkau memberi nafkah karena mengharap wajah Allah, kecuali engkau diberi pahala, bahkan suapan di mulut istrimu."
+(Sa'd bin Abi Waqqash radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 6
+
+✅ Nafkah keluarga pun berpahala
+✅ Niatkan karena Allah
+✅ Sedekah ada batasnya
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#nafkah #sedekah #niat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Sakit parah, ingin sedekahkan hampir semua harta. Apa kata Nabi ﷺ? 🤲
+
+"Tidaklah engkau memberi nafkah karena mengharap wajah Allah, kecuali engkau diberi pahala, bahkan suapan di mulut istrimu."
+(Sa'd bin Abi Waqqash radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 6
+
+✅ Nafkah keluarga pun berpahala
+✅ Niatkan karena Allah
+✅ Sedekah ada batasnya
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#nafkah
+```
+
+## Video 42: Yang dilihat Allah bukan rupamu, tapi ini 🤍
+
+### Instagram
+```
+Yang dilihat Allah bukan rupamu, tapi ini 🤍
+
+إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى أَجْسَامِكُمْ، وَلَا إِلَى صُوَرِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ
+
+"Allah tidak melihat tubuh dan rupa kalian, tetapi Dia melihat hati dan amal kalian."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim)
+
+Yang dinilai Allah bukan penampilan luar, tetapi isi hati dan amal perbuatan.
+
+Pelajaran:
+✅ Rapikan hati, bukan hanya rupa
+✅ Amal yang dinilai, bukan gaya
+✅ Jangan menilai orang dari luar
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 7
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#hati #amalshalih #niat #ikhlas #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Yang dilihat Allah bukan rupamu, tapi ini 🤍
+
+"Allah tidak melihat tubuh dan rupa kalian, tetapi Dia melihat hati dan amal kalian."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim)
+
+Yang dinilai Allah bukan penampilan luar, tetapi isi hati dan amal perbuatan.
+
+Pelajaran:
+✅ Rapikan hati, bukan hanya rupa
+✅ Amal yang dinilai, bukan gaya
+✅ Jangan menilai orang dari luar
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 7
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#hati #amalshalih #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Yang dilihat Allah bukan rupamu, tapi ini 🤍
+"Allah tidak melihat tubuh dan rupa kalian, tetapi Dia melihat hati dan amal kalian."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 7
+
+✅ Rapikan hati, bukan hanya rupa
+✅ Amal yang dinilai, bukan gaya
+✅ Jangan menilai orang dari luar
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#hati #amalshalih #niat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Yang dilihat Allah bukan rupamu, tapi ini 🤍
+
+"Allah tidak melihat tubuh dan rupa kalian, tetapi Dia melihat hati dan amal kalian."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 7
+
+✅ Rapikan hati, bukan hanya rupa
+✅ Amal yang dinilai, bukan gaya
+✅ Jangan menilai orang dari luar
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#hati
+```
+
+## Video 43: 3 orang berangkat, hanya 1 yang di jalan Allah ⚖️
+
+### Instagram
+```
+3 orang berangkat, hanya 1 yang di jalan Allah ⚖️
+
+مَنْ قَاتَلَ لِتَكُونَ كَلِمَةُ اللَّهِ هِيَ الْعُلْيَا، فَهُوَ فِي سَبِيلِ اللَّهِ
+
+"Siapa yang berperang agar kalimat Allah menjadi yang paling tinggi, maka dia di jalan Allah."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Amal yang sama bisa bernilai berbeda karena niatnya. Yang dihitung di jalan Allah hanyalah yang tujuannya meninggikan kalimat Allah, bukan pamer, gengsi, atau sekadar berani.
+
+Pelajaran:
+✅ Satu amal, tiga niat berbeda
+✅ Hanya niat lillah yang dihitung
+✅ Cek niat sebelum beramal
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 8
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #lillahitaala #jalanallah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+3 orang berangkat, hanya 1 yang di jalan Allah ⚖️
+
+"Siapa yang berperang agar kalimat Allah menjadi yang paling tinggi, maka dia di jalan Allah."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Amal yang sama bisa bernilai berbeda karena niatnya. Yang dihitung di jalan Allah hanyalah yang tujuannya meninggikan kalimat Allah, bukan pamer, gengsi, atau sekadar berani.
+
+Pelajaran:
+✅ Satu amal, tiga niat berbeda
+✅ Hanya niat lillah yang dihitung
+✅ Cek niat sebelum beramal
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 8
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+3 orang berangkat, hanya 1 yang di jalan Allah ⚖️
+"Siapa yang berperang agar kalimat Allah menjadi yang paling tinggi, maka dia di jalan Allah."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 8
+
+✅ Satu amal, tiga niat berbeda
+✅ Hanya niat lillah yang dihitung
+✅ Cek niat sebelum beramal
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #ikhlas #lillahitaala #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+3 orang berangkat, hanya 1 yang di jalan Allah ⚖️
+
+"Siapa yang berperang agar kalimat Allah menjadi yang paling tinggi, maka dia di jalan Allah."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 8
+
+✅ Satu amal, tiga niat berbeda
+✅ Hanya niat lillah yang dihitung
+✅ Cek niat sebelum beramal
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat
+```
+
+## Video 44: Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️
+
+### Instagram
+```
+Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️
+
+إِذَا الْتَقَى الْمُسْلِمَانِ بِسَيْفَيْهِمَا فَالْقَاتِلُ وَالْمَقْتُولُ فِي النَّارِ
+
+"Apabila dua muslim bertemu dengan pedangnya, maka yang membunuh dan yang terbunuh di neraka."
+(Abu Bakrah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Niat yang sungguh-sungguh untuk berbuat dosa besar, disertai usaha, ikut dihitung. Yang terbunuh pun berdosa karena ia juga sangat ingin membunuh saudaranya.
+
+Pelajaran:
+✅ Niat buruk yang diusahakan ikut dihitung
+✅ Jaga hati dari dendam
+✅ Damaikan, jangan saling serang
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 9
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #jagahati #persaudaraan #damai #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️
+
+"Apabila dua muslim bertemu dengan pedangnya, maka yang membunuh dan yang terbunuh di neraka."
+(Abu Bakrah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Niat yang sungguh-sungguh untuk berbuat dosa besar, disertai usaha, ikut dihitung. Yang terbunuh pun berdosa karena ia juga sangat ingin membunuh saudaranya.
+
+Pelajaran:
+✅ Niat buruk yang diusahakan ikut dihitung
+✅ Jaga hati dari dendam
+✅ Damaikan, jangan saling serang
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 9
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #jagahati #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️
+"Apabila dua muslim bertemu dengan pedangnya, maka yang membunuh dan yang terbunuh di neraka."
+(Abu Bakrah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 9
+
+✅ Niat buruk yang diusahakan ikut dihitung
+✅ Jaga hati dari dendam
+✅ Damaikan, jangan saling serang
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #jagahati #persaudaraan #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️
+
+"Apabila dua muslim bertemu dengan pedangnya, maka yang membunuh dan yang terbunuh di neraka."
+(Abu Bakrah radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 9
+
+✅ Niat buruk yang diusahakan ikut dihitung
+✅ Jaga hati dari dendam
+✅ Damaikan, jangan saling serang
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat
+```
+
+## Video 45: Setiap langkah ke masjid ternyata dihitung 👣
+
+### Instagram
+```
+Setiap langkah ke masjid ternyata dihitung 👣
+
+لَمْ يَخْطُ خُطْوَةً إِلَّا رُفِعَ لَهُ بِهَا دَرَجَةٌ، وَحُطَّ عَنْهُ بِهَا خَطِيئَةٌ
+
+"Tidaklah ia melangkah satu langkah kecuali diangkat baginya satu derajat dan dihapus darinya satu kesalahan."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (lafaz Muslim))
+
+Berangkat ke masjid dengan niat hanya untuk shalat membuat setiap langkah mengangkat derajat dan menghapus kesalahan, dan malaikat mendoakannya selama ia di tempat shalatnya.
+
+Pelajaran:
+✅ Berangkat ke masjid hanya untuk shalat
+✅ Tiap langkah: naik derajat, hapus dosa
+✅ Malaikat mendoakan yang menunggu shalat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 10
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#shalatberjamaah #masjid #niat #keutamaanshalat #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Setiap langkah ke masjid ternyata dihitung 👣
+
+"Tidaklah ia melangkah satu langkah kecuali diangkat baginya satu derajat dan dihapus darinya satu kesalahan."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (lafaz Muslim))
+
+Berangkat ke masjid dengan niat hanya untuk shalat membuat setiap langkah mengangkat derajat dan menghapus kesalahan, dan malaikat mendoakannya selama ia di tempat shalatnya.
+
+Pelajaran:
+✅ Berangkat ke masjid hanya untuk shalat
+✅ Tiap langkah: naik derajat, hapus dosa
+✅ Malaikat mendoakan yang menunggu shalat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 10
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#shalatberjamaah #masjid #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Setiap langkah ke masjid ternyata dihitung 👣
+"Tidaklah ia melangkah satu langkah kecuali diangkat baginya satu derajat dan dihapus darinya satu kesalahan."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (lafaz Muslim))
+📖 Riyadus Shalihin no. 10
+
+✅ Berangkat ke masjid hanya untuk shalat
+✅ Tiap langkah: naik derajat, hapus dosa
+✅ Malaikat mendoakan yang menunggu shalat
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#shalatberjamaah #masjid #niat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Setiap langkah ke masjid ternyata dihitung 👣
+
+"Tidaklah ia melangkah satu langkah kecuali diangkat baginya satu derajat dan dihapus darinya satu kesalahan."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih (lafaz Muslim)) · Riyadus Shalihin no. 10
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#shalatberjamaah
+```
