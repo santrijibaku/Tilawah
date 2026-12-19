@@ -1,0 +1,86 @@
+{
+ "nomor": 43,
+ "bab_file": 0,
+ "id_dataset": 8,
+ "perawi": "Abu Musa Al-Asy'ari radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Abu Musa 'Abdullah bin Qais Al-Asy'ari radhiyallahu 'anhu berkata: Rasulullah ﷺ ditanya tentang seseorang yang berperang karena keberanian, yang berperang karena fanatisme, dan yang berperang karena riya', manakah yang di jalan Allah? Rasulullah ﷺ bersabda, \"Siapa yang berperang agar kalimat Allah menjadi yang paling tinggi, maka dia di jalan Allah.\"",
+ "makna": "Amal yang sama bisa bernilai berbeda karena niatnya. Yang dihitung di jalan Allah hanyalah yang tujuannya meninggikan kalimat Allah, bukan pamer, gengsi, atau sekadar berani.",
+ "sabda_arab": "مَنْ قَاتَلَ لِتَكُونَ كَلِمَةُ اللَّهِ هِيَ الْعُلْيَا، فَهُوَ فِي سَبِيلِ اللَّهِ",
+ "sabda_arti": "\"Siapa yang berperang agar kalimat Allah menjadi yang paling tinggi, maka dia di jalan Allah.\"",
+ "sabda_penutup": "لِتَكُونَ كَلِمَةُ اللَّهِ هِيَ الْعُلْيَا",
+ "pelajaran": [
+  "Satu amal, tiga niat berbeda",
+  "Hanya niat lillah yang dihitung",
+  "Cek niat sebelum beramal"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "medan_pasukan",
+   "kalimat": [
+    "Tiga orang berangkat ke medan yang *sama.*"
+   ],
+   "badge": "HADIST HARI INI",
+   "label": [
+    {
+     "k": 0,
+     "isi": "3 orang",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "tiga_satu",
+   "kalimat": [
+    "Tapi hanya satu yang *di jalan Allah.*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "bertanya_cahaya",
+   "kalimat": [
+    "Abu Musa bercerita: Rasulullah ﷺ *ditanya* tentang orang yang berperang:"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "tiga_niat",
+   "kalimat": [
+    "karena *berani*, karena *fanatik golongan*, dan karena *ingin dilihat.*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "tiga_niat_tanya",
+   "kalimat": [
+    "Mana yang di jalan Allah?"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "kalimat_tinggi",
+   "kalimat": [
+    "Beliau *bersabda*:",
+    "\"Siapa yang berperang agar *kalimat Allah* menjadi yang paling tinggi, maka dia *di jalan Allah.*\""
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "tiga_satu",
+   "kalimat": [
+    "Satu amal bisa punya *niat berbeda.*",
+    "Yang dihitung hanya yang *karena Allah.*",
+    "Sebelum beramal, *cek niat* dulu."
+   ],
+   "badge": "Riyadus Shalihin No. 8",
+   "label_kartu": "DARI SATU HADIST"
+  }
+ ]
+}

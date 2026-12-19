@@ -1,0 +1,87 @@
+{
+ "nomor": 32,
+ "bab_file": 1,
+ "id_dataset": 7,
+ "perawi": "'Aisyah radhiyallahu 'anha",
+ "sumber": "Muttafaq 'alaih (lafaz Muslim)",
+ "terjemah_id": "'Aisyah radhiyallahu 'anha berkata: Para istri Nabi ﷺ sedang bersama beliau. Lalu datang Fathimah, cara berjalannya tidak berbeda sedikit pun dari cara berjalan Rasulullah ﷺ. Ketika melihatnya, beliau menyambutnya: \"Selamat datang, putriku,\" lalu mendudukkannya di samping beliau dan membisikinya. Fathimah menangis tersedu. Melihat kesedihannya, beliau membisikinya lagi, dan ia tertawa. Aku bertanya, tetapi ia berkata, \"Aku tidak akan membuka rahasia Rasulullah ﷺ.\" Setelah Rasulullah ﷺ wafat, ia bercerita: \"Bisikan pertama: Jibril biasa memperdengarkan Al-Qur'an kepada beliau sekali atau dua kali setahun, dan tahun ini dua kali, maka beliau melihat ajalnya sudah dekat; beliau berpesan agar aku bertakwa dan bersabar. Maka aku menangis. Bisikan kedua: 'Wahai Fathimah, tidakkah engkau ridha menjadi pemimpin wanita orang-orang beriman, atau pemimpin wanita umat ini?' Maka aku tertawa.\"",
+ "makna": "Fathimah menjaga rahasia Rasulullah ﷺ selama beliau masih hidup, walau ditanya oleh orang dekat. Ia baru menceritakannya setelah beliau wafat.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat 'Aisyah). Tidak ada tambahan cerita. Fathimah, para istri Nabi, dan Nabi ﷺ tidak digambar; Nabi ﷺ hanya cahaya, ruangan tanpa tokoh."
+ },
+ "sabda_arab": "يَا فَاطِمَةُ، أَمَا تَرْضَيْنَ أَنْ تَكُونِي سَيِّدَةَ نِسَاءِ الْمُؤْمِنِينَ",
+ "sabda_arti": "\"Wahai Fathimah, tidakkah engkau ridha menjadi pemimpin wanita orang-orang beriman?\"",
+ "sabda_penutup": "سَيِّدَةَ نِسَاءِ الْمُؤْمِنِينَ",
+ "pelajaran": [
+  "Rahasia dijaga, walau ditanya",
+  "Sampaikan saat waktunya tepat",
+  "Kabar berat, sampaikan dengan lembut"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "ruang_cahaya",
+   "badge": "KISAH DALAM HADIST",
+   "kalimat": [
+    "Dibisiki Nabi ﷺ dua kali: pertama ia *menangis*, kedua ia *tersenyum.*",
+    "Apa *rahasianya?*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "ruang_cahaya",
+   "kalimat": [
+    "Aisyah bercerita: para istri Nabi ﷺ sedang bersama beliau.",
+    "Lalu datanglah *Fathimah*, cara berjalannya persis seperti ayahnya.",
+    "Nabi ﷺ menyambut: \"Selamat datang, *putriku.*\""
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "ruang_cahaya",
+   "kalimat": [
+    "Beliau membisikinya, Fathimah *menangis.* Dibisiki lagi, ia *tersenyum.*",
+    "Aisyah bertanya. Fathimah menjawab: \"Aku *tidak akan membuka* rahasia Rasulullah ﷺ.\""
+   ],
+   "label": [
+    {
+     "k": 0,
+     "isi": "menangis → tersenyum",
+     "warna": "emas",
+     "y": 520
+    }
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "ruang_kosong_malam",
+   "kalimat": [
+    "Setelah Rasulullah ﷺ *wafat*, barulah ia bercerita.",
+    "Bisikan pertama: ajal beliau sudah *dekat.* Beliau berpesan: bertakwalah dan bersabarlah."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "ruang_kosong_malam",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Bisikan kedua:",
+    "\"Wahai Fathimah, tidakkah engkau ridha menjadi *pemimpin wanita* orang-orang beriman?\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "ruang_kosong_malam",
+   "badge": "Riyadus Shalihin No. 686",
+   "label_kartu": "DARI SATU KISAH",
+   "kalimat": [
+    "Rahasia tetap dijaga, walau *ditanya.*",
+    "Sampaikan saat waktunya *tepat.*",
+    "Kabar berat, sampaikan dengan *lembut.*"
+   ]
+  }
+ ]
+}

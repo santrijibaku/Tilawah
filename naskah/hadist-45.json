@@ -1,0 +1,88 @@
+{
+ "nomor": 45,
+ "bab_file": 0,
+ "id_dataset": 10,
+ "perawi": "Abu Hurairah radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih (lafaz Muslim)",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Abu Hurairah radhiyallahu 'anhu berkata: Rasulullah ﷺ bersabda, \"Shalat seseorang secara berjamaah lebih banyak dua puluh sekian derajat daripada shalatnya di pasar dan di rumahnya. Hal itu karena apabila salah seorang dari mereka berwudhu dan membaguskan wudhunya, kemudian mendatangi masjid, tidak ada yang ia inginkan kecuali shalat, tidak ada yang menggerakkannya kecuali shalat, maka tidaklah ia melangkah satu langkah kecuali diangkat baginya satu derajat dan dihapus darinya satu kesalahan, sampai ia masuk masjid. Apabila ia telah masuk masjid, ia dihitung dalam shalat selama shalat yang menahannya. Dan para malaikat mendoakan salah seorang dari kalian selama ia berada di tempat ia shalat, mereka berkata: Ya Allah, rahmatilah dia; ya Allah, ampunilah dia; ya Allah, terimalah taubatnya, selama ia tidak menyakiti dan tidak berhadats di sana.\"",
+ "makna": "Berangkat ke masjid dengan niat hanya untuk shalat membuat setiap langkah mengangkat derajat dan menghapus kesalahan, dan malaikat mendoakannya selama ia di tempat shalatnya.",
+ "sabda_arab": "لَمْ يَخْطُ خُطْوَةً إِلَّا رُفِعَ لَهُ بِهَا دَرَجَةٌ، وَحُطَّ عَنْهُ بِهَا خَطِيئَةٌ",
+ "sabda_arti": "\"Tidaklah ia melangkah satu langkah kecuali diangkat baginya satu derajat dan dihapus darinya satu kesalahan.\"",
+ "sabda_penutup": "رُفِعَ لَهُ بِهَا دَرَجَةٌ",
+ "pelajaran": [
+  "Berangkat ke masjid hanya untuk shalat",
+  "Tiap langkah: naik derajat, hapus dosa",
+  "Malaikat mendoakan yang menunggu shalat"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "f_langkah",
+   "latar_per_kalimat": [
+    "f_langkah",
+    "f_niat"
+   ],
+   "kalimat": [
+    "Setiap *langkah* ke masjid ternyata dihitung.",
+    "Asal *niatnya* benar."
+   ],
+   "badge": "HADIST HARI INI"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "f_shaf",
+   "latar_per_kalimat": [
+    "f_shaf",
+    "wudhu_tokoh"
+   ],
+   "kalimat": [
+    "Rasulullah ﷺ bersabda: shalat berjamaah lebih utama *dua puluh sekian derajat.*",
+    "Yaitu orang yang berwudhu dengan baik, lalu ke masjid, *tidak menginginkan* apa pun kecuali shalat."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "f_tangga",
+   "latar_per_kalimat": [
+    "f_tangga",
+    "f_buku"
+   ],
+   "kalimat": [
+    "\"Tidaklah ia melangkah satu langkah, kecuali *diangkat* baginya satu derajat,\"",
+    "\"dan *dihapus* darinya satu kesalahan.\""
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "menunggu_shalat",
+   "latar_per_kalimat": [
+    "menunggu_shalat",
+    "f_lentera"
+   ],
+   "kalimat": [
+    "Selama ia di tempat shalatnya, *malaikat mendoakannya*:",
+    "\"Ya Allah, rahmatilah dia. Ya Allah, *ampunilah* dia.\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "f_pintu",
+   "latar_per_kalimat": [
+    "f_pintu",
+    "f_timbangan",
+    "f_jam"
+   ],
+   "kalimat": [
+    "Berangkat ke masjid *hanya untuk shalat.*",
+    "Setiap langkah: *naik derajat*, hapus kesalahan.",
+    "Malaikat *mendoakan* yang menunggu shalat."
+   ],
+   "badge": "Riyadus Shalihin No. 10",
+   "label_kartu": "DARI SATU HADIST"
+  }
+ ]
+}

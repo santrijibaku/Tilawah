@@ -1,0 +1,62 @@
+{
+ "nomor": 37,
+ "bab_file": 0,
+ "id_dataset": 2,
+ "perawi": "Ummul Mukminin 'Aisyah radhiyallahu 'anha",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Aisyah radhiyallahu 'anha berkata: Rasulullah ﷺ bersabda, \"Sebuah pasukan akan menyerang Ka'bah. Ketika mereka sampai di sebuah tanah lapang, mereka ditelan bumi, dari yang pertama sampai yang terakhir.\" Aku bertanya, \"Wahai Rasulullah, bagaimana mereka ditelan semuanya, padahal di antara mereka ada orang-orang pasar dan orang yang bukan bagian dari mereka?\" Beliau bersabda, \"Mereka ditelan bumi dari yang pertama sampai yang terakhir, kemudian mereka dibangkitkan sesuai niat masing-masing.\"",
+ "makna": "Azab di dunia bisa menimpa semua yang berada di satu tempat, tetapi di akhirat setiap orang dibangkitkan dan dibalas sesuai niatnya.",
+ "sabda_arab": "يُخْسَفُ بِأَوَّلِهِمْ وَآخِرِهِمْ، ثُمَّ يُبْعَثُونَ عَلَى نِيَّاتِهِمْ",
+ "sabda_arti": "\"Mereka ditelan bumi semuanya, kemudian dibangkitkan sesuai niat masing-masing.\"",
+ "sabda_penutup": "يُبْعَثُونَ عَلَى نِيَّاتِهِمْ",
+ "pelajaran": [
+  "Allah Maha Tahu isi hati",
+  "Jauhi barisan pelaku keburukan",
+  "Setiap orang dibalas sesuai niatnya"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "lembah_senja",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Satu pasukan *ditelan bumi*, dari yang pertama sampai yang terakhir.",
+    "Lalu, bagaimana nasib orang yang *tidak berniat jahat?*"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "lembah",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 4,
+   "kalimat": [
+    "Aisyah meriwayatkan, Rasulullah ﷺ *bersabda*:",
+    "\"Sebuah pasukan akan *menyerang Ka'bah.* Saat sampai di tanah lapang, mereka *ditelan bumi*, semuanya.\"",
+    "Aisyah bertanya: \"Bagaimana bisa semuanya, padahal di antara mereka ada *orang pasar*,\"",
+    "\"dan orang yang *bukan bagian* dari mereka?\"",
+    "Beliau menjawab: \"Mereka ditelan semuanya, lalu *dibangkitkan sesuai niat* masing-masing.\""
+   ],
+   "label": [
+    {
+     "k": 4,
+     "isi": "sesuai niat",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "malam",
+   "badge": "Riyadus Shalihin No. 2",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Allah *Maha Tahu* isi hati setiap orang.",
+    "Jauhi *barisan* orang yang berbuat keburukan.",
+    "Setiap orang dibalas *sesuai niatnya.*"
+   ]
+  }
+ ]
+}

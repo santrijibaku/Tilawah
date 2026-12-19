@@ -1,0 +1,73 @@
+{
+ "nomor": 34,
+ "bab_file": 1,
+ "id_dataset": 10,
+ "perawi": "'Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma",
+ "sumber": "Muttafaq 'alaih",
+ "terjemah_id": "Rasulullah ﷺ bersabda: \"Empat sifat, siapa yang memilikinya maka ia munafik tulen. Siapa yang memiliki salah satunya, ada padanya satu sifat kemunafikan sampai ia meninggalkannya: jika dipercaya ia berkhianat, jika berbicara ia berdusta, jika berjanji ia mengingkari, dan jika bertengkar ia melampaui batas.\"",
+ "makna": "Khianat, dusta, ingkar janji, dan melampaui batas saat bertengkar adalah sifat munafik. Satu saja sudah menjadi cabang kemunafikan, sampai ditinggalkan.",
+ "sabda_arab": "أَرْبَعٌ مَنْ كُنَّ فِيهِ كَانَ مُنَافِقًا خَالِصًا: إِذَا اؤْتُمِنَ خَانَ، وَإِذَا حَدَّثَ كَذَبَ، وَإِذَا عَاهَدَ غَدَرَ، وَإِذَا خَاصَمَ فَجَرَ",
+ "sabda_arti": "\"Empat sifat munafik: dipercaya khianat, bicara dusta, berjanji ingkar, bertengkar melampaui batas.\"",
+ "sabda_penutup": "مُنَافِقًا خَالِصًا",
+ "pelajaran": [
+  "Jaga amanah & lisan",
+  "Tepati janji",
+  "Saat berselisih, tetap adil"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "pasar",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Tiga tanda munafik sudah kita bahas. Ternyata ada *yang keempat.*",
+    "Siapa punya keempatnya, ia *munafik tulen.*"
+   ],
+   "label": [
+    {
+     "k": 0,
+     "isi": "4 sifat",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "pasar_kosong",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ *bersabda*:",
+    "\"Empat sifat, siapa memilikinya, ia *munafik tulen.*\"",
+    "\"Siapa punya salah satunya, ada padanya *satu sifat munafik*, sampai ia meninggalkannya:\"",
+    "\"jika dipercaya ia *khianat*, jika bicara ia *dusta*,\"",
+    "\"jika berjanji ia *ingkar*, dan jika bertengkar ia *melampaui batas.*\""
+   ],
+   "label": [
+    {
+     "k": 3,
+     "isi": "khianat · dusta",
+     "silang": true
+    },
+    {
+     "k": 4,
+     "isi": "ingkar · melampaui batas",
+     "silang": true
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "pasar_kosong",
+   "badge": "Riyadus Shalihin No. 689",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Jaga *amanah* dan *lisan.*",
+    "*Tepati* janji yang sudah dibuat.",
+    "Saat berselisih, tetap *adil.*"
+   ]
+  }
+ ]
+}

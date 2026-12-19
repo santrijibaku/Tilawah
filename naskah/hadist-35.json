@@ -1,0 +1,79 @@
+{
+ "nomor": 35,
+ "bab_file": 1,
+ "id_dataset": 11,
+ "perawi": "Jabir bin 'Abdillah radhiyallahu 'anhuma",
+ "sumber": "Muttafaq 'alaih",
+ "terjemah_id": "Jabir radhiyallahu 'anhu berkata: Nabi ﷺ berkata kepadaku, \"Seandainya harta Bahrain telah datang, aku akan memberimu sekian, sekian, dan sekian.\" Harta Bahrain belum datang hingga Nabi ﷺ wafat. Ketika harta Bahrain datang, Abu Bakar memerintahkan untuk diumumkan: \"Siapa yang mempunyai janji atau utang dari Rasulullah ﷺ, hendaklah datang kepada kami.\" Aku mendatanginya dan berkata, \"Nabi ﷺ pernah berkata kepadaku begini dan begini.\" Ia pun menciduk segenggam untukku. Aku menghitungnya, ternyata lima ratus. Ia berkata, \"Ambillah dua kali lipatnya lagi.\"",
+ "makna": "Janji Rasulullah ﷺ tetap ditunaikan oleh Abu Bakar setelah beliau wafat. Janji adalah utang yang harus dilunasi.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Jabir). Tidak ada tambahan cerita. Jabir dan Abu Bakar tidak digambar; Nabi ﷺ hanya cahaya. 'Dua kali lipat' mengikuti lafaz Bukhari (مثليها) dan terjemah Inggris; perlu dicek ustadz."
+ },
+ "sabda_arab": "لَوْ قَدْ جَاءَ مَالُ الْبَحْرَيْنِ أَعْطَيْتُكَ هَكَذَا وَهَكَذَا وَهَكَذَا",
+ "sabda_arti": "\"Seandainya harta Bahrain datang, aku akan memberimu sekian, sekian, dan sekian.\"",
+ "sabda_penutup": "هَكَذَا وَهَكَذَا وَهَكَذَا",
+ "pelajaran": [
+  "Janji adalah utang",
+  "Tunaikan janji orang yang telah wafat",
+  "Pemimpin melunasi janji pendahulunya"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "kafilah_kosong",
+   "badge": "KISAH DALAM HADIST",
+   "kalimat": [
+    "Janji Nabi ﷺ tetap *ditepati*, walau beliau sudah wafat.",
+    "Inilah kisah Jabir dan *harta Bahrain.*"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "ruang_cahaya",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Rasulullah ﷺ pernah *berjanji* kepada Jabir:",
+    "\"Seandainya harta Bahrain datang, aku akan memberimu *sekian, sekian, dan sekian.*\""
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "kafilah_kosong",
+   "kalimat": [
+    "Namun harta itu baru tiba setelah Nabi ﷺ *wafat.*",
+    "Abu Bakar lalu mengumumkan: \"Siapa punya *janji* atau utang dari Rasulullah ﷺ, datanglah kepada kami.\""
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "dirham",
+   "kalimat": [
+    "Jabir datang dan menyampaikan janji itu.",
+    "Abu Bakar memberinya *segenggam* dirham. Jabir menghitungnya: *lima ratus.*",
+    "Abu Bakar berkata: \"Ambillah lagi *dua kali* sebanyak itu.\""
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "500 dirham",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "dirham",
+   "badge": "Riyadus Shalihin No. 690",
+   "label_kartu": "DARI SATU KISAH",
+   "kalimat": [
+    "Janji adalah *utang.*",
+    "Tunaikan janji orang yang sudah *wafat.*",
+    "Pemimpin yang baik *melunasi* janji pendahulunya."
+   ]
+  }
+ ]
+}
