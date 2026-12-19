@@ -1271,7 +1271,7 @@ const Kartu: React.FC<{label: string; children: React.ReactNode; top?: number}> 
     <div
       style={{
         position: 'absolute',
-        top,
+        top: top + 100,
         left: 80,
         right: 80,
         background: KARTU,
@@ -1369,7 +1369,7 @@ export const Badge: React.FC<{isi: string}> = ({isi}) => {
   return (
     <div
       style={{
-        position: 'absolute', top: 70, left: 60, opacity: o,
+        position: 'absolute', top: 170, left: 60, opacity: o,
         background: isi === isi.toUpperCase() ? '#5B2C3E' : '#1C1A22', color: KRIM,
         borderRadius: 999, padding: '10px 26px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 28,
         letterSpacing: isi === isi.toUpperCase() ? 2 : 0.5,
@@ -1383,7 +1383,7 @@ export const Badge: React.FC<{isi: string}> = ({isi}) => {
 export const Merek: React.FC = () => (
   <div
     style={{
-      position: 'absolute', top: 52, right: 56, display: 'flex', alignItems: 'center', gap: 14,
+      position: 'absolute', top: 152, right: 56, display: 'flex', alignItems: 'center', gap: 14,
       fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 38, color: '#FFFFFF', textShadow: '0 2px 6px #000000AA, 0 0 18px #00000066',
     }}
   >

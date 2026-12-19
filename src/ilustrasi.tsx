@@ -64,8 +64,8 @@ const Bintang: React.FC = () => {
         <circle key={i} cx={x} cy={y} r={i % 3 === 0 ? 3.2 : 2} fill="#FFF3D0" opacity={0.45 + 0.35 * Math.sin(f / 18 + i)} />
       ))}
       {/* bulan sabit */}
-      <circle cx={900} cy={250} r={46} fill="#F4E6B8" opacity={0.9} />
-      <circle cx={920} cy={236} r={44} fill="#161C3B" />
+      <circle cx={900} cy={360} r={46} fill="#F4E6B8" opacity={0.9} />
+      <circle cx={920} cy={346} r={44} fill="#161C3B" />
     </g>
   );
 };
@@ -226,13 +226,56 @@ export const AlasGelap: React.FC = () => (
 
 export const Rumah: React.FC<{x: number; w: number; h: number; warna?: string}> = ({x, w, h, warna = '#C49A63'}) => {
   const y = HORIZON + 20 - h;
+  const garis = '#6B4A2E';
+  const baris = Math.floor((h - 20) / 34);
   return (
     <g>
+      {/* bayangan dinding */}
+      <rect x={x + 8} y={y + 8} width={w} height={h} fill="#000" opacity={0.12} rx={6} />
       <rect x={x} y={y} width={w} height={h} fill={warna} rx={6} />
-      <rect x={x - 6} y={y - 10} width={w + 12} height={14} fill={warna} rx={4} opacity={0.85} />
-      <rect x={x + w * 0.38} y={y + h - 110} width={w * 0.24} height={110} rx={w * 0.12} fill="#5B4029" opacity={0.75} />
-      <rect x={x + w * 0.12} y={y + 40} width={26} height={30} rx={13} fill="#5B4029" opacity={0.55} />
-      <rect x={x + w * 0.88 - 26} y={y + 40} width={26} height={30} rx={13} fill="#5B4029" opacity={0.55} />
+      {/* susunan bata lumpur */}
+      <g opacity={0.16} stroke={garis} strokeWidth={2}>
+        {Array.from({length: baris}).map((_, r) => (
+          <g key={r}>
+            <line x1={x + 4} x2={x + w - 4} y1={y + 24 + r * 34} y2={y + 24 + r * 34} />
+            {Array.from({length: Math.ceil(w / 70)}).map((__, c) => {
+              const bx = x + ((r % 2) * 35 + c * 70);
+              return bx > x + 6 && bx < x + w - 6 ? <line key={c} x1={bx} x2={bx} y1={y + 24 + r * 34} y2={y + 58 + r * 34} /> : null;
+            })}
+          </g>
+        ))}
+      </g>
+      {/* plester mengelupas */}
+      <path d={`M ${x + w * 0.7} ${y + h * 0.55} q 20 -8 34 4 q -6 16 -28 12 z`} fill="#000" opacity={0.08} />
+      {/* atap datar + ujung balok kayu menonjol */}
+      <rect x={x - 6} y={y - 10} width={w + 12} height={16} fill={warna} rx={4} />
+      <rect x={x - 6} y={y + 4} width={w + 12} height={4} fill="#000" opacity={0.15} />
+      {Array.from({length: Math.max(3, Math.floor(w / 60))}).map((_, i, arr) => (
+        <rect key={i} x={x + 14 + (i * (w - 40)) / (arr.length - 1)} y={y + 10} width={12} height={9} rx={2} fill="#6E4B2C" />
+      ))}
+      {/* pintu kayu dengan kusen */}
+      <rect x={x + w * 0.36} y={y + h - 120} width={w * 0.28} height={120} rx={w * 0.14} fill="#4A3220" opacity={0.85} />
+      <rect x={x + w * 0.38} y={y + h - 110} width={w * 0.24} height={110} rx={w * 0.12} fill="#7A5533" />
+      {[0.44, 0.5, 0.56].map((t) => (
+        <line key={t} x1={x + w * t} x2={x + w * t} y1={y + h - 100} y2={y + h - 2} stroke="#5B3E25" strokeWidth={2} />
+      ))}
+      <circle cx={x + w * 0.58} cy={y + h - 52} r={3.5} fill="#D9B26A" />
+      {/* jendela berjeruji */}
+      {[x + w * 0.12, x + w * 0.88 - 30].map((jx, i) => (
+        <g key={i}>
+          <rect x={jx - 3} y={y + 36} width={36} height={40} rx={16} fill="#4A3220" opacity={0.7} />
+          <rect x={jx} y={y + 40} width={30} height={34} rx={14} fill="#2E2116" opacity={0.75} />
+          {[8, 15, 22].map((d) => (
+            <line key={d} x1={jx + d} x2={jx + d} y1={y + 42} y2={y + 74} stroke="#8A6440" strokeWidth={2.5} />
+          ))}
+        </g>
+      ))}
+      {/* kendi di samping pintu */}
+      <g transform={`translate(${x + w * 0.24} ${y + h - 4})`}>
+        <ellipse cx={0} cy={-22} rx={16} ry={20} fill="#B0643C" />
+        <rect x={-6} y={-48} width={12} height={10} fill="#9A5532" />
+        <ellipse cx={-5} cy={-28} rx={4} ry={8} fill="#fff" opacity={0.18} />
+      </g>
     </g>
   );
 };
@@ -243,18 +286,38 @@ export const PohonKurma: React.FC<{x: number; tinggi?: number; skala?: number}> 
   const y0 = HORIZON + 30;
   const atas = y0 - tinggi;
   const daun = (sudut: number, i: number) => (
-    <path
-      key={i}
-      d="M0 0 Q 70 -40 150 10 Q 80 -10 0 0 Z"
-      fill={i % 2 ? '#3E6B3A' : '#4C7F45'}
-      transform={`rotate(${sudut + goyang})`}
-    />
+    <g key={i} transform={`rotate(${sudut + goyang * (1 + (i % 3) * 0.3)})`}>
+      <path d="M0 0 Q 70 -40 150 10 Q 80 -10 0 0 Z" fill={i % 2 ? '#3E6B3A' : '#4C7F45'} />
+      {/* tulang daun + anak daun */}
+      <path d="M0 0 Q 70 -30 148 8" stroke="#2F5230" strokeWidth={2} fill="none" />
+      {[30, 55, 80, 105, 128].map((t, k) => (
+        <path key={k} d={`M ${t} ${-0.16 * t + (t * t) / 1400 - 14} l 10 18`} stroke="#355C33" strokeWidth={2} />
+      ))}
+    </g>
   );
+  const cincin = Math.floor(tinggi / 26);
   return (
     <g transform={`translate(${x} 0) scale(${skala} 1)`}>
       <path d={`M-10 ${y0} Q 10 ${y0 - tinggi / 2} 0 ${atas} L 14 ${atas} Q 26 ${y0 - tinggi / 2} 12 ${y0} Z`} fill="#7A5634" />
+      {/* tekstur cincin batang */}
+      {Array.from({length: cincin}).map((_, k) => {
+        const t = (k + 0.5) / cincin;
+        const yy = y0 - tinggi * t;
+        const cx = 1 + Math.sin(t * Math.PI) * 10 * (1 - t) + 6 * t;
+        return <path key={k} d={`M ${cx - 9} ${yy} q 9 -6 18 0`} stroke="#5A3D22" strokeWidth={3} fill="none" opacity={0.7} />;
+      })}
+      <path d={`M 8 ${y0} Q 20 ${y0 - tinggi / 2} 10 ${atas}`} stroke="#fff" strokeWidth={3} opacity={0.08} fill="none" />
       <g transform={`translate(7 ${atas})`}>
-        {[-170, -140, -110, -70, -40, -10, 20].map(daun)}
+        {[-200, -170, -140, -110, -70, -40, -10, 20].map(daun)}
+        {/* tandan kurma */}
+        {[-1, 1].map((s) => (
+          <g key={s} transform={`translate(${s * 14} 14)`}>
+            <path d={`M 0 0 q ${s * 6} 14 ${s * 4} 26`} stroke="#B8893F" strokeWidth={3} fill="none" />
+            {[[0, 14], [s * 7, 20], [s * -5, 22], [s * 3, 28], [s * 9, 30], [s * -2, 34]].map(([dx, dy], k) => (
+              <ellipse key={k} cx={dx} cy={dy} rx={5} ry={6.5} fill={k % 2 ? '#8E3B22' : '#A84A2A'} />
+            ))}
+          </g>
+        ))}
         <circle cx={0} cy={6} r={14} fill="#8E5A2B" />
       </g>
     </g>
@@ -282,6 +345,46 @@ export const Kambing: React.FC<{x: number; y?: number; balik?: boolean}> = ({x, 
 };
 
 // Tokoh tanpa wajah: kepala bulat + jubah. Bisa diberi sorban/kain kepala.
+export type GayaTokoh = 'sorban' | 'peci' | 'peci_hitam' | 'kerudung';
+const GAMIS = '#EDE6D8';
+const KULIT_T = '#E2C29B';
+const TANGAN = '#D9B48C';
+
+// Penutup kepala & jenggot (tanpa mata, hidung, mulut). Koordinat satuan: kepala di (0,-300)
+const KepalaRinci: React.FC<{gaya: GayaTokoh; kain: string; jenggot?: string}> = ({gaya, kain, jenggot}) => {
+  if (gaya === 'kerudung') {
+    return (
+      <g>
+        <path d="M -46 -300 A 46 50 0 0 1 46 -300 L 62 -226 Q 0 -210 -62 -226 Z" fill={kain} />
+        <ellipse cx={6} cy={-296} rx={25} ry={30} fill={KULIT_T} />
+        <path d="M -40 -306 A 42 44 0 0 1 44 -304" fill="none" stroke={kain} strokeWidth={10} />
+      </g>
+    );
+  }
+  return (
+    <g>
+      <ellipse cx={0} cy={-300} rx={34} ry={38} fill={KULIT_T} />
+      <ellipse cx={33} cy={-298} rx={6} ry={10} fill="#D4B089" />
+      {jenggot && <path d="M -30 -290 Q -28 -248 0 -244 Q 28 -248 30 -290 Q 0 -272 -30 -290 Z" fill={jenggot} />}
+      {gaya === 'sorban' && (
+        <g>
+          <path d="M -38 -312 Q -40 -352 0 -356 Q 40 -352 38 -312 Q 0 -322 -38 -312 Z" fill={kain} />
+          <path d="M -36 -326 Q 0 -340 36 -326 M -34 -316 Q 0 -330 34 -316" stroke="#000" strokeOpacity={0.12} strokeWidth={4} fill="none" />
+          <path d="M -34 -318 Q -50 -290 -40 -250 L -30 -254 Q -38 -290 -26 -312 Z" fill={kain} />
+        </g>
+      )}
+      {gaya === 'peci' && (
+        <g>
+          <path d="M -35 -310 Q -35 -342 0 -344 Q 35 -342 35 -310 Z" fill={kain} />
+          <path d="M -33 -320 H 33 M -31 -331 H 31" stroke="#000" strokeOpacity={0.12} strokeWidth={3} strokeDasharray="4 4" />
+        </g>
+      )}
+      {gaya === 'peci_hitam' && <path d="M -35 -310 Q -35 -340 0 -342 Q 35 -340 35 -310 Z" fill="#1E1E2A" />}
+    </g>
+  );
+};
+
+// Tokoh berdiri, rinci tapi tanpa wajah: gamis + jubah luar, sabuk, tangan, sandal, penutup kepala.
 export const Tokoh: React.FC<{
   x: number;
   warna: string;
@@ -291,41 +394,62 @@ export const Tokoh: React.FC<{
   gerak?: 'tegur' | 'angkat' | 'diam';
   balik?: boolean;
   masukDari?: number; // posisi x awal: tokoh berjalan masuk ke x
-}> = ({x: xAkhir, warna, tinggi = 330, kainKepala, menunduk, gerak = 'diam', balik, masukDari}) => {
+  gaya?: GayaTokoh;
+  jenggot?: boolean;
+}> = ({x: xAkhir, warna, tinggi = 330, kainKepala = '#EDE3D0', menunduk, gerak = 'diam', balik, masukDari, gaya, jenggot}) => {
   const f = useCurrentFrame();
   const lamaJalan = 45;
   const x = masukDari === undefined ? xAkhir : interpolate(f, [0, lamaJalan], [masukDari, xAkhir], {extrapolateRight: 'clamp'});
-  const melangkah = masukDari !== undefined && f < lamaJalan ? Math.abs(Math.sin(f / 4)) * 10 : 0;
+  const jalan = masukDari !== undefined && f < lamaJalan;
+  const ayun = jalan ? Math.sin(f / 3.2) : 0;
   const napas = Math.sin(f / 20) * 3;
   const y0 = HORIZON + 150;
-  const kepalaR = tinggi * 0.11;
-  const badanAtas = y0 - tinggi + kepalaR * 2.2;
-  const condong = menunduk ? 10 : 0;
-  const tangan = gerak === 'tegur' ? -25 + Math.sin(f / 6) * 12 : gerak === 'angkat' ? -55 + Math.sin(f / 15) * 6 : 0;
+  const k = tinggi / 356;
+  const g: GayaTokoh = gaya ?? (tinggi >= 365 ? 'sorban' : tinggi <= 300 ? 'peci_hitam' : 'peci');
+  const adaJenggot = jenggot ?? (g === 'sorban' || (g === 'peci' && tinggi >= 345));
+  const tangan = gerak === 'tegur' ? -35 + Math.sin(f / 6) * 14 : gerak === 'angkat' ? -75 + Math.sin(f / 15) * 6 : jalan ? ayun * 14 : 0;
+  const tunduk = menunduk ? 12 : 0;
+  const wanita = g === 'kerudung';
   return (
-    <g transform={`translate(${x} ${-melangkah}) scale(${balik ? -1 : 1} 1)`}>
-      <ellipse cx={0} cy={y0 + 4 + melangkah} rx={tinggi * 0.22} ry={14} fill="#000" opacity={0.18} />
-      <path
-        d={`M ${-tinggi * 0.2} ${y0}
-            Q ${-tinggi * 0.17} ${badanAtas + 40} ${-tinggi * 0.09 + condong} ${badanAtas + napas}
-            L ${tinggi * 0.09 + condong} ${badanAtas + napas}
-            Q ${tinggi * 0.17} ${badanAtas + 40} ${tinggi * 0.2} ${y0} Z`}
-        fill={warna}
-      />
-      {/* lengan */}
-      <g transform={`translate(${tinggi * 0.1 + condong} ${badanAtas + 40 + napas}) rotate(${tangan})`}>
-        <rect x={-10} y={0} width={20} height={tinggi * 0.3} rx={10} fill={warna} style={{filter: 'brightness(0.88)'}} />
+    <g transform={`translate(${x} ${y0 - Math.abs(ayun) * 6}) scale(${(balik ? -1 : 1) * k} ${k})`}>
+      <ellipse cx={0} cy={6} rx={88} ry={14} fill="#000" opacity={0.18} />
+      {/* kaki & sandal */}
+      <g transform={`translate(${ayun * 14} 0)`}>
+        <rect x={-30} y={-24} width={20} height={20} rx={6} fill={TANGAN} />
+        <path d="M -36 -6 h 32 v 10 h -38 z" fill="#6B4A2A" />
       </g>
-      <circle cx={condong * 1.6} cy={badanAtas - kepalaR + napas + (menunduk ? 8 : 0)} r={kepalaR} fill="#E9D3B4" />
-      {kainKepala && (
-        <path
-          d={`M ${-kepalaR * 1.15 + condong * 1.6} ${badanAtas - kepalaR + napas + (menunduk ? 8 : 0)}
-              A ${kepalaR * 1.15} ${kepalaR * 1.2} 0 0 1 ${kepalaR * 1.15 + condong * 1.6} ${badanAtas - kepalaR + napas + (menunduk ? 8 : 0)}
-              L ${kepalaR * 1.3 + condong} ${badanAtas + 40 + napas}
-              L ${-kepalaR * 1.3 + condong} ${badanAtas + 40 + napas} Z`}
-          fill={kainKepala}
-        />
-      )}
+      <g transform={`translate(${-ayun * 14} 0)`}>
+        <rect x={12} y={-24} width={20} height={20} rx={6} fill={TANGAN} />
+        <path d="M 8 -6 h 32 v 10 h -38 z" fill="#6B4A2A" />
+      </g>
+      <g transform={`translate(0 ${napas})`}>
+        {/* lengan belakang */}
+        <g transform={`rotate(${-ayun * 12} -44 -240)`}>
+          <path d="M -50 -245 Q -80 -200 -76 -130 L -56 -128 Q -58 -190 -38 -230 Z" fill={warna} style={{filter: 'brightness(0.82)'}} />
+          <circle cx={-66} cy={-120} r={13} fill={TANGAN} />
+        </g>
+        {wanita ? (
+          <path d="M -80 -18 Q -72 -170 -46 -240 L 46 -240 Q 72 -170 80 -18 Q 0 -6 -80 -18 Z" fill={warna} />
+        ) : (
+          <>
+            <path d="M -78 -18 Q -70 -170 -46 -250 L 46 -250 Q 70 -170 78 -18 Q 0 -6 -78 -18 Z" fill={GAMIS} />
+            <path d="M -20 -240 Q -26 -120 -40 -24 M 22 -235 Q 30 -120 42 -22 M 0 -230 V -30" stroke="#CFC6B4" strokeWidth={5} fill="none" />
+            <path d="M -80 -16 Q -74 -170 -48 -252 L -20 -252 Q -34 -140 -30 -14 Z" fill={warna} />
+            <path d="M 80 -16 Q 74 -170 48 -252 L 20 -252 Q 34 -140 30 -14 Z" fill={warna} />
+            <path d="M -48 -252 Q -30 -120 -36 -14" stroke="#000" strokeOpacity={0.15} strokeWidth={4} fill="none" />
+            <rect x={-34} y={-150} width={68} height={12} rx={5} fill="#B88A4A" />
+          </>
+        )}
+        {/* lengan depan (bergerak) */}
+        <g transform={`rotate(${tangan} 44 -240)`}>
+          <path d="M 50 -245 Q 80 -200 76 -130 L 56 -128 Q 58 -190 38 -230 Z" fill={warna} style={{filter: 'brightness(0.9)'}} />
+          <circle cx={66} cy={-120} r={13} fill={TANGAN} />
+        </g>
+        <rect x={-12} y={-268} width={24} height={22} fill={TANGAN} />
+        <g transform={`rotate(${tunduk} 0 -262) translate(${tunduk * 0.6} 0)`}>
+          <KepalaRinci gaya={g} kain={kainKepala} jenggot={adaJenggot ? '#3A2A20' : undefined} />
+        </g>
+      </g>
     </g>
   );
 };
@@ -691,52 +815,121 @@ export const Lilin: React.FC<{x: number; y: number; padamMulai?: number}> = ({x,
 // ---------- Komponen tema batch 3 (hadist 11–15) ----------
 
 // Tokoh duduk bersila (tanpa wajah), bisa menunduk
-export const TokohDuduk: React.FC<{x: number; y?: number; warna: string; kainKepala?: string; skala?: number; menunduk?: boolean; balik?: boolean}> = ({
-  x, y = HORIZON + 170, warna, kainKepala = '#E9E2D0', skala = 1, menunduk, balik,
+// Tokoh duduk bersila (lutut terbuka, betis menyilang, telapak kaki terlihat), tanpa wajah.
+export const TokohDuduk: React.FC<{x: number; y?: number; warna: string; kainKepala?: string; skala?: number; menunduk?: boolean; balik?: boolean; gaya?: GayaTokoh; jenggot?: boolean}> = ({
+  x, y = HORIZON + 170, warna, kainKepala = '#F2EEE6', skala = 1, menunduk, balik, gaya = 'peci', jenggot,
 }) => {
   const f = useCurrentFrame();
   const napas = Math.sin(f / 22 + x) * 2;
-  const tunduk = menunduk ? 8 : 0;
+  const tunduk = menunduk ? 12 : 0;
+  const k = skala * 0.72;
+  const kaki = '#6E4E30';
   return (
-    <g transform={`translate(${x} ${y}) scale(${skala * (balik ? -1 : 1)} ${skala})`}>
-      <ellipse cx={0} cy={6} rx={78} ry={12} fill="#000" opacity={0.16} />
-      <path d={`M -80 0 Q -70 -40 -30 -46 L 30 -46 Q 70 -40 80 0 Z`} fill={warna} style={{filter: 'brightness(0.85)'}} />
-      <path d={`M -42 -40 Q -46 -120 ${-20 + tunduk} ${-150 + napas} L ${20 + tunduk} ${-150 + napas} Q 46 -120 42 -40 Z`} fill={warna} />
-      <circle cx={tunduk * 1.6} cy={-176 + napas + tunduk} r={28} fill="#E9D3B4" />
-      <path
-        d={`M ${-32 + tunduk * 1.6} ${-176 + napas + tunduk} A 32 34 0 0 1 ${32 + tunduk * 1.6} ${-176 + napas + tunduk} L ${36 + tunduk} ${-136 + napas} L ${-36 + tunduk} ${-136 + napas} Z`}
-        fill={kainKepala}
-      />
+    <g transform={`translate(${x} ${y}) scale(${k * (balik ? -1 : 1)} ${k})`}>
+      <ellipse cx={0} cy={8} rx={135} ry={16} fill="#000" opacity={0.18} />
+      <path d="M -40 -70 Q -110 -66 -128 -30 Q -132 -8 -110 -4 Q -60 -24 -10 -40 Z" fill={kaki} />
+      <path d="M 40 -70 Q 110 -66 128 -30 Q 132 -8 110 -4 Q 60 -24 10 -40 Z" fill={kaki} />
+      <path d="M -70 -66 Q 0 -78 70 -66 Q 60 -30 0 -26 Q -60 -30 -70 -66 Z" fill="#664629" />
+      <path d="M 112 -10 Q 40 2 -60 -6 Q -74 -8 -72 -22 Q 0 -30 100 -30 Z" fill="#5E4026" />
+      <path d="M -62 -24 Q -100 -30 -106 -12 Q -98 2 -60 -4 Z" fill={TANGAN} />
+      <path d="M -112 -14 Q -30 10 70 0 Q 86 -2 84 -16 Q 0 -20 -96 -32 Z" fill="#7A5634" />
+      <path d="M -100 -18 Q -20 0 70 -6" stroke="#5E4026" strokeWidth={3} fill="none" />
+      <path d="M 74 -20 Q 114 -34 124 -14 Q 118 2 76 -2 Z" fill={TANGAN} />
+      <path d="M -118 -26 Q -96 -40 -70 -44 M 118 -26 Q 96 -40 70 -44" stroke="#5A3E22" strokeWidth={3} fill="none" />
+      <g transform={`translate(0 ${napas})`}>
+        <path d="M -56 -60 Q -64 -150 -38 -196 L 38 -196 Q 64 -150 56 -60 Q 0 -48 -56 -60 Z" fill={warna} />
+        {gaya !== 'kerudung' && <path d="M 0 -190 V -62" stroke="#000" strokeOpacity={0.18} strokeWidth={5} />}
+        <path d="M -36 -190 Q -96 -140 -96 -58 L -78 -54 Q -76 -132 -24 -176 Z" fill={warna} style={{filter: 'brightness(0.85)'}} />
+        <circle cx={-88} cy={-50} r={12} fill={TANGAN} />
+        <path d="M 36 -190 Q 96 -140 96 -58 L 78 -54 Q 76 -132 24 -176 Z" fill={warna} style={{filter: 'brightness(0.85)'}} />
+        <circle cx={88} cy={-50} r={12} fill={TANGAN} />
+        <rect x={-11} y={-212} width={22} height={20} fill={TANGAN} />
+        <g transform={`translate(0 28) scale(0.9) rotate(${tunduk} 0 -262) translate(${tunduk * 0.6} 0)`}>
+          <KepalaRinci gaya={gaya} kain={kainKepala} jenggot={jenggot ? '#9A9A9A' : undefined} />
+        </g>
+      </g>
     </g>
   );
 };
 
 // Masjid awal Madinah: tiang batang kurma, atap pelepah, dinding bata lumpur
 export const MasjidSederhana: React.FC = () => {
+  const f = useCurrentFrame();
   const y = HORIZON + 40;
+  const tiang = [90, 290, 490, 690, 890, 990];
   return (
     <g>
-      <rect x={40} y={y - 420} width={1000} height={420} fill="#B88D5C" />
-      <rect x={40} y={y - 420} width={1000} height={420} fill="url(#bayangMasjid)" />
       <defs>
         <linearGradient id="bayangMasjid" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#3A2A1C" stopOpacity={0.55} />
           <stop offset="1" stopColor="#3A2A1C" stopOpacity={0.1} />
         </linearGradient>
+        <radialGradient id="pendarLampu">
+          <stop offset="0" stopColor="#FFD98A" stopOpacity={0.55} />
+          <stop offset="1" stopColor="#FFD98A" stopOpacity={0} />
+        </radialGradient>
       </defs>
+      {/* dinding belakang bata lumpur */}
+      <rect x={40} y={y - 420} width={1000} height={420} fill="#B88D5C" />
+      <g opacity={0.14} stroke="#5A3D22" strokeWidth={2}>
+        {Array.from({length: 12}).map((_, r) => (
+          <g key={r}>
+            <line x1={40} x2={1040} y1={y - 400 + r * 34} y2={y - 400 + r * 34} />
+            {Array.from({length: 15}).map((__, c) => (
+              <line key={c} x1={50 + (r % 2) * 35 + c * 70} x2={50 + (r % 2) * 35 + c * 70} y1={y - 400 + r * 34} y2={y - 366 + r * 34} />
+            ))}
+          </g>
+        ))}
+      </g>
+      {/* jendela kecil berlubang cahaya + mihrab */}
+      {[190, 390, 690, 890].map((jx) => (
+        <g key={jx}>
+          <rect x={jx - 22} y={y - 330} width={44} height={56} rx={22} fill="#5A3D22" opacity={0.6} />
+          <rect x={jx - 17} y={y - 325} width={34} height={48} rx={17} fill="#F3DDA6" opacity={0.55} />
+          <line x1={jx} x2={jx} y1={y - 325} y2={y - 277} stroke="#6B4A2E" strokeWidth={3} />
+        </g>
+      ))}
+      <path d={`M 540 ${y - 300} q -56 0 -56 70 V ${y - 120} H 596 V ${y - 230} q 0 -70 -56 -70 Z`} fill="#8A6440" />
+      <path d={`M 540 ${y - 284} q -42 0 -42 60 V ${y - 128} H 582 V ${y - 224} q 0 -60 -42 -60 Z`} fill="#6E4D2F" />
+      <rect x={40} y={y - 420} width={1000} height={420} fill="url(#bayangMasjid)" />
       {/* atap pelepah kurma */}
       <path d={`M 10 ${y - 430} H 1070 L 1050 ${y - 470} H 30 Z`} fill="#6E7B3C" />
       {Array.from({length: 26}).map((_, i) => (
         <path key={i} d={`M ${20 + i * 41} ${y - 432} l 18 -34`} stroke="#55602C" strokeWidth={6} />
       ))}
+      {/* pelepah menjuntai */}
+      {Array.from({length: 18}).map((_, i) => (
+        <path key={i} d={`M ${30 + i * 59} ${y - 432} q 6 ${14 + (i % 3) * 6} -4 ${22 + (i % 4) * 7}`} stroke="#5E6A30" strokeWidth={4} fill="none" />
+      ))}
+      {/* balok melintang */}
+      <rect x={40} y={y - 432} width={1000} height={12} fill="#6B4A2E" />
       {/* tiang batang kurma */}
-      {[90, 290, 490, 690, 890, 990].map((x) => (
+      {tiang.map((x) => (
         <g key={x}>
           <rect x={x - 14} y={y - 430} width={28} height={430} fill="#7A5634" />
+          <rect x={x + 6} y={y - 430} width={8} height={430} fill="#000" opacity={0.15} />
           {[0, 1, 2, 3, 4, 5, 6].map((k) => (
             <path key={k} d={`M ${x - 14} ${y - 400 + k * 60} l 28 -14`} stroke="#5E4026" strokeWidth={4} />
           ))}
         </g>
+      ))}
+      {/* lampu minyak tergantung di antara tiang */}
+      {[190, 390, 690, 890].map((lx, i) => {
+        const ay = Math.sin(f / 40 + i) * 3;
+        const ny = 0.85 + Math.sin(f / 7 + i * 2) * 0.15;
+        return (
+          <g key={lx} transform={`rotate(${ay} ${lx} ${y - 420})`}>
+            <line x1={lx} x2={lx} y1={y - 420} y2={y - 352} stroke="#3A2A1C" strokeWidth={2} />
+            <circle cx={lx} cy={y - 338} r={44} fill="url(#pendarLampu)" opacity={ny} />
+            <path d={`M ${lx - 12} ${y - 352} h 24 l -5 22 h -14 z`} fill="#C99A45" />
+            <ellipse cx={lx} cy={y - 340} rx={5} ry={7} fill="#FFE7A8" opacity={ny} />
+          </g>
+        );
+      })}
+      {/* lantai: tikar anyaman */}
+      <rect x={40} y={y - 10} width={1000} height={14} fill="#A8844F" />
+      {Array.from({length: 40}).map((_, i) => (
+        <line key={i} x1={44 + i * 25} x2={56 + i * 25} y1={y - 8} y2={y + 2} stroke="#8A6A3C" strokeWidth={2} />
       ))}
     </g>
   );

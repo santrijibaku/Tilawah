@@ -135,7 +135,7 @@ const SakitBerbaring: React.FC<{durasi: number; cahaya?: boolean; putri?: boolea
     <KamarSiang>
       <Peti x={890} y={1170} skala={1.1} />
       <g transform="translate(470 1250) scale(1.35)"><Berbaring x={0} y={0} /></g>
-      {putri && <Tokoh x={700} {...ANAK} tinggi={280} balik menunduk />}
+      {putri && <Tokoh x={700} {...ANAK} tinggi={280} balik menunduk gaya="kerudung" />}
       {cahaya && <Cahaya mulai={8} />}
       {cahaya && <path d="M 30 1150 L 250 1150 L 520 1420 L -100 1420 Z" fill="#FFF3CF" opacity={0.35} />}
     </KamarSiang>
@@ -194,7 +194,7 @@ const Suapan: React.FC<{durasi: number}> = ({durasi}) => {
       <Lentera x={160} y={860} />
       <Sufrah x={540} y={1330} skala={0.75} />
       <TokohDuduk x={340} y={1290} skala={1.4} warna={AYAH.warna} kainKepala={AYAH.kainKepala} />
-      <TokohDuduk x={740} y={1290} skala={1.4} warna={IBU.warna} kainKepala={IBU.kainKepala} balik />
+      <TokohDuduk x={740} y={1290} skala={1.4} warna={IBU.warna} kainKepala={IBU.kainKepala} balik gaya="kerudung" />
       <g opacity={t < 0.62 ? 1 : 0}>
         <circle cx={mx} cy={my} r={34} fill="#FFE7A3" opacity={0.35} />
         <ellipse cx={mx} cy={my} rx={22} ry={15} fill="#D9A55E" />
@@ -216,7 +216,7 @@ const KeluargaSenja: React.FC<{durasi: number}> = ({durasi}) => (
     <Rumah x={600} w={330} h={330} warna="#B98449" />
     <rect x={700} y={HORIZON - 230} width={70} height={80} rx={8} fill="#FFD98A" opacity={0.9} />
     <Tokoh x={330} {...AYAH} />
-    <Tokoh x={470} {...IBU} balik />
+    <Tokoh x={470} {...IBU} balik gaya="kerudung" />
     <Tokoh x={600} {...ANAK} balik />
     <HatiTerbang x={470} y={1000} mulai={15} />
     <Partikel suasana="senja" />
@@ -802,6 +802,122 @@ const FJam: React.FC<{durasi: number}> = ({durasi}) => (
 
 /* ---------------- pemetaan nama latar ---------------- */
 
+
+// ===== Peristiwa besar: pasukan berbaris di senja merah (siluet, dramatis tapi sederhana) =====
+const Prajurit: React.FC<{x: number; y: number; k: number; warna: string; i: number; tombak?: boolean; perisai?: boolean}> = ({x, y, k, warna, i, tombak = true, perisai}) => {
+  const f = useCurrentFrame();
+  const naik = Math.abs(Math.sin(f / 9 + i * 0.7)) * 4 * k;
+  return (
+    <g transform={`translate(${x} ${y - naik}) scale(${k})`} fill={warna}>
+      <path d="M -22 0 L -16 -88 Q 0 -100 16 -88 L 22 0 Z" />
+      <circle cx={0} cy={-108} r={15} />
+      <path d="M -16 -112 Q 0 -134 16 -112 Z" />
+      {tombak && <rect x={20} y={-190} width={4} height={190} />}
+      {tombak && <path d="M 22 -206 l 7 18 h -14 z" />}
+      {perisai && <ellipse cx={-20} cy={-56} rx={16} ry={26} />}
+    </g>
+  );
+};
+const Penunggang: React.FC<{x: number; y: number; k: number; warna: string; i: number}> = ({x, y, k, warna, i}) => {
+  const f = useCurrentFrame();
+  const g = Math.sin(f / 7 + i) * 5;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${k})`} fill={warna}>
+      <path d={`M -70 -70 Q -60 -110 10 -106 Q 60 -104 70 -120 L 92 -150 Q 104 -146 100 -128 L 84 -96 Q 76 -70 60 -66 L 40 -64 Z`} />
+      {[-58, -38, 26, 46].map((lx, j) => (
+        <rect key={j} x={lx} y={-72} width={9} height={72} transform={`rotate(${(j % 2 ? 1 : -1) * g} ${lx + 4} -72)`} />
+      ))}
+      <path d="M -72 -84 q -26 10 -30 40 q 14 -16 30 -26 z" />
+      <path d="M -18 -104 L -12 -170 Q 0 -180 12 -170 L 16 -104 Z" />
+      <circle cx={0} cy={-190} r={14} />
+      <path d="M -14 -194 Q 0 -214 14 -194 Z" />
+      <rect x={18} y={-290} width={4} height={200} transform="rotate(12 20 -190)" />
+    </g>
+  );
+};
+const Panji: React.FC<{x: number; y: number; k: number; warna: string; kain: string; i: number}> = ({x, y, k, warna, kain, i}) => {
+  const f = useCurrentFrame();
+  const a = Math.sin(f / 10 + i) * 14;
+  const b = Math.sin(f / 10 + i + 1.4) * 14;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${k})`}>
+      <rect x={-3} y={-300} width={6} height={300} fill={warna} />
+      <path d={`M 3 -296 Q 50 ${-300 + a} 100 ${-290 + b} L 96 ${-230 + b} Q 50 ${-240 + a} 3 -236 Z`} fill={kain} />
+    </g>
+  );
+};
+export const MedanPasukan: React.FC<{durasi: number; dua?: boolean}> = ({durasi, dua}) => {
+  const f = useCurrentFrame();
+  const debu = (lapis: number) => ((f * (0.6 + lapis * 0.5)) % 1400) - 300;
+  const hitam = '#1C0F0C';
+  const baris = (y: number, k: number, warna: string, jumlah: number, geser: number, arah = 1) =>
+    Array.from({length: jumlah}).map((_, j) => {
+      const x = geser + j * (1300 / jumlah) + ((f * 0.5 * arah * k) % (1300 / jumlah));
+      return <Prajurit key={j} x={x - 110} y={y} k={k} warna={warna} i={j + y} perisai={j % 3 === 1} />;
+    });
+  return (
+    <Kamera durasi={durasi} dari={1.12} ke={1}>
+      <defs>
+        <linearGradient id="langitPerang" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#2A0E14" />
+          <stop offset="0.45" stopColor="#8A2A1C" />
+          <stop offset="0.75" stopColor="#E0782E" />
+          <stop offset="1" stopColor="#F6C35C" />
+        </linearGradient>
+        <radialGradient id="matahariPerang">
+          <stop offset="0" stopColor="#FFF1C2" />
+          <stop offset="0.35" stopColor="#FFC766" stopOpacity={0.9} />
+          <stop offset="1" stopColor="#E0782E" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      <rect x={-200} y={-200} width={W + 400} height={H + 400} fill="url(#langitPerang)" />
+      {/* sinar matahari menyebar */}
+      <g opacity={0.18 + Math.sin(f / 30) * 0.05}>
+        {Array.from({length: 12}).map((_, j) => (
+          <path key={j} d={`M 540 ${HORIZON - 60} L ${540 + Math.cos((j / 12) * Math.PI * 2 + f / 400) * 1600} ${HORIZON - 60 + Math.sin((j / 12) * Math.PI * 2 + f / 400) * 1600} L ${540 + Math.cos(((j + 0.35) / 12) * Math.PI * 2 + f / 400) * 1600} ${HORIZON - 60 + Math.sin(((j + 0.35) / 12) * Math.PI * 2 + f / 400) * 1600} Z`} fill="#FFE3A0" />
+        ))}
+      </g>
+      <circle cx={540} cy={HORIZON - 60} r={420} fill="url(#matahariPerang)" />
+      <circle cx={540} cy={HORIZON - 60} r={150} fill="#FFE7B0" opacity={0.95} />
+      {/* bukit jauh */}
+      <path d={`M -200 ${HORIZON - 20} Q 150 ${HORIZON - 120} 420 ${HORIZON - 40} T 900 ${HORIZON - 70} T 1300 ${HORIZON - 30} V ${H + 200} H -200 Z`} fill="#5A1E18" opacity={0.75} />
+      {/* barisan jauh, menengah */}
+      <g opacity={0.55}>{baris(HORIZON - 40, 0.45, '#3A1512', 22, -40)}</g>
+      <g opacity={0.75}>{baris(HORIZON + 20, 0.65, '#2A100E', 15, -20)}</g>
+      {[160, 520, 880].map((px, j) => <Panji key={j} x={px} y={HORIZON + 20} k={0.75} warna="#2A100E" kain={j === 1 ? '#F2C46D' : '#7A2018'} i={j} />)}
+      {/* debu berarak */}
+      {[0, 1, 2].map((l) => (
+        <ellipse key={l} cx={debu(l)} cy={HORIZON + 60 + l * 60} rx={420} ry={60} fill="#F3B76A" opacity={0.18} />
+      ))}
+      <path d={`M -200 ${HORIZON + 90} Q 300 ${HORIZON + 50} 700 ${HORIZON + 100} T 1300 ${HORIZON + 80} V ${H + 200} H -200 Z`} fill="#24100C" />
+      {/* barisan depan: penunggang & prajurit */}
+      {dua ? (
+        <>
+          {[0, 1, 2].map((j) => <Penunggang key={j} x={80 + j * 120 + f * 0.6} y={HORIZON + 300 + j * 20} k={1.4} warna={hitam} i={j} />)}
+          {[0, 1, 2].map((j) => (
+            <g key={j} transform={`translate(${1000 - j * 120 - f * 0.6} 0) scale(-1 1)`}>
+              <Penunggang x={0} y={HORIZON + 300 + j * 20} k={1.4} warna={hitam} i={j + 5} />
+            </g>
+          ))}
+        </>
+      ) : (
+        <>
+          {[0, 1].map((j) => <Penunggang key={j} x={200 + j * 560 + Math.sin(f / 50 + j) * 10} y={HORIZON + 300} k={1.7} warna={hitam} i={j} />)}
+          {baris(HORIZON + 330, 1.5, hitam, 6, -80)}
+          <Panji x={540} y={HORIZON + 320} k={1.7} warna={hitam} kain="#F2C46D" i={9} />
+        </>
+      )}
+      {/* partikel bara/debu berkilau */}
+      {Array.from({length: 26}).map((_, j) => {
+        const x = (j * 173 + f * (1 + (j % 4) * 0.4)) % 1200 - 60;
+        const y = HORIZON + 300 - ((f * (0.8 + (j % 3) * 0.3) + j * 97) % 900);
+        return <circle key={j} cx={x} cy={y} r={2 + (j % 3)} fill="#FFD98A" opacity={0.5} />;
+      })}
+      <rect x={-200} y={H - 560} width={W + 400} height={840} fill="#120806" opacity={0.55} />
+    </Kamera>
+  );
+};
+
 export const latarNiat = (latar: string | undefined, durasi: number): React.ReactNode | null => {
   switch (latar) {
     case 'sakit_berbaring':
@@ -826,6 +942,10 @@ export const latarNiat = (latar: string | undefined, durasi: number): React.Reac
       return <AmalKecil durasi={durasi} />;
     case 'hati_besar':
       return <HatiBesar durasi={durasi} />;
+    case 'medan_pasukan':
+      return <MedanPasukan durasi={durasi} />;
+    case 'dua_pasukan':
+      return <MedanPasukan durasi={durasi} dua />;
     case 'tiga_berangkat':
       return <TigaBerangkat durasi={durasi} />;
     case 'tiga_niat':
