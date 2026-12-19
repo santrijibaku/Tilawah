@@ -8177,7 +8177,7 @@
           {
             "jenis": "ilustrasi",
             "mulai": 7.5,
-            "selesai": 26.93,
+            "selesai": 18.94,
             "latar": "ruang_cahaya",
             "latar_per_kalimat": [
               "ruang_cahaya",
@@ -8186,7 +8186,7 @@
           },
           {
             "jenis": "sabda",
-            "mulai": 26.93,
+            "mulai": 18.94,
             "selesai": 38.8,
             "latar": "niat_lampu",
             "latar_per_kalimat": [
@@ -9051,12 +9051,12 @@
           {
             "jenis": "ilustrasi",
             "mulai": 24.62,
-            "selesai": 39.91,
+            "selesai": 29.93,
             "latar": "unta_gembira"
           },
           {
             "jenis": "sabda",
-            "mulai": 39.91,
+            "mulai": 29.93,
             "selesai": 49.28,
             "latar": "unta_gembira",
             "latar_per_kalimat": [

@@ -45,7 +45,7 @@ def main():
     v = h["video"]
     assert "arab" not in v, "Bacaan Arab sudah disisipkan untuk hadist ini."
     q = info["sisip_sebelum"]
-    t0 = v["teks"][q]["mulai"]           # 0.1 dtk sebelum terjemah sabda diucapkan
+    t0 = t0_asli = v["teks"][q]["mulai"]           # 0.1 dtk sebelum terjemah sabda diucapkan
     potong = titik_hening(narasi, round(t0 + 0.05, 3))
     lama_arab = durasi(arab)
     sisip = round(JEDA_AWAL + lama_arab + JEDA_AKHIR, 3)
@@ -78,6 +78,11 @@ def main():
     for l in v.get("label", []):
         ubah(l, ["mulai", "selesai"])
     for ad in v["adegan"]:
+        # batas adegan sabda yang jatuh di antara titik potong & awal terjemah sabda: tarik ke titik potong,
+        # supaya kartu sabda muncul bersamaan dengan bacaan Arab (bukan sesudahnya)
+        for k in ("mulai", "selesai"):
+            if potong <= ad[k] <= t0_asli + 0.1:
+                ad[k] = potong - 0.001
         ubah(ad, ["mulai", "selesai", "cahaya_mulai", "follow_mulai"])
         for g in ad.get("gelembung", []):
             ubah(g, ["mulai", "selesai"])
