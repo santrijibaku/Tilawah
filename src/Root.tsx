@@ -1,3 +1,4 @@
+import {UjiCahaya} from './UjiCahaya';
 import React from 'react';
 import {Composition} from 'remotion';
 import {HadistShorts, hadistDefaults, hitungDurasi} from './HadistShorts';
@@ -34,5 +35,7 @@ export const RemotionRoot: React.FC = () => (
     {/* Pembuka 10 detik dengan tokoh 3D santri_langit (percobaan) */}
     <Composition id="Pembuka3D" component={Pembuka3D} durationInFrames={DURASI_PEMBUKA_3D} fps={30} width={1080} height={1920}
       defaultProps={{varian: 'umum'}} calculateMetadata={({props}) => ({durationInFrames: durasiPembuka3D((props as {varian?: string}).varian)})} />
-  </>
+    <Composition id="UjiCahaya" component={UjiCahaya} durationInFrames={90} fps={30} width={1080} height={1920}
+        defaultProps={{varian: 'sosok_samar' as const}} />
+    </>
 );
