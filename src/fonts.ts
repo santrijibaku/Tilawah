@@ -16,6 +16,8 @@ const faces: Array<[string, string, string, string, string?]> = [
   ['Inter', 'fonts/inter-latin-400-normal.woff2', '400', LATIN_RANGE],
   ['Inter', 'fonts/inter-latin-600-normal.woff2', '600', LATIN_RANGE],
   ['Inter', 'fonts/inter-latin-800-normal.woff2', '800', LATIN_RANGE],
+  ['Anton', 'fonts/anton-latin-400-normal.woff2', '400', LATIN_RANGE],
+  ['JetBrains Mono', 'fonts/jetbrains-mono-latin-700-normal.woff2', '700', LATIN_RANGE],
 ];
 
 let started = false;
@@ -42,3 +44,6 @@ export const ARABIC_FONT = 'Amiri, serif';
 export const TEXT_FONT = 'Inter, Amiri, sans-serif';
 // Huruf berkait (serif) untuk teks cerita, seperti video contoh.
 export const SERIF_FONT = 'Lora, Amiri, serif';
+// Gaya flat (percobaan): judul tebal huruf kapital & kotak nomor hadist ala terminal
+export const TEBAL_FONT = 'Anton, Amiri, sans-serif';
+export const MONO_FONT = "'JetBrains Mono', monospace";
