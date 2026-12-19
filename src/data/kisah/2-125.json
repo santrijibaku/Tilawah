@@ -292,6 +292,31 @@
      "badge": "QS AL-BAQARAH : 125",
      "label_kartu": "TIGA PELAJARAN",
      "mulai": 5.53,
+     "selesai": 11.52,
+     "ceklis_mulai": [
+      5.53,
+      11.52,
+      20.61
+     ]
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_maqam_nabi",
+     "label_kartu": "TIGA PELAJARAN",
+     "badge": "SHALAT DI BELAKANG MAQAM",
+     "mulai": 11.52,
+     "selesai": 20.61,
+     "ceklis_mulai": [
+      5.53,
+      11.52,
+      20.61
+     ]
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_maqam",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 20.61,
      "selesai": 27.56,
      "ceklis_mulai": [
       5.53,

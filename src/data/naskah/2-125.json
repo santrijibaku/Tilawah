@@ -1,80 +1,200 @@
 {
- "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Anas bin Malik dari 'Umar bin al-Khaththab: 'Aku bersesuaian dengan Rabbku dalam tiga hal': maqam Ibrahim sebagai tempat shalat (lalu turun ayat ini), ayat hijab, dan QS At-Tahrim 5 (HR Bukhari; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Catatan: entri 2:125 tidak ada di terjemahan Inggris Asbab al-Nuzul al-Wahidi yang kami pakai, jadi sumber yang disebut: Shahih Bukhari. Riwayat menyebut yang turun: 'wattakhidzu min maqami Ibrahima mushalla' (bagian dari ayat 125), maka narasi: 'turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini'. Tempat percakapan tidak disebut riwayat; latar masjid Madinah karena Al-Baqarah surah Madaniyyah. Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah (HR Bukhari no. 3364 dari Ibnu 'Abbas). Setelah thawaf Nabi ﷺ menuju Maqam Ibrahim, membaca ayat ini, lalu shalat dua rakaat dengan maqam di antara beliau dan Ka'bah (HR Muslim no. 1218 dari Jabir). Adab: Umar tampil lewat lembar sprite khusus miliknya (src/data/sahabat.json), wajah gelap; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.",
- "perlu_diperiksa": true,
- "tokoh_sahabat": ["umar"],
- "surah": 2,
- "ayat": 125,
- "nama_surah": "Al-Baqarah",
- "sumber_kisah": "Anas bin Malik dari 'Umar bin Khattab; Shahih Bukhari",
- "qari": "",
- "arab": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
- "bacaan": {"folder": "narasi/asbab-2-125", "mode": "terjemah", "pembuka_terjemah": "Allah berfirman, yang artinya:", "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"},
- "arti": [
-  {"kata": 0, "isi": "Dan (ingatlah), ketika Kami menjadikan rumah itu (Baitullah) *tempat berkumpul* bagi manusia dan *tempat yang aman*."},
-  {"kata": 6, "isi": "Dan jadikanlah sebahagian *maqam Ibrahim* tempat shalat."},
-  {"kata": 11, "isi": "Dan telah Kami perintahkan kepada Ibrahim dan Ismail:"},
-  {"kata": 15, "isi": "\"Bersihkanlah rumah-Ku untuk orang-orang yang *thawaf*, yang *i'tikaf*, yang *ruku'* dan yang *sujud*\"."}
- ],
- "pelajaran": ["Ka'bah tempat berkumpul & aman", "Shalat di belakang Maqam Ibrahim", "Mengusulkan dengan adab"],
- "arab_penutup": "وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى",
- "part": [
-  {
-   "nomor": 1,
-   "narasi": "narasi/asbab-2-125/part-1.mp3",
-   "ekor": 1.2,
-   "kalimat": [
-    "Usulan seorang sahabat, ternyata *sama* dengan wahyu yang turun.",
-    "Ini kisah turunnya Al-Baqarah *ayat 125*.",
-    "Di Makkah ada *Ka'bah*, rumah Allah yang dibangun oleh Nabi *Ibrahim* dan Nabi *Ismail*.",
-    "Di dekatnya ada sebuah batu: *Maqam Ibrahim*, tempat Nabi Ibrahim berdiri saat membangun Ka'bah.",
-    "Suatu hari, *Umar bin Khattab* berkata kepada Nabi ﷺ:",
-    "\"Wahai Rasulullah, bagaimana jika kita jadikan *Maqam Ibrahim* sebagai *tempat shalat*?\"",
-    "Lalu, apa jawaban dari langit? Simak di *part 2*."
-   ],
-   "adegan": [
-    {"jenis": "pembuka", "dari": 0, "latar": "lukis_kabah_siang", "badge": "ASBABUN NUZUL · PART 1"},
-    {"jenis": "ilustrasi", "dari": 2, "latar": "lukis_kabah_dibangun", "badge": "KA'BAH"},
-    {"jenis": "ilustrasi", "dari": 3, "latar": "lukis_maqam", "badge": "MAQAM IBRAHIM"},
-    {"jenis": "ilustrasi", "dari": 4, "latar": "lukis_usul_umar", "badge": "SEBUAH USULAN"},
-    {"jenis": "bersambung", "dari": 6, "latar": "lukis_wahyu_turun", "badge": "ASBABUN NUZUL · PART 1", "judul": "PART 2", "isi": "Jawaban dari langit"}
-   ]
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat: Anas bin Malik dari 'Umar bin al-Khaththab: 'Aku bersesuaian dengan Rabbku dalam tiga hal': maqam Ibrahim sebagai tempat shalat (lalu turun ayat ini), ayat hijab, dan QS At-Tahrim 5 (HR Bukhari; lihat Shahih Asbab al-Nuzul, Ibrahim Muhammad al-'Ali). Catatan: entri 2:125 tidak ada di terjemahan Inggris Asbab al-Nuzul al-Wahidi yang kami pakai, jadi sumber yang disebut: Shahih Bukhari. Riwayat menyebut yang turun: 'wattakhidzu min maqami Ibrahima mushalla' (bagian dari ayat 125), maka narasi: 'turunlah firman Allah tentang Maqam Ibrahim, dalam ayat ini'. Tempat percakapan tidak disebut riwayat; latar masjid Madinah karena Al-Baqarah surah Madaniyyah. Maqam Ibrahim = batu tempat Nabi Ibrahim berdiri saat membangun Ka'bah (HR Bukhari no. 3364 dari Ibnu 'Abbas). Setelah thawaf Nabi ﷺ menuju Maqam Ibrahim, membaca ayat ini, lalu shalat dua rakaat dengan maqam di antara beliau dan Ka'bah (HR Muslim no. 1218 dari Jabir). Adab: Umar tampil lewat lembar sprite khusus miliknya (src/data/sahabat.json), wajah gelap; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.",
+  "perlu_diperiksa": true,
+  "tokoh_sahabat": [
+    "umar"
+  ],
+  "surah": 2,
+  "ayat": 125,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "Anas bin Malik dari 'Umar bin Khattab; Shahih Bukhari",
+  "qari": "",
+  "arab": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+  "bacaan": {
+    "folder": "narasi/asbab-2-125",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
   },
-  {
-   "nomor": 2,
-   "narasi": "narasi/asbab-2-125/part-2-narasi.mp3",
-   "sisip_bacaan_setelah": 0,
-   "bacaan_kata": [0, 21],
-   "ekor": 1.2,
-   "kalimat": [
-    "Maka, turunlah firman Allah tentang *Maqam Ibrahim*, dalam ayat ini.",
-    "Umar berkata: \"Aku bersesuaian dengan Rabbku dalam *tiga hal*.\" Ini salah satunya.",
-    "Yang lain, di antaranya, ayat tentang *hijab*.",
-    "Apa pelajarannya untuk kita? Simak di *part 3*."
-   ],
-   "adegan": [
-    {"jenis": "pembuka", "dari": 0, "latar": "lukis_wahyu_turun", "badge": "ASBABUN NUZUL · PART 2"},
-    {"jenis": "ayat", "dari": "bacaan", "latar": "lukis_kabah_siang", "badge": "QS AL-BAQARAH : 125", "label_kartu": "QS AL-BAQARAH · AYAT 125"},
-    {"jenis": "ilustrasi", "dari": 1, "latar": "lukis_maqam", "badge": "TIGA HAL"},
-    {"jenis": "bersambung", "dari": 3, "latar": "lukis_kabah_malam", "badge": "ASBABUN NUZUL · PART 2", "judul": "PART 3", "isi": "Pelajaran untuk kita"}
-   ]
-  },
-  {
-   "nomor": 3,
-   "narasi": "narasi/asbab-2-125/part-3.mp3",
-   "ekor": 2.2,
-   "kalimat": [
-    "Usulan yang baik, disampaikan dengan *adab*, bisa membawa kebaikan.",
-    "*Pertama*: Ka'bah dijadikan Allah *tempat berkumpul*, dan *tempat yang aman*.",
-    "*Kedua*: setelah thawaf, Nabi ﷺ *membaca ayat ini*, lalu shalat *dua rakaat* di belakang Maqam Ibrahim.",
-    "*Ketiga*: menyampaikan usulan kepada yang lebih berilmu, dengan *sopan* dan penuh *hormat*.",
-    "Kisah ini diriwayatkan *Anas bin Malik* dari *Umar bin Khattab*, dalam *Shahih Bukhari*.",
-    "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
-   ],
-   "adegan": [
-    {"jenis": "pembuka", "dari": 0, "latar": "lukis_kabah_siang", "badge": "ASBABUN NUZUL · PART 3"},
-    {"jenis": "pelajaran", "dari": 1, "latar": "lukis_maqam", "badge": "QS AL-BAQARAH : 125", "label_kartu": "TIGA PELAJARAN", "ceklis_dari": [1, 2, 3]},
-    {"jenis": "penutup", "dari": 4, "latar": "lukis_kabah_malam", "follow_dari": 5}
-   ]
-  }
- ]
+  "arti": [
+    {
+      "kata": 0,
+      "isi": "Dan (ingatlah), ketika Kami menjadikan rumah itu (Baitullah) *tempat berkumpul* bagi manusia dan *tempat yang aman*."
+    },
+    {
+      "kata": 6,
+      "isi": "Dan jadikanlah sebahagian *maqam Ibrahim* tempat shalat."
+    },
+    {
+      "kata": 11,
+      "isi": "Dan telah Kami perintahkan kepada Ibrahim dan Ismail:"
+    },
+    {
+      "kata": 15,
+      "isi": "\"Bersihkanlah rumah-Ku untuk orang-orang yang *thawaf*, yang *i'tikaf*, yang *ruku'* dan yang *sujud*\"."
+    }
+  ],
+  "pelajaran": [
+    "Ka'bah tempat berkumpul & aman",
+    "Shalat di belakang Maqam Ibrahim",
+    "Mengusulkan dengan adab"
+  ],
+  "arab_penutup": "وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِۦمَ مُصَلًّۭى",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-125/part-1.mp3",
+      "ekor": 1.2,
+      "kalimat": [
+        "Usulan seorang sahabat, ternyata *sama* dengan wahyu yang turun.",
+        "Ini kisah turunnya Al-Baqarah *ayat 125*.",
+        "Di Makkah ada *Ka'bah*, rumah Allah yang dibangun oleh Nabi *Ibrahim* dan Nabi *Ismail*.",
+        "Di dekatnya ada sebuah batu: *Maqam Ibrahim*, tempat Nabi Ibrahim berdiri saat membangun Ka'bah.",
+        "Suatu hari, *Umar bin Khattab* berkata kepada Nabi ﷺ:",
+        "\"Wahai Rasulullah, bagaimana jika kita jadikan *Maqam Ibrahim* sebagai *tempat shalat*?\"",
+        "Lalu, apa jawaban dari langit? Simak di *part 2*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_kabah_siang",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "lukis_kabah_dibangun",
+          "badge": "KA'BAH"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "lukis_maqam",
+          "badge": "MAQAM IBRAHIM"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 4,
+          "latar": "lukis_usul_umar",
+          "badge": "SEBUAH USULAN"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 6,
+          "latar": "lukis_wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Jawaban dari langit"
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-125/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 0,
+      "bacaan_kata": [
+        0,
+        21
+      ],
+      "ekor": 1.2,
+      "kalimat": [
+        "Maka, turunlah firman Allah tentang *Maqam Ibrahim*, dalam ayat ini.",
+        "Umar berkata: \"Aku bersesuaian dengan Rabbku dalam *tiga hal*.\" Ini salah satunya.",
+        "Yang lain, di antaranya, ayat tentang *hijab*.",
+        "Apa pelajarannya untuk kita? Simak di *part 3*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_wahyu_turun",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "lukis_kabah_siang",
+          "badge": "QS AL-BAQARAH : 125",
+          "label_kartu": "QS AL-BAQARAH · AYAT 125"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "lukis_maqam",
+          "badge": "TIGA HAL"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 3,
+          "latar": "lukis_kabah_malam",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Pelajaran untuk kita"
+        }
+      ]
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-125/part-3.mp3",
+      "ekor": 2.2,
+      "kalimat": [
+        "Usulan yang baik, disampaikan dengan *adab*, bisa membawa kebaikan.",
+        "*Pertama*: Ka'bah dijadikan Allah *tempat berkumpul*, dan *tempat yang aman*.",
+        "*Kedua*: setelah thawaf, Nabi ﷺ *membaca ayat ini*, lalu shalat *dua rakaat* di belakang Maqam Ibrahim.",
+        "*Ketiga*: menyampaikan usulan kepada yang lebih berilmu, dengan *sopan* dan penuh *hormat*.",
+        "Kisah ini diriwayatkan *Anas bin Malik* dari *Umar bin Khattab*, dalam *Shahih Bukhari*.",
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
+      ],
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_kabah_siang",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 1,
+          "latar": "lukis_maqam",
+          "badge": "QS AL-BAQARAH : 125",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 2,
+          "latar": "lukis_maqam_nabi",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            1,
+            2,
+            3
+          ],
+          "badge": "SHALAT DI BELAKANG MAQAM"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 3,
+          "latar": "lukis_maqam",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "jenis": "penutup",
+          "dari": 4,
+          "latar": "lukis_kabah_malam",
+          "follow_dari": 5
+        }
+      ]
+    }
+  ]
 }
