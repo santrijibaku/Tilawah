@@ -1,0 +1,83 @@
+{
+ "nomor": 49,
+ "bab_file": 0,
+ "id_dataset": 14,
+ "perawi": "Al-Agharr bin Yasar Al-Muzani radhiyallahu 'anhu",
+ "sumber": "HR. Muslim",
+ "bab_singkat": "Bab Taubat",
+ "terjemah_id": "Al-Agharr bin Yasar Al-Muzani radhiyallahu 'anhu berkata: Rasulullah ﷺ bersabda, \"Wahai manusia, bertaubatlah kepada Allah dan mohonlah ampunan kepada-Nya, karena sesungguhnya aku bertaubat dalam sehari seratus kali.\"",
+ "makna": "Taubat dan istighfar diperintahkan kepada semua manusia, dan Rasulullah ﷺ mencontohkannya seratus kali sehari.",
+ "sabda_arab": "يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللَّهِ وَاسْتَغْفِرُوهُ، فَإِنِّي أَتُوبُ فِي الْيَوْمِ مِائَةَ مَرَّةٍ",
+ "sabda_arti": "\"Wahai manusia, bertaubatlah kepada Allah dan mohonlah ampunan-Nya, karena aku bertaubat dalam sehari seratus kali.\"",
+ "sabda_penutup": "مِائَةَ مَرَّةٍ",
+ "pelajaran": [
+  "Taubat perintah untuk semua",
+  "Mohon ampun setiap hari",
+  "Seratus kali sehari"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "seru_manusia",
+   "latar_per_kalimat": [
+    "seru_manusia",
+    "hitung_100"
+   ],
+   "kalimat": [
+    "Nabi ﷺ menyeru *semua manusia*: bertaubatlah!",
+    "Dan beliau sendiri bertaubat *seratus kali* sehari."
+   ],
+   "badge": "HADIST HARI INI"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "masjid",
+   "kalimat": [
+    "Al-Agharr bin Yasar Al-Muzani meriwayatkan, *Rasulullah ﷺ* bersabda:"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "seru_manusia",
+   "latar_per_kalimat": [
+    "seru_manusia",
+    "hitung_100"
+   ],
+   "kalimat": [
+    "\"Wahai manusia, *bertaubatlah* kepada Allah dan mohonlah ampunan-Nya,\"",
+    "\"karena aku bertaubat dalam sehari *seratus kali.*\""
+   ],
+   "badge": "HR. Muslim",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "f_pintu",
+   "latar_per_kalimat": [
+    "f_pintu",
+    "fajar"
+   ],
+   "kalimat": [
+    "Jangan *menunda* taubat.",
+    "Setiap hari adalah kesempatan untuk *kembali.*"
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "seru_manusia",
+   "latar_per_kalimat": [
+    "seru_manusia",
+    "istighfar_tasbih",
+    "hitung_100"
+   ],
+   "kalimat": [
+    "Taubat adalah *perintah* untuk semua.",
+    "*Mohon ampun* setiap hari.",
+    "Contohlah Nabi ﷺ: *seratus kali* sehari."
+   ],
+   "badge": "Riyadus Shalihin No. 14",
+   "label_kartu": "DARI SATU HADIST"
+  }
+ ]
+}

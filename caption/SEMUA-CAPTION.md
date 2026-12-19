@@ -4774,3 +4774,538 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 
 #shalatberjamaah
 ```
+
+## Video 46: Baru berniat baik saja, sudah dicatat pahala ✨
+
+### Instagram
+```
+Baru berniat baik saja, sudah dicatat pahala ✨
+
+فَمَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ عِنْدَهُ حَسَنَةً كَامِلَةً
+
+"Siapa yang berniat melakukan kebaikan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna."
+(Ibnu Abbas radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Karunia Allah sangat luas: niat baik sudah dicatat sebagai kebaikan, amal baik dilipatgandakan, niat buruk yang ditinggalkan justru menjadi kebaikan, dan keburukan hanya dicatat satu.
+
+Pelajaran:
+✅ Niat baik sudah berharga
+✅ Kebaikan dilipatgandakan
+✅ Menahan diri dari dosa berpahala
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 11
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #kebaikan #pahala #hadistqudsi #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Baru berniat baik saja, sudah dicatat pahala ✨
+
+"Siapa yang berniat melakukan kebaikan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna."
+(Ibnu Abbas radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Karunia Allah sangat luas: niat baik sudah dicatat sebagai kebaikan, amal baik dilipatgandakan, niat buruk yang ditinggalkan justru menjadi kebaikan, dan keburukan hanya dicatat satu.
+
+Pelajaran:
+✅ Niat baik sudah berharga
+✅ Kebaikan dilipatgandakan
+✅ Menahan diri dari dosa berpahala
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 11
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #kebaikan #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Baru berniat baik saja, sudah dicatat pahala ✨
+"Siapa yang berniat melakukan kebaikan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna."
+(Ibnu Abbas radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 11
+
+✅ Niat baik sudah berharga
+✅ Kebaikan dilipatgandakan
+✅ Menahan diri dari dosa berpahala
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat #kebaikan #pahala #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Baru berniat baik saja, sudah dicatat pahala ✨ #Shorts
+```
+Deskripsi:
+```
+"Siapa yang berniat melakukan kebaikan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna."
+(Ibnu Abbas radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 11
+
+Karunia Allah sangat luas: niat baik sudah dicatat sebagai kebaikan, amal baik dilipatgandakan, niat buruk yang ditinggalkan justru menjadi kebaikan, dan keburukan hanya dicatat satu.
+
+Pelajaran:
+✅ Niat baik sudah berharga
+✅ Kebaikan dilipatgandakan
+✅ Menahan diri dari dosa berpahala
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #niat #kebaikan #pahala #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Baru berniat baik saja, sudah dicatat pahala ✨
+
+"Siapa yang berniat melakukan kebaikan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna."
+(Ibnu Abbas radhiyallahu 'anhuma · Muttafaq 'alaih) · Riyadus Shalihin no. 11
+
+✅ Niat baik sudah berharga
+✅ Kebaikan dilipatgandakan
+✅ Menahan diri dari dosa berpahala
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#niat
+```
+
+## Video 47: 3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨
+
+### Instagram
+```
+3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨
+
+اللَّهُمَّ إِنْ كُنْتُ فَعَلْتُ ذَلِكَ ابْتِغَاءَ وَجْهِكَ فَفَرِّجْ عَنَّا مَا نَحْنُ فِيهِ
+
+"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+(Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Amal saleh yang dikerjakan ikhlas karena Allah bisa menjadi wasilah doa dan jalan keluar dari kesulitan: berbakti kepada orang tua, menahan diri dari zina karena takut kepada Allah, dan menunaikan amanah.
+
+Pelajaran:
+✅ Amal ikhlas jadi jalan keluar
+✅ Berbakti, menjaga diri, amanah
+✅ Berdoa dengan amal saleh
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 12
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahgua #ikhlas #birrulwalidain #amanah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨
+
+"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+(Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Amal saleh yang dikerjakan ikhlas karena Allah bisa menjadi wasilah doa dan jalan keluar dari kesulitan: berbakti kepada orang tua, menahan diri dari zina karena takut kepada Allah, dan menunaikan amanah.
+
+Pelajaran:
+✅ Amal ikhlas jadi jalan keluar
+✅ Berbakti, menjaga diri, amanah
+✅ Berdoa dengan amal saleh
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 12
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahgua #ikhlas #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨
+"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+(Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 12
+
+✅ Amal ikhlas jadi jalan keluar
+✅ Berbakti, menjaga diri, amanah
+✅ Berdoa dengan amal saleh
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahgua #ikhlas #birrulwalidain #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨 #Shorts
+```
+Deskripsi:
+```
+"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+(Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 12
+
+Amal saleh yang dikerjakan ikhlas karena Allah bisa menjadi wasilah doa dan jalan keluar dari kesulitan: berbakti kepada orang tua, menahan diri dari zina karena takut kepada Allah, dan menunaikan amanah.
+
+Pelajaran:
+✅ Amal ikhlas jadi jalan keluar
+✅ Berbakti, menjaga diri, amanah
+✅ Berdoa dengan amal saleh
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #kisahgua #ikhlas #birrulwalidain #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨
+
+"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+(Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih) · Riyadus Shalihin no. 12
+
+✅ Amal ikhlas jadi jalan keluar
+✅ Berbakti, menjaga diri, amanah
+✅ Berdoa dengan amal saleh
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahgua
+```
+
+## Video 48: Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿
+
+### Instagram
+```
+Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿
+
+وَاللَّهِ إِنِّي لَأَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً
+
+"Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari)
+
+Rasulullah ﷺ, manusia paling bertakwa, beristighfar dan bertaubat lebih dari tujuh puluh kali sehari. Kita lebih membutuhkannya.
+
+Pelajaran:
+✅ Biasakan istighfar tiap hari
+✅ Taubat untuk semua orang
+✅ Lebih dari tujuh puluh kali
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 13
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#istighfar #taubat #astaghfirullah #dzikir #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿
+
+"Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari)
+
+Rasulullah ﷺ, manusia paling bertakwa, beristighfar dan bertaubat lebih dari tujuh puluh kali sehari. Kita lebih membutuhkannya.
+
+Pelajaran:
+✅ Biasakan istighfar tiap hari
+✅ Taubat untuk semua orang
+✅ Lebih dari tujuh puluh kali
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 13
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#istighfar #taubat #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿
+"Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari)
+📖 Riyadus Shalihin no. 13
+
+✅ Biasakan istighfar tiap hari
+✅ Taubat untuk semua orang
+✅ Lebih dari tujuh puluh kali
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#istighfar #taubat #astaghfirullah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿 #Shorts
+```
+Deskripsi:
+```
+"Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari)
+📖 Riyadus Shalihin no. 13
+
+Rasulullah ﷺ, manusia paling bertakwa, beristighfar dan bertaubat lebih dari tujuh puluh kali sehari. Kita lebih membutuhkannya.
+
+Pelajaran:
+✅ Biasakan istighfar tiap hari
+✅ Taubat untuk semua orang
+✅ Lebih dari tujuh puluh kali
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #istighfar #taubat #astaghfirullah #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿
+
+"Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali."
+(Abu Hurairah radhiyallahu 'anhu · HR. Bukhari) · Riyadus Shalihin no. 13
+
+✅ Biasakan istighfar tiap hari
+✅ Taubat untuk semua orang
+✅ Lebih dari tujuh puluh kali
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#istighfar
+```
+
+## Video 49: "Wahai manusia, bertaubatlah!" Nabi ﷺ sendiri 100x sehari 🤲
+
+### Instagram
+```
+"Wahai manusia, bertaubatlah!" Nabi ﷺ sendiri 100x sehari 🤲
+
+يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللَّهِ وَاسْتَغْفِرُوهُ، فَإِنِّي أَتُوبُ فِي الْيَوْمِ مِائَةَ مَرَّةٍ
+
+"Wahai manusia, bertaubatlah kepada Allah dan mohonlah ampunan-Nya, karena aku bertaubat dalam sehari seratus kali."
+(Al-Agharr bin Yasar Al-Muzani radhiyallahu 'anhu · HR. Muslim)
+
+Taubat dan istighfar diperintahkan kepada semua manusia, dan Rasulullah ﷺ mencontohkannya seratus kali sehari.
+
+Pelajaran:
+✅ Taubat perintah untuk semua
+✅ Mohon ampun setiap hari
+✅ Seratus kali sehari
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 14
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #istighfar #taubatnasuha #dzikir #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+"Wahai manusia, bertaubatlah!" Nabi ﷺ sendiri 100x sehari 🤲
+
+"Wahai manusia, bertaubatlah kepada Allah dan mohonlah ampunan-Nya, karena aku bertaubat dalam sehari seratus kali."
+(Al-Agharr bin Yasar Al-Muzani radhiyallahu 'anhu · HR. Muslim)
+
+Taubat dan istighfar diperintahkan kepada semua manusia, dan Rasulullah ﷺ mencontohkannya seratus kali sehari.
+
+Pelajaran:
+✅ Taubat perintah untuk semua
+✅ Mohon ampun setiap hari
+✅ Seratus kali sehari
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 14
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #istighfar #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+"Wahai manusia, bertaubatlah!" Nabi ﷺ sendiri 100x sehari 🤲
+"Wahai manusia, bertaubatlah kepada Allah dan mohonlah ampunan-Nya, karena aku bertaubat dalam sehari seratus kali."
+(Al-Agharr bin Yasar Al-Muzani radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 14
+
+✅ Taubat perintah untuk semua
+✅ Mohon ampun setiap hari
+✅ Seratus kali sehari
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #istighfar #taubatnasuha #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+"Wahai manusia, bertaubatlah!" Nabi ﷺ sendiri 100x sehari 🤲 #Shorts
+```
+Deskripsi:
+```
+"Wahai manusia, bertaubatlah kepada Allah dan mohonlah ampunan-Nya, karena aku bertaubat dalam sehari seratus kali."
+(Al-Agharr bin Yasar Al-Muzani radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 14
+
+Taubat dan istighfar diperintahkan kepada semua manusia, dan Rasulullah ﷺ mencontohkannya seratus kali sehari.
+
+Pelajaran:
+✅ Taubat perintah untuk semua
+✅ Mohon ampun setiap hari
+✅ Seratus kali sehari
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #istighfar #taubatnasuha #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+"Wahai manusia, bertaubatlah!" Nabi ﷺ sendiri 100x sehari 🤲
+
+"Wahai manusia, bertaubatlah kepada Allah dan mohonlah ampunan-Nya, karena aku bertaubat dalam sehari seratus kali."
+(Al-Agharr bin Yasar Al-Muzani radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 14
+
+✅ Taubat perintah untuk semua
+✅ Mohon ampun setiap hari
+✅ Seratus kali sehari
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```
+
+## Video 50: Allah lebih gembira dengan taubatmu daripada orang ini 🐪
+
+### Instagram
+```
+Allah lebih gembira dengan taubatmu daripada orang ini 🐪
+
+لَلَّهُ أَفْرَحُ بِتَوْبَةِ عَبْدِهِ مِنْ أَحَدِكُمْ سَقَطَ عَلَى بَعِيرِهِ وَقَدْ أَضَلَّهُ فِي أَرْضِ فَلَاةٍ
+
+"Sungguh Allah lebih gembira dengan taubat hamba-Nya daripada salah seorang dari kalian yang menemukan untanya yang hilang di padang luas."
+(Anas bin Malik radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Allah sangat gembira dengan taubat hamba-Nya, melebihi gembiranya orang yang hampir mati di gurun lalu menemukan kembali untanya beserta bekalnya.
+
+Pelajaran:
+✅ Allah gembira saat kita bertaubat
+✅ Jangan putus asa
+✅ Segera kembali kepada Allah
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 15
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #rahmatallah #janganputusasa #kisahhadist #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Allah lebih gembira dengan taubatmu daripada orang ini 🐪
+
+"Sungguh Allah lebih gembira dengan taubat hamba-Nya daripada salah seorang dari kalian yang menemukan untanya yang hilang di padang luas."
+(Anas bin Malik radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Allah sangat gembira dengan taubat hamba-Nya, melebihi gembiranya orang yang hampir mati di gurun lalu menemukan kembali untanya beserta bekalnya.
+
+Pelajaran:
+✅ Allah gembira saat kita bertaubat
+✅ Jangan putus asa
+✅ Segera kembali kepada Allah
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 15
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #rahmatallah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Allah lebih gembira dengan taubatmu daripada orang ini 🐪
+"Sungguh Allah lebih gembira dengan taubat hamba-Nya daripada salah seorang dari kalian yang menemukan untanya yang hilang di padang luas."
+(Anas bin Malik radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 15
+
+✅ Allah gembira saat kita bertaubat
+✅ Jangan putus asa
+✅ Segera kembali kepada Allah
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #rahmatallah #janganputusasa #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Allah lebih gembira dengan taubatmu daripada orang ini 🐪 #Shorts
+```
+Deskripsi:
+```
+"Sungguh Allah lebih gembira dengan taubat hamba-Nya daripada salah seorang dari kalian yang menemukan untanya yang hilang di padang luas."
+(Anas bin Malik radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 15
+
+Allah sangat gembira dengan taubat hamba-Nya, melebihi gembiranya orang yang hampir mati di gurun lalu menemukan kembali untanya beserta bekalnya.
+
+Pelajaran:
+✅ Allah gembira saat kita bertaubat
+✅ Jangan putus asa
+✅ Segera kembali kepada Allah
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #rahmatallah #janganputusasa #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Allah lebih gembira dengan taubatmu daripada orang ini 🐪
+
+"Sungguh Allah lebih gembira dengan taubat hamba-Nya daripada salah seorang dari kalian yang menemukan untanya yang hilang di padang luas."
+(Anas bin Malik radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 15
+
+✅ Allah gembira saat kita bertaubat
+✅ Jangan putus asa
+✅ Segera kembali kepada Allah
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```

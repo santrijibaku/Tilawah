@@ -8,7 +8,7 @@ import {
   Sufrah, Tanah, Tokoh, TokohDuduk, W,
 } from './ilustrasi';
 
-const Kamera: React.FC<{durasi: number; children: React.ReactNode; dari?: number; ke?: number}> = ({durasi, children, dari = 1.06, ke = 1}) => {
+export const Kamera: React.FC<{durasi: number; children: React.ReactNode; dari?: number; ke?: number}> = ({durasi, children, dari = 1.06, ke = 1}) => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, durasi], [dari, ke], {easing: Easing.inOut(Easing.quad)});
   const geser = interpolate(f, [0, durasi], [-14, 14]);
@@ -19,15 +19,15 @@ const Kamera: React.FC<{durasi: number; children: React.ReactNode; dari?: number
   );
 };
 
-const klem = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const klem = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const Y0 = HORIZON + 150; // telapak kaki Tokoh
 const dada = (tinggi: number) => Y0 - tinggi * 0.58;
 const kepala = (tinggi: number) => Y0 - tinggi * 0.95;
 
-const AYAH = {warna: '#5C4434', kainKepala: '#EDE3D0', tinggi: 370};
-const IBU = {warna: '#7A4A5A', kainKepala: '#EADFD2', tinggi: 330};
-const ANAK = {warna: '#8A6A4A', kainKepala: '#F0E6D4', tinggi: 230};
-const ORANG = [
+export const AYAH = {warna: '#5C4434', kainKepala: '#EDE3D0', tinggi: 370};
+export const IBU = {warna: '#7A4A5A', kainKepala: '#EADFD2', tinggi: 330};
+export const ANAK = {warna: '#8A6A4A', kainKepala: '#F0E6D4', tinggi: 230};
+export const ORANG = [
   {warna: '#3F6A6A', kainKepala: '#D8CDB8', tinggi: 360},
   {warna: '#6B5A3A', kainKepala: '#E4D7BC', tinggi: 330},
   {warna: '#5A4A7A', kainKepala: '#E2DACB', tinggi: 380},
@@ -38,7 +38,7 @@ const ORANG = [
 const JALUR_HATI = 'M 0 22 C -46 -10 -40 -60 0 -34 C 40 -60 46 -10 0 22 Z';
 
 // Hati bercahaya di dada (niat). kuat 0..1
-const HatiCahaya: React.FC<{x: number; y: number; kuat?: number; warna?: string; skala?: number}> = ({x, y, kuat = 1, warna = '#F6C35C', skala = 1}) => {
+export const HatiCahaya: React.FC<{x: number; y: number; kuat?: number; warna?: string; skala?: number}> = ({x, y, kuat = 1, warna = '#F6C35C', skala = 1}) => {
   const f = useCurrentFrame();
   const d = 1 + Math.sin(f / 8) * 0.08;
   return (
@@ -67,7 +67,7 @@ const Perisai: React.FC<{x: number; y: number; skala?: number}> = ({x, y, skala 
   </g>
 );
 
-const Peti: React.FC<{x: number; y: number; skala?: number}> = ({x, y, skala = 1}) => {
+export const Peti: React.FC<{x: number; y: number; skala?: number}> = ({x, y, skala = 1}) => {
   const f = useCurrentFrame();
   return (
     <g transform={`translate(${x} ${y}) scale(${skala})`}>
@@ -84,7 +84,7 @@ const Peti: React.FC<{x: number; y: number; skala?: number}> = ({x, y, skala = 1
 };
 
 // Bintik cahaya yang naik pelan (pahala / doa)
-const Kilau: React.FC<{x: number; y: number; lebar?: number; jumlah?: number; warna?: string; turun?: boolean}> = ({x, y, lebar = 200, jumlah = 10, warna = '#FFE7A3', turun}) => {
+export const Kilau: React.FC<{x: number; y: number; lebar?: number; jumlah?: number; warna?: string; turun?: boolean}> = ({x, y, lebar = 200, jumlah = 10, warna = '#FFE7A3', turun}) => {
   const f = useCurrentFrame();
   return (
     <g>
@@ -99,7 +99,7 @@ const Kilau: React.FC<{x: number; y: number; lebar?: number; jumlah?: number; wa
 };
 
 // Kamar siang (Makkah): dinding tanah liat, jendela, pintu terbuka di kiri
-const KamarSiang: React.FC<{pintu?: boolean; children?: React.ReactNode}> = ({pintu = true, children}) => (
+export const KamarSiang: React.FC<{pintu?: boolean; children?: React.ReactNode}> = ({pintu = true, children}) => (
   <g>
     <rect x={-100} y={-100} width={W + 200} height={H + 200} fill="#C9A777" />
     <rect x={-100} y={-100} width={W + 200} height={700} fill="#B8956A" opacity={0.5} />
@@ -112,7 +112,7 @@ const KamarSiang: React.FC<{pintu?: boolean; children?: React.ReactNode}> = ({pi
 );
 
 // Orang sakit berbaring (tanpa wajah), selimut naik-turun
-const Berbaring: React.FC<{x: number; y: number}> = ({x, y}) => {
+export const Berbaring: React.FC<{x: number; y: number}> = ({x, y}) => {
   const f = useCurrentFrame();
   const napas = Math.sin(f / 18) * 4;
   return (
@@ -561,12 +561,12 @@ const MenungguShalat: React.FC<{durasi: number}> = ({durasi}) => (
 
 /* ---------------- pola animasi "ikon per kalimat" (no. 10), suasana gaya lama ---------------- */
 
-const Lapis: React.FC<{children: React.ReactNode}> = ({children}) => (
+export const Lapis: React.FC<{children: React.ReactNode}> = ({children}) => (
   <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>{children}</svg>
 );
 
 // Kotak angka penghitung (warna & huruf gaya lama)
-const Penghitung: React.FC<{x: number; y: number; label: string; nilai: string; mulai?: number}> = ({x, y, label, nilai, mulai = 6}) => {
+export const Penghitung: React.FC<{x: number; y: number; label: string; nilai: string; mulai?: number}> = ({x, y, label, nilai, mulai = 6}) => {
   const f = useCurrentFrame();
   const p = spring({frame: f - mulai, fps: 30, config: {damping: 13}});
   return (
@@ -596,7 +596,7 @@ const LenteraGantung: React.FC<{x: number; y: number; s?: number}> = ({x, y, s =
   );
 };
 
-const PintuEmas: React.FC<{x: number; y: number; buka?: number}> = ({x, y, buka = 0}) => (
+export const PintuEmas: React.FC<{x: number; y: number; buka?: number}> = ({x, y, buka = 0}) => (
   <g transform={`translate(${x} ${y})`}>
     <circle cx={0} cy={-280} r={340} fill="#FFE7A3" opacity={0.16 * buka} />
     <path d="M -230 0 V -360 A 230 230 0 0 1 230 -360 V 0 Z" fill="#FFF3CF" opacity={buka} />
@@ -607,7 +607,7 @@ const PintuEmas: React.FC<{x: number; y: number; buka?: number}> = ({x, y, buka 
   </g>
 );
 
-const Timbangan: React.FC<{x: number; y: number; miring?: number}> = ({x, y, miring = 0}) => {
+export const Timbangan: React.FC<{x: number; y: number; miring?: number}> = ({x, y, miring = 0}) => {
   const piring = (isi: React.ReactNode) => (
     <g transform={`rotate(${-miring} 0 0)`}>
       <path d="M 0 0 L -90 200 M 0 0 L 90 200" stroke="#9C7339" strokeWidth={4} />
@@ -629,7 +629,7 @@ const Timbangan: React.FC<{x: number; y: number; miring?: number}> = ({x, y, mir
   );
 };
 
-const Jam: React.FC<{x: number; y: number; r?: number}> = ({x, y, r = 190}) => {
+export const Jam: React.FC<{x: number; y: number; r?: number}> = ({x, y, r = 190}) => {
   const f = useCurrentFrame();
   return (
     <g transform={`translate(${x} ${y}) scale(${r / 190})`}>
@@ -645,7 +645,7 @@ const Jam: React.FC<{x: number; y: number; r?: number}> = ({x, y, r = 190}) => {
   );
 };
 
-const Buku: React.FC<{x: number; y: number; s?: number; hapus?: number}> = ({x, y, s = 1, hapus = 0}) => (
+export const Buku: React.FC<{x: number; y: number; s?: number; hapus?: number}> = ({x, y, s = 1, hapus = 0}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-400} y={-260} width={800} height={520} rx={26} fill="#7A2E38" />
     <path d="M -380 -240 H -10 V 240 H -380 Z" fill="#FBF3E2" />

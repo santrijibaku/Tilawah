@@ -1,0 +1,88 @@
+{
+ "nomor": 46,
+ "bab_file": 0,
+ "id_dataset": 11,
+ "perawi": "Ibnu Abbas radhiyallahu 'anhuma",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Dari Ibnu Abbas radhiyallahu 'anhuma, dari Rasulullah ﷺ, dalam apa yang beliau riwayatkan dari Rabb-nya Tabaraka wa Ta'ala: \"Sesungguhnya Allah mencatat kebaikan dan keburukan, kemudian menjelaskannya. Siapa yang berniat melakukan kebaikan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna. Jika ia berniat lalu melakukannya, Allah mencatatnya sepuluh kebaikan hingga tujuh ratus kali lipat, hingga berlipat-lipat yang banyak. Siapa yang berniat melakukan keburukan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna. Jika ia berniat lalu melakukannya, Allah mencatatnya sebagai satu keburukan.\"",
+ "makna": "Karunia Allah sangat luas: niat baik sudah dicatat sebagai kebaikan, amal baik dilipatgandakan, niat buruk yang ditinggalkan justru menjadi kebaikan, dan keburukan hanya dicatat satu.",
+ "sabda_arab": "فَمَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ عِنْدَهُ حَسَنَةً كَامِلَةً",
+ "sabda_arti": "\"Siapa yang berniat melakukan kebaikan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna.\"",
+ "sabda_penutup": "حَسَنَةً كَامِلَةً",
+ "pelajaran": [
+  "Niat baik sudah berharga",
+  "Kebaikan dilipatgandakan",
+  "Menahan diri dari dosa berpahala"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "niat_lampu",
+   "latar_per_kalimat": [
+    "niat_lampu",
+    "niat_buruk_batal"
+   ],
+   "kalimat": [
+    "Baru *berniat* baik saja, sudah dicatat pahala.",
+    "Bahkan niat buruk yang *ditinggalkan* pun."
+   ],
+   "badge": "HADIST HARI INI"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "ruang_cahaya",
+   "latar_per_kalimat": [
+    "ruang_cahaya",
+    "catat_buku"
+   ],
+   "kalimat": [
+    "Ibnu Abbas meriwayatkan, Rasulullah ﷺ bersabda dari *Rabb-nya*:",
+    "Allah *mencatat* kebaikan dan keburukan, lalu menjelaskannya."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "niat_lampu",
+   "latar_per_kalimat": [
+    "niat_lampu",
+    "lipat_ganda"
+   ],
+   "kalimat": [
+    "\"Siapa yang *berniat* baik tapi belum melakukannya, Allah catat *satu kebaikan sempurna.*\"",
+    "\"Jika ia lakukan, dicatat *sepuluh* hingga *tujuh ratus kali lipat*, bahkan lebih.\""
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "niat_buruk_batal",
+   "latar_per_kalimat": [
+    "niat_buruk_batal",
+    "satu_keburukan"
+   ],
+   "kalimat": [
+    "\"Siapa yang berniat buruk lalu *tidak jadi* melakukannya, Allah catat *satu kebaikan sempurna.*\"",
+    "\"Jika ia lakukan, dicatat hanya *satu keburukan.*\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "f_niat",
+   "latar_per_kalimat": [
+    "f_niat",
+    "f_timbangan",
+    "tahan_diri"
+   ],
+   "kalimat": [
+    "Niat baik itu *sudah berharga.*",
+    "Kebaikan *dilipatgandakan*, keburukan *tidak.*",
+    "Menahan diri dari dosa pun *berpahala.*"
+   ],
+   "badge": "Riyadus Shalihin No. 11",
+   "label_kartu": "DARI SATU HADIST"
+  }
+ ]
+}

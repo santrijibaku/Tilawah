@@ -1,0 +1,89 @@
+{
+ "nomor": 50,
+ "bab_file": 0,
+ "id_dataset": 15,
+ "perawi": "Anas bin Malik radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Taubat",
+ "terjemah_id": "Anas bin Malik Al-Anshari radhiyallahu 'anhu, pembantu Rasulullah ﷺ, berkata: Rasulullah ﷺ bersabda, \"Sungguh Allah lebih gembira dengan taubat hamba-Nya daripada salah seorang dari kalian yang menemukan kembali untanya yang hilang di padang yang luas.\" (Muttafaq 'alaih). Dalam riwayat Muslim: \"Sungguh Allah lebih gembira dengan taubat hamba-Nya ketika ia bertaubat kepada-Nya, daripada salah seorang dari kalian yang berada di atas kendaraannya di padang yang luas, lalu kendaraan itu lepas darinya, padahal di atasnya ada makanan dan minumannya. Ia pun putus asa, lalu mendatangi sebuah pohon dan berbaring di bawah naungannya, dalam keadaan putus asa dari kendaraannya. Ketika ia dalam keadaan begitu, tiba-tiba kendaraan itu berdiri di dekatnya. Ia pun memegang tali kekangnya, lalu berkata karena sangat gembira: 'Ya Allah, Engkau hambaku dan aku Tuhan-Mu.' Ia salah ucap karena sangat gembira.\"",
+ "makna": "Allah sangat gembira dengan taubat hamba-Nya, melebihi gembiranya orang yang hampir mati di gurun lalu menemukan kembali untanya beserta bekalnya.",
+ "sabda_arab": "لَلَّهُ أَفْرَحُ بِتَوْبَةِ عَبْدِهِ مِنْ أَحَدِكُمْ سَقَطَ عَلَى بَعِيرِهِ وَقَدْ أَضَلَّهُ فِي أَرْضِ فَلَاةٍ",
+ "sabda_arti": "\"Sungguh Allah lebih gembira dengan taubat hamba-Nya daripada salah seorang dari kalian yang menemukan untanya yang hilang di padang luas.\"",
+ "sabda_penutup": "أَفْرَحُ بِتَوْبَةِ عَبْدِهِ",
+ "pelajaran": [
+  "Allah gembira saat kita bertaubat",
+  "Jangan putus asa",
+  "Segera kembali kepada Allah"
+ ],
+ "kisah": {
+  "ada": true,
+  "catatan": "Perumpamaan ada di dalam teks hadist (riwayat Muslim). Tidak ada tambahan cerita. Tokoh musafir tanpa wajah. Ucapan salahnya tidak ditampilkan, hanya disebut 'salah ucap karena terlalu gembira'."
+ },
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "unta_lepas",
+   "latar_per_kalimat": [
+    "unta_lepas",
+    "gurun_sendiri"
+   ],
+   "kalimat": [
+    "Seorang musafir *kehilangan untanya* di padang pasir.",
+    "Bekal makan dan minumnya *ikut hilang.*"
+   ],
+   "badge": "KISAH DALAM HADIST"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "ruang_cahaya",
+   "latar_per_kalimat": [
+    "ruang_cahaya",
+    "putus_asa_pohon",
+    "unta_kembali"
+   ],
+   "kalimat": [
+    "Anas bin Malik meriwayatkan, Rasulullah ﷺ memberi *perumpamaan.*",
+    "Ia sudah *putus asa*, lalu berbaring di bawah sebuah pohon.",
+    "Tiba-tiba untanya *berdiri di dekatnya*, lengkap dengan bekalnya."
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "unta_gembira",
+   "kalimat": [
+    "Ia pegang tali kekangnya. Saking gembiranya, ia sampai *salah ucap.*"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "unta_gembira",
+   "latar_per_kalimat": [
+    "unta_gembira",
+    "f_pintu"
+   ],
+   "kalimat": [
+    "\"Sungguh Allah *lebih gembira* dengan taubat hamba-Nya,\"",
+    "\"daripada orang yang menemukan kembali *untanya yang hilang* di padang pasir.\""
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "fajar",
+   "latar_per_kalimat": [
+    "unta_gembira",
+    "fajar",
+    "f_pintu"
+   ],
+   "kalimat": [
+    "Allah *gembira* saat kita bertaubat.",
+    "Jangan *putus asa* dari rahmat-Nya.",
+    "Segeralah *kembali* kepada Allah."
+   ],
+   "badge": "Riyadus Shalihin No. 15",
+   "label_kartu": "DARI SATU KISAH"
+  }
+ ]
+}

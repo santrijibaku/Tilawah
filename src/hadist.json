@@ -8133,6 +8133,1071 @@
       },
       "naskah_perlu_diperiksa": true,
       "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 46,
+      "id_dataset": 11,
+      "nomor_kitab": 11,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Ibnu Abbas radhiyallahu 'anhuma",
+      "perawi_en": "'Abdullah bin 'Abbas (May Allah be pleased with them) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي العباس عبد الله بن عباس بن عبد المطلب رضي الله عنهما، عن رسول الله، صلى الله عليه وسلم، فيما يروى عن ربه، تبارك وتعالى قال‏:‏ ‏\n\"‏ إن الله كتب الحسنات والسيئات ثم بين ذلك‏:‏ فمن همّ بحسنة فلم يعملها كتبها الله تبارك وتعالى عنده حسنة كاملة، وإن هم بها فعملها كتبها الله عشر حسنات إلى سبعمائه ضعف إلى أضعاف كثيرة، وإن هم بسيئة فلم يعملها كتبها الله عنده حسنة كاملة، وإن همّ بها فعملها كتبها الله سيئة واحدة ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said that Allah, the Glorious, said: \"Verily, Allah (SWT) has ordered that the good and the bad deeds be written down. Then He explained it clearly how (to write): He who intends to do a good deed but he does not do it, then Allah records it for him as a full good deed, but if he carries out his intention, then Allah the Exalted, writes it down for him as from ten to seven hundred folds, and even more. But if he intends to do an evil act and has not done it, then Allah writes it down with Him as a full good deed, but if he intends it and has done it, Allah writes it down as one bad deed\"..",
+      "terjemah_id": "Dari Ibnu Abbas radhiyallahu 'anhuma, dari Rasulullah ﷺ, dalam apa yang beliau riwayatkan dari Rabb-nya Tabaraka wa Ta'ala: \"Sesungguhnya Allah mencatat kebaikan dan keburukan, kemudian menjelaskannya. Siapa yang berniat melakukan kebaikan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna. Jika ia berniat lalu melakukannya, Allah mencatatnya sepuluh kebaikan hingga tujuh ratus kali lipat, hingga berlipat-lipat yang banyak. Siapa yang berniat melakukan keburukan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna. Jika ia berniat lalu melakukannya, Allah mencatatnya sebagai satu keburukan.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Karunia Allah sangat luas: niat baik sudah dicatat sebagai kebaikan, amal baik dilipatgandakan, niat buruk yang ditinggalkan justru menjadi kebaikan, dan keburukan hanya dicatat satu.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "فَمَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ عِنْدَهُ حَسَنَةً كَامِلَةً",
+      "sabda_arti": "\"Siapa yang berniat melakukan kebaikan lalu tidak melakukannya, Allah mencatatnya di sisi-Nya sebagai satu kebaikan sempurna.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "حَسَنَةً كَامِلَةً",
+      "pelajaran": [
+        "Niat baik sudah berharga",
+        "Kebaikan dilipatgandakan",
+        "Menahan diri dari dosa berpahala"
+      ],
+      "video": {
+        "durasi": 64.31,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.06,
+            "selesai": 7.5,
+            "latar": "niat_lampu",
+            "latar_per_kalimat": [
+              "niat_lampu",
+              "niat_buruk_batal"
+            ],
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 7.5,
+            "selesai": 26.93,
+            "latar": "ruang_cahaya",
+            "latar_per_kalimat": [
+              "ruang_cahaya",
+              "catat_buku"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 26.93,
+            "selesai": 38.8,
+            "latar": "niat_lampu",
+            "latar_per_kalimat": [
+              "niat_lampu",
+              "lipat_ganda"
+            ],
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 38.8,
+            "selesai": 49.21,
+            "latar": "niat_buruk_batal",
+            "latar_per_kalimat": [
+              "niat_buruk_batal",
+              "satu_keburukan"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 49.21,
+            "selesai": 58.7,
+            "latar": "f_niat",
+            "latar_per_kalimat": [
+              "f_niat",
+              "f_timbangan",
+              "tahan_diri"
+            ],
+            "badge": "Riyadus Shalihin No. 11",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 58.7,
+            "selesai": 64.31,
+            "latar": "f_niat",
+            "follow_mulai": 60.23
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.06,
+            "selesai": 4.22,
+            "isi": "Baru *berniat* baik saja, sudah dicatat pahala.",
+            "lama_ucap": 3.32
+          },
+          {
+            "mulai": 4.22,
+            "selesai": 7.5,
+            "isi": "Bahkan niat buruk yang *ditinggalkan* pun.",
+            "lama_ucap": 2.12
+          },
+          {
+            "mulai": 7.5,
+            "selesai": 13.74,
+            "isi": "Ibnu Abbas meriwayatkan, Rasulullah ﷺ bersabda dari *Rabb-nya*:",
+            "lama_ucap": 6.16
+          },
+          {
+            "mulai": 13.74,
+            "selesai": 18.93,
+            "isi": "Allah *mencatat* kebaikan dan keburukan, lalu menjelaskannya.",
+            "lama_ucap": 4.64
+          },
+          {
+            "mulai": 18.94,
+            "selesai": 26.89,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 26.89,
+            "selesai": 32.96,
+            "isi": "\"Siapa yang *berniat* baik tapi belum melakukannya, Allah catat *satu kebaikan sempurna.*\"",
+            "lama_ucap": 5.96
+          },
+          {
+            "mulai": 32.96,
+            "selesai": 38.8,
+            "isi": "\"Jika ia lakukan, dicatat *sepuluh* hingga *tujuh ratus kali lipat*, bahkan lebih.\"",
+            "lama_ucap": 5.77
+          },
+          {
+            "mulai": 38.8,
+            "selesai": 45.12,
+            "isi": "\"Siapa yang berniat buruk lalu *tidak jadi* melakukannya, Allah catat *satu kebaikan sempurna.*\"",
+            "lama_ucap": 6.25
+          },
+          {
+            "mulai": 45.12,
+            "selesai": 49.21,
+            "isi": "\"Jika ia lakukan, dicatat hanya *satu keburukan.*\"",
+            "lama_ucap": 4.01
+          },
+          {
+            "mulai": 49.21,
+            "selesai": 52.11,
+            "isi": "Niat baik itu *sudah berharga.*",
+            "lama_ucap": 2.24
+          },
+          {
+            "mulai": 52.11,
+            "selesai": 55.75,
+            "isi": "Kebaikan *dilipatgandakan*, keburukan *tidak.*",
+            "lama_ucap": 3.1
+          },
+          {
+            "mulai": 55.75,
+            "selesai": 58.7,
+            "isi": "Menahan diri dari dosa pun *berpahala.*",
+            "lama_ucap": 2.26
+          },
+          {
+            "mulai": 58.7,
+            "selesai": 60.23,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.39
+          },
+          {
+            "mulai": 60.23,
+            "selesai": 64.31,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.18
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-46-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 19.29,
+          "selesai": 26.33,
+          "kata": [
+            19.45,
+            19.97,
+            20.29,
+            21.29,
+            21.73,
+            22.89,
+            23.53,
+            24.09,
+            24.73,
+            25.57
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 47,
+      "id_dataset": 12,
+      "nomor_kitab": 12,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Ibnu Umar radhiyallahu 'anhuma",
+      "perawi_en": "'Abdullah bin 'Umar bin Al-Khattab (May Allah be pleased with them) narrated that:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي عبد الرحمن عبد الله بن عمر بن الخطاب، رضي الله عنهما قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏ انطلق ثلاثة نفر ممن كان قبلكم حتى آواهم المبيت إلى غار فدخلوه، فانحدرت صخرة من الجبل فسدت عليهم الغار، فقالوا‏:‏ إنه لا ينجيكم من هذه الصخرة إلا أن تدعوا الله بصالح أعمالكم‏.‏ قال رجل منهم‏:‏ اللهم كان لي أبوان شيخان كبيران، وكنت لا أغبق قبلهما أهلاً ولا مالاً‏.‏ فنأى بى طلب الشجر يوماً فلم أرح عليهما حتى ناما فحلبت لهما غبوقهما فوجدتهما نائمين فكرهت أن أوقظهما وأن أغبق قبلهما أهلاً أو مالاً، فلبثت- والقدح على يدى- أنتظر استيقاظهما حتى برق الفجر والصبية يتضاغون عند قدمى- فاستيقظا فشربا غبوقهما‏.‏ اللهم إن كنت فعلت ذلك ابتغاء وجهك ففرج عنا ما نحن فيه من هذه الصخرة، فانفرجت شيئاً لا يستطيعون الخروج منه‏.‏ قال الآخر‏:‏ اللهم إنه كانت لي ابنة عم كانت أحب الناس إلىّ ‏\"‏ وفى رواية‏:‏ ‏\"‏كنت أحبها كأشد ما يحب الرجال النساء، فأردتها على نفسها فامتنعت منى حتى ألمّت بها سنة من السنين فجاءتنى فأعطيتها عشرين ومائة دينار على أن تخلى بينى وبين نفسها ففعلت، حتى إذا قدرت عليها‏\"‏ وفى رواية‏:‏ ‏\"‏فلما قعدت بين رجليها، قالت‏:‏ اتق الله ولا تفض الخاتم إلا بحقه، فانصرفت عنها وهى أحب الناس إلى وتركت الذهب الذى أعطيتها، اللهم إن كنت فعلت ذلك ابتغاء وجهك فافرج عنا ما نحن فيه، فانفرجت الصخرة غير أنهم لا يستطيعون الخروج منها‏.‏ وقال الثالث‏:‏ اللهم استأجرت أجراء وأعطيتهم أجرهم غير رجل واحد ترك الذى له وذهب، فثمرت أجره حتى كثرت منه الأموال، فجاءنى بعد حين فقال‏:‏ يا عبد الله أدّ إلى أجرى، فقلت‏:‏ كل ما ترى من أجرك‏:‏ من الإبل والبقر والغنم والرقيق‏.‏ فقال‏:‏ يا عبد الله لا تستهزئ بى‏!‏ فقلت‏:‏ لا أستهزئ بك، فأخذه كله فاستاقه فلم يترك منه شيئاً، اللهم إن كنتُ فعلت ذلك ابتغاء وجهك فافرج عنا ما نحن فيه، فانفرجت الصخرة فخرجوا يمشون‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+      "terjemah_en": "He heard Messenger of Allah (ﷺ) as saying: \"Three men, amongst those who came before you, set out until night came and they reached a cave, so they entered it. A rock fell down from the mountain and blocked the entrance of the cave. They said: 'Nothing will save you from this unless you supplicate to Allah by virtue of a righteous deed you have done.' Thereupon, one of them said: 'O Allah! I had parents who were old, and I used to offer them milk before any of my children or slaves. One day, I went far away in search of grazing and could not come back until they had slept. When I milked as usual and brought the drink I found them both asleep. I hated to disturb them and also disliked to give milk to my children before them. My children were crying out of hunger at my feet but I awaited with the bowl in my hand for them to wake up. When they awoke at dawn, they drank milk. O Allah! If I did so to seek Your Pleasure, then deliver us from the distress caused by the rock'. The rock moved slightly but they were unable to escape. The next said: 'O Allah! I had a cousin whom I loved more than any one else (in another version he said: as a man can love a woman). I wanted to have sexual intercourse with her but she refused. Hard pressed in a year of famine, she approached me. I gave her one hundred and twenty dinars on condition that she would yield herself to me. She agreed and when we got together (for sexual intercourse), she said: Fear Allah and do not break the seal unlawfully. I moved away from her in spite of the fact that I loved her most passionately; and I let her keep the money I had given her. O Allah! If I did that to seek Your Pleasure, then, remove the distress in which we are.' The rock moved aside a bit further but they were still unable to get out. The third one said: 'O Allah! I hired some labourers and paid them their wages except one of them departed without taking his due. I invested his money in business and the business prospered greatly. After a long time, he came to me and said: O slave of Allah! Pay me my dues. I said: All that you see is yours - camels, cattle, goats and slaves. He said: O slave of Allah! Do not mock at me. I assured him that I was not joking. So he took all the things and went away. He spared nothing. O Allah! If I did so seeking Your Pleasure, then relieve us of our distress.' The rock slipped aside and they got out walking freely\"..",
+      "terjemah_id": "Dari Ibnu Umar radhiyallahu 'anhuma, ia mendengar Rasulullah ﷺ bersabda: \"Tiga orang dari umat sebelum kalian berangkat hingga malam membawa mereka ke sebuah gua, lalu mereka masuk. Sebuah batu besar jatuh dari gunung dan menutup gua itu. Mereka berkata: 'Tidak ada yang dapat menyelamatkan kalian dari batu ini kecuali kalian berdoa kepada Allah dengan amal saleh kalian.' Seorang dari mereka berkata: 'Ya Allah, aku punya dua orang tua yang sudah sangat tua, dan aku tidak pernah memberi minum susu malam kepada keluarga dan hartaku sebelum mereka. Suatu hari aku pergi jauh mencari kayu (penggembalaan) dan tidak pulang hingga keduanya tidur. Aku memerah susu untuk mereka, tetapi mendapati keduanya tidur. Aku tidak suka membangunkan mereka dan tidak suka memberi minum keluarga sebelum mereka. Aku pun menunggu dengan gelas di tanganku hingga fajar menyingsing, sementara anak-anak menangis kelaparan di dekat kakiku. Lalu keduanya bangun dan minum. Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah batu ini dari kami.' Batu itu bergeser sedikit, tetapi mereka belum bisa keluar. Yang lain berkata: 'Ya Allah, aku punya sepupu perempuan yang paling aku cintai. Aku menginginkannya, tetapi ia menolak, hingga ia tertimpa paceklik lalu datang kepadaku. Aku memberinya seratus dua puluh dinar agar ia menyerahkan dirinya, dan ia mau. Ketika aku sudah menguasainya, ia berkata: Bertakwalah kepada Allah, jangan membuka cincin (kehormatan) kecuali dengan haknya. Aku pun meninggalkannya, padahal ia orang yang paling aku cintai, dan aku tinggalkan emas yang telah kuberikan. Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini.' Batu itu bergeser lagi, tetapi mereka belum bisa keluar. Yang ketiga berkata: 'Ya Allah, aku mempekerjakan beberapa pekerja dan memberi mereka upah, kecuali seorang yang pergi meninggalkan upahnya. Aku kembangkan upahnya hingga menjadi harta yang banyak. Setelah beberapa waktu ia datang dan berkata: Wahai hamba Allah, berikan upahku. Aku berkata: Semua yang engkau lihat adalah upahmu: unta, sapi, kambing, dan budak. Ia berkata: Jangan mengolok-olokku. Aku berkata: Aku tidak mengolok-olokmu. Ia pun mengambil semuanya dan tidak meninggalkan sedikit pun. Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini.' Maka batu itu terbuka, dan mereka keluar berjalan.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Amal saleh yang dikerjakan ikhlas karena Allah bisa menjadi wasilah doa dan jalan keluar dari kesulitan: berbakti kepada orang tua, menahan diri dari zina karena takut kepada Allah, dan menunaikan amanah.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Kisah ada di dalam teks hadist (diceritakan Nabi ﷺ tentang umat terdahulu). Tidak ada tambahan cerita. Tokoh tanpa wajah; wanita (sepupu) hanya digambar berkerudung dari jauh tanpa adegan tidak pantas. Kata 'zina' disebut singkat; mohon dicek ustadz apakah perlu diperhalus."
+      },
+      "sabda_arab": "اللَّهُمَّ إِنْ كُنْتُ فَعَلْتُ ذَلِكَ ابْتِغَاءَ وَجْهِكَ فَفَرِّجْ عَنَّا مَا نَحْنُ فِيهِ",
+      "sabda_arti": "\"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "ابْتِغَاءَ وَجْهِكَ",
+      "pelajaran": [
+        "Amal ikhlas jadi jalan keluar",
+        "Berbakti, menjaga diri, amanah",
+        "Berdoa dengan amal saleh"
+      ],
+      "video": {
+        "durasi": 110.9,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.67,
+            "latar": "gua_tertutup",
+            "latar_per_kalimat": [
+              "gua_tertutup",
+              "gua_doa"
+            ],
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 9.67,
+            "selesai": 28.29,
+            "latar": "gua_berangkat",
+            "latar_per_kalimat": [
+              "gua_berangkat",
+              "gua_batu_jatuh",
+              "gua_doa"
+            ]
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 28.29,
+            "selesai": 43.39,
+            "latar": "susu_orangtua",
+            "latar_per_kalimat": [
+              "susu_orangtua",
+              "orangtua_tidur",
+              "tunggu_fajar"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 43.39,
+            "selesai": 61.74,
+            "latar": "gua_doa",
+            "latar_per_kalimat": [
+              "gua_doa",
+              "gua_celah1"
+            ],
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 61.74,
+            "selesai": 77.64,
+            "latar": "sepupu_takwa",
+            "latar_per_kalimat": [
+              "sepupu_takwa",
+              "tinggal_emas",
+              "gua_celah2"
+            ]
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 77.64,
+            "selesai": 95.33,
+            "latar": "upah_tertinggal",
+            "latar_per_kalimat": [
+              "upah_tertinggal",
+              "ternak_banyak",
+              "gua_terbuka"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 95.33,
+            "selesai": 105.21,
+            "latar": "gua_terbuka",
+            "latar_per_kalimat": [
+              "gua_terbuka",
+              "keluarga_senja",
+              "f_niat"
+            ],
+            "badge": "Riyadus Shalihin No. 12",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 105.21,
+            "selesai": 110.9,
+            "latar": "gua_terbuka",
+            "follow_mulai": 106.77
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 5.47,
+            "isi": "Tiga orang *terkurung* di dalam gua. Batu besar menutup pintunya.",
+            "lama_ucap": 4.3
+          },
+          {
+            "mulai": 5.47,
+            "selesai": 9.67,
+            "isi": "Satu-satunya jalan keluar: *amal yang ikhlas.*",
+            "lama_ucap": 3.12
+          },
+          {
+            "mulai": 9.67,
+            "selesai": 17.5,
+            "isi": "Ibnu Umar meriwayatkan, Nabi ﷺ bercerita tentang *tiga orang* dari umat terdahulu.",
+            "lama_ucap": 6.8
+          },
+          {
+            "mulai": 17.5,
+            "selesai": 22.93,
+            "isi": "Mereka masuk gua untuk bermalam, lalu *batu besar jatuh* menutup pintunya.",
+            "lama_ucap": 4.67
+          },
+          {
+            "mulai": 22.93,
+            "selesai": 28.29,
+            "isi": "Kata mereka: kita hanya selamat jika *berdoa dengan amal saleh kita.*",
+            "lama_ucap": 4.43
+          },
+          {
+            "mulai": 28.29,
+            "selesai": 33.42,
+            "isi": "Orang pertama selalu mendahulukan *orang tuanya* minum susu sebelum keluarganya.",
+            "lama_ucap": 4.39
+          },
+          {
+            "mulai": 33.42,
+            "selesai": 37.93,
+            "isi": "Suatu malam ia pulang terlambat. Keduanya *sudah tidur.*",
+            "lama_ucap": 3.78
+          },
+          {
+            "mulai": 37.93,
+            "selesai": 43.39,
+            "isi": "Ia berdiri memegang gelas susu *sampai fajar*, tak tega membangunkan mereka.",
+            "lama_ucap": 4.71
+          },
+          {
+            "mulai": 43.39,
+            "selesai": 51.18,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 51.18,
+            "selesai": 57.17,
+            "isi": "\"Ya Allah, jika aku melakukannya karena *mengharap wajah-Mu*, bukakanlah batu ini.\"",
+            "lama_ucap": 5.24
+          },
+          {
+            "mulai": 57.17,
+            "selesai": 61.74,
+            "isi": "Batu itu *bergeser sedikit*, tapi mereka belum bisa keluar.",
+            "lama_ucap": 3.8
+          },
+          {
+            "mulai": 61.74,
+            "selesai": 66.78,
+            "isi": "Orang kedua hampir terjerumus *zina* dengan sepupu yang sangat ia cintai.",
+            "lama_ucap": 4.4
+          },
+          {
+            "mulai": 66.78,
+            "selesai": 73.29,
+            "isi": "Wanita itu berkata: *bertakwalah kepada Allah.* Ia pun pergi, meninggalkan emasnya.",
+            "lama_ucap": 5.83
+          },
+          {
+            "mulai": 73.29,
+            "selesai": 77.64,
+            "isi": "Ia berdoa dengan amal itu. Batu *bergeser lagi.*",
+            "lama_ucap": 3.65
+          },
+          {
+            "mulai": 77.64,
+            "selesai": 81.77,
+            "isi": "Orang ketiga punya pekerja yang pergi *tanpa mengambil upahnya.*",
+            "lama_ucap": 3.55
+          },
+          {
+            "mulai": 81.77,
+            "selesai": 90.33,
+            "isi": "Upah itu ia kembangkan hingga menjadi *unta, sapi, dan kambing.* Saat pekerja itu kembali, ia berikan *semuanya.*",
+            "lama_ucap": 7.92
+          },
+          {
+            "mulai": 90.33,
+            "selesai": 95.33,
+            "isi": "Ia berdoa dengan amal itu. Batu *terbuka*, dan mereka keluar.",
+            "lama_ucap": 4.23
+          },
+          {
+            "mulai": 95.33,
+            "selesai": 98.59,
+            "isi": "Amal yang *ikhlas* bisa menjadi jalan keluar.",
+            "lama_ucap": 2.66
+          },
+          {
+            "mulai": 98.59,
+            "selesai": 102.8,
+            "isi": "Berbakti, *menjaga diri*, dan menunaikan amanah.",
+            "lama_ucap": 3.59
+          },
+          {
+            "mulai": 102.8,
+            "selesai": 105.21,
+            "isi": "Berdoalah dengan *amal saleh* kita.",
+            "lama_ucap": 1.82
+          },
+          {
+            "mulai": 105.21,
+            "selesai": 106.77,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.17
+          },
+          {
+            "mulai": 106.77,
+            "selesai": 110.9,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.23
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-47-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 43.79,
+          "selesai": 50.67,
+          "kata": [
+            43.87,
+            44.71,
+            44.91,
+            45.31,
+            45.87,
+            46.47,
+            47.31,
+            48.19,
+            49.07,
+            49.39,
+            49.55,
+            49.95
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Ikhlas & Niat"
+    },
+    {
+      "nomor": 48,
+      "id_dataset": 13,
+      "nomor_kitab": 13,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) reported:",
+      "sumber": "HR. Bukhari",
+      "arab": "وعن أبي هريرة رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\n\"‏والله  إني لأستغفر الله وأتوب إليه في  اليوم أكثر من سبعين مرة ‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+      "terjemah_en": "I heard Messenger of Allah (ﷺ) saying: \"By Allah, I seek Allah's forgiveness and repent to Him more than seventy times a day.\".",
+      "terjemah_id": "Abu Hurairah radhiyallahu 'anhu berkata: Aku mendengar Rasulullah ﷺ bersabda, \"Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Rasulullah ﷺ, manusia paling bertakwa, beristighfar dan bertaubat lebih dari tujuh puluh kali sehari. Kita lebih membutuhkannya.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "وَاللَّهِ إِنِّي لَأَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً",
+      "sabda_arti": "\"Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali.\"",
+      "sabda_sumber": "HR. Bukhari",
+      "sabda_penutup": "أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً",
+      "pelajaran": [
+        "Biasakan istighfar tiap hari",
+        "Taubat untuk semua orang",
+        "Lebih dari tujuh puluh kali"
+      ],
+      "video": {
+        "durasi": 58.06,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 7.26,
+            "latar": "istighfar_tasbih",
+            "latar_per_kalimat": [
+              "istighfar_tasbih",
+              "f_jam"
+            ],
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 7.26,
+            "selesai": 13.74,
+            "latar": "ruang_cahaya"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 13.74,
+            "selesai": 30.64,
+            "latar": "ruang_cahaya",
+            "latar_per_kalimat": [
+              "ruang_cahaya",
+              "hitung_70"
+            ],
+            "badge": "HR. Bukhari",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 30.64,
+            "selesai": 40.72,
+            "latar": "fajar",
+            "latar_per_kalimat": [
+              "fajar",
+              "malam_renung"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 40.72,
+            "selesai": 52.4,
+            "latar": "istighfar_tasbih",
+            "latar_per_kalimat": [
+              "istighfar_tasbih",
+              "f_pintu",
+              "hitung_70"
+            ],
+            "badge": "Riyadus Shalihin No. 13",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 52.4,
+            "selesai": 58.06,
+            "latar": "istighfar_tasbih",
+            "follow_mulai": 54.08
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.38,
+            "isi": "Manusia paling mulia pun *beristighfar* setiap hari.",
+            "lama_ucap": 3.28
+          },
+          {
+            "mulai": 4.38,
+            "selesai": 7.26,
+            "isi": "Berapa kali dalam *sehari*?",
+            "lama_ucap": 1.24
+          },
+          {
+            "mulai": 7.26,
+            "selesai": 13.74,
+            "isi": "Abu Hurairah berkata: aku mendengar *Rasulullah ﷺ* bersabda:",
+            "lama_ucap": 5.28
+          },
+          {
+            "mulai": 13.74,
+            "selesai": 22.0,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 22.0,
+            "selesai": 26.79,
+            "isi": "\"Demi Allah, aku *beristighfar* dan bertaubat kepada-Nya,\"",
+            "lama_ucap": 4.28
+          },
+          {
+            "mulai": 26.79,
+            "selesai": 30.64,
+            "isi": "\"dalam sehari *lebih dari tujuh puluh kali.*\"",
+            "lama_ucap": 2.69
+          },
+          {
+            "mulai": 30.64,
+            "selesai": 36.0,
+            "isi": "Beliau ﷺ adalah manusia *paling bertakwa.*",
+            "lama_ucap": 4.68
+          },
+          {
+            "mulai": 36.0,
+            "selesai": 40.72,
+            "isi": "Lalu bagaimana dengan *kita*, yang dosanya tak terhitung?",
+            "lama_ucap": 4.32
+          },
+          {
+            "mulai": 40.72,
+            "selesai": 43.44,
+            "isi": "Biasakan *istighfar* setiap hari.",
+            "lama_ucap": 2.64
+          },
+          {
+            "mulai": 43.44,
+            "selesai": 46.8,
+            "isi": "Taubat bukan hanya untuk *pendosa besar.*",
+            "lama_ucap": 3.12
+          },
+          {
+            "mulai": 46.8,
+            "selesai": 52.4,
+            "isi": "Contohlah Nabi ﷺ: *lebih dari tujuh puluh kali.*",
+            "lama_ucap": 4.24
+          },
+          {
+            "mulai": 52.4,
+            "selesai": 54.08,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.4
+          },
+          {
+            "mulai": 54.08,
+            "selesai": 58.06,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.08
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-48-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 14.12,
+          "selesai": 21.48,
+          "kata": [
+            14.28,
+            15.12,
+            15.64,
+            16.52,
+            17.16,
+            17.88,
+            18.44,
+            18.68,
+            19.52,
+            19.88,
+            20.12,
+            20.76
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Taubat"
+    },
+    {
+      "nomor": 49,
+      "id_dataset": 14,
+      "nomor_kitab": 14,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Al-Agharr bin Yasar Al-Muzani radhiyallahu 'anhu",
+      "perawi_en": "Al-Agharr bin Yasar Al-Muzani (May Allah be pleased with him) narrated that:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن الأغر بن يسار المزنى رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\n\"‏ ياأيها الناس توبوا إلى الله واستغفروه فإنى أتوب في  اليوم مائه مرة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "The Messenger of Allah (ﷺ) said: \"Turn you people in repentance to Allah and beg pardon of Him. I turn to Him in repentance a hundred times a day\"..",
+      "terjemah_id": "Al-Agharr bin Yasar Al-Muzani radhiyallahu 'anhu berkata: Rasulullah ﷺ bersabda, \"Wahai manusia, bertaubatlah kepada Allah dan mohonlah ampunan kepada-Nya, karena sesungguhnya aku bertaubat dalam sehari seratus kali.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Taubat dan istighfar diperintahkan kepada semua manusia, dan Rasulullah ﷺ mencontohkannya seratus kali sehari.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللَّهِ وَاسْتَغْفِرُوهُ، فَإِنِّي أَتُوبُ فِي الْيَوْمِ مِائَةَ مَرَّةٍ",
+      "sabda_arti": "\"Wahai manusia, bertaubatlah kepada Allah dan mohonlah ampunan-Nya, karena aku bertaubat dalam sehari seratus kali.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "مِائَةَ مَرَّةٍ",
+      "pelajaran": [
+        "Taubat perintah untuk semua",
+        "Mohon ampun setiap hari",
+        "Seratus kali sehari"
+      ],
+      "video": {
+        "durasi": 58.79,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.14,
+            "selesai": 10.62,
+            "latar": "seru_manusia",
+            "latar_per_kalimat": [
+              "seru_manusia",
+              "hitung_100"
+            ],
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 10.62,
+            "selesai": 17.62,
+            "latar": "masjid"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 17.62,
+            "selesai": 37.05,
+            "latar": "seru_manusia",
+            "latar_per_kalimat": [
+              "seru_manusia",
+              "hitung_100"
+            ],
+            "badge": "HR. Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 37.05,
+            "selesai": 42.72,
+            "latar": "f_pintu",
+            "latar_per_kalimat": [
+              "f_pintu",
+              "fajar"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 42.72,
+            "selesai": 53.1,
+            "latar": "seru_manusia",
+            "latar_per_kalimat": [
+              "seru_manusia",
+              "istighfar_tasbih",
+              "hitung_100"
+            ],
+            "badge": "Riyadus Shalihin No. 14",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 53.1,
+            "selesai": 58.79,
+            "latar": "seru_manusia",
+            "follow_mulai": 54.63
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.14,
+            "selesai": 6.14,
+            "isi": "Nabi ﷺ menyeru *semua manusia*: bertaubatlah!",
+            "lama_ucap": 4.68
+          },
+          {
+            "mulai": 6.14,
+            "selesai": 10.62,
+            "isi": "Dan beliau sendiri bertaubat *seratus kali* sehari.",
+            "lama_ucap": 3.2
+          },
+          {
+            "mulai": 10.62,
+            "selesai": 17.62,
+            "isi": "Al-Agharr bin Yasar Al-Muzani meriwayatkan, *Rasulullah ﷺ* bersabda:",
+            "lama_ucap": 6.0
+          },
+          {
+            "mulai": 17.62,
+            "selesai": 27.01,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 27.01,
+            "selesai": 32.56,
+            "isi": "\"Wahai manusia, *bertaubatlah* kepada Allah dan mohonlah ampunan-Nya,\"",
+            "lama_ucap": 4.68
+          },
+          {
+            "mulai": 32.56,
+            "selesai": 37.05,
+            "isi": "\"karena aku bertaubat dalam sehari *seratus kali.*\"",
+            "lama_ucap": 3.37
+          },
+          {
+            "mulai": 37.05,
+            "selesai": 39.13,
+            "isi": "Jangan *menunda* taubat.",
+            "lama_ucap": 1.44
+          },
+          {
+            "mulai": 39.13,
+            "selesai": 42.72,
+            "isi": "Setiap hari adalah kesempatan untuk *kembali.*",
+            "lama_ucap": 2.64
+          },
+          {
+            "mulai": 42.72,
+            "selesai": 45.91,
+            "isi": "Taubat adalah *perintah* untuk semua.",
+            "lama_ucap": 2.41
+          },
+          {
+            "mulai": 45.91,
+            "selesai": 48.14,
+            "isi": "*Mohon ampun* setiap hari.",
+            "lama_ucap": 1.38
+          },
+          {
+            "mulai": 48.14,
+            "selesai": 53.1,
+            "isi": "Contohlah Nabi ﷺ: *seratus kali* sehari.",
+            "lama_ucap": 4.03
+          },
+          {
+            "mulai": 53.1,
+            "selesai": 54.63,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.11
+          },
+          {
+            "mulai": 54.63,
+            "selesai": 58.79,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.26
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-49-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 18.02,
+          "selesai": 26.5,
+          "kata": [
+            18.18,
+            18.82,
+            19.42,
+            20.02,
+            20.86,
+            21.14,
+            21.7,
+            23.3,
+            24.14,
+            24.66,
+            24.86,
+            25.38,
+            25.86
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Taubat"
+    },
+    {
+      "nomor": 50,
+      "id_dataset": 15,
+      "nomor_kitab": 15,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Anas bin Malik radhiyallahu 'anhu",
+      "perawi_en": "Anas bin Malik Al-Ansari (MayAllah be pleased with him) the servant of the Messenger of Allah narrated:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي حمزة أنس بن مالك الأنصارى خادم رسول الله صلى الله عليه وسلم، رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏ لله أفرح بتوبة عبده من أحدكم سقط على بعيره وقد أضله في  أرض فلاة ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ \nوفى رواية لمسلم‏:‏ لله أشد فرحا بتوبة عبده حين يتوب إليه من أحدكم كان على راحلته بأرض فلاة، فانفلتت منه وعليها طعامه وشرابه فأيس منها، فأتى شجرة فاضطجع في ظلها، وقد أيس من راحلته، فبينما هو كذلك إذا هو بها، قائمة عنده ، فأخذ بخطامها ثم قال من شدة الفرح‏:‏ اللهم أنت عبدي وأنا ربك، أخطأ من شدة الفرح‏\"‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"Verily, Allah is more delighted with the repentance of His slave than a person who lost his camel in a desert land and then finds it (unexpectedly)\"..In another version of Muslim, he said: \"Verily, Allah is more pleased with the repentance of His slave than a person who has his camel in a waterless desert carrying his provision of food and drink and it is lost. He, having lost all hopes (to get that back), lies down in shade and is disappointed about his camel; when all of a sudden he finds that camel standing before him. He takes hold of its reins and then out of boundless joy blurts out: 'O Allah, You are my slave and I am Your Rubb'.He commits this mistake out of extreme joy\".",
+      "terjemah_id": "Anas bin Malik Al-Anshari radhiyallahu 'anhu, pembantu Rasulullah ﷺ, berkata: Rasulullah ﷺ bersabda, \"Sungguh Allah lebih gembira dengan taubat hamba-Nya daripada salah seorang dari kalian yang menemukan kembali untanya yang hilang di padang yang luas.\" (Muttafaq 'alaih). Dalam riwayat Muslim: \"Sungguh Allah lebih gembira dengan taubat hamba-Nya ketika ia bertaubat kepada-Nya, daripada salah seorang dari kalian yang berada di atas kendaraannya di padang yang luas, lalu kendaraan itu lepas darinya, padahal di atasnya ada makanan dan minumannya. Ia pun putus asa, lalu mendatangi sebuah pohon dan berbaring di bawah naungannya, dalam keadaan putus asa dari kendaraannya. Ketika ia dalam keadaan begitu, tiba-tiba kendaraan itu berdiri di dekatnya. Ia pun memegang tali kekangnya, lalu berkata karena sangat gembira: 'Ya Allah, Engkau hambaku dan aku Tuhan-Mu.' Ia salah ucap karena sangat gembira.\"",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Allah sangat gembira dengan taubat hamba-Nya, melebihi gembiranya orang yang hampir mati di gurun lalu menemukan kembali untanya beserta bekalnya.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Perumpamaan ada di dalam teks hadist (riwayat Muslim). Tidak ada tambahan cerita. Tokoh musafir tanpa wajah. Ucapan salahnya tidak ditampilkan, hanya disebut 'salah ucap karena terlalu gembira'."
+      },
+      "sabda_arab": "لَلَّهُ أَفْرَحُ بِتَوْبَةِ عَبْدِهِ مِنْ أَحَدِكُمْ سَقَطَ عَلَى بَعِيرِهِ وَقَدْ أَضَلَّهُ فِي أَرْضِ فَلَاةٍ",
+      "sabda_arti": "\"Sungguh Allah lebih gembira dengan taubat hamba-Nya daripada salah seorang dari kalian yang menemukan untanya yang hilang di padang luas.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "أَفْرَحُ بِتَوْبَةِ عَبْدِهِ",
+      "pelajaran": [
+        "Allah gembira saat kita bertaubat",
+        "Jangan putus asa",
+        "Segera kembali kepada Allah"
+      ],
+      "video": {
+        "durasi": 63.1,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 7.9,
+            "latar": "unta_lepas",
+            "latar_per_kalimat": [
+              "unta_lepas",
+              "gurun_sendiri"
+            ],
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 7.9,
+            "selesai": 24.62,
+            "latar": "ruang_cahaya",
+            "latar_per_kalimat": [
+              "ruang_cahaya",
+              "putus_asa_pohon",
+              "unta_kembali"
+            ]
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 24.62,
+            "selesai": 39.91,
+            "latar": "unta_gembira"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 39.91,
+            "selesai": 49.28,
+            "latar": "unta_gembira",
+            "latar_per_kalimat": [
+              "unta_gembira",
+              "f_pintu"
+            ],
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 49.28,
+            "selesai": 57.4,
+            "latar": "fajar",
+            "latar_per_kalimat": [
+              "unta_gembira",
+              "fajar",
+              "f_pintu"
+            ],
+            "badge": "Riyadus Shalihin No. 15",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 57.4,
+            "selesai": 63.1,
+            "latar": "fajar",
+            "follow_mulai": 59.04
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.22,
+            "isi": "Seorang musafir *kehilangan untanya* di padang pasir.",
+            "lama_ucap": 3.08
+          },
+          {
+            "mulai": 4.22,
+            "selesai": 7.9,
+            "isi": "Bekal makan dan minumnya *ikut hilang.*",
+            "lama_ucap": 2.36
+          },
+          {
+            "mulai": 7.9,
+            "selesai": 14.58,
+            "isi": "Anas bin Malik meriwayatkan, Rasulullah ﷺ memberi *perumpamaan.*",
+            "lama_ucap": 5.48
+          },
+          {
+            "mulai": 14.58,
+            "selesai": 19.39,
+            "isi": "Ia sudah *putus asa*, lalu berbaring di bawah sebuah pohon.",
+            "lama_ucap": 3.72
+          },
+          {
+            "mulai": 19.39,
+            "selesai": 24.62,
+            "isi": "Tiba-tiba untanya *berdiri di dekatnya*, lengkap dengan bekalnya.",
+            "lama_ucap": 4.35
+          },
+          {
+            "mulai": 24.62,
+            "selesai": 29.92,
+            "isi": "Ia pegang tali kekangnya. Saking gembiranya, ia sampai *salah ucap.*",
+            "lama_ucap": 4.4
+          },
+          {
+            "mulai": 29.93,
+            "selesai": 39.87,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 39.87,
+            "selesai": 44.04,
+            "isi": "\"Sungguh Allah *lebih gembira* dengan taubat hamba-Nya,\"",
+            "lama_ucap": 3.29
+          },
+          {
+            "mulai": 44.04,
+            "selesai": 49.28,
+            "isi": "\"daripada orang yang menemukan kembali *untanya yang hilang* di padang pasir.\"",
+            "lama_ucap": 4.04
+          },
+          {
+            "mulai": 49.28,
+            "selesai": 52.16,
+            "isi": "Allah *gembira* saat kita bertaubat.",
+            "lama_ucap": 2.16
+          },
+          {
+            "mulai": 52.16,
+            "selesai": 54.63,
+            "isi": "Jangan *putus asa* dari rahmat-Nya.",
+            "lama_ucap": 2.08
+          },
+          {
+            "mulai": 54.63,
+            "selesai": 57.4,
+            "isi": "Segeralah *kembali* kepada Allah.",
+            "lama_ucap": 1.9
+          },
+          {
+            "mulai": 57.4,
+            "selesai": 59.04,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.09
+          },
+          {
+            "mulai": 59.04,
+            "selesai": 63.1,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.16
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-50-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 30.28,
+          "selesai": 39.32,
+          "kata": [
+            30.36,
+            31.24,
+            31.88,
+            32.6,
+            33.44,
+            33.64,
+            34.52,
+            35.16,
+            35.4,
+            36.4,
+            36.84,
+            37.72,
+            38.0,
+            38.44
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Taubat"
     }
   ],
   "brand": {

@@ -7,6 +7,7 @@ import {
   NurSosok,
 } from './ilustrasi';
 import {latarNiat} from './adeganNiat';
+import {latarTaubat} from './adeganTaubat';
 
 loadFonts();
 
@@ -1206,7 +1207,7 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
     case 'jalan_kosong':
       return <PemandanganJalan durasi={durasi} tokoh="tidak" redup={redup} jalanMasuk={false} />;
     default: {
-      const baru = latarNiat(latar, durasi);
+      const baru = latarNiat(latar, durasi) ?? latarTaubat(latar, durasi);
       if (baru) return <>{baru}{redup && <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}><rect x={0} y={0} width={W} height={H} fill="#0E0B14" opacity={0.3} /></svg>}</>;
       return <PemandanganJalan durasi={durasi} cahayaMulai={-60} redup={redup} jalanMasuk={false} />;
     }
@@ -1406,7 +1407,7 @@ const LatarAdegan: React.FC<{a: Adegan; h: Hadist; redup?: boolean; cadangan?: R
   const durasi = s(a.selesai - a.mulai);
   const daftar = a.latar_per_kalimat;
   if (!daftar?.length) return a.latar ? <Latar latar={a.latar} durasi={durasi} redup={redup} /> : <>{cadangan}</>;
-  const kal = (h.video.teks as Teks[]).filter((t) => t.mulai >= a.mulai - 0.01 && t.mulai < a.selesai - 0.01 && t.isi !== '');
+  const kal = (h.video.teks as Teks[]).filter((t) => t.mulai >= a.mulai - 0.15 && t.mulai < a.selesai - 0.01 && t.isi !== '');
   const batas = [a.mulai, ...kal.slice(1, daftar.length).map((t) => t.mulai), a.selesai];
   return (
     <>

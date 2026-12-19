@@ -52,6 +52,11 @@ TOPIK = {
     43: ("3 orang berangkat, hanya 1 yang di jalan Allah ⚖️", ["niat", "ikhlas", "lillahitaala", "jalanallah"]),
     44: ("Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️", ["niat", "jagahati", "persaudaraan", "damai"]),
     45: ("Setiap langkah ke masjid ternyata dihitung 👣", ["shalatberjamaah", "masjid", "niat", "keutamaanshalat"]),
+    46: ("Baru berniat baik saja, sudah dicatat pahala ✨", ["niat", "kebaikan", "pahala", "hadistqudsi"]),
+    47: ("3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨", ["kisahgua", "ikhlas", "birrulwalidain", "amanah"]),
+    48: ("Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿", ["istighfar", "taubat", "astaghfirullah", "dzikir"]),
+    49: ("\"Wahai manusia, bertaubatlah!\" Nabi ﷺ sendiri 100x sehari 🤲", ["taubat", "istighfar", "taubatnasuha", "dzikir"]),
+    50: ("Allah lebih gembira dengan taubatmu daripada orang ini 🐪", ["taubat", "rahmatallah", "janganputusasa", "kisahhadist"]),
 }
 UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
         "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]
