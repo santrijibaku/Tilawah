@@ -6,7 +6,7 @@ import infoShalat1 from '../public/latar-ai/shalat-1/info.json';
 import infoShalat2 from '../public/latar-ai/shalat-2/info.json';
 import infoShalat3 from '../public/latar-ai/shalat-3/info.json';
 import infoBerdebat from '../public/latar-ai/berdebat/info.json';
-import infoJalan from '../public/latar-ai/jalan/info.json';
+import infoJalan from '../public/latar-ai/jalan-v2/info.json';
 import infoJalanTua from '../public/latar-ai/jalan-tua/info.json';
 import infoWarga from '../public/latar-ai/warga/info.json';
 import infoBerbisik from '../public/latar-ai/berbisik/info.json';
@@ -22,8 +22,9 @@ import infoUmar from '../public/latar-ai/sahabat/umar/info.json';
 const klem = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
 // kontak: rentang x (piksel gambar) bagian tokoh yang menyentuh tanah (dihitung scripts/kontak.py)
-type Info = {w: number; h: number; kepala: number; tumit?: number; kanan?: number; kontak?: number[][]};
-type Lembar = {folder: string; info: Info[]};
+type Info = {w: number; h: number; kepala: number; tumit?: number; kanan?: number; kontak?: number[][]; mendarat?: boolean};
+// siklus: lembar jalan dari video (banyak frame); perGambar & maju menggantikan nilai bawaan Pejalan
+type Lembar = {folder: string; info: Info[]; siklus?: {perGambar: number; maju: number}};
 
 const MAJELIS: Lembar = {folder: 'majelis', info: infoMajelis};
 const BERBALIK: Lembar = {folder: 'berbalik', info: infoBerbalik};
@@ -34,7 +35,9 @@ const S3: Lembar = {folder: 'shalat-3', info: infoShalat3};
 // 3: lelaki Arab menjelaskan (hadap kanan), 4: lelaki Arab mendengarkan (hadap kanan)
 const DEBAT: Lembar = {folder: 'berdebat', info: infoBerdebat};
 // Siklus jalan 8 gambar, hadap kanan: lelaki Arab (baju putih) dan tokoh tua (jubah cokelat, kain kepala abu-abu)
-const JALAN: Lembar = {folder: 'jalan', info: infoJalan as Info[]};
+// Siklus jalan 42 frame dari video (Kling, latar hijau dihapus): tangan berayun menyilang kaki.
+// 24 fps asli -> 1,25 frame video per gambar; kaki yang menapak bergeser 13,1 px/gambar.
+const JALAN: Lembar = {folder: 'jalan-v2', info: infoJalan as Info[], siklus: {perGambar: 1.25, maju: 13.1}};
 const JALAN_TUA: Lembar = {folder: 'jalan-tua', info: infoJalanTua};
 // Warga pasar: 0 bicara (hadap kanan), 1 mendengar (hadap kiri), 2 pedagang kurma, 3 pembawa kendi (hadap kiri), 4 tua bertongkat
 const WARGA: Lembar = {folder: 'warga', info: infoWarga};
@@ -181,21 +184,28 @@ const Debu: React.FC<{x: number; y: number; umur: number; skala: number}> = ({x,
   );
 };
 
-// Tokoh berjalan dengan siklus 8 gambar. Badan maju dengan kecepatan sepadan panjang langkah,
-// jadi telapak kaki tidak terlihat meluncur; bayangan kontak & debu muncul di kaki yang menapak.
+// Tokoh berjalan dengan siklus N gambar (8 gambar lukis, atau puluhan frame dari video).
+// Badan maju dengan kecepatan sepadan panjang langkah, jadi telapak kaki tidak terlihat meluncur;
+// bayangan kontak & debu muncul di kaki yang menapak.
 const Pejalan: React.FC<{
   l: Lembar; x0: number; y: number; skala: number; mulai?: number; arah?: 1 | -1; perGambar?: number; majuPerGambar?: number;
   opacity?: number; fase?: number; debu?: boolean; selesai?: number;
-}> = ({l, x0, y, skala, mulai = 0, arah = 1, perGambar = 4, majuPerGambar = 34, opacity: opasitas = 1, fase = 0, debu = true, selesai}) => {
+}> = ({l, x0, y, skala, mulai = 0, arah = 1, perGambar: pgBawaan = 4, majuPerGambar: majuBawaan = 34, opacity: opasitas = 1, fase: faseBawaan = 0, debu = true, selesai}) => {
   const fNyata = useCurrentFrame() - mulai;
   if (fNyata < 0) return null;
-  // berhenti: tokoh yang sama berhenti tepat pada pose kaki merapat (gambar tersempit), lalu diam bernapas
-  const berdiri = l.info.map((d, i) => [d.w, i]).sort((a, b) => a[0] - b[0]).slice(0, 2).map((x) => x[1]);
+  const n = l.info.length;
+  const video = !!l.siklus;
+  const perGambar = l.siklus?.perGambar ?? pgBawaan;
+  const majuPerGambar = l.siklus?.maju ?? majuBawaan;
+  const fase = Math.round((faseBawaan * n) / 8); // fase dulu dalam satuan 1/8 siklus
+  const modN = (k: number) => ((k % n) + n) % n;
+  // berhenti: tokoh yang sama berhenti tepat pada pose kaki merapat, lalu diam bernapas
+  const rapat = (d: Info) => (video ? (d.kanan ?? d.w) - (d.tumit ?? 0) : d.w);
+  const berdiri = l.info.map((d, i) => [rapat(d), i]).sort((a, b) => a[0] - b[0]).slice(0, video ? 4 : 2).map((x) => x[1]);
   let henti = selesai;
   if (henti !== undefined) {
-    for (let t = henti; t < henti + 8 * perGambar; t++) {
-      const i = (((Math.floor(t / perGambar) + fase) % 8) + 8) % 8;
-      if (berdiri.includes(i)) { henti = t; break; }
+    for (let t = henti; t < henti + n * perGambar + 2; t++) {
+      if (berdiri.includes(modN(Math.floor(t / perGambar) + fase))) { henti = t; break; }
     }
   }
   const diam = henti !== undefined && fNyata >= henti;
@@ -203,20 +213,20 @@ const Pejalan: React.FC<{
   const opacity = opasitas;
   const v = (majuPerGambar * skala) / perGambar;
   const langkahKe = Math.floor(f / perGambar) + fase;
-  const idx = ((langkahKe % 8) + 8) % 8;
+  const idx = modN(langkahKe);
   const x = x0 + arah * v * f;
   const cermin = arah < 0;
   const fDiam = diam ? fNyata - (henti as number) : 0;
-  // halus: di 2 frame terakhir tiap gambar, gambar berikutnya memudar masuk (in-between lembut),
-  // dan badan sedikit berayun mengikuti langkah (2 langkah per siklus 8 gambar)
+  // lembar 8 gambar: di 2 frame terakhir tiap gambar, gambar berikutnya memudar masuk (in-between lembut),
+  // dan badan sedikit berayun mengikuti langkah. Lembar video sudah halus, tidak perlu.
   const dalam = f - Math.floor(f / perGambar) * perGambar;
-  const lebur = diam ? 0 : Math.max(0, (dalam - (perGambar - 3)) / 3);
-  const idxBerikut = (idx + 1) % 8;
-  const fasaLangkah = ((f / perGambar + fase) / 4) * Math.PI * 2;
-  const ayun = diam ? 0 : 0.7 * Math.sin(fasaLangkah) * arah;
+  const lebur = diam || video ? 0 : Math.max(0, (dalam - (perGambar - 3)) / 3);
+  const idxBerikut = modN(idx + 1);
+  const fasaLangkah = ((f / perGambar + fase) / (n / 2)) * Math.PI * 2;
+  const ayun = diam || video ? 0 : 0.7 * Math.sin(fasaLangkah) * arah;
   const goyang = diam ? 0.5 * Math.sin(fDiam / 31) * Math.min(1, fDiam / 20) : ayun;
   const napas = diam ? 1 + 0.008 * Math.sin(fDiam / 13) : 1;
-  // posisi kaki depan (yang baru mendarat) pada gambar kontak 0 dan 4, di koordinat layar
+  // posisi kaki depan (yang baru mendarat), di koordinat layar
   const kakiDepan = (i: number, xKepala: number) => {
     const d = l.info[i];
     const kt = d.kontak ?? [];
@@ -225,12 +235,14 @@ const Pejalan: React.FC<{
     const tengah = (a + b) / 2 - d.kepala;
     return xKepala + arah * tengah * skala;
   };
+  const mendarat = (i: number) => (video ? !!l.info[i].mendarat : i === 0 || i === 4);
   const debuAktif: {x: number; umur: number}[] = [];
   if (debu) {
-    for (let n = langkahKe; n >= langkahKe - 4; n--) {
-      const i = ((n % 8) + 8) % 8;
-      if (i !== 0 && i !== 4) continue;
-      const fMulai = (n - fase) * perGambar;
+    const jangkau = Math.ceil(16 / perGambar) + 1;
+    for (let k = langkahKe; k >= langkahKe - jangkau; k--) {
+      const i = modN(k);
+      if (!mendarat(i)) continue;
+      const fMulai = (k - fase) * perGambar;
       if (fMulai < 0) continue;
       debuAktif.push({x: kakiDepan(i, x0 + arah * v * fMulai), umur: f - fMulai});
     }

@@ -1,0 +1,698 @@
+[
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 144,
+  "kanan": 302,
+  "kontak": [
+   [
+    188,
+    302
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 168,
+  "kanan": 288,
+  "kontak": [
+   [
+    175,
+    288
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 162,
+  "kanan": 274,
+  "kontak": [
+   [
+    163,
+    275
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 151,
+  "kanan": 286,
+  "kontak": [
+   [
+    151,
+    263
+   ],
+   [
+    269,
+    287
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 135,
+  "kanan": 321,
+  "kontak": [
+   [
+    135,
+    250
+   ],
+   [
+    291,
+    320
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 125,
+  "kanan": 354,
+  "kontak": [
+   [
+    125,
+    237
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 111,
+  "kanan": 388,
+  "kontak": [
+   [
+    112,
+    223
+   ],
+   [
+    276,
+    285
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 99,
+  "kanan": 413,
+  "kontak": [
+   [
+    99,
+    210
+   ],
+   [
+    303,
+    320
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 85,
+  "kanan": 421,
+  "kontak": [
+   [
+    85,
+    196
+   ],
+   [
+    325,
+    344
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 71,
+  "kanan": 418,
+  "kontak": [
+   [
+    71,
+    184
+   ],
+   [
+    330,
+    349
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 59,
+  "kanan": 425,
+  "kontak": [
+   [
+    59,
+    170
+   ],
+   [
+    321,
+    351
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 45,
+  "kanan": 418,
+  "kontak": [
+   [
+    47,
+    158
+   ],
+   [
+    311,
+    351
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 33,
+  "kanan": 411,
+  "kontak": [
+   [
+    43,
+    144
+   ],
+   [
+    299,
+    381
+   ]
+  ],
+  "mendarat": true
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 21,
+  "kanan": 402,
+  "kontak": [
+   [
+    61,
+    130
+   ],
+   [
+    290,
+    396
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 14,
+  "kanan": 390,
+  "kontak": [
+   [
+    63,
+    120
+   ],
+   [
+    278,
+    391
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 19,
+  "kanan": 380,
+  "kontak": [
+   [
+    68,
+    111
+   ],
+   [
+    266,
+    380
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 42,
+  "kanan": 368,
+  "kontak": [
+   [
+    75,
+    104
+   ],
+   [
+    253,
+    368
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 59,
+  "kanan": 354,
+  "kontak": [
+   [
+    94,
+    101
+   ],
+   [
+    240,
+    354
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 76,
+  "kanan": 340,
+  "kontak": [
+   [
+    227,
+    341
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 97,
+  "kanan": 328,
+  "kontak": [
+   [
+    214,
+    328
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 122,
+  "kanan": 315,
+  "kontak": [
+   [
+    200,
+    316
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 147,
+  "kanan": 302,
+  "kontak": [
+   [
+    188,
+    302
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 172,
+  "kanan": 289,
+  "kontak": [
+   [
+    174,
+    289
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 163,
+  "kanan": 276,
+  "kontak": [
+   [
+    163,
+    276
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 149,
+  "kanan": 300,
+  "kontak": [
+   [
+    149,
+    301
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 136,
+  "kanan": 336,
+  "kontak": [
+   [
+    137,
+    252
+   ],
+   [
+    290,
+    337
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 123,
+  "kanan": 367,
+  "kontak": [
+   [
+    123,
+    238
+   ],
+   [
+    311,
+    367
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 110,
+  "kanan": 397,
+  "kontak": [
+   [
+    111,
+    224
+   ],
+   [
+    287,
+    311
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 97,
+  "kanan": 420,
+  "kontak": [
+   [
+    97,
+    212
+   ],
+   [
+    311,
+    337
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 85,
+  "kanan": 427,
+  "kontak": [
+   [
+    85,
+    198
+   ],
+   [
+    328,
+    348
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 70,
+  "kanan": 425,
+  "kontak": [
+   [
+    71,
+    186
+   ],
+   [
+    341,
+    360
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 57,
+  "kanan": 430,
+  "kontak": [
+   [
+    57,
+    172
+   ],
+   [
+    334,
+    359
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 41,
+  "kanan": 428,
+  "kontak": [
+   [
+    44,
+    158
+   ],
+   [
+    321,
+    358
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 29,
+  "kanan": 420,
+  "kontak": [
+   [
+    50,
+    143
+   ],
+   [
+    309,
+    396
+   ]
+  ],
+  "mendarat": true
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 17,
+  "kanan": 409,
+  "kontak": [
+   [
+    66,
+    130
+   ],
+   [
+    297,
+    405
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 7,
+  "kanan": 396,
+  "kontak": [
+   [
+    66,
+    118
+   ],
+   [
+    285,
+    396
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 24,
+  "kanan": 385,
+  "kontak": [
+   [
+    66,
+    104
+   ],
+   [
+    271,
+    385
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 41,
+  "kanan": 369,
+  "kontak": [
+   [
+    79,
+    94
+   ],
+   [
+    257,
+    370
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 55,
+  "kanan": 355,
+  "kontak": [
+   [
+    243,
+    356
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 78,
+  "kanan": 342,
+  "kontak": [
+   [
+    231,
+    343
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 101,
+  "kanan": 329,
+  "kontak": [
+   [
+    215,
+    330
+   ]
+  ],
+  "mendarat": false
+ },
+ {
+  "w": 443,
+  "h": 797,
+  "kepala": 230.1,
+  "tumit": 127,
+  "kanan": 315,
+  "kontak": [
+   [
+    203,
+    316
+   ]
+  ],
+  "mendarat": false
+ }
+]
