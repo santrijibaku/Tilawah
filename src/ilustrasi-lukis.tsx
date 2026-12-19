@@ -207,7 +207,14 @@ const Pejalan: React.FC<{
   const x = x0 + arah * v * f;
   const cermin = arah < 0;
   const fDiam = diam ? fNyata - (henti as number) : 0;
-  const goyang = diam ? 0.5 * Math.sin(fDiam / 31) * Math.min(1, fDiam / 20) : 0;
+  // halus: di 2 frame terakhir tiap gambar, gambar berikutnya memudar masuk (in-between lembut),
+  // dan badan sedikit berayun mengikuti langkah (2 langkah per siklus 8 gambar)
+  const dalam = f - Math.floor(f / perGambar) * perGambar;
+  const lebur = diam ? 0 : Math.max(0, (dalam - (perGambar - 3)) / 3);
+  const idxBerikut = (idx + 1) % 8;
+  const fasaLangkah = ((f / perGambar + fase) / 4) * Math.PI * 2;
+  const ayun = diam ? 0 : 0.7 * Math.sin(fasaLangkah) * arah;
+  const goyang = diam ? 0.5 * Math.sin(fDiam / 31) * Math.min(1, fDiam / 20) : ayun;
   const napas = diam ? 1 + 0.008 * Math.sin(fDiam / 13) : 1;
   // posisi kaki depan (yang baru mendarat) pada gambar kontak 0 dan 4, di koordinat layar
   const kakiDepan = (i: number, xKepala: number) => {
@@ -234,6 +241,7 @@ const Pejalan: React.FC<{
       {debuAktif.map((d, k) => <Debu key={k} x={d.x} y={y} umur={d.umur} skala={skala} />)}
       <div style={{position: 'absolute', inset: 0, transformOrigin: `${x}px ${y}px`, transform: `rotate(${goyang}deg) scaleY(${napas})`}}>
         <Sprite g={{l, i: idx}} x={x} y={y} skala={skala} jangkar="kepala" cermin={cermin} />
+        {lebur > 0 ? <Sprite g={{l, i: idxBerikut}} x={x} y={y} skala={skala} jangkar="kepala" cermin={cermin} opacity={lebur} kontak={false} /> : null}
       </div>
     </div>
   );
