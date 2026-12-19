@@ -9,3 +9,13 @@ Sudah disetujui (acc). Tayangkan berurutan dari atas.
 | 3 | 3 | Hijrah sudah ditutup, tapi 2 hal ini tetap terbuka 🚪 | `out/hadist-38-lengkap.mp4` | `caption/video-38.txt` |
 | 4 | 4 | Tidak ikut berangkat, tapi pahalanya sama. Kok bisa? 🤔 | `out/hadist-39-lengkap.mp4` | `caption/video-39.txt` |
 | 5 | 5 | Sedekah ayah diambil anaknya sendiri. Pahalanya hilang? 💰 | `out/hadist-40-lengkap.mp4` | `caption/video-40.txt` |
+| 6 | 6 | Sakit parah, ingin sedekahkan hampir semua harta. Apa kata Nabi ﷺ? 🤲 | `out/hadist-41-lengkap.mp4` | `caption/video-41.txt` |
+| 7 | 7 | Yang dilihat Allah bukan rupamu, tapi ini 🤍 | `out/hadist-42-lengkap.mp4` | `caption/video-42.txt` |
+| 8 | 8 | 3 orang berangkat, hanya 1 yang di jalan Allah ⚖️ | `out/hadist-43-lengkap.mp4` | `caption/video-43.txt` |
+| 9 | 9 | Yang terbunuh pun bisa ikut berdosa. Kok bisa? ⚠️ | `out/hadist-44-lengkap.mp4` | `caption/video-44.txt` |
+| 10 | 10 | Setiap langkah ke masjid ternyata dihitung 👣 | `out/hadist-45-lengkap.mp4` | `caption/video-45.txt` |
+| 11 | 11 | Baru berniat baik saja, sudah dicatat pahala ✨ | `out/hadist-46-lengkap.mp4` | `caption/video-46.txt` |
+| 12 | 12 | 3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨 | `out/hadist-47-lengkap.mp4` | `caption/video-47.txt` |
+| 13 | 13 | Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿 | `out/hadist-48-lengkap.mp4` | `caption/video-48.txt` |
+| 14 | 14 | "Wahai manusia, bertaubatlah!" Nabi ﷺ sendiri 100x sehari 🤲 | `out/hadist-49-lengkap.mp4` | `caption/video-49.txt` |
+| 15 | 15 | Allah lebih gembira dengan taubatmu daripada orang ini 🐪 | `out/hadist-50-lengkap.mp4` | `caption/video-50.txt` |
