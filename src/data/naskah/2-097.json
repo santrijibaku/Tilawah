@@ -64,7 +64,7 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_ruang_kitab",
+          "latar": "lukis_yatsrib",
           "badge": "ASBABUN NUZUL · PART 1"
         },
         {
@@ -121,7 +121,7 @@
         {
           "jenis": "ilustrasi",
           "dari": 1,
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_wahyu_masjid",
           "badge": "JIBRIL"
         },
         {
@@ -133,14 +133,14 @@
         {
           "jenis": "ayat",
           "dari": "bacaan",
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_wahyu_fajar",
           "badge": "QS AL-BAQARAH : 97",
           "label_kartu": "QS AL-BAQARAH · AYAT 97"
         },
         {
           "jenis": "bersambung",
           "dari": 4,
-          "latar": "lukis_masjid",
+          "latar": "lukis_kampung_senja",
           "badge": "ASBABUN NUZUL · PART 2",
           "judul": "PART 3",
           "isi": "Pelajaran untuk kita"
@@ -164,13 +164,13 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_ruang_kitab",
+          "latar": "lukis_yatsrib_benteng",
           "badge": "ASBABUN NUZUL · PART 3"
         },
         {
           "jenis": "pelajaran",
           "dari": 2,
-          "latar": "lukis_masjid",
+          "latar": "lukis_atap_bintang",
           "badge": "QS AL-BAQARAH : 97",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
@@ -182,7 +182,7 @@
         {
           "jenis": "penutup",
           "dari": 5,
-          "latar": "lukis_kabah_malam",
+          "latar": "lukis_jalan_kafilah",
           "follow_dari": 6
         }
       ]

@@ -386,7 +386,7 @@
     },
     {
      "jenis": "pelajaran",
-     "latar": "lukis_masjid",
+     "latar": "lukis_pasar",
      "badge": "QS AL-BAQARAH : 89",
      "label_kartu": "TIGA PELAJARAN",
      "mulai": 15.77,
@@ -399,7 +399,7 @@
     },
     {
      "jenis": "penutup",
-     "latar": "lukis_kabah_malam",
+     "latar": "lukis_madinah_malam",
      "mulai": 29.34,
      "selesai": 40.04,
      "follow_mulai": 34.73

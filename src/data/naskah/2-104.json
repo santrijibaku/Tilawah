@@ -57,7 +57,7 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_majelis",
+          "latar": "lukis_pasar",
           "badge": "ASBABUN NUZUL · PART 1"
         },
         {
@@ -81,13 +81,13 @@
         {
           "jenis": "ilustrasi",
           "dari": 7,
-          "latar": "lukis_ruang_kitab",
+          "latar": "lukis_wahyu_bukit",
           "badge": "QS AN-NISA : 46"
         },
         {
           "jenis": "bersambung",
           "dari": 8,
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_pinggir_madinah",
           "badge": "ASBABUN NUZUL · PART 1",
           "judul": "PART 2",
           "isi": "Perintah Allah"
@@ -112,20 +112,20 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_wahyu_masjid",
           "badge": "ASBABUN NUZUL · PART 2"
         },
         {
           "jenis": "ayat",
           "dari": "bacaan",
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_madinah_pagi",
           "badge": "QS AL-BAQARAH : 104",
           "label_kartu": "QS AL-BAQARAH · AYAT 104"
         },
         {
           "jenis": "bersambung",
           "dari": 2,
-          "latar": "lukis_masjid",
+          "latar": "lukis_kebun_kurma",
           "badge": "ASBABUN NUZUL · PART 2",
           "judul": "PART 3",
           "isi": "Pelajaran untuk kita"
@@ -148,13 +148,13 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_majelis",
+          "latar": "lukis_menuju_masjid",
           "badge": "ASBABUN NUZUL · PART 3"
         },
         {
           "jenis": "pelajaran",
           "dari": 1,
-          "latar": "lukis_masjid",
+          "latar": "lukis_salam_gang",
           "badge": "QS AL-BAQARAH : 104",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
@@ -166,7 +166,7 @@
         {
           "jenis": "penutup",
           "dari": 4,
-          "latar": "lukis_kabah_malam",
+          "latar": "lukis_kampung_senja",
           "follow_dari": 5
         }
       ]

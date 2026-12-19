@@ -73,7 +73,7 @@
         {
           "jenis": "ilustrasi",
           "dari": 3,
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_wahyu_atap",
           "badge": "PERINTAH TURUN"
         },
         {
@@ -97,7 +97,7 @@
         {
           "jenis": "bersambung",
           "dari": 8,
-          "latar": "lukis_kabah_malam",
+          "latar": "lukis_lorong",
           "badge": "ASBABUN NUZUL · PART 1",
           "judul": "PART 2",
           "isi": "Apa kata orang-orang?"
@@ -135,7 +135,7 @@
         {
           "jenis": "bersambung",
           "dari": 2,
-          "latar": "lukis_kabah_malam",
+          "latar": "lukis_madinah_pagi",
           "badge": "ASBABUN NUZUL · PART 2",
           "judul": "PART 3",
           "isi": "Pelajaran untuk kita"
@@ -158,7 +158,7 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_kabah_malam",
+          "latar": "lukis_kabah_siang",
           "badge": "ASBABUN NUZUL · PART 3"
         },
         {
@@ -176,7 +176,7 @@
         {
           "jenis": "penutup",
           "dari": 4,
-          "latar": "lukis_kabah_malam",
+          "latar": "lukis_madinah_malam",
           "follow_dari": 5
         }
       ]

@@ -88,7 +88,7 @@
     },
     {
      "jenis": "bersambung",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_wahyu_gurun",
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Firman Allah",
@@ -232,14 +232,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_wahyu_masjid",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
      "selesai": 4.18
     },
     {
      "jenis": "ayat",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_oasis_fajar",
      "badge": "QS AL-BAQARAH : 113",
      "label_kartu": "QS AL-BAQARAH · AYAT 113",
      "mulai": 4.18,
@@ -254,7 +254,7 @@
     },
     {
      "jenis": "bersambung",
-     "latar": "lukis_masjid",
+     "latar": "lukis_kampung_gang",
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
@@ -327,14 +327,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_kabah_malam",
+     "latar": "lukis_bintang_gurun",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
      "selesai": 5.13
     },
     {
      "jenis": "pelajaran",
-     "latar": "lukis_masjid",
+     "latar": "lukis_halaman_duduk",
      "badge": "QS AL-BAQARAH : 113",
      "label_kartu": "TIGA PELAJARAN",
      "mulai": 5.13,
@@ -347,7 +347,7 @@
     },
     {
      "jenis": "penutup",
-     "latar": "lukis_kabah_malam",
+     "latar": "lukis_pinggir_madinah",
      "mulai": 23.53,
      "selesai": 35.64,
      "follow_mulai": 30.25

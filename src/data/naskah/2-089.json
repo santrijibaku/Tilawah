@@ -182,7 +182,7 @@
         {
           "jenis": "pelajaran",
           "dari": 4,
-          "latar": "lukis_masjid",
+          "latar": "lukis_pasar",
           "badge": "QS AL-BAQARAH : 89",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
@@ -194,7 +194,7 @@
         {
           "jenis": "penutup",
           "dari": 7,
-          "latar": "lukis_kabah_malam",
+          "latar": "lukis_madinah_malam",
           "follow_dari": 8
         }
       ]

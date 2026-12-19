@@ -59,7 +59,7 @@
     },
     {
      "jenis": "bersambung",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_wahyu_bukit",
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Jawaban dari Allah",
@@ -155,7 +155,7 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_wahyu_hujrah",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
      "selesai": 3.66
@@ -271,7 +271,7 @@
     },
     {
      "jenis": "penutup",
-     "latar": "lukis_kabah_malam",
+     "latar": "lukis_lembah_makkah",
      "mulai": 25.97,
      "selesai": 38.4,
      "follow_mulai": 33.21

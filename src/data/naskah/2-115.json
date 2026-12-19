@@ -88,7 +88,7 @@
         {
           "jenis": "bersambung",
           "dari": 7,
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_kemah_malam",
           "badge": "ASBABUN NUZUL · PART 1",
           "judul": "PART 2",
           "isi": "Jawaban Allah"
@@ -120,13 +120,13 @@
         {
           "jenis": "ilustrasi",
           "dari": 1,
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_wahyu_hujrah",
           "badge": "WAHYU TURUN"
         },
         {
           "jenis": "ayat",
           "dari": "bacaan",
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_jalan_kafilah",
           "badge": "QS AL-BAQARAH : 115",
           "label_kartu": "QS AL-BAQARAH · AYAT 115"
         },
@@ -139,7 +139,7 @@
         {
           "jenis": "bersambung",
           "dari": 3,
-          "latar": "lukis_masjid",
+          "latar": "lukis_kampung_bukit",
           "badge": "ASBABUN NUZUL · PART 2",
           "judul": "PART 3",
           "isi": "Pelajaran untuk kita"
@@ -168,7 +168,7 @@
         {
           "jenis": "pelajaran",
           "dari": 1,
-          "latar": "lukis_masjid",
+          "latar": "lukis_masjid_shaf",
           "badge": "QS AL-BAQARAH : 115",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
@@ -180,7 +180,7 @@
         {
           "jenis": "penutup",
           "dari": 4,
-          "latar": "lukis_kabah_malam",
+          "latar": "lukis_oasis_fajar",
           "follow_dari": 5
         }
       ]

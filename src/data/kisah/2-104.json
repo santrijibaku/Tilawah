@@ -42,7 +42,7 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_majelis",
+     "latar": "lukis_pasar",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
      "selesai": 9.45
@@ -70,14 +70,14 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_ruang_kitab",
+     "latar": "lukis_wahyu_bukit",
      "badge": "QS AN-NISA : 46",
      "mulai": 34.89,
      "selesai": 39.65
     },
     {
      "jenis": "bersambung",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_pinggir_madinah",
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Perintah Allah",
@@ -192,14 +192,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_wahyu_masjid",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
      "selesai": 8.6
     },
     {
      "jenis": "ayat",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_madinah_pagi",
      "badge": "QS AL-BAQARAH : 104",
      "label_kartu": "QS AL-BAQARAH · AYAT 104",
      "mulai": 8.6,
@@ -207,7 +207,7 @@
     },
     {
      "jenis": "bersambung",
-     "latar": "lukis_masjid",
+     "latar": "lukis_kebun_kurma",
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
@@ -274,14 +274,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_majelis",
+     "latar": "lukis_menuju_masjid",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
      "selesai": 5.45
     },
     {
      "jenis": "pelajaran",
-     "latar": "lukis_masjid",
+     "latar": "lukis_salam_gang",
      "badge": "QS AL-BAQARAH : 104",
      "label_kartu": "TIGA PELAJARAN",
      "mulai": 5.45,
@@ -294,7 +294,7 @@
     },
     {
      "jenis": "penutup",
-     "latar": "lukis_kabah_malam",
+     "latar": "lukis_kampung_senja",
      "mulai": 21.49,
      "selesai": 33.72,
      "follow_mulai": 28.61

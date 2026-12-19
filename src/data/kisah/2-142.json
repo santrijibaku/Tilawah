@@ -60,7 +60,7 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_wahyu_atap",
      "badge": "PERINTAH TURUN",
      "mulai": 17.05,
      "selesai": 22.44
@@ -88,7 +88,7 @@
     },
     {
      "jenis": "bersambung",
-     "latar": "lukis_kabah_malam",
+     "latar": "lukis_lorong",
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Apa kata orang-orang?",
@@ -231,7 +231,7 @@
     },
     {
      "jenis": "bersambung",
-     "latar": "lukis_kabah_malam",
+     "latar": "lukis_madinah_pagi",
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
@@ -304,7 +304,7 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_kabah_malam",
+     "latar": "lukis_kabah_siang",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
      "selesai": 5.37
@@ -324,7 +324,7 @@
     },
     {
      "jenis": "penutup",
-     "latar": "lukis_kabah_malam",
+     "latar": "lukis_madinah_malam",
      "mulai": 21.84,
      "selesai": 32.36,
      "follow_mulai": 26.97

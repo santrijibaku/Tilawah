@@ -1194,6 +1194,159 @@ const AdeganMajelisTanya: React.FC<{durasi: number; redup?: boolean}> = ({durasi
   );
 };
 
+/* ---------- Ragam tempat: supaya peristiwa tidak selalu di masjid/kitab ---------- */
+
+// Wahyu turun di berbagai tempat: sorot cahaya dari langit (tanpa sosok)
+const AdeganWahyuDi: React.FC<{
+  durasi: number; redup?: boolean; latar: string; x: number; tanah: number; malam?: boolean;
+  zoom?: [number, number]; titik?: string; nabi?: boolean; berdiri?: boolean;
+}> = ({durasi, redup, latar, x, tanah, malam, zoom = [1.0, 1.06], titik = '50% 40%', nabi, berdiri}) => {
+  const f = useCurrentFrame();
+  const turun = interpolate(f, [5, 45], [0, 1], {...klem, easing: Easing.out(Easing.cubic)});
+  const inti = malam ? 'rgba(255,255,255,.85)' : 'rgba(255,250,232,.8)';
+  const tepi = malam ? 'rgba(210,235,255,.5)' : 'rgba(255,236,190,.45)';
+  const warna = malam ? '#DDF0FF' : '#FFF1CC';
+  return (
+    <Panggung latar={latar} durasi={durasi} redup={redup} zoom={zoom} titik={titik}>
+      <div
+        style={{
+          position: 'absolute', left: x - 130, top: -40, width: 260, height: (tanah + 40) * turun, mixBlendMode: 'screen',
+          background: `linear-gradient(90deg, rgba(0,0,0,0) 0%, ${tepi} 35%, ${inti} 50%, ${tepi} 65%, rgba(0,0,0,0) 100%)`,
+          filter: 'blur(12px)', opacity: 0.8 + 0.15 * Math.sin(f / 9),
+        }}
+      />
+      <Cahaya x={x} y={40} r={420} warna={warna} kuat={turun} />
+      {nabi ? <HadirNabi x={x} tanah={tanah} duduk={!berdiri} kuat={0.9} /> : <Cahaya x={x} y={tanah} r={300 * turun + 1} warna={warna} kuat={turun * 0.85} />}
+      <Butiran jumlah={26} warna={malam ? '#E6F4FF' : '#FFF4D8'} atas={0} bawah={tanah} ukuran={5} />
+    </Panggung>
+  );
+};
+
+// Pemandangan tenang tanpa tokoh (pembuka, bacaan ayat, penutup)
+type Sorot = [number, number, number, string, number];
+const AdeganPemandangan: React.FC<{
+  durasi: number; redup?: boolean; latar: string; zoom: [number, number]; titik: string; geser?: [number, number];
+  sorot?: Sorot[]; burung?: number; bintang?: boolean; pejalan?: boolean;
+}> = ({durasi, redup, latar, zoom, titik, geser = [-10, 10], sorot = [], burung, bintang, pejalan}) => {
+  const f = useCurrentFrame();
+  return (
+    <Panggung latar={latar} durasi={durasi} redup={redup} zoom={zoom} titik={titik} geser={geser}>
+      {sorot.map(([x, y, r, w, k], i) => (
+        <Cahaya key={i} x={x} y={y} r={r} warna={w} kuat={k + 0.06 * Math.sin(f / 17 + i)} />
+      ))}
+      {burung !== undefined ? <Burung y={burung} dari={10} /> : null}
+      {pejalan ? <Pejalan l={JALAN} x0={-140} y={1215} skala={0.36} fase={4} warna={WARNA_PAKAIAN[2]} /> : null}
+      {bintang ? <Butiran jumlah={34} warna="#FFFFFF" atas={40} bawah={800} ukuran={3} /> : <Butiran jumlah={18} atas={600} bawah={1250} />}
+    </Panggung>
+  );
+};
+
+// Dua orang bertemu di gang dan bercakap santun, seorang lain lewat (pelajaran adab berbicara)
+const AdeganSalamGang: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="kampung-gang" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} titik="50% 62%" geser={[8, -8]}>
+    <Cahaya x={900} y={160} r={460} warna="#FFE2A0" kuat={0.5} />
+    <Pejalan l={JALAN} x0={1200} arah={-1} y={1120} skala={0.3} fase={6} warna={WARNA_PAKAIAN[1]} />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={330} y={1225} skala={0.48} jangkar="tengah" bicara />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={680} y={1225} skala={0.48} jangkar="tengah" cermin tunda={17} goyang={0.6} />
+    <Butiran jumlah={16} atas={600} bawah={1250} />
+  </Panggung>
+);
+
+// Orang-orang berjalan menuju masjid, cahaya Nabi ﷺ duduk di serambi
+const AdeganMenujuMasjid: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.04, 1.1]} titik="50% 55%" geser={[0, 0]}>
+    <HadirNabi x={760} tanah={1010} duduk kuat={0.7} />
+    <Pejalan l={JALAN} x0={-120} y={1230} skala={0.44} fase={0} />
+    <Pejalan l={JALAN} x0={-300} y={1185} skala={0.38} fase={9} warna={WARNA_PAKAIAN[1]} />
+    <Pejalan l={JALAN} x0={-470} y={1250} skala={0.47} fase={17} warna={WARNA_PAKAIAN[2]} />
+    <Butiran jumlah={18} atas={600} bawah={1250} warna="#FFEBC0" />
+  </Panggung>
+);
+
+// Halaman rumah yang teduh: dua-tiga orang duduk berbincang di bawah pohon
+const AdeganHalamanDuduk: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="halaman-pohon" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} titik="50% 62%" geser={[-8, 8]}>
+    <Cahaya x={1000} y={160} r={460} warna="#FFE2A0" kuat={0.5} />
+    <TokohUrutan urutan={[{g: {l: MAJELIS, i: 1}, mulai: 0}]} x={170} y={1245} skala={0.44} bicara />
+    <TokohUrutan urutan={[{g: {l: MAJELIS, i: 3}, mulai: 0}]} x={760} y={1245} skala={0.44} goyang={0.7} tunda={20} cermin />
+    <TokohUrutan urutan={[{g: {l: MAJELIS, i: 2}, mulai: 0}]} x={960} y={1200} skala={0.38} goyang={0.7} tunda={40} cermin />
+    <Butiran jumlah={16} atas={500} bawah={1250} />
+  </Panggung>
+);
+
+// Perkemahan musafir di malam gelap: api unggun, beberapa orang duduk diam
+const AdeganKemahMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+  const f = useCurrentFrame();
+  return (
+    <Panggung latar="kemah-kafilah" durasi={durasi} redup={redup} zoom={[1.0, 1.08]} titik="50% 50%" geser={[0, 0]}>
+      <Cahaya x={540} y={930} r={260} warna="#FFB060" kuat={0.55 + 0.12 * Math.sin(f / 4) + 0.06 * Math.sin(f / 1.9)} />
+      <Malam kuat={0.5}>
+        <TokohUrutan urutan={[{g: {l: BISIK, i: 4}, mulai: 0}]} x={250} y={1225} skala={0.44} jangkar="tengah" goyang={0.8} />
+        <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={800} y={1230} skala={0.44} jangkar="tengah" cermin tunda={19} goyang={0.8} />
+      </Malam>
+      <Butiran jumlah={14} atas={850} bawah={1250} warna="#FFB070" naik />
+    </Panggung>
+  );
+};
+
+const RAGAM: Record<string, (d: number, r?: boolean) => React.ReactNode> = {
+  lukis_wahyu_gurun: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="gurun-malam" x={620} tanah={1080} malam titik="50% 55%" />,
+  lukis_wahyu_fajar: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="madinah-pagi" x={600} tanah={900} zoom={[1.08, 1.0]} />,
+  lukis_wahyu_bukit: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="kampung-bukit" x={640} tanah={760} zoom={[1.0, 1.08]} titik="55% 40%" />,
+  lukis_wahyu_pinggir: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="pinggir-madinah" x={420} tanah={760} zoom={[1.06, 1.0]} titik="35% 40%" />,
+  lukis_wahyu_masjid: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="masjid-luar" x={540} tanah={1180} zoom={[1.0, 1.06]} titik="50% 60%" nabi />,
+  lukis_madinah_malam: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="madinah-malam" zoom={[1.1, 1.0]} titik="50% 60%" bintang
+      sorot={[[420, 1150, 200, '#FFC870', 0.45], [820, 1180, 160, '#FFC870', 0.4]]} />
+  ),
+  lukis_madinah_pagi: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="madinah-pagi" zoom={[1.0, 1.1]} titik="30% 45%" burung={260}
+      sorot={[[150, 640, 460, '#FFE2A0', 0.55]]} />
+  ),
+  lukis_gurun_pagi: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="gurun-pagi" zoom={[1.0, 1.08]} titik="60% 40%" burung={300}
+      sorot={[[860, 600, 420, '#FFD58A', 0.55]]} />
+  ),
+  lukis_pinggir_madinah: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="pinggir-madinah" zoom={[1.08, 1.0]} titik="50% 55%" pejalan
+      sorot={[[980, 360, 420, '#FFE2A0', 0.5]]} />
+  ),
+  lukis_bintang_gurun: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="madinah-malam" zoom={[1.0, 1.12]} titik="60% 20%" geser={[0, 0]} bintang
+      sorot={[[760, 300, 380, '#DDE8FF', 0.3]]} />
+  ),
+  lukis_wahyu_hujrah: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="hujrah-malam" x={330} tanah={1190} malam nabi zoom={[1.0, 1.06]} titik="30% 60%" />,
+  lukis_wahyu_atap: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="atap-malam" x={560} tanah={1260} malam nabi berdiri zoom={[1.06, 1.0]} titik="50% 45%" />,
+  lukis_atap_bintang: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="atap-malam" zoom={[1.0, 1.1]} titik="55% 25%" geser={[0, 0]} bintang
+      sorot={[[880, 180, 160, '#FFF6DC', 0.4]]} />
+  ),
+  lukis_oasis_fajar: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="oasis-fajar" zoom={[1.0, 1.08]} titik="60% 35%" burung={330}
+      sorot={[[740, 480, 380, '#FFD0A0', 0.55]]} />
+  ),
+  lukis_lembah_makkah: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="lembah-makkah" zoom={[1.08, 1.0]} titik="45% 45%" burung={380}
+      sorot={[[60, 460, 460, '#FFE2A0', 0.55]]} />
+  ),
+  lukis_jalan_kafilah: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="jalan-kafilah" zoom={[1.0, 1.08]} titik="55% 50%" pejalan
+      sorot={[[1000, 130, 460, '#FFE2A0', 0.55]]} />
+  ),
+  lukis_kebun_kurma: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="kebun-kurma" zoom={[1.08, 1.0]} titik="50% 55%" pejalan
+      sorot={[[700, 120, 420, '#FFF0C0', 0.45]]} />
+  ),
+  lukis_halaman_pohon: (d, r) => (
+    <AdeganPemandangan durasi={d} redup={r} latar="halaman-pohon" zoom={[1.0, 1.08]} titik="50% 50%"
+      sorot={[[1000, 160, 460, '#FFE2A0', 0.5]]} />
+  ),
+  lukis_halaman_duduk: (d, r) => <AdeganHalamanDuduk durasi={d} redup={r} />,
+  lukis_kemah_malam: (d, r) => <AdeganKemahMalam durasi={d} redup={r} />,
+  lukis_salam_gang: (d, r) => <AdeganSalamGang durasi={d} redup={r} />,
+  lukis_menuju_masjid: (d, r) => <AdeganMenujuMasjid durasi={d} redup={r} />,
+};
+
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   switch (latar) {
     case 'lukis_baitul_maqdis':
@@ -1303,7 +1456,7 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
     case 'lukis_usul_madinah':
       return <AdeganUsulMadinah durasi={durasi} redup={redup} />;
     default:
-      return null;
+      return latar && RAGAM[latar] ? RAGAM[latar](durasi, redup) : null;
   }
 };
 
