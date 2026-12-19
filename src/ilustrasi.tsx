@@ -455,25 +455,49 @@ export const Tokoh: React.FC<{
 };
 
 // Cahaya lembut yang masuk dari kiri: penanda kehadiran Rasulullah ﷺ (tanpa sosok).
+// Nur Rasulullah ﷺ: sosok samar yang tertutup sinar (pilihan B). Tanpa wajah, tanpa rincian tubuh.
+export const NurSosok: React.FC<{x: number; y?: number; kuat?: number; skala?: number}> = ({x, y = HORIZON + 150, kuat = 1, skala = 1}) => {
+  const f = useCurrentFrame();
+  const d = 1 + Math.sin(f / 12) * 0.03;
+  const pusat = y - 190 * skala;
+  return (
+    <g opacity={kuat}>
+      <defs>
+        <radialGradient id="nurSosok" cx="0.5" cy="0.45" r="0.5">
+          <stop offset="0" stopColor="#FFF1C8" stopOpacity={0.55} />
+          <stop offset="0.3" stopColor="#FFE7A8" stopOpacity={0.5} />
+          <stop offset="1" stopColor="#FFE7A3" stopOpacity={0} />
+        </radialGradient>
+        <filter id="nurKabur" x="-60%" y="-60%" width="220%" height="220%">
+          <feGaussianBlur stdDeviation={22} />
+        </filter>
+      </defs>
+      {/* sinar pendek & tipis, hanya di sekitar sosok */}
+      <g opacity={0.12}>
+        {Array.from({length: 12}).map((_, j) => {
+          const a = (j / 12) * Math.PI * 2 + f / 300;
+          const b = a + 0.07;
+          const r = 340 * skala;
+          return <path key={j} d={`M ${x} ${pusat} L ${x + Math.cos(a) * r} ${pusat + Math.sin(a) * r} L ${x + Math.cos(b) * r} ${pusat + Math.sin(b) * r} Z`} fill="#FFF3C4" />;
+        })}
+      </g>
+      <ellipse cx={x} cy={pusat} rx={250 * d * skala} ry={330 * d * skala} fill="url(#nurSosok)" />
+      <g filter="url(#nurKabur)" opacity={0.9} transform={`translate(${x} ${y}) scale(${skala}) translate(${-x} ${-y})`}>
+        <path d={`M ${x - 70} ${y} L ${x - 52} ${y - 250} Q ${x} ${y - 290} ${x + 52} ${y - 250} L ${x + 70} ${y} Z`} fill="#FFFFFF" />
+        <ellipse cx={x} cy={y - 300} rx={36} ry={42} fill="#FFFFFF" />
+      </g>
+      <ellipse cx={x} cy={pusat} rx={150 * d * skala} ry={260 * d * skala} fill="#FFFDF2" opacity={0.3} />
+    </g>
+  );
+};
+
 export const Cahaya: React.FC<{mulai: number}> = ({mulai}) => {
   const f = useCurrentFrame();
   const t = f - mulai;
   if (t < 0) return null;
   const x = interpolate(t, [0, 60], [-200, 150], {extrapolateRight: 'clamp'});
   const kuat = interpolate(t, [0, 30], [0, 1], {extrapolateRight: 'clamp'});
-  const denyut = 1 + Math.sin(t / 10) * 0.04;
-  return (
-    <g opacity={kuat}>
-      <defs>
-        <radialGradient id="nur" cx="0.5" cy="0.5" r="0.5">
-          <stop offset="0" stopColor="#FFFBEA" stopOpacity="0.95" />
-          <stop offset="0.35" stopColor="#FFF0C2" stopOpacity="0.55" />
-          <stop offset="1" stopColor="#FFE7A3" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-      <ellipse cx={x} cy={HORIZON - 60} rx={260 * denyut} ry={360 * denyut} fill="url(#nur)" />
-    </g>
-  );
+  return <NurSosok x={x} kuat={kuat} />;
 };
 
 export const Sumur: React.FC<{x: number}> = ({x}) => (

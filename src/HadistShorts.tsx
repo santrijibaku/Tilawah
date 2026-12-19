@@ -4,6 +4,7 @@ import data from './hadist.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {
   AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Jubah, Gelas, Pancuran, TiangJamrah, Sufrah, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
+  NurSosok,
 } from './ilustrasi';
 import {latarNiat} from './adeganNiat';
 
@@ -915,7 +916,7 @@ const PemandanganRuangCahaya: React.FC<{durasi: number; redup?: boolean; malam?:
       {malam ? <Lentera x={900} y={820} /> : <Kendi x={900} y={1070} skala={0.6} tuang={false} />}
       {isi}
       {cahaya && (
-        <ellipse cx={660} cy={900} rx={230 * denyut} ry={320 * denyut} fill="url(#nurRuang)" opacity={kuat} />
+        <NurSosok x={660} y={1170} kuat={kuat} />
       )}
       {redup && <rect x={0} y={0} width={W} height={H} fill="#0E0B14" opacity={0.3} />}
       <AlasGelap />
