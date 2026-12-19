@@ -22,6 +22,7 @@ const HIJAU = '#2F5D3A';
 const COKLAT = '#7A5A3A';
 
 type Adegan = {
+  latar_per_kalimat?: string[];
   jenis: string;
   mulai: number;
   selesai: number;
@@ -1399,6 +1400,34 @@ const Masuk: React.FC<{children: React.ReactNode}> = ({children}) => {
 
 /* ---------- Isi tiap adegan ---------- */
 
+// Latar berganti tiap kalimat (pola animasi baru); suasana, teks, dan kartu tetap gaya lama
+const LatarAdegan: React.FC<{a: Adegan; h: Hadist; redup?: boolean; cadangan?: React.ReactNode}> = ({a, h, redup, cadangan}) => {
+  const durasi = s(a.selesai - a.mulai);
+  const daftar = a.latar_per_kalimat;
+  if (!daftar?.length) return a.latar ? <Latar latar={a.latar} durasi={durasi} redup={redup} /> : <>{cadangan}</>;
+  const kal = (h.video.teks as Teks[]).filter((t) => t.mulai >= a.mulai - 0.01 && t.mulai < a.selesai - 0.01 && t.isi !== '');
+  const batas = [a.mulai, ...kal.slice(1, daftar.length).map((t) => t.mulai), a.selesai];
+  return (
+    <>
+      {daftar.map((lt, i) => {
+        const dari = s(batas[i] - a.mulai);
+        const lama = s((batas[i + 1] ?? a.selesai) - batas[i]);
+        if (lama <= 0) return null;
+        return (
+          // tumpang 10 frame dengan latar berikutnya supaya pergantiannya melebur, bukan gelap
+          <Sequence key={i} from={dari} durationInFrames={lama + (i < daftar.length - 1 ? 10 : 0)} layout="none">
+            {i === 0 ? <Latar latar={lt} durasi={lama} redup={redup} /> : (
+              <Masuk>
+                <Latar latar={lt} durasi={lama} redup={redup} />
+              </Masuk>
+            )}
+          </Sequence>
+        );
+      })}
+    </>
+  );
+};
+
 const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
   const durasi = s(a.selesai - a.mulai);
   const rel = (detik: number) => s(detik - a.mulai);
@@ -1407,10 +1436,10 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
 
   switch (a.jenis) {
     case 'pembuka':
-      return a.latar ? <Latar latar={a.latar} durasi={durasi} /> : <PemandanganPembuka durasi={durasi} />;
+      return <LatarAdegan a={a} h={h} cadangan={<PemandanganPembuka durasi={durasi} />} />;
 
     case 'ilustrasi':
-      return <Latar latar={a.latar} durasi={durasi} />;
+      return <LatarAdegan a={a} h={h} />;
 
     case 'renung':
       return <PemandanganJalan durasi={durasi} tokoh="satu" />;
@@ -1440,7 +1469,7 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
     case 'sabda':
       return (
         <>
-          <Latar latar={a.latar} durasi={durasi} redup />
+          <LatarAdegan a={a} h={h} redup />
           <Kartu label={a.label_kartu ?? 'SABDA'} top={190}>
             <div
               style={{
@@ -1471,7 +1500,7 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
     case 'pelajaran':
       return (
         <>
-          {a.latar ? <Latar latar={a.latar} durasi={durasi} redup /> : <PemandanganMalam durasi={durasi} />}
+          <LatarAdegan a={a} h={h} redup cadangan={<PemandanganMalam durasi={durasi} />} />
           <Kartu label={a.label_kartu ?? 'PELAJARAN'} top={230}>
             {(h.pelajaran ?? []).map((p, i) => (
               <Ceklis key={i} isi={p} muncul={Math.round(durasi * (0.08 + i * 0.25))} />

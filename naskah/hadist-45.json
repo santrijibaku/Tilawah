@@ -18,7 +18,11 @@
  "adegan": [
   {
    "jenis": "pembuka",
-   "latar": "langkah_masjid",
+   "latar": "f_langkah",
+   "latar_per_kalimat": [
+    "f_langkah",
+    "f_niat"
+   ],
    "kalimat": [
     "Setiap *langkah* ke masjid ternyata dihitung.",
     "Asal *niatnya* benar."
@@ -27,29 +31,23 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "tangga_derajat",
-   "kalimat": [
-    "Rasulullah ﷺ bersabda: shalat berjamaah lebih utama *dua puluh sekian derajat.*"
+   "latar": "f_shaf",
+   "latar_per_kalimat": [
+    "f_shaf",
+    "wudhu_tokoh"
    ],
-   "label": [
-    {
-     "k": 0,
-     "isi": "20+ derajat",
-     "warna": "emas",
-     "y": 560
-    }
-   ]
-  },
-  {
-   "jenis": "ilustrasi",
-   "latar": "wudhu_tokoh",
    "kalimat": [
+    "Rasulullah ﷺ bersabda: shalat berjamaah lebih utama *dua puluh sekian derajat.*",
     "Yaitu orang yang berwudhu dengan baik, lalu ke masjid, *tidak menginginkan* apa pun kecuali shalat."
    ]
   },
   {
    "jenis": "sabda",
-   "latar": "langkah_derajat",
+   "latar": "f_tangga",
+   "latar_per_kalimat": [
+    "f_tangga",
+    "f_buku"
+   ],
    "kalimat": [
     "\"Tidaklah ia melangkah satu langkah, kecuali *diangkat* baginya satu derajat,\"",
     "\"dan *dihapus* darinya satu kesalahan.\""
@@ -61,6 +59,10 @@
   {
    "jenis": "ilustrasi",
    "latar": "menunggu_shalat",
+   "latar_per_kalimat": [
+    "menunggu_shalat",
+    "f_lentera"
+   ],
    "kalimat": [
     "Selama ia di tempat shalatnya, *malaikat mendoakannya*:",
     "\"Ya Allah, rahmatilah dia. Ya Allah, *ampunilah* dia.\""
@@ -68,7 +70,12 @@
   },
   {
    "jenis": "pelajaran",
-   "latar": "langkah_masjid",
+   "latar": "f_pintu",
+   "latar_per_kalimat": [
+    "f_pintu",
+    "f_timbangan",
+    "f_jam"
+   ],
    "kalimat": [
     "Berangkat ke masjid *hanya untuk shalat.*",
     "Setiap langkah: *naik derajat*, hapus kesalahan.",

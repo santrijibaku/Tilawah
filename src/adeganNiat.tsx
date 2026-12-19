@@ -1,7 +1,8 @@
 // Adegan khusus Bab Ikhlas & Niat, Riyadus Shalihin no. 6-10 (video 41-45).
 // Semua tokoh tanpa wajah; Rasulullah ﷺ tidak digambar (hanya cahaya).
 import React from 'react';
-import {Easing, interpolate, useCurrentFrame} from 'remotion';
+import {Easing, interpolate, spring, useCurrentFrame} from 'remotion';
+import {SERIF_FONT, TEXT_FONT} from './fonts';
 import {
   AlasGelap, Cahaya, H, HatiTerbang, HORIZON, Langit, Lentera, MasjidSederhana, Matahari, Pancuran, Partikel, PohonKurma, Rumah,
   Sufrah, Tanah, Tokoh, TokohDuduk, W,
@@ -557,6 +558,248 @@ const MenungguShalat: React.FC<{durasi: number}> = ({durasi}) => (
   </Kamera>
 );
 
+
+/* ---------------- pola animasi "ikon per kalimat" (no. 10), suasana gaya lama ---------------- */
+
+const Lapis: React.FC<{children: React.ReactNode}> = ({children}) => (
+  <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>{children}</svg>
+);
+
+// Kotak angka penghitung (warna & huruf gaya lama)
+const Penghitung: React.FC<{x: number; y: number; label: string; nilai: string; mulai?: number}> = ({x, y, label, nilai, mulai = 6}) => {
+  const f = useCurrentFrame();
+  const p = spring({frame: f - mulai, fps: 30, config: {damping: 13}});
+  return (
+    <g transform={`translate(${x} ${y}) scale(${p})`}>
+      <rect x={-160} y={-92} width={320} height={184} rx={26} fill="#1E1710" opacity={0.85} />
+      <rect x={-160} y={-92} width={320} height={184} rx={26} fill="none" stroke="#F2C46D" strokeWidth={5} />
+      <text x={0} y={-48} textAnchor="middle" fontFamily={TEXT_FONT} fontWeight={600} fontSize={24} letterSpacing={3} fill="#FBF3E2" opacity={0.8}>{label}</text>
+      <text x={0} y={58} textAnchor="middle" fontFamily={SERIF_FONT} fontWeight={700} fontSize={104} fill="#FBF3E2">{nilai}</text>
+    </g>
+  );
+};
+
+const LenteraGantung: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => {
+  const f = useCurrentFrame();
+  const n = 0.85 + Math.sin(f / 5) * 0.1;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s}) rotate(${Math.sin(f / 25) * 3} 0 -520)`}>
+      <path d="M 0 -700 V -230" stroke="#8E6A3A" strokeWidth={5} />
+      <circle r={300 * n} fill="#FFD27A" opacity={0.14} />
+      <circle r={180 * n} fill="#FFD27A" opacity={0.2} />
+      <path d="M -40 -230 H 40 L 60 -180 H -60 Z" fill="#B88A2E" />
+      <path d="M -70 -180 H 70 L 90 120 Q 0 170 -90 120 Z" fill="#D9A441" />
+      <path d="M -50 -150 H 50 L 64 100 Q 0 135 -64 100 Z" fill="#FFF0B8" opacity={n} />
+      <path d="M -70 -180 V 120 M 70 -180 V 120 M 0 -180 V 140" stroke="#9C7339" strokeWidth={8} />
+      <path d="M -30 140 H 30 L 0 210 Z" fill="#B88A2E" />
+    </g>
+  );
+};
+
+const PintuEmas: React.FC<{x: number; y: number; buka?: number}> = ({x, y, buka = 0}) => (
+  <g transform={`translate(${x} ${y})`}>
+    <circle cx={0} cy={-280} r={340} fill="#FFE7A3" opacity={0.16 * buka} />
+    <path d="M -230 0 V -360 A 230 230 0 0 1 230 -360 V 0 Z" fill="#FFF3CF" opacity={buka} />
+    <path d="M -230 0 V -360 A 230 230 0 0 1 0 -590 V 0 Z" fill="#C9973E" transform={`translate(-230 0) scale(${1 - buka * 0.75} 1) translate(230 0)`} />
+    <path d="M 0 0 V -590 A 230 230 0 0 1 230 -360 V 0 Z" fill="#D9A84C" transform={`translate(230 0) scale(${1 - buka * 0.75} 1) translate(-230 0)`} />
+    <path d="M -250 0 V -360 A 250 250 0 0 1 250 -360 V 0" fill="none" stroke="#8E6A3A" strokeWidth={22} />
+    <rect x={-290} y={0} width={580} height={30} rx={8} fill="#8E6A3A" />
+  </g>
+);
+
+const Timbangan: React.FC<{x: number; y: number; miring?: number}> = ({x, y, miring = 0}) => {
+  const piring = (isi: React.ReactNode) => (
+    <g transform={`rotate(${-miring} 0 0)`}>
+      <path d="M 0 0 L -90 200 M 0 0 L 90 200" stroke="#9C7339" strokeWidth={4} />
+      <path d="M -120 200 Q 0 270 120 200 Z" fill="#D9A441" />
+      {isi}
+    </g>
+  );
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <rect x={-10} y={-360} width={20} height={420} fill="#B88A2E" />
+      <path d="M -120 60 H 120 L 90 20 H -90 Z" fill="#B88A2E" />
+      <g transform={`rotate(${miring} 0 -360)`}>
+        <rect x={-330} y={-370} width={660} height={18} rx={9} fill="#D9A441" />
+        <g transform="translate(-320 -352)">{piring([-50, 0, 50, -25, 25].map((bx, i) => <circle key={i} cx={bx} cy={i < 3 ? 188 : 160} r={26} fill="#FFF3CF" />))}</g>
+        <g transform="translate(320 -352)">{piring(<circle cx={0} cy={188} r={22} fill="#3A2E28" />)}</g>
+      </g>
+      <circle cx={0} cy={-370} r={22} fill="#FFF3CF" />
+    </g>
+  );
+};
+
+const Jam: React.FC<{x: number; y: number; r?: number}> = ({x, y, r = 190}) => {
+  const f = useCurrentFrame();
+  return (
+    <g transform={`translate(${x} ${y}) scale(${r / 190})`}>
+      <circle r={210} fill="#5A3E22" />
+      <circle r={190} fill="#FBF3E2" />
+      {Array.from({length: 12}).map((_, i) => (
+        <rect key={i} x={-5} y={-180} width={10} height={i % 3 ? 20 : 36} fill="#5A3E22" transform={`rotate(${i * 30})`} />
+      ))}
+      <rect x={-7} y={-110} width={14} height={120} rx={7} fill="#3A2A20" transform={`rotate(${f * 0.5})`} />
+      <rect x={-5} y={-160} width={10} height={170} rx={5} fill="#A8483A" transform={`rotate(${f * 6})`} />
+      <circle r={14} fill="#3A2A20" />
+    </g>
+  );
+};
+
+const Buku: React.FC<{x: number; y: number; s?: number; hapus?: number}> = ({x, y, s = 1, hapus = 0}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-400} y={-260} width={800} height={520} rx={26} fill="#7A2E38" />
+    <path d="M -380 -240 H -10 V 240 H -380 Z" fill="#FBF3E2" />
+    <path d="M 10 -240 H 380 V 240 H 10 Z" fill="#F6ECD6" />
+    {Array.from({length: 7}).map((_, i) => (
+      <g key={i}>
+        <rect x={-340} y={-190 + i * 60} width={290} height={14} rx={7} fill="#E3B979" />
+        <rect x={50} y={-190 + i * 60} width={290} height={14} rx={7} fill="#E3B979" />
+      </g>
+    ))}
+    {[0, 1, 2].map((i) => (
+      <circle key={i} cx={120 + i * 90} cy={-120 + i * 110} r={34} fill="#2A2220" opacity={interpolate(hapus, [i / 3, i / 3 + 0.3], [0.9, 0], klem)} />
+    ))}
+  </g>
+);
+
+// 0 · setiap langkah dihitung: jalan ke masjid + penghitung langkah
+const FLangkah: React.FC<{durasi: number}> = ({durasi}) => {
+  const f = useCurrentFrame();
+  return (
+    <>
+      <LangkahMasjid durasi={durasi} />
+      <Lapis>
+        <Penghitung x={540} y={640} label="LANGKAH" nilai={String(Math.floor(interpolate(f, [0, durasi], [0, 24], klem)))} />
+      </Lapis>
+    </>
+  );
+};
+
+// 1 · asal niatnya benar: hati besar menyala di atas orang yang berangkat
+const FNiat: React.FC<{durasi: number}> = ({durasi}) => (
+  <Kamera durasi={durasi}>
+    <Langit suasana="pagi" />
+    <Tanah suasana="pagi" />
+    <Rumah x={60} w={230} h={250} />
+    <Rumah x={790} w={230} h={280} warna="#B98449" />
+    <HatiCahaya x={540} y={760} skala={2.4} />
+    <Kilau x={540} y={900} lebar={420} jumlah={12} />
+    <Tokoh x={540} {...ORANG[0]} />
+    <Partikel suasana="pagi" />
+    <AlasGelap />
+  </Kamera>
+);
+
+// 2 · shalat berjamaah 20+ derajat: saf jamaah + penghitung derajat
+const FShaf: React.FC<{durasi: number}> = ({durasi}) => {
+  const f = useCurrentFrame();
+  const n = Math.floor(interpolate(f, [5, durasi * 0.75], [1, 27], klem));
+  return (
+    <>
+      <Kamera durasi={durasi}>
+        <rect x={-100} y={-100} width={W + 200} height={H + 200} fill="#D9BC8C" />
+        <MasjidSederhana />
+        <rect x={-100} y={HORIZON + 40} width={W + 200} height={900} fill="#7A2E38" />
+        {Array.from({length: 10}).map((_, i) => (
+          <TokohDuduk key={i} x={130 + (i % 5) * 205} y={HORIZON + 190 + Math.floor(i / 5) * 150} skala={0.8 + Math.floor(i / 5) * 0.12}
+            warna={['#5C4434', '#3F6A6A', '#6B5A3A', '#5A4A7A', '#7A4A4A'][i % 5]} />
+        ))}
+        <AlasGelap />
+      </Kamera>
+      <Lapis>
+        <Penghitung x={540} y={640} label="DERAJAT" nilai={n >= 27 ? '20+' : String(n)} />
+      </Lapis>
+    </>
+  );
+};
+
+// 4 · tiap langkah diangkat satu derajat (di bawah kartu sabda)
+const FTangga: React.FC<{durasi: number}> = ({durasi}) => {
+  const f = useCurrentFrame();
+  return (
+    <>
+      <TanggaDerajat durasi={durasi} />
+      <Lapis>
+        <Penghitung x={810} y={1000} label="DERAJAT" nilai={`+${1 + Math.floor(interpolate(f, [10, durasi - 10], [0, 20.99], klem))}`} />
+      </Lapis>
+    </>
+  );
+};
+
+// 5 · dihapus satu kesalahan: buku catatan, noda hitam hilang
+const FBuku: React.FC<{durasi: number}> = ({durasi}) => {
+  const f = useCurrentFrame();
+  const hapus = interpolate(f, [10, durasi - 5], [0, 1], klem);
+  return (
+    <>
+      <Kamera durasi={durasi}>
+        <KamarSiang pintu={false} />
+        <Lentera x={140} y={HORIZON - 300} />
+        <Buku x={540} y={1210} s={0.75} hapus={hapus} />
+        <Kilau x={640} y={1150} lebar={260} jumlah={8} />
+        <AlasGelap />
+      </Kamera>
+      <Lapis>
+        <Penghitung x={830} y={1000} label="KESALAHAN" nilai={`-${1 + Math.floor(hapus * 2.99)}`} />
+      </Lapis>
+    </>
+  );
+};
+
+// 7 · "Ya Allah, rahmatilah dia, ampunilah dia": lentera besar di masjid malam
+const FLentera: React.FC<{durasi: number}> = ({durasi}) => (
+  <Kamera durasi={durasi}>
+    <rect x={-100} y={-100} width={W + 200} height={H + 200} fill="#2A2238" />
+    {[0, 1, 2].map((k) => (
+      <path key={k} d={`M ${130 + k * 300} ${HORIZON} V 820 A 130 130 0 0 1 ${390 + k * 300} 820 V ${HORIZON} Z`} fill="#141A38" stroke="#5A4A5E" strokeWidth={14} />
+    ))}
+    <rect x={-100} y={HORIZON} width={W + 200} height={900} fill="#2B2130" />
+    <LenteraGantung x={540} y={980} s={1.05} />
+    <TokohDuduk x={540} y={HORIZON + 230} warna={ORANG[0].warna} kainKepala={ORANG[0].kainKepala} menunduk />
+    <Kilau x={540} y={500} lebar={560} jumlah={18} turun />
+    <AlasGelap />
+  </Kamera>
+);
+
+// pelajaran · pintu emas, timbangan, jam (di bawah kartu pelajaran)
+const FPintu: React.FC<{durasi: number}> = ({durasi}) => {
+  const f = useCurrentFrame();
+  return (
+    <Kamera durasi={durasi}>
+      <Langit suasana="malam" />
+      <Tanah suasana="malam" />
+      <PintuEmas x={540} y={HORIZON + 160} buka={interpolate(f, [durasi * 0.15, durasi * 0.85], [0, 1], klem)} />
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
+const FTimbangan: React.FC<{durasi: number}> = ({durasi}) => {
+  const f = useCurrentFrame();
+  return (
+    <Kamera durasi={durasi}>
+      <Langit suasana="senja" />
+      <Tanah suasana="senja" />
+      <Timbangan x={540} y={HORIZON + 170} miring={interpolate(f, [0, durasi * 0.7], [8, -14], {...klem, easing: Easing.out(Easing.back(1.6))})} />
+      <Partikel suasana="senja" />
+      <AlasGelap />
+    </Kamera>
+  );
+};
+
+const FJam: React.FC<{durasi: number}> = ({durasi}) => (
+  <Kamera durasi={durasi}>
+    <Langit suasana="senja" />
+    <Tanah suasana="senja" />
+    <g transform={`translate(540 ${HORIZON + 40}) scale(0.7) translate(-540 ${-HORIZON - 40})`}>
+      <MasjidSederhana />
+    </g>
+    <Jam x={540} y={1010} r={170} />
+    <TokohDuduk x={540} y={HORIZON + 230} warna={ORANG[0].warna} kainKepala={ORANG[0].kainKepala} />
+    <AlasGelap />
+  </Kamera>
+);
+
 /* ---------------- pemetaan nama latar ---------------- */
 
 export const latarNiat = (latar: string | undefined, durasi: number): React.ReactNode | null => {
@@ -611,6 +854,24 @@ export const latarNiat = (latar: string | undefined, durasi: number): React.Reac
       return <WudhuTokoh durasi={durasi} />;
     case 'menunggu_shalat':
       return <MenungguShalat durasi={durasi} />;
+    case 'f_langkah':
+      return <FLangkah durasi={durasi} />;
+    case 'f_niat':
+      return <FNiat durasi={durasi} />;
+    case 'f_shaf':
+      return <FShaf durasi={durasi} />;
+    case 'f_tangga':
+      return <FTangga durasi={durasi} />;
+    case 'f_buku':
+      return <FBuku durasi={durasi} />;
+    case 'f_lentera':
+      return <FLentera durasi={durasi} />;
+    case 'f_pintu':
+      return <FPintu durasi={durasi} />;
+    case 'f_timbangan':
+      return <FTimbangan durasi={durasi} />;
+    case 'f_jam':
+      return <FJam durasi={durasi} />;
     default:
       return null;
   }

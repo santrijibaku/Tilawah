@@ -7964,26 +7964,32 @@
             "jenis": "pembuka",
             "mulai": 0.0,
             "selesai": 6.3,
-            "latar": "langkah_masjid",
+            "latar": "f_langkah",
+            "latar_per_kalimat": [
+              "f_langkah",
+              "f_niat"
+            ],
             "badge": "HADIST HARI INI"
           },
           {
             "jenis": "ilustrasi",
             "mulai": 6.3,
-            "selesai": 13.98,
-            "latar": "tangga_derajat"
-          },
-          {
-            "jenis": "ilustrasi",
-            "mulai": 13.98,
             "selesai": 21.1,
-            "latar": "wudhu_tokoh"
+            "latar": "f_shaf",
+            "latar_per_kalimat": [
+              "f_shaf",
+              "wudhu_tokoh"
+            ]
           },
           {
             "jenis": "sabda",
             "mulai": 21.1,
             "selesai": 37.77,
-            "latar": "langkah_derajat",
+            "latar": "f_tangga",
+            "latar_per_kalimat": [
+              "f_tangga",
+              "f_buku"
+            ],
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
           },
@@ -7991,13 +7997,22 @@
             "jenis": "ilustrasi",
             "mulai": 37.77,
             "selesai": 47.35,
-            "latar": "menunggu_shalat"
+            "latar": "menunggu_shalat",
+            "latar_per_kalimat": [
+              "menunggu_shalat",
+              "f_lentera"
+            ]
           },
           {
             "jenis": "pelajaran",
             "mulai": 47.35,
             "selesai": 57.29,
-            "latar": "langkah_masjid",
+            "latar": "f_pintu",
+            "latar_per_kalimat": [
+              "f_pintu",
+              "f_timbangan",
+              "f_jam"
+            ],
             "badge": "Riyadus Shalihin No. 10",
             "label_kartu": "DARI SATU HADIST"
           },
@@ -8005,7 +8020,7 @@
             "jenis": "penutup",
             "mulai": 57.29,
             "selesai": 63.19,
-            "latar": "langkah_masjid",
+            "latar": "f_pintu",
             "follow_mulai": 59.03
           }
         ],
@@ -8095,16 +8110,7 @@
             "lama_ucap": 2.26
           }
         ],
-        "label": [
-          {
-            "mulai": 7.84,
-            "selesai": 13.98,
-            "isi": "20+ derajat",
-            "x": 540,
-            "y": 560,
-            "warna": "emas"
-          }
-        ],
+        "label": [],
         "rekaman": "narasi/hadist-45-elevenlabs/narasi-lengkap.mp3",
         "arab": {
           "mulai": 21.5,

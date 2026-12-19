@@ -52,7 +52,7 @@ def buat(spec):
                     o[kunci] = l[kunci]
             label.append(o)
         ad = {"jenis": a["jenis"], "mulai": mulai, "selesai": len(teks) * DT}
-        for kunci in ("latar", "badge", "label_kartu", "suasana"):
+        for kunci in ("latar", "latar_per_kalimat", "badge", "label_kartu", "suasana"):
             if kunci in a:
                 ad[kunci] = a[kunci]
         if ad.get("badge", "").startswith("Riyadus Shalihin No."):
