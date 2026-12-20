@@ -1241,11 +1241,11 @@ const AdeganPemandangan: React.FC<{
   );
 };
 
-// Dua orang bertemu di gang dan bercakap santun, seorang lain lewat (pelajaran adab berbicara)
+// Dua orang bertemu di gang dan bercakap santun, seorang lain berdiri jauh di ujung gang (pelajaran adab berbicara)
 const AdeganSalamGang: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
   <Panggung latar="kampung-gang" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} titik="50% 62%" geser={[8, -8]}>
     <Cahaya x={900} y={160} r={460} warna="#FFE2A0" kuat={0.5} />
-    <Pejalan l={JALAN} x0={1200} arah={-1} y={1120} skala={0.3} fase={6} warna={WARNA_PAKAIAN[1]} />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 2}, mulai: 0}]} x={505} y={1050} skala={0.2} jangkar="tengah" goyang={0.5} tunda={33} warna={WARNA_PAKAIAN[1]} />
     <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={330} y={1225} skala={0.48} jangkar="tengah" bicara />
     <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={680} y={1225} skala={0.48} jangkar="tengah" cermin tunda={17} goyang={0.6} />
     <Butiran jumlah={16} atas={600} bawah={1250} />
