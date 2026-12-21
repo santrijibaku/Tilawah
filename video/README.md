@@ -9,3 +9,10 @@ Video 1080x1920, 30 fps. Semua gambar dibuat dengan kode (cairo), teks Arab mema
 - `audio`: path narasi (opsional); video dipotong mengikuti yang lebih pendek.
 - `logo`: default `../public/brand/logo-santri-langit-2.jpg`; kalau tidak ada, adegan H tanpa logo.
 - `only_frames`: daftar nomor frame untuk disimpan sebagai `still_XXXX.jpg` (cek cepat tanpa render penuh).
+
+## Latar ilustrasi
+
+Kalau ada `img/<adegan>.png` (atau .jpg/.webp), file itu dipakai sebagai latar adegan
+tersebut, menggantikan gambar buatan kode. Gambar 9:16 paling pas. Ubah folder dengan `"img_dir"` di config.
+Aturan gambar: wajah orang tidak boleh terlihat (dari belakang/siluet). Simbol seperti setan atau Dajjal
+boleh tampil sebagai bayangan.

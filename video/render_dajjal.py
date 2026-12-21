@@ -374,6 +374,18 @@ def scene_H(logo_path):
     return bgr
 
 
+def load_image_bg(path):
+    """Gambar ilustrasi (mis. img/A.png) diubah ke ukuran latar oversize, isi penuh (cover)."""
+    im = cv2.imread(path)
+    if im is None:
+        return None
+    h, w = im.shape[:2]
+    k = max(W2 / w, H2 / h)
+    im = cv2.resize(im, (int(math.ceil(w * k)), int(math.ceil(h * k))), interpolation=cv2.INTER_LANCZOS4)
+    y0, x0 = (im.shape[0] - H2) // 2, (im.shape[1] - W2) // 2
+    return im[y0:y0 + H2, x0:x0 + W2].copy()
+
+
 # ---------------------------------------------------------------- teks
 def wrap(draw, text, font, maxw, **kw):
     words, lines, cur = text.split(' '), [], ''
@@ -536,6 +548,14 @@ def main(cfg):
     logo = cfg.get('logo', DEFAULT_LOGO)
     bgs = {'A': scene_A(), 'B': scene_B(), 'C': scene_C(), 'D': scene_D(),
            'E': scene_E(), 'F': scene_F(), 'G': scene_G(), 'H': scene_H(logo)}
+    # kalau ada img/<adegan>.png|jpg, pakai ilustrasi itu sebagai latar
+    img_dir = cfg.get('img_dir', os.path.join(HERE, 'img'))
+    for k in bgs:
+        for ext in ('png', 'jpg', 'jpeg', 'webp'):
+            im = load_image_bg(os.path.join(img_dir, f'{k}.{ext}'))
+            if im is not None:
+                bgs[k] = im
+                break
     tl = {k: text_layer(v) for k, v in TEXTS.items()}
     tag = tag_layer()
 
