@@ -16,3 +16,10 @@ Kalau ada `img/<adegan>.png` (atau .jpg/.webp), file itu dipakai sebagai latar a
 tersebut, menggantikan gambar buatan kode. Gambar 9:16 paling pas. Ubah folder dengan `"img_dir"` di config.
 Aturan gambar: wajah orang tidak boleh terlihat (dari belakang/siluet). Simbol seperti setan atau Dajjal
 boleh tampil sebagai bayangan.
+
+## Versi ilustrasi (`config_ilustrasi.json`)
+
+10 adegan, 77 detik, naskah mengikuti HR. Muslim no. 2938. Gambar di `img/` dibuat dengan ElevenLabs
+(gpt-image-2.5). D2 dan G2 adalah adegan lanjutan; G2 memakai gambar G.
+
+    python3 render_dajjal.py config_ilustrasi.json

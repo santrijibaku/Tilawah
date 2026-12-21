@@ -453,21 +453,32 @@ WHITE = (255, 255, 255, 255)
 GOLD = (255, 214, 120, 255)
 SOFT = (230, 230, 240, 255)
 
+# Naskah mengikuti HR. Muslim no. 2938 (Abu Sa'id al-Khudri); lihat juga HR. Bukhari no. 1882 & 7132.
 TEXTS = {
-    'A': [dict(kind='id', text='Seorang mukmin berjalan menuju Dajjal.', size=62, y=250, color=WHITE),
-          dict(kind='serif', text='Imannya lebih kuat dari rasa takutnya.', size=46, y=470, color=GOLD)],
-    'B': [dict(kind='ar', text='مَا بِرَبِّنَا خَفَاءٌ', size=92, y=250, color=GOLD),
-          dict(kind='id', text='“Tuhan kami tidak tersembunyi.”', size=56, y=470, color=WHITE)],
-    'C': [dict(kind='id', text='“Wahai manusia, inilah Dajjal yang disebut Rasulullah ﷺ.”', size=54, y=250, color=WHITE)],
-    'D': [dict(kind='id', text='Ia disiksa, lalu dihidupkan kembali.', size=56, y=250, color=WHITE),
-          dict(kind='serif', text='“Apakah kini engkau beriman kepadaku?”', size=48, y=430, color=GOLD)],
-    'E': [dict(kind='ar', text='مَا ازْدَدْتُ فِيكَ إِلَّا بَصِيرَةً', size=96, y=210, color=GOLD),
-          dict(kind='id', text='“Tidak bertambah apa pun padaku, selain semakin yakin tentang engkau.”', size=50, y=470, color=WHITE)],
-    'F': [dict(kind='id', text='Dajjal hendak menyembelihnya, tetapi lehernya menjadi tembaga.', size=54, y=250, color=WHITE),
-          dict(kind='serif', text='Ia tak mampu.', size=48, y=500, color=GOLD)],
-    'G': [dict(kind='ar', text='هَذَا أَعْظَمُ النَّاسِ شَهَادَةً عِنْدَ رَبِّ الْعَالَمِينَ', size=80, y=200, color=GOLD),
-          dict(kind='id', text='“Manusia yang paling besar syahadatnya di sisi Tuhan semesta alam.”', size=48, y=560, color=WHITE)],
-    'H': [dict(kind='serif', text='Ringkasan pengajaran Kitab Fafirru Ilallah karya Syekh Mundzir Nadzir menurut ajaran guru kami.', size=50, y=1160, color=WHITE),
+    'A': [dict(kind='id', text='Dajjal muncul. Seorang mukmin berjalan menuju ke arahnya.', size=58, y=230, color=WHITE)],
+    'B': [dict(kind='id', text='Pasukan Dajjal mencegatnya: “Tidakkah engkau beriman kepada tuhan kami?”', size=44, y=210, color=SOFT),
+          dict(kind='ar', text='مَا بِرَبِّنَا خَفَاءٌ', size=92, y=390, color=GOLD),
+          dict(kind='id', text='“Tidak ada yang samar tentang Tuhan kami.”', size=52, y=580, color=WHITE)],
+    'C': [dict(kind='id', text='Ia dibawa kepada Dajjal. Begitu melihatnya, ia berseru:', size=44, y=210, color=SOFT),
+          dict(kind='id', text='“Wahai manusia, inilah Dajjal yang disebut Rasulullah ﷺ!”', size=56, y=360, color=WHITE)],
+    'D': [dict(kind='id', text='Ia dipukuli, lalu ditanya: “Tidakkah engkau beriman kepadaku?”', size=46, y=210, color=SOFT),
+          dict(kind='ar', text='أَنْتَ الْمَسِيحُ الْكَذَّابُ', size=88, y=400, color=GOLD),
+          dict(kind='id', text='“Engkau al-Masih sang pendusta!”', size=54, y=590, color=WHITE)],
+    'D2': [dict(kind='id', text='Ia dibelah dengan gergaji. Dajjal berjalan di antara kedua belahannya, lalu berkata, “Berdirilah!”', size=46, y=210, color=SOFT),
+           dict(kind='serif', text='Ia pun berdiri tegak.', size=58, y=480, color=GOLD)],
+    'E': [dict(kind='id', text='“Apakah engkau beriman kepadaku?”', size=46, y=200, color=SOFT),
+          dict(kind='ar', text='مَا ازْدَدْتُ فِيكَ إِلَّا بَصِيرَةً', size=90, y=320, color=GOLD),
+          dict(kind='id', text='“Aku justru semakin yakin bahwa engkaulah Dajjal.”', size=52, y=520, color=WHITE)],
+    'F': [dict(kind='id', text='“Wahai manusia, setelahku ia tidak akan mampu berbuat begini kepada siapa pun.”', size=46, y=200, color=SOFT),
+          dict(kind='id', text='Dajjal hendak menyembelihnya, tetapi antara leher hingga tulang selangkanya dijadikan tembaga.', size=50, y=420, color=WHITE),
+          dict(kind='serif', text='Dajjal tak mampu.', size=54, y=700, color=GOLD)],
+    'G': [dict(kind='id', text='Dajjal melemparkannya. Orang-orang mengira ia dilempar ke neraka,', size=50, y=220, color=WHITE),
+          dict(kind='serif', text='padahal ia dilempar ke surga.', size=60, y=440, color=GOLD)],
+    'G2': [dict(kind='id', text='Rasulullah ﷺ bersabda:', size=46, y=200, color=SOFT),
+           dict(kind='ar', text='هَذَا أَعْظَمُ النَّاسِ شَهَادَةً عِنْدَ رَبِّ الْعَالَمِينَ', size=62, y=310, color=GOLD),
+           dict(kind='id', text='“Inilah manusia yang paling agung kesaksiannya di sisi Rabb semesta alam.”', size=48, y=500, color=WHITE)],
+    'H': [dict(kind='serif', text='Ringkasan pengajaran Kitab Fafirru Ilallah karya Syekh Mundzir Nadzir menurut ajaran guru kami.', size=50, y=1100, color=WHITE),
+          dict(kind='id', text='Sumber kisah: HR. Muslim no. 2938', size=38, y=1400, color=SOFT),
           dict(kind='id', text='Santri Langit', size=40, y=1560, color=GOLD)],
 }
 
@@ -480,7 +491,21 @@ def tag_layer():
     w = d.textlength(t, font=f)
     d.rounded_rectangle((W / 2 - w / 2 - 24, 70, W / 2 + w / 2 + 24, 126), 28, fill=(0, 0, 0, 150))
     d.text((W / 2 - w / 2, 80), t, font=f, fill=(255, 200, 120, 255))
+    f2 = ImageFont.truetype(INTER, 26)
+    d.ellipse((40, H - 92, 56, H - 76), fill=(230, 40, 40, 255))
+    d.text((66, H - 100), 'ilustrasi', font=f2, fill=(255, 255, 255, 220))
     return np.array(img)
+
+
+def top_shade(frame, h=1000, strength=None):
+    """Gelapkan bagian atas gambar ilustrasi agar teks tetap terbaca (lebih pekat bila gambarnya terang)."""
+    if strength is None:
+        lum = float(cv2.cvtColor(frame[:h], cv2.COLOR_BGR2GRAY).mean())
+        strength = float(np.clip(0.45 + (lum - 60) / 180, 0.45, 0.85))
+    ramp = np.clip(1 - np.arange(h, dtype=np.float32) / h, 0, 1) ** 0.9 * strength
+    out = frame.copy()
+    out[:h] = (out[:h].astype(np.float32) * (1 - ramp)[:, None, None]).astype(np.uint8)
+    return out
 
 
 def blend_rgba(frame, layer, alpha):
@@ -546,16 +571,22 @@ def main(cfg):
     total = cfg['total']
     out = cfg.get('out', 'out.mp4')
     logo = cfg.get('logo', DEFAULT_LOGO)
-    bgs = {'A': scene_A(), 'B': scene_B(), 'C': scene_C(), 'D': scene_D(),
-           'E': scene_E(), 'F': scene_F(), 'G': scene_G(), 'H': scene_H(logo)}
+    bgs = {'A': scene_A(), 'B': scene_B(), 'C': scene_C(), 'D': scene_D(), 'D2': scene_D(),
+           'E': scene_E(), 'F': scene_F(), 'G': scene_G(), 'G2': scene_G(), 'H': scene_H(logo)}
     # kalau ada img/<adegan>.png|jpg, pakai ilustrasi itu sebagai latar
     img_dir = cfg.get('img_dir', os.path.join(HERE, 'img'))
     for k in bgs:
         for ext in ('png', 'jpg', 'jpeg', 'webp'):
             im = load_image_bg(os.path.join(img_dir, f'{k}.{ext}'))
             if im is not None:
-                bgs[k] = im
+                bgs[k] = top_shade(im)
                 break
+    # adegan lanjutan tanpa gambar sendiri memakai gambar adegan induknya (G2 -> G)
+    for k in list(bgs):
+        base = k.rstrip('0123456789')
+        if base != k and not any(os.path.exists(os.path.join(img_dir, f'{k}.{e}')) for e in ('png', 'jpg', 'jpeg', 'webp')) \
+                and any(os.path.exists(os.path.join(img_dir, f'{base}.{e}')) for e in ('png', 'jpg', 'jpeg', 'webp')):
+            bgs[k] = bgs[base]
     tl = {k: text_layer(v) for k, v in TEXTS.items()}
     tag = tag_layer()
 
