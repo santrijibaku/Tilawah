@@ -80,7 +80,7 @@ def sumber(h):
     return rapi(h["sumber"].replace("Muttafaq 'alaih", "Muttafaq 'alaih"))
 
 # Video seri urutan kitab yang sudah disetujui (acc) untuk tayang
-DISETUJUI = list(range(36, 51))  # kitab no. 1-15
+DISETUJUI = list(range(36, 56))  # kitab no. 1-20
 
 def file_video(n):
     lengkap = f"out/hadist-{n}-lengkap.mp4"  # versi dengan pembuka 2 tokoh

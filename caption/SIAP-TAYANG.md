@@ -19,3 +19,8 @@ Sudah disetujui (acc). Tayangkan berurutan dari atas.
 | 13 | 13 | Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿 | `out/hadist-48-lengkap.mp4` | `caption/video-48.txt` |
 | 14 | 14 | "Wahai manusia, bertaubatlah!" Nabi ﷺ sendiri 100x sehari 🤲 | `out/hadist-49-lengkap.mp4` | `caption/video-49.txt` |
 | 15 | 15 | Allah lebih gembira dengan taubatmu daripada orang ini 🐪 | `out/hadist-50-lengkap.mp4` | `caption/video-50.txt` |
+| 16 | 16 | Dosa siang, taubat malam. Dosa malam, taubat siang 🌙 | `out/hadist-51-lengkap.mp4` | `caption/video-51.txt` |
+| 17 | 17 | Selama matahari masih terbit dari timur, kesempatan itu ada 🌅 | `out/hadist-52-lengkap.mp4` | `caption/video-52.txt` |
+| 18 | 18 | Kapan pintu taubat tertutup untuk seseorang? ⏳ | `out/hadist-53-lengkap.mp4` | `caption/video-53.txt` |
+| 19 | 19 | Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪 | `out/hadist-54-lengkap.mp4` | `caption/video-54.txt` |
+| 20 | 20 | Membunuh 100 orang, masih bisa bertaubat? 🛤️ | `out/hadist-55-lengkap.mp4` | `caption/video-55.txt` |
