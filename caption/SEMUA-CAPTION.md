@@ -5836,3 +5836,526 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 
 #taubat
 ```
+
+## Video 56: 50 hari tak ada yang menyapanya, karena ia memilih jujur 🤍
+
+### Instagram
+```
+50 hari tak ada yang menyapanya, karena ia memilih jujur 🤍
+
+أَبْشِرْ بِخَيْرِ يَوْمٍ مَرَّ عَلَيْكَ مُنْذُ وَلَدَتْكَ أُمُّكَ
+
+"Bergembiralah dengan hari terbaik yang pernah engkau lalui sejak ibumu melahirkanmu."
+(Ka'b bin Malik radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Kejujuran menyelamatkan Ka'b. Menunda kebaikan membuatnya tertinggal, tetapi ia bersabar dalam taubatnya hingga Allah menerimanya.
+
+Pelajaran:
+✅ Jangan menunda kebaikan
+✅ Kejujuran menyelamatkan
+✅ Bersabar dalam bertaubat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 21
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #kejujuran #kisahsahabat #kaabbinmalik #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+50 hari tak ada yang menyapanya, karena ia memilih jujur 🤍
+
+"Bergembiralah dengan hari terbaik yang pernah engkau lalui sejak ibumu melahirkanmu."
+(Ka'b bin Malik radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Kejujuran menyelamatkan Ka'b. Menunda kebaikan membuatnya tertinggal, tetapi ia bersabar dalam taubatnya hingga Allah menerimanya.
+
+Pelajaran:
+✅ Jangan menunda kebaikan
+✅ Kejujuran menyelamatkan
+✅ Bersabar dalam bertaubat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 21
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #kejujuran #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+50 hari tak ada yang menyapanya, karena ia memilih jujur 🤍
+"Bergembiralah dengan hari terbaik yang pernah engkau lalui sejak ibumu melahirkanmu."
+(Ka'b bin Malik radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 21
+
+✅ Jangan menunda kebaikan
+✅ Kejujuran menyelamatkan
+✅ Bersabar dalam bertaubat
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #kejujuran #kisahsahabat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+50 hari tak ada yang menyapanya, karena ia memilih jujur 🤍 #Shorts
+```
+Deskripsi:
+```
+"Bergembiralah dengan hari terbaik yang pernah engkau lalui sejak ibumu melahirkanmu."
+(Ka'b bin Malik radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 21
+
+Kejujuran menyelamatkan Ka'b. Menunda kebaikan membuatnya tertinggal, tetapi ia bersabar dalam taubatnya hingga Allah menerimanya.
+
+Pelajaran:
+✅ Jangan menunda kebaikan
+✅ Kejujuran menyelamatkan
+✅ Bersabar dalam bertaubat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #kejujuran #kisahsahabat #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+50 hari tak ada yang menyapanya, karena ia memilih jujur 🤍
+
+"Bergembiralah dengan hari terbaik yang pernah engkau lalui sejak ibumu melahirkanmu."
+(Ka'b bin Malik radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 21
+
+✅ Jangan menunda kebaikan
+✅ Kejujuran menyelamatkan
+✅ Bersabar dalam bertaubat
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```
+
+## Video 57: Taubatnya cukup untuk 70 penduduk Madinah 🌙
+
+### Instagram
+```
+Taubatnya cukup untuk 70 penduduk Madinah 🌙
+
+لَقَدْ تَابَتْ تَوْبَةً لَوْ قُسِمَتْ بَيْنَ سَبْعِينَ مِنْ أَهْلِ الْمَدِينَةِ لَوَسِعَتْهُمْ
+
+"Sungguh ia telah bertaubat dengan taubat yang seandainya dibagikan kepada tujuh puluh penduduk Madinah, niscaya mencukupi mereka."
+(Imran bin Hushain radhiyallahu 'anhuma · HR. Muslim)
+
+Taubat yang jujur sangat besar nilainya di sisi Allah. Orang yang telah bertaubat tidak boleh direndahkan.
+
+Pelajaran:
+✅ Taubat yang jujur sangat bernilai
+✅ Jangan merendahkan orang yang bertaubat
+✅ Tetap berbuat baik kepada yang bersalah
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 22
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #taubatnasuha #kisahhadist #rahmatallah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Taubatnya cukup untuk 70 penduduk Madinah 🌙
+
+"Sungguh ia telah bertaubat dengan taubat yang seandainya dibagikan kepada tujuh puluh penduduk Madinah, niscaya mencukupi mereka."
+(Imran bin Hushain radhiyallahu 'anhuma · HR. Muslim)
+
+Taubat yang jujur sangat besar nilainya di sisi Allah. Orang yang telah bertaubat tidak boleh direndahkan.
+
+Pelajaran:
+✅ Taubat yang jujur sangat bernilai
+✅ Jangan merendahkan orang yang bertaubat
+✅ Tetap berbuat baik kepada yang bersalah
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 22
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #taubatnasuha #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Taubatnya cukup untuk 70 penduduk Madinah 🌙
+"Sungguh ia telah bertaubat dengan taubat yang seandainya dibagikan kepada tujuh puluh penduduk Madinah, niscaya mencukupi mereka."
+(Imran bin Hushain radhiyallahu 'anhuma · HR. Muslim)
+📖 Riyadus Shalihin no. 22
+
+✅ Taubat yang jujur sangat bernilai
+✅ Jangan merendahkan orang yang bertaubat
+✅ Tetap berbuat baik kepada yang bersalah
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #taubatnasuha #kisahhadist #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Taubatnya cukup untuk 70 penduduk Madinah 🌙 #Shorts
+```
+Deskripsi:
+```
+"Sungguh ia telah bertaubat dengan taubat yang seandainya dibagikan kepada tujuh puluh penduduk Madinah, niscaya mencukupi mereka."
+(Imran bin Hushain radhiyallahu 'anhuma · HR. Muslim)
+📖 Riyadus Shalihin no. 22
+
+Taubat yang jujur sangat besar nilainya di sisi Allah. Orang yang telah bertaubat tidak boleh direndahkan.
+
+Pelajaran:
+✅ Taubat yang jujur sangat bernilai
+✅ Jangan merendahkan orang yang bertaubat
+✅ Tetap berbuat baik kepada yang bersalah
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #taubatnasuha #kisahhadist #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Taubatnya cukup untuk 70 penduduk Madinah 🌙
+
+"Sungguh ia telah bertaubat dengan taubat yang seandainya dibagikan kepada tujuh puluh penduduk Madinah, niscaya mencukupi mereka."
+(Imran bin Hushain radhiyallahu 'anhuma · HR. Muslim) · Riyadus Shalihin no. 22
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```
+
+## Video 58: Punya satu lembah emas, manusia ingin dua 🪙
+
+### Instagram
+```
+Punya satu lembah emas, manusia ingin dua 🪙
+
+لَوْ أَنَّ لِابْنِ آدَمَ وَادِيًا مِنْ ذَهَبٍ أَحَبَّ أَنْ يَكُونَ لَهُ وَادِيَانِ، وَلَنْ يَمْلَأَ فَاهُ إِلَّا التُّرَابُ، وَيَتُوبُ اللَّهُ عَلَى مَنْ تَابَ
+
+"Seandainya anak Adam memiliki satu lembah emas, ia ingin memiliki dua lembah. Tidak ada yang memenuhi mulutnya kecuali tanah. Dan Allah menerima taubat orang yang bertaubat."
+(Ibnu Abbas dan Anas bin Malik radhiyallahu 'anhum · Muttafaq 'alaih)
+
+Manusia tidak pernah puas dengan harta sampai ajal menjemput. Obatnya adalah bertaubat dan merasa cukup.
+
+Pelajaran:
+✅ Rasa cukup adalah kekayaan
+✅ Ingat kubur sebelum terlambat
+✅ Bertaubat dari cinta dunia
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 23
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #qanaah #cintadunia #ingatmati #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Punya satu lembah emas, manusia ingin dua 🪙
+
+"Seandainya anak Adam memiliki satu lembah emas, ia ingin memiliki dua lembah. Tidak ada yang memenuhi mulutnya kecuali tanah. Dan Allah menerima taubat orang yang bertaubat."
+(Ibnu Abbas dan Anas bin Malik radhiyallahu 'anhum · Muttafaq 'alaih)
+
+Manusia tidak pernah puas dengan harta sampai ajal menjemput. Obatnya adalah bertaubat dan merasa cukup.
+
+Pelajaran:
+✅ Rasa cukup adalah kekayaan
+✅ Ingat kubur sebelum terlambat
+✅ Bertaubat dari cinta dunia
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 23
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #qanaah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Punya satu lembah emas, manusia ingin dua 🪙
+"Seandainya anak Adam memiliki satu lembah emas, ia ingin memiliki dua lembah. Tidak ada yang memenuhi mulutnya kecuali tanah. Dan Allah menerima taubat orang yang bertaubat."
+(Ibnu Abbas dan Anas bin Malik radhiyallahu 'anhum · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 23
+
+✅ Rasa cukup adalah kekayaan
+✅ Ingat kubur sebelum terlambat
+✅ Bertaubat dari cinta dunia
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #qanaah #cintadunia #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Punya satu lembah emas, manusia ingin dua 🪙 #Shorts
+```
+Deskripsi:
+```
+"Seandainya anak Adam memiliki satu lembah emas, ia ingin memiliki dua lembah. Tidak ada yang memenuhi mulutnya kecuali tanah. Dan Allah menerima taubat orang yang bertaubat."
+(Ibnu Abbas dan Anas bin Malik radhiyallahu 'anhum · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 23
+
+Manusia tidak pernah puas dengan harta sampai ajal menjemput. Obatnya adalah bertaubat dan merasa cukup.
+
+Pelajaran:
+✅ Rasa cukup adalah kekayaan
+✅ Ingat kubur sebelum terlambat
+✅ Bertaubat dari cinta dunia
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #qanaah #cintadunia #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Punya satu lembah emas, manusia ingin dua 🪙
+
+"Seandainya anak Adam memiliki satu lembah emas, ia ingin memiliki dua lembah. Tidak ada yang memenuhi mulutnya kecuali tanah. Dan Allah menerima taubat orang yang bertaubat."
+(Ibnu Abbas dan Anas bin Malik radhiyallahu 'anhum · Muttafaq 'alaih) · Riyadus Shalihin no. 23
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```
+
+## Video 59: Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿
+
+### Instagram
+```
+Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿
+
+يَضْحَكُ اللَّهُ إِلَى رَجُلَيْنِ يَقْتُلُ أَحَدُهُمَا الْآخَرَ يَدْخُلَانِ الْجَنَّةَ
+
+"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Islam menghapus dosa sebelumnya. Seburuk apa pun masa lalu, Allah bisa memberi hidayah dan akhir yang baik.
+
+Pelajaran:
+✅ Islam menghapus dosa sebelumnya
+✅ Jangan putus asa dari hidayah
+✅ Akhir hidup yang menentukan
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 24
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #hidayah #husnulkhatimah #janganputusasa #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿
+
+"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Islam menghapus dosa sebelumnya. Seburuk apa pun masa lalu, Allah bisa memberi hidayah dan akhir yang baik.
+
+Pelajaran:
+✅ Islam menghapus dosa sebelumnya
+✅ Jangan putus asa dari hidayah
+✅ Akhir hidup yang menentukan
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 24
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #hidayah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿
+"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 24
+
+✅ Islam menghapus dosa sebelumnya
+✅ Jangan putus asa dari hidayah
+✅ Akhir hidup yang menentukan
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #hidayah #husnulkhatimah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿 #Shorts
+```
+Deskripsi:
+```
+"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 24
+
+Islam menghapus dosa sebelumnya. Seburuk apa pun masa lalu, Allah bisa memberi hidayah dan akhir yang baik.
+
+Pelajaran:
+✅ Islam menghapus dosa sebelumnya
+✅ Jangan putus asa dari hidayah
+✅ Akhir hidup yang menentukan
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #hidayah #husnulkhatimah #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿
+
+"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+(Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 24
+
+✅ Islam menghapus dosa sebelumnya
+✅ Jangan putus asa dari hidayah
+✅ Akhir hidup yang menentukan
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```
+
+## Video 60: Bersuci itu separuh iman. Ini lanjutannya ✨
+
+### Instagram
+```
+Bersuci itu separuh iman. Ini lanjutannya ✨
+
+الطُّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ تَمْلَآنِ مَا بَيْنَ السَّمَاوَاتِ وَالْأَرْضِ، وَالصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ
+
+"Bersuci adalah separuh iman. Alhamdulillah memenuhi timbangan. Subhanallah dan alhamdulillah memenuhi antara langit dan bumi. Shalat adalah cahaya. Sedekah adalah bukti. Sabar adalah sinar."
+(Abu Malik Al-Asy'ari radhiyallahu 'anhu · HR. Muslim)
+
+Amalan-amalan ringan seperti bersuci, dzikir, shalat, sedekah, sabar, dan Al-Qur'an sangat besar nilainya. Setiap hari kita memilih: membebaskan diri dengan ketaatan atau membinasakannya dengan maksiat.
+
+Pelajaran:
+✅ Jaga wudhu dan kebersihan
+✅ Basahi lisan dengan dzikir
+✅ Setiap pagi, bebaskan dirimu dengan taat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 25
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#wudhu #dzikir #shalat #amalanringan #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Bersuci itu separuh iman. Ini lanjutannya ✨
+
+"Bersuci adalah separuh iman. Alhamdulillah memenuhi timbangan. Subhanallah dan alhamdulillah memenuhi antara langit dan bumi. Shalat adalah cahaya. Sedekah adalah bukti. Sabar adalah sinar."
+(Abu Malik Al-Asy'ari radhiyallahu 'anhu · HR. Muslim)
+
+Amalan-amalan ringan seperti bersuci, dzikir, shalat, sedekah, sabar, dan Al-Qur'an sangat besar nilainya. Setiap hari kita memilih: membebaskan diri dengan ketaatan atau membinasakannya dengan maksiat.
+
+Pelajaran:
+✅ Jaga wudhu dan kebersihan
+✅ Basahi lisan dengan dzikir
+✅ Setiap pagi, bebaskan dirimu dengan taat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 25
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#wudhu #dzikir #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Bersuci itu separuh iman. Ini lanjutannya ✨
+"Bersuci adalah separuh iman. Alhamdulillah memenuhi timbangan. Subhanallah dan alhamdulillah memenuhi antara langit dan bumi. Shalat adalah cahaya. Sedekah adalah bukti. Sabar adalah sinar."
+(Abu Malik Al-Asy'ari radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 25
+
+✅ Jaga wudhu dan kebersihan
+✅ Basahi lisan dengan dzikir
+✅ Setiap pagi, bebaskan dirimu dengan taat
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#wudhu #dzikir #shalat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Bersuci itu separuh iman. Ini lanjutannya ✨ #Shorts
+```
+Deskripsi:
+```
+"Bersuci adalah separuh iman. Alhamdulillah memenuhi timbangan. Subhanallah dan alhamdulillah memenuhi antara langit dan bumi. Shalat adalah cahaya. Sedekah adalah bukti. Sabar adalah sinar."
+(Abu Malik Al-Asy'ari radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 25
+
+Amalan-amalan ringan seperti bersuci, dzikir, shalat, sedekah, sabar, dan Al-Qur'an sangat besar nilainya. Setiap hari kita memilih: membebaskan diri dengan ketaatan atau membinasakannya dengan maksiat.
+
+Pelajaran:
+✅ Jaga wudhu dan kebersihan
+✅ Basahi lisan dengan dzikir
+✅ Setiap pagi, bebaskan dirimu dengan taat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #wudhu #dzikir #shalat #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Bersuci itu separuh iman. Ini lanjutannya ✨
+
+"Bersuci adalah separuh iman. Alhamdulillah memenuhi timbangan. Subhanallah dan alhamdulillah memenuhi antara langit dan bumi. Shalat adalah cahaya. Sedekah adalah bukti. Sabar adalah sinar."
+(Abu Malik Al-Asy'ari radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 25
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#wudhu
+```

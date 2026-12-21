@@ -1,0 +1,90 @@
+{
+  "nomor": 57,
+  "bab_file": 0,
+  "bab_singkat": "Bab Taubat",
+  "id_dataset": 22,
+  "perawi": "Imran bin Hushain radhiyallahu 'anhuma",
+  "sumber": "HR. Muslim",
+  "terjemah_id": "Dari Abu Nujaid Imran bin Al-Hushain Al-Khuza'i radhiyallahu 'anhuma, bahwa seorang wanita dari Juhainah datang kepada Rasulullah ﷺ dalam keadaan hamil karena zina. Ia berkata: \"Wahai Rasulullah, aku telah melanggar had, maka tegakkanlah atasku.\" Nabi ﷺ memanggil walinya dan bersabda: \"Perlakukan ia dengan baik. Jika ia telah melahirkan, bawalah ia kepadaku.\" Wali itu pun melakukannya. Lalu Nabi ﷺ memerintahkan, maka pakaiannya diikat erat, kemudian had ditegakkan atasnya. Lalu beliau menshalatkannya. Umar berkata: \"Engkau menshalatkannya, wahai Rasulullah, padahal ia telah berzina?\" Beliau bersabda: \"Sungguh ia telah bertaubat dengan taubat yang seandainya dibagikan kepada tujuh puluh penduduk Madinah, niscaya mencukupi mereka. Adakah engkau dapati yang lebih utama daripada ia menyerahkan dirinya karena Allah 'Azza wa Jalla?\" (HR. Muslim)",
+  "makna": "Taubat yang jujur sangat besar nilainya di sisi Allah. Orang yang telah bertaubat tidak boleh direndahkan.",
+  "sabda_arab": "لَقَدْ تَابَتْ تَوْبَةً لَوْ قُسِمَتْ بَيْنَ سَبْعِينَ مِنْ أَهْلِ الْمَدِينَةِ لَوَسِعَتْهُمْ",
+  "sabda_arti": "\"Sungguh ia telah bertaubat dengan taubat yang seandainya dibagikan kepada tujuh puluh penduduk Madinah, niscaya mencukupi mereka.\"",
+  "sabda_penutup": "لَوَسِعَتْهُمْ",
+  "pelajaran": [
+    "Taubat yang jujur sangat bernilai",
+    "Jangan merendahkan orang yang bertaubat",
+    "Tetap berbuat baik kepada yang bersalah"
+  ],
+  "kisah": {
+    "ada": true,
+    "catatan": "Seluruh kisah dari teks hadist. Pelaksanaan had tidak digambarkan, hanya label. Rasulullah ﷺ hanya cahaya. Tokoh tanpa wajah."
+  },
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_wanita_datang",
+      "latar_per_kalimat": [
+        "iso_wanita_datang",
+        "iso_umar_tanya"
+      ],
+      "kalimat": [
+        "Ia datang *sendiri* mengakui dosanya.",
+        "Taubatnya membuat *Umar* bertanya-tanya."
+      ],
+      "badge": "KISAH DALAM HADIST"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_wanita_datang",
+      "latar_per_kalimat": [
+        "iso_wanita_datang",
+        "iso_wanita_had",
+        "iso_wanita_wali",
+        "iso_wanita_sunyi",
+        "iso_jenazah",
+        "iso_umar_tanya"
+      ],
+      "kalimat": [
+        "Imran bin Hushain meriwayatkan, seorang wanita dari *Juhainah* datang kepada Rasulullah ﷺ dalam keadaan hamil karena zina.",
+        "Ia berkata: wahai Rasulullah, aku telah melanggar had, *tegakkanlah atasku.*",
+        "Rasulullah ﷺ memanggil walinya: *perlakukan ia dengan baik.* Setelah melahirkan, bawa ia kemari.",
+        "Setelah ia melahirkan, had pun *ditegakkan* atasnya.",
+        "Lalu Rasulullah ﷺ *menshalatkan* jenazahnya.",
+        "Umar bertanya: engkau menshalatkannya, padahal ia *berzina?*"
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_majelis_nur",
+      "latar_per_kalimat": [
+        "iso_majelis_nur",
+        "iso_taubat_70",
+        "iso_taubat_70"
+      ],
+      "kalimat": [
+        "Rasulullah ﷺ *menjawab:*",
+        "\"Ia telah bertaubat dengan taubat yang, seandainya dibagikan kepada *tujuh puluh* penduduk Madinah,\"",
+        "\"niscaya *mencukupi* mereka.\""
+      ],
+      "badge": "HR. Muslim",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 1
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_taubat_70",
+      "latar_per_kalimat": [
+        "iso_taubat_70",
+        "iso_jenazah",
+        "iso_wanita_wali"
+      ],
+      "kalimat": [
+        "Taubat yang jujur, *sangat besar* nilainya.",
+        "Jangan *merendahkan* orang yang telah bertaubat.",
+        "Tetap *berbuat baik* kepada yang bersalah."
+      ],
+      "badge": "Riyadus Shalihin No. 22",
+      "label_kartu": "DARI SATU KISAH"
+    }
+  ]
+}

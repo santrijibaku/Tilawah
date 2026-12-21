@@ -1,0 +1,96 @@
+{
+  "nomor": 56,
+  "bab_file": 0,
+  "bab_singkat": "Bab Taubat",
+  "id_dataset": 21,
+  "perawi": "Ka'b bin Malik radhiyallahu 'anhu",
+  "sumber": "Muttafaq 'alaih",
+  "terjemah_id": "Ka'b bin Malik radhiyallahu 'anhu menceritakan kisahnya ketika tertinggal dari Rasulullah ﷺ dalam Perang Tabuk (ringkasan). Ia tidak pernah sekuat dan selapang itu, bahkan memiliki dua tunggangan, tetapi terus menunda persiapan hingga pasukan berangkat jauh. Ketika Rasulullah ﷺ kembali, lebih dari delapan puluh orang yang tertinggal datang menyampaikan alasan dan bersumpah. Ka'b memilih berkata jujur bahwa ia tidak punya alasan. Rasulullah ﷺ bersabda: \"Adapun orang ini, ia telah jujur. Berdirilah sampai Allah memutuskan perkaramu.\" Kaum muslimin dilarang berbicara dengannya selama lima puluh hari, hingga bumi terasa sempit baginya. Pada pagi hari kelima puluh, terdengar seruan dari atas bukit Sal': \"Wahai Ka'b bin Malik, bergembiralah!\" Ia pun sujud. Ketika ia menemui Rasulullah ﷺ, wajah beliau bersinar karena gembira, dan beliau bersabda: \"Bergembiralah dengan hari terbaik yang pernah engkau lalui sejak ibumu melahirkanmu.\" (Muttafaq 'alaih)",
+  "makna": "Kejujuran menyelamatkan Ka'b. Menunda kebaikan membuatnya tertinggal, tetapi ia bersabar dalam taubatnya hingga Allah menerimanya.",
+  "sabda_arab": "أَبْشِرْ بِخَيْرِ يَوْمٍ مَرَّ عَلَيْكَ مُنْذُ وَلَدَتْكَ أُمُّكَ",
+  "sabda_arti": "\"Bergembiralah dengan hari terbaik yang pernah engkau lalui sejak ibumu melahirkanmu.\"",
+  "sabda_penutup": "مُنْذُ وَلَدَتْكَ أُمُّكَ",
+  "pelajaran": [
+    "Jangan menunda kebaikan",
+    "Kejujuran menyelamatkan",
+    "Bersabar dalam bertaubat"
+  ],
+  "kisah": {
+    "ada": true,
+    "catatan": "Ringkasan dari teks hadist yang sangat panjang (Perang Tabuk). Rasulullah ﷺ hanya sebagai cahaya. Tokoh tanpa wajah."
+  },
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_kaab_didiamkan",
+      "latar_per_kalimat": [
+        "iso_kaab_didiamkan",
+        "iso_kaab_atap"
+      ],
+      "kalimat": [
+        "Lima puluh hari, *tak seorang pun* mau menyapanya.",
+        "Semua karena ia memilih *jujur.*"
+      ],
+      "badge": "KISAH DALAM HADIST"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_kaab_tabuk",
+      "latar_per_kalimat": [
+        "iso_kaab_tabuk",
+        "iso_kaab_tunda",
+        "iso_kaab_tertinggal",
+        "iso_kaab_alasan",
+        "iso_kaab_jujur",
+        "iso_kaab_tunggu",
+        "iso_kaab_didiamkan",
+        "iso_kaab_atap",
+        "iso_kaab_kabar"
+      ],
+      "kalimat": [
+        "Ka'b bin Malik bercerita tentang *Perang Tabuk*: jalan jauh, di musim panas terik.",
+        "Ia sedang kuat, punya *dua tunggangan.* Tapi ia terus berkata: *nanti saja.*",
+        "Sampai pasukan berangkat jauh, dan ia *tertinggal.*",
+        "Saat Rasulullah ﷺ pulang, lebih dari *delapan puluh orang* datang membawa alasan.",
+        "Ka'b memilih *jujur*: demi Allah, aku tidak punya alasan.",
+        "Rasulullah ﷺ bersabda: orang ini *telah jujur.* Tunggulah keputusan Allah.",
+        "Lalu *lima puluh hari*, kaum muslimin tidak berbicara dengannya.",
+        "Bumi terasa *sempit*, padahal begitu luas.",
+        "Di pagi hari kelima puluh, terdengar seruan: *wahai Ka'b, bergembiralah!* Allah menerima taubatnya."
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_kaab_gembira",
+      "latar_per_kalimat": [
+        "iso_kaab_gembira",
+        "iso_kaab_gembira",
+        "iso_kaab_gembira"
+      ],
+      "kalimat": [
+        "Wajah Rasulullah ﷺ *bersinar*, beliau bersabda:",
+        "\"*Bergembiralah* dengan hari terbaik yang pernah kamu lalui,\"",
+        "\"sejak ibumu *melahirkanmu.*\""
+      ],
+      "badge": "Muttafaq 'alaih",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 1
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_kaab_tunda",
+      "latar_per_kalimat": [
+        "iso_kaab_tunda",
+        "iso_kaab_jujur",
+        "iso_kaab_kabar"
+      ],
+      "kalimat": [
+        "Jangan *menunda* kebaikan.",
+        "Kejujuran itu *menyelamatkan.*",
+        "Bersabarlah dalam *bertaubat.*"
+      ],
+      "badge": "Riyadus Shalihin No. 21",
+      "label_kartu": "DARI SATU KISAH"
+    }
+  ]
+}

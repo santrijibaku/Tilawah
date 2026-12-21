@@ -62,6 +62,11 @@ TOPIK = {
     53: ("Kapan pintu taubat tertutup untuk seseorang? ⏳", ["taubat", "ajal", "sakaratulmaut", "janganmenunda"]),
     54: ("Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪", ["taubat", "pintutaubat", "cintaorangsaleh", "menuntutilmu"]),
     55: ("Membunuh 100 orang, masih bisa bertaubat? 🛤️", ["taubat", "kisahhadist", "lingkunganbaik", "rahmatallah"]),
+    56: ("50 hari tak ada yang menyapanya, karena ia memilih jujur 🤍", ["taubat", "kejujuran", "kisahsahabat", "kaabbinmalik"]),
+    57: ("Taubatnya cukup untuk 70 penduduk Madinah 🌙", ["taubat", "taubatnasuha", "kisahhadist", "rahmatallah"]),
+    58: ("Punya satu lembah emas, manusia ingin dua 🪙", ["taubat", "qanaah", "cintadunia", "ingatmati"]),
+    59: ("Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿", ["taubat", "hidayah", "husnulkhatimah", "janganputusasa"]),
+    60: ("Bersuci itu separuh iman. Ini lanjutannya ✨", ["wudhu", "dzikir", "shalat", "amalanringan"]),
 }
 UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
         "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]
