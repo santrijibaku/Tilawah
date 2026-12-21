@@ -153,4 +153,12 @@ for i, n in enumerate(DISETUJUI, 1):
     siap.append(f"| {i} | {per_nomor[n]['nomor_kitab']} | {TOPIK[n][0]} | `{file_video(n)}` | `caption/video-{n:02d}.txt` |")
 with open(f"{ROOT}/caption/SIAP-TAYANG.md", "w", encoding="utf-8") as f:
     f.write("\n".join(siap) + "\n")
+# daftar upload (dibaca sesi/tugas lain): urut sesuai kitab, mulai dari niat
+urutan = [{"urutan": i, "no_kitab": per_nomor[n]["nomor_kitab"], "video": n, "judul": TOPIK[n][0],
+           "file_video": file_video(n), "caption": f"caption/video-{n:02d}.txt",
+           "bagian_caption": f"caption/SEMUA-CAPTION.md#video-{n}"} for i, n in enumerate(DISETUJUI, 1)]
+with open(f"{ROOT}/caption/URUTAN-UPLOAD.json", "w", encoding="utf-8") as f:
+    json.dump({"seri": "Riyadus Shalihin, urut kitab (mulai no. 1: niat)",
+               "aturan": "Unggah berurutan dari urutan 1. Hanya video di daftar ini yang sudah disetujui. Video 1-35 (urutan lama) tidak dipakai.",
+               "video": urutan}, f, ensure_ascii=False, indent=2)
 print(f"{len(data)} video selesai")
