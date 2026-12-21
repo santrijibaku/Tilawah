@@ -24,3 +24,8 @@ Sudah disetujui (acc). Tayangkan berurutan dari atas.
 | 18 | 18 | Kapan pintu taubat tertutup untuk seseorang? ⏳ | `out/hadist-53-lengkap.mp4` | `caption/video-53.txt` |
 | 19 | 19 | Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪 | `out/hadist-54-lengkap.mp4` | `caption/video-54.txt` |
 | 20 | 20 | Membunuh 100 orang, masih bisa bertaubat? 🛤️ | `out/hadist-55-lengkap.mp4` | `caption/video-55.txt` |
+| 21 | 21 | 50 hari tak ada yang menyapanya, karena ia memilih jujur 🤍 | `out/hadist-56-lengkap.mp4` | `caption/video-56.txt` |
+| 22 | 22 | Taubatnya cukup untuk 70 penduduk Madinah 🌙 | `out/hadist-57-lengkap.mp4` | `caption/video-57.txt` |
+| 23 | 23 | Punya satu lembah emas, manusia ingin dua 🪙 | `out/hadist-58-lengkap.mp4` | `caption/video-58.txt` |
+| 24 | 24 | Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿 | `out/hadist-59-lengkap.mp4` | `caption/video-59.txt` |
+| 25 | 25 | Bersuci itu separuh iman. Ini lanjutannya ✨ | `out/hadist-60-lengkap.mp4` | `caption/video-60.txt` |
