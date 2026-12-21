@@ -7,7 +7,7 @@ import {
   AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Jubah, Gelas, Pancuran, TiangJamrah, Sufrah, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 import {latarKiblat} from './ilustrasi-kiblat';
-import {latarLukis} from './ilustrasi-lukis';
+import {GayaKonteks, latarLukis} from './ilustrasi-lukis';
 import {adaSinematik, LapisanSinematik, pakaiSentuhan, SentuhanSinematik} from './AsbabSinematik';
 
 // Bila part memakai gambar sinematik, latar adegan diganti lapisan sinematik (teks & kartu tetap)
@@ -67,7 +67,7 @@ type Kisah = {
 };
 
 // kisah = "<surah>-<ayat>", misalnya "2-144"; part = 1, 2, 3
-export type AsbabKisahProps = {kisah: string; part: number};
+export type AsbabKisahProps = {kisah: string; part: number; gaya?: string};
 export const asbabKisahDefaults: AsbabKisahProps = {kisah: '2-144', part: 1};
 
 const ambilKisah = (kisah: string): Kisah => ((KISAH as Record<string, unknown>)[kisah] ?? KISAH['2-144']) as Kisah;
@@ -1236,11 +1236,12 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part; data: Kisah}> = ({a, p, data}) =>
 
 /* ---------- Komposisi utama ---------- */
 
-export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part}) => {
+export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya}) => {
   const data = ambilKisah(kisah);
   const p = ambil(kisah, part);
   const sinematik = adaSinematik(kisah, part);
   return (
+    <GayaKonteks.Provider value={gaya ?? '3d'}>
     <ModeSinematik.Provider value={sinematik}>
     <ModeSentuhan.Provider value={!sinematik && pakaiSentuhan(kisah)}>
     <AbsoluteFill style={{background: '#140F0B'}}>
@@ -1263,5 +1264,6 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part}) => {
     </AbsoluteFill>
     </ModeSentuhan.Provider>
     </ModeSinematik.Provider>
+    </GayaKonteks.Provider>
   );
 };

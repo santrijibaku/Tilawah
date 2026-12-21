@@ -1446,10 +1446,13 @@ const RAGAM: Record<string, (d: number, r?: boolean) => React.ReactNode> = {
 };
 
 // Gaya lukis-3D: daftar gambar AI ('lukis3d:a,b,c'); tiap shot kamera (+-5 dtk) ganti gambar berikutnya
+// gaya gambar: '3d' (render 3D asli) atau 'lukis' (versi lukisan halus dari gambar yang sama, awalan 3dl-)
+export const GayaKonteks = React.createContext<string>('3d');
 const Lukis3D: React.FC<{daftar: string[]; durasi: number; redup?: boolean}> = ({daftar, durasi, redup}) => {
   const kam = React.useContext(KameraKonteks);
+  const awalan = React.useContext(GayaKonteks) === 'lukis' ? '3dl' : '3d';
   const i = (kam?.ke ?? 0) % daftar.length;
-  return <Panggung key={i} latar={`3d-${daftar[i]}`} durasi={durasi} redup={redup} zoom={[1, 1]} geser={[0, 0]} gelapBawah={0.7} />;
+  return <Panggung key={i} latar={`${awalan}-${daftar[i]}`} durasi={durasi} redup={redup} zoom={[1, 1]} geser={[0, 0]} gelapBawah={0.7} />;
 };
 
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
