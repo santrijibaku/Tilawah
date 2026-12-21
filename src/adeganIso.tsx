@@ -1241,7 +1241,7 @@ export const latarIso = (latar: string, durasi: number): React.ReactNode | null 
         figur={[{x: 40, y: 70, pose: 'duduk', warna: '#4E5B7A'}]} lampu={[[-170, -140, 0]]} cahayaDoa={[[30, -5]]}
         label={[{x: 30, y: -5, z: 40, isi: "AL-QUR'AN", jenis: 'emas', mulai: 6, tinggi: 200}, {x: 30, y: -5, z: 40, isi: 'HUJJAH: UNTUKMU ATAU ATASMU', mulai: fr(0.4), tinggi: 290}]} />;
     case 'iso_pagi':
-      return <Kota durasi={durasi} waktu="fajar" matahari="timur" ikut={{zoom: 1.3, tilt: 0.3}} jalan={[0, 1300]}
+      return <Kota durasi={durasi} waktu="fajar" matahari="timur" ikut={{zoom: 1.3, tilt: 0.3}} jalan={[0, 480]}
         figur={WARGA_MADINAH.slice(0, 8).map(([x, y, i]) => ({x, y, warna: ['#6B5A3A', '#4E5B7A', '#5C6B3A', '#7A4A4A'][i % 4], langkah: true, balik: i % 2 === 0}))}
         label={[{x: 0, y: 0, isi: 'SETIAP PAGI', ikutJalan: true, mulai: 6, tinggi: 150}, {x: 0, y: 0, isi: 'MEMBEBASKAN ATAU MEMBINASAKAN DIRI', jenis: 'emas', ikutJalan: true, mulai: fr(0.4), tinggi: 270}]} />;
     default:
