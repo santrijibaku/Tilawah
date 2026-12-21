@@ -1,5 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, Loop, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {FilterKedalaman, KameraKonteks} from './kamera';
 import infoMajelis from '../public/latar-ai/majelis/info.json';
 import infoBerbalik from '../public/latar-ai/berbalik/info.json';
 import infoShalat1 from '../public/latar-ai/shalat-1/info.json';
@@ -106,10 +107,15 @@ const Panggung: React.FC<{
   const f = useCurrentFrame();
   const z = interpolate(f, [0, Math.max(1, durasi)], zoom, {...klem, easing: Easing.inOut(Easing.quad)});
   const x = interpolate(f, [0, Math.max(1, durasi)], geser, klem);
+  const kam = React.useContext(KameraKonteks);
+  const idFilter = `kedalaman-${React.useId().replace(/[^a-zA-Z0-9]/g, '')}`;
   return (
     <AbsoluteFill style={{overflow: 'hidden', backgroundColor: '#120d08'}}>
       <AbsoluteFill style={{transform: `translateX(${x}px) scale(${z})`, transformOrigin: titik}}>
-        {LATAR_GERAK[latar] ? <LatarGerak latar={latar} frame={LATAR_GERAK[latar]} /> : <Img src={staticFile(`latar-ai/${latar}.png`)} style={gayaLatar} />}
+        {kam ? <FilterKedalaman id={idFilter} latar={latar} kam={kam} /> : null}
+        <div style={{position: 'absolute', inset: 0, filter: kam ? `url(#${idFilter})` : undefined}}>
+          {LATAR_GERAK[latar] ? <LatarGerak latar={latar} frame={LATAR_GERAK[latar]} /> : <Img src={staticFile(`latar-ai/${latar}.png`)} style={gayaLatar} />}
+        </div>
         {children}
       </AbsoluteFill>
       {/* gelap di bawah agar teks kalimat terbaca */}

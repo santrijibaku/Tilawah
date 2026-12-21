@@ -1,5 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, random, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {DaunDepan, Kamera, KameraKonteks, SinarMatahari} from './kamera';
 import shots089p3 from './data/sinematik/2-089-3.json';
 import shots097p2 from './data/sinematik/2-097-2.json';
 import shots097p3 from './data/sinematik/2-097-3.json';
@@ -159,9 +160,30 @@ export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; childr
   else { s = 1.1 + 0.06 * t; rz = -1.4 + 2.8 * t; }                        // putar pelan + dorong
   x += 4 * Math.sin(f / 23); y += 3 * Math.sin(f / 31 + 1); // goyang kamera tangan
   const masuk = interpolate(f, [0, LEBUR + 4], [1.05, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  // parallax 2.5D searah gerak kamera: bagian dekat & jauh bergeser berlawanan terhadap tokoh
+  const u = 2 * t - 1;
+  const px = jenis === 4 ? -u : jenis === 5 ? u : jenis === 6 ? 0.5 * u : 0.25 * Math.sin(f / 70);
+  const py = jenis === 0 ? 0.8 * u : jenis === 1 ? -0.8 * u : jenis === 2 ? u : jenis === 3 ? -u : 0.3 * u;
+  // fokus kamera: latar jauh pelan-pelan kabur, perhatian tertuju ke tokoh
+  const kabur = interpolate(f, [0, Math.min(durasi * 0.45, 90)], [0.3, 2.4], {extrapolateRight: 'clamp'});
+  const kam: Kamera = {px, py, kabur};
+  // potong shot di tengah adegan panjang: dari lebar ke lebih dekat (punch-in), dengan kilat lembut
+  const potong = durasi > 210 ? Math.round(durasi * 0.52) : Infinity;
+  const dekat = f >= potong ? 1.2 : 1;
+  const kilat = f >= potong ? interpolate(f - potong, [0, 7], [0.22, 0], {extrapolateRight: 'clamp'}) : 0;
+  const luar = /pasar|kampung|pinggir|kebun|oasis|sumur|gang|warga|debat|datang|jalan|madinah_pagi|najran|halaman/.test(latar ?? '');
+  const malam = /malam|bintang|kemah|atap/.test(latar ?? '');
+  const acak = random(`daun-${latar}`);
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
-      <AbsoluteFill style={{transform: `perspective(1800px) translate(${x}px, ${y}px) rotateX(${rx}deg) rotate(${rz}deg) scale(${s * masuk})`}}>{children}</AbsoluteFill>
+      <KameraKonteks.Provider value={kam}>
+        <AbsoluteFill style={{transformOrigin: '50% 60%', transform: `scale(${dekat})`}}>
+          <AbsoluteFill style={{transform: `perspective(1800px) translate(${x}px, ${y}px) rotateX(${rx}deg) rotate(${rz}deg) scale(${s * masuk})`}}>{children}</AbsoluteFill>
+        </AbsoluteFill>
+      </KameraKonteks.Provider>
+      {!malam && luar ? <SinarMatahari sisi={acak < 0.5 ? 'kiri' : 'kanan'} durasi={durasi} /> : null}
+      {luar && acak > 0.3 ? <DaunDepan kam={kam} sisi={acak < 0.65 ? 'kiri' : 'kanan'} durasi={durasi} /> : null}
+      {kilat > 0 ? <AbsoluteFill style={{backgroundColor: '#FFF4DE', opacity: kilat}} /> : null}
       <Bocor durasi={durasi} />
       {efekLatar(latar).map((e) => <Partikel key={e} jenis={e} durasi={durasi} />)}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)'}} />
