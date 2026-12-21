@@ -41,8 +41,19 @@ const DEBAT: Lembar = {folder: 'berdebat', info: infoBerdebat};
 const WARNA_PAKAIAN = [
   undefined,
   'sepia(0.55) hue-rotate(-12deg) saturate(1.3) brightness(0.78)', // jubah cokelat muda, selendang kemerahan
-  'hue-rotate(160deg) saturate(0.45) brightness(0.88)', // jubah abu kebiruan, selendang zaitun
+  'sepia(0.45) hue-rotate(28deg) saturate(0.85) brightness(0.82)', // jubah zaitun (bukan biru: biru khusus Yahudi)
 ];
+
+// Warna pakaian tetap per kelompok, supaya tiap kelompok konsisten di semua adegan:
+// - Yahudi Madinah: biru tua + selendang abu (lembar berdebat/0, apa adanya)
+// - Nasrani Najran: merah marun gelap bersulam
+// - Muslim/sahabat/warga Madinah: putih-krem & cokelat tanah, TIDAK biru
+const WARNA_TETAP: Record<string, string> = {
+  'berbisik/0': 'grayscale(0.6) sepia(0.8) saturate(1.4) brightness(0.88)', // warga berbisik: biru -> cokelat zaitun
+  'berbisik/4': 'grayscale(0.6) sepia(0.8) saturate(1.4) brightness(0.88)', // warga berdiri: biru -> cokelat zaitun
+  'najran/4': 'hue-rotate(-28deg) saturate(1.05) brightness(0.72)', // anggota Najran: oranye -> marun
+};
+const warnaTetap = (g: Gambar) => WARNA_TETAP[`${g.l.folder}/${g.i}`];
 const JALAN: Lembar = {folder: 'jalan-v2', info: infoJalan as Info[], siklus: {perGambar: 1.25, maju: 13.1}};
 const JALAN_TUA: Lembar = {folder: 'jalan-tua', info: infoJalanTua};
 // Warga pasar: 0 bicara (hadap kanan), 1 mendengar (hadap kiri), 2 pedagang kurma, 3 pembawa kendi (hadap kiri), 4 tua bertongkat
@@ -192,8 +203,14 @@ const TokohUrutan: React.FC<{
     >
       <BayanganTanah x={x + geserBayang} y={y} lebar={420 * skala} />
       <div style={{position: 'absolute', inset: 0, filter: warna}}>
-        {k > 0 && p < 1 ? lapis(<Sprite g={urutan[k - 1].g} x={x} y={y} skala={skala} jangkar={jangkar} cermin={cermin} opacity={opLama} />, sxLama, syLama) : null}
-        {lapis(<Sprite g={sekarang.g} x={x} y={y} skala={skala} jangkar={jangkar} opacity={k === 0 ? 1 : opBaru} cermin={cermin} />, k === 0 ? 1 : sxBaru, k === 0 ? 1 : syBaru)}
+        {k > 0 && p < 1 ? (
+          <div style={{position: 'absolute', inset: 0, filter: warna ? undefined : warnaTetap(urutan[k - 1].g)}}>
+            {lapis(<Sprite g={urutan[k - 1].g} x={x} y={y} skala={skala} jangkar={jangkar} cermin={cermin} opacity={opLama} />, sxLama, syLama)}
+          </div>
+        ) : null}
+        <div style={{position: 'absolute', inset: 0, filter: warna ? undefined : warnaTetap(sekarang.g)}}>
+          {lapis(<Sprite g={sekarang.g} x={x} y={y} skala={skala} jangkar={jangkar} opacity={k === 0 ? 1 : opBaru} cermin={cermin} />, k === 0 ? 1 : sxBaru, k === 0 ? 1 : syBaru)}
+        </div>
       </div>
     </div>
   );
@@ -857,25 +874,61 @@ const AdeganNajranTiba: React.FC<{durasi: number; redup?: boolean}> = ({durasi, 
 );
 
 // Perdebatan di hadapan Nabi ﷺ (cahaya di tengah belakang): Yahudi di kiri, Najran di kanan
-const AdeganDebatNajran: React.FC<{durasi: number; redup?: boolean; giliran: 'keduanya' | 'yahudi' | 'nasrani'}> = ({durasi, redup, giliran}) => {
+const AdeganDebatNajran: React.FC<{
+  durasi: number; redup?: boolean; giliran: 'keduanya' | 'yahudi' | 'nasrani'; latar?: string; dekat?: boolean;
+}> = ({durasi, redup, giliran, latar = 'masjid-luar', dekat}) => {
   const f = useCurrentFrame();
   const putaran = 54;
   const yahudiBicara = giliran === 'yahudi' || (giliran === 'keduanya' && Math.floor(f / putaran) % 2 === 0);
   const nasraniBicara = giliran === 'nasrani' || (giliran === 'keduanya' && !yahudiBicara);
+  // langkah kecil: pembicara maju sedikit saat gilirannya, mundur saat mendengarkan
+  const halus = (t: number) => Easing.inOut(Easing.cubic)(Math.min(1, Math.max(0, t)));
+  const maju = (bicara: boolean) => {
+    if (giliran !== 'keduanya') return bicara ? halus(f / 18) : 0;
+    const t = (f % putaran) / 14;
+    return Math.floor(f / putaran) === 0 && !bicara ? 0 : bicara ? halus(t) : 1 - halus(t);
+  };
+  // orang Najran (baju merah): berbicara (0) dengan sesekali menautkan tangan (3); saat mendengarkan sebaliknya
   const urutNajran: {g: Gambar; mulai: number}[] = [];
   if (giliran === 'keduanya') {
     for (let t = 0; t < durasi + putaran; t += putaran * 2) {
       urutNajran.push({g: {l: NAJRAN, i: 3}, mulai: t});
       urutNajran.push({g: {l: NAJRAN, i: 0}, mulai: t + putaran});
     }
-  } else urutNajran.push({g: {l: NAJRAN, i: giliran === 'nasrani' ? 0 : 3}, mulai: 0});
+  } else if (giliran === 'nasrani') {
+    for (let t = 0; t < durasi + 120; t += 110) {
+      urutNajran.push({g: {l: NAJRAN, i: 0}, mulai: t});
+      urutNajran.push({g: {l: NAJRAN, i: 3}, mulai: t + 82});
+    }
+  } else {
+    for (let t = 0; t < durasi + 140; t += 130) {
+      urutNajran.push({g: {l: NAJRAN, i: 3}, mulai: t});
+      urutNajran.push({g: {l: NAJRAN, i: 0}, mulai: t + 100}); // ingin menyela
+    }
+  }
+  // pengamat kiri (baju biru) sesekali berbisik ke temannya
+  const urutBisik: {g: Gambar; mulai: number}[] = [];
+  for (let t = 0; t < durasi + 150; t += 140) {
+    urutBisik.push({g: {l: BISIK, i: 4}, mulai: t});
+    urutBisik.push({g: {l: BISIK, i: 0}, mulai: t + 70});
+  }
+  const xYahudi = 300 + 26 * maju(yahudiBicara);
+  const xNasrani = 790 - 26 * maju(nasraniBicara);
   return (
-    <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.02, 1.08]} titik="50% 60%">
+    <Panggung
+      latar={latar} durasi={durasi} redup={redup}
+      // dekat: kamera mendekat ke tokoh yang sedang berbicara
+      zoom={dekat ? [1.38, 1.46] : [1.02, 1.08]} geser={dekat ? [0, 0] : [-14, 14]}
+      titik={dekat ? (giliran === 'yahudi' ? '24% 66%' : '76% 66%') : '50% 60%'}
+    >
       <HadirNabi x={540} tanah={1105} duduk kuat={0.85} />
-      <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={110} y={1200} skala={0.42} jangkar="tengah" tunda={13} />
-      <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={985} y={1200} skala={0.42} jangkar="tengah" tunda={29} />
-      <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={300} y={1240} skala={0.48} jangkar="tengah" cermin bicara={yahudiBicara} />
-      <TokohUrutan urutan={urutNajran} x={790} y={1240} skala={0.48} jangkar="tengah" bicara={nasraniBicara} />
+      {/* rombongan di belakang: dua orang Najran (satu memegang dada), dua pengamat berbisik */}
+      <TokohUrutan urutan={[{g: {l: NAJRAN, i: 4}, mulai: 0}]} x={905} y={1180} skala={0.38} jangkar="tengah" tunda={41} goyang={0.6} />
+      <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={185} y={1195} skala={0.41} jangkar="tengah" tunda={13} goyang={0.6} bicara={f % 140 > 75 && f % 140 < 125} />
+      <TokohUrutan urutan={urutBisik} x={70} y={1205} skala={0.42} jangkar="tengah" tunda={5} pudar={10} />
+      <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={1000} y={1200} skala={0.42} jangkar="tengah" tunda={29} goyang={0.55} />
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={xYahudi} y={1240} skala={0.48} jangkar="tengah" cermin bicara={yahudiBicara} goyang={yahudiBicara ? 0.5 : 0.3} />
+      <TokohUrutan urutan={urutNajran} x={xNasrani} y={1240} skala={0.48} jangkar="tengah" bicara={nasraniBicara} pudar={10} goyang={nasraniBicara ? 0.5 : 0.3} />
       <Butiran jumlah={16} atas={600} bawah={1250} warna="#FFEBC0" />
     </Panggung>
   );
@@ -1412,6 +1465,12 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganDebatNajran durasi={durasi} redup={redup} giliran="yahudi" />;
     case 'lukis_debat_nasrani':
       return <AdeganDebatNajran durasi={durasi} redup={redup} giliran="nasrani" />;
+    case 'lukis_debat_pohon':
+      return <AdeganDebatNajran durasi={durasi} redup={redup} giliran="keduanya" latar="halaman-pohon" />;
+    case 'lukis_debat_yahudi_dekat':
+      return <AdeganDebatNajran durasi={durasi} redup={redup} giliran="yahudi" latar="halaman-pohon" dekat />;
+    case 'lukis_debat_nasrani_dekat':
+      return <AdeganDebatNajran durasi={durasi} redup={redup} giliran="nasrani" latar="halaman-pohon" dekat />;
     case 'lukis_kabar_dibawa':
       return <AdeganKabarDibawa durasi={durasi} redup={redup} />;
     case 'lukis_pasar':

@@ -67,21 +67,21 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_debat_najran",
+     "latar": "lukis_debat_pohon",
      "badge": "PERDEBATAN",
      "mulai": 22.25,
      "selesai": 27.45
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_debat_yahudi",
+     "latar": "lukis_debat_yahudi_dekat",
      "badge": "\"KALIAN TIDAK DI ATAS APA PUN\"",
      "mulai": 27.45,
      "selesai": 36.09
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_debat_nasrani",
+     "latar": "lukis_debat_nasrani_dekat",
      "badge": "SALING MENAFIKAN",
      "mulai": 36.09,
      "selesai": 44.49

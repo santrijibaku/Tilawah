@@ -80,19 +80,19 @@
         {
           "jenis": "ilustrasi",
           "dari": 4,
-          "latar": "lukis_debat_najran",
+          "latar": "lukis_debat_pohon",
           "badge": "PERDEBATAN"
         },
         {
           "jenis": "ilustrasi",
           "dari": 5,
-          "latar": "lukis_debat_yahudi",
+          "latar": "lukis_debat_yahudi_dekat",
           "badge": "\"KALIAN TIDAK DI ATAS APA PUN\""
         },
         {
           "jenis": "ilustrasi",
           "dari": 7,
-          "latar": "lukis_debat_nasrani",
+          "latar": "lukis_debat_nasrani_dekat",
           "badge": "SALING MENAFIKAN"
         },
         {
