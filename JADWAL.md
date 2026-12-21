@@ -5,7 +5,7 @@ Diperbarui: 21 Des 2026. Video yang sudah tayang **tidak diubah lagi**.
 | Kisah | Part 1 | Part 2 | Part 3 |
 |---|---|---|---|
 | Pengantar (penulis & kitab) | ? | ? | – |
-| 2:89  | tayang | tayang | belum (versi sinematik) |
+| 2:89  | tayang | tayang | tayang (versi sinematik) |
 | 2:97  | tayang | tayang (21 Des sore, versi sinematik) | belum |
 | 2:104 | belum | belum | belum |
 | 2:113 | belum | belum | belum |
@@ -38,7 +38,7 @@ Satu part per hari. Setelah 12 Jan: kisah baru (2:187, 2:189, 2:195, …).
 Urutan kitab = urut nomor ayat Al-Baqarah (Al-Wahidi & *Shahih Asbab an-Nuzul*).
 2:143 & 2:144 sudah tayang lebih dulu, jadi dilewati.
 
-1. 2:89 part 3 (menuntaskan kisah)
+1. ~~2:89 part 3~~ (sudah tayang, versi sinematik)
 2. 2:97 (part 1–3)
 3. 2:104
 4. 2:113
