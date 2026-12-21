@@ -1,0 +1,71 @@
+{
+  "shots": [
+    {
+      "src": "sinematik/2-097-3/01-janji.png",
+      "mulai": 0,
+      "selesai": 4.21,
+      "gerak": "dorong",
+      "titik": "35% 45%",
+      "efek": [
+        "debu"
+      ]
+    },
+    {
+      "src": "sinematik/2-097-3/02-berpaling.png",
+      "mulai": 4.21,
+      "selesai": 8.41,
+      "gerak": "kanan",
+      "efek": [
+        "debu"
+      ]
+    },
+    {
+      "src": "sinematik/2-097-3/03-malaikat.png",
+      "mulai": 8.41,
+      "selesai": 13.5,
+      "gerak": "naik",
+      "efek": [
+        "kilau",
+        "bintang"
+      ]
+    },
+    {
+      "src": "sinematik/2-097-3/04-doa.png",
+      "mulai": 13.5,
+      "selesai": 18.01,
+      "gerak": "dorong",
+      "titik": "50% 40%",
+      "efek": [
+        "debu"
+      ]
+    },
+    {
+      "src": "sinematik/2-097-3/05-cahaya.png",
+      "mulai": 18.01,
+      "selesai": 22.78,
+      "gerak": "dorong",
+      "titik": "50% 45%",
+      "efek": [
+        "kilau"
+      ]
+    },
+    {
+      "src": "sinematik/2-097-3/06-kitab.png",
+      "mulai": 22.78,
+      "selesai": 27.65,
+      "gerak": "kiri",
+      "efek": [
+        "debu"
+      ]
+    },
+    {
+      "src": "sinematik/2-097-3/07-malam.png",
+      "mulai": 27.65,
+      "selesai": 32.76,
+      "gerak": "tarik",
+      "efek": [
+        "bintang"
+      ]
+    }
+  ]
+}

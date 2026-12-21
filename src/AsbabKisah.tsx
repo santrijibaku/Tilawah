@@ -8,10 +8,11 @@ import {
 } from './ilustrasi';
 import {latarKiblat} from './ilustrasi-kiblat';
 import {latarLukis} from './ilustrasi-lukis';
-import {adaSinematik, LapisanSinematik} from './AsbabSinematik';
+import {adaSinematik, LapisanSinematik, pakaiSentuhan, SentuhanSinematik} from './AsbabSinematik';
 
 // Bila part memakai gambar sinematik, latar adegan diganti lapisan sinematik (teks & kartu tetap)
 const ModeSinematik = React.createContext(false);
+const ModeSentuhan = React.createContext(false);
 
 loadFonts();
 
@@ -849,6 +850,7 @@ const PemandanganHidangan: React.FC<{durasi: number; redup?: boolean; malam?: bo
 };
 
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
+  const sentuhan = React.useContext(ModeSentuhan);
   if (React.useContext(ModeSinematik)) {
     return (
       <AbsoluteFill>
@@ -860,7 +862,7 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
   // Ilustrasi khusus kisah kiblat (Ka'bah, Madinah, Baitul Maqdis, wahyu, kompas)
   // Ilustrasi lukisan AI (latar diawali 'lukis_')
   const lukis = latarLukis(latar, durasi, redup);
-  if (lukis) return <>{lukis}</>;
+  if (lukis) return sentuhan ? <SentuhanSinematik latar={latar} durasi={durasi}>{lukis}</SentuhanSinematik> : <>{lukis}</>;
   const kiblat = latarKiblat(latar, durasi, redup);
   if (kiblat) return <>{kiblat}</>;
   switch (latar) {
@@ -1241,6 +1243,7 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part}) => {
   const sinematik = adaSinematik(kisah, part);
   return (
     <ModeSinematik.Provider value={sinematik}>
+    <ModeSentuhan.Provider value={!sinematik && pakaiSentuhan(kisah)}>
     <AbsoluteFill style={{background: '#140F0B'}}>
       {sinematik ? <LapisanSinematik kisah={kisah} part={part} durasi={p.durasi} /> : null}
       {p.adegan.map((a, i) => (
@@ -1259,6 +1262,7 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part}) => {
       <Audio src={staticFile(p.rekaman)} />
       <Merek />
     </AbsoluteFill>
+    </ModeSentuhan.Provider>
     </ModeSinematik.Provider>
   );
 };

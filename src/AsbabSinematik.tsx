@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, random, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import shots089p3 from './data/sinematik/2-089-3.json';
 import shots097p2 from './data/sinematik/2-097-2.json';
+import shots097p3 from './data/sinematik/2-097-3.json';
 
 // Gaya sinematik (uji coba): gambar/klip 3D tokoh tanpa wajah, kamera selalu bergerak,
 // partikel cahaya. Teks, kartu dan badge tetap dari AsbabKisah (sama dengan video lama).
@@ -18,6 +19,7 @@ type Shot = {
 const SHOTS: Record<string, Shot[]> = {
   '2-089-3': shots089p3.shots as Shot[],
   '2-097-2': shots097p2.shots as Shot[],
+  '2-097-3': shots097p3.shots as Shot[],
 };
 
 /* ---------- Kamera ---------- */
@@ -124,6 +126,39 @@ export const LapisanSinematik: React.FC<{kisah: string; part: number; durasi: nu
           </Sequence>
         );
       })}
+    </AbsoluteFill>
+  );
+};
+
+/* ---------- Sentuhan sinematik untuk latar lukis (tanpa kredit) ---------- */
+
+// Kisah yang latar lukisnya diberi gerak kamera, partikel, sapuan cahaya & vinyet.
+const SENTUHAN = new Set<string>(['2-104']);
+export const pakaiSentuhan = (kisah: string) => SENTUHAN.has(kisah);
+
+const efekLatar = (latar = ''): ('debu' | 'kilau' | 'bintang' | 'api')[] => {
+  if (/malam|bintang|kemah/.test(latar)) return ['bintang', 'debu'];
+  if (/wahyu|cahaya|nabi/.test(latar)) return ['kilau', 'debu'];
+  return ['debu'];
+};
+
+export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; children: React.ReactNode}> = ({latar, durasi, children}) => {
+  const f = useCurrentFrame();
+  // pilih arah gerak tetap per latar supaya tiap adegan beda
+  const r = random(`gerak-${latar}`);
+  const t = interpolate(f, [0, durasi], [0, 1], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
+  let s = 1.06, x = 0, y = 0;
+  if (r < 0.34) s = 1.04 + 0.06 * t;            // dorong pelan
+  else if (r < 0.67) x = -22 + 44 * t;           // geser kanan
+  else x = 22 - 44 * t;                          // geser kiri
+  x += 4 * Math.sin(f / 23); y += 3 * Math.sin(f / 31 + 1); // goyang kamera tangan
+  const masuk = interpolate(f, [0, LEBUR + 4], [1.05, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  return (
+    <AbsoluteFill style={{overflow: 'hidden'}}>
+      <AbsoluteFill style={{transform: `translate(${x}px, ${y}px) scale(${s * masuk})`}}>{children}</AbsoluteFill>
+      <Bocor durasi={durasi} />
+      {efekLatar(latar).map((e) => <Partikel key={e} jenis={e} durasi={durasi} />)}
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)'}} />
     </AbsoluteFill>
   );
 };
