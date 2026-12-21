@@ -147,15 +147,21 @@ export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; childr
   // pilih arah gerak tetap per latar supaya tiap adegan beda
   const r = random(`gerak-${latar}`);
   const t = interpolate(f, [0, durasi], [0, 1], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
-  let s = 1.06, x = 0, y = 0;
-  if (r < 0.34) s = 1.04 + 0.06 * t;            // dorong pelan
-  else if (r < 0.67) x = -22 + 44 * t;           // geser kanan
-  else x = 22 - 44 * t;                          // geser kiri
+  // gerak kamera sinematik: zoom in, zoom out, crane dari atas / dari bawah, geser diagonal, putar pelan
+  let s = 1.06, x = 0, y = 0, rx = 0, rz = 0;
+  const jenis = Math.floor(r * 7);
+  if (jenis === 0) s = 1.02 + 0.13 * t;                                    // zoom in (dorong)
+  else if (jenis === 1) s = 1.17 - 0.14 * t;                               // zoom out (tarik)
+  else if (jenis === 2) { s = 1.2; y = 120 - 170 * t; rx = 5 * (1 - t); }   // dari atas: kamera turun, sudut tinggi -> sejajar
+  else if (jenis === 3) { s = 1.2; y = -110 + 160 * t; rx = -5 * (1 - t); } // dari bawah: kamera naik, sudut rendah -> sejajar
+  else if (jenis === 4) { s = 1.05 + 0.09 * t; x = -40 + 80 * t; y = 30 - 50 * t; } // dorong diagonal
+  else if (jenis === 5) { s = 1.14 - 0.08 * t; x = 40 - 80 * t; }           // tarik sambil geser
+  else { s = 1.1 + 0.06 * t; rz = -1.4 + 2.8 * t; }                        // putar pelan + dorong
   x += 4 * Math.sin(f / 23); y += 3 * Math.sin(f / 31 + 1); // goyang kamera tangan
   const masuk = interpolate(f, [0, LEBUR + 4], [1.05, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
-      <AbsoluteFill style={{transform: `translate(${x}px, ${y}px) scale(${s * masuk})`}}>{children}</AbsoluteFill>
+      <AbsoluteFill style={{transform: `perspective(1800px) translate(${x}px, ${y}px) rotateX(${rx}deg) rotate(${rz}deg) scale(${s * masuk})`}}>{children}</AbsoluteFill>
       <Bocor durasi={durasi} />
       {efekLatar(latar).map((e) => <Partikel key={e} jenis={e} durasi={durasi} />)}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)'}} />
