@@ -35,7 +35,7 @@ const poli = (pts: [number, number][]) => pts.map((p) => p.join(' ')).join(' ');
 
 /* ---------------- isi dunia ---------------- */
 
-type Kotak = {x: number; y: number; w: number; d: number; h: number; z0?: number; warna: string; pintu?: number; jendela?: boolean; atapHijau?: boolean; alpha?: number};
+type Kotak = {x: number; y: number; w: number; d: number; h: number; z0?: number; warna: string; pintu?: number; jendela?: boolean; atapHijau?: boolean; alpha?: number; hiasan?: number};
 
 const RUMAH: Kotak[] = [
   {x: -640, y: 200, w: 180, d: 140, h: 110, warna: '#C9A271', pintu: -550, jendela: true},
@@ -68,6 +68,54 @@ const MASJID: Kotak[] = [
 const POHON: [number, number][] = [[-900, 0], [-760, 420], [-260, 650], [300, 620], [700, 300], [760, -120], [-120, -300], [40, -880], [700, -820], [-500, -200]];
 const JALUR: [number, number][] = [[-550, 345], [-550, 380], [350, 380], [350, -330], [350, -430]];
 const WUDHU: [number, number] = [-610, 395];
+
+
+/* ---------------- kota tambahan (otomatis, deterministik) ---------------- */
+const acak = (i: number) => {
+  const v = Math.sin(i * 12.9898 + 78.233) * 43758.5453;
+  return v - Math.floor(v);
+};
+type Kotak4 = [number, number, number, number];
+const tabrak = (a: Kotak4, b: Kotak4) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+const TERPAKAI: Kotak4[] = [
+  ...RUMAH.map((k) => [k.x - 30, k.y - 30, k.x + k.w + 30, k.y + k.d + 30] as Kotak4),
+  [MJ.x - 90, MJ.y - 90, MJ.x + MJ.w + 90, MJ.y + MJ.d + 90],
+  ...JALUR.slice(0, -1).map(([ax, ay], i) => {
+    const [bx, by] = JALUR[i + 1];
+    return [Math.min(ax, bx) - 75, Math.min(ay, by) - 75, Math.max(ax, bx) + 75, Math.max(ay, by) + 75] as Kotak4;
+  }),
+  [WUDHU[0] - 80, WUDHU[1] - 80, WUDHU[0] + 80, WUDHU[1] + 80],
+  // lapangan pasar & sumur
+  [560, -40, 960, 330],
+  [-360, -360, -120, -140],
+];
+const WARNA_RUMAH = ['#C9A271', '#BE9662', '#D2AE7C', '#C49A63', '#B98449', '#D8B98A', '#AF8452'];
+type Isi = {jenis: 'rumah'; k: Kotak} | {jenis: 'tenda'; x: number; y: number; w: number; d: number; h: number; warna: string} | {jenis: 'kebun'; x: number; y: number; w: number; d: number};
+const ISI_KOTA: Isi[] = [];
+{
+  let n = 0;
+  for (let gx = -1700; gx <= 1500; gx += 215) {
+    for (let gy = -1700; gy <= 1300; gy += 205) {
+      n++;
+      const r1 = acak(n), r2 = acak(n + 500), r3 = acak(n + 900);
+      const x = gx + (r1 - 0.5) * 50, y = gy + (r2 - 0.5) * 50;
+      const w = 120 + Math.round(r3 * 70), d = 110 + Math.round(r1 * 60);
+      if (TERPAKAI.some((t) => tabrak([x - 15, y - 15, x + w + 15, y + d + 15], t))) continue;
+      const pilih = acak(n + 1300);
+      const jauh = Math.abs(gx) + Math.abs(gy) > 1900;
+      if (jauh && pilih < 0.35) ISI_KOTA.push({jenis: 'tenda', x, y, w: w * 0.8, d: d * 0.7, h: 55 + r2 * 20, warna: ['#E8DCC2', '#6B4A3A', '#D9C7A0', '#8A5A3A'][n % 4]});
+      else if (pilih < 0.12) ISI_KOTA.push({jenis: 'kebun', x, y, w, d});
+      else ISI_KOTA.push({jenis: 'rumah', k: {x, y, w, d, h: 70 + Math.round(r2 * 70), warna: WARNA_RUMAH[n % WARNA_RUMAH.length], jendela: true, atapHijau: r3 > 0.68, pintu: r1 > 0.4 ? x + w * 0.5 : undefined, hiasan: n}});
+      TERPAKAI.push([x, y, x + w, y + d]);
+    }
+  }
+}
+const POHON_EXTRA: [number, number][] = Array.from({length: 70}).map((_, i): [number, number] => [-1800 + acak(i + 3000) * 3400, -1800 + acak(i + 4000) * 3200])
+  .filter(([x, y]) => !TERPAKAI.some((t) => tabrak([x - 20, y - 20, x + 20, y + 20], t)));
+const PASAR: {x: number; y: number; warna: string}[] = [0, 1, 2, 3, 4, 5].map((i) => ({x: 600 + (i % 3) * 120, y: 0 + Math.floor(i / 3) * 170, warna: ['#B5473A', '#2F6B6B', '#C98A2E', '#6B3F7A', '#3F7A4A', '#B5473A'][i]}));
+const SUMUR: [number, number] = [-240, -250];
+const UNTA: [number, number, number][] = [[880, 260, 0], [930, 210, 1], [-1050, 650, 2], [1000, -400, 3], [-300, 900, 4]];
+const KAMBING: [number, number][] = [[-280, -170], [-210, -180], [-330, -200], [700, 600], [740, 640], [-1100, 300]];
 
 const titikJalur = (d: number): [number, number, number] => {
   let sisa = Math.max(0, d);
@@ -157,6 +205,32 @@ const Kota: React.FC<IsoProps> = ({durasi, kam = [[0, 0, 0, 1, 0.2], [1, 0, 0, 1
             <polyline points={poli([A(k.x, yS, z1), A(xT, yS, z1), A(xT, k.y, z1)])} fill="none" stroke={terang(k.warna, 1.25)} strokeWidth={3} />
           </>
         )}
+        {k.hiasan !== undefined && !k.atapHijau && (() => {
+          const hs = k.hiasan;
+          const m = 10;
+          const dalam = [A(k.x + m, k.y + m, z1), A(k.x + k.w - m, k.y + m, z1), A(k.x + k.w - m, k.y + k.d - m, z1), A(k.x + m, k.y + k.d - m, z1)];
+          return (
+            <>
+              <polygon points={poli(dalam)} fill={terang(k.warna, 0.97)} />
+              {acak(hs + 7) > 0.4 && [0, 1].map((j) => {
+                const [gx2, gy2] = A(k.x + 30 + j * 26, k.y + 30, z1);
+                return <g key={j}><ellipse cx={gx2} cy={gy2 - 10} rx={10} ry={13} fill="#A85E38" /><ellipse cx={gx2} cy={gy2 - 22} rx={5} ry={2} fill="#5A3020" /></g>;
+              })}
+              {acak(hs + 11) > 0.55 && (
+                <>
+                  <polyline points={poli([A(k.x + k.w * 0.3, k.y + k.d * 0.6, z1 + 30), A(k.x + k.w * 0.85, k.y + k.d * 0.6, z1 + 30)])} stroke="#5B3E25" strokeWidth={2} />
+                  {[0.4, 0.55, 0.7].map((r, j) => {
+                    const [cx2, cy2] = A(k.x + k.w * r, k.y + k.d * 0.6, z1 + 30);
+                    return <rect key={j} x={cx2 - 7} y={cy2} width={14} height={18} fill={['#E8DCC2', '#7AA0B5', '#C46A4A'][j]} />;
+                  })}
+                </>
+              )}
+              {acak(hs + 13) > 0.5 && (
+                <polygon points={poli([A(xT, k.y + k.d * 0.2, z1), A(xT, k.y + k.d * 0.2 + 22, z1), A(xT, k.y + k.d * 0.75 + 22, 0), A(xT, k.y + k.d * 0.75, 0)])} fill={terang(k.warna, 0.8)} stroke={terang(k.warna, 0.55)} strokeWidth={2} />
+              )}
+            </>
+          );
+        })()}
         {k.pintu !== undefined && (
           <polygon points={poli([A(k.pintu - 13, yS, 0), A(k.pintu + 13, yS, 0), A(k.pintu + 13, yS, 44), A(k.pintu - 13, yS, 44)])} fill="#5B3E25" />
         )}
@@ -201,10 +275,97 @@ const Kota: React.FC<IsoProps> = ({durasi, kam = [[0, 0, 0, 1, 0.2], [1, 0, 0, 1
   RUMAH.forEach((k, i) => objek.push({kunci: k.x + k.w / 2 + k.y + k.d / 2, el: kotak(k, `r${i}`)}));
   MASJID.forEach((k, i) => objek.push({kunci: k.z0 ? 1e6 * 0 + k.x + k.y + k.w + k.d + 400 : k.x + k.w / 2 + k.y + k.d / 2, el: kotak(k, `m${i}`)}));
   POHON.forEach(([x, y], i) => objek.push({kunci: x + y, el: pohon(x, y, i)}));
+  POHON_EXTRA.forEach(([x, y], i) => objek.push({kunci: x + y, el: pohon(x, y, i + 40)}));
+  ISI_KOTA.forEach((o, i) => {
+    if (o.jenis === 'rumah') objek.push({kunci: o.k.x + o.k.w / 2 + o.k.y + o.k.d / 2, el: kotak(o.k, `k${i}`)});
+    else if (o.jenis === 'tenda') {
+      const {x, y, w, d, h, warna} = o;
+      objek.push({kunci: x + w / 2 + y + d / 2, el: (
+        <g key={`t${i}`}>
+          <polygon points={poli([P(x, y + d), P(x + w, y + d), P(x + w, y + d / 2, h), P(x, y + d / 2, h)])} fill={terang(warna, 0.9)} />
+          <polygon points={poli([P(x + w, y), P(x + w, y + d), P(x + w, y + d / 2, h)])} fill={terang(warna, 0.7)} />
+          <polygon points={poli([P(x + w - 2, y + d * 0.62, 0), P(x + w - 2, y + d * 0.82, 0), P(x + w - 2, y + d * 0.62, h * 0.55)])} fill="#2A1E12" opacity={0.7} />
+          {[0.25, 0.5, 0.75].map((r) => <polyline key={r} points={poli([P(x + w * r, y + d, 0), P(x + w * r, y + d / 2, h)])} stroke={terang(warna, 0.7)} strokeWidth={2} />)}
+        </g>
+      )});
+    } else {
+      const {x, y, w, d} = o;
+      const pagar = [P(x, y), P(x + w, y), P(x + w, y + d), P(x, y + d)];
+      objek.push({kunci: x + y - 50, el: (
+        <g key={`kb${i}`}>
+          <polygon points={poli(pagar)} fill="#B79B62" stroke="#8A6F45" strokeWidth={3} />
+          {Array.from({length: 4}).map((_, r) => Array.from({length: 4}).map((__, c) => {
+            const [sx, sy] = P(x + 18 + c * ((w - 36) / 3), y + 18 + r * ((d - 36) / 3));
+            return <g key={`${r}${c}`}><ellipse cx={sx} cy={sy} rx={13} ry={6} fill="#000" opacity={0.12} /><ellipse cx={sx} cy={sy - 10} rx={12} ry={11} fill={(r + c) % 2 ? '#5E8A45' : '#6E9A50'} /></g>;
+          }))}
+        </g>
+      )});
+    }
+  });
+  // pasar: lapak beratap kain
+  PASAR.forEach((l, i) => {
+    const {x, y, warna} = l;
+    const ayun = Math.sin(f / 20 + i) * 2;
+    objek.push({kunci: x + 40 + y + 35, el: (
+      <g key={`ps${i}`}>
+        {kotak({x, y: y + 20, w: 80, d: 40, h: 30, warna: '#8A6440'}, `psm${i}`)}
+        {[[x, y], [x + 80, y], [x + 80, y + 70], [x, y + 70]].map(([px2, py2], j) => <polyline key={j} points={poli([P(px2, py2, 0), P(px2, py2, 70)])} stroke="#5B3E25" strokeWidth={3} />)}
+        <polygon points={poli([P(x - 6, y - 6, 72 + ayun), P(x + 86, y - 6, 72 + ayun), P(x + 86, y + 76, 60), P(x - 6, y + 76, 60)])} fill={warna} />
+        {[0.2, 0.4, 0.6, 0.8].map((r) => <polyline key={r} points={poli([P(x - 6 + 92 * r, y - 6, 72 + ayun), P(x - 6 + 92 * r, y + 76, 60)])} stroke="#FFF" strokeOpacity={0.35} strokeWidth={6} />)}
+        {[0, 1, 2, 3].map((j) => {
+          const [gx2, gy2] = P(x + 12 + j * 18, y + 40, 30);
+          return <circle key={j} cx={gx2} cy={gy2 - 5} r={7} fill={['#E0A13A', '#8A3A32', '#6E9A50', '#D9C7A0'][(j + i) % 4]} />;
+        })}
+      </g>
+    )});
+  });
+  // sumur
+  {
+    const [sx, sy] = P(SUMUR[0], SUMUR[1]);
+    objek.push({kunci: SUMUR[0] + SUMUR[1], el: (
+      <g key="sumur" transform={`translate(${sx} ${sy})`}>
+        <ellipse cx={0} cy={0} rx={46} ry={22} fill="#8A6F55" />
+        <rect x={-46} y={-30} width={92} height={30} fill="#A0856A" />
+        <ellipse cx={0} cy={-30} rx={46} ry={22} fill="#B89C7E" />
+        <ellipse cx={0} cy={-30} rx={32} ry={14} fill="#2A2A3A" />
+        <line x1={-38} y1={-30} x2={-38} y2={-95} stroke="#5B3E25" strokeWidth={5} />
+        <line x1={38} y1={-30} x2={38} y2={-95} stroke="#5B3E25" strokeWidth={5} />
+        <line x1={-44} y1={-95} x2={44} y2={-95} stroke="#5B3E25" strokeWidth={6} />
+        <line x1={0} y1={-95} x2={0} y2={-55 + Math.sin(f / 15) * 8} stroke="#3A2A1A" strokeWidth={2} />
+        <rect x={-7} y={-58 + Math.sin(f / 15) * 8} width={14} height={12} fill="#6B4A2A" />
+      </g>
+    )});
+  }
+  // unta & kambing
+  UNTA.forEach(([x, y, i]) => {
+    const [sx, sy] = P(x, y);
+    const g = Math.sin(f / 25 + i) * 3;
+    objek.push({kunci: x + y, el: (
+      <g key={`u${i}`} transform={`translate(${sx} ${sy}) scale(${i % 2 ? -1 : 1} 1)`}>
+        <ellipse cx={0} cy={2} rx={40} ry={9} fill="#000" opacity={0.15} />
+        {[-22, -10, 12, 24].map((lx, j) => <rect key={j} x={lx} y={-42} width={6} height={42} fill="#A27A4A" />)}
+        <ellipse cx={0} cy={-50} rx={34} ry={16} fill="#C29560" />
+        <ellipse cx={-4} cy={-64} rx={16} ry={12} fill="#C29560" />
+        <path d={`M 26 -54 Q 40 -70 42 ${-88 + g} L 50 ${-90 + g} L 52 ${-84 + g} L 46 ${-82 + g} Q 44 -66 32 -48 Z`} fill="#B8895A" />
+        <rect x={-18} y={-70} width={26} height={10} fill="#8A3A32" opacity={0.85} />
+      </g>
+    )});
+  });
+  KAMBING.forEach(([x, y], i) => {
+    const [sx, sy] = P(x + Math.sin(f / 40 + i) * 8, y);
+    objek.push({kunci: x + y, el: (
+      <g key={`kb2${i}`} transform={`translate(${sx} ${sy}) scale(${i % 2 ? -1 : 1} 1)`}>
+        <ellipse cx={0} cy={1} rx={16} ry={4} fill="#000" opacity={0.15} />
+        {[-9, -3, 4, 9].map((lx, j) => <rect key={j} x={lx} y={-14} width={3} height={14} fill="#3A2A1A" />)}
+        <ellipse cx={0} cy={-18} rx={14} ry={8} fill={i % 3 ? '#F0E8DA' : '#4A3A2A'} />
+        <ellipse cx={14} cy={-24 + Math.sin(f / 10 + i) * 2} rx={6} ry={5} fill={i % 3 ? '#E6DCCB' : '#3A2A1A'} />
+      </g>
+    )});
+  });
   // warga lain yang berjalan pelan
-  [[-300, 420, 0], [150, 410, 1], [380, 0, 2], [-760, 380, 3]].forEach(([x, y, i]) => {
+  [[-300, 420, 0], [150, 410, 1], [380, 0, 2], [-760, 380, 3], [680, 120, 4], [780, 90, 5], [820, 200, 6], [-230, -200, 7], [300, -150, 8], [-60, 395, 9], [380, -600, 10], [-900, 380, 11]].forEach(([x, y, i]) => {
     const gx = x + Math.sin(f / 60 + i) * 30;
-    objek.push({kunci: gx + y, el: orang(gx, y, `w${i}`, <Tokoh x={0} warna={['#6B5A3A', '#4E5B7A', '#7A4A4A', '#5C6B3A'][i]} tinggi={320} langkah balik={Math.cos(f / 60 + i) < 0} />)});
+    objek.push({kunci: gx + y, el: orang(gx, y, `w${i}`, <Tokoh x={0} warna={['#6B5A3A', '#4E5B7A', '#7A4A4A', '#5C6B3A'][i % 4]} tinggi={i % 3 === 0 ? 290 : 330} gaya={i % 5 === 2 ? 'kerudung' : undefined} langkah balik={Math.cos(f / 60 + i) < 0} />)});
   });
   // jamaah di halaman masjid (muncul baris demi baris)
   if (jamaah || diam === 'duduk') {
@@ -271,6 +432,12 @@ const Kota: React.FC<IsoProps> = ({durasi, kam = [[0, 0, 0, 1, 0.2], [1, 0, 0, 1
           const [x, y] = P(((i * 397) % 2600) - 1300, ((i * 613) % 2600) - 1300);
           return <ellipse key={i} cx={x} cy={y} rx={6 + (i % 4) * 3} ry={3 + (i % 3)} fill="#000" opacity={0.06} />;
         })}
+        {[[-1300, -2300, 900, 260], [-200, -2500, 1100, 340], [900, -2300, 800, 220]].map(([bx, by, bw, bh], i) => (
+          <g key={`bk${i}`}>
+            <polygon points={poli([P(bx, by + bw * 0.5), P(bx + bw, by + bw * 0.5), P(bx + bw * 0.5, by + bw * 0.25, bh)])} fill={malam ? '#3A3048' : '#B9875A'} />
+            <polygon points={poli([P(bx + bw, by), P(bx + bw, by + bw * 0.5), P(bx + bw * 0.5, by + bw * 0.25, bh)])} fill={malam ? '#2E263A' : '#9C6E45'} />
+          </g>
+        ))}
         {jalanPoli.map((pts, i) => <polygon key={i} points={pts} fill={malam ? '#4A4256' : '#E9D6A8'} />)}
         {/* lantai halaman masjid */}
         <polygon points={poli([P(MJ.x, MJ.y), P(MJ.x + MJ.w, MJ.y), P(MJ.x + MJ.w, MJ.y + MJ.d), P(MJ.x, MJ.y + MJ.d)])} fill={malam ? '#4A4058' : '#E6D2A2'} />
