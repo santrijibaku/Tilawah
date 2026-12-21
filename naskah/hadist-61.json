@@ -1,0 +1,80 @@
+{
+  "nomor": 61,
+  "bab_file": 0,
+  "bab_singkat": "Bab Sabar",
+  "id_dataset": 26,
+  "perawi": "Abu Sa'id Al-Khudri radhiyallahu 'anhu",
+  "sumber": "Muttafaq 'alaih",
+  "terjemah_id": "Dari Abu Sa'id Sa'd bin Malik bin Sinan Al-Khudri radhiyallahu 'anhuma, bahwa orang-orang dari kaum Anshar meminta kepada Rasulullah ﷺ, lalu beliau memberi mereka. Kemudian mereka meminta lagi, dan beliau memberi lagi, hingga habis apa yang ada pada beliau. Ketika beliau telah menginfakkan semua yang ada di tangannya, beliau bersabda kepada mereka: \"Kebaikan (harta) apa pun yang ada padaku, tidak akan aku simpan dari kalian. Siapa yang berusaha menjaga kehormatan dirinya, Allah akan menjaganya. Siapa yang merasa cukup, Allah akan mencukupkannya. Siapa yang berusaha bersabar, Allah akan menjadikannya sabar. Dan tidaklah seseorang diberi suatu pemberian yang lebih baik dan lebih luas daripada kesabaran.\" (Muttafaq 'alaih)",
+  "makna": "Sabar adalah pemberian Allah yang paling baik dan paling luas. Orang yang berusaha menjaga diri, merasa cukup, dan bersabar akan ditolong Allah.",
+  "sabda_arab": "وَمَنْ يَسْتَعْفِفْ يُعِفَّهُ اللَّهُ، وَمَنْ يَسْتَغْنِ يُغْنِهِ اللَّهُ، وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+  "sabda_arti": "\"Siapa yang menjaga kehormatan dirinya, Allah akan menjaganya. Siapa yang merasa cukup, Allah akan mencukupkannya. Siapa yang berusaha sabar, Allah akan menyabarkannya. Tidak ada pemberian yang lebih baik dan lebih luas daripada sabar.\"",
+  "sabda_penutup": "خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+  "pelajaran": [
+    "Jaga diri dari meminta-minta",
+    "Rasa cukup datang dari Allah",
+    "Sabar itu dilatih, Allah yang menolong"
+  ],
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_sabar_hadiah",
+      "latar_per_kalimat": [
+        "iso_sabar_hadiah",
+        "iso_lembah_emas"
+      ],
+      "kalimat": [
+        "Apa *pemberian terbaik* yang bisa kamu dapat?",
+        "Bukan harta. Jawabannya ada di *hadist ini.*"
+      ],
+      "badge": "HADIST HARI INI"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_anshar_minta",
+      "latar_per_kalimat": [
+        "iso_anshar_minta",
+        "iso_anshar_habis"
+      ],
+      "kalimat": [
+        "Abu Sa'id Al-Khudri meriwayatkan, orang-orang Anshar *meminta* kepada Rasulullah ﷺ, dan beliau memberi.",
+        "Mereka meminta lagi, beliau memberi lagi, sampai *habis* semua yang ada pada beliau."
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_anshar_habis",
+      "latar_per_kalimat": [
+        "iso_anshar_habis",
+        "iso_jaga_diri",
+        "iso_merasa_cukup",
+        "iso_sabar_hadiah"
+      ],
+      "kalimat": [
+        "Lalu beliau ﷺ *bersabda:*",
+        "\"Siapa yang *menjaga kehormatan diri*, Allah akan menjaganya.\"",
+        "\"Siapa yang *merasa cukup*, Allah cukupkan. Siapa yang *berusaha sabar*, Allah sabarkan.\"",
+        "\"Tidak ada pemberian yang *lebih baik dan lebih luas* daripada sabar.\""
+      ],
+      "badge": "Muttafaq 'alaih",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 1
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_jaga_diri",
+      "latar_per_kalimat": [
+        "iso_jaga_diri",
+        "iso_merasa_cukup",
+        "iso_sabar_hadiah"
+      ],
+      "kalimat": [
+        "Jaga diri dari *meminta-minta.*",
+        "Rasa *cukup* datang dari Allah.",
+        "Sabar itu *dilatih*, Allah yang menolong."
+      ],
+      "badge": "Riyadus Shalihin No. 26",
+      "label_kartu": "DARI SATU HADIST"
+    }
+  ]
+}

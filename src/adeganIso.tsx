@@ -1244,6 +1244,56 @@ export const latarIso = (latar: string, durasi: number): React.ReactNode | null 
       return <Kota durasi={durasi} waktu="fajar" matahari="timur" ikut={{zoom: 1.3, tilt: 0.3}} jalan={[0, 480]}
         figur={WARGA_MADINAH.slice(0, 8).map(([x, y, i]) => ({x, y, warna: ['#6B5A3A', '#4E5B7A', '#5C6B3A', '#7A4A4A'][i % 4], langkah: true, balik: i % 2 === 0}))}
         label={[{x: 0, y: 0, isi: 'SETIAP PAGI', ikutJalan: true, mulai: 6, tinggi: 150}, {x: 0, y: 0, isi: 'MEMBEBASKAN ATAU MEMBINASAKAN DIRI', jenis: 'emas', ikutJalan: true, mulai: fr(0.4), tinggi: 270}]} />;
+
+    /* ===== kitab 26: Anshar meminta, pemberian terbaik ===== */
+    case 'iso_anshar_minta':
+    case 'iso_anshar_habis': {
+      const habis = latar === 'iso_anshar_habis';
+      const antre: Figur[] = [{x: 60, y: 40, warna: '#6B5A3A', gerak: 'angkat'}, {x: 150, y: 120, warna: '#4E5B7A'}, {x: 240, y: 200, warna: '#5C6B3A'}, {x: -150, y: 170, warna: '#7A4A4A', balik: true, menunduk: habis}];
+      const barang: Kotak[] = habis ? [] : [{x: -200, y: -120, w: 50, d: 40, h: 30, warna: '#C98A2E'}, {x: -140, y: -150, w: 40, d: 40, h: 24, warna: '#A85E38'}, {x: -190, y: -70, w: 44, d: 36, h: 20, warna: '#D9A520'}];
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.75, 0.25], [1, 0, 0, 2.05, 0.33]]} tanpaUtama pulau={{...KAMAR, w: 620, d: 540, dinding: '#E0C9A0', tikar: true}}
+        benda={[{x: 200, y: -250, w: 14, d: 14, h: 250, warna: '#7A5634'}, {x: -280, y: 150, w: 14, d: 14, h: 250, warna: '#7A5634'}, ...barang]}
+        nur={[-70, -90]} figur={antre}
+        label={habis ? [{x: -70, y: -90, z: 60, isi: 'SAMPAI HABIS', jenis: 'emas', mulai: 8, tinggi: 250}]
+          : [{x: 150, y: 120, z: 40, isi: 'MEREKA MEMINTA', mulai: 6, tinggi: 220}, {x: -70, y: -90, z: 60, isi: 'BELIAU ﷺ MEMBERI', jenis: 'emas', mulai: fr(0.4), tinggi: 250}]} />;
+    }
+    case 'iso_jaga_diri':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.1, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}}
+        benda={[{x: -250, y: -230, w: 210, d: 160, h: 120, warna: '#C9A271', pintu: -150, jendela: true}]} pohonD={[[230, -190], [-260, 170]]}
+        figur={[{x: 60, y: 60, warna: '#3F6A6A', gaya: 'sorban', gerak: 'angkat'}]} cahayaDoa={[[60, 60]]}
+        label={[{x: 60, y: 60, z: 60, isi: 'MENJAGA KEHORMATAN DIRI', jenis: 'naik', mulai: 8, tinggi: 230}, {x: 60, y: 60, z: 60, isi: 'ALLAH MENJAGANYA', jenis: 'emas', mulai: fr(0.45), tinggi: 330}]} />;
+    case 'iso_merasa_cukup':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 2.0, 0.25], [1, 0, 0, 2.35, 0.33]]} tanpaUtama pulau={{...KAMAR, tikar: true}}
+        benda={[...PERABOT, {x: 10, y: 0, w: 70, d: 50, h: 8, warna: '#E8DCC2'}, {x: 25, y: 10, w: 22, d: 22, h: 14, z0: 8, warna: '#8A5A3A'}]}
+        figur={[{x: 60, y: 90, pose: 'duduk', warna: '#4E5B7A'}]} cahayaDoa={[[60, 90]]} lampu={[[-170, -140, 0]]}
+        label={[{x: 60, y: 90, z: 40, isi: 'MERASA CUKUP', jenis: 'naik', mulai: 8, tinggi: 200}, {x: 60, y: 90, z: 40, isi: 'ALLAH MENCUKUPKANNYA', jenis: 'emas', mulai: fr(0.45), tinggi: 300}]} />;
+    case 'iso_sabar_hadiah':
+      return <Kota durasi={durasi} waktu="fajar" kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.15, 0.33]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}}
+        pohonD={[[230, -190], [-260, 170], [-230, -200]]}
+        benda={[{x: -60, y: -60, w: 90, d: 90, h: 70, warna: '#2F6B4A'}, {x: -60, y: -18, w: 90, d: 6, h: 72, warna: '#F2C846'}, {x: -18, y: -60, w: 6, d: 90, h: 72, warna: '#F2C846'}]}
+        figur={[{x: 110, y: 90, pose: 'duduk', warna: '#4E5B7A', menunduk: true}]} cahayaDoa={[[-15, -15], [110, 90]]} sorot={{x: -15, y: -15, mulai: 6}}
+        label={[{x: -15, y: -15, z: 80, isi: 'PEMBERIAN TERBAIK', jenis: 'emas', mulai: 8, tinggi: 200}, {x: -15, y: -15, z: 80, isi: 'SABAR', jenis: 'naik', mulai: fr(0.4), tinggi: 300}]} />;
+
+    /* ===== kitab 27: urusan mukmin menakjubkan ===== */
+    case 'iso_syukur':
+    case 'iso_ujian':
+    case 'iso_semua_baik': {
+      const k = latar;
+      const hijau: Kotak[] = [{x: -250, y: -230, w: 160, d: 120, h: 14, warna: '#7FA35A'}, {x: -60, y: -230, w: 160, d: 120, h: 14, warna: '#6F9A4E'}, {x: 130, y: -230, w: 120, d: 120, h: 14, warna: '#7FA35A'}];
+      const kering: Kotak[] = [{x: -250, y: -230, w: 160, d: 120, h: 6, warna: '#B89A6A'}, {x: -60, y: -230, w: 160, d: 120, h: 6, warna: '#A88A5A'}];
+      const fig: Figur[] = k === 'iso_semua_baik'
+        ? [{x: -130, y: 90, pose: 'duduk', warna: '#5C6B3A'}, {x: 150, y: 90, pose: 'duduk', warna: '#4E5B7A', menunduk: true, balik: true}]
+        : [{x: 30, y: 90, pose: 'duduk', warna: k === 'iso_syukur' ? '#5C6B3A' : '#4E5B7A', menunduk: k === 'iso_ujian'}];
+      const L: LabelDunia[] = {
+        iso_syukur: [{x: 30, y: 90, z: 40, isi: 'DAPAT NIKMAT', mulai: 6, tinggi: 200}, {x: 30, y: 90, z: 40, isi: 'BERSYUKUR', jenis: 'naik', mulai: fr(0.4), tinggi: 290}],
+        iso_ujian: [{x: 30, y: 90, z: 40, isi: 'DITIMPA KESUSAHAN', jenis: 'turun', mulai: 6, tinggi: 200}, {x: 30, y: 90, z: 40, isi: 'BERSABAR', jenis: 'naik', mulai: fr(0.4), tinggi: 290}],
+        iso_semua_baik: [{x: -130, y: 90, z: 40, isi: 'SYUKUR', jenis: 'naik', mulai: 6, tinggi: 190}, {x: 150, y: 90, z: 40, isi: 'SABAR', jenis: 'naik', mulai: 12, tinggi: 190}, {x: 10, y: 90, z: 40, isi: 'SEMUANYA BAIK BAGINYA', jenis: 'emas', mulai: fr(0.45), tinggi: 330}],
+      }[k] as LabelDunia[];
+      return <Kota durasi={durasi} waktu={k === 'iso_ujian' ? 'merah' : 'siang'} kam={[[0, 0, 0, 1.75, 0.25], [1, 0, 0, 2.05, 0.32]]} tanpaUtama
+        pulau={{...PASIR, w: 620, d: 540, lantai: k === 'iso_ujian' ? '#D9BF8C' : '#DCCB94'}}
+        benda={k === 'iso_ujian' ? kering : hijau} pohonD={k === 'iso_ujian' ? [[260, -180]] : [[260, -180], [-270, 180]]}
+        figur={fig} cahayaDoa={fig.map((f): Titik => [f.x, f.y])} label={L} />;
+    }
     default:
       return null;
   }

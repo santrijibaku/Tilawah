@@ -6359,3 +6359,209 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 
 #wudhu
 ```
+
+## Video 61: Pemberian terbaik bukan harta, tapi ini 🎁
+
+### Instagram
+```
+Pemberian terbaik bukan harta, tapi ini 🎁
+
+وَمَنْ يَسْتَعْفِفْ يُعِفَّهُ اللَّهُ، وَمَنْ يَسْتَغْنِ يُغْنِهِ اللَّهُ، وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ
+
+"Siapa yang menjaga kehormatan dirinya, Allah akan menjaganya. Siapa yang merasa cukup, Allah akan mencukupkannya. Siapa yang berusaha sabar, Allah akan menyabarkannya. Tidak ada pemberian yang lebih baik dan lebih luas daripada sabar."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Sabar adalah pemberian Allah yang paling baik dan paling luas. Orang yang berusaha menjaga diri, merasa cukup, dan bersabar akan ditolong Allah.
+
+Pelajaran:
+✅ Jaga diri dari meminta-minta
+✅ Rasa cukup datang dari Allah
+✅ Sabar itu dilatih, Allah yang menolong
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 26
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #qanaah #iffah #pemberianterbaik #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Pemberian terbaik bukan harta, tapi ini 🎁
+
+"Siapa yang menjaga kehormatan dirinya, Allah akan menjaganya. Siapa yang merasa cukup, Allah akan mencukupkannya. Siapa yang berusaha sabar, Allah akan menyabarkannya. Tidak ada pemberian yang lebih baik dan lebih luas daripada sabar."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Sabar adalah pemberian Allah yang paling baik dan paling luas. Orang yang berusaha menjaga diri, merasa cukup, dan bersabar akan ditolong Allah.
+
+Pelajaran:
+✅ Jaga diri dari meminta-minta
+✅ Rasa cukup datang dari Allah
+✅ Sabar itu dilatih, Allah yang menolong
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 26
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #qanaah #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Pemberian terbaik bukan harta, tapi ini 🎁
+"Siapa yang menjaga kehormatan dirinya, Allah akan menjaganya. Siapa yang merasa cukup, Allah akan mencukupkannya. Siapa yang berusaha sabar, Allah akan menyabarkannya. Tidak ada pemberian yang lebih baik dan lebih luas daripada sabar."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 26
+
+✅ Jaga diri dari meminta-minta
+✅ Rasa cukup datang dari Allah
+✅ Sabar itu dilatih, Allah yang menolong
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #qanaah #iffah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Pemberian terbaik bukan harta, tapi ini 🎁 #Shorts
+```
+Deskripsi:
+```
+"Siapa yang menjaga kehormatan dirinya, Allah akan menjaganya. Siapa yang merasa cukup, Allah akan mencukupkannya. Siapa yang berusaha sabar, Allah akan menyabarkannya. Tidak ada pemberian yang lebih baik dan lebih luas daripada sabar."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 26
+
+Sabar adalah pemberian Allah yang paling baik dan paling luas. Orang yang berusaha menjaga diri, merasa cukup, dan bersabar akan ditolong Allah.
+
+Pelajaran:
+✅ Jaga diri dari meminta-minta
+✅ Rasa cukup datang dari Allah
+✅ Sabar itu dilatih, Allah yang menolong
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #sabar #qanaah #iffah #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Pemberian terbaik bukan harta, tapi ini 🎁
+
+"Siapa yang menjaga kehormatan dirinya, Allah akan menjaganya. Siapa yang merasa cukup, Allah akan mencukupkannya. Siapa yang berusaha sabar, Allah akan menyabarkannya. Tidak ada pemberian yang lebih baik dan lebih luas daripada sabar."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 26
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar
+```
+
+## Video 62: Semua urusan orang beriman itu baik. Kok bisa? 🌤️
+
+### Instagram
+```
+Semua urusan orang beriman itu baik. Kok bisa? 🌤️
+
+عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ لَهُ خَيْرٌ، وَلَيْسَ ذَلِكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ، إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ
+
+"Sungguh menakjubkan urusan seorang mukmin. Semua urusannya baik baginya, dan itu hanya dimiliki orang mukmin. Jika mendapat kesenangan, ia bersyukur, maka itu baik baginya. Jika ditimpa kesusahan, ia bersabar, maka itu baik baginya."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+
+Bagi orang beriman, nikmat dan musibah sama-sama membawa kebaikan: nikmat disyukuri, musibah disabari.
+
+Pelajaran:
+✅ Saat lapang, bersyukur
+✅ Saat sempit, bersabar
+✅ Yakinlah takdir Allah selalu baik
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 27
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #syukur #mukmin #husnuzan #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Semua urusan orang beriman itu baik. Kok bisa? 🌤️
+
+"Sungguh menakjubkan urusan seorang mukmin. Semua urusannya baik baginya, dan itu hanya dimiliki orang mukmin. Jika mendapat kesenangan, ia bersyukur, maka itu baik baginya. Jika ditimpa kesusahan, ia bersabar, maka itu baik baginya."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+
+Bagi orang beriman, nikmat dan musibah sama-sama membawa kebaikan: nikmat disyukuri, musibah disabari.
+
+Pelajaran:
+✅ Saat lapang, bersyukur
+✅ Saat sempit, bersabar
+✅ Yakinlah takdir Allah selalu baik
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 27
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #syukur #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Semua urusan orang beriman itu baik. Kok bisa? 🌤️
+"Sungguh menakjubkan urusan seorang mukmin. Semua urusannya baik baginya, dan itu hanya dimiliki orang mukmin. Jika mendapat kesenangan, ia bersyukur, maka itu baik baginya. Jika ditimpa kesusahan, ia bersabar, maka itu baik baginya."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 27
+
+✅ Saat lapang, bersyukur
+✅ Saat sempit, bersabar
+✅ Yakinlah takdir Allah selalu baik
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #syukur #mukmin #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Semua urusan orang beriman itu baik. Kok bisa? 🌤️ #Shorts
+```
+Deskripsi:
+```
+"Sungguh menakjubkan urusan seorang mukmin. Semua urusannya baik baginya, dan itu hanya dimiliki orang mukmin. Jika mendapat kesenangan, ia bersyukur, maka itu baik baginya. Jika ditimpa kesusahan, ia bersabar, maka itu baik baginya."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 27
+
+Bagi orang beriman, nikmat dan musibah sama-sama membawa kebaikan: nikmat disyukuri, musibah disabari.
+
+Pelajaran:
+✅ Saat lapang, bersyukur
+✅ Saat sempit, bersabar
+✅ Yakinlah takdir Allah selalu baik
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #sabar #syukur #mukmin #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Semua urusan orang beriman itu baik. Kok bisa? 🌤️
+
+"Sungguh menakjubkan urusan seorang mukmin. Semua urusannya baik baginya, dan itu hanya dimiliki orang mukmin. Jika mendapat kesenangan, ia bersyukur, maka itu baik baginya. Jika ditimpa kesusahan, ia bersabar, maka itu baik baginya."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 27
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar
+```

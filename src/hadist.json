@@ -11321,7 +11321,425 @@
         }
       },
       "naskah_perlu_diperiksa": true,
-      "bab_singkat": "Bab Taubat"
+      "bab_singkat": "Bab Sabar"
+    },
+    {
+      "nomor": 61,
+      "id_dataset": 26,
+      "nomor_kitab": 26,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abu Sa'id Al-Khudri radhiyallahu 'anhu",
+      "perawi_en": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported that:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي سعيد سعد بن مالك بن سنان الخدري رضي الله عنهما‏:‏ ‏\"‏أن ناساً من الأنصار سألوا رسول الله صلى الله عليه وسلم فأعطاهم، ثم سألوه فأعطاهم ، حتى نفد ما عنده، فقال لهم حين أنفق كل شيء بيده ‏:‏ ‏\"‏ما يكن عندي من خير فلن أدخره عنكم ، ومن يستعفف يعفه الله، ومن يستغن يغنه الله، ومن يتصبر يصبره الله‏.‏ وما أعطي أحد عطاءً خيراً وأوسع من الصبر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "Certain people of the Ansar asked the Messenger of Allah (ﷺ) and he gave them; then they again asked him and he gave them until all what he possessed was exhausted. Then the Prophet (ﷺ) said, \"Whatever wealth I have, I will not withhold from you. Whosoever would be chaste and modest; Allah will keep him chaste and modest and whosoever would seek self-sufficiency, Allah will make him self-sufficient; and whosoever would be patient, Allah will give him patience, and no one is granted a gift better and more comprehensive than patience\"..",
+      "terjemah_id": "Dari Abu Sa'id Sa'd bin Malik bin Sinan Al-Khudri radhiyallahu 'anhuma, bahwa orang-orang dari kaum Anshar meminta kepada Rasulullah ﷺ, lalu beliau memberi mereka. Kemudian mereka meminta lagi, dan beliau memberi lagi, hingga habis apa yang ada pada beliau. Ketika beliau telah menginfakkan semua yang ada di tangannya, beliau bersabda kepada mereka: \"Kebaikan (harta) apa pun yang ada padaku, tidak akan aku simpan dari kalian. Siapa yang berusaha menjaga kehormatan dirinya, Allah akan menjaganya. Siapa yang merasa cukup, Allah akan mencukupkannya. Siapa yang berusaha bersabar, Allah akan menjadikannya sabar. Dan tidaklah seseorang diberi suatu pemberian yang lebih baik dan lebih luas daripada kesabaran.\" (Muttafaq 'alaih)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Sabar adalah pemberian Allah yang paling baik dan paling luas. Orang yang berusaha menjaga diri, merasa cukup, dan bersabar akan ditolong Allah.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "وَمَنْ يَسْتَعْفِفْ يُعِفَّهُ اللَّهُ، وَمَنْ يَسْتَغْنِ يُغْنِهِ اللَّهُ، وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+      "sabda_arti": "\"Siapa yang menjaga kehormatan dirinya, Allah akan menjaganya. Siapa yang merasa cukup, Allah akan mencukupkannya. Siapa yang berusaha sabar, Allah akan menyabarkannya. Tidak ada pemberian yang lebih baik dan lebih luas daripada sabar.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+      "pelajaran": [
+        "Jaga diri dari meminta-minta",
+        "Rasa cukup datang dari Allah",
+        "Sabar itu dilatih, Allah yang menolong"
+      ],
+      "video": {
+        "durasi": 75.2,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 8.3,
+            "latar": "iso_sabar_hadiah",
+            "latar_per_kalimat": [
+              "iso_sabar_hadiah",
+              "iso_lembah_emas"
+            ],
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 8.3,
+            "selesai": 23.73,
+            "latar": "iso_anshar_minta",
+            "latar_per_kalimat": [
+              "iso_anshar_minta",
+              "iso_anshar_habis"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 23.73,
+            "selesai": 60.33,
+            "latar": "iso_anshar_habis",
+            "latar_per_kalimat": [
+              "iso_anshar_habis",
+              "iso_jaga_diri",
+              "iso_merasa_cukup",
+              "iso_sabar_hadiah"
+            ],
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 60.33,
+            "selesai": 69.5,
+            "latar": "iso_jaga_diri",
+            "latar_per_kalimat": [
+              "iso_jaga_diri",
+              "iso_merasa_cukup",
+              "iso_sabar_hadiah"
+            ],
+            "badge": "Riyadus Shalihin No. 26",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 69.5,
+            "selesai": 75.2,
+            "latar": "iso_jaga_diri",
+            "follow_mulai": 71.06
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.71,
+            "isi": "Apa *pemberian terbaik* yang bisa kamu dapat?",
+            "lama_ucap": 2.4
+          },
+          {
+            "mulai": 3.71,
+            "selesai": 8.3,
+            "isi": "Bukan harta. Jawabannya ada di *hadist ini.*",
+            "lama_ucap": 3.35
+          },
+          {
+            "mulai": 8.3,
+            "selesai": 17.46,
+            "isi": "Abu Sa'id Al-Khudri meriwayatkan, orang-orang Anshar *meminta* kepada Rasulullah ﷺ, dan beliau memberi.",
+            "lama_ucap": 8.16
+          },
+          {
+            "mulai": 17.46,
+            "selesai": 23.73,
+            "isi": "Mereka meminta lagi, beliau memberi lagi, sampai *habis* semua yang ada pada beliau.",
+            "lama_ucap": 5.64
+          },
+          {
+            "mulai": 23.73,
+            "selesai": 27.32,
+            "isi": "Lalu beliau ﷺ *bersabda:*",
+            "lama_ucap": 3.05
+          },
+          {
+            "mulai": 27.33,
+            "selesai": 43.77,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 43.77,
+            "selesai": 48.86,
+            "isi": "\"Siapa yang *menjaga kehormatan diri*, Allah akan menjaganya.\"",
+            "lama_ucap": 3.96
+          },
+          {
+            "mulai": 48.86,
+            "selesai": 55.5,
+            "isi": "\"Siapa yang *merasa cukup*, Allah cukupkan. Siapa yang *berusaha sabar*, Allah sabarkan.\"",
+            "lama_ucap": 6.05
+          },
+          {
+            "mulai": 55.5,
+            "selesai": 60.33,
+            "isi": "\"Tidak ada pemberian yang *lebih baik dan lebih luas* daripada sabar.\"",
+            "lama_ucap": 3.88
+          },
+          {
+            "mulai": 60.33,
+            "selesai": 63.05,
+            "isi": "Jaga diri dari *meminta-minta.*",
+            "lama_ucap": 2.01
+          },
+          {
+            "mulai": 63.05,
+            "selesai": 66.07,
+            "isi": "Rasa *cukup* datang dari Allah.",
+            "lama_ucap": 2.17
+          },
+          {
+            "mulai": 66.07,
+            "selesai": 69.5,
+            "isi": "Sabar itu *dilatih*, Allah yang menolong.",
+            "lama_ucap": 2.71
+          },
+          {
+            "mulai": 69.5,
+            "selesai": 71.06,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.95
+          },
+          {
+            "mulai": 71.06,
+            "selesai": 75.2,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.24
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-61-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 27.68,
+          "selesai": 43.12,
+          "kata": [
+            27.84,
+            28.36,
+            29.4,
+            30.16,
+            31.44,
+            31.84,
+            32.96,
+            33.52,
+            34.72,
+            35.08,
+            36.08,
+            36.96,
+            38.0,
+            38.56,
+            39.12,
+            39.76,
+            40.68,
+            41.36,
+            42.16,
+            42.4
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Sabar"
+    },
+    {
+      "nomor": 62,
+      "id_dataset": 27,
+      "nomor_kitab": 27,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Shuhaib bin Sinan radhiyallahu 'anhu",
+      "perawi_en": "Abu Yahya Suhaib bin Sinan (May Allah be pleased with him) reported that:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن أبي يحيى صهيب بن سنان رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏\n\"‏عجبا لأمر المؤمن إن أمره كله له خير، وليس ذلك لأحد إلا للمؤمن ‏:‏ إن أصابته سراء شكر فكان خيراً له، وإن أصابته ضراء صبر فكان خيراً له‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "The Messenger of Allah (ﷺ) said, \"How wonderful is the case of a believer; there is good for him in everything and this applies only to a believer. If prosperity attends him, he expresses gratitude to Allah and that is good for him; and if adversity befalls him, he endures it patiently and that is better for him\"..",
+      "terjemah_id": "Dari Abu Yahya Shuhaib bin Sinan radhiyallahu 'anhu, ia berkata: Rasulullah ﷺ bersabda: \"Sungguh menakjubkan urusan seorang mukmin. Sesungguhnya semua urusannya baik baginya, dan itu tidak dimiliki oleh siapa pun kecuali orang mukmin. Jika ia mendapat kesenangan, ia bersyukur, maka itu baik baginya. Dan jika ia ditimpa kesusahan, ia bersabar, maka itu baik baginya.\" (HR. Muslim)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Bagi orang beriman, nikmat dan musibah sama-sama membawa kebaikan: nikmat disyukuri, musibah disabari.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ لَهُ خَيْرٌ، وَلَيْسَ ذَلِكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ، إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ",
+      "sabda_arti": "\"Sungguh menakjubkan urusan seorang mukmin. Semua urusannya baik baginya, dan itu hanya dimiliki orang mukmin. Jika mendapat kesenangan, ia bersyukur, maka itu baik baginya. Jika ditimpa kesusahan, ia bersabar, maka itu baik baginya.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "صَبَرَ فَكَانَ خَيْرًا لَهُ",
+      "pelajaran": [
+        "Saat lapang, bersyukur",
+        "Saat sempit, bersabar",
+        "Yakinlah takdir Allah selalu baik"
+      ],
+      "video": {
+        "durasi": 68.22,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 5.54,
+            "latar": "iso_semua_baik",
+            "latar_per_kalimat": [
+              "iso_semua_baik",
+              "iso_semua_baik"
+            ],
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 5.54,
+            "selesai": 11.26,
+            "latar": "iso_majelis_nur"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 11.26,
+            "selesai": 47.04,
+            "latar": "iso_semua_baik",
+            "latar_per_kalimat": [
+              "iso_semua_baik",
+              "iso_syukur",
+              "iso_ujian"
+            ],
+            "badge": "HR. Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 47.04,
+            "selesai": 54.0,
+            "latar": "iso_majelis_cinta",
+            "latar_per_kalimat": [
+              "iso_majelis_cinta",
+              "iso_semua_baik"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 54.0,
+            "selesai": 62.24,
+            "latar": "iso_syukur",
+            "latar_per_kalimat": [
+              "iso_syukur",
+              "iso_ujian",
+              "iso_semua_baik"
+            ],
+            "badge": "Riyadus Shalihin No. 27",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 62.24,
+            "selesai": 68.22,
+            "latar": "iso_syukur",
+            "follow_mulai": 63.98
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.42,
+            "isi": "Ada orang yang *semua urusannya* baik.",
+            "lama_ucap": 2.48
+          },
+          {
+            "mulai": 3.42,
+            "selesai": 5.54,
+            "isi": "Siapa dia?",
+            "lama_ucap": 0.67
+          },
+          {
+            "mulai": 5.54,
+            "selesai": 11.26,
+            "isi": "Shuhaib bin Sinan meriwayatkan, *Rasulullah ﷺ* bersabda:",
+            "lama_ucap": 5.0
+          },
+          {
+            "mulai": 11.26,
+            "selesai": 31.12,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 31.12,
+            "selesai": 36.88,
+            "isi": "\"Sungguh menakjubkan urusan seorang mukmin. *Semua urusannya baik* baginya.\"",
+            "lama_ucap": 5.05
+          },
+          {
+            "mulai": 36.88,
+            "selesai": 41.92,
+            "isi": "\"Jika mendapat kesenangan, ia *bersyukur*, dan itu baik baginya.\"",
+            "lama_ucap": 4.33
+          },
+          {
+            "mulai": 41.92,
+            "selesai": 47.04,
+            "isi": "\"Jika ditimpa kesusahan, ia *bersabar*, dan itu baik baginya.\"",
+            "lama_ucap": 4.49
+          },
+          {
+            "mulai": 47.04,
+            "selesai": 50.16,
+            "isi": "Dan itu *hanya* untuk orang beriman.",
+            "lama_ucap": 2.4
+          },
+          {
+            "mulai": 50.16,
+            "selesai": 54.0,
+            "isi": "Senang atau susah, keduanya jadi *kebaikan.*",
+            "lama_ucap": 3.28
+          },
+          {
+            "mulai": 54.0,
+            "selesai": 56.32,
+            "isi": "Saat lapang, *bersyukur.*",
+            "lama_ucap": 1.83
+          },
+          {
+            "mulai": 56.32,
+            "selesai": 58.71,
+            "isi": "Saat sempit, *bersabar.*",
+            "lama_ucap": 1.84
+          },
+          {
+            "mulai": 58.71,
+            "selesai": 62.24,
+            "isi": "Yakinlah, takdir Allah *selalu baik.*",
+            "lama_ucap": 2.89
+          },
+          {
+            "mulai": 62.24,
+            "selesai": 63.98,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.12
+          },
+          {
+            "mulai": 63.98,
+            "selesai": 68.22,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.34
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-62-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 11.65,
+          "selesai": 30.61,
+          "kata": [
+            11.81,
+            12.53,
+            13.17,
+            14.61,
+            15.33,
+            16.21,
+            17.01,
+            17.49,
+            18.49,
+            19.01,
+            19.53,
+            20.45,
+            20.93,
+            22.17,
+            22.37,
+            23.09,
+            24.13,
+            24.69,
+            25.29,
+            25.73,
+            26.42,
+            26.73,
+            27.49,
+            28.49,
+            29.01,
+            29.61,
+            30.09
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Sabar"
     }
   ],
   "brand": {

@@ -67,6 +67,8 @@ TOPIK = {
     58: ("Punya satu lembah emas, manusia ingin dua 🪙", ["taubat", "qanaah", "cintadunia", "ingatmati"]),
     59: ("Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿", ["taubat", "hidayah", "husnulkhatimah", "janganputusasa"]),
     60: ("Bersuci itu separuh iman. Ini lanjutannya ✨", ["wudhu", "dzikir", "shalat", "amalanringan"]),
+    61: ("Pemberian terbaik bukan harta, tapi ini 🎁", ["sabar", "qanaah", "iffah", "pemberianterbaik"]),
+    62: ("Semua urusan orang beriman itu baik. Kok bisa? 🌤️", ["sabar", "syukur", "mukmin", "husnuzan"]),
 }
 UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
         "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]
