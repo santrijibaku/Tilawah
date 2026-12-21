@@ -183,8 +183,8 @@ const BayanganTanah: React.FC<{x: number; y: number; lebar: number; opacity?: nu
 // dan bila sedang berbicara, ayunan kecil yang lebih cepat.
 const TokohUrutan: React.FC<{
   urutan: {g: Gambar; mulai: number}[]; x: number; y: number; skala: number; jangkar?: Jangkar; pudar?: number; tunda?: number;
-  cermin?: boolean; goyang?: number; bicara?: boolean; hormatKe?: number; warna?: string;
-}> = ({urutan, x, y, skala, jangkar, pudar = 13, tunda = 0, cermin, goyang = 0.45, bicara, hormatKe, warna}) => {
+  cermin?: boolean; goyang?: number; bicara?: boolean; hormatKe?: number; warna?: string; lembut?: boolean;
+}> = ({urutan, x, y, skala, jangkar, pudar = 13, tunda = 0, cermin, goyang = 0.45, bicara, hormatKe, warna, lembut}) => {
   const f = useCurrentFrame() - tunda;
   let k = 0;
   for (let i = 0; i < urutan.length; i++) if (f >= urutan[i].mulai) k = i;
@@ -195,12 +195,13 @@ const TokohUrutan: React.FC<{
   const dLama = k > 0 ? urutan[k - 1].g.l.info[urutan[k - 1].g.i] : null;
   const dBaru = sekarang.g.l.info[sekarang.g.i];
   const rasio = (a: number, b: number) => Math.min(1.8, Math.max(0.55, a / b));
-  const rx = dLama ? rasio(dLama.w, dBaru.w) : 1;
-  const ry = dLama ? rasio(dLama.h, dBaru.h) : 1;
+  // lembut: ganti gestur tangan saja (badan tetap) -> tanpa melar/menyusut, hanya lebur halus
+  const rx = dLama && !lembut ? rasio(dLama.w, dBaru.w) : 1;
+  const ry = dLama && !lembut ? rasio(dLama.h, dBaru.h) : 1;
   const sxBaru = rx + (1 - rx) * p, syBaru = ry + (1 - ry) * p;
   const sxLama = 1 + (1 / rx - 1) * p, syLama = 1 + (1 / ry - 1) * p;
-  const opBaru = interpolate(p, [0, 0.55], [0, 1], klem);
-  const opLama = interpolate(p, [0.35, 1], [1, 0], klem);
+  const opBaru = interpolate(p, lembut ? [0, 0.7] : [0, 0.55], [0, 1], klem);
+  const opLama = interpolate(p, lembut ? [0.3, 1] : [0.35, 1], [1, 0], klem);
   const fase = x * 0.37;
   const napas = 1 + 0.008 * Math.sin((f + fase) / 13);
   let miring = (hormatKe !== undefined ? 0.4 : 1) * (goyang * Math.sin((f + fase) / 37) + 0.25 * goyang * Math.sin((f + fase) / 11));
@@ -917,16 +918,16 @@ const AdeganDebatNajran: React.FC<{
   // langkah kecil: pembicara maju sedikit saat gilirannya, mundur saat mendengarkan
   const halus = (t: number) => Easing.inOut(Easing.cubic)(Math.min(1, Math.max(0, t)));
   const maju = (bicara: boolean) => {
-    if (giliran !== 'keduanya') return bicara ? halus(f / 18) : 0;
-    const t = (f % putaran) / 14;
+    if (giliran !== 'keduanya') return bicara ? halus(f / 30) : 0;
+    const t = (f % putaran) / 26;
     return Math.floor(f / putaran) === 0 && !bicara ? 0 : bicara ? halus(t) : 1 - halus(t);
   };
   // orang Najran (baju merah): berbicara (0) dengan sesekali menautkan tangan (3); saat mendengarkan sebaliknya
   const urutNajran: {g: Gambar; mulai: number}[] = [];
   if (giliran === 'keduanya') {
-    for (let t = 0; t < durasi + putaran; t += putaran * 2) {
+    for (let t = 0; t < durasi + putaran * 4; t += putaran * 4) {
       urutNajran.push({g: {l: NAJRAN, i: 3}, mulai: t});
-      urutNajran.push({g: {l: NAJRAN, i: 0}, mulai: t + putaran});
+      urutNajran.push({g: {l: NAJRAN, i: 0}, mulai: t + putaran * 2 + 6});
     }
   } else if (giliran === 'nasrani') {
     for (let t = 0; t < durasi + 120; t += 110) {
@@ -945,8 +946,8 @@ const AdeganDebatNajran: React.FC<{
     urutBisik.push({g: {l: BISIK, i: 4}, mulai: t});
     urutBisik.push({g: {l: BISIK, i: 0}, mulai: t + 70});
   }
-  const xYahudi = 300 + 26 * maju(yahudiBicara);
-  const xNasrani = 790 - 26 * maju(nasraniBicara);
+  const xYahudi = 300 + 16 * maju(yahudiBicara);
+  const xNasrani = 790 - 16 * maju(nasraniBicara);
   return (
     <Panggung
       latar={latar} durasi={durasi} redup={redup}
@@ -958,10 +959,10 @@ const AdeganDebatNajran: React.FC<{
       {/* rombongan di belakang: dua orang Najran (satu memegang dada), dua pengamat berbisik */}
       <TokohUrutan urutan={[{g: {l: NAJRAN, i: 4}, mulai: 0}]} x={905} y={1180} skala={0.38} jangkar="tengah" tunda={41} goyang={0.6} />
       <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={185} y={1195} skala={0.41} jangkar="tengah" tunda={13} goyang={0.6} bicara={f % 140 > 75 && f % 140 < 125} />
-      <TokohUrutan urutan={urutBisik} x={70} y={1205} skala={0.42} jangkar="tengah" tunda={5} pudar={10} />
+      <TokohUrutan urutan={urutBisik} x={70} y={1205} skala={0.42} jangkar="tengah" tunda={5} pudar={22} lembut />
       <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={1000} y={1200} skala={0.42} jangkar="tengah" tunda={29} goyang={0.55} />
       <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={xYahudi} y={1240} skala={0.48} jangkar="tengah" cermin bicara={yahudiBicara} goyang={yahudiBicara ? 0.5 : 0.3} />
-      <TokohUrutan urutan={urutNajran} x={xNasrani} y={1240} skala={0.48} jangkar="tengah" bicara={nasraniBicara} pudar={10} goyang={nasraniBicara ? 0.5 : 0.3} />
+      <TokohUrutan urutan={urutNajran} x={xNasrani} y={1240} skala={0.48} jangkar="tengah" bicara={nasraniBicara} pudar={24} lembut goyang={nasraniBicara ? 0.5 : 0.3} />
       <Butiran jumlah={16} atas={600} bawah={1250} warna="#FFEBC0" />
     </Panggung>
   );
