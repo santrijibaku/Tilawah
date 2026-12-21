@@ -29,3 +29,5 @@ Sudah disetujui (acc). Tayangkan berurutan dari atas.
 | 23 | 23 | Punya satu lembah emas, manusia ingin dua 🪙 | `out/hadist-58-lengkap.mp4` | `caption/video-58.txt` |
 | 24 | 24 | Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿 | `out/hadist-59-lengkap.mp4` | `caption/video-59.txt` |
 | 25 | 25 | Bersuci itu separuh iman. Ini lanjutannya ✨ | `out/hadist-60-lengkap.mp4` | `caption/video-60.txt` |
+| 26 | 26 | Pemberian terbaik bukan harta, tapi ini 🎁 | `out/hadist-61-lengkap.mp4` | `caption/video-61.txt` |
+| 27 | 27 | Semua urusan orang beriman itu baik. Kok bisa? 🌤️ | `out/hadist-62-lengkap.mp4` | `caption/video-62.txt` |

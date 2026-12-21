@@ -226,6 +226,24 @@
       "file_video": "out/hadist-60-lengkap.mp4",
       "caption": "caption/video-60.txt",
       "bagian_caption": "caption/SEMUA-CAPTION.md#video-60"
+    },
+    {
+      "urutan": 26,
+      "no_kitab": 26,
+      "video": 61,
+      "judul": "Pemberian terbaik bukan harta, tapi ini 🎁",
+      "file_video": "out/hadist-61-lengkap.mp4",
+      "caption": "caption/video-61.txt",
+      "bagian_caption": "caption/SEMUA-CAPTION.md#video-61"
+    },
+    {
+      "urutan": 27,
+      "no_kitab": 27,
+      "video": 62,
+      "judul": "Semua urusan orang beriman itu baik. Kok bisa? 🌤️",
+      "file_video": "out/hadist-62-lengkap.mp4",
+      "caption": "caption/video-62.txt",
+      "bagian_caption": "caption/SEMUA-CAPTION.md#video-62"
     }
   ]
 }
