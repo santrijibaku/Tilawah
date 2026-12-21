@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Easing, Img, interpolate, Loop, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import infoMajelis from '../public/latar-ai/majelis/info.json';
 import infoBerbalik from '../public/latar-ai/berbalik/info.json';
 import infoShalat1 from '../public/latar-ai/shalat-1/info.json';
@@ -76,6 +76,29 @@ type Gambar = {l: Lembar; i: number};
 
 /* ---------- Kamera: latar + isi bergerak pelan bersama ---------- */
 
+// Latar lukis yang sudah dihidupkan jadi video (public/latar-gerak/<latar>.mp4): nama -> jumlah frame klip (30 fps)
+const LATAR_GERAK: Record<string, number> = {'masjid-luar': 150};
+const gayaLatar: React.CSSProperties = {position: 'absolute', left: -20, top: 0, width: 1120, height: 1920, objectFit: 'cover'};
+// Klip diputar berulang; di tiap sambungan ujung klip dilebur ke awal klip supaya tidak ada lompatan
+const LatarGerak: React.FC<{latar: string; frame: number}> = ({latar, frame}) => {
+  const f = useCurrentFrame();
+  const X = 20;
+  const P = frame - X - 2;
+  const src = staticFile(`latar-gerak/${latar}.mp4`);
+  const k = f % P;
+  const lebur = f >= P && k < X ? 1 - k / X : 0;
+  return (
+    <>
+      <Loop durationInFrames={P}><OffthreadVideo src={src} muted style={gayaLatar} /></Loop>
+      {lebur > 0 ? (
+        <AbsoluteFill style={{opacity: lebur}}>
+          <Loop durationInFrames={P}><Sequence durationInFrames={X}><OffthreadVideo src={src} muted startFrom={P} style={gayaLatar} /></Sequence></Loop>
+        </AbsoluteFill>
+      ) : null}
+    </>
+  );
+};
+
 const Panggung: React.FC<{
   latar: string; durasi: number; redup?: boolean; children?: React.ReactNode;
   zoom?: [number, number]; geser?: [number, number]; titik?: string; gelapBawah?: number;
@@ -86,7 +109,7 @@ const Panggung: React.FC<{
   return (
     <AbsoluteFill style={{overflow: 'hidden', backgroundColor: '#120d08'}}>
       <AbsoluteFill style={{transform: `translateX(${x}px) scale(${z})`, transformOrigin: titik}}>
-        <Img src={staticFile(`latar-ai/${latar}.png`)} style={{position: 'absolute', left: -20, top: 0, width: 1120, height: 1920, objectFit: 'cover'}} />
+        {LATAR_GERAK[latar] ? <LatarGerak latar={latar} frame={LATAR_GERAK[latar]} /> : <Img src={staticFile(`latar-ai/${latar}.png`)} style={gayaLatar} />}
         {children}
       </AbsoluteFill>
       {/* gelap di bawah agar teks kalimat terbaca */}
