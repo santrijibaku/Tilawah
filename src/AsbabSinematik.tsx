@@ -145,39 +145,43 @@ const efekLatar = (latar = ''): ('debu' | 'kilau' | 'bintang' | 'api')[] => {
 
 export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; children: React.ReactNode}> = ({latar, durasi, children}) => {
   const f = useCurrentFrame();
-  // pilih arah gerak tetap per latar supaya tiap adegan beda
-  const r = random(`gerak-${latar}`);
-  const t = interpolate(f, [0, durasi], [0, 1], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
+  // adegan dipecah jadi beberapa shot (+-5 detik): tiap shot punya sudut & gerak kamera sendiri
+  const nShot = Math.max(1, Math.round(durasi / 150));
+  const panjang = durasi / nShot;
+  const ke = Math.min(nShot - 1, Math.floor(f / panjang));
+  const fs = f - ke * panjang;
+  const r = random(`gerak-${latar}-${ke}`);
+  const t = interpolate(fs, [0, panjang], [0, 1], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
   // gerak kamera sinematik: zoom in, zoom out, crane dari atas / dari bawah, geser diagonal, putar pelan
   let s = 1.06, x = 0, y = 0, rx = 0, rz = 0;
-  const jenis = Math.floor(r * 7);
-  if (jenis === 0) s = 1.02 + 0.13 * t;                                    // zoom in (dorong)
-  else if (jenis === 1) s = 1.17 - 0.14 * t;                               // zoom out (tarik)
-  else if (jenis === 2) { s = 1.2; y = 120 - 170 * t; rx = 5 * (1 - t); }   // dari atas: kamera turun, sudut tinggi -> sejajar
-  else if (jenis === 3) { s = 1.2; y = -110 + 160 * t; rx = -5 * (1 - t); } // dari bawah: kamera naik, sudut rendah -> sejajar
-  else if (jenis === 4) { s = 1.05 + 0.09 * t; x = -40 + 80 * t; y = 30 - 50 * t; } // dorong diagonal
-  else if (jenis === 5) { s = 1.14 - 0.08 * t; x = 40 - 80 * t; }           // tarik sambil geser
-  else { s = 1.1 + 0.06 * t; rz = -1.4 + 2.8 * t; }                        // putar pelan + dorong
+  const jenis = (Math.floor(r * 7) + ke * 3) % 7; // shot berurutan selalu beda gerak
+  if (jenis === 0) s = 1.02 + 0.1 * t;                                     // zoom in (dorong)
+  else if (jenis === 1) s = 1.14 - 0.11 * t;                               // zoom out (tarik)
+  else if (jenis === 2) { s = 1.2; y = 100 - 140 * t; rx = 4 * (1 - t); }   // dari atas: kamera turun, sudut tinggi -> sejajar
+  else if (jenis === 3) { s = 1.2; y = -90 + 130 * t; rx = -4 * (1 - t); }  // dari bawah: kamera naik, sudut rendah -> sejajar
+  else if (jenis === 4) { s = 1.05 + 0.07 * t; x = -34 + 68 * t; y = 24 - 40 * t; } // dorong diagonal
+  else if (jenis === 5) { s = 1.12 - 0.06 * t; x = 34 - 68 * t; }           // tarik sambil geser
+  else { s = 1.1 + 0.05 * t; rz = -1.2 + 2.4 * t; }                        // putar pelan + dorong
   x += 4 * Math.sin(f / 23); y += 3 * Math.sin(f / 31 + 1); // goyang kamera tangan
   const masuk = interpolate(f, [0, LEBUR + 4], [1.05, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   // parallax 2.5D searah gerak kamera: bagian dekat & jauh bergeser berlawanan terhadap tokoh
   const u = 2 * t - 1;
   const px = jenis === 4 ? -u : jenis === 5 ? u : jenis === 6 ? 0.5 * u : 0.25 * Math.sin(f / 70);
   const py = jenis === 0 ? 0.8 * u : jenis === 1 ? -0.8 * u : jenis === 2 ? u : jenis === 3 ? -u : 0.3 * u;
-  // fokus kamera: latar jauh pelan-pelan kabur, perhatian tertuju ke tokoh
-  const kabur = interpolate(f, [0, Math.min(durasi * 0.45, 90)], [0.3, 2.4], {extrapolateRight: 'clamp'});
+  // fokus kamera: tiap shot mulai agak tajam lalu latar jauh pelan-pelan kabur (perhatian ke tokoh)
+  const kabur = interpolate(fs, [0, Math.min(panjang * 0.5, 75)], [ke === 0 ? 0.3 : 1.2, 2.4], {extrapolateRight: 'clamp'});
   const kam: Kamera = {px, py, kabur};
-  // potong shot di tengah adegan panjang: dari lebar ke lebih dekat (punch-in), dengan kilat lembut
-  const potong = durasi > 210 ? Math.round(durasi * 0.52) : Infinity;
-  const dekat = f >= potong ? 1.2 : 1;
-  const kilat = f >= potong ? interpolate(f - potong, [0, 7], [0.22, 0], {extrapolateRight: 'clamp'}) : 0;
+  // bingkai tiap shot: lebar -> dekat tengah -> dekat kiri/kanan (sudut berbeda), dengan kilat lembut di potongan
+  const BINGKAI: [number, string][] = [[1, '50% 60%'], [1.2, '50% 62%'], [1.16, '32% 62%'], [1.08, '50% 58%'], [1.16, '68% 62%']];
+  const [dekat, pusat] = BINGKAI[ke % BINGKAI.length];
+  const kilat = ke > 0 ? interpolate(fs, [0, 6], [0.14, 0], {extrapolateRight: 'clamp'}) : 0;
   const luar = /pasar|kampung|pinggir|kebun|oasis|sumur|gang|warga|debat|datang|jalan|madinah_pagi|najran|halaman/.test(latar ?? '');
   const malam = /malam|bintang|kemah|atap/.test(latar ?? '');
   const acak = random(`daun-${latar}`);
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <KameraKonteks.Provider value={kam}>
-        <AbsoluteFill style={{transformOrigin: '50% 60%', transform: `scale(${dekat})`}}>
+        <AbsoluteFill style={{transformOrigin: pusat, transform: `scale(${dekat})`}}>
           <AbsoluteFill style={{transform: `perspective(1800px) translate(${x}px, ${y}px) rotateX(${rx}deg) rotate(${rz}deg) scale(${s * masuk})`}}>{children}</AbsoluteFill>
         </AbsoluteFill>
       </KameraKonteks.Provider>
