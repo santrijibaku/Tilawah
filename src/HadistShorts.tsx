@@ -8,6 +8,10 @@ import {
 } from './ilustrasi';
 import {latarNiat} from './adeganNiat';
 import {latarTaubat} from './adeganTaubat';
+import {latarIso, PETA_ISO_45} from './adeganIso';
+
+// mode uji isometrik: latar lama diganti adegan isometrik
+const IsoCtx = React.createContext(false);
 
 loadFonts();
 
@@ -64,7 +68,7 @@ type Hadist = (typeof data.hadist)[number] & {
   pelajaran?: string[];
 };
 
-export type HadistProps = {index: number};
+export type HadistProps = {index: number; iso?: boolean};
 export const hadistDefaults: HadistProps = {index: 0};
 
 const ambil = (index: number): Hadist => (data.hadist[index] ?? data.hadist[0]) as Hadist;
@@ -1078,6 +1082,11 @@ const PemandanganDirham: React.FC<{durasi: number; redup?: boolean}> = ({durasi,
 };
 
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
+  const iso = React.useContext(IsoCtx);
+  if (iso && latar && PETA_ISO_45[latar]) {
+    const el = latarIso(PETA_ISO_45[latar], durasi);
+    if (el) return <AbsoluteFill>{el}{redup && <AbsoluteFill style={{background: '#1A140F', opacity: 0.35}} />}</AbsoluteFill>;
+  }
   switch (latar) {
     case 'pintu':
       return <PemandanganPintu durasi={durasi} redup={redup} />;
@@ -1574,7 +1583,13 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
 
 /* ---------- Komposisi utama ---------- */
 
-export const HadistShorts: React.FC<HadistProps> = ({index}) => {
+export const HadistShorts: React.FC<HadistProps> = ({index, iso}) => (
+  <IsoCtx.Provider value={!!iso}>
+    <HadistShortsIsi index={index} />
+  </IsoCtx.Provider>
+);
+
+const HadistShortsIsi: React.FC<HadistProps> = ({index}) => {
   const h = ambil(index);
   const v = h.video;
   if (!v) {

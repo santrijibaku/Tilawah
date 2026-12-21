@@ -396,11 +396,12 @@ export const Tokoh: React.FC<{
   masukDari?: number; // posisi x awal: tokoh berjalan masuk ke x
   gaya?: GayaTokoh;
   jenggot?: boolean;
-}> = ({x: xAkhir, warna, tinggi = 330, kainKepala = '#EDE3D0', menunduk, gerak = 'diam', balik, masukDari, gaya, jenggot}) => {
+  langkah?: boolean; // paksa animasi berjalan di tempat (dipakai adegan isometrik)
+}> = ({x: xAkhir, warna, tinggi = 330, kainKepala = '#EDE3D0', menunduk, gerak = 'diam', balik, masukDari, gaya, jenggot, langkah}) => {
   const f = useCurrentFrame();
   const lamaJalan = 45;
   const x = masukDari === undefined ? xAkhir : interpolate(f, [0, lamaJalan], [masukDari, xAkhir], {extrapolateRight: 'clamp'});
-  const jalan = masukDari !== undefined && f < lamaJalan;
+  const jalan = langkah || (masukDari !== undefined && f < lamaJalan);
   const ayun = jalan ? Math.sin(f / 3.2) : 0;
   const napas = Math.sin(f / 20) * 3;
   const y0 = HORIZON + 150;
