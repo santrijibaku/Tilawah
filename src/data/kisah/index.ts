@@ -12,6 +12,7 @@ import k2_143 from './2-143.json';
 import k2_144 from './2-144.json';
 import k2_158 from './2-158.json';
 import k2_187 from './2-187.json';
+import k2_187_lama from './2-187-lama.json';
 
 export const KISAH = {
   '2-089': k2_089,
@@ -26,4 +27,5 @@ export const KISAH = {
   '2-144': k2_144,
   '2-158': k2_158,
   '2-187': k2_187,
+  '2-187-lama': k2_187_lama,
 };

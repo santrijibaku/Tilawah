@@ -134,7 +134,7 @@ export const LapisanSinematik: React.FC<{kisah: string; part: number; durasi: nu
 /* ---------- Sentuhan sinematik untuk latar lukis (tanpa kredit) ---------- */
 
 // Kisah yang latar lukisnya diberi gerak kamera, partikel, sapuan cahaya & vinyet.
-const SENTUHAN = new Set<string>(['2-104', '2-113', '2-115', '2-125', '2-135', '2-142', '2-158', '2-187']);
+const SENTUHAN = new Set<string>(['2-104', '2-113', '2-115', '2-125', '2-135', '2-142', '2-158', '2-187', '2-187-lama']);
 export const pakaiSentuhan = (kisah: string) => SENTUHAN.has(kisah);
 
 const efekLatar = (latar = ''): ('debu' | 'kilau' | 'bintang' | 'api')[] => {

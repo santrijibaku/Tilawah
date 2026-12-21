@@ -1456,6 +1456,8 @@ const Lukis3D: React.FC<{daftar: string[]; durasi: number; redup?: boolean}> = (
 };
 
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
+  // gambar latar lama apa adanya (tanpa tokoh): 'lukis_img:<nama file latar-ai>'
+  if (latar?.startsWith('lukis_img:')) return <Panggung latar={latar.slice(10)} durasi={durasi} redup={redup} />;
   if (latar?.startsWith('lukis3d:')) return <Lukis3D daftar={latar.slice(8).split(',')} durasi={durasi} redup={redup} />;
   switch (latar) {
     case 'lukis_baitul_maqdis':
