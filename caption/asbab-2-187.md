@@ -15,10 +15,10 @@ Catatan:
 - Ayat dibacakan terjemahnya dalam dua bagian: Part 2 (awal ayat sampai "sampai (datang) malam"), Part 3 (sisanya).
 - Mohon dicek ulang (idealnya oleh ustadz) sebelum diunggah.
 
-Video: gaya lukis 3D + kamera 3D (parallax, fokus, shot ±5 detik, asap emas), kartu ayat dibacakan terjemahnya oleh narator (tanpa murattal).
+Video: gaya lukis (tokoh sprite lukisan bergerak halus: bekerja, pulang, bertanya, tertidur, pingsan, ditolong; istri pergi & kembali membawa makanan) + kamera cerita (zoom ekstrem ke pintu, periuk kosong & mangkuk makanan) + kamera 3D, kartu ayat dibacakan terjemahnya oleh narator (tanpa murattal).
 Adab ilustrasi:
 - Semua tokoh laki-laki tanpa wajah atau terlihat dari belakang; sahabat Anshar tanpa nama.
-- Istri sahabat hanya disebut dalam narasi, tidak digambarkan.
+- Istri sahabat ditampilkan dengan wajah tertutup bayangan, berbusana longgar dan berkhimar panjang.
 - Nabi ﷺ tidak digambarkan; wahyu digambarkan sebagai cahaya.
 
 Urutan unggah: Part 1, lalu Part 2, lalu Part 3. Lanjutan seri sesuai urutan kitab (setelah QS Al-Baqarah 158).

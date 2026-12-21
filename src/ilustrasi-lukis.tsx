@@ -13,6 +13,12 @@ import infoWarga from '../public/latar-ai/warga/info.json';
 import infoBerbisik from '../public/latar-ai/berbisik/info.json';
 import infoNajran from '../public/latar-ai/najran/info.json';
 import infoUmar from '../public/latar-ai/sahabat/umar/info.json';
+import infoKerja from '../public/latar-ai/kerja/info.json';
+import infoRumah from '../public/latar-ai/rumah/info.json';
+import infoIstri from '../public/latar-ai/istri/info.json';
+import infoPingsan from '../public/latar-ai/pingsan/info.json';
+import infoMakan from '../public/latar-ai/makan/info.json';
+import infoGembira from '../public/latar-ai/gembira/info.json';
 
 // Ilustrasi "lukis": latar lukisan AI + tokoh sprite lukisan yang dianimasikan per frame.
 // Adab: Rasulullah ﷺ, para nabi dan Jibril hanya berupa cahaya. Sahabat yang disebut namanya hanya boleh
@@ -72,6 +78,22 @@ const BISIK: Lembar = {folder: 'berbisik', info: infoBerbisik};
 const NAJRAN: Lembar = {folder: 'najran', info: infoNajran};
 // Lembar khusus sahabat: HANYA untuk tokoh itu, HANYA di adegan yang terdaftar di src/data/sahabat.json
 const UMAR: Lembar = {folder: 'sahabat/umar', info: infoUmar};
+// 2:187 (tokoh umum, wajah tertutup bayangan; nama sahabat tidak disebut di ayat -> "seorang sahabat Anshar")
+// Petani Anshar: 0 menarik tali timba (hadap kanan), 1 membawa ember (kanan), 2 mencangkul (kanan),
+// 3 memikul keranjang kurma (kanan), 4 mengusap keringat (tiga perempat)
+const KERJA: Lembar = {folder: 'kerja', info: infoKerja};
+// Petani di rumah: 0 bertanya (hadap kiri), 1 duduk lelah, 2 terkantuk, 3 tertidur bersandar, 4 tertidur berbaring
+const RUMAH: Lembar = {folder: 'rumah', info: infoRumah};
+// Istri (busana longgar & khimar panjang, wajah tertutup bayangan): 0 menjawab (hadap kanan),
+// 1 pergi membawa keranjang (hadap kiri), 2 kembali membawa mangkuk (hadap kanan), 3 berlutut menaruh mangkuk (kanan),
+// 4 berdiri dari belakang
+const ISTRI: Lembar = {folder: 'istri', info: infoIstri};
+// 0 pusing, 1 roboh, 2 pingsan terbaring, 3 penolong berlari (hadap kiri), 4 penolong berlutut (hadap kiri)
+const PINGSAN: Lembar = {folder: 'pingsan', info: infoPingsan};
+// Duduk makan: 0 makan kurma, 1 minum, 2 berdoa, 3 petani memecah roti, 4 orang tua berbicara
+const MAKAN: Lembar = {folder: 'makan', info: infoMakan};
+// Gembira: 0 mengangkat tangan, 1 dua orang berpelukan, 2 petani tangan di dada, 3 orang tua tertawa, 4 pemuda berjalan memanggil (kanan)
+const GEMBIRA: Lembar = {folder: 'gembira', info: infoGembira};
 
 type Gambar = {l: Lembar; i: number};
 
@@ -100,10 +122,22 @@ const LatarGerak: React.FC<{latar: string; frame: number}> = ({latar, frame}) =>
   );
 };
 
+// Kamera cerita: tiap titik [frame, zoom, x, y] = titik (x, y) gambar tampil di tengah layar dengan zoom itu
+// (dorong ekstrem ke benda, tarik mundur, dsb.). Dibatasi supaya tepi gambar tidak pernah terlihat.
+type TitikKamera = [number, number, number, number];
+const transformJalur = (jalur: TitikKamera[], f: number) => {
+  const fs = jalur.map((j) => j[0]);
+  const ez = {...klem, easing: Easing.inOut(Easing.cubic)};
+  const z = Math.max(1, interpolate(f, fs, jalur.map((j) => j[1]), ez));
+  const x = Math.min(1080 - 540 / z, Math.max(540 / z, interpolate(f, fs, jalur.map((j) => j[2]), ez)));
+  const y = Math.min(1920 - 960 / z, Math.max(960 / z, interpolate(f, fs, jalur.map((j) => j[3]), ez)));
+  return `translate(${540 - x * z}px, ${960 - y * z}px) scale(${z})`;
+};
+
 const Panggung: React.FC<{
   latar: string; durasi: number; redup?: boolean; children?: React.ReactNode;
-  zoom?: [number, number]; geser?: [number, number]; titik?: string; gelapBawah?: number;
-}> = ({latar, durasi, redup, children, zoom = [1.0, 1.07], geser = [-14, 14], titik = '50% 62%', gelapBawah = 0.78}) => {
+  zoom?: [number, number]; geser?: [number, number]; titik?: string; gelapBawah?: number; jalur?: TitikKamera[];
+}> = ({latar, durasi, redup, children, zoom = [1.0, 1.07], geser = [-14, 14], titik = '50% 62%', gelapBawah = 0.78, jalur}) => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, Math.max(1, durasi)], zoom, {...klem, easing: Easing.inOut(Easing.quad)});
   const x = interpolate(f, [0, Math.max(1, durasi)], geser, klem);
@@ -111,7 +145,7 @@ const Panggung: React.FC<{
   const idFilter = `kedalaman-${React.useId().replace(/[^a-zA-Z0-9]/g, '')}`;
   return (
     <AbsoluteFill style={{overflow: 'hidden', backgroundColor: '#120d08'}}>
-      <AbsoluteFill style={{transform: `translateX(${x}px) scale(${z})`, transformOrigin: titik}}>
+      <AbsoluteFill style={jalur ? {transform: transformJalur(jalur, f), transformOrigin: '0 0'} : {transform: `translateX(${x}px) scale(${z})`, transformOrigin: titik}}>
         {kam ? <FilterKedalaman id={idFilter} latar={latar} kam={kam} /> : null}
         <div style={{position: 'absolute', inset: 0, filter: kam ? `url(#${idFilter})` : undefined}}>
           {LATAR_GERAK[latar] ? <LatarGerak latar={latar} frame={LATAR_GERAK[latar]} /> : <Img src={staticFile(`latar-ai/${latar}.png`)} style={gayaLatar} />}
@@ -1387,7 +1421,327 @@ const AdeganKemahMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, 
   );
 };
 
+/* ---------- 2:187: adegan bercerita dengan kamera sendiri (kunci 'lukis_k_*') ---------- */
+
+// Posisi x tempat Pejalan berhenti (sama persis dengan logika berhenti di Pejalan), untuk menyambung ke pose diam
+const xHentiPejalan = (l: Lembar, x0: number, skala: number, selesai: number, faseBawaan = 0) => {
+  const n = l.info.length;
+  const video = !!l.siklus;
+  const perGambar = l.siklus?.perGambar ?? 4;
+  const maju = l.siklus?.maju ?? 34;
+  const fase = Math.round((faseBawaan * n) / 8);
+  const modN = (k: number) => ((k % n) + n) % n;
+  const rapat = (d: Info) => (video ? (d.kanan ?? d.w) - (d.tumit ?? 0) : d.w);
+  const berdiri = l.info.map((d, i) => [rapat(d), i]).sort((a, b) => a[0] - b[0]).slice(0, video ? 4 : 2).map((x) => x[1]);
+  let henti = selesai;
+  for (let t = selesai; t < selesai + n * perGambar + 2; t++) {
+    if (berdiri.includes(modN(Math.floor(t / perGambar) + fase))) { henti = t; break; }
+  }
+  return x0 + ((maju * skala) / perGambar) * henti;
+};
+
+// Satu tokoh yang berganti pose (lebur halus), bisa berpindah tempat sambil melangkah, bernapas, berbicara
+type Babak = {
+  g: Gambar; dari: number; x: number; y: number; s: number;
+  ke?: [number, number, number]; // x, y, skala tujuan; bergerak dari 'dari' sampai 'sampai' (atau babak berikutnya)
+  sampai?: number; cermin?: boolean; langkah?: boolean; bicara?: boolean; hilang?: number; jangkar?: Jangkar;
+};
+const Peran: React.FC<{babak: Babak[]; pudar?: number; warna?: string}> = ({babak, pudar = 14, warna}) => {
+  const f = useCurrentFrame();
+  const ez = {...klem, easing: Easing.inOut(Easing.quad)};
+  return (
+    <>
+      {babak.map((b, i) => {
+        const berikut = babak[i + 1]?.dari;
+        if (f < b.dari) return null;
+        if (berikut !== undefined && f > berikut + pudar) return null;
+        const masuk = i === 0 && b.dari === 0 ? 1 : interpolate(f, [b.dari, b.dari + pudar], [0, 1], ez);
+        const keluar = berikut === undefined ? 1 : interpolate(f, [berikut + pudar * 0.45, berikut + pudar], [1, 0], klem);
+        const hilang = b.hilang === undefined ? 1 : interpolate(f, [b.hilang, b.hilang + pudar], [1, 0], klem);
+        const op = Math.min(masuk, keluar, hilang);
+        if (op <= 0) return null;
+        const akhir = b.sampai ?? berikut ?? b.dari + 1;
+        const p = b.ke ? interpolate(f, [b.dari, akhir], [0, 1], {...klem, easing: Easing.inOut(Easing.sin)}) : 0;
+        const x = b.ke ? b.x + (b.ke[0] - b.x) * p : b.x;
+        const y = b.ke ? b.y + (b.ke[1] - b.y) * p : b.y;
+        const s = b.ke ? b.s + (b.ke[2] - b.s) * p : b.s;
+        const gerak = !!b.ke && f < akhir;
+        const fasa = ((f - b.dari) * Math.PI) / 8;
+        const lompat = gerak && b.langkah ? -Math.abs(Math.sin(fasa)) * 10 * s : 0;
+        let miring = gerak && b.langkah ? 1.5 * Math.sin(fasa) : 0.4 * Math.sin((f + i * 17) / 37);
+        if (b.bicara) miring += 0.5 * Math.sin(f / 9) * (0.5 + 0.5 * Math.sin(f / 41));
+        const napas = 1 + 0.009 * Math.sin((f + i * 11) / 13);
+        return (
+          <div key={i} style={{position: 'absolute', inset: 0, opacity: op}}>
+            <BayanganTanah x={x} y={y} lebar={360 * s} opacity={0.32} />
+            <div style={{position: 'absolute', inset: 0, transformOrigin: `${x}px ${y}px`, transform: `translateY(${lompat}px) rotate(${miring}deg) scaleY(${napas})`, filter: warna ?? warnaTetap(b.g)}}>
+              <Sprite g={b.g} x={x} y={y} skala={s} jangkar={b.jangkar ?? 'tengah'} cermin={b.cermin} kontak={!gerak} />
+            </div>
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+// Uap tipis naik dari makanan hangat
+const Uap: React.FC<{x: number; y: number; skala?: number; dari?: number}> = ({x, y, skala = 1, dari = 0}) => {
+  const f = useCurrentFrame();
+  const muncul = interpolate(f, [dari, dari + 20], [0, 1], klem);
+  return (
+    <>
+      {[0, 1, 2, 3].map((i) => {
+        const t = (((f + i * 17) % 68) + 68) % 68 / 68;
+        return (
+          <div
+            key={i}
+            style={{
+              position: 'absolute', left: x - 18 * skala + Math.sin(t * 5 + i * 2) * 14 * skala, top: y - t * 130 * skala - 50 * skala,
+              width: 36 * skala, height: 72 * skala, borderRadius: '50%', opacity: Math.sin(t * Math.PI) * 0.5 * muncul, filter: `blur(${8 * skala}px)`,
+              background: 'radial-gradient(ellipse, rgba(255,250,240,0.9) 0%, rgba(255,250,240,0) 70%)',
+            }}
+          />
+        );
+      })}
+    </>
+  );
+};
+
+// Lampu minyak di rak kamar (latar kamar-malam), apinya bergoyang
+const LampuKamar: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <>
+      <Cahaya x={820} y={362} r={330} warna="#FFB45A" kuat={0.55 + 0.1 * Math.sin(f / 4) + 0.06 * Math.sin(f / 1.7)} />
+      <Cahaya x={820} y={362} r={90} warna="#FFE2A0" kuat={0.6 + 0.15 * Math.sin(f / 3)} />
+    </>
+  );
+};
+
+const Gelap: React.FC<{dari: number; sampai: number; ke: number}> = ({dari, sampai, ke}) => {
+  const f = useCurrentFrame();
+  return <AbsoluteFill style={{backgroundColor: '#05040a', opacity: interpolate(f, [dari, sampai], [0, ke], klem)}} />;
+};
+
+// Pembuka: orang yang tertidur di kamar gelap, kamera mundur dari mangkuk kosong ke dirinya
+const AdeganTidurAwal: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
+  <Panggung latar="kamar-malam" durasi={d} redup={redup} jalur={[[0, 2.1, 900, 1020], [d * 0.12, 2.1, 900, 1020], [d * 0.6, 1.0, 540, 960], [d, 1.14, 430, 1180]]}>
+    <LampuKamar />
+    <Peran babak={[{g: {l: RUMAH, i: 4}, dari: 0, x: 300, y: 1350, s: 0.72, cermin: true}]} />
+  </Panggung>
+);
+
+// Bekerja seharian di kebun & sumur di bawah terik matahari
+const AdeganKerjaSumur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
+  <Panggung latar="kampung-sumur" durasi={d} redup={redup} jalur={[[0, 1.25, 430, 1000], [d, 1.02, 560, 990]]}>
+    <Cahaya x={190} y={422} r={460} warna="#FFD58A" kuat={0.6} />
+    <Sinar x={190} y={422} r={680} warna="#FFE9B8" kuat={0.28} />
+    <Peran
+      babak={[
+        {g: {l: KERJA, i: 0}, dari: 0, x: 560, y: 1185, s: 0.5, cermin: true},
+        {g: {l: KERJA, i: 1}, dari: Math.round(d * 0.36), x: 610, y: 1190, s: 0.5, ke: [800, 1235, 0.53], sampai: Math.round(d * 0.72), langkah: true},
+        {g: {l: KERJA, i: 4}, dari: Math.round(d * 0.74), x: 805, y: 1235, s: 0.53},
+      ]}
+    />
+    <Butiran jumlah={20} atas={500} bawah={1300} naik />
+  </Panggung>
+);
+
+// Pulang saat berbuka: kamera mundur dari pintu yang terbuka, ia berjalan pulang & bertanya; istri muncul di pintu
+const PULANG = {x0: -110, skala: 0.46, mulai: 0.06, selesai: 0.56};
+const AdeganPulangRumah: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+  const f = useCurrentFrame();
+  const mulai = Math.round(d * PULANG.mulai), selesai = Math.round(d * PULANG.selesai) - mulai;
+  const xh = xHentiPejalan(JALAN, PULANG.x0, PULANG.skala, selesai);
+  const tiba = mulai + selesai + 4;
+  const sR = (PULANG.skala * 797) / 838;
+  return (
+    <Panggung latar="depan-rumah" durasi={d} redup={redup} jalur={[[0, 2.4, 720, 880], [d * 0.1, 2.4, 720, 880], [d * 0.48, 1.0, 540, 980], [d, 1.08, 560, 1080]]}>
+      <Cahaya x={720} y={900} r={280} warna="#FFC070" kuat={0.55 + 0.08 * Math.sin(f / 5)} />
+      <Cahaya x={360} y={560} r={420} warna="#FFB070" kuat={0.4} />
+      <Peran babak={[{g: {l: ISTRI, i: 0}, dari: Math.round(d * 0.66), x: 735, y: 1072, s: 0.42, cermin: true}]} />
+      <div style={{position: 'absolute', inset: 0, opacity: interpolate(f, [tiba + 6, tiba + 14], [1, 0], klem)}}>
+        <Pejalan l={JALAN} x0={PULANG.x0} y={1250} skala={PULANG.skala} mulai={mulai} selesai={selesai} warna={WARNA_PAKAIAN[1]} />
+      </div>
+      <Peran babak={[{g: {l: RUMAH, i: 0}, dari: tiba, x: xh, y: 1250, s: sR, cermin: true, jangkar: 'kepala', bicara: true}]} pudar={12} />
+      <Butiran jumlah={14} atas={500} bawah={1250} warna="#FFD9A0" />
+    </Panggung>
+  );
+};
+const xPulang = (d: number) => xHentiPejalan(JALAN, PULANG.x0, PULANG.skala, Math.round(d * PULANG.selesai) - Math.round(d * PULANG.mulai));
+
+// "Tidak ada (makanan)": zoom ekstrem ke periuk & mangkuk kosong, lalu istri pergi mencarikan makanan
+const AdeganPeriukKosong: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+  const a = Math.round(d * 0.4);
+  const d2 = d - a;
+  const sR = (PULANG.skala * 797) / 838;
+  const xm = xPulang(183); // durasi adegan pulang (21,91-28,02 dtk)
+  return (
+    <AbsoluteFill>
+      <Sequence durationInFrames={a}>
+        <Panggung latar="kamar-malam" durasi={a} redup={redup} jalur={[[0, 1.7, 860, 990], [a, 3.1, 900, 1030]]}>
+          <LampuKamar />
+          <Gelap dari={0} sampai={a} ke={0.18} />
+        </Panggung>
+      </Sequence>
+      <Sequence from={a}>
+        <Panggung latar="depan-rumah" durasi={d2} redup={redup} jalur={[[0, 1.16, 560, 1080], [d2, 1.0, 540, 1010]]}>
+          <Cahaya x={720} y={900} r={280} warna="#FFC070" kuat={0.55} />
+          <Cahaya x={360} y={560} r={420} warna="#FFB070" kuat={0.35} />
+          <Peran
+            babak={[
+              {g: {l: ISTRI, i: 0}, dari: 0, x: 735, y: 1072, s: 0.42, cermin: true, bicara: true},
+              {g: {l: ISTRI, i: 1}, dari: Math.round(d2 * 0.34), x: 715, y: 1080, s: 0.42, ke: [-170, 1160, 0.47], sampai: d2 + 20, langkah: true},
+            ]}
+          />
+          <Peran
+            babak={[
+              {g: {l: RUMAH, i: 0}, dari: 0, x: xm, y: 1250, s: sR, cermin: true, jangkar: 'kepala'},
+              {g: {l: KERJA, i: 4}, dari: Math.round(d2 * 0.55), x: xm, y: 1250, s: sR, jangkar: 'kepala'},
+            ]}
+          />
+        </Panggung>
+      </Sequence>
+    </AbsoluteFill>
+  );
+};
+
+// Kelelahan: duduk, terkantuk, lalu tertidur; kamar makin gelap
+const AdeganTertidur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
+  <Panggung latar="kamar-malam" durasi={d} redup={redup} jalur={[[0, 1.0, 540, 1000], [d, 1.32, 500, 1170]]}>
+    <LampuKamar />
+    <Peran
+      babak={[
+        {g: {l: RUMAH, i: 1}, dari: 0, x: 600, y: 1345, s: 0.8, jangkar: 'kepala'},
+        {g: {l: RUMAH, i: 2}, dari: Math.round(d * 0.28), x: 600, y: 1345, s: 0.8, jangkar: 'kepala'},
+        {g: {l: RUMAH, i: 3}, dari: Math.round(d * 0.62), x: 640, y: 1350, s: 0.76, jangkar: 'kepala'},
+      ]}
+      pudar={10}
+    />
+    <Gelap dari={d * 0.4} sampai={d} ke={0.28} />
+  </Panggung>
+);
+
+// Istri kembali membawa mangkuk makanan, menaruhnya di dekatnya; kamera mendorong ekstrem ke mangkuk berasap
+const AdeganRugilah: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+  const s = 0.74, x = 790, y = 1255;
+  const bx = x - 232 * s, by = y - 104 * s; // letak mangkuk pada pose berlutut (dicerminkan)
+  const taruh = Math.round(d * 0.33);
+  return (
+    <Panggung latar="kamar-malam" durasi={d} redup={redup} jalur={[[0, 1.0, 540, 1000], [d * 0.5, 1.06, 600, 1100], [d * 0.82, 2.7, bx, by - 20], [d, 2.85, bx, by - 20]]}>
+      <LampuKamar />
+      <Peran babak={[{g: {l: RUMAH, i: 4}, dari: 0, x: 300, y: 1350, s: 0.72, cermin: true}]} />
+      <Peran
+        babak={[
+          {g: {l: ISTRI, i: 2}, dari: 0, x: 1260, y: 1250, s, ke: [x, y, s], sampai: taruh - 4, langkah: true, cermin: true},
+          {g: {l: ISTRI, i: 3}, dari: taruh, x, y, s, cermin: true},
+        ]}
+        pudar={16}
+      />
+      <Uap x={bx} y={by} skala={0.8} dari={taruh + 10} />
+    </Panggung>
+  );
+};
+
+// Tengah hari berikutnya: pusing, roboh, pingsan; seorang sahabat berlari menolong
+const AdeganPingsan: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+  const f = useCurrentFrame();
+  const t = (r: number) => Math.round(d * r);
+  const pusing = interpolate(f, [0, t(0.2), t(0.48), t(0.6)], [0.4, 1, 1, 0], klem);
+  return (
+    <AbsoluteFill style={{filter: `blur(${(1.6 * pusing * (0.5 + 0.5 * Math.sin(f / 5))).toFixed(2)}px)`}}>
+      <Panggung latar="kebun-kurma" durasi={d} redup={redup} jalur={[[0, 1.15, 500, 1020], [t(0.28), 1.2, 500, 1060], [t(0.52), 1.38, 500, 1160], [d, 1.12, 600, 1110]]}>
+        <Cahaya x={700} y={120} r={560} warna="#FFF4C8" kuat={0.75 + 0.12 * Math.sin(f / 6)} />
+        <Sinar x={700} y={120} r={760} warna="#FFF0C0" kuat={0.35} />
+        <Peran
+          babak={[
+            {g: {l: PINGSAN, i: 0}, dari: 0, x: 470, y: 1285, s: 0.56},
+            {g: {l: PINGSAN, i: 1}, dari: t(0.28), x: 500, y: 1288, s: 0.56},
+            {g: {l: PINGSAN, i: 2}, dari: t(0.46), x: 470, y: 1292, s: 0.56},
+          ]}
+          pudar={10}
+        />
+        <Peran
+          babak={[
+            {g: {l: PINGSAN, i: 3}, dari: t(0.52), x: 1260, y: 1260, s: 0.56, ke: [820, 1278, 0.56], sampai: t(0.8), langkah: true},
+            {g: {l: PINGSAN, i: 4}, dari: t(0.82), x: 800, y: 1285, s: 0.56},
+          ]}
+          pudar={10}
+        />
+      </Panggung>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 60% 5%, rgba(255,250,225,0.5) 0%, rgba(255,250,225,0) 55%)', opacity: 0.6 + 0.3 * pusing}} />
+    </AbsoluteFill>
+  );
+};
+
+// Berbuka bersama di halaman saat senja (sesudah ayat turun: boleh makan sepanjang malam)
+const AdeganBuka: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
+  <Panggung latar="depan-rumah" durasi={d} redup={redup} jalur={[[0, 1.0, 540, 1060], [d, 1.14, 540, 1160]]}>
+    <Cahaya x={360} y={560} r={460} warna="#FFB070" kuat={0.45} />
+    <Cahaya x={720} y={900} r={260} warna="#FFC070" kuat={0.5} />
+    <div style={{position: 'absolute', left: 90, top: 1255, width: 900, height: 130, borderRadius: '50%', background: 'rgba(120,78,38,0.55)', filter: 'blur(3px)'}} />
+    <Peran babak={[{g: {l: MAKAN, i: 2}, dari: 0, x: 545, y: 1262, s: 0.36}]} />
+    <Peran babak={[{g: {l: MAKAN, i: 0}, dari: 0, x: 175, y: 1335, s: 0.42}]} />
+    <Peran babak={[{g: {l: MAKAN, i: 3}, dari: 0, x: 405, y: 1345, s: 0.42}]} />
+    <Peran babak={[{g: {l: MAKAN, i: 1}, dari: 0, x: 690, y: 1345, s: 0.42, cermin: true}]} />
+    <Peran babak={[{g: {l: MAKAN, i: 4}, dari: 0, x: 915, y: 1335, s: 0.42, bicara: true}]} />
+    <Butiran jumlah={12} atas={500} bawah={1250} warna="#FFD9A0" />
+  </Panggung>
+);
+
+// Makan sahur di kamar, diterangi lampu minyak
+const AdeganSahur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
+  <Panggung latar="kamar-malam" durasi={d} redup={redup} jalur={[[0, 1.12, 540, 1120], [d, 1.0, 540, 1000]]}>
+    <LampuKamar />
+    <Peran babak={[{g: {l: MAKAN, i: 3}, dari: 0, x: 360, y: 1345, s: 0.52}]} />
+    <Peran babak={[{g: {l: MAKAN, i: 1}, dari: 0, x: 740, y: 1345, s: 0.52, cermin: true}]} />
+    <Uap x={560} y={1290} skala={0.7} />
+  </Panggung>
+);
+
+// Para sahabat sangat gembira dengan turunnya ayat
+const AdeganGembira: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+  const t = (r: number) => Math.round(d * r);
+  return (
+    <Panggung latar="kampung-sumur" durasi={d} redup={redup} jalur={[[0, 1.08, 540, 1060], [d, 1.0, 540, 1000]]}>
+      <Cahaya x={190} y={422} r={460} warna="#FFD58A" kuat={0.55} />
+      <Peran babak={[{g: {l: GEMBIRA, i: 0}, dari: t(0.1), x: 330, y: 1200, s: 0.37}]} />
+      <Peran babak={[{g: {l: GEMBIRA, i: 4}, dari: 0, x: -150, y: 1205, s: 0.37, ke: [780, 1210, 0.37], sampai: t(0.75), langkah: true}]} />
+      <Peran babak={[{g: {l: GEMBIRA, i: 1}, dari: t(0.05), x: 190, y: 1280, s: 0.45}]} />
+      <Peran babak={[{g: {l: GEMBIRA, i: 2}, dari: 0, x: 520, y: 1285, s: 0.45}]} />
+      <Peran babak={[{g: {l: GEMBIRA, i: 3}, dari: t(0.15), x: 850, y: 1278, s: 0.44, bicara: true}]} />
+      <Butiran jumlah={18} atas={500} bawah={1300} naik />
+    </Panggung>
+  );
+};
+
+// Beberapa adegan bergiliran tiap shot kamera (+-5 dtk) dalam satu adegan panjang (mis. saat ayat dibacakan)
+const Seri: React.FC<{daftar: string[]; durasi: number; redup?: boolean}> = ({daftar, durasi, redup}) => {
+  const f = useCurrentFrame();
+  const kam = React.useContext(KameraKonteks);
+  const nShot = Math.max(1, Math.round(durasi / 150));
+  const panjang = durasi / nShot;
+  const ke = Math.min(nShot - 1, kam?.ke ?? Math.floor(f / panjang));
+  const mulai = Math.round(ke * panjang);
+  const lama = Math.round((ke + 1) * panjang) - mulai;
+  return (
+    <Sequence key={ke} from={mulai} durationInFrames={lama + 1}>
+      {latarLukis(daftar[ke % daftar.length], lama, redup)}
+    </Sequence>
+  );
+};
+
 const RAGAM: Record<string, (d: number, r?: boolean) => React.ReactNode> = {
+  lukis_k_tidur_awal: (d, r) => <AdeganTidurAwal durasi={d} redup={r} />,
+  lukis_k_kerja_sumur: (d, r) => <AdeganKerjaSumur durasi={d} redup={r} />,
+  lukis_k_pulang_rumah: (d, r) => <AdeganPulangRumah durasi={d} redup={r} />,
+  lukis_k_periuk_kosong: (d, r) => <AdeganPeriukKosong durasi={d} redup={r} />,
+  lukis_k_tertidur: (d, r) => <AdeganTertidur durasi={d} redup={r} />,
+  lukis_k_rugilah: (d, r) => <AdeganRugilah durasi={d} redup={r} />,
+  lukis_k_pingsan_kebun: (d, r) => <AdeganPingsan durasi={d} redup={r} />,
+  lukis_k_buka: (d, r) => <AdeganBuka durasi={d} redup={r} />,
+  lukis_k_sahur: (d, r) => <AdeganSahur durasi={d} redup={r} />,
+  lukis_k_gembira: (d, r) => <AdeganGembira durasi={d} redup={r} />,
   lukis_wahyu_gurun: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="gurun-malam" x={620} tanah={1080} malam titik="50% 55%" />,
   lukis_wahyu_fajar: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="madinah-pagi" x={600} tanah={900} zoom={[1.08, 1.0]} />,
   lukis_wahyu_bukit: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="kampung-bukit" x={640} tanah={760} zoom={[1.0, 1.08]} titik="55% 40%" />,
@@ -1458,6 +1812,7 @@ const Lukis3D: React.FC<{daftar: string[]; durasi: number; redup?: boolean}> = (
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
   // gambar latar lama apa adanya (tanpa tokoh): 'lukis_img:<nama file latar-ai>'
   if (latar?.startsWith('lukis_img:')) return <Panggung latar={latar.slice(10)} durasi={durasi} redup={redup} />;
+  if (latar?.startsWith('lukis_seri:')) return <Seri daftar={latar.slice(11).split(',')} durasi={durasi} redup={redup} />;
   if (latar?.startsWith('lukis3d:')) return <Lukis3D daftar={latar.slice(8).split(',')} durasi={durasi} redup={redup} />;
   switch (latar) {
     case 'lukis_baitul_maqdis':

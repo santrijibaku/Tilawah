@@ -1,6 +1,6 @@
 # Status tayang (santri_langit.id)
 
-Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, fokus, shot ±5 detik; 0 kredit), kartu akhir tanpa tulisan platform. Kisah 2:187: gaya lukis 3D (19 gambar AI tanpa wajah) + kamera 3D + asap emas. Video yang sudah tayang **tidak diubah lagi**.
+Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, fokus, shot ±5 detik; 0 kredit), kartu akhir tanpa tulisan platform. Kisah 2:187: gaya lukis lama dengan tokoh baru sesuai cerita (petani Anshar, istri berkhimar, penolong; semua tanpa wajah) + kamera cerita (zoom ke pintu, periuk, mangkuk). Video yang sudah tayang **tidak diubah lagi**.
 
 | Kisah | Part 1 | Part 2 | Part 3 |
 |---|---|---|---|

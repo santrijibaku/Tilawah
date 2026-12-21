@@ -1,5 +1,5 @@
 {
- "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Al-Bara' bin 'Azib (HR Bukhari no. 1915; juga Abu Dawud, Tirmidzi, Nasa'i; Al-Wahidi, Asbab al-Nuzul): para sahabat Nabi ﷺ, bila seseorang berpuasa lalu tertidur sebelum berbuka, ia tidak makan malam itu dan tidak pula siang harinya hingga sore. Qais bin Shirmah al-Anshari berpuasa; saat tiba waktu berbuka ia mendatangi istrinya dan bertanya: 'Adakah makanan padamu?' Istrinya menjawab: 'Tidak, tetapi aku akan pergi mencarikan untukmu.' Seharian ia bekerja, maka matanya tak tertahan (tertidur). Istrinya datang dan ketika melihatnya berkata: 'Khaibatan laka' (rugilah engkau). Ketika tengah hari ia pingsan. Hal itu disampaikan kepada Nabi ﷺ, lalu turun ayat ini; mereka sangat gembira, dan turun pula 'wa kulu wasyrabu...'. Nama Qais tidak disebut di ayat, maka narasi: 'seorang sahabat Anshar'. Adab: Nabi ﷺ hanya cahaya; istri hanya disebut dalam narasi, tidak digambarkan; sahabat tanpa wajah.",
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Al-Bara' bin 'Azib (HR Bukhari no. 1915; juga Abu Dawud, Tirmidzi, Nasa'i; Al-Wahidi, Asbab al-Nuzul): para sahabat Nabi ﷺ, bila seseorang berpuasa lalu tertidur sebelum berbuka, ia tidak makan malam itu dan tidak pula siang harinya hingga sore. Qais bin Shirmah al-Anshari berpuasa; saat tiba waktu berbuka ia mendatangi istrinya dan bertanya: 'Adakah makanan padamu?' Istrinya menjawab: 'Tidak, tetapi aku akan pergi mencarikan untukmu.' Seharian ia bekerja, maka matanya tak tertahan (tertidur). Istrinya datang dan ketika melihatnya berkata: 'Khaibatan laka' (rugilah engkau). Ketika tengah hari ia pingsan. Hal itu disampaikan kepada Nabi ﷺ, lalu turun ayat ini; mereka sangat gembira, dan turun pula 'wa kulu wasyrabu...'. Nama Qais tidak disebut di ayat, maka narasi: 'seorang sahabat Anshar'. Adab: Nabi ﷺ hanya cahaya; sahabat & istri tanpa wajah (tertutup bayangan), istri berbusana longgar dan berkhimar panjang.",
  "perlu_diperiksa": true,
  "surah": 2,
  "ayat": 187,
@@ -58,63 +58,63 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis3d:senja,hilal",
+     "latar": "lukis_k_tidur_awal",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
      "selesai": 8.99
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis3d:malam-puasa,fajar",
+     "latar": "lukis_madinah_malam",
      "badge": "AWAL DIWAJIBKAN PUASA",
      "mulai": 8.99,
      "selesai": 17.19
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis3d:kerja-kebun",
+     "latar": "lukis_k_kerja_sumur",
      "badge": "BEKERJA SEHARIAN",
      "mulai": 17.19,
      "selesai": 21.91
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis3d:pulang-senja",
+     "latar": "lukis_k_pulang_rumah",
      "badge": "WAKTU BERBUKA",
      "mulai": 21.91,
      "selesai": 28.02
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis3d:periuk-kosong",
+     "latar": "lukis_k_periuk_kosong",
      "badge": "TIDAK ADA MAKANAN",
      "mulai": 28.02,
      "selesai": 33.61
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis3d:tertidur",
+     "latar": "lukis_k_tertidur",
      "badge": "TERTIDUR",
      "mulai": 33.61,
      "selesai": 36.69
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis3d:makanan-lampu",
+     "latar": "lukis_k_rugilah",
      "badge": "RUGILAH ENGKAU",
      "mulai": 36.69,
      "selesai": 42.16
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis3d:pingsan",
+     "latar": "lukis_k_pingsan_kebun",
      "badge": "JATUH PINGSAN",
      "mulai": 42.16,
      "selesai": 46.3
     },
     {
      "jenis": "bersambung",
-     "latar": "lukis3d:ke-masjid",
+     "latar": "lukis_menuju_masjid",
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Ayat yang turun",
@@ -274,14 +274,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis3d:wahyu-malam",
+     "latar": "lukis_wahyu_turun",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
      "selesai": 3.215
     },
     {
      "jenis": "ayat",
-     "latar": "lukis3d:hilal,masjid-bintang,ampunan,buka-bersama,sahur,fajar,senja,wahyu-malam",
+     "latar": "lukis_seri:lukis_madinah_malam,lukis_k_buka,lukis_atap_bintang,lukis_k_sahur,lukis_oasis_fajar,lukis_kampung_senja,lukis_wahyu_hujrah,lukis_bintang_gurun",
      "badge": "QS AL-BAQARAH : 187",
      "label_kartu": "QS AL-BAQARAH · AYAT 187 (1)",
      "mulai": 3.215,
@@ -289,14 +289,14 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis3d:gembira",
+     "latar": "lukis_k_gembira",
      "badge": "SANGAT GEMBIRA",
      "mulai": 45.01,
      "selesai": 49.28
     },
     {
      "jenis": "bersambung",
-     "latar": "lukis3d:fajar",
+     "latar": "lukis_oasis_fajar",
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Lanjutan ayat & pelajaran",
@@ -413,14 +413,14 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis3d:itikaf",
+     "latar": "lukis_masjid_shaf",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
      "selesai": 3.315
     },
     {
      "jenis": "ayat",
-     "latar": "lukis3d:itikaf,batas,masjid-bintang,wahyu-malam",
+     "latar": "lukis_seri:lukis_masjid_shaf,lukis_jalan_lurus,lukis_bintang_gurun,lukis_wahyu_hujrah,lukis_garis_pagi",
      "badge": "QS AL-BAQARAH : 187",
      "label_kartu": "QS AL-BAQARAH · AYAT 187 (2)",
      "mulai": 3.315,
@@ -428,7 +428,7 @@
     },
     {
      "jenis": "pelajaran",
-     "latar": "lukis3d:buka-bersama,sahur,batas",
+     "latar": "lukis_seri:lukis_k_buka,lukis_k_sahur,lukis_garis_pagi,lukis_jalan_lurus",
      "badge": "QS AL-BAQARAH : 187",
      "label_kartu": "TIGA PELAJARAN",
      "mulai": 24.29,
@@ -441,7 +441,7 @@
     },
     {
      "jenis": "penutup",
-     "latar": "lukis3d:masjid-bintang",
+     "latar": "lukis_madinah_malam",
      "mulai": 41.43,
      "selesai": 54.62,
      "follow_mulai": 49.31

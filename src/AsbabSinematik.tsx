@@ -170,7 +170,9 @@ const AsapEmas: React.FC<{durasi: number; kunci: string}> = ({durasi, kunci}) =>
 export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; children: React.ReactNode}> = ({latar, durasi, children}) => {
   const f = useCurrentFrame();
   // adegan dipecah jadi beberapa shot (+-5 detik): tiap shot punya sudut & gerak kamera sendiri
-  const nShot = Math.max(1, Math.round(durasi / 150));
+  // adegan 'lukis_k_*' punya kamera cerita sendiri (zoom ke benda dsb.): satu shot, hanya goyang kamera tangan
+  const sendiri = (latar ?? '').startsWith('lukis_k_');
+  const nShot = sendiri ? 1 : Math.max(1, Math.round(durasi / 150));
   const panjang = durasi / nShot;
   const ke = Math.min(nShot - 1, Math.floor(f / panjang));
   const fs = f - ke * panjang;
@@ -186,18 +188,19 @@ export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; childr
   else if (jenis === 4) { s = 1.05 + 0.07 * t; x = -34 + 68 * t; y = 24 - 40 * t; } // dorong diagonal
   else if (jenis === 5) { s = 1.12 - 0.06 * t; x = 34 - 68 * t; }           // tarik sambil geser
   else { s = 1.1 + 0.05 * t; rz = -1.2 + 2.4 * t; }                        // putar pelan + dorong
+  if (sendiri) { s = 1.0; x = 0; y = 0; rx = 0; rz = 0; }
   x += 4 * Math.sin(f / 23); y += 3 * Math.sin(f / 31 + 1); // goyang kamera tangan
   const masuk = interpolate(f, [0, LEBUR + 4], [1.05, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   // parallax 2.5D searah gerak kamera: bagian dekat & jauh bergeser berlawanan terhadap tokoh
   const u = 2 * t - 1;
-  const px = jenis === 4 ? -u : jenis === 5 ? u : jenis === 6 ? 0.5 * u : 0.25 * Math.sin(f / 70);
-  const py = jenis === 0 ? 0.8 * u : jenis === 1 ? -0.8 * u : jenis === 2 ? u : jenis === 3 ? -u : 0.3 * u;
+  const px = sendiri ? 0.25 * Math.sin(f / 70) : jenis === 4 ? -u : jenis === 5 ? u : jenis === 6 ? 0.5 * u : 0.25 * Math.sin(f / 70);
+  const py = sendiri ? 0.2 * Math.sin(f / 90) : jenis === 0 ? 0.8 * u : jenis === 1 ? -0.8 * u : jenis === 2 ? u : jenis === 3 ? -u : 0.3 * u;
   // fokus kamera: tiap shot mulai agak tajam lalu latar jauh pelan-pelan kabur (perhatian ke tokoh)
   const kabur = interpolate(fs, [0, Math.min(panjang * 0.5, 75)], [ke === 0 ? 0.3 : 1.2, 2.4], {extrapolateRight: 'clamp'});
   const kam: Kamera = {px, py, kabur, ke};
   // bingkai tiap shot: lebar -> dekat tengah -> dekat kiri/kanan (sudut berbeda), dengan kilat lembut di potongan
   const BINGKAI: [number, string][] = [[1, '50% 60%'], [1.2, '50% 62%'], [1.16, '32% 62%'], [1.08, '50% 58%'], [1.16, '68% 62%']];
-  const [dekat, pusat] = BINGKAI[ke % BINGKAI.length];
+  const [dekat, pusat] = sendiri ? [1, '50% 50%'] : BINGKAI[ke % BINGKAI.length];
   const kilat = ke > 0 ? interpolate(fs, [0, 6], [0.14, 0], {extrapolateRight: 'clamp'}) : 0;
   const tigaD = (latar ?? '').startsWith('lukis3d:');
   const luar = !tigaD && /pasar|kampung|pinggir|kebun|oasis|sumur|gang|warga|debat|datang|jalan|madinah_pagi|najran|halaman/.test(latar ?? '');
