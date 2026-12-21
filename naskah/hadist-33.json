@@ -1,0 +1,88 @@
+{
+ "nomor": 33,
+ "bab_file": 1,
+ "id_dataset": 8,
+ "perawi": "Anas bin Malik radhiyallahu 'anhu",
+ "sumber": "HR. Muslim",
+ "terjemah_id": "Tsabit meriwayatkan dari Anas radhiyallahu 'anhu: Rasulullah ﷺ datang kepadaku saat aku bermain bersama anak-anak. Beliau memberi salam kepada kami, lalu mengutusku untuk suatu keperluan, sehingga aku terlambat pulang kepada ibuku. Ketika aku datang, ibu bertanya, \"Apa yang menahanmu?\" Aku menjawab, \"Rasulullah ﷺ mengutusku untuk suatu keperluan.\" Ibu bertanya, \"Keperluan apa?\" Aku menjawab, \"Itu rahasia.\" Ibu berkata, \"Jangan sekali-kali kamu ceritakan rahasia Rasulullah ﷺ kepada siapa pun.\" Anas berkata: Demi Allah, seandainya aku menceritakannya kepada seseorang, tentu aku ceritakan kepadamu, wahai Tsabit.",
+ "makna": "Anas sejak kecil menjaga rahasia Rasulullah ﷺ, bahkan dari ibunya sendiri, dan ibunya justru menguatkan sikap itu.",
+ "kisah": {
+  "ada": true,
+  "catatan": "Seluruh kisah ada di dalam teks hadist (riwayat Anas kepada Tsabit). Tidak ada tambahan cerita. Anas dan ibunya tidak digambar; hanya lapangan dan rumah."
+ },
+ "sabda_arab": "لَا تُخْبِرَنَّ بِسِرِّ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَحَدًا",
+ "sabda_arti": "\"Jangan ceritakan rahasia Rasulullah ﷺ kepada siapa pun.\"",
+ "sabda_penutup": "إِنَّهَا سِرٌّ",
+ "sabda_label_perawi": "pesan ibu Anas",
+ "pelajaran": [
+  "Anak pun bisa menjaga amanah",
+  "Orang tua ajarkan menjaga rahasia",
+  "Rahasia tetap rahasia, walau ke orang dekat"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "lapangan",
+   "badge": "KISAH DALAM HADIST",
+   "kalimat": [
+    "Seorang anak kecil membawa *rahasia* Rasulullah ﷺ.",
+    "Ibunya bertanya. Apa *jawabnya?*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "lapangan",
+   "kalimat": [
+    "Anas bin Malik sedang *bermain* bersama anak-anak.",
+    "Rasulullah ﷺ datang, memberi *salam*, lalu menyuruh Anas untuk suatu keperluan."
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "pintu_tengah",
+   "kalimat": [
+    "Anas pulang *terlambat.* Ibunya bertanya: \"Kenapa lama?\"",
+    "\"Aku diutus Rasulullah ﷺ.\" \"Untuk keperluan *apa?*\"",
+    "Anas menjawab: \"Itu *rahasia.*\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "rahasia",
+     "warna": "emas",
+     "y": 520
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "pintu_tengah",
+   "badge": "HR. Muslim",
+   "label_kartu": "PESAN IBU ANAS",
+   "sisip": 1,
+   "kalimat": [
+    "Ibunya *berpesan*:",
+    "\"Jangan ceritakan rahasia Rasulullah ﷺ kepada *siapa pun.*\""
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "pintu_malam",
+   "kalimat": [
+    "Bertahun-tahun kemudian, Anas berkata kepada muridnya, Tsabit:",
+    "\"Demi Allah, seandainya kuceritakan kepada seseorang, pasti kuceritakan *kepadamu.*\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "pintu_malam",
+   "badge": "Riyadus Shalihin No. 687",
+   "label_kartu": "DARI SATU KISAH",
+   "kalimat": [
+    "Anak pun bisa *menjaga amanah.*",
+    "Orang tua mengajarkan *menjaga rahasia.*",
+    "Rahasia tetap rahasia, walau kepada *orang dekat.*"
+   ]
+  }
+ ]
+}

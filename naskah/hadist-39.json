@@ -1,0 +1,93 @@
+{
+ "nomor": 39,
+ "bab_file": 0,
+ "id_dataset": 4,
+ "perawi": "Jabir bin 'Abdillah Al-Anshari radhiyallahu 'anhuma",
+ "sumber": "HR. Muslim",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Jabir bin Abdillah Al-Anshari radhiyallahu 'anhuma berkata: Kami bersama Nabi ﷺ dalam sebuah peperangan, lalu beliau bersabda, \"Sesungguhnya di Madinah ada orang-orang yang tidaklah kalian menempuh suatu perjalanan dan tidak pula melewati suatu lembah, kecuali mereka bersama kalian. Mereka tertahan oleh sakit.\" Dalam riwayat lain: \"kecuali mereka ikut serta bersama kalian dalam pahala.\" (HR. Muslim). Al-Bukhari meriwayatkan dari Anas radhiyallahu 'anhu: Kami pulang dari Perang Tabuk bersama Nabi ﷺ, lalu beliau bersabda, \"Sesungguhnya ada orang-orang yang kita tinggalkan di Madinah; tidaklah kita melewati jalan di bukit atau lembah, kecuali mereka bersama kita. Mereka tertahan oleh uzur.\"",
+ "makna": "Orang yang sungguh-sungguh berniat beramal, tetapi terhalang uzur seperti sakit, tetap mendapat pahala seperti orang yang melakukannya.",
+ "sabda_arab": "إِنَّ بِالْمَدِينَةِ لَرِجَالًا مَا سِرْتُمْ مَسِيرًا وَلَا قَطَعْتُمْ وَادِيًا إِلَّا كَانُوا مَعَكُمْ، حَبَسَهُمُ الْمَرَضُ",
+ "sabda_arti": "\"Di Madinah ada orang-orang yang selalu bersama kalian di setiap perjalanan dan lembah. Mereka tertahan oleh sakit.\"",
+ "sabda_penutup": "حَبَسَهُمُ الْمَرَضُ",
+ "pelajaran": [
+  "Niat tulus bisa menyamai amal",
+  "Uzur yang benar tak memutus pahala",
+  "Jangan mencari-cari alasan"
+ ],
+ "kisah": {
+  "ada": true,
+  "catatan": "Kejadian ada di dalam teks hadist (riwayat Jabir dan Anas). Tidak ada tambahan cerita. Tokoh bernama tidak digambar; Nabi ﷺ tidak digambar. Hanya lembah, kafilah tanpa tokoh, dan rumah."
+ },
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "kafilah_kosong",
+   "badge": "KISAH DALAM HADIST",
+   "kalimat": [
+    "Mereka *tidak ikut* berangkat, tapi pahalanya *sama.*",
+    "Kok bisa?"
+   ],
+   "latar_per_kalimat": [
+    "kafilah_kosong@dekat",
+    "kafilah_kosong@samping"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "lembah@dolly",
+   "kalimat": [
+    "Jabir bercerita: kami sedang bersama Nabi ﷺ dalam sebuah *peperangan.*"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "lembah_senja",
+   "badge": "HR. Muslim",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Lalu beliau *bersabda*:",
+    "\"Di Madinah ada orang-orang yang *selalu bersama kalian.*\"",
+    "\"Tidaklah kalian menempuh perjalanan, atau melewati *lembah*, kecuali mereka bersama kalian.\"",
+    "\"Mereka *tertahan oleh sakit.*\"",
+    "Dalam riwayat lain: \"Mereka *ikut mendapat pahala* bersama kalian.\""
+   ],
+   "latar_per_kalimat": [
+    "lembah_senja@geser",
+    "lembah_senja@rendah",
+    "lembah_senja@orbit",
+    "lembah_senja@mundur",
+    "lembah_senja@dekat"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "rumah",
+   "kalimat": [
+    "Dalam riwayat Bukhari dari Anas, ini disabdakan saat pulang dari *Perang Tabuk*:",
+    "\"Mereka tertahan oleh *uzur.*\""
+   ],
+   "latar_per_kalimat": [
+    "rumah@samping",
+    "rumah@dolly"
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "fajar",
+   "badge": "Riyadus Shalihin No. 4",
+   "label_kartu": "DARI SATU KISAH",
+   "kalimat": [
+    "Niat tulus bisa *menyamai* amal.",
+    "Uzur yang benar tidak *memutus* pahala.",
+    "Jangan *mencari-cari* alasan untuk tidak beramal."
+   ],
+   "latar_per_kalimat": [
+    "fajar@geser",
+    "fajar@rendah",
+    "fajar@orbit"
+   ]
+  }
+ ]
+}

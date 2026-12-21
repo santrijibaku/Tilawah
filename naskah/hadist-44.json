@@ -1,0 +1,78 @@
+{
+ "nomor": 44,
+ "bab_file": 0,
+ "id_dataset": 9,
+ "perawi": "Abu Bakrah radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Abu Bakrah Nufai' bin Al-Harits Ats-Tsaqafi radhiyallahu 'anhu berkata: Nabi ﷺ bersabda, \"Apabila dua orang muslim bertemu dengan pedang masing-masing, maka yang membunuh dan yang terbunuh sama-sama di neraka.\" Aku bertanya, \"Wahai Rasulullah, ini yang membunuh, lalu bagaimana dengan yang terbunuh?\" Beliau menjawab, \"Sesungguhnya dia juga sangat ingin membunuh temannya.\"",
+ "makna": "Niat yang sungguh-sungguh untuk berbuat dosa besar, disertai usaha, ikut dihitung. Yang terbunuh pun berdosa karena ia juga sangat ingin membunuh saudaranya.",
+ "sabda_arab": "إِذَا الْتَقَى الْمُسْلِمَانِ بِسَيْفَيْهِمَا فَالْقَاتِلُ وَالْمَقْتُولُ فِي النَّارِ",
+ "sabda_arti": "\"Apabila dua muslim bertemu dengan pedangnya, maka yang membunuh dan yang terbunuh di neraka.\"",
+ "sabda_penutup": "فَالْقَاتِلُ وَالْمَقْتُولُ فِي النَّارِ",
+ "pelajaran": [
+  "Niat buruk yang diusahakan ikut dihitung",
+  "Jaga hati dari dendam",
+  "Damaikan, jangan saling serang"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "dua_pasukan",
+   "kalimat": [
+    "Yang *terbunuh* pun bisa ikut berdosa.",
+    "Kok bisa?"
+   ],
+   "badge": "HADIST HARI INI",
+   "latar_per_kalimat": [
+    "dua_pasukan@rendah",
+    "dua_pasukan@orbit"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "dua_pedang_malam",
+   "kalimat": [
+    "Abu Bakrah meriwayatkan, Nabi ﷺ *bersabda*:",
+    "\"Apabila dua muslim bertemu dengan *pedangnya*, maka yang membunuh dan yang terbunuh *di neraka.*\""
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "latar_per_kalimat": [
+    "dua_pedang_malam@mundur",
+    "dua_pedang_malam@dekat"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "bertanya_cahaya@samping",
+   "kalimat": [
+    "Abu Bakrah bertanya: \"Itu yang membunuh. Lalu mengapa *yang terbunuh*?\""
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "niat_tersembunyi@dolly",
+   "kalimat": [
+    "Beliau menjawab: \"Karena dia juga *sangat ingin* membunuh temannya.\""
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "berdamai",
+   "kalimat": [
+    "Niat buruk yang *diusahakan* ikut dihitung.",
+    "Jaga hati dari *dendam.*",
+    "Damaikan saudara, *jangan saling serang.*"
+   ],
+   "badge": "Riyadus Shalihin No. 9",
+   "label_kartu": "DARI SATU HADIST",
+   "latar_per_kalimat": [
+    "berdamai@geser",
+    "berdamai@rendah",
+    "berdamai@orbit"
+   ]
+  }
+ ]
+}

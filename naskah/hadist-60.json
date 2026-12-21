@@ -1,0 +1,85 @@
+{
+  "nomor": 60,
+  "bab_file": 0,
+  "bab_singkat": "Bab Sabar",
+  "id_dataset": 25,
+  "perawi": "Abu Malik Al-Asy'ari radhiyallahu 'anhu",
+  "sumber": "HR. Muslim",
+  "terjemah_id": "Dari Abu Malik Al-Harits bin 'Ashim Al-Asy'ari radhiyallahu 'anhu, ia berkata: Rasulullah ﷺ bersabda: \"Bersuci adalah separuh iman. Alhamdulillah memenuhi timbangan. Subhanallah dan alhamdulillah memenuhi apa yang ada di antara langit dan bumi. Shalat adalah cahaya. Sedekah adalah bukti. Sabar adalah sinar. Al-Qur'an adalah hujjah untukmu atau atasmu. Setiap manusia berangkat di pagi hari, lalu menjual dirinya: ada yang membebaskannya, ada pula yang membinasakannya.\" (HR. Muslim)",
+  "makna": "Amalan-amalan ringan seperti bersuci, dzikir, shalat, sedekah, sabar, dan Al-Qur'an sangat besar nilainya. Setiap hari kita memilih: membebaskan diri dengan ketaatan atau membinasakannya dengan maksiat.",
+  "sabda_arab": "الطُّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ تَمْلَآنِ مَا بَيْنَ السَّمَاوَاتِ وَالْأَرْضِ، وَالصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ",
+  "sabda_arti": "\"Bersuci adalah separuh iman. Alhamdulillah memenuhi timbangan. Subhanallah dan alhamdulillah memenuhi antara langit dan bumi. Shalat adalah cahaya. Sedekah adalah bukti. Sabar adalah sinar.\"",
+  "sabda_penutup": "وَالصَّبْرُ ضِيَاءٌ",
+  "pelajaran": [
+    "Jaga wudhu dan kebersihan",
+    "Basahi lisan dengan dzikir",
+    "Setiap pagi, bebaskan dirimu dengan taat"
+  ],
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_wudhu_d",
+      "latar_per_kalimat": [
+        "iso_wudhu_d@geser",
+        "iso_pagi"
+      ],
+      "kalimat": [
+        "Satu hadist, berisi *banyak amalan besar.*",
+        "Mana yang *sudah kamu jaga?*"
+      ],
+      "badge": "HADIST HARI INI"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_majelis_nur@dekat",
+      "kalimat": [
+        "Abu Malik Al-Asy'ari meriwayatkan, *Rasulullah ﷺ* bersabda:"
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_wudhu_d",
+      "latar_per_kalimat": [
+        "iso_wudhu_d@samping",
+        "iso_timbangan@dolly",
+        "iso_shalat_nur@dekat"
+      ],
+      "kalimat": [
+        "\"Bersuci adalah *separuh iman.* Alhamdulillah *memenuhi timbangan.*\"",
+        "\"Subhanallah dan alhamdulillah memenuhi *antara langit dan bumi.*\"",
+        "\"Shalat adalah *cahaya*, sedekah adalah *bukti*, sabar adalah *sinar.*\""
+      ],
+      "badge": "HR. Muslim",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 0
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_quran_d",
+      "latar_per_kalimat": [
+        "iso_quran_d@orbit",
+        "iso_pagi"
+      ],
+      "kalimat": [
+        "\"Al-Qur'an adalah hujjah *untukmu*, atau *atasmu.*\"",
+        "\"Setiap orang berangkat pagi menjual dirinya: ada yang *membebaskannya*, ada yang *membinasakannya.*\""
+      ]
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_wudhu_d",
+      "latar_per_kalimat": [
+        "iso_wudhu_d@geser",
+        "iso_langit_bumi@rendah",
+        "iso_pagi@putar"
+      ],
+      "kalimat": [
+        "Jaga *wudhu* dan kebersihan.",
+        "Basahi lisan dengan *dzikir.*",
+        "Setiap pagi, *bebaskan* dirimu dengan taat."
+      ],
+      "badge": "Riyadus Shalihin No. 25",
+      "label_kartu": "DARI SATU HADIST"
+    }
+  ]
+}

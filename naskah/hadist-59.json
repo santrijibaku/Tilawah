@@ -1,0 +1,89 @@
+{
+  "nomor": 59,
+  "bab_file": 0,
+  "bab_singkat": "Bab Taubat",
+  "id_dataset": 24,
+  "perawi": "Abu Hurairah radhiyallahu 'anhu",
+  "sumber": "Muttafaq 'alaih",
+  "terjemah_id": "Dari Abu Hurairah radhiyallahu 'anhu, bahwa Rasulullah ﷺ bersabda: \"Allah Subhanahu wa Ta'ala tertawa kepada dua orang laki-laki; salah satunya membunuh yang lain, namun keduanya masuk surga. Yang satu berperang di jalan Allah lalu terbunuh. Kemudian Allah menerima taubat si pembunuh, lalu ia masuk Islam dan gugur sebagai syahid.\" (Muttafaq 'alaih)",
+  "makna": "Islam menghapus dosa sebelumnya. Seburuk apa pun masa lalu, Allah bisa memberi hidayah dan akhir yang baik.",
+  "sabda_arab": "يَضْحَكُ اللَّهُ إِلَى رَجُلَيْنِ يَقْتُلُ أَحَدُهُمَا الْآخَرَ يَدْخُلَانِ الْجَنَّةَ",
+  "sabda_arti": "\"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga.\"",
+  "sabda_penutup": "يَدْخُلَانِ الْجَنَّةَ",
+  "pelajaran": [
+    "Islam menghapus dosa sebelumnya",
+    "Jangan putus asa dari hidayah",
+    "Akhir hidup yang menentukan"
+  ],
+  "kisah": {
+    "ada": false,
+    "catatan": "Pertempuran dan pembunuhan tidak digambarkan, hanya label dan cahaya. Surga tidak digambarkan, hanya gerbang bercahaya dengan label."
+  },
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_dua_orang",
+      "latar_per_kalimat": [
+        "iso_dua_orang@samping",
+        "iso_dua_syahid@geser"
+      ],
+      "kalimat": [
+        "Yang satu *membunuh* yang lain.",
+        "Tapi keduanya *masuk surga.* Kok bisa?"
+      ],
+      "badge": "HADIST HARI INI"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_majelis_nur@rendah",
+      "kalimat": [
+        "Abu Hurairah meriwayatkan, *Rasulullah ﷺ* bersabda:"
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_dua_orang",
+      "latar_per_kalimat": [
+        "iso_dua_orang@dekat",
+        "iso_gugur@samping",
+        "iso_hidayah@dolly"
+      ],
+      "kalimat": [
+        "\"Allah tertawa kepada dua orang: yang satu membunuh yang lain, dan *keduanya masuk surga.*\"",
+        "\"Yang pertama berperang di jalan Allah, lalu *gugur.*\"",
+        "\"Kemudian Allah *menerima taubat* si pembunuh. Ia masuk Islam, lalu gugur sebagai *syahid.*\""
+      ],
+      "badge": "Muttafaq 'alaih",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 0
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_hidayah",
+      "latar_per_kalimat": [
+        "iso_hidayah@dekat",
+        "iso_dua_syahid@orbit"
+      ],
+      "kalimat": [
+        "Yang dulu memusuhi, Allah beri *hidayah.*",
+        "Masa lalunya diampuni, dan ia wafat dalam *kebaikan.*"
+      ]
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_hidayah",
+      "latar_per_kalimat": [
+        "iso_hidayah@samping",
+        "iso_gugur@geser",
+        "iso_dua_syahid@rendah"
+      ],
+      "kalimat": [
+        "Islam *menghapus* dosa sebelumnya.",
+        "Jangan *putus asa* dari hidayah Allah.",
+        "*Akhir hidup* yang menentukan."
+      ],
+      "badge": "Riyadus Shalihin No. 24",
+      "label_kartu": "DARI SATU HADIST"
+    }
+  ]
+}

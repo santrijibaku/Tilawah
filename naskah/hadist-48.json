@@ -1,0 +1,83 @@
+{
+ "nomor": 48,
+ "bab_file": 0,
+ "id_dataset": 13,
+ "perawi": "Abu Hurairah radhiyallahu 'anhu",
+ "sumber": "HR. Bukhari",
+ "bab_singkat": "Bab Taubat",
+ "terjemah_id": "Abu Hurairah radhiyallahu 'anhu berkata: Aku mendengar Rasulullah ﷺ bersabda, \"Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali.\"",
+ "makna": "Rasulullah ﷺ, manusia paling bertakwa, beristighfar dan bertaubat lebih dari tujuh puluh kali sehari. Kita lebih membutuhkannya.",
+ "sabda_arab": "وَاللَّهِ إِنِّي لَأَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً",
+ "sabda_arti": "\"Demi Allah, sungguh aku beristighfar kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali.\"",
+ "sabda_penutup": "أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً",
+ "pelajaran": [
+  "Biasakan istighfar tiap hari",
+  "Taubat untuk semua orang",
+  "Lebih dari tujuh puluh kali"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "istighfar_tasbih",
+   "latar_per_kalimat": [
+    "istighfar_tasbih@dekat",
+    "f_jam@samping"
+   ],
+   "kalimat": [
+    "Manusia paling mulia pun *beristighfar* setiap hari.",
+    "Berapa kali dalam *sehari*?"
+   ],
+   "badge": "HADIST HARI INI"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "ruang_cahaya@dolly",
+   "kalimat": [
+    "Abu Hurairah berkata: aku mendengar *Rasulullah ﷺ* bersabda:"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "ruang_cahaya",
+   "latar_per_kalimat": [
+    "ruang_cahaya@geser",
+    "hitung_70@rendah"
+   ],
+   "kalimat": [
+    "\"Demi Allah, aku *beristighfar* dan bertaubat kepada-Nya,\"",
+    "\"dalam sehari *lebih dari tujuh puluh kali.*\""
+   ],
+   "badge": "HR. Bukhari",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "fajar",
+   "latar_per_kalimat": [
+    "fajar@orbit",
+    "malam_renung@mundur"
+   ],
+   "kalimat": [
+    "Beliau ﷺ adalah manusia *paling bertakwa.*",
+    "Lalu bagaimana dengan *kita*, yang dosanya tak terhitung?"
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "istighfar_tasbih",
+   "latar_per_kalimat": [
+    "istighfar_tasbih@dekat",
+    "f_pintu@samping",
+    "hitung_70@dolly"
+   ],
+   "kalimat": [
+    "Biasakan *istighfar* setiap hari.",
+    "Taubat bukan hanya untuk *pendosa besar.*",
+    "Contohlah Nabi ﷺ: *lebih dari tujuh puluh kali.*"
+   ],
+   "badge": "Riyadus Shalihin No. 13",
+   "label_kartu": "DARI SATU HADIST"
+  }
+ ]
+}

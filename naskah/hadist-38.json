@@ -1,0 +1,69 @@
+{
+ "nomor": 38,
+ "bab_file": 0,
+ "id_dataset": 3,
+ "perawi": "Ummul Mukminin 'Aisyah radhiyallahu 'anha",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Aisyah radhiyallahu 'anha berkata: Nabi ﷺ bersabda, \"Tidak ada hijrah setelah penaklukan (Makkah), tetapi yang ada adalah jihad dan niat. Dan apabila kalian diminta berangkat (berjihad), maka berangkatlah.\"",
+ "makna": "Setelah Makkah ditaklukkan, hijrah dari Makkah ke Madinah tidak ada lagi. Namun pahala besar tetap bisa diraih dengan jihad dan niat yang baik, serta bersegera ketika diminta berangkat.",
+ "sabda_arab": "لَا هِجْرَةَ بَعْدَ الْفَتْحِ، وَلَكِنْ جِهَادٌ وَنِيَّةٌ، وَإِذَا اسْتُنْفِرْتُمْ فَانْفِرُوا",
+ "sabda_arti": "\"Tidak ada hijrah setelah Fathu Makkah, tetapi jihad dan niat. Jika kalian diminta berangkat, berangkatlah.\"",
+ "sabda_penutup": "جِهَادٌ وَنِيَّةٌ",
+ "pelajaran": [
+  "Pintu pahala tetap terbuka",
+  "Pasang niat baik dan siap",
+  "Saat dipanggil, bersegera"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "kafilah_kosong",
+   "badge": "HADIST HARI INI",
+   "kalimat": [
+    "Setelah Makkah *ditaklukkan*, tidak ada lagi hijrah dari Makkah ke Madinah.",
+    "Tapi ada dua hal yang *tetap terbuka.*"
+   ],
+   "label": [
+    {
+     "k": 1,
+     "isi": "2 hal",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "fajar_kosong",
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1,
+   "kalimat": [
+    "Aisyah meriwayatkan, Nabi ﷺ *bersabda*:",
+    "\"Tidak ada hijrah setelah *Fathu Makkah*,\"",
+    "\"tetapi yang ada adalah *jihad dan niat.*\"",
+    "\"Dan jika kalian *diminta berangkat*, maka berangkatlah.\""
+   ],
+   "label": [
+    {
+     "k": 2,
+     "isi": "jihad · niat",
+     "warna": "emas",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "fajar",
+   "badge": "Riyadus Shalihin No. 3",
+   "label_kartu": "DARI SATU HADIST",
+   "kalimat": [
+    "Pintu pahala *tetap terbuka* lewat niat yang tulus.",
+    "*Pasang* niat baik, dan siap saat dibutuhkan.",
+    "Saat dipanggil untuk kebaikan, *bersegeralah.*"
+   ]
+  }
+ ]
+}

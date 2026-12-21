@@ -1,0 +1,124 @@
+{
+ "nomor": 47,
+ "bab_file": 0,
+ "id_dataset": 12,
+ "perawi": "Ibnu Umar radhiyallahu 'anhuma",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Ikhlas & Niat",
+ "terjemah_id": "Dari Ibnu Umar radhiyallahu 'anhuma, ia mendengar Rasulullah ﷺ bersabda: \"Tiga orang dari umat sebelum kalian berangkat hingga malam membawa mereka ke sebuah gua, lalu mereka masuk. Sebuah batu besar jatuh dari gunung dan menutup gua itu. Mereka berkata: 'Tidak ada yang dapat menyelamatkan kalian dari batu ini kecuali kalian berdoa kepada Allah dengan amal saleh kalian.' Seorang dari mereka berkata: 'Ya Allah, aku punya dua orang tua yang sudah sangat tua, dan aku tidak pernah memberi minum susu malam kepada keluarga dan hartaku sebelum mereka. Suatu hari aku pergi jauh mencari kayu (penggembalaan) dan tidak pulang hingga keduanya tidur. Aku memerah susu untuk mereka, tetapi mendapati keduanya tidur. Aku tidak suka membangunkan mereka dan tidak suka memberi minum keluarga sebelum mereka. Aku pun menunggu dengan gelas di tanganku hingga fajar menyingsing, sementara anak-anak menangis kelaparan di dekat kakiku. Lalu keduanya bangun dan minum. Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah batu ini dari kami.' Batu itu bergeser sedikit, tetapi mereka belum bisa keluar. Yang lain berkata: 'Ya Allah, aku punya sepupu perempuan yang paling aku cintai. Aku menginginkannya, tetapi ia menolak, hingga ia tertimpa paceklik lalu datang kepadaku. Aku memberinya seratus dua puluh dinar agar ia menyerahkan dirinya, dan ia mau. Ketika aku sudah menguasainya, ia berkata: Bertakwalah kepada Allah, jangan membuka cincin (kehormatan) kecuali dengan haknya. Aku pun meninggalkannya, padahal ia orang yang paling aku cintai, dan aku tinggalkan emas yang telah kuberikan. Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini.' Batu itu bergeser lagi, tetapi mereka belum bisa keluar. Yang ketiga berkata: 'Ya Allah, aku mempekerjakan beberapa pekerja dan memberi mereka upah, kecuali seorang yang pergi meninggalkan upahnya. Aku kembangkan upahnya hingga menjadi harta yang banyak. Setelah beberapa waktu ia datang dan berkata: Wahai hamba Allah, berikan upahku. Aku berkata: Semua yang engkau lihat adalah upahmu: unta, sapi, kambing, dan budak. Ia berkata: Jangan mengolok-olokku. Aku berkata: Aku tidak mengolok-olokmu. Ia pun mengambil semuanya dan tidak meninggalkan sedikit pun. Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini.' Maka batu itu terbuka, dan mereka keluar berjalan.\"",
+ "makna": "Amal saleh yang dikerjakan ikhlas karena Allah bisa menjadi wasilah doa dan jalan keluar dari kesulitan: berbakti kepada orang tua, menahan diri dari zina karena takut kepada Allah, dan menunaikan amanah.",
+ "sabda_arab": "اللَّهُمَّ إِنْ كُنْتُ فَعَلْتُ ذَلِكَ ابْتِغَاءَ وَجْهِكَ فَفَرِّجْ عَنَّا مَا نَحْنُ فِيهِ",
+ "sabda_arti": "\"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini.\"",
+ "sabda_penutup": "ابْتِغَاءَ وَجْهِكَ",
+ "pelajaran": [
+  "Amal ikhlas jadi jalan keluar",
+  "Berbakti, menjaga diri, amanah",
+  "Berdoa dengan amal saleh"
+ ],
+ "kisah": {
+  "ada": true,
+  "catatan": "Kisah ada di dalam teks hadist (diceritakan Nabi ﷺ tentang umat terdahulu). Tidak ada tambahan cerita. Tokoh tanpa wajah; wanita (sepupu) hanya digambar berkerudung dari jauh tanpa adegan tidak pantas. Kata 'zina' disebut singkat; mohon dicek ustadz apakah perlu diperhalus."
+ },
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "gua_tertutup",
+   "latar_per_kalimat": [
+    "gua_tertutup@dekat",
+    "gua_doa@samping"
+   ],
+   "kalimat": [
+    "Tiga orang *terkurung* di dalam gua. Batu besar menutup pintunya.",
+    "Satu-satunya jalan keluar: *amal yang ikhlas.*"
+   ],
+   "badge": "KISAH DALAM HADIST"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "gua_berangkat",
+   "latar_per_kalimat": [
+    "gua_berangkat@dolly",
+    "gua_batu_jatuh@geser",
+    "gua_doa@rendah"
+   ],
+   "kalimat": [
+    "Ibnu Umar meriwayatkan, Nabi ﷺ bercerita tentang *tiga orang* dari umat terdahulu.",
+    "Mereka masuk gua untuk bermalam, lalu *batu besar jatuh* menutup pintunya.",
+    "Kata mereka: kita hanya selamat jika *berdoa dengan amal saleh kita.*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "susu_orangtua",
+   "latar_per_kalimat": [
+    "susu_orangtua@orbit",
+    "orangtua_tidur@mundur",
+    "tunggu_fajar@dekat"
+   ],
+   "kalimat": [
+    "Orang pertama selalu mendahulukan *orang tuanya* minum susu sebelum keluarganya.",
+    "Suatu malam ia pulang terlambat. Keduanya *sudah tidur.*",
+    "Ia berdiri memegang gelas susu *sampai fajar*, tak tega membangunkan mereka."
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "gua_doa",
+   "latar_per_kalimat": [
+    "gua_doa@samping",
+    "gua_celah1@dolly"
+   ],
+   "kalimat": [
+    "\"Ya Allah, jika aku melakukannya karena *mengharap wajah-Mu*, bukakanlah batu ini.\"",
+    "Batu itu *bergeser sedikit*, tapi mereka belum bisa keluar."
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "sepupu_takwa",
+   "latar_per_kalimat": [
+    "sepupu_takwa@geser",
+    "tinggal_emas@rendah",
+    "gua_celah2@orbit"
+   ],
+   "kalimat": [
+    "Orang kedua hampir terjerumus *zina* dengan sepupu yang sangat ia cintai.",
+    "Wanita itu berkata: *bertakwalah kepada Allah.* Ia pun pergi, meninggalkan emasnya.",
+    "Ia berdoa dengan amal itu. Batu *bergeser lagi.*"
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "upah_tertinggal",
+   "latar_per_kalimat": [
+    "upah_tertinggal@mundur",
+    "ternak_banyak@dekat",
+    "gua_terbuka@samping"
+   ],
+   "kalimat": [
+    "Orang ketiga punya pekerja yang pergi *tanpa mengambil upahnya.*",
+    "Upah itu ia kembangkan hingga menjadi *unta, sapi, dan kambing.* Saat pekerja itu kembali, ia berikan *semuanya.*",
+    "Ia berdoa dengan amal itu. Batu *terbuka*, dan mereka keluar."
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "gua_terbuka",
+   "latar_per_kalimat": [
+    "gua_terbuka@dolly",
+    "keluarga_senja@geser",
+    "f_niat@rendah"
+   ],
+   "kalimat": [
+    "Amal yang *ikhlas* bisa menjadi jalan keluar.",
+    "Berbakti, *menjaga diri*, dan menunaikan amanah.",
+    "Berdoalah dengan *amal saleh* kita."
+   ],
+   "badge": "Riyadus Shalihin No. 12",
+   "label_kartu": "DARI SATU KISAH"
+  }
+ ]
+}

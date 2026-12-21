@@ -1,0 +1,85 @@
+{
+  "nomor": 58,
+  "bab_file": 0,
+  "bab_singkat": "Bab Taubat",
+  "id_dataset": 23,
+  "perawi": "Ibnu Abbas dan Anas bin Malik radhiyallahu 'anhum",
+  "sumber": "Muttafaq 'alaih",
+  "terjemah_id": "Dari Ibnu Abbas dan Anas bin Malik radhiyallahu 'anhum, bahwa Rasulullah ﷺ bersabda: \"Seandainya anak Adam memiliki satu lembah emas, niscaya ia ingin memiliki dua lembah. Dan tidak akan ada yang memenuhi mulutnya kecuali tanah. Dan Allah menerima taubat orang yang bertaubat.\" (Muttafaq 'alaih)",
+  "makna": "Manusia tidak pernah puas dengan harta sampai ajal menjemput. Obatnya adalah bertaubat dan merasa cukup.",
+  "sabda_arab": "لَوْ أَنَّ لِابْنِ آدَمَ وَادِيًا مِنْ ذَهَبٍ أَحَبَّ أَنْ يَكُونَ لَهُ وَادِيَانِ، وَلَنْ يَمْلَأَ فَاهُ إِلَّا التُّرَابُ، وَيَتُوبُ اللَّهُ عَلَى مَنْ تَابَ",
+  "sabda_arti": "\"Seandainya anak Adam memiliki satu lembah emas, ia ingin memiliki dua lembah. Tidak ada yang memenuhi mulutnya kecuali tanah. Dan Allah menerima taubat orang yang bertaubat.\"",
+  "sabda_penutup": "وَيَتُوبُ اللَّهُ عَلَى مَنْ تَابَ",
+  "pelajaran": [
+    "Rasa cukup adalah kekayaan",
+    "Ingat kubur sebelum terlambat",
+    "Bertaubat dari cinta dunia"
+  ],
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_lembah_emas",
+      "latar_per_kalimat": [
+        "iso_lembah_emas@orbit",
+        "iso_dua_lembah@samping"
+      ],
+      "kalimat": [
+        "Punya *satu lembah emas*, apakah cukup?",
+        "Ternyata, manusia *ingin dua.*"
+      ],
+      "badge": "HADIST HARI INI"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_majelis_nur@geser",
+      "kalimat": [
+        "Ibnu Abbas meriwayatkan, *Rasulullah ﷺ* bersabda:"
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_dua_lembah",
+      "latar_per_kalimat": [
+        "iso_dua_lembah@rendah",
+        "iso_tanah@dekat",
+        "iso_taubat_emas@samping"
+      ],
+      "kalimat": [
+        "\"Seandainya anak Adam punya satu lembah emas, ia *ingin dua lembah.*\"",
+        "\"Tidak ada yang memenuhi mulutnya, *kecuali tanah.*\"",
+        "\"Dan Allah *menerima taubat* orang yang bertaubat.\""
+      ],
+      "badge": "Muttafaq 'alaih",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 0
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_dua_lembah",
+      "latar_per_kalimat": [
+        "iso_dua_lembah@dolly",
+        "iso_tanah@dekat"
+      ],
+      "kalimat": [
+        "Harta tak pernah membuat *puas.*",
+        "Sampai akhirnya, *tanah kubur* yang menghentikannya."
+      ]
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_lembah_emas",
+      "latar_per_kalimat": [
+        "iso_lembah_emas@orbit",
+        "iso_tanah@samping",
+        "iso_taubat_emas@geser"
+      ],
+      "kalimat": [
+        "Rasa *cukup* adalah kekayaan.",
+        "Ingat *kubur* sebelum terlambat.",
+        "Bertaubatlah dari *cinta dunia.*"
+      ],
+      "badge": "Riyadus Shalihin No. 23",
+      "label_kartu": "DARI SATU HADIST"
+    }
+  ]
+}

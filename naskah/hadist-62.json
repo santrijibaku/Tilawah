@@ -1,0 +1,85 @@
+{
+  "nomor": 62,
+  "bab_file": 0,
+  "bab_singkat": "Bab Sabar",
+  "id_dataset": 27,
+  "perawi": "Shuhaib bin Sinan radhiyallahu 'anhu",
+  "sumber": "HR. Muslim",
+  "terjemah_id": "Dari Abu Yahya Shuhaib bin Sinan radhiyallahu 'anhu, ia berkata: Rasulullah ﷺ bersabda: \"Sungguh menakjubkan urusan seorang mukmin. Sesungguhnya semua urusannya baik baginya, dan itu tidak dimiliki oleh siapa pun kecuali orang mukmin. Jika ia mendapat kesenangan, ia bersyukur, maka itu baik baginya. Dan jika ia ditimpa kesusahan, ia bersabar, maka itu baik baginya.\" (HR. Muslim)",
+  "makna": "Bagi orang beriman, nikmat dan musibah sama-sama membawa kebaikan: nikmat disyukuri, musibah disabari.",
+  "sabda_arab": "عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ لَهُ خَيْرٌ، وَلَيْسَ ذَلِكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ، إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ",
+  "sabda_arti": "\"Sungguh menakjubkan urusan seorang mukmin. Semua urusannya baik baginya, dan itu hanya dimiliki orang mukmin. Jika mendapat kesenangan, ia bersyukur, maka itu baik baginya. Jika ditimpa kesusahan, ia bersabar, maka itu baik baginya.\"",
+  "sabda_penutup": "صَبَرَ فَكَانَ خَيْرًا لَهُ",
+  "pelajaran": [
+    "Saat lapang, bersyukur",
+    "Saat sempit, bersabar",
+    "Yakinlah takdir Allah selalu baik"
+  ],
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_semua_baik",
+      "latar_per_kalimat": [
+        "iso_semua_baik",
+        "iso_semua_baik"
+      ],
+      "kalimat": [
+        "Ada orang yang *semua urusannya* baik.",
+        "Siapa dia?"
+      ],
+      "badge": "HADIST HARI INI"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_majelis_nur",
+      "kalimat": [
+        "Shuhaib bin Sinan meriwayatkan, *Rasulullah ﷺ* bersabda:"
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_semua_baik",
+      "latar_per_kalimat": [
+        "iso_semua_baik",
+        "iso_syukur",
+        "iso_ujian"
+      ],
+      "kalimat": [
+        "\"Sungguh menakjubkan urusan seorang mukmin. *Semua urusannya baik* baginya.\"",
+        "\"Jika mendapat kesenangan, ia *bersyukur*, dan itu baik baginya.\"",
+        "\"Jika ditimpa kesusahan, ia *bersabar*, dan itu baik baginya.\""
+      ],
+      "badge": "HR. Muslim",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 0
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_majelis_cinta",
+      "latar_per_kalimat": [
+        "iso_majelis_cinta",
+        "iso_semua_baik"
+      ],
+      "kalimat": [
+        "Dan itu *hanya* untuk orang beriman.",
+        "Senang atau susah, keduanya jadi *kebaikan.*"
+      ]
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_syukur",
+      "latar_per_kalimat": [
+        "iso_syukur",
+        "iso_ujian",
+        "iso_semua_baik"
+      ],
+      "kalimat": [
+        "Saat lapang, *bersyukur.*",
+        "Saat sempit, *bersabar.*",
+        "Yakinlah, takdir Allah *selalu baik.*"
+      ],
+      "badge": "Riyadus Shalihin No. 27",
+      "label_kartu": "DARI SATU HADIST"
+    }
+  ]
+}
