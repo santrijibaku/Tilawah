@@ -6,7 +6,7 @@ Diperbarui: 21 Des 2026. Video yang sudah tayang **tidak diubah lagi**.
 |---|---|---|---|
 | Pengantar (penulis & kitab) | ? | ? | – |
 | 2:89  | tayang | tayang | belum (versi sinematik) |
-| 2:97  | belum | belum | belum |
+| 2:97  | tayang | tayang (21 Des sore) | belum |
 | 2:104 | belum | belum | belum |
 | 2:113 | belum | belum | belum |
 | 2:115 | belum | belum | belum |
