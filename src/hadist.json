@@ -11561,8 +11561,8 @@
             "selesai": 5.54,
             "latar": "iso_semua_baik",
             "latar_per_kalimat": [
-              "iso_semua_baik",
-              "iso_semua_baik"
+              "iso_semua_baik@dolly",
+              "iso_semua_baik@orbit"
             ],
             "badge": "HADIST HARI INI"
           },
@@ -11570,7 +11570,7 @@
             "jenis": "ilustrasi",
             "mulai": 5.54,
             "selesai": 11.26,
-            "latar": "iso_majelis_nur"
+            "latar": "iso_majelis_nur@rendah"
           },
           {
             "jenis": "sabda",
@@ -11578,9 +11578,9 @@
             "selesai": 47.04,
             "latar": "iso_semua_baik",
             "latar_per_kalimat": [
-              "iso_semua_baik",
-              "iso_syukur",
-              "iso_ujian"
+              "iso_semua_baik@geser",
+              "iso_syukur@dekat",
+              "iso_ujian@samping"
             ],
             "badge": "HR. Muslim",
             "label_kartu": "SABDA RASULULLAH ﷺ"
@@ -11591,8 +11591,8 @@
             "selesai": 54.0,
             "latar": "iso_majelis_cinta",
             "latar_per_kalimat": [
-              "iso_majelis_cinta",
-              "iso_semua_baik"
+              "iso_majelis_cinta@orbit",
+              "iso_semua_baik@dekat"
             ]
           },
           {
@@ -11601,9 +11601,9 @@
             "selesai": 62.24,
             "latar": "iso_syukur",
             "latar_per_kalimat": [
-              "iso_syukur",
-              "iso_ujian",
-              "iso_semua_baik"
+              "iso_syukur@samping",
+              "iso_ujian@dekat",
+              "iso_semua_baik@dolly"
             ],
             "badge": "Riyadus Shalihin No. 27",
             "label_kartu": "DARI SATU HADIST"

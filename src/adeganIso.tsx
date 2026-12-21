@@ -12,12 +12,23 @@ import {HatiCahaya, Kilau, klem} from './adeganNiat';
 
 type Kam = [number, number, number, number, number]; // t(0-1), x, y, zoom, tilt(0 iso .. 1 hampir tegak)
 const C = Math.SQRT1_2;
-const proyeksi = (tilt: number) => {
+const proyeksi = (tilt: number, yaw = 0) => {
   const k = 0.5 + 0.45 * tilt;
   const hz = Math.sqrt(1 - k * k);
-  return (x: number, y: number, z = 0): [number, number] => [(x - y) * C, (x + y) * C * k - z * hz];
+  if (!yaw) return (x: number, y: number, z = 0): [number, number] => [(x - y) * C, (x + y) * C * k - z * hz];
+  const cs = Math.cos(yaw), sn = Math.sin(yaw);
+  return (x0: number, y0: number, z = 0): [number, number] => {
+    const x = x0 * cs - y0 * sn, y = x0 * sn + y0 * cs;
+    return [(x - y) * C, (x + y) * C * k - z * hz];
+  };
 };
 const PUSAT_LAYAR: [number, number] = [540, 1100]; // di bawah kartu, di atas teks
+
+// Gaya kamera sinematik: dipilih lewat akhiran nama latar, mis. "iso_syukur@dekat".
+// dekat = close-up tokoh, samping = sudut hampir setinggi mata, rendah = sudut rendah,
+// dolly = maju mendekat sambil turun, geser = kamera bergeser menyamping (truck), orbit = memutar pelan.
+export type GayaKamera = 'dekat' | 'samping' | 'rendah' | 'dolly' | 'geser' | 'orbit';
+const GayaCtx = React.createContext<GayaKamera | undefined>(undefined);
 
 const kameraPada = (kam: Kam[], t: number) => {
   let i = 0;
@@ -283,7 +294,20 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
   let [cx, cy, zoom, tilt] = kameraPada(kam, t);
   if (ikut) [cx, cy, zoom, tilt] = [wx, wy, ikut.zoom, ikut.tilt];
   if (pulau) zoom *= 0.62; // diorama: seluruh panggung terlihat
-  const P = proyeksi(tilt);
+  const gaya = React.useContext(GayaCtx);
+  let yaw = 0;
+  if (gaya) {
+    const u = Easing.inOut(Easing.cubic)(t);
+    const fk: Titik = figur[0] && nur ? [(figur[0].x + nur[0]) / 2, (figur[0].y + nur[1]) / 2] : figur[0] ? [figur[0].x, figur[0].y] : !tanpaUtama ? [wx, wy] : nur ?? [cx, cy];
+    const dekati = (r: number) => { cx += (fk[0] - cx) * r; cy += (fk[1] - cy) * r; };
+    if (gaya === 'dekat') { dekati(0.85); zoom *= 2.7 + 0.35 * u; tilt = Math.min(tilt, 0.05); }
+    else if (gaya === 'samping') { dekati(0.4); zoom *= 1.7 + 0.15 * u; tilt = -0.5 + 0.12 * u; }
+    else if (gaya === 'rendah') { dekati(0.7); zoom *= 2.1 + 0.2 * u; tilt = -0.75; }
+    else if (gaya === 'dolly') { dekati(0.6 * u); zoom *= 0.9 + 1.6 * u; tilt = tilt * (1 - u) - 0.35 * u; }
+    else if (gaya === 'geser') { const s = -200 + 400 * u; dekati(0.3); cx += s; cy -= s; zoom *= 1.7; tilt = -0.25; }
+    else if (gaya === 'orbit') { dekati(0.5); zoom *= 1.6 + 0.2 * u; tilt = -0.15; yaw = (-0.3 + 0.6 * u); }
+  }
+  const P = proyeksi(tilt, yaw);
   const [px, py] = P(cx, cy);
   const keLayar = (x: number, y: number, z = 0): [number, number] => {
     const [a, b] = P(x, y, z);
@@ -626,6 +650,110 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
   const [ls0, ls1] = keLayar(wx, wy);
   const warnaTanah = malam ? '#3A3346' : waktu === 'merah' ? '#C99A70' : '#D9C08F';
 
+  // --- lingkungan di sekitar diorama: gurun, kebun kurma, rumah & tenda jauh, bukit (supaya tidak kosong)
+  const T_PULAU = 70;
+  const hzNow = Math.sqrt(1 - (0.5 + 0.45 * tilt) ** 2);
+  const sekitar = pulau ? (() => {
+    const {w, d} = pulau;
+    const isi: {kunci: number; el: React.ReactNode}[] = [];
+    const wr = ['#C9A271', '#BE9662', '#D2AE7C', '#B98449', '#C49A63'];
+    let n = 0;
+    for (let gx = -3000; gx <= 3000; gx += 270) {
+      for (let gy = -3000; gy <= 3000; gy += 270) {
+        n++;
+        const x = gx + (acak(n + 900) - 0.5) * 110, y = gy + (acak(n + 1900) - 0.5) * 110;
+        const sxy = x + y, lxy = Math.abs(x - y);
+        const belakang = sxy < -(w + d) / 2 - 260;
+        const samping = lxy > (w + d) / 2 + 380 && sxy < 700;
+        if (!belakang && !samping) continue;
+        const j = acak(n + 2900);
+        if (j < 0.4) isi.push({kunci: sxy, el: pohon(x, y, 200 + n)});
+        else if (j < 0.52) {
+          [[0, 0], [70, 40], [-40, 80]].forEach(([ox, oy], q) => isi.push({kunci: sxy + ox + oy, el: pohon(x + ox, y + oy, 300 + n * 3 + q)}));
+        } else if (j < 0.72) {
+          const k: Kotak = {x, y, w: 120 + acak(n + 3900) * 90, d: 110 + acak(n + 4900) * 80, h: 60 + acak(n + 5900) * 70, warna: wr[n % wr.length], jendela: true, hiasan: n, atapHijau: acak(n + 6900) > 0.75};
+          isi.push({kunci: x + k.w / 2 + y + k.d / 2, el: kotak(k, `sk${n}`)});
+        } else if (j < 0.8) {
+          const tw = 120, td = 100, th = 70, warna = ['#E8DCC2', '#C9B48A', '#A8845A'][n % 3];
+          isi.push({kunci: sxy, el: (
+            <g key={`st${n}`}>
+              <polygon points={poli([P(x, y + td), P(x + tw, y + td), P(x + tw, y + td / 2, th), P(x, y + td / 2, th)])} fill={terang(warna, 0.9)} />
+              <polygon points={poli([P(x + tw, y), P(x + tw, y + td), P(x + tw, y + td / 2, th)])} fill={terang(warna, 0.7)} />
+            </g>
+          )});
+        } else {
+          const [bx, by] = P(x, y);
+          isi.push({kunci: sxy, el: (
+            <g key={`sm${n}`}>
+              <ellipse cx={bx} cy={by} rx={34} ry={12} fill="#000" opacity={0.1} />
+              <ellipse cx={bx - 14} cy={by - 12} rx={20} ry={16} fill={malam ? '#3E5040' : '#7E9A5A'} />
+              <ellipse cx={bx + 12} cy={by - 16} rx={22} ry={18} fill={malam ? '#465A46' : '#8FAA66'} />
+              <ellipse cx={bx + 40} cy={by - 2} rx={16} ry={8} fill={malam ? '#5A5266' : '#B8A27A'} />
+            </g>
+          )});
+        }
+      }
+    }
+    isi.sort((a, b) => a.kunci - b.kunci);
+    // bukit di kejauhan, dua lapis (makin jauh makin pucat)
+    const punggung = (jarak: number, tinggi: number, biji: number, warna: string) => {
+      const kiri = Array.from({length: 15}).map((_, i): [number, number] => P(-jarak, jarak - i * (jarak / 7), i === 0 || i === 14 ? 0 : tinggi * (0.45 + acak(biji + i) * 0.55)));
+      const kanan = Array.from({length: 15}).map((_, i): [number, number] => P(-jarak + i * (jarak / 7), -jarak, i === 0 || i === 14 ? 0 : tinggi * (0.45 + acak(biji + 50 + i) * 0.55)));
+      return (
+        <g key={`bk${biji}`}>
+          <polygon points={poli([...kiri, P(-jarak, -jarak), P(-jarak, jarak)])} fill={warna} />
+          <polygon points={poli([...kanan, P(jarak, -jarak), P(-jarak, -jarak)])} fill={warna} />
+        </g>
+      );
+    };
+    return (
+      <g transform={`translate(0 ${T_PULAU * hzNow})`}>
+        <polygon points={poli([P(-4200, -4200), P(4200, -4200), P(4200, 4200), P(-4200, 4200)])} fill={warnaTanah} />
+        {punggung(4200, 900, 11, malam ? '#4A4560' : '#D8C3A0')}
+        {punggung(3500, 520, 23, malam ? '#423C52' : '#CDB088')}
+        {Array.from({length: 90}).map((_, i) => {
+          const [x, y] = P(((i * 397) % 6000) - 3000, ((i * 613) % 6000) - 3000);
+          return <ellipse key={`bs${i}`} cx={x} cy={y} rx={10 + (i % 4) * 6} ry={4 + (i % 3) * 2} fill="#000" opacity={0.05} />;
+        })}
+        {Array.from({length: 7}).map((_, i) => {
+          const x = -2400 + acak(i + 8800) * 4000, y = -2400 + acak(i + 8900) * 1400;
+          const [bx, by] = P(x, y);
+          return <path key={`gp${i}`} d={`M ${bx - 180} ${by} Q ${bx - 30} ${by - 60} ${bx + 180} ${by} Z`} fill={malam ? '#463E52' : '#E6CC98'} opacity={0.8} />;
+        })}
+        {isi.map((o) => o.el)}
+      </g>
+    );
+  })() : null;
+
+  // --- langit hidup: awan / bintang, burung, debu (ruang layar)
+  const awan = malam
+    ? Array.from({length: 40}).map((_, i) => (
+        <circle key={`bn${i}`} cx={acak(i + 70) * W} cy={acak(i + 170) * 900} r={1.5 + acak(i + 270) * 2.5} fill="#FFF6D8" opacity={0.4 + Math.sin(f / 9 + i) * 0.3} />
+      ))
+    : Array.from({length: 6}).map((_, i) => {
+        const lebar = 160 + acak(i + 40) * 160;
+        const x = ((acak(i + 10) * 1600 + f * (0.4 + acak(i + 20) * 0.5)) % 1700) - 300;
+        const y = 120 + acak(i + 30) * 520;
+        return (
+          <g key={`aw${i}`} opacity={0.75}>
+            <ellipse cx={x} cy={y} rx={lebar * 0.6} ry={lebar * 0.16} fill="#FFFFFF" />
+            <ellipse cx={x - lebar * 0.2} cy={y - lebar * 0.1} rx={lebar * 0.28} ry={lebar * 0.18} fill="#FFFFFF" />
+            <ellipse cx={x + lebar * 0.15} cy={y - lebar * 0.14} rx={lebar * 0.32} ry={lebar * 0.22} fill="#FFFFFF" />
+          </g>
+        );
+      });
+  const burung = malam ? null : Array.from({length: 4}).map((_, i) => {
+    const x = ((acak(i + 500) * 1300 + f * (1.6 + i * 0.3)) % 1500) - 200;
+    const y = 260 + acak(i + 600) * 380 + Math.sin(f / 20 + i) * 18;
+    const kepak = Math.sin(f / 3 + i * 2) * 8;
+    return <path key={`br${i}`} d={`M ${x - 14} ${y - kepak} Q ${x - 6} ${y - 4} ${x} ${y} Q ${x + 6} ${y - 4} ${x + 14} ${y - kepak}`} fill="none" stroke="#4A4038" strokeWidth={3} strokeLinecap="round" />;
+  });
+  const debu = Array.from({length: 22}).map((_, i) => {
+    const x = (acak(i + 1200) * W + Math.sin(f / 40 + i) * 30) % W;
+    const y = H - ((acak(i + 1300) * H + f * (0.6 + acak(i + 1400) * 0.8)) % H);
+    return <circle key={`db${i}`} cx={x} cy={y} r={2 + acak(i + 1500) * 3} fill={malam ? '#FFE7A3' : '#FFF8E6'} opacity={0.25 + Math.sin(f / 12 + i) * 0.15} />;
+  });
+
   // --- matahari (ruang layar)
   const posMatahari = (): [number, number, string] | null => {
     if (!matahari) return null;
@@ -667,7 +795,10 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
         </radialGradient>
       </defs>
       <rect x={0} y={0} width={W} height={H} fill="url(#langitIso)" />
+      {awan}
+      {burung}
       <g transform={`translate(${PUSAT_LAYAR[0]} ${PUSAT_LAYAR[1]}) scale(${zoom}) translate(${-px} ${-py})`}>
+        {sekitar}
         {pulau ? (() => {
           const {w, d} = pulau;
           const T = 70;
@@ -748,6 +879,7 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
           <circle cx={P(MJ.x + 180, MJ.y + 345)[0]} cy={P(MJ.x + 180, MJ.y + 345)[1] - 30} r={90} fill="#FFE7A3" opacity={diam === 'duduk' || (malam && diam) ? 0.25 + Math.sin(f / 12) * 0.05 : 0} />
         )}
       </g>
+      {debu}
       {malam && <rect x={0} y={0} width={W} height={H} fill="#0E0B24" opacity={0.25} />}
       {waktu === 'fajar' && <rect x={0} y={0} width={W} height={H} fill="#FF9E6A" opacity={0.12} />}
       {waktu === 'merah' && <rect x={0} y={0} width={W} height={H} fill="#7A1E10" opacity={0.18 + Math.sin(f / 9) * 0.04} />}
@@ -850,7 +982,13 @@ const PERABOT: Kotak[] = [
   {x: 170, y: -210, w: 50, d: 50, h: 40, warna: '#A85E38'}, // gentong
 ]; // titik wafat: lewat separuh jalan
 
-export const latarIso = (latar: string, durasi: number): React.ReactNode | null => {
+export const latarIso = (nama: string, durasi: number): React.ReactNode | null => {
+  const [latar, gaya] = nama.split('@') as [string, GayaKamera | undefined];
+  const el = latarIsoDasar(latar, durasi);
+  return el && gaya ? <GayaCtx.Provider value={gaya}>{el}</GayaCtx.Provider> : el;
+};
+
+const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null => {
   const fr = (x: number) => Math.round(durasi * x);
   switch (latar) {
     case 'iso_langkah':
