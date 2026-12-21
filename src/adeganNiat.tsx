@@ -8,13 +8,29 @@ import {
   Sufrah, Tanah, Tokoh, TokohDuduk, W,
 } from './ilustrasi';
 
+// Variasi gerak kamera untuk latar 2D, dipilih lewat akhiran nama latar (mis. "lembah@dekat")
+export const Gerak2DCtx = React.createContext<string | undefined>(undefined);
+export const gerak2D = (gaya: string | undefined, f: number, durasi: number) => {
+  const u = Easing.inOut(Easing.cubic)(Math.min(1, f / Math.max(1, durasi)));
+  switch (gaya) {
+    case 'dekat': return {x: 0, y: -60 * u, z: 1.1 + 0.35 * u, r: 0};
+    case 'dolly': return {x: 0, y: -20 * u, z: 1 + 0.35 * u, r: 0};
+    case 'samping': return {x: -120 + 240 * u, y: 0, z: 1.25, r: 0};
+    case 'geser': return {x: 120 - 240 * u, y: 0, z: 1.25, r: 0};
+    case 'rendah': return {x: 0, y: 90 - 180 * u, z: 1.25, r: 0};
+    case 'orbit': return {x: 70 - 140 * u, y: 0, z: 1.22 + 0.05 * u, r: -2 + 4 * u};
+    case 'mundur': return {x: 0, y: 0, z: 1.4 - 0.32 * u, r: 0};
+    default: return {x: 0, y: 0, z: 1, r: 0};
+  }
+};
 export const Kamera: React.FC<{durasi: number; children: React.ReactNode; dari?: number; ke?: number}> = ({durasi, children, dari = 1.06, ke = 1}) => {
   const f = useCurrentFrame();
-  const z = interpolate(f, [0, durasi], [dari, ke], {easing: Easing.inOut(Easing.quad)});
-  const geser = interpolate(f, [0, durasi], [-14, 14]);
+  const g = gerak2D(React.useContext(Gerak2DCtx), f, durasi);
+  const z = interpolate(f, [0, durasi], [dari, ke], {easing: Easing.inOut(Easing.quad)}) * g.z;
+  const geser = interpolate(f, [0, durasi], [-14, 14]) + g.x;
   return (
     <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
-      <g transform={`translate(${540 + geser} 1050) scale(${z}) translate(-540 -1050)`}>{children}</g>
+      <g transform={`translate(${540 + geser} ${1050 + g.y}) rotate(${g.r}) scale(${z}) translate(-540 -1050)`}>{children}</g>
     </svg>
   );
 };

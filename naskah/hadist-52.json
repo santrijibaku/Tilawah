@@ -20,7 +20,7 @@
       "jenis": "pembuka",
       "latar": "iso_terbit_timur",
       "latar_per_kalimat": [
-        "iso_terbit_timur",
+        "iso_terbit_timur@putar",
         "iso_barat"
       ],
       "kalimat": [
@@ -31,7 +31,7 @@
     },
     {
       "jenis": "ilustrasi",
-      "latar": "iso_majelis_nur",
+      "latar": "iso_majelis_nur@dekat",
       "kalimat": [
         "Abu Hurairah meriwayatkan, *Rasulullah ﷺ* bersabda:"
       ]
@@ -41,7 +41,7 @@
       "latar": "iso_barat",
       "latar_per_kalimat": [
         "iso_barat",
-        "iso_kamar_siang"
+        "iso_kamar_siang@dolly"
       ],
       "kalimat": [
         "\"Siapa yang bertaubat *sebelum matahari terbit dari barat,*\"",
@@ -56,7 +56,7 @@
       "latar": "iso_terbit_timur",
       "latar_per_kalimat": [
         "iso_terbit_timur",
-        "iso_kamar_fajar"
+        "iso_kamar_fajar@orbit"
       ],
       "kalimat": [
         "Selama matahari masih terbit dari timur, *kesempatan itu ada.*",
@@ -68,8 +68,8 @@
       "latar": "iso_barat",
       "latar_per_kalimat": [
         "iso_barat",
-        "iso_kamar_fajar",
-        "iso_kamar_siang"
+        "iso_kamar_fajar@geser",
+        "iso_kamar_siang@rendah"
       ],
       "kalimat": [
         "Taubat ada *batas waktunya.*",

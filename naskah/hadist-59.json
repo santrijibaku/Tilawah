@@ -24,8 +24,8 @@
       "jenis": "pembuka",
       "latar": "iso_dua_orang",
       "latar_per_kalimat": [
-        "iso_dua_orang",
-        "iso_dua_syahid"
+        "iso_dua_orang@samping",
+        "iso_dua_syahid@geser"
       ],
       "kalimat": [
         "Yang satu *membunuh* yang lain.",
@@ -35,7 +35,7 @@
     },
     {
       "jenis": "ilustrasi",
-      "latar": "iso_majelis_nur",
+      "latar": "iso_majelis_nur@rendah",
       "kalimat": [
         "Abu Hurairah meriwayatkan, *Rasulullah ﷺ* bersabda:"
       ]
@@ -44,9 +44,9 @@
       "jenis": "sabda",
       "latar": "iso_dua_orang",
       "latar_per_kalimat": [
-        "iso_dua_orang",
-        "iso_gugur",
-        "iso_hidayah"
+        "iso_dua_orang@dekat",
+        "iso_gugur@samping",
+        "iso_hidayah@dolly"
       ],
       "kalimat": [
         "\"Allah tertawa kepada dua orang: yang satu membunuh yang lain, dan *keduanya masuk surga.*\"",
@@ -61,8 +61,8 @@
       "jenis": "ilustrasi",
       "latar": "iso_hidayah",
       "latar_per_kalimat": [
-        "iso_hidayah",
-        "iso_dua_syahid"
+        "iso_hidayah@dekat",
+        "iso_dua_syahid@orbit"
       ],
       "kalimat": [
         "Yang dulu memusuhi, Allah beri *hidayah.*",
@@ -73,9 +73,9 @@
       "jenis": "pelajaran",
       "latar": "iso_hidayah",
       "latar_per_kalimat": [
-        "iso_hidayah",
-        "iso_gugur",
-        "iso_dua_syahid"
+        "iso_hidayah@samping",
+        "iso_gugur@geser",
+        "iso_dua_syahid@rendah"
       ],
       "kalimat": [
         "Islam *menghapus* dosa sebelumnya.",

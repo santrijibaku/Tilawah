@@ -24,8 +24,8 @@
    "jenis": "pembuka",
    "latar": "gua_tertutup",
    "latar_per_kalimat": [
-    "gua_tertutup",
-    "gua_doa"
+    "gua_tertutup@dekat",
+    "gua_doa@samping"
    ],
    "kalimat": [
     "Tiga orang *terkurung* di dalam gua. Batu besar menutup pintunya.",
@@ -37,9 +37,9 @@
    "jenis": "ilustrasi",
    "latar": "gua_berangkat",
    "latar_per_kalimat": [
-    "gua_berangkat",
-    "gua_batu_jatuh",
-    "gua_doa"
+    "gua_berangkat@dolly",
+    "gua_batu_jatuh@geser",
+    "gua_doa@rendah"
    ],
    "kalimat": [
     "Ibnu Umar meriwayatkan, Nabi ﷺ bercerita tentang *tiga orang* dari umat terdahulu.",
@@ -51,9 +51,9 @@
    "jenis": "ilustrasi",
    "latar": "susu_orangtua",
    "latar_per_kalimat": [
-    "susu_orangtua",
-    "orangtua_tidur",
-    "tunggu_fajar"
+    "susu_orangtua@orbit",
+    "orangtua_tidur@mundur",
+    "tunggu_fajar@dekat"
    ],
    "kalimat": [
     "Orang pertama selalu mendahulukan *orang tuanya* minum susu sebelum keluarganya.",
@@ -65,8 +65,8 @@
    "jenis": "sabda",
    "latar": "gua_doa",
    "latar_per_kalimat": [
-    "gua_doa",
-    "gua_celah1"
+    "gua_doa@samping",
+    "gua_celah1@dolly"
    ],
    "kalimat": [
     "\"Ya Allah, jika aku melakukannya karena *mengharap wajah-Mu*, bukakanlah batu ini.\"",
@@ -80,9 +80,9 @@
    "jenis": "ilustrasi",
    "latar": "sepupu_takwa",
    "latar_per_kalimat": [
-    "sepupu_takwa",
-    "tinggal_emas",
-    "gua_celah2"
+    "sepupu_takwa@geser",
+    "tinggal_emas@rendah",
+    "gua_celah2@orbit"
    ],
    "kalimat": [
     "Orang kedua hampir terjerumus *zina* dengan sepupu yang sangat ia cintai.",
@@ -94,9 +94,9 @@
    "jenis": "ilustrasi",
    "latar": "upah_tertinggal",
    "latar_per_kalimat": [
-    "upah_tertinggal",
-    "ternak_banyak",
-    "gua_terbuka"
+    "upah_tertinggal@mundur",
+    "ternak_banyak@dekat",
+    "gua_terbuka@samping"
    ],
    "kalimat": [
     "Orang ketiga punya pekerja yang pergi *tanpa mengambil upahnya.*",
@@ -108,9 +108,9 @@
    "jenis": "pelajaran",
    "latar": "gua_terbuka",
    "latar_per_kalimat": [
-    "gua_terbuka",
-    "keluarga_senja",
-    "f_niat"
+    "gua_terbuka@dolly",
+    "keluarga_senja@geser",
+    "f_niat@rendah"
    ],
    "kalimat": [
     "Amal yang *ikhlas* bisa menjadi jalan keluar.",

@@ -23,7 +23,11 @@
     "Yang *terbunuh* pun bisa ikut berdosa.",
     "Kok bisa?"
    ],
-   "badge": "HADIST HARI INI"
+   "badge": "HADIST HARI INI",
+   "latar_per_kalimat": [
+    "dua_pasukan@rendah",
+    "dua_pasukan@orbit"
+   ]
   },
   {
    "jenis": "sabda",
@@ -34,18 +38,22 @@
    ],
    "badge": "Muttafaq 'alaih",
    "label_kartu": "SABDA RASULULLAH ﷺ",
-   "sisip": 1
+   "sisip": 1,
+   "latar_per_kalimat": [
+    "dua_pedang_malam@mundur",
+    "dua_pedang_malam@dekat"
+   ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "bertanya_cahaya",
+   "latar": "bertanya_cahaya@samping",
    "kalimat": [
     "Abu Bakrah bertanya: \"Itu yang membunuh. Lalu mengapa *yang terbunuh*?\""
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "niat_tersembunyi",
+   "latar": "niat_tersembunyi@dolly",
    "kalimat": [
     "Beliau menjawab: \"Karena dia juga *sangat ingin* membunuh temannya.\""
    ]
@@ -59,7 +67,12 @@
     "Damaikan saudara, *jangan saling serang.*"
    ],
    "badge": "Riyadus Shalihin No. 9",
-   "label_kartu": "DARI SATU HADIST"
+   "label_kartu": "DARI SATU HADIST",
+   "latar_per_kalimat": [
+    "berdamai@geser",
+    "berdamai@rendah",
+    "berdamai@orbit"
+   ]
   }
  ]
 }

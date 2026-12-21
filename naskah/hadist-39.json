@@ -27,11 +27,15 @@
    "kalimat": [
     "Mereka *tidak ikut* berangkat, tapi pahalanya *sama.*",
     "Kok bisa?"
+   ],
+   "latar_per_kalimat": [
+    "kafilah_kosong@dekat",
+    "kafilah_kosong@samping"
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "lembah",
+   "latar": "lembah@dolly",
    "kalimat": [
     "Jabir bercerita: kami sedang bersama Nabi ﷺ dalam sebuah *peperangan.*"
    ]
@@ -48,6 +52,13 @@
     "\"Tidaklah kalian menempuh perjalanan, atau melewati *lembah*, kecuali mereka bersama kalian.\"",
     "\"Mereka *tertahan oleh sakit.*\"",
     "Dalam riwayat lain: \"Mereka *ikut mendapat pahala* bersama kalian.\""
+   ],
+   "latar_per_kalimat": [
+    "lembah_senja@geser",
+    "lembah_senja@rendah",
+    "lembah_senja@orbit",
+    "lembah_senja@mundur",
+    "lembah_senja@dekat"
    ]
   },
   {
@@ -56,6 +67,10 @@
    "kalimat": [
     "Dalam riwayat Bukhari dari Anas, ini disabdakan saat pulang dari *Perang Tabuk*:",
     "\"Mereka tertahan oleh *uzur.*\""
+   ],
+   "latar_per_kalimat": [
+    "rumah@samping",
+    "rumah@dolly"
    ]
   },
   {
@@ -67,6 +82,11 @@
     "Niat tulus bisa *menyamai* amal.",
     "Uzur yang benar tidak *memutus* pahala.",
     "Jangan *mencari-cari* alasan untuk tidak beramal."
+   ],
+   "latar_per_kalimat": [
+    "fajar@geser",
+    "fajar@rendah",
+    "fajar@orbit"
    ]
   }
  ]

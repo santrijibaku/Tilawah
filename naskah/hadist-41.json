@@ -27,18 +27,22 @@
     "Sedang sakit parah, seorang sahabat ingin menyedekahkan *hampir semua hartanya.*",
     "Apa jawaban Nabi ﷺ?"
    ],
-   "badge": "KISAH DALAM HADIST"
+   "badge": "KISAH DALAM HADIST",
+   "latar_per_kalimat": [
+    "sakit_berbaring@samping",
+    "sakit_berbaring@dolly"
+   ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "jenguk_cahaya",
+   "latar": "jenguk_cahaya@geser",
    "kalimat": [
     "Sa'd bin Abi Waqqash bercerita: Nabi ﷺ *menjengukku* saat Haji Wada', ketika sakitku sangat berat."
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "harta_putri",
+   "latar": "harta_putri@rendah",
    "kalimat": [
     "Aku punya harta, dan ahli warisku hanya *seorang putri.*"
    ]
@@ -70,6 +74,11 @@
      "warna": "emas",
      "y": 560
     }
+   ],
+   "latar_per_kalimat": [
+    "bagi_harta@orbit",
+    "bagi_harta@mundur",
+    "bagi_harta@dekat"
    ]
   },
   {
@@ -81,7 +90,11 @@
    ],
    "badge": "Muttafaq 'alaih",
    "label_kartu": "SABDA RASULULLAH ﷺ",
-   "sisip": 0
+   "sisip": 0,
+   "latar_per_kalimat": [
+    "suapan@samping",
+    "suapan@dolly"
+   ]
   },
   {
    "jenis": "pelajaran",
@@ -92,7 +105,12 @@
     "Sedekah ada *batasnya*: jangan tinggalkan keluarga kekurangan."
    ],
    "badge": "Riyadus Shalihin No. 6",
-   "label_kartu": "DARI SATU KISAH"
+   "label_kartu": "DARI SATU KISAH",
+   "latar_per_kalimat": [
+    "keluarga_senja@geser",
+    "keluarga_senja@rendah",
+    "keluarga_senja@orbit"
+   ]
   }
  ]
 }

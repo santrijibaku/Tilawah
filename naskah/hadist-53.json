@@ -20,8 +20,8 @@
       "jenis": "pembuka",
       "latar": "iso_pintu_d",
       "latar_per_kalimat": [
-        "iso_pintu_d",
-        "iso_kamar_malam"
+        "iso_pintu_d@rendah",
+        "iso_kamar_malam@dekat"
       ],
       "kalimat": [
         "Kapan pintu taubat *tertutup* untuk seseorang?",
@@ -31,7 +31,7 @@
     },
     {
       "jenis": "ilustrasi",
-      "latar": "iso_majelis_nur",
+      "latar": "iso_majelis_nur@samping",
       "kalimat": [
         "Abdullah bin Umar meriwayatkan, *Rasulullah ﷺ* bersabda:"
       ]
@@ -40,8 +40,8 @@
       "jenis": "sabda",
       "latar": "iso_pintu_d",
       "latar_per_kalimat": [
-        "iso_pintu_d",
-        "iso_sakit"
+        "iso_pintu_d@dolly",
+        "iso_sakit@dekat"
       ],
       "kalimat": [
         "\"Allah *menerima taubat* seorang hamba,\"",
@@ -55,8 +55,8 @@
       "jenis": "ilustrasi",
       "latar": "iso_pintu_d",
       "latar_per_kalimat": [
-        "iso_pintu_d",
-        "iso_sakit"
+        "iso_pintu_d@orbit",
+        "iso_sakit@samping"
       ],
       "kalimat": [
         "Selama masih bernapas, *pintu itu terbuka.*",
@@ -67,9 +67,9 @@
       "jenis": "pelajaran",
       "latar": "iso_kamar_malam",
       "latar_per_kalimat": [
-        "iso_kamar_malam",
-        "iso_sakit",
-        "iso_kamar_fajar"
+        "iso_kamar_malam@geser",
+        "iso_sakit@rendah",
+        "iso_kamar_fajar@dekat"
       ],
       "kalimat": [
         "Jangan *menunda* taubat.",

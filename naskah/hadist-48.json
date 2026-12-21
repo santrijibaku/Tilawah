@@ -20,8 +20,8 @@
    "jenis": "pembuka",
    "latar": "istighfar_tasbih",
    "latar_per_kalimat": [
-    "istighfar_tasbih",
-    "f_jam"
+    "istighfar_tasbih@dekat",
+    "f_jam@samping"
    ],
    "kalimat": [
     "Manusia paling mulia pun *beristighfar* setiap hari.",
@@ -31,7 +31,7 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "ruang_cahaya",
+   "latar": "ruang_cahaya@dolly",
    "kalimat": [
     "Abu Hurairah berkata: aku mendengar *Rasulullah ﷺ* bersabda:"
    ]
@@ -40,8 +40,8 @@
    "jenis": "sabda",
    "latar": "ruang_cahaya",
    "latar_per_kalimat": [
-    "ruang_cahaya",
-    "hitung_70"
+    "ruang_cahaya@geser",
+    "hitung_70@rendah"
    ],
    "kalimat": [
     "\"Demi Allah, aku *beristighfar* dan bertaubat kepada-Nya,\"",
@@ -55,8 +55,8 @@
    "jenis": "ilustrasi",
    "latar": "fajar",
    "latar_per_kalimat": [
-    "fajar",
-    "malam_renung"
+    "fajar@orbit",
+    "malam_renung@mundur"
    ],
    "kalimat": [
     "Beliau ﷺ adalah manusia *paling bertakwa.*",
@@ -67,9 +67,9 @@
    "jenis": "pelajaran",
    "latar": "istighfar_tasbih",
    "latar_per_kalimat": [
-    "istighfar_tasbih",
-    "f_pintu",
-    "hitung_70"
+    "istighfar_tasbih@dekat",
+    "f_pintu@samping",
+    "hitung_70@dolly"
    ],
    "kalimat": [
     "Biasakan *istighfar* setiap hari.",

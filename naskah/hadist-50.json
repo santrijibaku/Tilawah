@@ -24,8 +24,8 @@
    "jenis": "pembuka",
    "latar": "unta_lepas",
    "latar_per_kalimat": [
-    "unta_lepas",
-    "gurun_sendiri"
+    "unta_lepas@dolly",
+    "gurun_sendiri@geser"
    ],
    "kalimat": [
     "Seorang musafir *kehilangan untanya* di padang pasir.",
@@ -37,9 +37,9 @@
    "jenis": "ilustrasi",
    "latar": "ruang_cahaya",
    "latar_per_kalimat": [
-    "ruang_cahaya",
-    "putus_asa_pohon",
-    "unta_kembali"
+    "ruang_cahaya@rendah",
+    "putus_asa_pohon@orbit",
+    "unta_kembali@mundur"
    ],
    "kalimat": [
     "Anas bin Malik meriwayatkan, Rasulullah ﷺ memberi *perumpamaan.*",
@@ -49,7 +49,7 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "unta_gembira",
+   "latar": "unta_gembira@dekat",
    "kalimat": [
     "Ia pegang tali kekangnya. Saking gembiranya, ia sampai *salah ucap.*"
    ]
@@ -58,8 +58,8 @@
    "jenis": "sabda",
    "latar": "unta_gembira",
    "latar_per_kalimat": [
-    "unta_gembira",
-    "f_pintu"
+    "unta_gembira@samping",
+    "f_pintu@dolly"
    ],
    "kalimat": [
     "\"Sungguh Allah *lebih gembira* dengan taubat hamba-Nya,\"",
@@ -73,9 +73,9 @@
    "jenis": "pelajaran",
    "latar": "fajar",
    "latar_per_kalimat": [
-    "unta_gembira",
-    "fajar",
-    "f_pintu"
+    "unta_gembira@geser",
+    "fajar@rendah",
+    "f_pintu@orbit"
    ],
    "kalimat": [
     "Allah *gembira* saat kita bertaubat.",

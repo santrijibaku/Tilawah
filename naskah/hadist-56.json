@@ -24,8 +24,8 @@
       "jenis": "pembuka",
       "latar": "iso_kaab_didiamkan",
       "latar_per_kalimat": [
-        "iso_kaab_didiamkan",
-        "iso_kaab_atap"
+        "iso_kaab_didiamkan@putar",
+        "iso_kaab_atap@dekat"
       ],
       "kalimat": [
         "Lima puluh hari, *tak seorang pun* mau menyapanya.",
@@ -37,15 +37,15 @@
       "jenis": "ilustrasi",
       "latar": "iso_kaab_tabuk",
       "latar_per_kalimat": [
-        "iso_kaab_tabuk",
-        "iso_kaab_tunda",
-        "iso_kaab_tertinggal",
-        "iso_kaab_alasan",
-        "iso_kaab_jujur",
-        "iso_kaab_tunggu",
-        "iso_kaab_didiamkan",
-        "iso_kaab_atap",
-        "iso_kaab_kabar"
+        "iso_kaab_tabuk@putar",
+        "iso_kaab_tunda@samping",
+        "iso_kaab_tertinggal@putar",
+        "iso_kaab_alasan@rendah",
+        "iso_kaab_jujur@dekat",
+        "iso_kaab_tunggu@samping",
+        "iso_kaab_didiamkan@putar",
+        "iso_kaab_atap@dekat",
+        "iso_kaab_kabar@orbit"
       ],
       "kalimat": [
         "Ka'b bin Malik bercerita tentang *Perang Tabuk*: jalan jauh, di musim panas terik.",
@@ -63,9 +63,9 @@
       "jenis": "sabda",
       "latar": "iso_kaab_gembira",
       "latar_per_kalimat": [
-        "iso_kaab_gembira",
-        "iso_kaab_gembira",
-        "iso_kaab_gembira"
+        "iso_kaab_gembira@samping",
+        "iso_kaab_gembira@geser",
+        "iso_kaab_gembira@rendah"
       ],
       "kalimat": [
         "Wajah Rasulullah ﷺ *bersinar*, beliau bersabda:",
@@ -80,9 +80,9 @@
       "jenis": "pelajaran",
       "latar": "iso_kaab_tunda",
       "latar_per_kalimat": [
-        "iso_kaab_tunda",
-        "iso_kaab_jujur",
-        "iso_kaab_kabar"
+        "iso_kaab_tunda@dekat",
+        "iso_kaab_jujur@samping",
+        "iso_kaab_kabar@dolly"
       ],
       "kalimat": [
         "Jangan *menunda* kebaikan.",

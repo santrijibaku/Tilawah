@@ -28,11 +28,15 @@
    "kalimat": [
     "Sedekah sang ayah, ternyata *diambil* oleh anaknya sendiri.",
     "Lalu, pahala sedekahnya *hilang* atau tidak?"
+   ],
+   "latar_per_kalimat": [
+    "dirham@dekat",
+    "dirham@samping"
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "yazid_dinar",
+   "latar": "yazid_dinar@dolly",
    "kalimat": [
     "Ma'n bercerita: ayahku, Yazid, menyisihkan beberapa *dinar* untuk sedekah."
    ],
@@ -47,7 +51,7 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "titip_masjid",
+   "latar": "titip_masjid@geser",
    "kalimat": [
     "Ia menitipkannya kepada seorang laki-laki di *masjid.*"
    ],
@@ -61,7 +65,7 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "man_ambil",
+   "latar": "man_ambil@rendah",
    "kalimat": [
     "Lalu aku datang, *mengambilnya*, dan membawanya kepada ayahku."
    ],
@@ -76,7 +80,7 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "ayah_anak",
+   "latar": "ayah_anak@orbit",
    "kalimat": [
     "Ayahku berkata: \"Demi Allah, bukan *kamu* yang aku maksud.\""
    ]
@@ -91,6 +95,11 @@
     "Aku membawa perkara itu kepada *Rasulullah ﷺ.* Beliau bersabda:",
     "\"Bagimu *apa yang kamu niatkan*, wahai Yazid.\"",
     "\"Dan bagimu *apa yang kamu ambil*, wahai Ma'n.\""
+   ],
+   "latar_per_kalimat": [
+    "mengadu_cahaya@mundur",
+    "mengadu_cahaya@dekat",
+    "mengadu_cahaya@samping"
    ]
   },
   {
@@ -102,6 +111,11 @@
     "Pahala sedekah mengikuti *niat.*",
     "Sedekah sampai ke *anak sendiri* pun sah.",
     "Bawa perselisihan kepada yang *berilmu.*"
+   ],
+   "latar_per_kalimat": [
+    "dirham@dolly",
+    "dirham@geser",
+    "dirham@rendah"
    ]
   }
  ]

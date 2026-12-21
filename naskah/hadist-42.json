@@ -18,7 +18,7 @@
  "adegan": [
   {
    "jenis": "pembuka",
-   "latar": "cermin",
+   "latar": "cermin@dolly",
    "kalimat": [
     "Kita sering sibuk *merapikan penampilan.*"
    ],
@@ -26,7 +26,7 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "cermin_hati",
+   "latar": "cermin_hati@geser",
    "kalimat": [
     "Padahal ada yang *lebih dilihat* oleh Allah."
    ]
@@ -49,6 +49,11 @@
      "warna": "emas",
      "y": 560
     }
+   ],
+   "latar_per_kalimat": [
+    "tiga_rupa@rendah",
+    "tiga_rupa@orbit",
+    "tiga_rupa@mundur"
    ]
   },
   {
@@ -57,6 +62,10 @@
    "kalimat": [
     "Tubuh dan rupa *pemberian* Allah.",
     "Hati dan amal, itulah yang *kita usahakan.*"
+   ],
+   "latar_per_kalimat": [
+    "amal_kecil@dekat",
+    "amal_kecil@samping"
    ]
   },
   {
@@ -68,7 +77,12 @@
     "Jangan *menilai orang* dari luarnya saja."
    ],
    "badge": "Riyadus Shalihin No. 7",
-   "label_kartu": "DARI SATU HADIST"
+   "label_kartu": "DARI SATU HADIST",
+   "latar_per_kalimat": [
+    "hati_besar@dolly",
+    "hati_besar@geser",
+    "hati_besar@rendah"
+   ]
   }
  ]
 }

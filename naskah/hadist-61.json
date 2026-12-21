@@ -20,8 +20,8 @@
       "jenis": "pembuka",
       "latar": "iso_sabar_hadiah",
       "latar_per_kalimat": [
-        "iso_sabar_hadiah",
-        "iso_lembah_emas"
+        "iso_sabar_hadiah@rendah",
+        "iso_lembah_emas@dekat"
       ],
       "kalimat": [
         "Apa *pemberian terbaik* yang bisa kamu dapat?",
@@ -33,8 +33,8 @@
       "jenis": "ilustrasi",
       "latar": "iso_anshar_minta",
       "latar_per_kalimat": [
-        "iso_anshar_minta",
-        "iso_anshar_habis"
+        "iso_anshar_minta@samping",
+        "iso_anshar_habis@dolly"
       ],
       "kalimat": [
         "Abu Sa'id Al-Khudri meriwayatkan, orang-orang Anshar *meminta* kepada Rasulullah ﷺ, dan beliau memberi.",
@@ -45,10 +45,10 @@
       "jenis": "sabda",
       "latar": "iso_anshar_habis",
       "latar_per_kalimat": [
-        "iso_anshar_habis",
-        "iso_jaga_diri",
-        "iso_merasa_cukup",
-        "iso_sabar_hadiah"
+        "iso_anshar_habis@dekat",
+        "iso_jaga_diri@orbit",
+        "iso_merasa_cukup@samping",
+        "iso_sabar_hadiah@geser"
       ],
       "kalimat": [
         "Lalu beliau ﷺ *bersabda:*",
@@ -64,9 +64,9 @@
       "jenis": "pelajaran",
       "latar": "iso_jaga_diri",
       "latar_per_kalimat": [
-        "iso_jaga_diri",
-        "iso_merasa_cukup",
-        "iso_sabar_hadiah"
+        "iso_jaga_diri@rendah",
+        "iso_merasa_cukup@dekat",
+        "iso_sabar_hadiah@samping"
       ],
       "kalimat": [
         "Jaga diri dari *meminta-minta.*",

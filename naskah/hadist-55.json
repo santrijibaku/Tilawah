@@ -25,7 +25,7 @@
       "latar": "iso_negeri_buruk",
       "latar_per_kalimat": [
         "iso_negeri_buruk",
-        "iso_dua_negeri"
+        "iso_dua_negeri@putar"
       ],
       "kalimat": [
         "Ia sudah membunuh *seratus orang.*",
@@ -37,12 +37,12 @@
       "jenis": "ilustrasi",
       "latar": "iso_majelis_nur",
       "latar_per_kalimat": [
-        "iso_majelis_nur",
-        "iso_cari_alim",
-        "iso_rahib_d",
-        "iso_rahib100_d",
-        "iso_alim_d",
-        "iso_alim_d",
+        "iso_majelis_nur@dekat",
+        "iso_cari_alim@putar",
+        "iso_rahib_d@samping",
+        "iso_rahib100_d@geser",
+        "iso_alim_d@rendah",
+        "iso_alim_d@dekat",
         "iso_dua_negeri"
       ],
       "kalimat": [
@@ -59,9 +59,9 @@
       "jenis": "ilustrasi",
       "latar": "iso_perjalanan",
       "latar_per_kalimat": [
-        "iso_perjalanan",
+        "iso_perjalanan@putar",
         "iso_rahmat_kata",
-        "iso_azab_kata",
+        "iso_azab_kata@putar",
         "iso_ukur"
       ],
       "kalimat": [
@@ -75,7 +75,7 @@
       "jenis": "sabda",
       "latar": "iso_ukur_hasil",
       "latar_per_kalimat": [
-        "iso_ukur_hasil",
+        "iso_ukur_hasil@putar",
         "iso_rahmat"
       ],
       "kalimat": [
@@ -90,9 +90,9 @@
       "jenis": "pelajaran",
       "latar": "iso_dua_negeri",
       "latar_per_kalimat": [
-        "iso_dua_negeri",
+        "iso_dua_negeri@putar",
         "iso_negeri_buruk",
-        "iso_alim_d"
+        "iso_alim_d@dolly"
       ],
       "kalimat": [
         "Tak ada dosa yang *terlalu besar* untuk ditaubati.",

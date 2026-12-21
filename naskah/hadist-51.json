@@ -21,7 +21,7 @@
       "latar": "iso_siang",
       "latar_per_kalimat": [
         "iso_siang",
-        "iso_kamar_malam"
+        "iso_kamar_malam@geser"
       ],
       "kalimat": [
         "Berbuat dosa di *siang hari*?",
@@ -31,7 +31,7 @@
     },
     {
       "jenis": "ilustrasi",
-      "latar": "iso_majelis_nur",
+      "latar": "iso_majelis_nur@rendah",
       "kalimat": [
         "Abu Musa Al-Asy'ari meriwayatkan, *Rasulullah ﷺ* bersabda:"
       ]
@@ -40,9 +40,9 @@
       "jenis": "sabda",
       "latar": "iso_kamar_malam",
       "latar_per_kalimat": [
-        "iso_kamar_malam",
-        "iso_kamar_siang",
-        "iso_barat"
+        "iso_kamar_malam@dekat",
+        "iso_kamar_siang@samping",
+        "iso_barat@putar"
       ],
       "kalimat": [
         "\"Allah *membentangkan tangan-Nya* di malam hari, agar pendosa siang bertaubat,\"",
@@ -58,7 +58,7 @@
       "latar": "iso_siklus",
       "latar_per_kalimat": [
         "iso_siklus",
-        "iso_barat"
+        "iso_barat@putar"
       ],
       "kalimat": [
         "Siang dan malam, *pintu taubat* selalu terbuka.",
@@ -69,8 +69,8 @@
       "jenis": "pelajaran",
       "latar": "iso_kamar_malam",
       "latar_per_kalimat": [
-        "iso_kamar_malam",
-        "iso_siklus",
+        "iso_kamar_malam@samping",
+        "iso_siklus@putar",
         "iso_barat"
       ],
       "kalimat": [

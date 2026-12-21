@@ -24,7 +24,7 @@
       "jenis": "pembuka",
       "latar": "iso_pintu_barat",
       "latar_per_kalimat": [
-        "iso_pintu_barat",
+        "iso_pintu_barat@putar",
         "iso_pintu_barat_ukur"
       ],
       "kalimat": [
@@ -37,10 +37,10 @@
       "jenis": "ilustrasi",
       "latar": "iso_majelis_zirr",
       "latar_per_kalimat": [
-        "iso_majelis_zirr",
+        "iso_majelis_zirr@dolly",
         "iso_kafilah",
-        "iso_badui_d",
-        "iso_badui_d"
+        "iso_badui_d@orbit",
+        "iso_badui_d@samping"
       ],
       "kalimat": [
         "Zirr bin Hubaisy mendatangi sahabat Shafwan bin 'Assal untuk *menuntut ilmu.*",
@@ -53,8 +53,8 @@
       "jenis": "sabda",
       "latar": "iso_kafilah_nur_d",
       "latar_per_kalimat": [
-        "iso_kafilah_nur_d",
-        "iso_majelis_cinta"
+        "iso_kafilah_nur_d@geser",
+        "iso_majelis_cinta@rendah"
       ],
       "kalimat": [
         "Rasulullah ﷺ *menjawab:*",
@@ -68,9 +68,9 @@
       "jenis": "ilustrasi",
       "latar": "iso_pintu_barat",
       "latar_per_kalimat": [
-        "iso_pintu_barat",
+        "iso_pintu_barat@putar",
         "iso_pintu_barat_ukur",
-        "iso_siklus"
+        "iso_siklus@putar"
       ],
       "kalimat": [
         "Lalu beliau ﷺ menyebut *sebuah pintu* di arah barat.",
@@ -82,9 +82,9 @@
       "jenis": "pelajaran",
       "latar": "iso_majelis_cinta",
       "latar_per_kalimat": [
-        "iso_majelis_cinta",
-        "iso_pintu_barat",
-        "iso_majelis_zirr"
+        "iso_majelis_cinta@dekat",
+        "iso_pintu_barat@putar",
+        "iso_majelis_zirr@samping"
       ],
       "kalimat": [
         "Cintai orang-orang *saleh.*",

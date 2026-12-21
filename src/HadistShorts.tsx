@@ -6,7 +6,7 @@ import {
   AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Jubah, Gelas, Pancuran, TiangJamrah, Sufrah, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
   NurSosok,
 } from './ilustrasi';
-import {latarNiat} from './adeganNiat';
+import {Gerak2DCtx, gerak2D, latarNiat} from './adeganNiat';
 import {latarTaubat} from './adeganTaubat';
 import {latarIso, PETA_ISO_45} from './adeganIso';
 
@@ -236,11 +236,12 @@ const Gelembung: React.FC<{isi: string; durasi: number; x: number; y: number; ek
 
 const Kamera: React.FC<{durasi: number; children: React.ReactNode; dari?: number; ke?: number}> = ({durasi, children, dari = 1, ke = 1.07}) => {
   const f = useCurrentFrame();
-  const z = interpolate(f, [0, durasi], [dari, ke], {easing: Easing.inOut(Easing.quad)});
-  const geser = interpolate(f, [0, durasi], [-18, 18]);
+  const g = gerak2D(React.useContext(Gerak2DCtx), f, durasi);
+  const z = interpolate(f, [0, durasi], [dari, ke], {easing: Easing.inOut(Easing.quad)}) * g.z;
+  const geser = interpolate(f, [0, durasi], [-18, 18]) + g.x;
   return (
     <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
-      <g transform={`translate(${540 + geser} 1050) scale(${z}) translate(-540 -1050)`}>{children}</g>
+      <g transform={`translate(${540 + geser} ${1050 + g.y}) rotate(${g.r}) scale(${z}) translate(-540 -1050)`}>{children}</g>
     </svg>
   );
 };
@@ -1081,7 +1082,15 @@ const PemandanganDirham: React.FC<{durasi: number; redup?: boolean}> = ({durasi,
   );
 };
 
-const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
+const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar: penuh, durasi, redup}) => {
+  const [latar, gaya2D] = (penuh ?? '').split('@');
+  if (gaya2D && !latar.startsWith('iso_')) {
+    return <Gerak2DCtx.Provider value={gaya2D}><Latar latar={latar} durasi={durasi} redup={redup} /></Gerak2DCtx.Provider>;
+  }
+  return <LatarDasar latar={penuh} durasi={durasi} redup={redup} />;
+};
+
+const LatarDasar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   const iso = React.useContext(IsoCtx);
   const namaIso = latar?.startsWith('iso_') ? latar : iso && latar ? PETA_ISO_45[latar] : undefined;
   if (namaIso) {

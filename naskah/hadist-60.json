@@ -20,7 +20,7 @@
       "jenis": "pembuka",
       "latar": "iso_wudhu_d",
       "latar_per_kalimat": [
-        "iso_wudhu_d",
+        "iso_wudhu_d@geser",
         "iso_pagi"
       ],
       "kalimat": [
@@ -31,7 +31,7 @@
     },
     {
       "jenis": "ilustrasi",
-      "latar": "iso_majelis_nur",
+      "latar": "iso_majelis_nur@dekat",
       "kalimat": [
         "Abu Malik Al-Asy'ari meriwayatkan, *Rasulullah ﷺ* bersabda:"
       ]
@@ -40,9 +40,9 @@
       "jenis": "sabda",
       "latar": "iso_wudhu_d",
       "latar_per_kalimat": [
-        "iso_wudhu_d",
-        "iso_timbangan",
-        "iso_shalat_nur"
+        "iso_wudhu_d@samping",
+        "iso_timbangan@dolly",
+        "iso_shalat_nur@dekat"
       ],
       "kalimat": [
         "\"Bersuci adalah *separuh iman.* Alhamdulillah *memenuhi timbangan.*\"",
@@ -57,7 +57,7 @@
       "jenis": "ilustrasi",
       "latar": "iso_quran_d",
       "latar_per_kalimat": [
-        "iso_quran_d",
+        "iso_quran_d@orbit",
         "iso_pagi"
       ],
       "kalimat": [
@@ -69,9 +69,9 @@
       "jenis": "pelajaran",
       "latar": "iso_wudhu_d",
       "latar_per_kalimat": [
-        "iso_wudhu_d",
-        "iso_langit_bumi",
-        "iso_pagi"
+        "iso_wudhu_d@geser",
+        "iso_langit_bumi@rendah",
+        "iso_pagi@putar"
       ],
       "kalimat": [
         "Jaga *wudhu* dan kebersihan.",

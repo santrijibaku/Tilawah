@@ -20,8 +20,8 @@
    "jenis": "pembuka",
    "latar": "seru_manusia",
    "latar_per_kalimat": [
-    "seru_manusia",
-    "hitung_100"
+    "seru_manusia@samping",
+    "hitung_100@dolly"
    ],
    "kalimat": [
     "Nabi ﷺ menyeru *semua manusia*: bertaubatlah!",
@@ -31,7 +31,7 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "masjid",
+   "latar": "masjid@geser",
    "kalimat": [
     "Al-Agharr bin Yasar Al-Muzani meriwayatkan, *Rasulullah ﷺ* bersabda:"
    ]
@@ -40,8 +40,8 @@
    "jenis": "sabda",
    "latar": "seru_manusia",
    "latar_per_kalimat": [
-    "seru_manusia",
-    "hitung_100"
+    "seru_manusia@rendah",
+    "hitung_100@orbit"
    ],
    "kalimat": [
     "\"Wahai manusia, *bertaubatlah* kepada Allah dan mohonlah ampunan-Nya,\"",
@@ -55,8 +55,8 @@
    "jenis": "ilustrasi",
    "latar": "f_pintu",
    "latar_per_kalimat": [
-    "f_pintu",
-    "fajar"
+    "f_pintu@mundur",
+    "fajar@dekat"
    ],
    "kalimat": [
     "Jangan *menunda* taubat.",
@@ -67,9 +67,9 @@
    "jenis": "pelajaran",
    "latar": "seru_manusia",
    "latar_per_kalimat": [
-    "seru_manusia",
-    "istighfar_tasbih",
-    "hitung_100"
+    "seru_manusia@samping",
+    "istighfar_tasbih@dolly",
+    "hitung_100@geser"
    ],
    "kalimat": [
     "Taubat adalah *perintah* untuk semua.",

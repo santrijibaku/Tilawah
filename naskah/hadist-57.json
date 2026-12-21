@@ -24,8 +24,8 @@
       "jenis": "pembuka",
       "latar": "iso_wanita_datang",
       "latar_per_kalimat": [
-        "iso_wanita_datang",
-        "iso_umar_tanya"
+        "iso_wanita_datang@dekat",
+        "iso_umar_tanya@orbit"
       ],
       "kalimat": [
         "Ia datang *sendiri* mengakui dosanya.",
@@ -37,12 +37,12 @@
       "jenis": "ilustrasi",
       "latar": "iso_wanita_datang",
       "latar_per_kalimat": [
-        "iso_wanita_datang",
-        "iso_wanita_had",
-        "iso_wanita_wali",
-        "iso_wanita_sunyi",
-        "iso_jenazah",
-        "iso_umar_tanya"
+        "iso_wanita_datang@samping",
+        "iso_wanita_had@geser",
+        "iso_wanita_wali@rendah",
+        "iso_wanita_sunyi@dekat",
+        "iso_jenazah@samping",
+        "iso_umar_tanya@dolly"
       ],
       "kalimat": [
         "Imran bin Hushain meriwayatkan, seorang wanita dari *Juhainah* datang kepada Rasulullah ﷺ dalam keadaan hamil karena zina.",
@@ -57,8 +57,8 @@
       "jenis": "sabda",
       "latar": "iso_majelis_nur",
       "latar_per_kalimat": [
-        "iso_majelis_nur",
-        "iso_taubat_70",
+        "iso_majelis_nur@dekat",
+        "iso_taubat_70@putar",
         "iso_taubat_70"
       ],
       "kalimat": [
@@ -74,9 +74,9 @@
       "jenis": "pelajaran",
       "latar": "iso_taubat_70",
       "latar_per_kalimat": [
-        "iso_taubat_70",
-        "iso_jenazah",
-        "iso_wanita_wali"
+        "iso_taubat_70@putar",
+        "iso_jenazah@rendah",
+        "iso_wanita_wali@dekat"
       ],
       "kalimat": [
         "Taubat yang jujur, *sangat besar* nilainya.",

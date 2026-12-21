@@ -20,8 +20,8 @@
       "jenis": "pembuka",
       "latar": "iso_lembah_emas",
       "latar_per_kalimat": [
-        "iso_lembah_emas",
-        "iso_dua_lembah"
+        "iso_lembah_emas@orbit",
+        "iso_dua_lembah@samping"
       ],
       "kalimat": [
         "Punya *satu lembah emas*, apakah cukup?",
@@ -31,7 +31,7 @@
     },
     {
       "jenis": "ilustrasi",
-      "latar": "iso_majelis_nur",
+      "latar": "iso_majelis_nur@geser",
       "kalimat": [
         "Ibnu Abbas meriwayatkan, *Rasulullah ﷺ* bersabda:"
       ]
@@ -40,9 +40,9 @@
       "jenis": "sabda",
       "latar": "iso_dua_lembah",
       "latar_per_kalimat": [
-        "iso_dua_lembah",
-        "iso_tanah",
-        "iso_taubat_emas"
+        "iso_dua_lembah@rendah",
+        "iso_tanah@dekat",
+        "iso_taubat_emas@samping"
       ],
       "kalimat": [
         "\"Seandainya anak Adam punya satu lembah emas, ia *ingin dua lembah.*\"",
@@ -57,8 +57,8 @@
       "jenis": "ilustrasi",
       "latar": "iso_dua_lembah",
       "latar_per_kalimat": [
-        "iso_dua_lembah",
-        "iso_tanah"
+        "iso_dua_lembah@dolly",
+        "iso_tanah@dekat"
       ],
       "kalimat": [
         "Harta tak pernah membuat *puas.*",
@@ -69,9 +69,9 @@
       "jenis": "pelajaran",
       "latar": "iso_lembah_emas",
       "latar_per_kalimat": [
-        "iso_lembah_emas",
-        "iso_tanah",
-        "iso_taubat_emas"
+        "iso_lembah_emas@orbit",
+        "iso_tanah@samping",
+        "iso_taubat_emas@geser"
       ],
       "kalimat": [
         "Rasa *cukup* adalah kekayaan.",

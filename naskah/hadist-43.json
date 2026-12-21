@@ -18,7 +18,7 @@
  "adegan": [
   {
    "jenis": "pembuka",
-   "latar": "medan_pasukan",
+   "latar": "medan_pasukan@geser",
    "kalimat": [
     "Tiga orang berangkat ke medan yang *sama.*"
    ],
@@ -34,28 +34,28 @@
   },
   {
    "jenis": "ilustrasi",
-   "latar": "tiga_satu",
+   "latar": "tiga_satu@rendah",
    "kalimat": [
     "Tapi hanya satu yang *di jalan Allah.*"
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "bertanya_cahaya",
+   "latar": "bertanya_cahaya@orbit",
    "kalimat": [
     "Abu Musa bercerita: Rasulullah ﷺ *ditanya* tentang orang yang berperang:"
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "tiga_niat",
+   "latar": "tiga_niat@mundur",
    "kalimat": [
     "karena *berani*, karena *fanatik golongan*, dan karena *ingin dilihat.*"
    ]
   },
   {
    "jenis": "ilustrasi",
-   "latar": "tiga_niat_tanya",
+   "latar": "tiga_niat_tanya@dekat",
    "kalimat": [
     "Mana yang di jalan Allah?"
    ]
@@ -69,7 +69,11 @@
    ],
    "badge": "Muttafaq 'alaih",
    "label_kartu": "SABDA RASULULLAH ﷺ",
-   "sisip": 1
+   "sisip": 1,
+   "latar_per_kalimat": [
+    "kalimat_tinggi@samping",
+    "kalimat_tinggi@dolly"
+   ]
   },
   {
    "jenis": "pelajaran",
@@ -80,7 +84,12 @@
     "Sebelum beramal, *cek niat* dulu."
    ],
    "badge": "Riyadus Shalihin No. 8",
-   "label_kartu": "DARI SATU HADIST"
+   "label_kartu": "DARI SATU HADIST",
+   "latar_per_kalimat": [
+    "tiga_satu@geser",
+    "tiga_satu@rendah",
+    "tiga_satu@orbit"
+   ]
   }
  ]
 }

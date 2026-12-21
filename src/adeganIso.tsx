@@ -27,7 +27,7 @@ const PUSAT_LAYAR: [number, number] = [540, 1100]; // di bawah kartu, di atas te
 // Gaya kamera sinematik: dipilih lewat akhiran nama latar, mis. "iso_syukur@dekat".
 // dekat = close-up tokoh, samping = sudut hampir setinggi mata, rendah = sudut rendah,
 // dolly = maju mendekat sambil turun, geser = kamera bergeser menyamping (truck), orbit = memutar pelan.
-export type GayaKamera = 'dekat' | 'samping' | 'rendah' | 'dolly' | 'geser' | 'orbit';
+export type GayaKamera = 'dekat' | 'samping' | 'rendah' | 'dolly' | 'geser' | 'orbit' | 'putar';
 const GayaCtx = React.createContext<GayaKamera | undefined>(undefined);
 
 const kameraPada = (kam: Kam[], t: number) => {
@@ -305,6 +305,7 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
     else if (gaya === 'rendah') { dekati(0.7); zoom *= 2.1 + 0.2 * u; tilt = -0.75; }
     else if (gaya === 'dolly') { dekati(0.6 * u); zoom *= 0.9 + 1.6 * u; tilt = tilt * (1 - u) - 0.35 * u; }
     else if (gaya === 'geser') { const s = -200 + 400 * u; dekati(0.3); cx += s; cy -= s; zoom *= 1.7; tilt = -0.25; }
+    else if (gaya === 'putar') { yaw = -0.22 + 0.44 * u; }
     else if (gaya === 'orbit') { dekati(0.5); zoom *= 1.6 + 0.2 * u; tilt = -0.15; yaw = (-0.3 + 0.6 * u); }
   }
   const P = proyeksi(tilt, yaw);
