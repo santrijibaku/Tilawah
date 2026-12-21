@@ -184,7 +184,8 @@ type Dunia = {
   unta: [number, number, number][]; kambing: Titik[]; jalur: Titik[]; warga: [number, number, number][];
   bercak: {x: number; y: number; rx: number; ry: number; warna: string}[]; adaMasjid: boolean; bukit: boolean; bukitPasir: boolean;
 };
-const DUNIA: Record<'madinah' | 'dua_negeri', Dunia> = {
+const DUNIA: Record<'madinah' | 'dua_negeri' | 'kosong', Dunia> = {
+  kosong: {rumah: [], masjid: [], isi: [], pohon: [], pasar: [], unta: [], kambing: [], jalur: [[0, 0], [1, 0]], warga: [], bercak: [], adaMasjid: false, bukit: false, bukitPasir: false},
   madinah: {
     rumah: RUMAH, masjid: MASJID, isi: ISI_KOTA, pohon: [...POHON, ...POHON_EXTRA], pasar: PASAR, sumur: SUMUR,
     unta: UNTA, kambing: KAMBING, jalur: JALUR, warga: WARGA_MADINAH, bercak: [], adaMasjid: true, bukit: true, bukitPasir: false,
@@ -228,12 +229,13 @@ type Figur = {
   x: number; y: number; pose?: 'berdiri' | 'duduk' | 'baring' | 'unta';
   warna?: string; gaya?: GayaTokoh; tinggi?: number; balik?: boolean; gerak?: 'tegur' | 'angkat' | 'diam'; menunduk?: boolean;
   kain?: string; muncul?: number; hilang?: number; langkah?: boolean; ikutJalur?: number; // jarak di belakang tokoh utama
+  z?: number; tanpaPenunggang?: boolean;
 };
 type Garis = {dari: Titik; ke: Titik; isi?: string; jenis?: 'gelap' | 'naik' | 'turun' | 'emas'; mulai?: number; warna?: string; tinggi?: number};
 
 type IsoProps = {
   durasi: number;
-  peta?: 'madinah' | 'dua_negeri';
+  peta?: 'madinah' | 'dua_negeri' | 'kosong';
   kam?: Kam[];
   ikut?: {zoom: number; tilt: number}; // kamera mengikuti pejalan
   jalur?: Titik[];
@@ -255,16 +257,23 @@ type IsoProps = {
   label?: LabelDunia[];
   garis?: Garis[];
   ukur?: string;
-  pintuBarat?: {buka?: number; tutup?: number};
+  pintuBarat?: {buka?: number; tutup?: number; x?: number; y0?: number; y1?: number; h?: number};
   sorot?: {x: number; y: number; mulai?: number};
   cahayaDoa?: Titik[]; // titik-titik cahaya kecil (orang bertaubat)
+  // DIORAMA: panggung isometrik kecil (ruangan / pulau pasir) untuk adegan yang bukan soal kota/jarak
+  pulau?: {w: number; d: number; lantai: string; sisi?: string; dinding?: string; jendela?: boolean; pintuKiri?: boolean; tikar?: boolean};
+  benda?: Kotak[];
+  pohonD?: Titik[];
+  tendaD?: {x: number; y: number; w: number; d: number; h: number; warna: string}[];
+  lampu?: [number, number, number][];
 };
 
 const PINTU_X = -2050, PINTU_Y0 = -760, PINTU_Y1 = 560, PINTU_H = 720;
 
-const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1, 0.2], [1, 0, 0, 1, 0.2]], ikut, jalur: jalurProp, jalan, diam, utama, tanpaUtama, jejak, jamaah, jamaahDi, malam: malamProp, waktu = 'siang', matahari, arahMata, hati, wudhu, nur, figur = [], label = [], garis = [], ukur, pintuBarat, sorot, cahayaDoa = []}) => {
+const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1, 0.2], [1, 0, 0, 1, 0.2]], ikut, jalur: jalurProp, jalan, diam, utama, tanpaUtama, jejak, jamaah, jamaahDi, malam: malamProp, waktu = 'siang', matahari, arahMata, hati, wudhu, nur, figur = [], label = [], garis = [], ukur, pintuBarat, sorot, cahayaDoa = [], pulau, benda = [], pohonD = [], tendaD = [], lampu = []}) => {
   const f = useCurrentFrame();
-  const D = DUNIA[peta];
+  const D0 = DUNIA[pulau ? 'kosong' : peta];
+  const D: Dunia = pulau ? {...D0, pohon: pohonD, isi: tendaD.map((t) => ({jenis: 'tenda' as const, ...t}))} : D0;
   const JALUR = jalurProp ?? D.jalur;
   const JEJAK = jejakDari(JALUR);
   const malam = malamProp || waktu === 'malam';
@@ -273,6 +282,7 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
   const [wx, wy, seg] = jalan ? titikJalur(JALUR, dJalan) : diam && diam !== 'duduk' ? [diam[0], diam[1], 0] : [MJ.x + 180, MJ.y + 200, 0];
   let [cx, cy, zoom, tilt] = kameraPada(kam, t);
   if (ikut) [cx, cy, zoom, tilt] = [wx, wy, ikut.zoom, ikut.tilt];
+  if (pulau) zoom *= 0.62; // diorama: seluruh panggung terlihat
   const P = proyeksi(tilt);
   const [px, py] = P(cx, cy);
   const keLayar = (x: number, y: number, z = 0): [number, number] => {
@@ -343,9 +353,9 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
   };
 
   // --- billboard: tokoh berdiri / duduk / pohon kurma
-  const sk = 0.15;
-  const orang = (x: number, y: number, kunci: string, isi: React.ReactNode, duduk?: boolean) => {
-    const [sx, sy] = P(x, y);
+  const sk = pulau ? 0.32 : 0.15; // tokoh lebih besar di diorama
+  const orang = (x: number, y: number, kunci: string, isi: React.ReactNode, duduk?: boolean, z = 0) => {
+    const [sx, sy] = P(x, y, z);
     return (
       <g key={kunci} transform={`translate(${sx} ${sy}) scale(${sk}) translate(0 ${-(HORIZON + (duduk ? 170 : 150))})`}>{isi}</g>
     );
@@ -368,19 +378,20 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
     const kain = fg.kain ?? '#D8CDB8';
     const op = tampak(fg.muncul, fg.hilang);
     if (op <= 0) return null;
-    const [sx, sy] = P(x, y);
+    const z = fg.z ?? 0;
+    const [sx, sy] = P(x, y, z);
     if (fg.pose === 'unta') {
       return (
         <g key={kunci} opacity={op} transform={`translate(${sx} ${sy}) scale(${fg.balik ? -1 : 1} 1)`}>
           {untaGambar(x)}
-          <g transform={`translate(-2 -58) scale(${sk * 1.25}) translate(0 ${-(HORIZON + 170)})`}>
+          {!fg.tanpaPenunggang && <g transform={`translate(-2 -58) scale(${sk * 1.25}) translate(0 ${-(HORIZON + 170)})`}>
             <TokohDuduk x={0} warna={warna} kainKepala={kain} gaya={fg.gaya} />
-          </g>
+          </g>}
         </g>
       );
     }
     if (fg.pose === 'duduk') {
-      return <g key={kunci} opacity={op}>{orang(x, y, kunci, <TokohDuduk x={0} warna={warna} kainKepala={kain} skala={1.25} menunduk={fg.menunduk} balik={fg.balik} gaya={fg.gaya} />, true)}</g>;
+      return <g key={kunci} opacity={op}>{orang(x, y, kunci, <TokohDuduk x={0} warna={warna} kainKepala={kain} skala={1.25} menunduk={fg.menunduk} balik={fg.balik} gaya={fg.gaya} />, true, z)}</g>;
     }
     if (fg.pose === 'baring') {
       return (
@@ -391,7 +402,7 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
     }
     return (
       <g key={kunci} opacity={op}>
-        {orang(x, y, kunci, <Tokoh x={0} warna={warna} kainKepala={kain} tinggi={fg.tinggi ?? 340} gaya={fg.gaya} balik={fg.balik} gerak={fg.gerak ?? 'diam'} menunduk={fg.menunduk} langkah={fg.langkah} />)}
+        {orang(x, y, kunci, <Tokoh x={0} warna={warna} kainKepala={kain} tinggi={fg.tinggi ?? 340} gaya={fg.gaya} balik={fg.balik} gerak={fg.gerak ?? 'diam'} menunduk={fg.menunduk} langkah={fg.langkah} />, false, z)}
       </g>
     );
   };
@@ -564,26 +575,39 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
   }
   // pintu taubat di arah barat (cahaya)
   if (pintuBarat) {
+    const PX = pintuBarat.x ?? PINTU_X, PY0 = pintuBarat.y0 ?? PINTU_Y0, PY1 = pintuBarat.y1 ?? PINTU_Y1, PH = pintuBarat.h ?? PINTU_H;
+    const tb = pintuBarat.x === undefined ? 80 : 36;
     const buka = pintuBarat.buka === undefined ? 1 : interpolate(f, [pintuBarat.buka, pintuBarat.buka + 30], [0, 1], klem);
     const tutup = pintuBarat.tutup === undefined ? 0 : interpolate(f, [pintuBarat.tutup, pintuBarat.tutup + 40], [0, 1], klem);
-    const lebar = (PINTU_Y1 - PINTU_Y0) * (1 - tutup);
-    const tengah = (PINTU_Y0 + PINTU_Y1) / 2;
+    const lebar = (PY1 - PY0) * (1 - tutup);
+    const tengah = (PY0 + PY1) / 2;
     const y0 = tengah - lebar / 2, y1 = tengah + lebar / 2;
-    objek.push({kunci: PINTU_X + PINTU_Y0 - 200, el: (
+    objek.push({kunci: PX + PY0 - 200 + (pintuBarat.x === undefined ? 0 : 160), el: (
       <g key="pintuBarat" opacity={buka}>
-        <polygon points={poli([P(PINTU_X, y0, 0), P(PINTU_X, y1, 0), P(PINTU_X, y1, PINTU_H), P(PINTU_X, y0, PINTU_H)])} fill="url(#cahayaPintu)" opacity={0.85 + Math.sin(f / 14) * 0.08} />
-        {kotak({x: PINTU_X - 40, y: PINTU_Y0 - 80, w: 80, d: 80, h: PINTU_H + 60, warna: '#E9C987'}, 'tiang1')}
-        {kotak({x: PINTU_X - 40, y: PINTU_Y1, w: 80, d: 80, h: PINTU_H + 60, warna: '#E9C987'}, 'tiang2')}
-        {kotak({x: PINTU_X - 40, y: PINTU_Y0 - 80, w: 80, d: PINTU_Y1 - PINTU_Y0 + 160, h: 70, z0: PINTU_H + 60, warna: '#F2D9A0'}, 'ambang')}
+        <polygon points={poli([P(PX, y0, 0), P(PX, y1, 0), P(PX, y1, PH), P(PX, y0, PH)])} fill="url(#cahayaPintu)" opacity={0.85 + Math.sin(f / 14) * 0.08} />
+        {kotak({x: PX - tb / 2, y: PY0 - tb, w: tb, d: tb, h: PH + tb * 0.75, warna: '#E9C987'}, 'tiang1')}
+        {kotak({x: PX - tb / 2, y: PY1, w: tb, d: tb, h: PH + tb * 0.75, warna: '#E9C987'}, 'tiang2')}
+        {kotak({x: PX - tb / 2, y: PY0 - tb, w: tb, d: PY1 - PY0 + tb * 2, h: tb * 0.9, z0: PH + tb * 0.75, warna: '#F2D9A0'}, 'ambang')}
         {tutup > 0 && (
           <>
-            <polygon points={poli([P(PINTU_X, PINTU_Y0, 0), P(PINTU_X, y0, 0), P(PINTU_X, y0, PINTU_H), P(PINTU_X, PINTU_Y0, PINTU_H)])} fill="#5B3E25" />
-            <polygon points={poli([P(PINTU_X, y1, 0), P(PINTU_X, PINTU_Y1, 0), P(PINTU_X, PINTU_Y1, PINTU_H), P(PINTU_X, y1, PINTU_H)])} fill="#4A3220" />
+            <polygon points={poli([P(PX, PY0, 0), P(PX, y0, 0), P(PX, y0, PH), P(PX, PY0, PH)])} fill="#5B3E25" />
+            <polygon points={poli([P(PX, y1, 0), P(PX, PY1, 0), P(PX, PY1, PH), P(PX, y1, PH)])} fill="#4A3220" />
           </>
         )}
       </g>
     )});
   }
+  if (pulau) {
+    const {w, d} = pulau;
+    const dind: Kotak[] = pulau.dinding ? [
+      {x: -w / 2, y: -d / 2, w, d: 18, h: 250, warna: pulau.dinding},
+      {x: -w / 2, y: -d / 2, w: 18, d, h: 250, warna: pulau.dinding},
+      ...(pulau.jendela ? [{x: -70, y: -d / 2 + 18, w: 140, d: 2, h: 90, z0: 110, warna: malam ? '#1E2A50' : '#A9D4E2'}] : []),
+      ...(pulau.pintuKiri ? [{x: -w / 2 + 18, y: d * 0.05, w: 2, d: 90, h: 150, warna: '#5B3E25'}] : []),
+    ] : [];
+    dind.forEach((k, i) => objek.push({kunci: k.x + k.w / 2 + k.y + k.d / 2 - 2000, el: kotak(k, `dd${i}`)}));
+  }
+  benda.forEach((k, i) => objek.push({kunci: k.x + k.w / 2 + k.y + k.d / 2 + (k.z0 ? 5 : 0), el: kotak(k, `bd${i}`)}));
   objek.sort((a, b) => a.kunci - b.kunci);
 
   // --- tanah & jalan
@@ -644,12 +668,28 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
       </defs>
       <rect x={0} y={0} width={W} height={H} fill="url(#langitIso)" />
       <g transform={`translate(${PUSAT_LAYAR[0]} ${PUSAT_LAYAR[1]}) scale(${zoom}) translate(${-px} ${-py})`}>
-        <polygon points={tanah} fill={warnaTanah} />
+        {pulau ? (() => {
+          const {w, d} = pulau;
+          const T = 70;
+          const sisi = pulau.sisi ?? '#8A6440';
+          return (
+            <g>
+              <ellipse cx={P(0, 0)[0]} cy={P(0, 0)[1] + 120} rx={w * 0.95} ry={d * 0.42} fill="#000" opacity={0.12} />
+              <polygon points={poli([P(-w / 2, d / 2, 0), P(w / 2, d / 2, 0), P(w / 2, d / 2, -T), P(-w / 2, d / 2, -T)])} fill={terang(sisi, malam ? 0.6 : 1)} />
+              <polygon points={poli([P(w / 2, -d / 2, 0), P(w / 2, d / 2, 0), P(w / 2, d / 2, -T), P(w / 2, -d / 2, -T)])} fill={terang(sisi, malam ? 0.45 : 0.78)} />
+              <polygon points={poli([P(-w / 2, -d / 2), P(w / 2, -d / 2), P(w / 2, d / 2), P(-w / 2, d / 2)])} fill={terang(pulau.lantai, malam ? 0.6 : 1)} />
+              {pulau.dinding && Array.from({length: 7}).map((_, i) => (
+                <polyline key={i} points={poli([P(-w / 2, -d / 2 + (i + 1) * (d / 8)), P(w / 2, -d / 2 + (i + 1) * (d / 8))])} stroke="#000" strokeOpacity={0.06} strokeWidth={3} />
+              ))}
+              {pulau.tikar && <polygon points={poli([P(-w * 0.3, -d * 0.2), P(w * 0.3, -d * 0.2), P(w * 0.3, d * 0.3), P(-w * 0.3, d * 0.3)])} fill="#A8844F" opacity={0.85} stroke="#8A6A3A" strokeWidth={4} />}
+            </g>
+          );
+        })() : <polygon points={tanah} fill={warnaTanah} />}
         {D.bercak.map((b, i) => {
           const pts = Array.from({length: 24}).map((_, j) => P(b.x + Math.cos((j / 24) * Math.PI * 2) * b.rx, b.y + Math.sin((j / 24) * Math.PI * 2) * b.ry));
           return <polygon key={`bc${i}`} points={poli(pts)} fill={malam ? terang(b.warna, 0.45) : b.warna} opacity={0.45} />;
         })}
-        {Array.from({length: 160}).map((_, i) => {
+        {!pulau && Array.from({length: 160}).map((_, i) => {
           const [x, y] = P(((i * 397) % 3600) - 1800, ((i * 613) % 3600) - 1800);
           return <ellipse key={i} cx={x} cy={y} rx={6 + (i % 4) * 3} ry={3 + (i % 3)} fill="#000" opacity={0.06} />;
         })}
@@ -665,7 +705,7 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
             <polygon points={poli([P(bx + bw, by), P(bx + bw, by + bw * 0.5), P(bx + bw * 0.5, by + bw * 0.25, bh)])} fill={malam ? '#2E263A' : '#9C6E45'} />
           </g>
         ))}
-        {jalanPoli.map((pts, i) => <polygon key={i} points={pts} fill={malam ? '#4A4256' : '#E9D6A8'} />)}
+        {(!pulau || jalurProp) && jalanPoli.map((pts, i) => <polygon key={i} points={pts} fill={malam ? '#4A4256' : '#E9D6A8'} />)}
         {D.adaMasjid && (
           <>
             <polygon points={poli([P(MJ.x, MJ.y), P(MJ.x + MJ.w, MJ.y), P(MJ.x + MJ.w, MJ.y + MJ.d), P(MJ.x, MJ.y + MJ.d)])} fill={malam ? '#4A4058' : '#E6D2A2'} />
@@ -689,6 +729,16 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
         })}
         {malam && D.adaMasjid && <ellipse cx={P(MJ.x + 180, MJ.y + 200)[0]} cy={P(MJ.x + 180, MJ.y + 200)[1]} rx={520} ry={360} fill="url(#cahayaMasjid)" />}
         {objek.map((o) => o.el)}
+        {lampu.map(([x, y, z], i) => {
+          const [sx, sy] = P(x, y, z);
+          return (
+            <g key={`lp${i}`}>
+              <circle cx={sx} cy={sy - 14} r={150 + Math.sin(f / 8 + i) * 8} fill="url(#cahayaKecil)" opacity={malam ? 0.85 : 0.4} />
+              <ellipse cx={sx} cy={sy} rx={16} ry={7} fill="#A85E38" />
+              <path d={`M ${sx - 4} ${sy - 4} Q ${sx} ${sy - 26 - Math.sin(f / 5) * 3} ${sx + 4} ${sy - 4} Z`} fill="#FFD45A" />
+            </g>
+          );
+        })}
         {cahayaDoa.map(([x, y], i) => {
           const [sx, sy] = P(x, y);
           const m = interpolate(f, [10 + i * 9, 30 + i * 9], [0, 1], klem);
@@ -789,7 +839,15 @@ const RUMAH_UTAMA = {x: -550, y: 270, z: 110};
 const GERBANG = {x: 350, y: -340, z: 48};
 const TENGAH_MASJID = {x: MJ.x + 180, y: MJ.y + 220, z: 60};
 
-const TW = titikJalur(JALUR_DN, 600); // titik wafat: lewat separuh jalan
+const TW = titikJalur(JALUR_DN, 600);
+const KAMAR = {w: 520, d: 460, lantai: '#C9A87A', sisi: '#7A5634', dinding: '#D9BC8C', jendela: true, pintuKiri: true};
+const PASIR = {w: 520, d: 460, lantai: '#E2C892', sisi: '#B08850'};
+const PERABOT: Kotak[] = [
+  {x: -240, y: -210, w: 120, d: 40, h: 70, warna: '#7A5634'}, // rak
+  {x: -232, y: -206, w: 30, d: 30, h: 22, z0: 70, warna: '#8A3A32'}, // kitab
+  {x: -196, y: -206, w: 30, d: 30, h: 16, z0: 70, warna: '#3F6A6A'},
+  {x: 170, y: -210, w: 50, d: 50, h: 40, warna: '#A85E38'}, // gentong
+]; // titik wafat: lewat separuh jalan
 
 export const latarIso = (latar: string, durasi: number): React.ReactNode | null => {
   const fr = (x: number) => Math.round(durasi * x);
@@ -957,6 +1015,76 @@ export const latarIso = (latar: string, durasi: number): React.ReactNode | null 
         label={[{x: NB.x, y: NB.y, z: 80, isi: 'NEGERI BURUK', mulai: 4, tinggi: 120}, {x: NG.x, y: NG.y, z: 80, isi: 'NEGERI ORANG SALEH', mulai: 4, tinggi: 120}]}
         sorot={hasil ? {x: TW[0], y: TW[1], mulai: fr(0.55)} : undefined} />;
     }
+
+    /* ===== DIORAMA (bukan soal kota / jarak) ===== */
+    case 'iso_kamar_malam':
+    case 'iso_kamar_siang':
+    case 'iso_kamar_fajar': {
+      const w = latar === 'iso_kamar_malam' ? 'malam' : latar === 'iso_kamar_fajar' ? 'fajar' : 'siang';
+      const L: LabelDunia[] = w === 'malam' ? [{x: 40, y: 40, z: 60, isi: 'BERTAUBAT', jenis: 'naik', mulai: 14, tinggi: 170}]
+        : w === 'siang' ? [{x: 40, y: 40, z: 60, isi: 'TAUBAT DITERIMA', jenis: 'naik', mulai: fr(0.35), tinggi: 190}]
+        : [{x: 40, y: 40, z: 60, isi: 'MASIH ADA WAKTU', jenis: 'emas', mulai: fr(0.3), tinggi: 230}];
+      return <Kota durasi={durasi} waktu={w} kam={[[0, 0, 0, 2.0, 0.25], [1, 0, 0, 2.35, 0.33]]} tanpaUtama pulau={KAMAR} benda={PERABOT}
+        figur={[w === 'fajar' ? {x: 40, y: 40, gerak: 'angkat', tinggi: 350} : {x: 40, y: 40, pose: 'duduk', menunduk: true}]}
+        lampu={w === 'siang' ? [] : [[-170, -140, 0]]} cahayaDoa={w === 'malam' ? [[40, 40]] : []}
+        sorot={w === 'siang' ? {x: 40, y: 40, mulai: 8} : undefined} label={L} />;
+    }
+    case 'iso_sakit':
+      return <Kota durasi={durasi} waktu="malam" kam={[[0, 20, 20, 2.1, 0.28], [1, 20, 20, 2.45, 0.36]]} tanpaUtama pulau={KAMAR}
+        benda={[...PERABOT, {x: -80, y: -80, w: 240, d: 120, h: 22, warna: '#7A5634'}, {x: -76, y: -76, w: 232, d: 112, h: 8, z0: 22, warna: '#E8DCC2'}]}
+        figur={[{x: 70, y: -20, pose: 'baring', warna: '#E8DCC2', kain: '#E8DCC2', z: 30}, {x: 200, y: 110, menunduk: true, warna: '#6B5A3A', balik: true}, {x: -170, y: 120, menunduk: true, warna: '#4E5B7A', gaya: 'kerudung', tinggi: 300}, {x: 40, y: 150, pose: 'duduk', menunduk: true, warna: '#5C6B3A'}]}
+        lampu={[[-190, -160, 0]]} label={[{x: 40, y: -20, z: 60, isi: 'NYAWA DI TENGGOROKAN', jenis: 'turun', mulai: fr(0.3), tinggi: 230}]} />;
+    case 'iso_pintu_d':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.7, 0.22], [1, 0, 0, 2.0, 0.3]]} tanpaUtama pulau={PASIR}
+        pintuBarat={{x: 0, y0: -130, y1: 130, h: 320}} pohonD={[[-200, -170], [200, 170], [-220, 160]]}
+        figur={[{x: 170, y: 40, balik: true, warna: '#3F6A6A'}]}
+        label={[{x: 0, y: 0, z: 380, isi: 'PINTU TAUBAT TERBUKA', jenis: 'naik', mulai: 12, tinggi: 90}]} />;
+    case 'iso_majelis_nur':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.75, 0.25], [1, 0, 0, 2.05, 0.33]]} tanpaUtama pulau={{...KAMAR, w: 620, d: 540, dinding: '#E0C9A0', tikar: true}}
+        benda={[{x: 200, y: -250, w: 14, d: 14, h: 250, warna: '#7A5634'}, {x: -280, y: 150, w: 14, d: 14, h: 250, warna: '#7A5634'}]}
+        nur={[-70, -90]}
+        figur={[{x: -190, y: 60, pose: 'duduk', warna: '#6B5A3A'}, {x: -50, y: 120, pose: 'duduk', warna: '#4E5B7A'}, {x: 90, y: 70, pose: 'duduk', warna: '#5C6B3A', balik: true}, {x: 130, y: -60, pose: 'duduk', warna: '#7A4A4A', balik: true}]}
+        label={[{x: -70, y: -90, z: 60, isi: 'RASULULLAH ﷺ BERSABDA', jenis: 'emas', mulai: 10, tinggi: 250}]} />;
+    case 'iso_majelis_zirr':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.9, 0.25], [1, 0, 0, 2.2, 0.32]]} tanpaUtama pulau={{...KAMAR, tikar: true}} benda={PERABOT}
+        figur={[{x: -90, y: -50, pose: 'duduk', warna: '#6B5A3A', gaya: 'sorban'}, {x: 90, y: 60, pose: 'duduk', warna: '#4E5B7A', balik: true, muncul: 6}]}
+        lampu={[[-170, -140, 0]]}
+        label={[{x: -90, y: -50, z: 60, isi: "SHAFWAN BIN 'ASSAL", jenis: 'emas', mulai: 8, tinggi: 190}, {x: 90, y: 60, z: 60, isi: 'ZIRR: MENUNTUT ILMU', mulai: fr(0.4), tinggi: 150}]} />;
+    case 'iso_majelis_cinta': {
+      const cincin: Titik[] = Array.from({length: 7}).map((_, i): Titik => [Math.cos((i / 7) * Math.PI * 2) * 170, Math.sin((i / 7) * Math.PI * 2) * 150]);
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.3], [1, 0, 0, 2.1, 0.42]]} tanpaUtama pulau={{...KAMAR, w: 620, d: 540, dinding: '#E0C9A0', tikar: true}}
+        figur={cincin.map(([x, y], i) => ({x, y, pose: 'duduk' as const, warna: ['#6B5A3A', '#4E5B7A', '#5C6B3A', '#7A4A4A', '#3F6A6A', '#5C4434', '#6B5A3A'][i], balik: x > 0}))}
+        cahayaDoa={cincin} lampu={[[0, 0, 0]]}
+        label={[{x: 0, y: 0, z: 40, isi: 'BERSAMA YANG DICINTAI', jenis: 'emas', mulai: fr(0.3), tinggi: 260}]} />;
+    }
+    case 'iso_badui_d':
+    case 'iso_kafilah_nur_d': {
+      const badui = latar === 'iso_badui_d';
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.6, 0.25], [1, 0, 0, 1.95, 0.32]]} tanpaUtama pulau={{...PASIR, w: 680, d: 580}}
+        tendaD={[{x: -300, y: -270, w: 150, d: 110, h: 80, warna: '#E8DCC2'}, {x: 120, y: -280, w: 140, d: 100, h: 70, warna: '#8A5A3A'}]}
+        pohonD={[[290, -130], [-310, 80]]} nur={[-50, -50]}
+        figur={[{x: -230, y: 190, pose: 'unta', tanpaPenunggang: true}, {x: 250, y: 220, pose: 'unta', tanpaPenunggang: true, balik: true},
+          {x: -170, y: 40, pose: 'duduk', warna: '#6B5A3A'}, {x: -50, y: 100, pose: 'duduk', warna: '#4E5B7A'}, {x: 70, y: 40, pose: 'duduk', warna: '#5C6B3A', balik: true},
+          {x: 210, y: 50, warna: '#8A5A3A', tinggi: 330, gerak: badui ? 'tegur' : 'diam', balik: true, kain: '#B5473A'}]}
+        label={badui ? [{x: 210, y: 50, z: 60, isi: 'SEORANG BADUI', mulai: 6, tinggi: 190}, {x: 210, y: 50, z: 60, isi: 'SUARA KERAS', jenis: 'turun', mulai: fr(0.45), tinggi: 280}]
+          : [{x: -50, y: -50, z: 60, isi: 'RASULULLAH ﷺ MENJAWAB', jenis: 'emas', mulai: 8, tinggi: 250}]} />;
+    }
+    case 'iso_rahib_d':
+    case 'iso_rahib100_d': {
+      const seratus = latar === 'iso_rahib100_d';
+      return <Kota durasi={durasi} waktu={seratus ? 'merah' : 'siang'} kam={[[0, 0, 0, 1.9, 0.25], [1, 0, 0, 2.2, 0.3]]} tanpaUtama pulau={{...PASIR, w: 580, d: 500}}
+        benda={[{x: -240, y: -220, w: 190, d: 150, h: 115, warna: '#A89070', pintu: -145, jendela: true}]} pohonD={[[210, -180], [-250, 170]]}
+        figur={[{x: -120, y: -20, warna: '#2A2A30', kain: '#2A2A30', tinggi: 350, hilang: seratus ? fr(0.25) : undefined},
+          {x: 120, y: 50, warna: '#3A3030', kain: '#5A4A40', balik: true, gerak: seratus ? 'diam' : 'angkat', menunduk: seratus}]}
+        label={seratus ? [{x: 120, y: 50, z: 60, isi: '100 NYAWA', jenis: 'turun', mulai: fr(0.4), tinggi: 200}]
+          : [{x: -120, y: -20, z: 60, isi: 'RAHIB', mulai: 6, tinggi: 170}, {x: -120, y: -20, z: 60, isi: '"TIDAK ADA TAUBAT"', jenis: 'turun', mulai: fr(0.45), tinggi: 270}]} />;
+    }
+    case 'iso_alim_d':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.9, 0.25], [1, 0, 0, 2.2, 0.3]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520, lantai: '#D9C890'}}
+        benda={[{x: -250, y: -230, w: 200, d: 160, h: 125, warna: '#C9A271', atapHijau: true, pintu: -150, jendela: true}]} pohonD={[[220, -190], [-270, 170], [250, 150]]}
+        figur={[{x: -110, y: -10, warna: '#3F6A6A', tinggi: 370, gaya: 'sorban', gerak: 'tegur'}, {x: 120, y: 60, warna: '#3A3030', kain: '#5A4A40', balik: true, menunduk: true}]}
+        cahayaDoa={[[120, 60]]}
+        label={[{x: -110, y: -10, z: 60, isi: 'ORANG ALIM', mulai: 6, tinggi: 180}, {x: -110, y: -10, z: 60, isi: '"ADA TAUBAT!"', jenis: 'naik', mulai: fr(0.4), tinggi: 280}]} />;
     default:
       return null;
   }
