@@ -450,7 +450,7 @@ const AdeganBaitulMaqdis: React.FC<{durasi: number; redup?: boolean}> = ({durasi
 );
 
 // Satu shaf yang berbalik dari arah Baitul Maqdis (kiri) ke arah Ka'bah (kanan)
-const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: boolean}> = ({durasi, redup, diam}) => {
+const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: boolean; rukuk?: boolean}> = ({durasi, redup, diam, rukuk}) => {
   const f = useCurrentFrame();
   // diam: shaf tetap menghadap kiri (Baitul Maqdis), belum berbalik
   const mulai = diam ? 1e6 : Math.round(Math.min(durasi * 0.2, 45));
@@ -464,9 +464,14 @@ const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: bool
     <Panggung latar="masjid-dalam" durasi={durasi} redup={redup} zoom={[1.03, 1.08]}>
       <Cahaya x={-60} y={900} r={520} warna="#FFE7B0" kuat={0.75 * kiri} />
       <Cahaya x={1140} y={900} r={560} warna="#FFD98A" kuat={0.95 * kanan} />
-      {xs.map((x, i) => (
-        <TokohUrutan key={i} urutan={urutan} x={x} y={1212} skala={0.48} jangkar="tengah" tunda={i * 2} pudar={Math.min(6, langkah)} />
-      ))}
+      {xs.map((x, i) =>
+        rukuk ? (
+          // jamaah sedang rukuk menghadap kiri (Baitul Maqdis)
+          <TokohUrutan key={i} urutan={[{g: {l: S1, i: 4}, mulai: 0}]} x={x + 25} y={1212} skala={0.42} jangkar="tengah" cermin goyang={0.15} />
+        ) : (
+          <TokohUrutan key={i} urutan={urutan} x={x} y={1212} skala={0.48} jangkar="tengah" tunda={i * 2} pudar={Math.min(6, langkah)} />
+        ),
+      )}
       <Butiran jumlah={20} atas={250} bawah={1150} />
     </Panggung>
   );
@@ -1381,6 +1386,8 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganBerpalingCahaya durasi={durasi} redup={redup} />;
     case 'lukis_shaf_kiri':
       return <AdeganPindahKiblat durasi={durasi} redup={redup} diam />;
+    case 'lukis_shaf_rukuk':
+      return <AdeganPindahKiblat durasi={durasi} redup={redup} diam rukuk />;
     case 'lukis_datang':
       return <AdeganDatang durasi={durasi} redup={redup} />;
     case 'lukis_datang_tua':
