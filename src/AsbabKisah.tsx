@@ -1215,7 +1215,6 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part; data: Kisah}> = ({a, p, data}) =>
                 style={{width: 210, height: 210, borderRadius: 105, objectFit: 'cover', border: '8px solid #E4E8F4', display: 'block', margin: '0 auto'}}
               />
               <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 52, color: '#2A2A2A', marginTop: 22}}>{brand.akun}</div>
-              <div style={{fontFamily: SERIF_FONT, fontSize: 28, color: '#8A8A8A', marginTop: 6}}>{brand.platform}</div>
               <div
                 style={{
                   display: 'inline-block', marginTop: 16, background: '#1E2A5A', color: 'white', borderRadius: 999,
