@@ -4,7 +4,7 @@ import {AbsoluteFill, continueRender, delayRender, interpolate, staticFile, useC
 // Kamera 2.5D (gratis): peta kedalaman tiap latar (public/kedalaman/<latar>.png, dibuat dengan
 // model Depth Anything) dipakai untuk menggeser bagian dekat & jauh berbeda arah = parallax,
 // dan mengaburkan bagian jauh = fokus kamera. Nilai diberikan oleh SentuhanSinematik lewat konteks.
-export type Kamera = {px: number; py: number; kabur: number};
+export type Kamera = {px: number; py: number; kabur: number; ke?: number};
 export const KameraKonteks = React.createContext<Kamera | null>(null);
 
 // Bidang fokus (tanah tempat tokoh berdiri) bernilai 0,5 di peta kedalaman -> tokoh tidak ikut bergeser.

@@ -1,6 +1,6 @@
 # Status tayang (santri_langit.id)
 
-Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, fokus, shot ±5 detik; 0 kredit), kartu akhir tanpa tulisan platform. Video yang sudah tayang **tidak diubah lagi**.
+Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, fokus, shot ±5 detik; 0 kredit), kartu akhir tanpa tulisan platform. Kisah 2:187: gaya lukis 3D (19 gambar AI tanpa wajah) + kamera 3D + asap emas. Video yang sudah tayang **tidak diubah lagi**.
 
 | Kisah | Part 1 | Part 2 | Part 3 |
 |---|---|---|---|
@@ -16,6 +16,7 @@ Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, 
 | 2:143 | tayang | tayang | tayang |
 | 2:144 | tayang | tayang | tayang |
 | 2:158 | belum | belum | belum |
+| 2:187 | belum | belum | belum |
 
 ## Jadwal tayang per tanggal
 
@@ -30,8 +31,9 @@ Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, 
 | 4–6 Jan | 2:135 Part 1–3 |
 | 7–9 Jan | 2:142 Part 1–3 |
 | 10–12 Jan | 2:158 Part 1–3 |
+| 13–15 Jan | 2:187 Part 1–3 |
 
-Satu part per hari. Setelah 12 Jan: kisah baru (2:187, 2:189, 2:195, …).
+Satu part per hari. Setelah 15 Jan: kisah baru (2:189, 2:195, …).
 
 ## Urutan tayang yang disepakati (sesuai urutan kitab)
 
@@ -47,6 +49,7 @@ Urutan kitab = urut nomor ayat Al-Baqarah (Al-Wahidi & *Shahih Asbab an-Nuzul*).
 7. 2:135
 8. 2:142 (caption part 3 sudah diberi ajakan: "lanjutan kisah kiblat 143 & 144 sudah tayang")
 9. 2:158
-10. Kisah baru berikutnya: 2:187, 2:189, 2:195, … (lanjut urutan kitab)
+10. 2:187
+11. Kisah baru berikutnya: 2:189, 2:195, … (lanjut urutan kitab)
 
 Tiap kisah diunggah berurutan: Part 1, lalu Part 2, lalu Part 3.

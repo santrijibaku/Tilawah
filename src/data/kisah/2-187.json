@@ -1,0 +1,514 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Al-Bara' bin 'Azib (HR Bukhari no. 1915; juga Abu Dawud, Tirmidzi, Nasa'i; Al-Wahidi, Asbab al-Nuzul): para sahabat Nabi ﷺ, bila seseorang berpuasa lalu tertidur sebelum berbuka, ia tidak makan malam itu dan tidak pula siang harinya hingga sore. Qais bin Shirmah al-Anshari berpuasa; saat tiba waktu berbuka ia mendatangi istrinya dan bertanya: 'Adakah makanan padamu?' Istrinya menjawab: 'Tidak, tetapi aku akan pergi mencarikan untukmu.' Seharian ia bekerja, maka matanya tak tertahan (tertidur). Istrinya datang dan ketika melihatnya berkata: 'Khaibatan laka' (rugilah engkau). Ketika tengah hari ia pingsan. Hal itu disampaikan kepada Nabi ﷺ, lalu turun ayat ini; mereka sangat gembira, dan turun pula 'wa kulu wasyrabu...'. Nama Qais tidak disebut di ayat, maka narasi: 'seorang sahabat Anshar'. Adab: Nabi ﷺ hanya cahaya; istri hanya disebut dalam narasi, tidak digambarkan; sahabat tanpa wajah.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 187,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "Al-Bara' bin 'Azib; Shahih Bukhari; Al-Wahidi, Asbab al-Nuzul",
+ "qari": "",
+ "arab": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "Dihalalkan bagi kamu pada *malam hari bulan puasa* bercampur dengan isteri-isteri kamu; mereka adalah *pakaian bagimu*, dan kamupun adalah pakaian bagi mereka."
+  },
+  {
+   "kata": 13,
+   "isi": "Allah mengetahui bahwasanya kamu tidak dapat menahan nafsumu, karena itu Allah *mengampuni kamu* dan *memberi maaf* kepadamu."
+  },
+  {
+   "kata": 23,
+   "isi": "Maka sekarang campurilah mereka dan ikutilah apa yang telah *ditetapkan Allah* untukmu,"
+  },
+  {
+   "kata": 30,
+   "isi": "dan *makan minumlah* hingga terang bagimu *benang putih* dari benang hitam, yaitu *fajar*."
+  },
+  {
+   "kata": 42,
+   "isi": "Kemudian *sempurnakanlah puasa* itu sampai (datang) *malam*,"
+  },
+  {
+   "kata": 47,
+   "isi": "(tetapi) janganlah kamu campuri mereka itu, sedang kamu *beri'tikaf* dalam mesjid."
+  },
+  {
+   "kata": 53,
+   "isi": "Itulah *larangan Allah*, maka *janganlah kamu mendekatinya*."
+  },
+  {
+   "kata": 58,
+   "isi": "Demikianlah Allah menerangkan ayat-ayat-Nya kepada manusia, supaya mereka *bertakwa*."
+  }
+ ],
+ "pelajaran": [
+  "Allah tidak memberatkan",
+  "Sahur hingga terbit fajar",
+  "Jaga batas-batas Allah"
+ ],
+ "arab_penutup": "تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 54.53,
+   "rekaman": "narasi/asbab-2-187/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis3d:senja,hilal",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 8.99
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis3d:malam-puasa,fajar",
+     "badge": "AWAL DIWAJIBKAN PUASA",
+     "mulai": 8.99,
+     "selesai": 17.19
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis3d:kerja-kebun",
+     "badge": "BEKERJA SEHARIAN",
+     "mulai": 17.19,
+     "selesai": 21.91
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis3d:pulang-senja",
+     "badge": "WAKTU BERBUKA",
+     "mulai": 21.91,
+     "selesai": 28.02
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis3d:periuk-kosong",
+     "badge": "TIDAK ADA MAKANAN",
+     "mulai": 28.02,
+     "selesai": 33.61
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis3d:tertidur",
+     "badge": "TERTIDUR",
+     "mulai": 33.61,
+     "selesai": 36.69
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis3d:makanan-lampu",
+     "badge": "RUGILAH ENGKAU",
+     "mulai": 36.69,
+     "selesai": 42.16
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis3d:pingsan",
+     "badge": "JATUH PINGSAN",
+     "mulai": 42.16,
+     "selesai": 46.3
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis3d:ke-masjid",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Ayat yang turun",
+     "mulai": 46.3,
+     "selesai": 54.53
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.64,
+     "isi": "Dulu, waktu berbuka bisa *hilang*, hanya karena *tertidur*.",
+     "lama_ucap": 3.98
+    },
+    {
+     "mulai": 4.64,
+     "selesai": 8.99,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 187*.",
+     "lama_ucap": 3.6
+    },
+    {
+     "mulai": 8.99,
+     "selesai": 17.19,
+     "isi": "Di awal diwajibkannya puasa, siapa yang *tertidur* sebelum berbuka, tidak boleh makan malam itu, hingga *sore berikutnya*.",
+     "lama_ucap": 7.45
+    },
+    {
+     "mulai": 17.19,
+     "selesai": 21.91,
+     "isi": "Seorang sahabat Anshar sedang berpuasa, sambil *bekerja* seharian.",
+     "lama_ucap": 3.97
+    },
+    {
+     "mulai": 21.91,
+     "selesai": 28.02,
+     "isi": "Saat waktu berbuka tiba, ia pulang dan bertanya kepada istrinya: \"Adakah *makanan*?\"",
+     "lama_ucap": 5.36
+    },
+    {
+     "mulai": 28.02,
+     "selesai": 33.61,
+     "isi": "Istrinya menjawab: \"Tidak ada, tapi aku akan pergi *mencarikannya*.\"",
+     "lama_ucap": 4.84
+    },
+    {
+     "mulai": 33.61,
+     "selesai": 36.69,
+     "isi": "Karena sangat lelah, ia pun *tertidur*.",
+     "lama_ucap": 2.33
+    },
+    {
+     "mulai": 36.69,
+     "selesai": 42.16,
+     "isi": "Saat istrinya kembali dan melihatnya, ia berkata: \"*Rugilah engkau*.\"",
+     "lama_ucap": 4.72
+    },
+    {
+     "mulai": 42.16,
+     "selesai": 46.3,
+     "isi": "Esok harinya, saat *tengah hari*, ia *jatuh pingsan*.",
+     "lama_ucap": 3.38
+    },
+    {
+     "mulai": 46.3,
+     "selesai": 54.53,
+     "isi": "Kejadian ini disampaikan kepada Nabi ﷺ. Apa yang turun? Simak di *part 2*.",
+     "lama_ucap": 6.88
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 53.75,
+   "rekaman": "narasi/asbab-2-187/part-2.mp3",
+   "bacaan": {
+    "mulai": 6.68,
+    "selesai": 44.13,
+    "kata": [
+     6.73,
+     7.53,
+     8.33,
+     9.14,
+     9.94,
+     10.74,
+     11.54,
+     12.34,
+     13.15,
+     13.95,
+     14.75,
+     15.55,
+     16.35,
+     18.11,
+     18.91,
+     19.72,
+     20.53,
+     21.34,
+     22.15,
+     22.95,
+     23.76,
+     24.57,
+     25.38,
+     27.14,
+     27.95,
+     28.76,
+     29.58,
+     30.39,
+     31.21,
+     32.02,
+     33.78,
+     34.25,
+     34.72,
+     35.18,
+     35.65,
+     36.12,
+     36.58,
+     37.05,
+     37.52,
+     37.98,
+     38.45,
+     38.92,
+     40.33,
+     41.09,
+     41.85,
+     42.61,
+     43.37
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 46,
+    "adegan_mulai": 3.215,
+    "terjemah": [
+     [
+      3.62,
+      5.78
+     ],
+     [
+      6.73,
+      17.16
+     ],
+     [
+      18.11,
+      26.19
+     ],
+     [
+      27.14,
+      32.83
+     ],
+     [
+      33.78,
+      39.38
+     ],
+     [
+      40.33,
+      44.13
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis3d:wahyu-malam",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 3.215
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis3d:hilal,masjid-bintang,ampunan,buka-bersama,sahur,fajar,senja,wahyu-malam",
+     "badge": "QS AL-BAQARAH : 187",
+     "label_kartu": "QS AL-BAQARAH · AYAT 187 (1)",
+     "mulai": 3.215,
+     "selesai": 45.01
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis3d:gembira",
+     "badge": "SANGAT GEMBIRA",
+     "mulai": 45.01,
+     "selesai": 49.28
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis3d:fajar",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Lanjutan ayat & pelajaran",
+     "mulai": 49.28,
+     "selesai": 53.75
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.215,
+     "isi": "Maka, Allah menurunkan *ayat ini*.",
+     "lama_ucap": 2.68
+    },
+    {
+     "mulai": 3.52,
+     "selesai": 6.63,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.16
+    },
+    {
+     "mulai": 6.63,
+     "selesai": 18.01,
+     "isi": "Dihalalkan bagi kamu pada *malam hari bulan puasa* bercampur dengan isteri-isteri kamu; mereka adalah *pakaian bagimu*, dan kamupun adalah pakaian bagi mereka.",
+     "lama_ucap": 10.43
+    },
+    {
+     "mulai": 18.01,
+     "selesai": 27.04,
+     "isi": "Allah mengetahui bahwasanya kamu tidak dapat menahan nafsumu, karena itu Allah *mengampuni kamu* dan *memberi maaf* kepadamu.",
+     "lama_ucap": 8.08
+    },
+    {
+     "mulai": 27.04,
+     "selesai": 33.68,
+     "isi": "Maka sekarang campurilah mereka dan ikutilah apa yang telah *ditetapkan Allah* untukmu,",
+     "lama_ucap": 5.69
+    },
+    {
+     "mulai": 33.68,
+     "selesai": 40.23,
+     "isi": "dan *makan minumlah* hingga terang bagimu *benang putih* dari benang hitam, yaitu *fajar*.",
+     "lama_ucap": 5.6
+    },
+    {
+     "mulai": 40.23,
+     "selesai": 44.73,
+     "isi": "Kemudian *sempurnakanlah puasa* itu sampai (datang) *malam*,",
+     "lama_ucap": 3.8
+    },
+    {
+     "mulai": 45.01,
+     "selesai": 49.28,
+     "isi": "Para sahabat pun *sangat gembira* dengan turunnya ayat ini.",
+     "lama_ucap": 3.32
+    },
+    {
+     "mulai": 49.28,
+     "selesai": 53.75,
+     "isi": "Lanjutan ayat dan pelajarannya? Simak di *part 3*.",
+     "lama_ucap": 3.12
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 54.62,
+   "rekaman": "narasi/asbab-2-187/part-3.mp3",
+   "bacaan": {
+    "mulai": 7.0,
+    "selesai": 23.5,
+    "kata": [
+     7.04,
+     7.95,
+     8.84,
+     9.74,
+     10.64,
+     11.54,
+     13.25,
+     14.05,
+     14.85,
+     15.66,
+     16.46,
+     18.07,
+     18.84,
+     19.62,
+     20.4,
+     21.17,
+     21.95,
+     22.73
+    ],
+    "dari_kata": 47,
+    "sampai_kata": 64,
+    "adegan_mulai": 3.315,
+    "terjemah": [
+     [
+      3.73,
+      6.25
+     ],
+     [
+      7.04,
+      12.45
+     ],
+     [
+      13.25,
+      17.27
+     ],
+     [
+      18.07,
+      23.5
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis3d:itikaf",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 3.315
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis3d:itikaf,batas,masjid-bintang,wahyu-malam",
+     "badge": "QS AL-BAQARAH : 187",
+     "label_kartu": "QS AL-BAQARAH · AYAT 187 (2)",
+     "mulai": 3.315,
+     "selesai": 24.29
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis3d:buka-bersama,sahur,batas",
+     "badge": "QS AL-BAQARAH : 187",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 24.29,
+     "selesai": 41.43,
+     "ceklis_mulai": [
+      24.29,
+      30.64,
+      36.36
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis3d:masjid-bintang",
+     "mulai": 41.43,
+     "selesai": 54.62,
+     "follow_mulai": 49.31
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.315,
+     "isi": "Inilah *lanjutan* ayat 187.",
+     "lama_ucap": 2.88
+    },
+    {
+     "mulai": 3.63,
+     "selesai": 6.94,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.52
+    },
+    {
+     "mulai": 6.94,
+     "selesai": 13.15,
+     "isi": "(tetapi) janganlah kamu campuri mereka itu, sedang kamu *beri'tikaf* dalam mesjid.",
+     "lama_ucap": 5.41
+    },
+    {
+     "mulai": 13.15,
+     "selesai": 17.97,
+     "isi": "Itulah *larangan Allah*, maka *janganlah kamu mendekatinya*.",
+     "lama_ucap": 4.02
+    },
+    {
+     "mulai": 17.97,
+     "selesai": 24.1,
+     "isi": "Demikianlah Allah menerangkan ayat-ayat-Nya kepada manusia, supaya mereka *bertakwa*.",
+     "lama_ucap": 5.43
+    },
+    {
+     "mulai": 24.29,
+     "selesai": 30.64,
+     "isi": "*Pertama*: Allah *tidak memberatkan* hamba-Nya; aturan-Nya penuh *kasih sayang*.",
+     "lama_ucap": 5.6
+    },
+    {
+     "mulai": 30.64,
+     "selesai": 36.36,
+     "isi": "*Kedua*: makan dan minum dibolehkan sepanjang malam, hingga *terbit fajar*.",
+     "lama_ucap": 4.97
+    },
+    {
+     "mulai": 36.36,
+     "selesai": 41.43,
+     "isi": "*Ketiga*: jagalah *batas-batas Allah*, agar kita *bertakwa*.",
+     "lama_ucap": 4.32
+    },
+    {
+     "mulai": 41.43,
+     "selesai": 49.31,
+     "isi": "Kisah ini diriwayatkan *Al-Bara' bin 'Azib* dalam *Shahih Bukhari*, dan disebutkan *Al-Wahidi* dalam kitab *Asbabun Nuzul*.",
+     "lama_ucap": 7.13
+    },
+    {
+     "mulai": 49.31,
+     "selesai": 54.62,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 2.96
+    }
+   ]
+  }
+ ]
+}

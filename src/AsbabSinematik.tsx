@@ -134,13 +134,37 @@ export const LapisanSinematik: React.FC<{kisah: string; part: number; durasi: nu
 /* ---------- Sentuhan sinematik untuk latar lukis (tanpa kredit) ---------- */
 
 // Kisah yang latar lukisnya diberi gerak kamera, partikel, sapuan cahaya & vinyet.
-const SENTUHAN = new Set<string>(['2-104', '2-113', '2-115', '2-125', '2-135', '2-142', '2-158']);
+const SENTUHAN = new Set<string>(['2-104', '2-113', '2-115', '2-125', '2-135', '2-142', '2-158', '2-187']);
 export const pakaiSentuhan = (kisah: string) => SENTUHAN.has(kisah);
 
 const efekLatar = (latar = ''): ('debu' | 'kilau' | 'bintang' | 'api')[] => {
+  if (latar.startsWith('lukis3d:')) return /malam|bintang|itikaf|sahur/.test(latar) ? ['kilau', 'bintang'] : ['kilau', 'debu'];
   if (/malam|bintang|kemah/.test(latar)) return ['bintang', 'debu'];
   if (/wahyu|cahaya|nabi/.test(latar)) return ['kilau', 'debu'];
   return ['debu'];
+};
+
+// asap emas berpusar pelan (gaya video rujukan): pita cahaya kabur, campur 'screen'
+const AsapEmas: React.FC<{durasi: number; kunci: string}> = ({durasi, kunci}) => {
+  const f = useCurrentFrame();
+  const masuk = interpolate(f, [0, 20, durasi - 12, durasi], [0, 1, 1, 0.6], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{mixBlendMode: 'screen', opacity: 0.55 * masuk, pointerEvents: 'none'}}>
+      {[0, 1, 2, 3, 4].map((i) => {
+        const r1 = random(`asap-${kunci}-${i}`), r2 = random(`asap2-${kunci}-${i}`);
+        const cx = 120 + r1 * 840 + 90 * Math.sin(f / (70 + i * 13) + i);
+        const cy = 250 + r2 * 1250 - f * (0.35 + 0.15 * r1);
+        const rot = (r1 * 360 + f * (i % 2 ? 0.35 : -0.3)) % 360;
+        const w = 520 + 300 * r2, h = 90 + 60 * r1;
+        const nyala = 0.5 + 0.5 * Math.sin(f / (40 + 9 * i) + r2 * 6);
+        return (
+          <div key={i} style={{position: 'absolute', left: cx - w / 2, top: cy - h / 2, width: w, height: h, borderRadius: '50%',
+            transform: `rotate(${rot}deg) skewX(${20 * Math.sin(f / 50 + i)}deg)`, filter: 'blur(28px)', opacity: 0.35 + 0.4 * nyala,
+            background: 'radial-gradient(ellipse at 50% 50%, rgba(255,214,130,0.85) 0%, rgba(240,170,70,0.45) 45%, rgba(200,120,40,0) 75%)'}} />
+        );
+      })}
+    </AbsoluteFill>
+  );
 };
 
 export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; children: React.ReactNode}> = ({latar, durasi, children}) => {
@@ -170,12 +194,13 @@ export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; childr
   const py = jenis === 0 ? 0.8 * u : jenis === 1 ? -0.8 * u : jenis === 2 ? u : jenis === 3 ? -u : 0.3 * u;
   // fokus kamera: tiap shot mulai agak tajam lalu latar jauh pelan-pelan kabur (perhatian ke tokoh)
   const kabur = interpolate(fs, [0, Math.min(panjang * 0.5, 75)], [ke === 0 ? 0.3 : 1.2, 2.4], {extrapolateRight: 'clamp'});
-  const kam: Kamera = {px, py, kabur};
+  const kam: Kamera = {px, py, kabur, ke};
   // bingkai tiap shot: lebar -> dekat tengah -> dekat kiri/kanan (sudut berbeda), dengan kilat lembut di potongan
   const BINGKAI: [number, string][] = [[1, '50% 60%'], [1.2, '50% 62%'], [1.16, '32% 62%'], [1.08, '50% 58%'], [1.16, '68% 62%']];
   const [dekat, pusat] = BINGKAI[ke % BINGKAI.length];
   const kilat = ke > 0 ? interpolate(fs, [0, 6], [0.14, 0], {extrapolateRight: 'clamp'}) : 0;
-  const luar = /pasar|kampung|pinggir|kebun|oasis|sumur|gang|warga|debat|datang|jalan|madinah_pagi|najran|halaman/.test(latar ?? '');
+  const tigaD = (latar ?? '').startsWith('lukis3d:');
+  const luar = !tigaD && /pasar|kampung|pinggir|kebun|oasis|sumur|gang|warga|debat|datang|jalan|madinah_pagi|najran|halaman/.test(latar ?? '');
   const malam = /malam|bintang|kemah|atap/.test(latar ?? '');
   const acak = random(`daun-${latar}`);
   return (
@@ -188,6 +213,7 @@ export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; childr
       {!malam && luar ? <SinarMatahari sisi={acak < 0.5 ? 'kiri' : 'kanan'} durasi={durasi} /> : null}
       {luar && acak > 0.3 ? <DaunDepan kam={kam} sisi={acak < 0.65 ? 'kiri' : 'kanan'} durasi={durasi} /> : null}
       {kilat > 0 ? <AbsoluteFill style={{backgroundColor: '#FFF4DE', opacity: kilat}} /> : null}
+      {tigaD ? <AsapEmas durasi={durasi} kunci={latar ?? ''} /> : null}
       <Bocor durasi={durasi} />
       {efekLatar(latar).map((e) => <Partikel key={e} jenis={e} durasi={durasi} />)}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)'}} />

@@ -1445,7 +1445,15 @@ const RAGAM: Record<string, (d: number, r?: boolean) => React.ReactNode> = {
   lukis_menuju_masjid: (d, r) => <AdeganMenujuMasjid durasi={d} redup={r} />,
 };
 
+// Gaya lukis-3D: daftar gambar AI ('lukis3d:a,b,c'); tiap shot kamera (+-5 dtk) ganti gambar berikutnya
+const Lukis3D: React.FC<{daftar: string[]; durasi: number; redup?: boolean}> = ({daftar, durasi, redup}) => {
+  const kam = React.useContext(KameraKonteks);
+  const i = (kam?.ke ?? 0) % daftar.length;
+  return <Panggung key={i} latar={`3d-${daftar[i]}`} durasi={durasi} redup={redup} zoom={[1, 1]} geser={[0, 0]} gelapBawah={0.7} />;
+};
+
 export const latarLukis = (latar: string | undefined, durasi: number, redup?: boolean): React.ReactNode | null => {
+  if (latar?.startsWith('lukis3d:')) return <Lukis3D daftar={latar.slice(8).split(',')} durasi={durasi} redup={redup} />;
   switch (latar) {
     case 'lukis_baitul_maqdis':
       return <AdeganBaitulMaqdis durasi={durasi} redup={redup} />;
