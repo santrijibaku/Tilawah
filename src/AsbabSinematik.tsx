@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, random, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import shots089p3 from './data/sinematik/2-089-3.json';
+import shots097p2 from './data/sinematik/2-097-2.json';
 
 // Gaya sinematik (uji coba): gambar/klip 3D tokoh tanpa wajah, kamera selalu bergerak,
 // partikel cahaya. Teks, kartu dan badge tetap dari AsbabKisah (sama dengan video lama).
@@ -11,11 +12,12 @@ type Shot = {
   src: string; mulai: number; selesai: number;
   gerak?: 'dorong' | 'tarik' | 'kiri' | 'kanan' | 'naik' | 'turun';
   titik?: string; kenangan?: boolean; efek?: ('debu' | 'kilau' | 'bintang' | 'api')[];
-  videoMulai?: number;
+  videoMulai?: number; laju?: number;
 };
 
 const SHOTS: Record<string, Shot[]> = {
   '2-089-3': shots089p3.shots as Shot[],
+  '2-097-2': shots097p2.shots as Shot[],
 };
 
 /* ---------- Kamera ---------- */
@@ -44,7 +46,7 @@ const Kamera: React.FC<{shot: Shot; durasi: number}> = ({shot, durasi}) => {
     filter: shot.kenangan ? 'sepia(0.55) saturate(0.8) contrast(1.05)' : undefined,
   };
   return isVideo ? (
-    <OffthreadVideo src={staticFile(shot.src)} muted startFrom={Math.round((shot.videoMulai ?? 0) * FPS)} style={gaya} />
+    <OffthreadVideo src={staticFile(shot.src)} muted startFrom={Math.round((shot.videoMulai ?? 0) * FPS)} playbackRate={shot.laju ?? 1} style={gaya} />
   ) : (
     <Img src={staticFile(shot.src)} style={gaya} />
   );
