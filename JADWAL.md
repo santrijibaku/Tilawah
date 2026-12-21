@@ -17,6 +17,22 @@ Diperbarui: 21 Des 2026. Video yang sudah tayang **tidak diubah lagi**.
 | 2:144 | tayang | tayang | tayang |
 | 2:158 | belum | belum | belum |
 
+## Jadwal tayang per tanggal
+
+| Tanggal | Isi |
+|---|---|
+| 21 Des (hari ini) | 2:97 Part 2 |
+| 22 Des | 2:97 Part 3 |
+| 23–25 Des | 2:104 Part 1–3 |
+| 26–28 Des | 2:113 Part 1–3 |
+| 29–31 Des | 2:115 Part 1–3 |
+| 1–3 Jan | 2:125 Part 1–3 |
+| 4–6 Jan | 2:135 Part 1–3 |
+| 7–9 Jan | 2:142 Part 1–3 |
+| 10–12 Jan | 2:158 Part 1–3 |
+
+Satu part per hari. Setelah 12 Jan: kisah baru (2:187, 2:189, 2:195, …).
+
 ## Urutan tayang yang disepakati (sesuai urutan kitab)
 
 Urutan kitab = urut nomor ayat Al-Baqarah (Al-Wahidi & *Shahih Asbab an-Nuzul*).

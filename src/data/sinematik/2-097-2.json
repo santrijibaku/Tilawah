@@ -21,13 +21,13 @@
       ]
     },
     {
-      "src": "sinematik/2-097-2/03-pergi.mp4",
+      "src": "sinematik/2-097-2/03-berpisah.png",
       "mulai": 11.26,
       "selesai": 15.96,
-      "gerak": "dorong",
-      "titik": "50% 55%",
+      "gerak": "tarik",
+      "titik": "30% 60%",
       "efek": [
-        "debu"
+        "kilau"
       ]
     },
     {
