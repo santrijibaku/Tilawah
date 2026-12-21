@@ -1,6 +1,6 @@
 # Status tayang (santri_langit.id)
 
-Diperbarui: 21 Des 2026. Video yang sudah tayang **tidak diubah lagi**.
+Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + sentuhan sinematik (0 kredit). Video yang sudah tayang **tidak diubah lagi**.
 
 | Kisah | Part 1 | Part 2 | Part 3 |
 |---|---|---|---|
