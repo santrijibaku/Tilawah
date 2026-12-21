@@ -8,6 +8,10 @@ import {
 } from './ilustrasi';
 import {latarKiblat} from './ilustrasi-kiblat';
 import {latarLukis} from './ilustrasi-lukis';
+import {adaSinematik, LapisanSinematik} from './AsbabSinematik';
+
+// Bila part memakai gambar sinematik, latar adegan diganti lapisan sinematik (teks & kartu tetap)
+const ModeSinematik = React.createContext(false);
 
 loadFonts();
 
@@ -845,6 +849,14 @@ const PemandanganHidangan: React.FC<{durasi: number; redup?: boolean; malam?: bo
 };
 
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
+  if (React.useContext(ModeSinematik)) {
+    return (
+      <AbsoluteFill>
+        <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(14,10,6,0) 58%, rgba(14,10,6,0.58) 70%, rgba(14,10,6,0.78) 100%)'}} />
+        {redup ? <AbsoluteFill style={{backgroundColor: '#1A140F', opacity: 0.4}} /> : null}
+      </AbsoluteFill>
+    );
+  }
   // Ilustrasi khusus kisah kiblat (Ka'bah, Madinah, Baitul Maqdis, wahyu, kompas)
   // Ilustrasi lukisan AI (latar diawali 'lukis_')
   const lukis = latarLukis(latar, durasi, redup);
@@ -1226,8 +1238,11 @@ const IsiAdegan: React.FC<{a: Adegan; p: Part; data: Kisah}> = ({a, p, data}) =>
 export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part}) => {
   const data = ambilKisah(kisah);
   const p = ambil(kisah, part);
+  const sinematik = adaSinematik(kisah, part);
   return (
+    <ModeSinematik.Provider value={sinematik}>
     <AbsoluteFill style={{background: '#140F0B'}}>
+      {sinematik ? <LapisanSinematik kisah={kisah} part={part} durasi={p.durasi} /> : null}
       {p.adegan.map((a, i) => (
         <Sequence key={`a${i}`} from={s(a.mulai)} durationInFrames={s(a.selesai - a.mulai)}>
           <Masuk>
@@ -1244,5 +1259,6 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part}) => {
       <Audio src={staticFile(p.rekaman)} />
       <Merek />
     </AbsoluteFill>
+    </ModeSinematik.Provider>
   );
 };

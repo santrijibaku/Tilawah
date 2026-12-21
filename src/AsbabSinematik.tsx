@@ -1,0 +1,127 @@
+import React from 'react';
+import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, random, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import shots089p3 from './data/sinematik/2-089-3.json';
+
+// Gaya sinematik (uji coba): gambar/klip 3D tokoh tanpa wajah, kamera selalu bergerak,
+// partikel cahaya. Teks, kartu dan badge tetap dari AsbabKisah (sama dengan video lama).
+
+const FPS = 30;
+
+type Shot = {
+  src: string; mulai: number; selesai: number;
+  gerak?: 'dorong' | 'tarik' | 'kiri' | 'kanan' | 'naik' | 'turun';
+  titik?: string; kenangan?: boolean; efek?: ('debu' | 'kilau' | 'bintang' | 'api')[];
+  videoMulai?: number;
+};
+
+const SHOTS: Record<string, Shot[]> = {
+  '2-089-3': shots089p3.shots as Shot[],
+};
+
+/* ---------- Kamera ---------- */
+
+const LEBUR = 9; // bingkai transisi antar-shot
+
+const Kamera: React.FC<{shot: Shot; durasi: number}> = ({shot, durasi}) => {
+  const f = useCurrentFrame();
+  const t = interpolate(f, [0, durasi], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
+  const g = shot.gerak ?? 'dorong';
+  let s = 1.08, x = 0, y = 0, r = 0;
+  if (g === 'dorong') { s = 1.04 + 0.2 * t; r = -0.6 + 1.2 * t; }
+  if (g === 'tarik') { s = 1.26 - 0.2 * t; }
+  if (g === 'kiri') { s = 1.16; x = 40 - 80 * t; r = 0.5 - t; }
+  if (g === 'kanan') { s = 1.16; x = -40 + 80 * t; r = -0.5 + t; }
+  if (g === 'naik') { s = 1.14; y = 50 - 100 * t; }
+  if (g === 'turun') { s = 1.14; y = -50 + 100 * t; }
+  // sedikit goyang tangan kamera
+  x += 4 * Math.sin(f / 23); y += 3 * Math.sin(f / 31 + 1);
+  // hentakan kecil saat shot masuk
+  const masuk = interpolate(f, [0, LEBUR + 4], [1.07, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const isVideo = shot.src.endsWith('.mp4');
+  const gaya: React.CSSProperties = {
+    position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover',
+    transform: `translate(${x}px, ${y}px) scale(${s * masuk}) rotate(${r}deg)`, transformOrigin: shot.titik ?? '50% 50%',
+    filter: shot.kenangan ? 'sepia(0.55) saturate(0.8) contrast(1.05)' : undefined,
+  };
+  return isVideo ? (
+    <OffthreadVideo src={staticFile(shot.src)} muted startFrom={Math.round((shot.videoMulai ?? 0) * FPS)} style={gaya} />
+  ) : (
+    <Img src={staticFile(shot.src)} style={gaya} />
+  );
+};
+
+/* ---------- Efek ---------- */
+
+const Partikel: React.FC<{jenis: 'debu' | 'kilau' | 'bintang' | 'api'; durasi: number}> = ({jenis, durasi}) => {
+  const f = useCurrentFrame();
+  const n = jenis === 'bintang' ? 50 : jenis === 'kilau' ? 45 : 32;
+  return (
+    <AbsoluteFill style={{mixBlendMode: 'screen', pointerEvents: 'none'}}>
+      {Array.from({length: n}).map((_, i) => {
+        const rx = random(`${jenis}x${i}`), ry = random(`${jenis}y${i}`), rs = random(`${jenis}s${i}`);
+        const kec = jenis === 'kilau' ? 2.2 + rs * 2 : jenis === 'api' ? -(1.5 + rs * 2) : 0.4 + rs * 0.8;
+        let x = rx * 1080 + 30 * Math.sin(f / (25 + rs * 30) + i);
+        let y = ((ry * 1920 + f * kec) % 2100 + 2100) % 2100 - 90;
+        if (jenis === 'bintang') { y = ry * 900; x = rx * 1080; }
+        const uk = jenis === 'bintang' ? 2 + rs * 3 : 3 + rs * 7;
+        const kedip = jenis === 'bintang' ? 0.3 + 0.7 * Math.abs(Math.sin(f / (8 + rs * 14) + i)) : 0.5 + 0.5 * Math.sin(f / 9 + i);
+        const warna = jenis === 'api' ? '#FFB45A' : jenis === 'bintang' ? '#FFFFFF' : '#FFE6A0';
+        const muncul = interpolate(f, [0, 12, durasi - 6, durasi], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        return (
+          <div key={i} style={{
+            position: 'absolute', left: x, top: y, width: uk, height: uk, borderRadius: '50%', background: warna,
+            boxShadow: `0 0 ${uk * 3}px ${uk}px ${warna}AA`, opacity: kedip * muncul * (jenis === 'debu' ? 0.55 : 0.85),
+          }} />
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+// Kilatan cahaya hangat yang menyapu layar (light leak)
+const Bocor: React.FC<{durasi: number; kenangan?: boolean}> = ({durasi, kenangan}) => {
+  const f = useCurrentFrame();
+  const x = interpolate(f, [0, durasi], [-300, 900]);
+  return (
+    <AbsoluteFill style={{mixBlendMode: 'screen', pointerEvents: 'none'}}>
+      <div style={{position: 'absolute', left: x, top: -200, width: 700, height: 2400, transform: 'rotate(18deg)',
+        background: 'radial-gradient(closest-side, rgba(255,190,110,0.22), rgba(255,160,80,0))'}} />
+      {kenangan ? <div style={{position: 'absolute', inset: 0, background: `rgba(255,220,170,${0.05 + 0.04 * Math.sin(f * 1.7)})`}} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+const ShotLayar: React.FC<{shot: Shot; durasi: number}> = ({shot, durasi}) => {
+  const f = useCurrentFrame();
+  const op = interpolate(f, [0, LEBUR], [0, 1], {extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{opacity: op, overflow: 'hidden'}}>
+      <Kamera shot={shot} durasi={durasi} />
+      <Bocor durasi={durasi} kenangan={shot.kenangan} />
+      {(shot.efek ?? []).map((e) => <Partikel key={e} jenis={e} durasi={durasi} />)}
+      {/* vinyet sinematik */}
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+
+/* ---------- Lapisan gambar sinematik (dipakai AsbabKisah sebagai pengganti latar) ---------- */
+
+export const adaSinematik = (kisah: string, part: number) => !!SHOTS[`${kisah}-${part}`];
+
+export const LapisanSinematik: React.FC<{kisah: string; part: number; durasi: number}> = ({kisah, part, durasi}) => {
+  const shots = SHOTS[`${kisah}-${part}`];
+  return (
+    <AbsoluteFill style={{background: 'black'}}>
+      {shots.map((s, i) => {
+        const dari = Math.round(s.mulai * FPS);
+        const sampai = Math.round((shots[i + 1]?.mulai ?? durasi) * FPS) + LEBUR;
+        return (
+          <Sequence key={i} from={dari} durationInFrames={sampai - dari}>
+            <ShotLayar shot={s} durasi={sampai - dari} />
+          </Sequence>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};

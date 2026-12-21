@@ -1,0 +1,16 @@
+{
+  "badge": "AL-BAQARAH 89 · PART 3",
+  "pelajaran": [15.77, 20.3, 24.69],
+  "sumber": 29.34,
+  "follow": 34.73,
+  "shots": [
+    {"src": "sinematik/2-089-3/01-anshar.png", "mulai": 0, "selesai": 3.69, "gerak": "dorong", "titik": "50% 55%", "efek": ["debu"]},
+    {"src": "sinematik/2-089-3/02-ancaman.png", "mulai": 3.69, "selesai": 8.12, "gerak": "kanan", "kenangan": true, "efek": ["debu"]},
+    {"src": "sinematik/2-089-3/03-dada.mp4", "mulai": 8.12, "selesai": 10.89, "gerak": "tarik", "efek": ["kilau"]},
+    {"src": "sinematik/2-089-3/04-cahaya.mp4", "mulai": 10.89, "selesai": 15.77, "gerak": "dorong", "titik": "50% 40%", "efek": ["debu"]},
+    {"src": "sinematik/2-089-3/05-tangan.png", "mulai": 15.77, "selesai": 20.3, "gerak": "dorong", "titik": "50% 50%", "efek": ["kilau"]},
+    {"src": "sinematik/2-089-3/06-sujud.png", "mulai": 20.3, "selesai": 24.69, "gerak": "kiri", "efek": ["debu"]},
+    {"src": "sinematik/2-089-3/07-pelita.png", "mulai": 24.69, "selesai": 29.34, "gerak": "dorong", "titik": "50% 45%", "efek": ["api"]},
+    {"src": "sinematik/2-089-3/08-madinah.png", "mulai": 29.34, "selesai": 40.04, "gerak": "tarik", "efek": ["bintang"]}
+  ]
+}
