@@ -1,0 +1,98 @@
+{
+ "nomor": 54,
+ "bab_file": 0,
+ "id_dataset": 19,
+ "perawi": "Zirr bin Hubaisy, dari Shafwan bin 'Assal radhiyallahu 'anhu",
+ "sumber": "HR. Tirmidzi (hasan shahih)",
+ "bab_singkat": "Bab Taubat",
+ "terjemah_id": "Dari Zirr bin Hubaisy, ia berkata: Aku mendatangi Shafwan bin 'Assal radhiyallahu 'anhu untuk bertanya tentang mengusap khuf... Shafwan berkata: Kami pernah dalam perjalanan bersama Rasulullah ﷺ. Tiba-tiba seorang badui memanggil beliau dengan suara keras: \"Wahai Muhammad!\" ... Badui itu bertanya: \"Seseorang mencintai suatu kaum, tetapi belum bisa menyusul mereka?\" Nabi ﷺ bersabda: \"Seseorang akan bersama orang yang dicintainya pada hari kiamat.\" Beliau terus berbicara kepada kami hingga menyebut sebuah pintu di arah barat, yang lebarnya ditempuh oleh penunggang selama empat puluh atau tujuh puluh tahun. Sufyan (salah satu perawi) berkata: di arah Syam. Allah menciptakannya pada hari Dia menciptakan langit dan bumi, terbuka untuk taubat, tidak akan ditutup sampai matahari terbit darinya. (HR. Tirmidzi dan lainnya, ia berkata: hadist hasan shahih)",
+ "makna": "Seseorang akan bersama orang yang dicintainya. Dan pintu taubat terbuka sangat lebar, sampai matahari terbit dari barat.",
+ "sabda_arab": "الْمَرْءُ مَعَ مَنْ أَحَبَّ يَوْمَ الْقِيَامَةِ",
+ "sabda_arti": "\"Seseorang akan bersama orang yang dicintainya pada hari kiamat.\"",
+ "sabda_penutup": "مَعَ مَنْ أَحَبَّ",
+ "pelajaran": [
+  "Cintai orang-orang saleh",
+  "Pintu taubat masih terbuka lebar",
+  "Datangi ilmu, carilah guru"
+ ],
+ "kisah": {
+  "ada": true,
+  "catatan": "Diringkas dari teks hadist: bagian tanya-jawab mengusap khuf tidak dibacakan. Keterangan 'arah Syam' dan 'tidak ditutup sampai matahari terbit darinya' adalah ucapan Sufyan (perawi), disebut sebagai 'disebutkan dalam riwayat ini'. Rasulullah ﷺ hanya sebagai cahaya. Pintu digambarkan simbolik (cahaya), tanpa malaikat."
+ },
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "iso_pintu_barat",
+   "latar_per_kalimat": [
+    "iso_pintu_barat",
+    "iso_pintu_barat_ukur"
+   ],
+   "kalimat": [
+    "Ada sebuah *pintu taubat* di arah barat.",
+    "Lebarnya, *empat puluh atau tujuh puluh tahun* perjalanan."
+   ],
+   "badge": "KISAH DALAM HADIST"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_zirr_datang",
+   "latar_per_kalimat": [
+    "iso_zirr_datang",
+    "iso_kafilah",
+    "iso_badui",
+    "iso_badui"
+   ],
+   "kalimat": [
+    "Zirr bin Hubaisy mendatangi sahabat Shafwan bin 'Assal untuk *menuntut ilmu.*",
+    "Shafwan bercerita: kami pernah *dalam perjalanan* bersama Rasulullah ﷺ.",
+    "Seorang badui memanggil beliau dengan *suara keras.*",
+    "Ia bertanya: bagaimana orang yang mencintai suatu kaum, tapi *belum bisa menyusul* mereka?"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "iso_kafilah_nur",
+   "latar_per_kalimat": [
+    "iso_kafilah_nur",
+    "iso_bersama"
+   ],
+   "kalimat": [
+    "Rasulullah ﷺ *menjawab:*",
+    "\"Seseorang akan bersama *orang yang dicintainya* pada hari kiamat.\""
+   ],
+   "badge": "HR. Tirmidzi",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 1
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_pintu_barat",
+   "latar_per_kalimat": [
+    "iso_pintu_barat",
+    "iso_pintu_barat_ukur",
+    "iso_siklus"
+   ],
+   "kalimat": [
+    "Lalu beliau ﷺ menyebut *sebuah pintu* di arah barat.",
+    "Lebarnya ditempuh penunggang *empat puluh atau tujuh puluh tahun.*",
+    "Disebutkan, pintu itu *terbuka untuk taubat*, sampai matahari terbit darinya."
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "iso_bersama",
+   "latar_per_kalimat": [
+    "iso_bersama",
+    "iso_pintu_barat",
+    "iso_zirr_datang"
+   ],
+   "kalimat": [
+    "Cintai orang-orang *saleh.*",
+    "Pintu taubat *masih terbuka lebar.*",
+    "Datangi ilmu, *carilah guru.*"
+   ],
+   "badge": "Riyadus Shalihin No. 19",
+   "label_kartu": "DARI SATU KISAH"
+  }
+ ]
+}

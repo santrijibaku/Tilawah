@@ -1,0 +1,106 @@
+{
+ "nomor": 55,
+ "bab_file": 0,
+ "id_dataset": 20,
+ "perawi": "Abu Sa'id Al-Khudri radhiyallahu 'anhu",
+ "sumber": "Muttafaq 'alaih",
+ "bab_singkat": "Bab Taubat",
+ "terjemah_id": "Dari Abu Sa'id Sa'd bin Malik bin Sinan Al-Khudri radhiyallahu 'anhu, bahwa Nabi ﷺ bersabda: \"Dahulu, pada umat sebelum kalian, ada seorang lelaki yang membunuh sembilan puluh sembilan jiwa. Lalu ia bertanya tentang penduduk bumi yang paling alim. Ia ditunjukkan kepada seorang rahib. Ia mendatanginya dan berkata bahwa ia telah membunuh sembilan puluh sembilan jiwa, apakah masih ada taubat baginya? Rahib menjawab: Tidak. Maka ia membunuh rahib itu, sehingga genap seratus. Kemudian ia bertanya lagi tentang penduduk bumi yang paling alim. Ia ditunjukkan kepada seorang alim. Ia berkata bahwa ia telah membunuh seratus jiwa, apakah masih ada taubat baginya? Orang alim menjawab: Ya. Siapa yang bisa menghalangi antara dia dan taubat? Pergilah ke negeri ini dan itu, karena di sana ada orang-orang yang menyembah Allah Ta'ala. Sembahlah Allah bersama mereka, dan jangan kembali ke negerimu, karena negerimu adalah negeri yang buruk. Ia pun berangkat. Ketika sampai di tengah perjalanan, kematian mendatanginya. Maka malaikat rahmat dan malaikat azab berselisih tentangnya. Malaikat rahmat berkata: Ia datang dalam keadaan bertaubat, menghadap kepada Allah dengan hatinya. Malaikat azab berkata: Ia sama sekali belum pernah berbuat kebaikan. Lalu datang seorang malaikat dalam rupa manusia, dan mereka menjadikannya penengah. Ia berkata: Ukurlah jarak antara dua negeri itu. Ke negeri mana ia lebih dekat, maka ia termasuk golongannya. Mereka pun mengukurnya, dan mendapatinya lebih dekat ke negeri yang ia tuju. Maka malaikat rahmat yang mengambil nyawanya.\" (Muttafaq 'alaih)",
+ "makna": "Tidak ada dosa yang terlalu besar untuk ditaubati. Orang yang sungguh-sungguh bertaubat dan meninggalkan lingkungan buruk, Allah rahmati.",
+ "sabda_arab": "فَقَاسُوهُ فَوَجَدُوهُ أَدْنَى إِلَى الْأَرْضِ الَّتِي أَرَادَ، فَقَبَضَتْهُ مَلَائِكَةُ الرَّحْمَةِ",
+ "sabda_arti": "\"Mereka pun mengukurnya, dan mendapatinya lebih dekat ke negeri yang ia tuju. Maka malaikat rahmat yang mengambil nyawanya.\"",
+ "sabda_penutup": "فَقَبَضَتْهُ مَلَائِكَةُ الرَّحْمَةِ",
+ "pelajaran": [
+  "Tak ada dosa terlalu besar untuk ditaubati",
+  "Tinggalkan lingkungan yang buruk",
+  "Bertanyalah kepada orang berilmu"
+ ],
+ "kisah": {
+  "ada": true,
+  "catatan": "Seluruh kisah dari teks hadist. Pembunuhan tidak digambarkan, hanya angka. Malaikat tidak digambar, hanya disebut lewat label tulisan dan cahaya rahmat. Tokoh tanpa wajah."
+ },
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "iso_negeri_buruk",
+   "latar_per_kalimat": [
+    "iso_negeri_buruk",
+    "iso_dua_negeri"
+   ],
+   "kalimat": [
+    "Ia sudah membunuh *seratus orang.*",
+    "Masihkah ada *pintu taubat* untuknya?"
+   ],
+   "badge": "KISAH DALAM HADIST"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_negeri_buruk",
+   "latar_per_kalimat": [
+    "iso_nur",
+    "iso_cari_alim",
+    "iso_rahib",
+    "iso_rahib_100",
+    "iso_alim",
+    "iso_alim",
+    "iso_dua_negeri"
+   ],
+   "kalimat": [
+    "Abu Sa'id Al-Khudri meriwayatkan, Rasulullah ﷺ *bercerita* tentang umat sebelum kita.",
+    "Seorang lelaki telah membunuh *sembilan puluh sembilan orang.* Ia mencari orang paling alim.",
+    "Ia ditunjukkan kepada seorang *rahib*, lalu bertanya: masihkah ada taubat untukku?",
+    "Rahib menjawab: *tidak.* Maka rahib itu pun dibunuhnya, genap *seratus.*",
+    "Ia mencari lagi, lalu ditunjukkan kepada seorang *alim.*",
+    "Sang alim menjawab: *ada!* Siapa yang bisa menghalangi antara dirimu dan taubat?",
+    "Pergilah ke negeri itu. Di sana ada orang-orang yang *menyembah Allah.* Jangan kembali ke negerimu."
+   ]
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_perjalanan",
+   "latar_per_kalimat": [
+    "iso_perjalanan",
+    "iso_rahmat_kata",
+    "iso_azab_kata",
+    "iso_ukur"
+   ],
+   "kalimat": [
+    "Ia pun berangkat. Di *tengah perjalanan*, ajal menjemputnya.",
+    "Malaikat rahmat berkata: ia datang *bertaubat.*",
+    "Malaikat azab berkata: ia *belum pernah* berbuat baik.",
+    "Datang malaikat dalam *rupa manusia* sebagai penengah: *ukurlah jaraknya!*"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "iso_ukur_hasil",
+   "latar_per_kalimat": [
+    "iso_ukur_hasil",
+    "iso_rahmat"
+   ],
+   "kalimat": [
+    "\"Mereka mengukurnya, dan ternyata ia *lebih dekat* ke negeri yang ia tuju.\"",
+    "\"Maka malaikat *rahmat* yang mengambil nyawanya.\""
+   ],
+   "badge": "Muttafaq 'alaih",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "iso_dua_negeri",
+   "latar_per_kalimat": [
+    "iso_dua_negeri",
+    "iso_negeri_buruk",
+    "iso_alim"
+   ],
+   "kalimat": [
+    "Tak ada dosa yang *terlalu besar* untuk ditaubati.",
+    "Tinggalkan *lingkungan yang buruk.*",
+    "Bertanyalah kepada *orang yang berilmu.*"
+   ],
+   "badge": "Riyadus Shalihin No. 20",
+   "label_kartu": "DARI SATU KISAH"
+  }
+ ]
+}

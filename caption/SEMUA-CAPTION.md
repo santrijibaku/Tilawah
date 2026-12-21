@@ -5309,3 +5309,530 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 
 #taubat
 ```
+
+## Video 51: Dosa siang, taubat malam. Dosa malam, taubat siang 🌙
+
+### Instagram
+```
+Dosa siang, taubat malam. Dosa malam, taubat siang 🌙
+
+إِنَّ اللَّهَ تَعَالَى يَبْسُطُ يَدَهُ بِاللَّيْلِ لِيَتُوبَ مُسِيءُ النَّهَارِ، وَيَبْسُطُ يَدَهُ بِالنَّهَارِ لِيَتُوبَ مُسِيءُ اللَّيْلِ، حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا
+
+"Sesungguhnya Allah Ta'ala membentangkan tangan-Nya pada malam hari agar pendosa di siang hari bertaubat, dan membentangkan tangan-Nya pada siang hari agar pendosa di malam hari bertaubat, sampai matahari terbit dari barat."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · HR. Muslim)
+
+Allah selalu membuka kesempatan taubat, siang dan malam, sampai datang tanda besar: matahari terbit dari barat.
+
+Pelajaran:
+✅ Allah selalu menerima taubat
+✅ Jangan menunda taubat
+✅ Ada batas waktunya
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 16
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #pintutaubat #rahmatallah #tandakiamat #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Dosa siang, taubat malam. Dosa malam, taubat siang 🌙
+
+"Sesungguhnya Allah Ta'ala membentangkan tangan-Nya pada malam hari agar pendosa di siang hari bertaubat, dan membentangkan tangan-Nya pada siang hari agar pendosa di malam hari bertaubat, sampai matahari terbit dari barat."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · HR. Muslim)
+
+Allah selalu membuka kesempatan taubat, siang dan malam, sampai datang tanda besar: matahari terbit dari barat.
+
+Pelajaran:
+✅ Allah selalu menerima taubat
+✅ Jangan menunda taubat
+✅ Ada batas waktunya
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 16
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #pintutaubat #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Dosa siang, taubat malam. Dosa malam, taubat siang 🌙
+"Sesungguhnya Allah Ta'ala membentangkan tangan-Nya pada malam hari agar pendosa di siang hari bertaubat, dan membentangkan tangan-Nya pada siang hari agar pendosa di malam hari bertaubat, sampai matahari terbit dari barat."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 16
+
+✅ Allah selalu menerima taubat
+✅ Jangan menunda taubat
+✅ Ada batas waktunya
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #pintutaubat #rahmatallah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Dosa siang, taubat malam. Dosa malam, taubat siang 🌙 #Shorts
+```
+Deskripsi:
+```
+"Sesungguhnya Allah Ta'ala membentangkan tangan-Nya pada malam hari agar pendosa di siang hari bertaubat, dan membentangkan tangan-Nya pada siang hari agar pendosa di malam hari bertaubat, sampai matahari terbit dari barat."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 16
+
+Allah selalu membuka kesempatan taubat, siang dan malam, sampai datang tanda besar: matahari terbit dari barat.
+
+Pelajaran:
+✅ Allah selalu menerima taubat
+✅ Jangan menunda taubat
+✅ Ada batas waktunya
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #pintutaubat #rahmatallah #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Dosa siang, taubat malam. Dosa malam, taubat siang 🌙
+
+"Sesungguhnya Allah Ta'ala membentangkan tangan-Nya pada malam hari agar pendosa di siang hari bertaubat, dan membentangkan tangan-Nya pada siang hari agar pendosa di malam hari bertaubat, sampai matahari terbit dari barat."
+(Abu Musa Al-Asy'ari radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 16
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```
+
+## Video 52: Selama matahari masih terbit dari timur, kesempatan itu ada 🌅
+
+### Instagram
+```
+Selama matahari masih terbit dari timur, kesempatan itu ada 🌅
+
+مَنْ تَابَ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا تَابَ اللَّهُ عَلَيْهِ
+
+"Barang siapa bertaubat sebelum matahari terbit dari barat, Allah akan menerima taubatnya."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim)
+
+Selama matahari belum terbit dari barat, pintu taubat masih terbuka. Siapa yang bertaubat sebelum itu, Allah menerima taubatnya.
+
+Pelajaran:
+✅ Taubat ada batas waktunya
+✅ Segera bertaubat
+✅ Allah menerima yang kembali
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 17
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #tandakiamat #segerabertaubat #pintutaubat #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Selama matahari masih terbit dari timur, kesempatan itu ada 🌅
+
+"Barang siapa bertaubat sebelum matahari terbit dari barat, Allah akan menerima taubatnya."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim)
+
+Selama matahari belum terbit dari barat, pintu taubat masih terbuka. Siapa yang bertaubat sebelum itu, Allah menerima taubatnya.
+
+Pelajaran:
+✅ Taubat ada batas waktunya
+✅ Segera bertaubat
+✅ Allah menerima yang kembali
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 17
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #tandakiamat #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Selama matahari masih terbit dari timur, kesempatan itu ada 🌅
+"Barang siapa bertaubat sebelum matahari terbit dari barat, Allah akan menerima taubatnya."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 17
+
+✅ Taubat ada batas waktunya
+✅ Segera bertaubat
+✅ Allah menerima yang kembali
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #tandakiamat #segerabertaubat #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Selama matahari masih terbit dari timur, kesempatan itu ada 🌅 #Shorts
+```
+Deskripsi:
+```
+"Barang siapa bertaubat sebelum matahari terbit dari barat, Allah akan menerima taubatnya."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 17
+
+Selama matahari belum terbit dari barat, pintu taubat masih terbuka. Siapa yang bertaubat sebelum itu, Allah menerima taubatnya.
+
+Pelajaran:
+✅ Taubat ada batas waktunya
+✅ Segera bertaubat
+✅ Allah menerima yang kembali
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #tandakiamat #segerabertaubat #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Selama matahari masih terbit dari timur, kesempatan itu ada 🌅
+
+"Barang siapa bertaubat sebelum matahari terbit dari barat, Allah akan menerima taubatnya."
+(Abu Hurairah radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 17
+
+✅ Taubat ada batas waktunya
+✅ Segera bertaubat
+✅ Allah menerima yang kembali
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```
+
+## Video 53: Kapan pintu taubat tertutup untuk seseorang? ⏳
+
+### Instagram
+```
+Kapan pintu taubat tertutup untuk seseorang? ⏳
+
+إِنَّ اللَّهَ عَزَّ وَجَلَّ يَقْبَلُ تَوْبَةَ الْعَبْدِ مَا لَمْ يُغَرْغِرْ
+
+"Sesungguhnya Allah 'Azza wa Jalla menerima taubat seorang hamba selama nyawanya belum sampai di tenggorokan."
+(Abdullah bin Umar radhiyallahu 'anhuma · HR. Tirmidzi (hasan))
+
+Taubat diterima selama nyawa belum sampai di tenggorokan. Karena tak ada yang tahu kapan ajal datang, jangan menunda taubat.
+
+Pelajaran:
+✅ Jangan menunda taubat
+✅ Ajal tidak memberi kabar
+✅ Bertaubat selagi sehat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 18
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #ajal #sakaratulmaut #janganmenunda #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Kapan pintu taubat tertutup untuk seseorang? ⏳
+
+"Sesungguhnya Allah 'Azza wa Jalla menerima taubat seorang hamba selama nyawanya belum sampai di tenggorokan."
+(Abdullah bin Umar radhiyallahu 'anhuma · HR. Tirmidzi (hasan))
+
+Taubat diterima selama nyawa belum sampai di tenggorokan. Karena tak ada yang tahu kapan ajal datang, jangan menunda taubat.
+
+Pelajaran:
+✅ Jangan menunda taubat
+✅ Ajal tidak memberi kabar
+✅ Bertaubat selagi sehat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 18
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #ajal #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Kapan pintu taubat tertutup untuk seseorang? ⏳
+"Sesungguhnya Allah 'Azza wa Jalla menerima taubat seorang hamba selama nyawanya belum sampai di tenggorokan."
+(Abdullah bin Umar radhiyallahu 'anhuma · HR. Tirmidzi (hasan))
+📖 Riyadus Shalihin no. 18
+
+✅ Jangan menunda taubat
+✅ Ajal tidak memberi kabar
+✅ Bertaubat selagi sehat
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #ajal #sakaratulmaut #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Kapan pintu taubat tertutup untuk seseorang? ⏳ #Shorts
+```
+Deskripsi:
+```
+"Sesungguhnya Allah 'Azza wa Jalla menerima taubat seorang hamba selama nyawanya belum sampai di tenggorokan."
+(Abdullah bin Umar radhiyallahu 'anhuma · HR. Tirmidzi (hasan))
+📖 Riyadus Shalihin no. 18
+
+Taubat diterima selama nyawa belum sampai di tenggorokan. Karena tak ada yang tahu kapan ajal datang, jangan menunda taubat.
+
+Pelajaran:
+✅ Jangan menunda taubat
+✅ Ajal tidak memberi kabar
+✅ Bertaubat selagi sehat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #ajal #sakaratulmaut #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Kapan pintu taubat tertutup untuk seseorang? ⏳
+
+"Sesungguhnya Allah 'Azza wa Jalla menerima taubat seorang hamba selama nyawanya belum sampai di tenggorokan."
+(Abdullah bin Umar radhiyallahu 'anhuma · HR. Tirmidzi (hasan)) · Riyadus Shalihin no. 18
+
+✅ Jangan menunda taubat
+✅ Ajal tidak memberi kabar
+✅ Bertaubat selagi sehat
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```
+
+## Video 54: Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪
+
+### Instagram
+```
+Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪
+
+الْمَرْءُ مَعَ مَنْ أَحَبَّ يَوْمَ الْقِيَامَةِ
+
+"Seseorang akan bersama orang yang dicintainya pada hari kiamat."
+(Zirr bin Hubaisy, dari Shafwan bin 'Assal radhiyallahu 'anhu · HR. Tirmidzi (hasan shahih))
+
+Seseorang akan bersama orang yang dicintainya. Dan pintu taubat terbuka sangat lebar, sampai matahari terbit dari barat.
+
+Pelajaran:
+✅ Cintai orang-orang saleh
+✅ Pintu taubat masih terbuka lebar
+✅ Datangi ilmu, carilah guru
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 19
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #pintutaubat #cintaorangsaleh #menuntutilmu #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪
+
+"Seseorang akan bersama orang yang dicintainya pada hari kiamat."
+(Zirr bin Hubaisy, dari Shafwan bin 'Assal radhiyallahu 'anhu · HR. Tirmidzi (hasan shahih))
+
+Seseorang akan bersama orang yang dicintainya. Dan pintu taubat terbuka sangat lebar, sampai matahari terbit dari barat.
+
+Pelajaran:
+✅ Cintai orang-orang saleh
+✅ Pintu taubat masih terbuka lebar
+✅ Datangi ilmu, carilah guru
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 19
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #pintutaubat #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪
+"Seseorang akan bersama orang yang dicintainya pada hari kiamat."
+(Zirr bin Hubaisy, dari Shafwan bin 'Assal radhiyallahu 'anhu · HR. Tirmidzi (hasan shahih))
+📖 Riyadus Shalihin no. 19
+
+✅ Cintai orang-orang saleh
+✅ Pintu taubat masih terbuka lebar
+✅ Datangi ilmu, carilah guru
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #pintutaubat #cintaorangsaleh #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪 #Shorts
+```
+Deskripsi:
+```
+"Seseorang akan bersama orang yang dicintainya pada hari kiamat."
+(Zirr bin Hubaisy, dari Shafwan bin 'Assal radhiyallahu 'anhu · HR. Tirmidzi (hasan shahih))
+📖 Riyadus Shalihin no. 19
+
+Seseorang akan bersama orang yang dicintainya. Dan pintu taubat terbuka sangat lebar, sampai matahari terbit dari barat.
+
+Pelajaran:
+✅ Cintai orang-orang saleh
+✅ Pintu taubat masih terbuka lebar
+✅ Datangi ilmu, carilah guru
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #pintutaubat #cintaorangsaleh #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪
+
+"Seseorang akan bersama orang yang dicintainya pada hari kiamat."
+(Zirr bin Hubaisy, dari Shafwan bin 'Assal radhiyallahu 'anhu · HR. Tirmidzi (hasan shahih)) · Riyadus Shalihin no. 19
+
+✅ Cintai orang-orang saleh
+✅ Pintu taubat masih terbuka lebar
+✅ Datangi ilmu, carilah guru
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```
+
+## Video 55: Membunuh 100 orang, masih bisa bertaubat? 🛤️
+
+### Instagram
+```
+Membunuh 100 orang, masih bisa bertaubat? 🛤️
+
+فَقَاسُوهُ فَوَجَدُوهُ أَدْنَى إِلَى الْأَرْضِ الَّتِي أَرَادَ، فَقَبَضَتْهُ مَلَائِكَةُ الرَّحْمَةِ
+
+"Mereka pun mengukurnya, dan mendapatinya lebih dekat ke negeri yang ia tuju. Maka malaikat rahmat yang mengambil nyawanya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Tidak ada dosa yang terlalu besar untuk ditaubati. Orang yang sungguh-sungguh bertaubat dan meninggalkan lingkungan buruk, Allah rahmati.
+
+Pelajaran:
+✅ Tak ada dosa terlalu besar untuk ditaubati
+✅ Tinggalkan lingkungan yang buruk
+✅ Bertanyalah kepada orang berilmu
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 20
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #kisahhadist #lingkunganbaik #rahmatallah #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Membunuh 100 orang, masih bisa bertaubat? 🛤️
+
+"Mereka pun mengukurnya, dan mendapatinya lebih dekat ke negeri yang ia tuju. Maka malaikat rahmat yang mengambil nyawanya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih)
+
+Tidak ada dosa yang terlalu besar untuk ditaubati. Orang yang sungguh-sungguh bertaubat dan meninggalkan lingkungan buruk, Allah rahmati.
+
+Pelajaran:
+✅ Tak ada dosa terlalu besar untuk ditaubati
+✅ Tinggalkan lingkungan yang buruk
+✅ Bertanyalah kepada orang berilmu
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 20
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #kisahhadist #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Membunuh 100 orang, masih bisa bertaubat? 🛤️
+"Mereka pun mengukurnya, dan mendapatinya lebih dekat ke negeri yang ia tuju. Maka malaikat rahmat yang mengambil nyawanya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 20
+
+✅ Tak ada dosa terlalu besar untuk ditaubati
+✅ Tinggalkan lingkungan yang buruk
+✅ Bertanyalah kepada orang berilmu
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat #kisahhadist #lingkunganbaik #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Membunuh 100 orang, masih bisa bertaubat? 🛤️ #Shorts
+```
+Deskripsi:
+```
+"Mereka pun mengukurnya, dan mendapatinya lebih dekat ke negeri yang ia tuju. Maka malaikat rahmat yang mengambil nyawanya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 20
+
+Tidak ada dosa yang terlalu besar untuk ditaubati. Orang yang sungguh-sungguh bertaubat dan meninggalkan lingkungan buruk, Allah rahmati.
+
+Pelajaran:
+✅ Tak ada dosa terlalu besar untuk ditaubati
+✅ Tinggalkan lingkungan yang buruk
+✅ Bertanyalah kepada orang berilmu
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #taubat #kisahhadist #lingkunganbaik #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Membunuh 100 orang, masih bisa bertaubat? 🛤️
+
+"Mereka pun mengukurnya, dan mendapatinya lebih dekat ke negeri yang ia tuju. Maka malaikat rahmat yang mengambil nyawanya."
+(Abu Sa'id Al-Khudri radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 20
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#taubat
+```

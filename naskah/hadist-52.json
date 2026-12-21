@@ -1,0 +1,83 @@
+{
+ "nomor": 52,
+ "bab_file": 0,
+ "id_dataset": 17,
+ "perawi": "Abu Hurairah radhiyallahu 'anhu",
+ "sumber": "HR. Muslim",
+ "bab_singkat": "Bab Taubat",
+ "terjemah_id": "Dari Abu Hurairah radhiyallahu 'anhu, ia berkata: Rasulullah ﷺ bersabda, \"Barang siapa bertaubat sebelum matahari terbit dari barat, Allah akan menerima taubatnya.\" (HR. Muslim)",
+ "makna": "Selama matahari belum terbit dari barat, pintu taubat masih terbuka. Siapa yang bertaubat sebelum itu, Allah menerima taubatnya.",
+ "sabda_arab": "مَنْ تَابَ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا تَابَ اللَّهُ عَلَيْهِ",
+ "sabda_arti": "\"Barang siapa bertaubat sebelum matahari terbit dari barat, Allah akan menerima taubatnya.\"",
+ "sabda_penutup": "تَابَ اللَّهُ عَلَيْهِ",
+ "pelajaran": [
+  "Taubat ada batas waktunya",
+  "Segera bertaubat",
+  "Allah menerima yang kembali"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "iso_terbit_timur",
+   "latar_per_kalimat": [
+    "iso_terbit_timur",
+    "iso_barat"
+   ],
+   "kalimat": [
+    "Setiap hari, matahari *terbit dari timur.*",
+    "Suatu hari nanti, ia akan *terbit dari barat.*"
+   ],
+   "badge": "HADIST HARI INI"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_nur",
+   "kalimat": [
+    "Abu Hurairah meriwayatkan, *Rasulullah ﷺ* bersabda:"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "iso_barat",
+   "latar_per_kalimat": [
+    "iso_barat",
+    "iso_diterima"
+   ],
+   "kalimat": [
+    "\"Siapa yang bertaubat *sebelum matahari terbit dari barat,*\"",
+    "\"Allah akan *menerima taubatnya.*\""
+   ],
+   "badge": "HR. Muslim",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_terbit_timur",
+   "latar_per_kalimat": [
+    "iso_terbit_timur",
+    "iso_langkah_taubat"
+   ],
+   "kalimat": [
+    "Selama matahari masih terbit dari timur, *kesempatan itu ada.*",
+    "Pagi ini, matahari *masih terbit dari timur.*"
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "iso_barat",
+   "latar_per_kalimat": [
+    "iso_barat",
+    "iso_langkah_taubat",
+    "iso_diterima"
+   ],
+   "kalimat": [
+    "Taubat ada *batas waktunya.*",
+    "Selagi ada kesempatan, *segera bertaubat.*",
+    "Allah *menerima* hamba yang kembali."
+   ],
+   "badge": "Riyadus Shalihin No. 17",
+   "label_kartu": "DARI SATU HADIST"
+  }
+ ]
+}

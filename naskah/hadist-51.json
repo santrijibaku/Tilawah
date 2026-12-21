@@ -1,0 +1,85 @@
+{
+ "nomor": 51,
+ "bab_file": 0,
+ "id_dataset": 16,
+ "perawi": "Abu Musa Al-Asy'ari radhiyallahu 'anhu",
+ "sumber": "HR. Muslim",
+ "bab_singkat": "Bab Taubat",
+ "terjemah_id": "Dari Abu Musa Abdullah bin Qais Al-Asy'ari radhiyallahu 'anhu, dari Nabi ﷺ, beliau bersabda: \"Sesungguhnya Allah Ta'ala membentangkan tangan-Nya pada malam hari agar orang yang berbuat dosa di siang hari bertaubat, dan membentangkan tangan-Nya pada siang hari agar orang yang berbuat dosa di malam hari bertaubat, sampai matahari terbit dari barat.\" (HR. Muslim)",
+ "makna": "Allah selalu membuka kesempatan taubat, siang dan malam, sampai datang tanda besar: matahari terbit dari barat.",
+ "sabda_arab": "إِنَّ اللَّهَ تَعَالَى يَبْسُطُ يَدَهُ بِاللَّيْلِ لِيَتُوبَ مُسِيءُ النَّهَارِ، وَيَبْسُطُ يَدَهُ بِالنَّهَارِ لِيَتُوبَ مُسِيءُ اللَّيْلِ، حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا",
+ "sabda_arti": "\"Sesungguhnya Allah Ta'ala membentangkan tangan-Nya pada malam hari agar pendosa di siang hari bertaubat, dan membentangkan tangan-Nya pada siang hari agar pendosa di malam hari bertaubat, sampai matahari terbit dari barat.\"",
+ "sabda_penutup": "حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا",
+ "pelajaran": [
+  "Allah selalu menerima taubat",
+  "Jangan menunda taubat",
+  "Ada batas waktunya"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "iso_siang",
+   "latar_per_kalimat": [
+    "iso_siang",
+    "iso_malam_taubat"
+   ],
+   "kalimat": [
+    "Berbuat dosa di *siang hari*?",
+    "Allah masih menerima taubatmu *malam ini.*"
+   ],
+   "badge": "HADIST HARI INI"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_nur",
+   "kalimat": [
+    "Abu Musa Al-Asy'ari meriwayatkan, *Rasulullah ﷺ* bersabda:"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "iso_malam_taubat",
+   "latar_per_kalimat": [
+    "iso_malam_taubat",
+    "iso_siang_taubat",
+    "iso_barat"
+   ],
+   "kalimat": [
+    "\"Allah *membentangkan tangan-Nya* di malam hari, agar pendosa siang bertaubat,\"",
+    "\"dan di siang hari, agar pendosa malam *bertaubat,*\"",
+    "\"sampai matahari *terbit dari barat.*\""
+   ],
+   "badge": "HR. Muslim",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_siklus",
+   "latar_per_kalimat": [
+    "iso_siklus",
+    "iso_barat"
+   ],
+   "kalimat": [
+    "Siang dan malam, *pintu taubat* selalu terbuka.",
+    "Sampai datang tanda besar: matahari *terbit dari barat.*"
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "iso_malam_taubat",
+   "latar_per_kalimat": [
+    "iso_malam_taubat",
+    "iso_siklus",
+    "iso_barat"
+   ],
+   "kalimat": [
+    "Allah selalu *menerima taubat.*",
+    "Jangan *menunda* taubat.",
+    "Ada batas waktunya: *matahari terbit dari barat.*"
+   ],
+   "badge": "Riyadus Shalihin No. 16",
+   "label_kartu": "DARI SATU HADIST"
+  }
+ ]
+}

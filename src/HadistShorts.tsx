@@ -1083,8 +1083,9 @@ const PemandanganDirham: React.FC<{durasi: number; redup?: boolean}> = ({durasi,
 
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   const iso = React.useContext(IsoCtx);
-  if (iso && latar && PETA_ISO_45[latar]) {
-    const el = latarIso(PETA_ISO_45[latar], durasi);
+  const namaIso = latar?.startsWith('iso_') ? latar : iso && latar ? PETA_ISO_45[latar] : undefined;
+  if (namaIso) {
+    const el = latarIso(namaIso, durasi);
     if (el) return <AbsoluteFill>{el}{redup && <AbsoluteFill style={{background: '#1A140F', opacity: 0.35}} />}</AbsoluteFill>;
   }
   switch (latar) {

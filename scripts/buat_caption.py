@@ -57,6 +57,11 @@ TOPIK = {
     48: ("Rasulullah ﷺ beristighfar lebih dari 70 kali sehari 📿", ["istighfar", "taubat", "astaghfirullah", "dzikir"]),
     49: ("\"Wahai manusia, bertaubatlah!\" Nabi ﷺ sendiri 100x sehari 🤲", ["taubat", "istighfar", "taubatnasuha", "dzikir"]),
     50: ("Allah lebih gembira dengan taubatmu daripada orang ini 🐪", ["taubat", "rahmatallah", "janganputusasa", "kisahhadist"]),
+    51: ("Dosa siang, taubat malam. Dosa malam, taubat siang 🌙", ["taubat", "pintutaubat", "rahmatallah", "tandakiamat"]),
+    52: ("Selama matahari masih terbit dari timur, kesempatan itu ada 🌅", ["taubat", "tandakiamat", "segerabertaubat", "pintutaubat"]),
+    53: ("Kapan pintu taubat tertutup untuk seseorang? ⏳", ["taubat", "ajal", "sakaratulmaut", "janganmenunda"]),
+    54: ("Ada pintu taubat di barat, lebarnya 70 tahun perjalanan 🚪", ["taubat", "pintutaubat", "cintaorangsaleh", "menuntutilmu"]),
+    55: ("Membunuh 100 orang, masih bisa bertaubat? 🛤️", ["taubat", "kisahhadist", "lingkunganbaik", "rahmatallah"]),
 }
 UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
         "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]

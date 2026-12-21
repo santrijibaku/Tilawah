@@ -1,0 +1,83 @@
+{
+ "nomor": 53,
+ "bab_file": 0,
+ "id_dataset": 18,
+ "perawi": "Abdullah bin Umar radhiyallahu 'anhuma",
+ "sumber": "HR. Tirmidzi (hasan)",
+ "bab_singkat": "Bab Taubat",
+ "terjemah_id": "Dari Abu Abdurrahman Abdullah bin Umar bin Al-Khaththab radhiyallahu 'anhuma, dari Nabi ﷺ, beliau bersabda: \"Sesungguhnya Allah 'Azza wa Jalla menerima taubat seorang hamba selama nyawanya belum sampai di tenggorokan.\" (HR. Tirmidzi, ia berkata: hadist hasan)",
+ "makna": "Taubat diterima selama nyawa belum sampai di tenggorokan. Karena tak ada yang tahu kapan ajal datang, jangan menunda taubat.",
+ "sabda_arab": "إِنَّ اللَّهَ عَزَّ وَجَلَّ يَقْبَلُ تَوْبَةَ الْعَبْدِ مَا لَمْ يُغَرْغِرْ",
+ "sabda_arti": "\"Sesungguhnya Allah 'Azza wa Jalla menerima taubat seorang hamba selama nyawanya belum sampai di tenggorokan.\"",
+ "sabda_penutup": "مَا لَمْ يُغَرْغِرْ",
+ "pelajaran": [
+  "Jangan menunda taubat",
+  "Ajal tidak memberi kabar",
+  "Bertaubat selagi sehat"
+ ],
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "latar": "iso_jalan_hidup",
+   "latar_per_kalimat": [
+    "iso_jalan_hidup",
+    "iso_pintu_taubat"
+   ],
+   "kalimat": [
+    "Kapan pintu taubat *tertutup* untuk seseorang?",
+    "Jawabannya ada di *satu hadist pendek* ini."
+   ],
+   "badge": "HADIST HARI INI"
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_nur",
+   "kalimat": [
+    "Abdullah bin Umar meriwayatkan, *Rasulullah ﷺ* bersabda:"
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "latar": "iso_pintu_taubat",
+   "latar_per_kalimat": [
+    "iso_pintu_taubat",
+    "iso_ujung_hidup"
+   ],
+   "kalimat": [
+    "\"Allah *menerima taubat* seorang hamba,\"",
+    "\"selama nyawanya *belum sampai di tenggorokan.*\""
+   ],
+   "badge": "HR. Tirmidzi",
+   "label_kartu": "SABDA RASULULLAH ﷺ",
+   "sisip": 0
+  },
+  {
+   "jenis": "ilustrasi",
+   "latar": "iso_jalan_hidup",
+   "latar_per_kalimat": [
+    "iso_jalan_hidup",
+    "iso_ujung_hidup"
+   ],
+   "kalimat": [
+    "Selama masih bernapas, *pintu itu terbuka.*",
+    "Tapi tak ada yang tahu, *kapan napas terakhirnya.*"
+   ]
+  },
+  {
+   "jenis": "pelajaran",
+   "latar": "iso_langkah_taubat",
+   "latar_per_kalimat": [
+    "iso_langkah_taubat",
+    "iso_ujung_hidup",
+    "iso_pintu_taubat"
+   ],
+   "kalimat": [
+    "Jangan *menunda* taubat.",
+    "Ajal datang *tanpa kabar.*",
+    "Bertaubatlah *selagi sehat.*"
+   ],
+   "badge": "Riyadus Shalihin No. 18",
+   "label_kartu": "DARI SATU HADIST"
+  }
+ ]
+}

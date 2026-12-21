@@ -9198,6 +9198,1065 @@
       },
       "naskah_perlu_diperiksa": true,
       "bab_singkat": "Bab Taubat"
+    },
+    {
+      "nomor": 51,
+      "id_dataset": 16,
+      "nomor_kitab": 16,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abu Musa Al-Asy'ari radhiyallahu 'anhu",
+      "perawi_en": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن أبي موسى عبد الله بن قيس الأشعرى رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\n\"‏ إن الله تعالى يبسط يده بالليل ليتوب مسيء النهار، ويبسط يده بالنهار ليتوب مسيء الليل حتى تطلع الشمس من مغربها‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "The Prophet (ﷺ) said: \"Allah, the Exalted, will continue to stretch out His Hand in the night so that the sinners of the day may repent, and continue to stretch His Hand in the daytime so that the sinners of the night may repent, until the sun rises from the west\"..",
+      "terjemah_id": "Dari Abu Musa Abdullah bin Qais Al-Asy'ari radhiyallahu 'anhu, dari Nabi ﷺ, beliau bersabda: \"Sesungguhnya Allah Ta'ala membentangkan tangan-Nya pada malam hari agar orang yang berbuat dosa di siang hari bertaubat, dan membentangkan tangan-Nya pada siang hari agar orang yang berbuat dosa di malam hari bertaubat, sampai matahari terbit dari barat.\" (HR. Muslim)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Allah selalu membuka kesempatan taubat, siang dan malam, sampai datang tanda besar: matahari terbit dari barat.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "إِنَّ اللَّهَ تَعَالَى يَبْسُطُ يَدَهُ بِاللَّيْلِ لِيَتُوبَ مُسِيءُ النَّهَارِ، وَيَبْسُطُ يَدَهُ بِالنَّهَارِ لِيَتُوبَ مُسِيءُ اللَّيْلِ، حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا",
+      "sabda_arti": "\"Sesungguhnya Allah Ta'ala membentangkan tangan-Nya pada malam hari agar pendosa di siang hari bertaubat, dan membentangkan tangan-Nya pada siang hari agar pendosa di malam hari bertaubat, sampai matahari terbit dari barat.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا",
+      "pelajaran": [
+        "Allah selalu menerima taubat",
+        "Jangan menunda taubat",
+        "Ada batas waktunya"
+      ],
+      "video": {
+        "durasi": 62.46,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.7,
+            "latar": "iso_siang",
+            "latar_per_kalimat": [
+              "iso_siang",
+              "iso_malam_taubat"
+            ],
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 6.7,
+            "selesai": 12.819,
+            "latar": "iso_nur"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 12.819,
+            "selesai": 38.8,
+            "latar": "iso_malam_taubat",
+            "latar_per_kalimat": [
+              "iso_malam_taubat",
+              "iso_siang_taubat",
+              "iso_barat"
+            ],
+            "badge": "HR. Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 38.8,
+            "selesai": 47.89,
+            "latar": "iso_siklus",
+            "latar_per_kalimat": [
+              "iso_siklus",
+              "iso_barat"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 47.89,
+            "selesai": 56.77,
+            "latar": "iso_malam_taubat",
+            "latar_per_kalimat": [
+              "iso_malam_taubat",
+              "iso_siklus",
+              "iso_barat"
+            ],
+            "badge": "Riyadus Shalihin No. 16",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 56.77,
+            "selesai": 62.46,
+            "latar": "iso_malam_taubat",
+            "follow_mulai": 58.24
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 2.98,
+            "isi": "Berbuat dosa di *siang hari*?",
+            "lama_ucap": 1.56
+          },
+          {
+            "mulai": 2.98,
+            "selesai": 6.7,
+            "isi": "Allah masih menerima taubatmu *malam ini.*",
+            "lama_ucap": 2.36
+          },
+          {
+            "mulai": 6.7,
+            "selesai": 26.2,
+            "isi": "Abu Musa Al-Asy'ari meriwayatkan, *Rasulullah ﷺ* bersabda:",
+            "lama_ucap": 5.28
+          },
+          {
+            "mulai": 12.82,
+            "selesai": 26.2,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 26.2,
+            "selesai": 31.76,
+            "isi": "\"Allah *membentangkan tangan-Nya* di malam hari, agar pendosa siang bertaubat,\"",
+            "lama_ucap": 4.76
+          },
+          {
+            "mulai": 31.76,
+            "selesai": 35.51,
+            "isi": "\"dan di siang hari, agar pendosa malam *bertaubat,*\"",
+            "lama_ucap": 3.12
+          },
+          {
+            "mulai": 35.51,
+            "selesai": 38.8,
+            "isi": "\"sampai matahari *terbit dari barat.*\"",
+            "lama_ucap": 2.25
+          },
+          {
+            "mulai": 38.8,
+            "selesai": 43.03,
+            "isi": "Siang dan malam, *pintu taubat* selalu terbuka.",
+            "lama_ucap": 3.28
+          },
+          {
+            "mulai": 43.03,
+            "selesai": 47.89,
+            "isi": "Sampai datang tanda besar: matahari *terbit dari barat.*",
+            "lama_ucap": 3.85
+          },
+          {
+            "mulai": 47.89,
+            "selesai": 50.32,
+            "isi": "Allah selalu *menerima taubat.*",
+            "lama_ucap": 1.87
+          },
+          {
+            "mulai": 50.32,
+            "selesai": 52.53,
+            "isi": "Jangan *menunda* taubat.",
+            "lama_ucap": 1.44
+          },
+          {
+            "mulai": 52.53,
+            "selesai": 56.77,
+            "isi": "Ada batas waktunya: *matahari terbit dari barat.*",
+            "lama_ucap": 3.31
+          },
+          {
+            "mulai": 56.77,
+            "selesai": 58.24,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.91
+          },
+          {
+            "mulai": 58.24,
+            "selesai": 62.46,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-51-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 13.17,
+          "selesai": 25.65,
+          "kata": [
+            13.25,
+            13.57,
+            14.13,
+            14.93,
+            15.49,
+            16.05,
+            16.85,
+            17.41,
+            17.97,
+            19.09,
+            19.73,
+            20.25,
+            21.05,
+            21.57,
+            22.13,
+            23.09,
+            23.49,
+            23.97,
+            24.45,
+            24.89
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Taubat"
+    },
+    {
+      "nomor": 52,
+      "id_dataset": 17,
+      "nomor_kitab": 17,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abu Hurairah radhiyallahu 'anhu",
+      "perawi_en": "Abu Hurairah (May Allah be pleased with him) narrated:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\n\"‏ من تاب قبل أن تطلع الشمس من مغربها تاب الله عليه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "Messenger of Allah (ﷺ) said, \"He who repents before the sun rises from the west, Allah will forgive him\"..",
+      "terjemah_id": "Dari Abu Hurairah radhiyallahu 'anhu, ia berkata: Rasulullah ﷺ bersabda, \"Barang siapa bertaubat sebelum matahari terbit dari barat, Allah akan menerima taubatnya.\" (HR. Muslim)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Selama matahari belum terbit dari barat, pintu taubat masih terbuka. Siapa yang bertaubat sebelum itu, Allah menerima taubatnya.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "مَنْ تَابَ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا تَابَ اللَّهُ عَلَيْهِ",
+      "sabda_arti": "\"Barang siapa bertaubat sebelum matahari terbit dari barat, Allah akan menerima taubatnya.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "تَابَ اللَّهُ عَلَيْهِ",
+      "pelajaran": [
+        "Taubat ada batas waktunya",
+        "Segera bertaubat",
+        "Allah menerima yang kembali"
+      ],
+      "video": {
+        "durasi": 53.51,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 8.62,
+            "latar": "iso_terbit_timur",
+            "latar_per_kalimat": [
+              "iso_terbit_timur",
+              "iso_barat"
+            ],
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 8.62,
+            "selesai": 14.62,
+            "latar": "iso_nur"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 14.62,
+            "selesai": 29.93,
+            "latar": "iso_barat",
+            "latar_per_kalimat": [
+              "iso_barat",
+              "iso_diterima"
+            ],
+            "badge": "HR. Muslim",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 29.93,
+            "selesai": 38.57,
+            "latar": "iso_terbit_timur",
+            "latar_per_kalimat": [
+              "iso_terbit_timur",
+              "iso_langkah_taubat"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 38.57,
+            "selesai": 47.61,
+            "latar": "iso_barat",
+            "latar_per_kalimat": [
+              "iso_barat",
+              "iso_langkah_taubat",
+              "iso_diterima"
+            ],
+            "badge": "Riyadus Shalihin No. 17",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 47.61,
+            "selesai": 53.51,
+            "latar": "iso_barat",
+            "follow_mulai": 49.37
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.3,
+            "isi": "Setiap hari, matahari *terbit dari timur.*",
+            "lama_ucap": 3.0
+          },
+          {
+            "mulai": 4.3,
+            "selesai": 8.62,
+            "isi": "Suatu hari nanti, ia akan *terbit dari barat.*",
+            "lama_ucap": 3.16
+          },
+          {
+            "mulai": 8.62,
+            "selesai": 14.62,
+            "isi": "Abu Hurairah meriwayatkan, *Rasulullah ﷺ* bersabda:",
+            "lama_ucap": 5.04
+          },
+          {
+            "mulai": 14.62,
+            "selesai": 22.41,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 22.41,
+            "selesai": 26.49,
+            "isi": "\"Siapa yang bertaubat *sebelum matahari terbit dari barat,*\"",
+            "lama_ucap": 3.28
+          },
+          {
+            "mulai": 26.49,
+            "selesai": 29.93,
+            "isi": "\"Allah akan *menerima taubatnya.*\"",
+            "lama_ucap": 2.35
+          },
+          {
+            "mulai": 29.93,
+            "selesai": 34.65,
+            "isi": "Selama matahari masih terbit dari timur, *kesempatan itu ada.*",
+            "lama_ucap": 4.16
+          },
+          {
+            "mulai": 34.65,
+            "selesai": 38.57,
+            "isi": "Pagi ini, matahari *masih terbit dari timur.*",
+            "lama_ucap": 3.36
+          },
+          {
+            "mulai": 38.57,
+            "selesai": 41.29,
+            "isi": "Taubat ada *batas waktunya.*",
+            "lama_ucap": 2.28
+          },
+          {
+            "mulai": 41.29,
+            "selesai": 44.57,
+            "isi": "Selagi ada kesempatan, *segera bertaubat.*",
+            "lama_ucap": 2.92
+          },
+          {
+            "mulai": 44.57,
+            "selesai": 47.61,
+            "isi": "Allah *menerima* hamba yang kembali.",
+            "lama_ucap": 2.48
+          },
+          {
+            "mulai": 47.61,
+            "selesai": 49.37,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.15
+          },
+          {
+            "mulai": 49.37,
+            "selesai": 53.51,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.24
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-52-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 15.01,
+          "selesai": 21.89,
+          "kata": [
+            15.25,
+            15.65,
+            16.21,
+            16.69,
+            17.01,
+            17.65,
+            18.29,
+            18.53,
+            19.89,
+            20.37,
+            20.93
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Taubat"
+    },
+    {
+      "nomor": 53,
+      "id_dataset": 18,
+      "nomor_kitab": 18,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abdullah bin Umar radhiyallahu 'anhuma",
+      "perawi_en": "'Abdullah bin 'Umar bin Al-Khattab (May Allah be pleased with them) reported that:",
+      "sumber": "HR. Tirmidzi (hasan)",
+      "arab": "وعن أبي عبد الرحمن عبد الله بن عمر بن الخطاب رضي الله عنهما عن النبي صلى الله عليه وسلم قال‏:‏ ‏\n\"‏ إن الله عز وجل يقبل توبة العبد ما لم يغرغر‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+      "terjemah_en": "The Prophet (ﷺ) said, \"Allah accepts a slave's repentance as long as the latter is not on his death bed (that is, before the soul of the dying person reaches the throat)\"..",
+      "terjemah_id": "Dari Abu Abdurrahman Abdullah bin Umar bin Al-Khaththab radhiyallahu 'anhuma, dari Nabi ﷺ, beliau bersabda: \"Sesungguhnya Allah 'Azza wa Jalla menerima taubat seorang hamba selama nyawanya belum sampai di tenggorokan.\" (HR. Tirmidzi, ia berkata: hadist hasan)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Taubat diterima selama nyawa belum sampai di tenggorokan. Karena tak ada yang tahu kapan ajal datang, jangan menunda taubat.",
+      "kisah": {
+        "ada": false,
+        "catatan": "Dalam riwayat ini tidak disebutkan kejadian khusus yang menjadi sebab hadist ini disabdakan. Jangan dikarang. Isi hanya jika ada sumber yang jelas (kitab syarah / asbabul wurud)."
+      },
+      "sabda_arab": "إِنَّ اللَّهَ عَزَّ وَجَلَّ يَقْبَلُ تَوْبَةَ الْعَبْدِ مَا لَمْ يُغَرْغِرْ",
+      "sabda_arti": "\"Sesungguhnya Allah 'Azza wa Jalla menerima taubat seorang hamba selama nyawanya belum sampai di tenggorokan.\"",
+      "sabda_sumber": "HR. Tirmidzi (hasan)",
+      "sabda_penutup": "مَا لَمْ يُغَرْغِرْ",
+      "pelajaran": [
+        "Jangan menunda taubat",
+        "Ajal tidak memberi kabar",
+        "Bertaubat selagi sehat"
+      ],
+      "video": {
+        "durasi": 48.86,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 7.74,
+            "latar": "iso_jalan_hidup",
+            "latar_per_kalimat": [
+              "iso_jalan_hidup",
+              "iso_pintu_taubat"
+            ],
+            "badge": "HADIST HARI INI"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 7.74,
+            "selesai": 14.219000000000001,
+            "latar": "iso_nur"
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 14.219000000000001,
+            "selesai": 27.41,
+            "latar": "iso_pintu_taubat",
+            "latar_per_kalimat": [
+              "iso_pintu_taubat",
+              "iso_ujung_hidup"
+            ],
+            "badge": "HR. Tirmidzi",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 27.41,
+            "selesai": 35.36,
+            "latar": "iso_jalan_hidup",
+            "latar_per_kalimat": [
+              "iso_jalan_hidup",
+              "iso_ujung_hidup"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 35.36,
+            "selesai": 43.17,
+            "latar": "iso_langkah_taubat",
+            "latar_per_kalimat": [
+              "iso_langkah_taubat",
+              "iso_ujung_hidup",
+              "iso_pintu_taubat"
+            ],
+            "badge": "Riyadus Shalihin No. 18",
+            "label_kartu": "DARI SATU HADIST"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 43.17,
+            "selesai": 48.86,
+            "latar": "iso_langkah_taubat",
+            "follow_mulai": 44.78
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.74,
+            "isi": "Kapan pintu taubat *tertutup* untuk seseorang?",
+            "lama_ucap": 2.48
+          },
+          {
+            "mulai": 3.74,
+            "selesai": 7.74,
+            "isi": "Jawabannya ada di *satu hadist pendek* ini.",
+            "lama_ucap": 2.68
+          },
+          {
+            "mulai": 7.74,
+            "selesai": 20.24,
+            "isi": "Abdullah bin Umar meriwayatkan, *Rasulullah ﷺ* bersabda:",
+            "lama_ucap": 5.36
+          },
+          {
+            "mulai": 14.22,
+            "selesai": 20.24,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 20.24,
+            "selesai": 23.38,
+            "isi": "\"Allah *menerima taubat* seorang hamba,\"",
+            "lama_ucap": 2.16
+          },
+          {
+            "mulai": 23.38,
+            "selesai": 27.41,
+            "isi": "\"selama nyawanya *belum sampai di tenggorokan.*\"",
+            "lama_ucap": 2.62
+          },
+          {
+            "mulai": 27.41,
+            "selesai": 31.19,
+            "isi": "Selama masih bernapas, *pintu itu terbuka.*",
+            "lama_ucap": 2.67
+          },
+          {
+            "mulai": 31.19,
+            "selesai": 35.36,
+            "isi": "Tapi tak ada yang tahu, *kapan napas terakhirnya.*",
+            "lama_ucap": 3.33
+          },
+          {
+            "mulai": 35.36,
+            "selesai": 37.58,
+            "isi": "Jangan *menunda* taubat.",
+            "lama_ucap": 1.28
+          },
+          {
+            "mulai": 37.58,
+            "selesai": 40.42,
+            "isi": "Ajal datang *tanpa kabar.*",
+            "lama_ucap": 1.86
+          },
+          {
+            "mulai": 40.42,
+            "selesai": 43.17,
+            "isi": "Bertaubatlah *selagi sehat.*",
+            "lama_ucap": 1.58
+          },
+          {
+            "mulai": 43.17,
+            "selesai": 44.78,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.15
+          },
+          {
+            "mulai": 44.78,
+            "selesai": 48.86,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.18
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-53-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 14.57,
+          "selesai": 19.69,
+          "kata": [
+            14.65,
+            14.97,
+            15.53,
+            15.93,
+            16.49,
+            16.97,
+            17.53,
+            18.17,
+            18.49,
+            18.81
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Taubat"
+    },
+    {
+      "nomor": 54,
+      "id_dataset": 19,
+      "nomor_kitab": 19,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Zirr bin Hubaisy, dari Shafwan bin 'Assal radhiyallahu 'anhu",
+      "perawi_en": "Zirr bin Hubaish reported:",
+      "sumber": "HR. Tirmidzi (hasan shahih)",
+      "arab": "وعن زر بن حبيش قال‏:‏ أتيت صفوان بن عسال رضي الله عنه أسأله عن المسح على الخفين فقال‏:‏ ما جاء بك يازر‏؟‏ فقلت‏:‏ ابتغاء العلم، فقال‏:‏ إن الملائكة تضع أجنحتها لطالب العلم رضي بما يطلب، فقلت‏:‏ من أصحاب النبي صلى الله عليه وسلم ، فجئت أسألك‏:‏ هل سمعته يذكر في  ذلك شيئاً‏؟‏ قال‏:‏ نعم، كان يأمرنا إذا كنا سفراً- أو مسافرين- أن لا ننزع خفافناً ثلاثة أيام ولياليهن إلا من جنابة، ولكن من غائط وبول ونوم‏.‏ فقلت‏:‏ سفر، فبينا نحن عنده إذ ناداه أعرابى بصوت له جهورى‏:‏ يا محمد، فأجابه رسول الله صلى الله عليه وسلم نحواً من صوته‏:‏ ‏\"‏هاؤم‏\"‏ فقلت له‏:‏ ويحك اغضض من صوتك فإنك عند النبي صلى الله عليه وسلم ، وقد نهيت عن هذا‏!‏ فقال‏:‏ والله لا أغضض‏.‏ قال الأعرابى‏:‏ المرء يحب القوم ولما يلحق بهم‏؟‏ قال النبي صلى الله عليه وسلم‏:‏ ‏\"‏ المرء مع من أحب يوم القيامة‏\"‏ فما زال يحدثنا حتى ذكر باباً من المغرب مسيرة عرضه أو يسير الراكب في  عرضه أربعين أو سبعين عاماً‏.‏ قال سفيان أحد الرواة قبل الشام خلقه الله تعالى يوم خلق السماوات والأرض مفتوحاً للتوبة لا يغلق حتى تطلع الشمس منه‏\"‏ ‏(‏‏(‏رواه الترمذي وغيره وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+      "terjemah_en": "I went to Safwan bin 'Assal (May Allah be pleased with him) to inquire about wiping with wet hands over light boots while performing Wudu'. He asked me, \"What brings you here, Zirr?\" I answered: \"Search for knowledge\". He said, \"Angels spread their wings for the seeker of knowledge out of joy for what he seeks\". I told him, \"I have some doubts in my mind regarding wiping of wet hands over light boots in the course of performing Wudu' after defecation or urinating. Now since you are one of the Companions of the Prophet (ﷺ), I have come to ask you whether you heard any saying of the Prophet (ﷺ) concerning it?\". He replied in the affirmative and said, \"He (ﷺ) instructed us that during a journey we need not take off our light boots for washing the feet up to three days and nights, except in case of major impurity (after sexual intercourse). In other cases such as sleeping, relieving oneself or urinating, the wiping of wet hands over light boots will suffice.\" I, then, questioned him, \"Did you hear him say anything about love and affection?\" He replied, \"We accompanied the Messenger of Allah (ﷺ) in a journey when a bedouin called out in a loud voice, 'O Muhammad.' The Messenger of Allah (ﷺ) replied him in the same tone, 'Here I am.' I said to him (the bedouin), 'Woe to you, lower your voice in his presence, because you are not allowed to do so.' He said, 'By Allah! I will not lower my voice,' and then addressing the Prophet (ﷺ) he said, 'What about a person who loves people but has not found himself in their company.' Messenger of Allah (ﷺ) replied, 'On the Day of Resurrection, a person will be in the company of those whom he loves.' The Messenger of Allah then kept on talking to us and in the course of his talk, he mentioned a gateway in the heaven, the width of which could be crossed by a rider in forty or seventy years\".Sufyan, one of the narrators of this tradition, said: \"This gateway is in the direction of Syria. Allah created it on the day He created the heavens and the earth. It is open for repentance and will not be shut until the sun rises from that direction (i.e., the West) (on Doomsday)\".",
+      "terjemah_id": "Dari Zirr bin Hubaisy, ia berkata: Aku mendatangi Shafwan bin 'Assal radhiyallahu 'anhu untuk bertanya tentang mengusap khuf... Shafwan berkata: Kami pernah dalam perjalanan bersama Rasulullah ﷺ. Tiba-tiba seorang badui memanggil beliau dengan suara keras: \"Wahai Muhammad!\" ... Badui itu bertanya: \"Seseorang mencintai suatu kaum, tetapi belum bisa menyusul mereka?\" Nabi ﷺ bersabda: \"Seseorang akan bersama orang yang dicintainya pada hari kiamat.\" Beliau terus berbicara kepada kami hingga menyebut sebuah pintu di arah barat, yang lebarnya ditempuh oleh penunggang selama empat puluh atau tujuh puluh tahun. Sufyan (salah satu perawi) berkata: di arah Syam. Allah menciptakannya pada hari Dia menciptakan langit dan bumi, terbuka untuk taubat, tidak akan ditutup sampai matahari terbit darinya. (HR. Tirmidzi dan lainnya, ia berkata: hadist hasan shahih)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Seseorang akan bersama orang yang dicintainya. Dan pintu taubat terbuka sangat lebar, sampai matahari terbit dari barat.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Diringkas dari teks hadist: bagian tanya-jawab mengusap khuf tidak dibacakan. Keterangan 'arah Syam' dan 'tidak ditutup sampai matahari terbit darinya' adalah ucapan Sufyan (perawi), disebut sebagai 'disebutkan dalam riwayat ini'. Rasulullah ﷺ hanya sebagai cahaya. Pintu digambarkan simbolik (cahaya), tanpa malaikat."
+      },
+      "sabda_arab": "الْمَرْءُ مَعَ مَنْ أَحَبَّ يَوْمَ الْقِيَامَةِ",
+      "sabda_arti": "\"Seseorang akan bersama orang yang dicintainya pada hari kiamat.\"",
+      "sabda_sumber": "HR. Tirmidzi (hasan shahih)",
+      "sabda_penutup": "مَعَ مَنْ أَحَبَّ",
+      "pelajaran": [
+        "Cintai orang-orang saleh",
+        "Pintu taubat masih terbuka lebar",
+        "Datangi ilmu, carilah guru"
+      ],
+      "video": {
+        "durasi": 77.12,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.21,
+            "latar": "iso_pintu_barat",
+            "latar_per_kalimat": [
+              "iso_pintu_barat",
+              "iso_pintu_barat_ukur"
+            ],
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 9.21,
+            "selesai": 31.92,
+            "latar": "iso_zirr_datang",
+            "latar_per_kalimat": [
+              "iso_zirr_datang",
+              "iso_kafilah",
+              "iso_badui",
+              "iso_badui"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 31.92,
+            "selesai": 45.71,
+            "latar": "iso_kafilah_nur",
+            "latar_per_kalimat": [
+              "iso_kafilah_nur",
+              "iso_bersama"
+            ],
+            "badge": "HR. Tirmidzi",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 45.71,
+            "selesai": 62.71,
+            "latar": "iso_pintu_barat",
+            "latar_per_kalimat": [
+              "iso_pintu_barat",
+              "iso_pintu_barat_ukur",
+              "iso_siklus"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 62.71,
+            "selesai": 71.19,
+            "latar": "iso_bersama",
+            "latar_per_kalimat": [
+              "iso_bersama",
+              "iso_pintu_barat",
+              "iso_zirr_datang"
+            ],
+            "badge": "Riyadus Shalihin No. 19",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 71.19,
+            "selesai": 77.12,
+            "latar": "iso_bersama",
+            "follow_mulai": 72.97
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.6,
+            "isi": "Ada sebuah *pintu taubat* di arah barat.",
+            "lama_ucap": 2.25
+          },
+          {
+            "mulai": 3.6,
+            "selesai": 9.21,
+            "isi": "Lebarnya, *empat puluh atau tujuh puluh tahun* perjalanan.",
+            "lama_ucap": 4.87
+          },
+          {
+            "mulai": 9.21,
+            "selesai": 14.72,
+            "isi": "Zirr bin Hubaisy mendatangi sahabat Shafwan bin 'Assal untuk *menuntut ilmu.*",
+            "lama_ucap": 4.38
+          },
+          {
+            "mulai": 14.72,
+            "selesai": 21.71,
+            "isi": "Shafwan bercerita: kami pernah *dalam perjalanan* bersama Rasulullah ﷺ.",
+            "lama_ucap": 5.96
+          },
+          {
+            "mulai": 21.71,
+            "selesai": 25.45,
+            "isi": "Seorang badui memanggil beliau dengan *suara keras.*",
+            "lama_ucap": 2.74
+          },
+          {
+            "mulai": 25.45,
+            "selesai": 31.92,
+            "isi": "Ia bertanya: bagaimana orang yang mencintai suatu kaum, tapi *belum bisa menyusul* mereka?",
+            "lama_ucap": 5.31
+          },
+          {
+            "mulai": 31.92,
+            "selesai": 35.74,
+            "isi": "Rasulullah ﷺ *menjawab:*",
+            "lama_ucap": 3.26
+          },
+          {
+            "mulai": 35.74,
+            "selesai": 40.9,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 40.9,
+            "selesai": 45.71,
+            "isi": "\"Seseorang akan bersama *orang yang dicintainya* pada hari kiamat.\"",
+            "lama_ucap": 3.74
+          },
+          {
+            "mulai": 45.71,
+            "selesai": 51.44,
+            "isi": "Lalu beliau ﷺ menyebut *sebuah pintu* di arah barat.",
+            "lama_ucap": 4.87
+          },
+          {
+            "mulai": 51.44,
+            "selesai": 56.52,
+            "isi": "Lebarnya ditempuh penunggang *empat puluh atau tujuh puluh tahun.*",
+            "lama_ucap": 4.08
+          },
+          {
+            "mulai": 56.52,
+            "selesai": 62.71,
+            "isi": "Disebutkan, pintu itu *terbuka untuk taubat*, sampai matahari terbit darinya.",
+            "lama_ucap": 5.01
+          },
+          {
+            "mulai": 62.71,
+            "selesai": 65.21,
+            "isi": "Cintai orang-orang *saleh.*",
+            "lama_ucap": 1.56
+          },
+          {
+            "mulai": 65.21,
+            "selesai": 68.14,
+            "isi": "Pintu taubat *masih terbuka lebar.*",
+            "lama_ucap": 2.15
+          },
+          {
+            "mulai": 68.14,
+            "selesai": 71.19,
+            "isi": "Datangi ilmu, *carilah guru.*",
+            "lama_ucap": 2.15
+          },
+          {
+            "mulai": 71.19,
+            "selesai": 72.97,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.13
+          },
+          {
+            "mulai": 72.97,
+            "selesai": 77.12,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.25
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-54-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 36.14,
+          "selesai": 40.3,
+          "kata": [
+            36.3,
+            37.22,
+            37.54,
+            37.86,
+            38.54,
+            39.02
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Taubat"
+    },
+    {
+      "nomor": 55,
+      "id_dataset": 20,
+      "nomor_kitab": 20,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Abu Sa'id Al-Khudri radhiyallahu 'anhu",
+      "perawi_en": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي سعيد سعد بن مالك بن سنان الخدري رضي الله عنه أن نبي الله صلى الله عليه وسلم قال‏:‏ ‏\n\"‏ كان فيمن كان قبلكم رجل قتل تسعة وتسعين نفساً، فسأل عن أعلم أهل الأرض، فدل على راهب، فأتاه فقال‏:‏ إنه قتل تسعه وتسعين نفساً، فهل له من توبة‏؟‏ فقال‏:‏ لا، فقتله فكمل به مائةً، ثم سأل عن أعلم أهل الأرض، فدل على رجل عالم فقال‏:‏ إنه قتل مائة نفس فهل له من توبة‏؟‏ فقال‏:‏ نعم، ومن يحول بينه وبين التوبة‏؟‏ انطلق إلى أرض كذا وكذا، فإن بها أناساً يعبدون الله تعالى فاعبد الله معهم، ولا ترجع إلى أرضك فإنها أرض سوءٍ، فانطلق حتى إذا نصف الطريق أتاه الموت، فاختصمت فيه ملائكة الرحمة وملائكة العذاب‏.‏ فقالت ملائكة الرحمة‏:‏ جاء تائبا مقبلا بقلبه إلى الله تعالى، وقالت ملائكة العذاب‏:‏ إنه لم يعمل خيرا قط، فأتاهم ملك في صورة آدمي فجعلوه بينهم- أي حكماً- فقال‏:‏ قيسوا ما بين الأرضين فإلى أيتهما كان أدنى فهو له، فقاسوا فوجدوه أدنى إلى الأرض التي أراد، فقبضته ملائكة الرحمة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+      "terjemah_en": "Prophet of Allah (ﷺ) said: \"There was a man from among a nation before you who killed ninety-nine people and then made an inquiry about the most learned person on the earth. He was directed to a monk. He came to him and told him that he had killed ninety-nine people and asked him if there was any chance for his repentance to be accepted. He replied in the negative and the man killed him also completing one hundred. He then asked about the most learned man in the earth. He was directed to a scholar. He told him that he had killed one hundred people and asked him if there was any chance for his repentance to be accepted. He replied in the affirmative and asked, 'Who stands between you and repentance? Go to such and such land; there (you will find) people devoted to prayer and worship of Allah, join them in worship, and do not come back to your land because it is an evil place.' So he went away and hardly had he covered half the distance when death overtook him; and there was a dispute between the angels of mercy and the angels of torment. The angels of mercy pleaded, 'This man has come with a repenting heart to Allah,' and the angels of punishment argued, 'He never did a virtuous deed in his life.' Then there appeared another angel in the form of a human being and the contending angels agreed to make him arbiter between them. He said, 'Measure the distance between the two lands. He will be considered belonging to the land to which he is nearer.' They measured and found him closer to the land (land of piety) where he intended to go, and so the angels of mercy collected his soul\"..",
+      "terjemah_id": "Dari Abu Sa'id Sa'd bin Malik bin Sinan Al-Khudri radhiyallahu 'anhu, bahwa Nabi ﷺ bersabda: \"Dahulu, pada umat sebelum kalian, ada seorang lelaki yang membunuh sembilan puluh sembilan jiwa. Lalu ia bertanya tentang penduduk bumi yang paling alim. Ia ditunjukkan kepada seorang rahib. Ia mendatanginya dan berkata bahwa ia telah membunuh sembilan puluh sembilan jiwa, apakah masih ada taubat baginya? Rahib menjawab: Tidak. Maka ia membunuh rahib itu, sehingga genap seratus. Kemudian ia bertanya lagi tentang penduduk bumi yang paling alim. Ia ditunjukkan kepada seorang alim. Ia berkata bahwa ia telah membunuh seratus jiwa, apakah masih ada taubat baginya? Orang alim menjawab: Ya. Siapa yang bisa menghalangi antara dia dan taubat? Pergilah ke negeri ini dan itu, karena di sana ada orang-orang yang menyembah Allah Ta'ala. Sembahlah Allah bersama mereka, dan jangan kembali ke negerimu, karena negerimu adalah negeri yang buruk. Ia pun berangkat. Ketika sampai di tengah perjalanan, kematian mendatanginya. Maka malaikat rahmat dan malaikat azab berselisih tentangnya. Malaikat rahmat berkata: Ia datang dalam keadaan bertaubat, menghadap kepada Allah dengan hatinya. Malaikat azab berkata: Ia sama sekali belum pernah berbuat kebaikan. Lalu datang seorang malaikat dalam rupa manusia, dan mereka menjadikannya penengah. Ia berkata: Ukurlah jarak antara dua negeri itu. Ke negeri mana ia lebih dekat, maka ia termasuk golongannya. Mereka pun mengukurnya, dan mendapatinya lebih dekat ke negeri yang ia tuju. Maka malaikat rahmat yang mengambil nyawanya.\" (Muttafaq 'alaih)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Tidak ada dosa yang terlalu besar untuk ditaubati. Orang yang sungguh-sungguh bertaubat dan meninggalkan lingkungan buruk, Allah rahmati.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh kisah dari teks hadist. Pembunuhan tidak digambarkan, hanya angka. Malaikat tidak digambar, hanya disebut lewat label tulisan dan cahaya rahmat. Tokoh tanpa wajah."
+      },
+      "sabda_arab": "فَقَاسُوهُ فَوَجَدُوهُ أَدْنَى إِلَى الْأَرْضِ الَّتِي أَرَادَ، فَقَبَضَتْهُ مَلَائِكَةُ الرَّحْمَةِ",
+      "sabda_arti": "\"Mereka pun mengukurnya, dan mendapatinya lebih dekat ke negeri yang ia tuju. Maka malaikat rahmat yang mengambil nyawanya.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "فَقَبَضَتْهُ مَلَائِكَةُ الرَّحْمَةِ",
+      "pelajaran": [
+        "Tak ada dosa terlalu besar untuk ditaubati",
+        "Tinggalkan lingkungan yang buruk",
+        "Bertanyalah kepada orang berilmu"
+      ],
+      "video": {
+        "durasi": 95.82,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 6.55,
+            "latar": "iso_negeri_buruk",
+            "latar_per_kalimat": [
+              "iso_negeri_buruk",
+              "iso_dua_negeri"
+            ],
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 6.55,
+            "selesai": 48.71,
+            "latar": "iso_negeri_buruk",
+            "latar_per_kalimat": [
+              "iso_nur",
+              "iso_cari_alim",
+              "iso_rahib",
+              "iso_rahib_100",
+              "iso_alim",
+              "iso_alim",
+              "iso_dua_negeri"
+            ]
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 48.71,
+            "selesai": 65.37,
+            "latar": "iso_perjalanan",
+            "latar_per_kalimat": [
+              "iso_perjalanan",
+              "iso_rahmat_kata",
+              "iso_azab_kata",
+              "iso_ukur"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 65.37,
+            "selesai": 83.06,
+            "latar": "iso_ukur_hasil",
+            "latar_per_kalimat": [
+              "iso_ukur_hasil",
+              "iso_rahmat"
+            ],
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 83.06,
+            "selesai": 90.16,
+            "latar": "iso_dua_negeri",
+            "latar_per_kalimat": [
+              "iso_dua_negeri",
+              "iso_negeri_buruk",
+              "iso_alim"
+            ],
+            "badge": "Riyadus Shalihin No. 20",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 90.16,
+            "selesai": 95.82,
+            "latar": "iso_dua_negeri",
+            "follow_mulai": 91.68
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 3.49,
+            "isi": "Ia sudah membunuh *seratus orang.*",
+            "lama_ucap": 2.13
+          },
+          {
+            "mulai": 3.49,
+            "selesai": 6.55,
+            "isi": "Masihkah ada *pintu taubat* untuknya?",
+            "lama_ucap": 1.73
+          },
+          {
+            "mulai": 6.55,
+            "selesai": 14.35,
+            "isi": "Abu Sa'id Al-Khudri meriwayatkan, Rasulullah ﷺ *bercerita* tentang umat sebelum kita.",
+            "lama_ucap": 6.69
+          },
+          {
+            "mulai": 14.35,
+            "selesai": 20.75,
+            "isi": "Seorang lelaki telah membunuh *sembilan puluh sembilan orang.* Ia mencari orang paling alim.",
+            "lama_ucap": 5.76
+          },
+          {
+            "mulai": 20.75,
+            "selesai": 26.64,
+            "isi": "Ia ditunjukkan kepada seorang *rahib*, lalu bertanya: masihkah ada taubat untukku?",
+            "lama_ucap": 5.19
+          },
+          {
+            "mulai": 26.64,
+            "selesai": 32.88,
+            "isi": "Rahib menjawab: *tidak.* Maka rahib itu pun dibunuhnya, genap *seratus.*",
+            "lama_ucap": 5.6
+          },
+          {
+            "mulai": 32.88,
+            "selesai": 36.77,
+            "isi": "Ia mencari lagi, lalu ditunjukkan kepada seorang *alim.*",
+            "lama_ucap": 3.39
+          },
+          {
+            "mulai": 36.77,
+            "selesai": 42.24,
+            "isi": "Sang alim menjawab: *ada!* Siapa yang bisa menghalangi antara dirimu dan taubat?",
+            "lama_ucap": 4.9
+          },
+          {
+            "mulai": 42.24,
+            "selesai": 48.71,
+            "isi": "Pergilah ke negeri itu. Di sana ada orang-orang yang *menyembah Allah.* Jangan kembali ke negerimu.",
+            "lama_ucap": 5.86
+          },
+          {
+            "mulai": 48.71,
+            "selesai": 53.15,
+            "isi": "Ia pun berangkat. Di *tengah perjalanan*, ajal menjemputnya.",
+            "lama_ucap": 3.88
+          },
+          {
+            "mulai": 53.15,
+            "selesai": 56.68,
+            "isi": "Malaikat rahmat berkata: ia datang *bertaubat.*",
+            "lama_ucap": 3.01
+          },
+          {
+            "mulai": 56.68,
+            "selesai": 60.64,
+            "isi": "Malaikat azab berkata: ia *belum pernah* berbuat baik.",
+            "lama_ucap": 3.52
+          },
+          {
+            "mulai": 60.64,
+            "selesai": 65.37,
+            "isi": "Datang malaikat dalam *rupa manusia* sebagai penengah: *ukurlah jaraknya!*",
+            "lama_ucap": 4.29
+          },
+          {
+            "mulai": 65.37,
+            "selesai": 75.23,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 75.23,
+            "selesai": 79.93,
+            "isi": "\"Mereka mengukurnya, dan ternyata ia *lebih dekat* ke negeri yang ia tuju.\"",
+            "lama_ucap": 4.32
+          },
+          {
+            "mulai": 79.93,
+            "selesai": 83.06,
+            "isi": "\"Maka malaikat *rahmat* yang mengambil nyawanya.\"",
+            "lama_ucap": 2.66
+          },
+          {
+            "mulai": 83.06,
+            "selesai": 86.02,
+            "isi": "Tak ada dosa yang *terlalu besar* untuk ditaubati.",
+            "lama_ucap": 2.51
+          },
+          {
+            "mulai": 86.02,
+            "selesai": 87.91,
+            "isi": "Tinggalkan *lingkungan yang buruk.*",
+            "lama_ucap": 1.53
+          },
+          {
+            "mulai": 87.91,
+            "selesai": 90.16,
+            "isi": "Bertanyalah kepada *orang yang berilmu.*",
+            "lama_ucap": 1.89
+          },
+          {
+            "mulai": 90.16,
+            "selesai": 91.68,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.2
+          },
+          {
+            "mulai": 91.68,
+            "selesai": 95.82,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.24
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-55-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 65.77,
+          "selesai": 74.65,
+          "kata": [
+            65.93,
+            67.05,
+            68.17,
+            68.97,
+            69.21,
+            69.93,
+            70.57,
+            71.73,
+            72.69,
+            73.61
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Taubat"
     }
   ],
   "brand": {
