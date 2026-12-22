@@ -287,7 +287,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 49.7,
+   "durasi": 49.5,
    "rekaman": "narasi/asbab-2-104/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -315,8 +315,8 @@
      "jenis": "penutup",
      "latar": "lukis_kampung_senja",
      "mulai": 30.19,
-     "selesai": 49.7,
-     "follow_mulai": 44.59
+     "selesai": 49.5,
+     "follow_mulai": 44.39
     }
    ],
    "teks": [
@@ -358,13 +358,13 @@
     },
     {
      "mulai": 37.43,
-     "selesai": 44.59,
+     "selesai": 44.39,
      "isi": "Semoga Allah menjaga *lisan* kita dari kata yang menyakiti. Tulis *aamiin* di kolom komentar.",
-     "lama_ucap": 5.96
+     "lama_ucap": 5.76
     },
     {
-     "mulai": 44.59,
-     "selesai": 49.7,
+     "mulai": 44.39,
+     "selesai": 49.5,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
      "lama_ucap": 2.76
     }
