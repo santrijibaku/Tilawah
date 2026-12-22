@@ -304,7 +304,12 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
     else if (gaya === 'samping') { dekati(0.4); zoom *= 1.7 + 0.15 * u; tilt = -0.5 + 0.12 * u; }
     else if (gaya === 'rendah') { dekati(0.7); zoom *= 2.1 + 0.2 * u; tilt = -0.75; }
     else if (gaya === 'dolly') { dekati(0.6 * u); zoom *= 0.9 + 1.6 * u; tilt = tilt * (1 - u) - 0.35 * u; }
-    else if (gaya === 'geser') { const s = -200 + 400 * u; dekati(0.3); cx += s; cy -= s; zoom *= 1.7; tilt = -0.25; }
+    else if (gaya === 'geser') {
+      // ada cahaya Rasulullah ﷺ: geser pelan di sekitar cahaya agar tidak terpotong tepi layar
+      if (nur) { cx += (nur[0] - cx) * 0.8; cy += (nur[1] - cy) * 0.8; const s = -70 + 140 * u; cx += s; cy -= s; }
+      else { const s = -200 + 400 * u; dekati(0.3); cx += s; cy -= s; }
+      zoom *= 1.7; tilt = -0.25;
+    }
     else if (gaya === 'putar') { yaw = -0.22 + 0.44 * u; }
     else if (gaya === 'orbit') { dekati(0.5); zoom *= 1.6 + 0.2 * u; tilt = -0.15; yaw = (-0.3 + 0.6 * u); }
   }
