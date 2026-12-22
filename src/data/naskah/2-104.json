@@ -138,10 +138,12 @@
       "ekor": 2.2,
       "kalimat": [
         "Allah menjaga *kehormatan* Nabi-Nya, sampai pada *pilihan kata*.",
+        "Ingat kisahnya: kata *Raa'ina* yang maksudnya baik, dipelintir sebagian orang Yahudi saat itu menjadi *ejekan*.",
         "*Pertama*: jaga *adab* dalam berbicara, terutama kepada yang dimuliakan.",
         "*Kedua*: pilih kata yang *jelas*, yang tidak bisa diplesetkan.",
         "*Ketiga*: *dengarkan* baik-baik, seperti perintah ayat ini.",
         "Kisah ini diriwayatkan dari *'Atha' bin Abi Rabah*, dan dibahas *Al-Wahidi* dalam *Asbabun Nuzul*.",
+        "Semoga Allah menjaga *lisan* kita dari kata yang menyakiti. Tulis *aamiin* di kolom komentar.",
         "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
       ],
       "adegan": [
@@ -153,21 +155,21 @@
         },
         {
           "jenis": "pelajaran",
-          "dari": 1,
+          "dari": 2,
           "latar": "lukis_salam_gang",
           "badge": "QS AL-BAQARAH : 104",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
-            1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
           "jenis": "penutup",
-          "dari": 4,
+          "dari": 5,
           "latar": "lukis_kampung_senja",
-          "follow_dari": 5
+          "follow_dari": 7
         }
       ]
     }

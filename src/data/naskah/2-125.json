@@ -140,10 +140,12 @@
       "ekor": 2.2,
       "kalimat": [
         "Usulan yang baik, disampaikan dengan *adab*, bisa membawa kebaikan.",
+        "Ingat kisahnya: Umar mengusulkan *Maqam Ibrahim* dijadikan tempat shalat, lalu turunlah ayat ini.",
         "*Pertama*: Ka'bah dijadikan Allah *tempat berkumpul*, dan *tempat yang aman*.",
         "*Kedua*: setelah thawaf, Nabi ﷺ *membaca ayat ini*, lalu shalat *dua rakaat* di belakang Maqam Ibrahim.",
         "*Ketiga*: menyampaikan usulan kepada yang lebih berilmu, dengan *sopan* dan penuh *hormat*.",
         "Kisah ini diriwayatkan *Anas bin Malik* dari *Umar bin Khattab*, dalam *Shahih Bukhari*.",
+        "Semoga Allah mengundang kita ke *Baitullah*, dan shalat di belakang Maqam Ibrahim. Tulis *aamiin* di kolom komentar.",
         "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
       ],
       "adegan": [
@@ -155,44 +157,44 @@
         },
         {
           "jenis": "pelajaran",
-          "dari": 1,
+          "dari": 2,
           "latar": "lukis_maqam",
           "badge": "QS AL-BAQARAH : 125",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
-            1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
           "jenis": "pelajaran",
-          "dari": 2,
+          "dari": 3,
           "latar": "lukis_maqam_nabi",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
-            1,
             2,
-            3
+            3,
+            4
           ],
           "badge": "SHALAT DI BELAKANG MAQAM"
         },
         {
           "jenis": "pelajaran",
-          "dari": 3,
+          "dari": 4,
           "latar": "lukis_maqam",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
-            1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
           "jenis": "penutup",
-          "dari": 4,
+          "dari": 5,
           "latar": "lukis_kabah_malam",
-          "follow_dari": 5
+          "follow_dari": 7
         }
       ]
     }

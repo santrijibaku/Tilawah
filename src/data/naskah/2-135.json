@@ -132,10 +132,12 @@
       "ekor": 2.2,
       "kalimat": [
         "Agama Nabi Ibrahim: *lurus*, dan *bersih dari syirik*.",
+        "Ingat kisahnya: Nabi ﷺ diajak mengikuti agama mereka, dan Allah mengajarkan jawabannya: *agama Ibrahim yang lurus*.",
         "*Pertama*: Islam melanjutkan agama Nabi Ibrahim, yaitu *mengesakan Allah*.",
         "*Kedua*: saat diajak meninggalkan keyakinan, jawablah dengan *tenang* dan *jelas*, seperti yang Allah ajarkan.",
         "*Ketiga*: jauhi syirik, sebab Nabi Ibrahim *bukan* dari golongan orang musyrik.",
         "Kisah ini diriwayatkan dari *Ibnu Abbas*, dan disebutkan *Al-Wahidi* dalam kitab *Asbabun Nuzul*.",
+        "Semoga Allah meneguhkan kita di atas *tauhid*. Tulis *aamiin* di kolom komentar.",
         "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
       ],
       "adegan": [
@@ -147,21 +149,21 @@
         },
         {
           "jenis": "pelajaran",
-          "dari": 1,
+          "dari": 2,
           "latar": "lukis_langit_ibrahim",
           "badge": "QS AL-BAQARAH : 135",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
-            1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
           "jenis": "penutup",
-          "dari": 4,
+          "dari": 5,
           "latar": "lukis_lembah_makkah",
-          "follow_dari": 5
+          "follow_dari": 7
         }
       ]
     }

@@ -268,7 +268,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 33.72,
+   "durasi": 49.7,
    "rekaman": "narasi/asbab-2-104/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -277,63 +277,75 @@
      "latar": "lukis_menuju_masjid",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 5.45
+     "selesai": 13.39
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_salam_gang",
      "badge": "QS AL-BAQARAH : 104",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 5.45,
-     "selesai": 21.49,
+     "mulai": 13.39,
+     "selesai": 30.19,
      "ceklis_mulai": [
-      5.45,
-      11.49,
-      16.53
+      13.39,
+      19.63,
+      25.03
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_kampung_senja",
-     "mulai": 21.49,
-     "selesai": 33.72,
-     "follow_mulai": 28.61
+     "mulai": 30.19,
+     "selesai": 49.7,
+     "follow_mulai": 44.59
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 5.45,
+     "selesai": 5.43,
      "isi": "Allah menjaga *kehormatan* Nabi-Nya, sampai pada *pilihan kata*.",
      "lama_ucap": 4.32
     },
     {
-     "mulai": 5.45,
-     "selesai": 11.49,
+     "mulai": 5.43,
+     "selesai": 13.39,
+     "isi": "Ingat kisahnya: kata *Raa'ina* yang maksudnya baik, dipelintir sebagian orang Yahudi saat itu menjadi *ejekan*.",
+     "lama_ucap": 6.76
+    },
+    {
+     "mulai": 13.39,
+     "selesai": 19.63,
      "isi": "*Pertama*: jaga *adab* dalam berbicara, terutama kepada yang dimuliakan.",
      "lama_ucap": 5.04
     },
     {
-     "mulai": 11.49,
-     "selesai": 16.53,
+     "mulai": 19.63,
+     "selesai": 25.03,
      "isi": "*Kedua*: pilih kata yang *jelas*, yang tidak bisa diplesetkan.",
      "lama_ucap": 4.2
     },
     {
-     "mulai": 16.53,
-     "selesai": 21.49,
+     "mulai": 25.03,
+     "selesai": 30.19,
      "isi": "*Ketiga*: *dengarkan* baik-baik, seperti perintah ayat ini.",
      "lama_ucap": 3.96
     },
     {
-     "mulai": 21.49,
-     "selesai": 28.61,
+     "mulai": 30.19,
+     "selesai": 37.43,
      "isi": "Kisah ini diriwayatkan dari *'Atha' bin Abi Rabah*, dan dibahas *Al-Wahidi* dalam *Asbabun Nuzul*.",
      "lama_ucap": 6.04
     },
     {
-     "mulai": 28.61,
-     "selesai": 33.72,
+     "mulai": 37.43,
+     "selesai": 44.59,
+     "isi": "Semoga Allah menjaga *lisan* kita dari kata yang menyakiti. Tulis *aamiin* di kolom komentar.",
+     "lama_ucap": 5.96
+    },
+    {
+     "mulai": 44.59,
+     "selesai": 49.7,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
      "lama_ucap": 2.76
     }

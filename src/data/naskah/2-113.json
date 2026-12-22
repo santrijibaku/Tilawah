@@ -155,10 +155,12 @@
       "ekor": 2.2,
       "kalimat": [
         "Setiap perselisihan, kelak Allah sendiri yang akan *mengadilinya*.",
+        "Ingat kisahnya: pendeta Yahudi dan rombongan Nasrani Najran saling berkata, \"*Kalian tidak di atas apa pun*.\"",
         "*Pertama*: jangan menolak kebenaran hanya karena *datang dari pihak lain*.",
         "*Kedua*: berilmu belum tentu *adil*, jika hati dikuasai fanatisme.",
         "*Ketiga*: saat berselisih, kembalikan kepada *Allah*, dan jaga lisan.",
         "Kisah ini diriwayatkan dari *Ibnu 'Abbas*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
+        "Semoga Allah menjadikan kita *adil*, walau sedang *berbeda pendapat*. Tulis *aamiin* di kolom komentar.",
         "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
       ],
       "adegan": [
@@ -170,21 +172,21 @@
         },
         {
           "jenis": "pelajaran",
-          "dari": 1,
+          "dari": 2,
           "latar": "lukis_halaman_duduk",
           "badge": "QS AL-BAQARAH : 113",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
-            1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
           "jenis": "penutup",
-          "dari": 4,
+          "dari": 5,
           "latar": "lukis_pinggir_madinah",
-          "follow_dari": 5
+          "follow_dari": 7
         }
       ]
     }

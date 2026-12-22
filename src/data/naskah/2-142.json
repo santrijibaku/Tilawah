@@ -148,10 +148,12 @@
       "ekor": 2.2,
       "kalimat": [
         "Kiblat berpindah, tapi yang disembah tetap sama: *Allah*.",
+        "Ingat kisahnya: kiblat berpindah ke Ka'bah, para sahabat langsung *berputar* di tengah shalat, dan sebagian orang *mencemooh*.",
         "*Pertama*: timur dan barat *milik Allah*. Arah hanyalah *perintah-Nya*.",
         "*Kedua*: taat *seketika*, seperti sahabat yang berputar di tengah shalat.",
         "*Ketiga*: jangan goyah oleh *cemoohan* terhadap perintah Allah.",
         "Kisah ini diriwayatkan dari *Al-Bara' bin 'Azib*, dalam *Shahih Bukhari*.",
+        "Semoga kita termasuk orang yang *taat seketika*. Tulis *aamiin* di kolom komentar.",
         "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
       ],
       "adegan": [
@@ -163,21 +165,21 @@
         },
         {
           "jenis": "pelajaran",
-          "dari": 1,
+          "dari": 2,
           "latar": "lukis_masjid_shaf",
           "badge": "QS AL-BAQARAH : 142",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
-            1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
           "jenis": "penutup",
-          "dari": 4,
+          "dari": 5,
           "latar": "lukis_madinah_malam",
-          "follow_dari": 5
+          "follow_dari": 7
         }
       ]
     }

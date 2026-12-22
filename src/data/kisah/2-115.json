@@ -275,7 +275,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 35.96,
+   "durasi": 52.45,
    "rekaman": "narasi/asbab-2-115/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -284,63 +284,75 @@
      "latar": "lukis_garis_pagi",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 5.01
+     "selesai": 13.41
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_masjid_shaf",
      "badge": "QS AL-BAQARAH : 115",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 5.01,
-     "selesai": 23.65,
+     "mulai": 13.41,
+     "selesai": 32.6,
      "ceklis_mulai": [
-      5.01,
-      11.17,
-      16.96
+      13.41,
+      19.85,
+      25.84
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_oasis_fajar",
-     "mulai": 23.65,
-     "selesai": 35.96,
-     "follow_mulai": 30.49
+     "mulai": 32.6,
+     "selesai": 52.45,
+     "follow_mulai": 46.98
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 5.01,
+     "selesai": 4.78,
      "isi": "Allah tidak menyia-nyiakan shalat hamba yang sudah *berusaha*.",
      "lama_ucap": 3.72
     },
     {
-     "mulai": 5.01,
-     "selesai": 11.17,
+     "mulai": 4.78,
+     "selesai": 13.41,
+     "isi": "Ingat kisahnya: di malam gelap, sebuah pasukan shalat ke arah berbeda, dan ternyata *bukan ke arah kiblat*.",
+     "lama_ucap": 7.48
+    },
+    {
+     "mulai": 13.41,
+     "selesai": 19.85,
      "isi": "*Pertama*: saat ragu, *sungguh-sungguh* mencari arah kiblat, lalu shalatlah.",
      "lama_ucap": 5.3
     },
     {
-     "mulai": 11.17,
-     "selesai": 16.96,
+     "mulai": 19.85,
+     "selesai": 25.84,
      "isi": "*Kedua*: Allah *Maha Luas* rahmat-Nya, tidak memberatkan hamba-Nya.",
      "lama_ucap": 4.84
     },
     {
-     "mulai": 16.96,
-     "selesai": 23.65,
+     "mulai": 25.84,
+     "selesai": 32.6,
      "isi": "*Ketiga*: Allah *Maha Mengetahui*. Di mana pun kita, Dia melihat kita.",
      "lama_ucap": 5.61
     },
     {
-     "mulai": 23.65,
-     "selesai": 30.49,
+     "mulai": 32.6,
+     "selesai": 39.79,
      "isi": "Kisah ini diriwayatkan dari *Jabir bin 'Abdillah*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
      "lama_ucap": 6.04
     },
     {
-     "mulai": 30.49,
-     "selesai": 35.96,
+     "mulai": 39.79,
+     "selesai": 46.98,
+     "isi": "Semoga Allah *menerima* shalat kita, di mana pun kita berada. Tulis *aamiin* di kolom komentar.",
+     "lama_ucap": 6.04
+    },
+    {
+     "mulai": 46.98,
+     "selesai": 52.45,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
      "lama_ucap": 3.12
     }

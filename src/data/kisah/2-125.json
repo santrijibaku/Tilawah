@@ -275,7 +275,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 38.65,
+   "durasi": 54.11,
    "rekaman": "narasi/asbab-2-125/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -284,19 +284,19 @@
      "latar": "lukis_kabah_siang",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 5.53
+     "selesai": 12.38
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_maqam",
      "badge": "QS AL-BAQARAH : 125",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 5.53,
-     "selesai": 11.52,
+     "mulai": 12.38,
+     "selesai": 18.36,
      "ceklis_mulai": [
-      5.53,
-      11.52,
-      20.61
+      12.38,
+      18.36,
+      27.51
      ]
     },
     {
@@ -304,68 +304,80 @@
      "latar": "lukis_maqam_nabi",
      "label_kartu": "TIGA PELAJARAN",
      "badge": "SHALAT DI BELAKANG MAQAM",
-     "mulai": 11.52,
-     "selesai": 20.61,
+     "mulai": 18.36,
+     "selesai": 27.51,
      "ceklis_mulai": [
-      5.53,
-      11.52,
-      20.61
+      12.38,
+      18.36,
+      27.51
      ]
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_maqam",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 20.61,
-     "selesai": 27.56,
+     "mulai": 27.51,
+     "selesai": 34.81,
      "ceklis_mulai": [
-      5.53,
-      11.52,
-      20.61
+      12.38,
+      18.36,
+      27.51
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_kabah_malam",
-     "mulai": 27.56,
-     "selesai": 38.65,
-     "follow_mulai": 33.49
+     "mulai": 34.81,
+     "selesai": 54.11,
+     "follow_mulai": 48.95
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 5.53,
+     "selesai": 5.17,
      "isi": "Usulan yang baik, disampaikan dengan *adab*, bisa membawa kebaikan.",
      "lama_ucap": 4.36
     },
     {
-     "mulai": 5.53,
-     "selesai": 11.52,
+     "mulai": 5.17,
+     "selesai": 12.38,
+     "isi": "Ingat kisahnya: Umar mengusulkan *Maqam Ibrahim* dijadikan tempat shalat, lalu turunlah ayat ini.",
+     "lama_ucap": 6.31
+    },
+    {
+     "mulai": 12.38,
+     "selesai": 18.36,
      "isi": "*Pertama*: Ka'bah dijadikan Allah *tempat berkumpul*, dan *tempat yang aman*.",
      "lama_ucap": 5.08
     },
     {
-     "mulai": 11.52,
-     "selesai": 20.61,
+     "mulai": 18.36,
+     "selesai": 27.51,
      "isi": "*Kedua*: setelah thawaf, Nabi ﷺ *membaca ayat ini*, lalu shalat *dua rakaat* di belakang Maqam Ibrahim.",
      "lama_ucap": 8.25
     },
     {
-     "mulai": 20.61,
-     "selesai": 27.56,
+     "mulai": 27.51,
+     "selesai": 34.81,
      "isi": "*Ketiga*: menyampaikan usulan kepada yang lebih berilmu, dengan *sopan* dan penuh *hormat*.",
      "lama_ucap": 6.4
     },
     {
-     "mulai": 27.56,
-     "selesai": 33.49,
+     "mulai": 34.81,
+     "selesai": 41.05,
      "isi": "Kisah ini diriwayatkan *Anas bin Malik* dari *Umar bin Khattab*, dalam *Shahih Bukhari*.",
      "lama_ucap": 5.33
     },
     {
-     "mulai": 33.49,
-     "selesai": 38.65,
+     "mulai": 41.05,
+     "selesai": 48.95,
+     "isi": "Semoga Allah mengundang kita ke *Baitullah*, dan shalat di belakang Maqam Ibrahim. Tulis *aamiin* di kolom komentar.",
+     "lama_ucap": 7.0
+    },
+    {
+     "mulai": 48.95,
+     "selesai": 54.11,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
      "lama_ucap": 2.81
     }

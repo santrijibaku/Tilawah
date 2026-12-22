@@ -298,7 +298,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 32.36,
+   "durasi": 48.33,
    "rekaman": "narasi/asbab-2-142/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -307,63 +307,75 @@
      "latar": "lukis_kabah_siang",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 5.37
+     "selesai": 14.18
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_masjid_shaf",
      "badge": "QS AL-BAQARAH : 142",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 5.37,
-     "selesai": 21.84,
+     "mulai": 14.18,
+     "selesai": 31.39,
      "ceklis_mulai": [
-      5.37,
-      11.37,
-      16.81
+      14.18,
+      20.37,
+      26.16
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_madinah_malam",
-     "mulai": 21.84,
-     "selesai": 32.36,
-     "follow_mulai": 26.97
+     "mulai": 31.39,
+     "selesai": 48.33,
+     "follow_mulai": 42.94
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 5.37,
+     "selesai": 5.31,
      "isi": "Kiblat berpindah, tapi yang disembah tetap sama: *Allah*.",
      "lama_ucap": 4.17
     },
     {
-     "mulai": 5.37,
-     "selesai": 11.37,
+     "mulai": 5.31,
+     "selesai": 14.18,
+     "isi": "Ingat kisahnya: kiblat berpindah ke Ka'bah, para sahabat langsung *berputar* di tengah shalat, dan sebagian orang *mencemooh*.",
+     "lama_ucap": 7.64
+    },
+    {
+     "mulai": 14.18,
+     "selesai": 20.37,
      "isi": "*Pertama*: timur dan barat *milik Allah*. Arah hanyalah *perintah-Nya*.",
      "lama_ucap": 4.96
     },
     {
-     "mulai": 11.37,
-     "selesai": 16.81,
+     "mulai": 20.37,
+     "selesai": 26.16,
      "isi": "*Kedua*: taat *seketika*, seperti sahabat yang berputar di tengah shalat.",
      "lama_ucap": 4.56
     },
     {
-     "mulai": 16.81,
-     "selesai": 21.84,
+     "mulai": 26.16,
+     "selesai": 31.39,
      "isi": "*Ketiga*: jangan goyah oleh *cemoohan* terhadap perintah Allah.",
      "lama_ucap": 4.0
     },
     {
-     "mulai": 21.84,
-     "selesai": 26.97,
+     "mulai": 31.39,
+     "selesai": 36.79,
      "isi": "Kisah ini diriwayatkan dari *Al-Bara' bin 'Azib*, dalam *Shahih Bukhari*.",
      "lama_ucap": 4.17
     },
     {
-     "mulai": 26.97,
-     "selesai": 32.36,
+     "mulai": 36.79,
+     "selesai": 42.94,
+     "isi": "Semoga kita termasuk orang yang *taat seketika*. Tulis *aamiin* di kolom komentar.",
+     "lama_ucap": 4.92
+    },
+    {
+     "mulai": 42.94,
+     "selesai": 48.33,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
      "lama_ucap": 3.04
     }

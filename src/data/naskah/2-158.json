@@ -139,6 +139,7 @@
       "ekor": 2.2,
       "kalimat": [
         "Allah tidak pernah *menyia-nyiakan* kebaikan hamba-Nya.",
+        "Ingat kisahnya: sebagian sahabat Anshar merasa berat *berjalan antara Shafa dan Marwah*, lalu Allah menurunkan ayat ini.",
         "*Pertama*: Shafa dan Marwah adalah bagian dari *syiar Allah*.",
         "*Kedua*: saat ragu dalam ibadah, *bertanyalah* kepada yang berilmu, seperti para sahabat bertanya kepada Rasulullah ﷺ.",
         "*Ketiga*: siapa yang berbuat kebaikan dengan *kerelaan hati*, Allah *Maha Mensyukuri*, lagi Maha Mengetahui.",
@@ -154,21 +155,21 @@
         },
         {
           "jenis": "pelajaran",
-          "dari": 1,
+          "dari": 2,
           "latar": "lukis_shafa_marwah",
           "badge": "QS AL-BAQARAH : 158",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
-            1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
           "jenis": "penutup",
-          "dari": 4,
+          "dari": 5,
           "latar": "lukis_lembah_makkah",
-          "follow_dari": 5
+          "follow_dari": 6
         }
       ]
     }

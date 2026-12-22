@@ -152,10 +152,12 @@
       "ekor": 2.2,
       "kalimat": [
         "Allah tidak menyia-nyiakan shalat hamba yang sudah *berusaha*.",
+        "Ingat kisahnya: di malam gelap, sebuah pasukan shalat ke arah berbeda, dan ternyata *bukan ke arah kiblat*.",
         "*Pertama*: saat ragu, *sungguh-sungguh* mencari arah kiblat, lalu shalatlah.",
         "*Kedua*: Allah *Maha Luas* rahmat-Nya, tidak memberatkan hamba-Nya.",
         "*Ketiga*: Allah *Maha Mengetahui*. Di mana pun kita, Dia melihat kita.",
         "Kisah ini diriwayatkan dari *Jabir bin 'Abdillah*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
+        "Semoga Allah *menerima* shalat kita, di mana pun kita berada. Tulis *aamiin* di kolom komentar.",
         "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
       ],
       "adegan": [
@@ -167,21 +169,21 @@
         },
         {
           "jenis": "pelajaran",
-          "dari": 1,
+          "dari": 2,
           "latar": "lukis_masjid_shaf",
           "badge": "QS AL-BAQARAH : 115",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
-            1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
           "jenis": "penutup",
-          "dari": 4,
+          "dari": 5,
           "latar": "lukis_oasis_fajar",
-          "follow_dari": 5
+          "follow_dari": 7
         }
       ]
     }
