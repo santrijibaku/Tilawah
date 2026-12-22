@@ -3,7 +3,7 @@ judul: Satu Qullah, Dua Qullah: Penjelasan Syekh Nawawi al-Bantani
 kitab: Kasyifatus Saja syarah Safinatun Najah, Syekh Muhammad Nawawi al-Bantani
 cetakan: al-Mathba'ah al-Maimaniyyah, 1298 H / 1881 M, hlm. 25-27 dan 31 (archive.org: AAlexandrina-066208)
 terjemah: susunan sendiri, tidak memakai terjemah Abu Razin
-diverifikasi_ustadz: belum
+persetujuan: teks dikonfirmasi dan di-ACC pemilik, 22 Desember 2026
 ---
 
 **Arab** = kutipan kitab (tanpa harakat, sesuai cetakan). **Narasi** = yang dibacakan. **Layar** = gambar yang ditampilkan.

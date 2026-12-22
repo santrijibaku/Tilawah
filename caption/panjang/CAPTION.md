@@ -1,6 +1,10 @@
 # Caption video panjang Safinatun Najah (YouTube)
 
-**BELUM UNTUK TAYANG.** Penjelasan Indonesia disusun sendiri dari kitab dan belum diperiksa ustadz (`diverifikasi_ustadz: belum` di bahan-safinah/naskah-air-syekh-nawawi.md). Bacaan matan & hadis juga perlu didengar ustadz. Suara dibuat dengan AI (ElevenLabs). Terjemahan Abu Razin tidak dipakai di video ini.
+Penjelasan Indonesia disusun sendiri dari kitab; terjemahan Abu Razin tidak dipakai. Suara dibuat dengan AI (ElevenLabs), jadi bacaan matan & hadis perlu didengar ustadz sebelum tayang.
+
+| Video | Teks | Bacaan Arab |
+|---|---|---|
+| panjang-safinah-air.mp4 | dikonfirmasi & di-ACC pemilik, 22 Des 2026 | belum didengar ustadz |
 
 ## out/panjang-safinah-air.mp4 (No. 8, penjelasan Syekh Nawawi)
 
