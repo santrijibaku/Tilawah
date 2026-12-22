@@ -4,6 +4,8 @@ import {HadistShorts, hadistDefaults, hitungDurasi} from './HadistShorts';
 import {SafinahShorts, safinahDefaults, hitungDurasiSafinah} from './SafinahShorts';
 import {DURASI_SAFINAH_PANJANG, SafinahPanjang} from './SafinahPanjang';
 import {AirNawawi, DURASI_AIR_NAWAWI} from './AirNawawi';
+import {DataSyarah, SyarahPanjang} from './SyarahPanjang';
+import rukunIslam from './syarah/rukun-islam.json';
 import {HadistSederhana, hadistSchemaDefaults, TOTAL_FRAMES_SEDERHANA} from './HadistSederhana';
 
 export const RemotionRoot: React.FC = () => (
@@ -43,5 +45,6 @@ export const RemotionRoot: React.FC = () => (
     {/* Video panjang Safinah 16:9 (gabungan klip yang sudah ada) */}
     <Composition id="SafinahPanjang" component={SafinahPanjang} durationInFrames={DURASI_SAFINAH_PANJANG} fps={30} width={1920} height={1080} />
     <Composition id="AirNawawi" component={AirNawawi} durationInFrames={DURASI_AIR_NAWAWI} fps={30} width={1920} height={1080} />
+    <Composition id="SyarahRukunIslam" component={SyarahPanjang} defaultProps={{d: rukunIslam as unknown as DataSyarah}} durationInFrames={Math.round(rukunIslam.durasi * 30)} fps={30} width={1920} height={1080} />
   </>
 );

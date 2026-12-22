@@ -22,7 +22,7 @@ const TINTA = '#3B2A1A';
 const AIR = '#4E9BB8';
 const AIR_TERANG = '#8CCBDD';
 
-type Kata = [string, number, number];
+export type Kata = [string, number, number];
 type Adegan = {
   jenis: string; mulai: number; selesai: number; bagian?: number; judul?: string; hlm?: string; label?: string;
   kutip?: string | null; gambar?: string | null; arab?: Kata[]; pengantar?: Kata[]; teks?: Kata[] | Kata[][]; teks2?: Kata[];
@@ -33,7 +33,7 @@ const jepit = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
 /* ---------- Teks yang mengikuti suara ---------- */
 
-const Ucap: React.FC<{kata: Kata[]; t: number; warna?: string; redup?: number}> = ({kata, t, warna = TINTA, redup = 0.3}) => (
+export const Ucap: React.FC<{kata: Kata[]; t: number; warna?: string; redup?: number}> = ({kata, t, warna = TINTA, redup = 0.3}) => (
   <>
     {kata.map((k, i) => (
       <span key={i} style={{color: alfa(warna, interpolate(t, [k[1] - 0.12, k[1] + 0.08], [redup, 1], jepit))}}>{k[0]}{' '}</span>
@@ -41,7 +41,7 @@ const Ucap: React.FC<{kata: Kata[]; t: number; warna?: string; redup?: number}> 
   </>
 );
 
-const Bacaan: React.FC<{kata: Kata[]; t: number}> = ({kata, t}) => (
+export const Bacaan: React.FC<{kata: Kata[]; t: number}> = ({kata, t}) => (
   <>
     {kata.map((k, i) => {
       const sudah = t >= k[1] - 0.05;
@@ -53,7 +53,7 @@ const Bacaan: React.FC<{kata: Kata[]; t: number}> = ({kata, t}) => (
 
 // waktu kata pertama yang diawali teks tertentu
 const saat = (a: Adegan, awal: string, ke = 0) => ((a.teks as Kata[]).filter((k) => k[0].toLowerCase().startsWith(awal))[ke] ?? [0, 0])[1] as number;
-const muncul = (t: number, m: number) => Math.max(0, spring({frame: s(t - m + 0.15), fps: FPS, config: {damping: 18}}));
+export const muncul = (t: number, m: number) => Math.max(0, spring({frame: s(t - m + 0.15), fps: FPS, config: {damping: 18}}));
 
 /* ---------- Gambar ---------- */
 

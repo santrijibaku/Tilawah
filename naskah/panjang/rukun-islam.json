@@ -1,0 +1,62 @@
+{
+ "id": "rukun-islam",
+ "judul": "Lima Rukun Islam",
+ "kitab": "Kasyifatus Saja syarah Safinatun Najah, Syekh Muhammad Nawawi al-Bantani, cetakan 1298 H / 1881 M, hlm. 6-10 (archive.org: AAlexandrina-066208)",
+ "hlm": "6–10",
+ "terjemah": "susunan sendiri; tidak memakai terjemah Abu Razin",
+ "persetujuan": "belum diperiksa",
+ "matan": "01",
+ "ucapan": {"Muththalib": "Muttalib", "Athaillah": "Ato'illah", "ramadh,": "ramad,", "fai'.": "fai."},
+ "hook": ["Islam dibangun di atas lima perkara.", "Kita mungkin sudah hafal kelimanya.", "Tetapi, apa maksud setiap rukunnya?"],
+ "hook_judul": "Mari kita baca penjelasan Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja, syarah Safinatun Najah.",
+ "bagian": [
+  {"judul": "Arti Islam dan rukunnya", "pendek": "Arti Islam", "segmen": [
+   {"matan": [1, 4], "teks": "Rukun Islam ada lima."},
+   {"hlm": "6", "kutip": "أي الدعائم والأساس والأجزاء التي تركب الإسلام بها خمسة فلا يكون من غيرها", "teks": "Rukun di sini maksudnya tiang, dasar, dan bagian yang menyusun Islam. Jumlahnya lima, dan tidak ada yang lain.", "gambar": "tiang"},
+   {"hlm": "6", "kutip": "الإسلام لغة مطلق الانقياد ... وشرعا الانقياد للأحكام الشرعية", "teks": "Lalu, apa arti Islam? Beliau menukil dari Syekh al-Baijuri: menurut bahasa, Islam adalah tunduk, kepada apa pun. Menurut syariat, Islam adalah tunduk kepada hukum-hukum syariat."},
+   {"hlm": "10", "hadis": "buniya", "buka": "Dalam hadis, Nabi shallallahu 'alaihi wasallam bersabda:", "arti": "Islam dibangun di atas lima perkara.", "teks": "Hadis ini diriwayatkan oleh al-Bukhari dan Muslim."}
+  ]},
+  {"judul": "Syahadat", "segmen": [
+   {"matan": [4, 14], "teks": "Bersaksi bahwa tidak ada Tuhan selain Allah, dan bahwa Muhammad adalah utusan Allah."},
+   {"hlm": "6", "kutip": "(شهادة) أي تيقن (أن لا إله) أي لا معبود بحق موجود (إلا الله)", "teks": "Bersaksi di sini artinya meyakini. Yaitu meyakini bahwa tidak ada yang disembah dengan benar selain Allah."},
+   {"hlm": "6", "kutip": "وهو متصف بكل كمال لا نهاية له ... ومنزه عن كل نقص ومنفرد بالملك والتدبير واحد في ذاته وصفاته وأفعاله", "teks": "Allah memiliki segala kesempurnaan yang tidak ada batasnya. Dia suci dari segala kekurangan. Hanya Dia yang memiliki kerajaan dan mengatur segalanya. Dia esa dalam zat-Nya, sifat-Nya, dan perbuatan-Nya."},
+   {"hlm": "6", "kutip": "(وأن محمدا) ابن عبد الله بن عبد المطلب بن هاشم بن عبد مناف", "teks": "Nabi Muhammad adalah putra Abdullah, putra Abdul Muththalib, putra Hasyim, putra Abdu Manaf.", "daftar": {"judul": "NASAB NABI ﷺ", "baris": [["Muhammad ﷺ", "", "muhammad"], ["Abdullah", "", "abdullah"], ["Abdul Muththalib", "", "muththalib"], ["Hasyim", "", "hasyim"], ["Abdu Manaf", "", "manaf"]]}},
+   {"hlm": "6", "kutip": "أن من تمام الإيمان أن يعتقد الإنسان أنه لم يجتمع في أحد من المحاسن الظاهرة والباطنة مثل ما اجتمع فيه صلى الله عليه وسلم", "teks": "Al-Baijuri menyebutkan, termasuk sempurnanya iman adalah meyakini bahwa kebaikan lahir dan batin tidak pernah terkumpul pada siapa pun, seperti yang terkumpul pada diri Nabi."}
+  ]},
+  {"judul": "Shalat", "segmen": [
+   {"matan": [14, 16], "teks": "Mendirikan shalat."},
+   {"hlm": "6", "kutip": "وهي أفضل العبادات البدنية الظاهرة وبعدها الصوم ثم الحج ثم الزكاة", "teks": "Shalat adalah ibadah badan lahiriah yang paling utama. Setelah itu puasa, kemudian haji, kemudian zakat.", "daftar": {"judul": "URUTAN KEUTAMAAN", "nomor": true, "baris": [["Shalat", "", "shalat"], ["Puasa", "", "puasa"], ["Haji", "", "haji"], ["Zakat", "", "zakat"]]}},
+   {"hlm": "6", "kutip": "ولا يعذر أحد في تركها ما دام عاقلا", "teks": "Tidak ada seorang pun yang dimaafkan meninggalkannya, selama ia masih berakal."},
+   {"hlm": "7", "kutip": "فهي أفضل من العبادات البدنية الظاهرة ... وأفضل الجميع الإيمان", "teks": "Ada pula ibadah hati, seperti iman, tawakal, sabar, ridha, dan tobat. Ibadah hati lebih utama daripada ibadah badan yang lahiriah. Dan yang paling utama dari semuanya adalah iman."},
+   {"hlm": "7", "kutip": "إن التفكر على خمسة أوجه", "teks": "Termasuk ibadah hati adalah merenung. Jumhur ulama mengatakan, merenung ada lima macam. Merenungkan ayat-ayat Allah, buahnya yakin. Merenungkan nikmat Allah, buahnya cinta. Merenungkan janji Allah, buahnya harapan. Merenungkan ancaman Allah, buahnya takut. Dan merenungkan kurangnya ketaatan diri, buahnya malu.", "daftar": {"judul": "MERENUNGKAN → BUAHNYA", "baris": [["Ayat-ayat Allah", "yakin", "ayat-ayat"], ["Nikmat Allah", "cinta", "nikmat"], ["Janji Allah", "harapan", "janji"], ["Ancaman Allah", "takut", "ancaman"], ["Kurangnya taat", "malu", "kurangnya"]]}},
+   {"hlm": "7", "kutip": "من علامات موت القلب عدم الحزن على ما فاتك من الطاعات وترك الندم على ما فعلته من وجود الزلات", "teks": "Syekh Ibnu Athaillah berkata: termasuk tanda matinya hati adalah tidak sedih atas ketaatan yang terlewat, dan tidak menyesal atas kesalahan yang diperbuat."}
+  ]},
+  {"judul": "Zakat", "segmen": [
+   {"matan": [16, 18], "teks": "Menunaikan zakat."},
+   {"hlm": "7", "kutip": "أي إعطاؤها لمن وجد من المستحقين فورا إذا تمكن من الأداء ... وهم ثمانية أنواع", "teks": "Artinya memberikannya kepada orang yang berhak, dengan segera, ketika sudah bisa ditunaikan. Yang berhak menerimanya ada delapan golongan."},
+   {"hlm": "7", "kutip": "الأول فقير ... والثاني مسكين", "teks": "Pertama, fakir: tidak punya harta dan penghasilan, atau punya, tetapi tidak sampai separuh kebutuhannya. Misalnya butuh sepuluh, tetapi hanya mendapat empat. Kedua, miskin: punya separuh kebutuhannya atau lebih, tetapi belum cukup. Misalnya butuh sepuluh, tetapi hanya mendapat lima, atau sembilan.", "gambar": "butuh"},
+   {"hlm": "8–9", "kutip": "والثالث عامل ... والرابع المؤلفة ... والخامس الرقاب ... والسادس الغارم ... والسابع سبيل الله ... والثامن ابن السبيل", "teks": "Ketiga, amil: seperti orang yang memungut zakat, mencatatnya, dan membagikannya. Keempat, muallaf: seperti orang yang sudah masuk Islam, tetapi keyakinannya masih lemah. Kelima, riqab: budak yang membuat perjanjian merdeka dengan tuannya. Keenam, gharim: seperti orang yang berutang untuk perkara mubah, lalu tidak mampu melunasinya ketika jatuh tempo. Ketujuh, sabilillah: orang yang berperang dengan sukarela, tanpa bagian dari harta fai'. Kedelapan, ibnu sabil: musafir yang kekurangan bekal, asalkan perjalanannya bukan maksiat.", "daftar": {"judul": "GOLONGAN 3–8", "nomor": 3, "baris": [["Amil", "", "amil"], ["Muallaf", "", "muallaf"], ["Riqab", "", "riqab"], ["Gharim", "", "gharim"], ["Sabilillah", "", "sabilillah"], ["Ibnu sabil", "", "ibnu"]]}},
+   {"hlm": "9", "kutip": "وشرط آخذ الزكاة من هذه الثمانية حرية وإسلام وأن لا يكون هاشميا ولا مطلبيا", "teks": "Syarat penerima zakat: merdeka, beragama Islam, dan bukan keturunan Bani Hasyim atau Bani Muththalib."},
+   {"hlm": "9", "hadis": "sedekah", "buka": "Suatu ketika, al-Hasan memasukkan sebutir kurma sedekah ke mulutnya. Rasulullah shallallahu 'alaihi wasallam mengeluarkannya, lalu bersabda:", "arti": "Sesungguhnya kami, keluarga Muhammad, tidak halal menerima sedekah."}
+  ]},
+  {"judul": "Puasa Ramadhan", "segmen": [
+   {"matan": [18, 20], "teks": "Puasa Ramadhan. Puasa ini diwajibkan pada bulan Sya'ban, tahun kedua Hijriah."},
+   {"hlm": "9", "kutip": "لأنه مأخوذ من الرمض وهو الإحراق لرمض الذنوب فيه أي إحراقها", "teks": "Mengapa dinamakan Ramadhan? Karena diambil dari kata ramadh, artinya membakar. Di bulan itu dosa-dosa dibakar. Ada pula yang mengatakan, karena penamaannya bertepatan dengan panas yang sangat."},
+   {"hlm": "9", "kutip": "الصوم عموم وخصوص وخصوص الخصوص", "teks": "Syekh Ahmad al-Fasyani menyebutkan, puasa ada tiga tingkat. Pertama, puasa umum: menahan perut dan kemaluan dari keinginannya. Kedua, puasa khusus: menahan pendengaran, penglihatan, lisan, tangan, kaki, dan seluruh anggota badan dari dosa. Ketiga, puasa yang paling khusus: memalingkan hati dari keinginan yang rendah, dan menahannya dari selain Allah.", "daftar": {"judul": "TIGA TINGKAT PUASA", "nomor": true, "baris": [["Umum", "perut & kemaluan", "pertama"], ["Khusus", "seluruh anggota badan", "kedua"], ["Paling khusus", "hati", "ketiga"]]}}
+  ]},
+  {"judul": "Haji", "segmen": [
+   {"matan": [20, 26], "teks": "Berhaji ke Baitullah, bagi yang mampu menempuh perjalanannya."},
+   {"hlm": "9", "kutip": "أي قصده للحج أو العمرة", "teks": "Maksudnya, menuju Baitullah untuk melaksanakan haji atau umrah."},
+   {"hlm": "9", "kutip": "وهو من الشرائع القديمة بل ما من نبي إلا وحج خلافا لمن استثنى هودا وصالحا", "teks": "Haji termasuk syariat yang sudah lama. Bahkan, tidak ada seorang nabi pun kecuali pernah berhaji. Hanya saja, ada ulama yang mengecualikan Nabi Hud dan Nabi Shalih."}
+  ]}
+ ],
+ "ringkasan": {"buka": "Jadi, lima rukun Islam itu adalah:", "isi": ["Syahadat: meyakininya, bukan sekadar mengucapkannya.", "Shalat: ibadah badan lahiriah yang paling utama.", "Zakat: diberikan segera kepada delapan golongan.", "Puasa: menahan diri, dari perut sampai hati.", "Haji: menuju Baitullah bagi yang mampu."]},
+ "catatan": [
+  "'Tidak ada seorang pun yang dimaafkan meninggalkan shalat selama ia berakal' diterjemahkan apa adanya (hlm. 6). Pengecualian seperti haid dan nifas tidak disebut di kalimat itu.",
+  "Syarat 'merdeka' bagi penerima zakat (hlm. 9) tertulis setelah golongan riqab (hlm. 8); keduanya mengikuti kitab.",
+  "Contoh amil, muallaf, gharim, dan ibnu sabil diringkas; rincian di kitab lebih panjang.",
+  "'Bukan sekadar mengucapkannya' di ringkasan adalah kesimpulan dari kata 'tayaqqun' (meyakini).",
+  "Dilewati: riwayat 'tafakur sesaat lebih utama dari ibadah enam puluh tahun', riwayat pahala haji dan 70.000 jamaah, perjalanan haji Nabi Adam, serta kisah Muhammad bin al-Munkadir di Arafah, karena derajat riwayatnya perlu dinilai ustadz.",
+  "Hadis pertama dikutip kitab sebagian saja: 'buniyal Islamu ala khams ... wa hajjil bait'."
+ ]
+}

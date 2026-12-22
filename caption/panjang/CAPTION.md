@@ -5,6 +5,7 @@ Penjelasan Indonesia disusun sendiri dari kitab; terjemahan Abu Razin tidak dipa
 | Video | Teks | Bacaan Arab |
 |---|---|---|
 | panjang-safinah-air.mp4 | dikonfirmasi & di-ACC pemilik, 22 Des 2026 | belum didengar ustadz |
+| panjang-safinah-rukun-islam.mp4 | **belum diperiksa** (naskah/panjang/rukun-islam.json) | belum didengar ustadz |
 
 ## out/panjang-safinah-air.mp4 (No. 8, penjelasan Syekh Nawawi)
 
@@ -37,4 +38,38 @@ Suara narasi dan bacaan Arab dibuat dengan bantuan AI.
 ### TAG
 ```
 satu qullah, dua qullah, ukuran dua qullah, syekh nawawi al bantani, kasyifatus saja, safinatun najah, macam macam air, air musta'mal, bab thaharah, fiqih syafii, ngaji kitab
+```
+
+## out/panjang-safinah-rukun-islam.mp4 (No. 1, penjelasan Syekh Nawawi)
+
+### Judul
+```
+Lima Rukun Islam: Apa Maksudnya? Penjelasan Syekh Nawawi al-Bantani | Safinatun Najah
+```
+
+### Deskripsi
+```
+Kita mungkin sudah hafal lima rukun Islam. Tetapi, apa maksud setiap rukunnya?
+
+Penjelasan Syekh Nawawi al-Bantani tentang arti Islam dan rukunnya, makna syahadat, keutamaan shalat dan ibadah hati, delapan golongan penerima zakat, tiga tingkat puasa, dan haji.
+
+0:00 Lima rukun Islam
+0:17 Bagian 1: Arti Islam dan rukunnya
+1:09 Bagian 2: Syahadat
+2:14 Bagian 3: Shalat
+3:33 Bagian 4: Zakat
+5:31 Bagian 5: Puasa Ramadhan
+6:29 Bagian 6: Haji
+7:01 Ringkasan
+
+Sumber:
+Matan: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
+Syarah: Kasyifatus Saja, Syekh Muhammad Nawawi al-Bantani, cetakan 1298 H, hlm. 6-10
+
+Suara narasi dan bacaan Arab dibuat dengan bantuan AI.
+```
+
+### TAG
+```
+rukun islam, lima rukun islam, penjelasan rukun islam, syekh nawawi al bantani, kasyifatus saja, safinatun najah, makna syahadat, delapan golongan zakat, tingkatan puasa, ngaji kitab
 ```
