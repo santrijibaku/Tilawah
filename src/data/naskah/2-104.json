@@ -106,6 +106,8 @@
       "kalimat": [
         "Maka Allah melarang orang beriman memakai *kata itu*.",
         "Gantinya, ucapkan kata yang *tidak bisa disalahartikan*.",
+        "Bagaimana dipelintir? Sebagian orang Yahudi saat itu mengucapkannya sambil *memutar lidah*, dengan maksud *celaan* dalam bahasa mereka.",
+        "Sedangkan *Unzhurna* juga bermakna \"*perhatikanlah kami*\", tapi tidak bisa dipelintir.",
         "Apa pelajarannya untuk kita? Simak di *part 3*."
       ],
       "adegan": [
@@ -123,8 +125,14 @@
           "label_kartu": "QS AL-BAQARAH · AYAT 104"
         },
         {
+          "jenis": "ilustrasi",
+          "latar": "lukis_bisik_gang_yahudi",
+          "badge": "DIPELINTIR",
+          "dari": 2
+        },
+        {
           "jenis": "bersambung",
-          "dari": 2,
+          "dari": 4,
           "latar": "lukis_kebun_kurma",
           "badge": "ASBABUN NUZUL · PART 2",
           "judul": "PART 3",

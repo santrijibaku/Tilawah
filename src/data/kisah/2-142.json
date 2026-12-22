@@ -155,61 +155,61 @@
   },
   {
    "nomor": 2,
-   "durasi": 40.75,
+   "durasi": 49.68,
    "rekaman": "narasi/asbab-2-142/part-2.mp3",
    "bacaan": {
-    "mulai": 12.23,
-    "selesai": 34.76,
+    "mulai": 12.72,
+    "selesai": 35.25,
     "kata": [
-     12.28,
-     13.29,
-     14.3,
-     15.31,
-     16.96,
-     18.32,
-     20.03,
-     21.03,
-     22.03,
-     23.04,
-     24.04,
-     25.63,
-     26.71,
-     27.79,
-     28.88,
-     30.04,
-     30.83,
-     31.61,
-     32.4,
-     33.19,
-     33.97
+     12.77,
+     13.78,
+     14.79,
+     15.8,
+     17.45,
+     18.81,
+     20.52,
+     21.52,
+     22.53,
+     23.53,
+     24.53,
+     26.12,
+     27.2,
+     28.29,
+     29.37,
+     30.53,
+     31.32,
+     32.11,
+     32.89,
+     33.68,
+     34.47
     ],
     "dari_kata": 0,
     "sampai_kata": 20,
-    "adegan_mulai": 8.25,
+    "adegan_mulai": 8.742,
     "terjemah": [
      [
-      8.68,
-      10.88
+      9.17,
+      11.37
      ],
      [
-      12.28,
-      16.32
+      12.77,
+      16.81
      ],
      [
-      16.96,
-      19.68
+      17.45,
+      20.17
      ],
      [
-      20.03,
-      25.04
+      20.52,
+      25.53
      ],
      [
-      25.63,
-      29.96
+      26.12,
+      30.45
      ],
      [
-      30.04,
-      34.76
+      30.53,
+      35.25
      ]
     ]
    },
@@ -219,15 +219,22 @@
      "latar": "lukis_bisik_gang_yahudi",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
-     "selesai": 8.25
+     "selesai": 8.742
     },
     {
      "jenis": "ayat",
      "latar": "lukis_wahyu_turun",
      "badge": "QS AL-BAQARAH : 142",
      "label_kartu": "QS AL-BAQARAH · AYAT 142",
-     "mulai": 8.25,
-     "selesai": 35.88
+     "mulai": 8.742,
+     "selesai": 36.47
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_kabah_siang",
+     "badge": "TIMUR & BARAT MILIK ALLAH",
+     "mulai": 36.47,
+     "selesai": 44.81
     },
     {
      "jenis": "bersambung",
@@ -235,62 +242,68 @@
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
-     "mulai": 35.88,
-     "selesai": 40.75
+     "mulai": 44.81,
+     "selesai": 49.68
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 3.85,
+     "selesai": 4.24,
      "isi": "Sebagian orang Yahudi saat itu *mengingkarinya*.",
      "lama_ucap": 2.71
     },
     {
-     "mulai": 3.85,
-     "selesai": 8.25,
+     "mulai": 4.24,
+     "selesai": 8.742,
      "isi": "Mereka berkata: \"Apa yang *memalingkan* mereka dari kiblatnya?\"",
      "lama_ucap": 3.54
     },
     {
-     "mulai": 8.58,
-     "selesai": 12.18,
+     "mulai": 9.07,
+     "selesai": 12.67,
      "isi": "Allah berfirman, yang artinya:",
      "lama_ucap": 2.2
     },
     {
-     "mulai": 12.18,
-     "selesai": 16.86,
+     "mulai": 12.67,
+     "selesai": 17.35,
      "isi": "Orang-orang yang *kurang akalnya* diantara manusia akan berkata:",
      "lama_ucap": 4.04
     },
     {
-     "mulai": 16.86,
-     "selesai": 19.93,
+     "mulai": 17.35,
+     "selesai": 20.42,
      "isi": "\"Apakah yang *memalingkan* mereka (umat Islam)",
      "lama_ucap": 2.72
     },
     {
-     "mulai": 19.93,
-     "selesai": 25.53,
+     "mulai": 20.42,
+     "selesai": 26.02,
      "isi": "dari kiblatnya (Baitul Maqdis) yang dahulu mereka telah berkiblat kepadanya?\"",
      "lama_ucap": 5.01
     },
     {
-     "mulai": 25.53,
-     "selesai": 29.94,
+     "mulai": 26.02,
+     "selesai": 30.43,
      "isi": "Katakanlah: \"Kepunyaan Allah-lah *timur dan barat*;",
      "lama_ucap": 4.33
     },
     {
-     "mulai": 29.94,
-     "selesai": 35.36,
+     "mulai": 30.43,
+     "selesai": 35.85,
      "isi": "Dia memberi *petunjuk* kepada siapa yang dikehendaki-Nya ke *jalan yang lurus*\".",
      "lama_ucap": 4.72
     },
     {
-     "mulai": 35.88,
-     "selesai": 40.75,
+     "mulai": 36.47,
+     "selesai": 44.81,
+     "isi": "Allah sendiri yang menjawab: *timur dan barat* milik-Nya. Kiblat ditentukan oleh *perintah-Nya*.",
+     "lama_ucap": 6.72
+    },
+    {
+     "mulai": 44.81,
+     "selesai": 49.68,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
      "lama_ucap": 3.52
     }

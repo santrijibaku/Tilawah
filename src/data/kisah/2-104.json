@@ -144,48 +144,48 @@
   },
   {
    "nomor": 2,
-   "durasi": 34.82,
+   "durasi": 52.32,
    "rekaman": "narasi/asbab-2-104/part-2.mp3",
    "bacaan": {
-    "mulai": 12.74,
-    "selesai": 29.27,
+    "mulai": 13.26,
+    "selesai": 29.79,
     "kata": [
-     12.79,
-     13.34,
-     13.88,
-     15.59,
-     16.79,
-     17.99,
-     20.12,
-     21.54,
-     22.97,
-     25.59,
-     26.82,
-     28.04
+     13.31,
+     13.86,
+     14.4,
+     16.11,
+     17.31,
+     18.51,
+     20.64,
+     22.06,
+     23.49,
+     26.11,
+     27.34,
+     28.56
     ],
     "dari_kata": 0,
     "sampai_kata": 11,
-    "adegan_mulai": 8.6,
+    "adegan_mulai": 9.12,
     "terjemah": [
      [
-      9.22,
-      11.47
+      9.74,
+      11.99
      ],
      [
-      12.79,
-      14.43
+      13.31,
+      14.95
      ],
      [
-      15.59,
-      19.19
+      16.11,
+      19.71
      ],
      [
-      20.12,
-      24.39
+      20.64,
+      24.91
      ],
      [
-      25.59,
-      29.27
+      26.11,
+      29.79
      ]
     ]
    },
@@ -195,15 +195,22 @@
      "latar": "lukis_wahyu_masjid",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
-     "selesai": 8.6
+     "selesai": 9.12
     },
     {
      "jenis": "ayat",
      "latar": "lukis_madinah_pagi",
      "badge": "QS AL-BAQARAH : 104",
      "label_kartu": "QS AL-BAQARAH · AYAT 104",
-     "mulai": 8.6,
-     "selesai": 30.27
+     "mulai": 9.12,
+     "selesai": 30.89
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_bisik_gang_yahudi",
+     "badge": "DIPELINTIR",
+     "mulai": 30.89,
+     "selesai": 47.77
     },
     {
      "jenis": "bersambung",
@@ -211,56 +218,68 @@
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
-     "mulai": 30.27,
-     "selesai": 34.82
+     "mulai": 47.77,
+     "selesai": 52.32
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 4.09,
+     "selesai": 4.51,
      "isi": "Maka Allah melarang orang beriman memakai *kata itu*.",
      "lama_ucap": 3.2
     },
     {
-     "mulai": 4.09,
-     "selesai": 8.6,
+     "mulai": 4.51,
+     "selesai": 9.12,
      "isi": "Gantinya, ucapkan kata yang *tidak bisa disalahartikan*.",
      "lama_ucap": 3.76
     },
     {
-     "mulai": 9.12,
-     "selesai": 12.69,
+     "mulai": 9.64,
+     "selesai": 13.21,
      "isi": "Allah berfirman, yang artinya:",
      "lama_ucap": 2.25
     },
     {
-     "mulai": 12.69,
-     "selesai": 15.49,
+     "mulai": 13.21,
+     "selesai": 16.01,
      "isi": "Hai orang-orang yang beriman,",
      "lama_ucap": 1.64
     },
     {
-     "mulai": 15.49,
-     "selesai": 20.02,
+     "mulai": 16.01,
+     "selesai": 20.54,
      "isi": "janganlah kamu katakan (kepada Muhammad): \"*Raa'ina*\",",
      "lama_ucap": 3.6
     },
     {
-     "mulai": 20.02,
-     "selesai": 25.49,
+     "mulai": 20.54,
+     "selesai": 26.01,
      "isi": "tetapi katakanlah: \"*Unzhurna*\", dan \"*dengarlah*\".",
      "lama_ucap": 4.27
     },
     {
-     "mulai": 25.49,
-     "selesai": 29.87,
+     "mulai": 26.01,
+     "selesai": 30.39,
      "isi": "Dan bagi orang-orang yang kafir *siksaan yang pedih*.",
      "lama_ucap": 3.68
     },
     {
-     "mulai": 30.27,
-     "selesai": 34.82,
+     "mulai": 30.89,
+     "selesai": 40.61,
+     "isi": "Bagaimana dipelintir? Sebagian orang Yahudi saat itu mengucapkannya sambil *memutar lidah*, dengan maksud *celaan* dalam bahasa mereka.",
+     "lama_ucap": 8.32
+    },
+    {
+     "mulai": 40.61,
+     "selesai": 47.77,
+     "isi": "Sedangkan *Unzhurna* juga bermakna \"*perhatikanlah kami*\", tapi tidak bisa dipelintir.",
+     "lama_ucap": 5.76
+    },
+    {
+     "mulai": 47.77,
+     "selesai": 52.32,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
      "lama_ucap": 3.2
     }
