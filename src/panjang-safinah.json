@@ -1,0 +1,574 @@
+{
+ "id": "air",
+ "durasi": 295.3333333333333,
+ "klip": [
+  "08-1",
+  "08-2",
+  "11-3",
+  "10",
+  "11-1",
+  "11-2",
+  "14-1",
+  "17",
+  "20-1",
+  "20-2",
+  "20-3"
+ ],
+ "rekaman": "narasi/panjang-safinah-air/gabungan.mp3",
+ "adegan": [
+  {
+   "jenis": "judul",
+   "mulai": 0,
+   "selesai": 5.0,
+   "judul": "Macam-macam Air",
+   "judul_arab": "الْمَاءُ قَلِيلٌ وَكَثِيرٌ",
+   "bab": "BAB II · THAHARAH",
+   "daftar": [
+    {
+     "judul": "Air ada dua macam",
+     "ket": "No. 8 · Macam-macam Air"
+    },
+    {
+     "judul": "Jika kejatuhan najis",
+     "ket": "No. 8 · Macam-macam Air"
+    },
+    {
+     "judul": "Air dalam pembahasan lain",
+     "ket": "No. 10, 11, 14, 17 & 20"
+    }
+   ]
+  },
+  {
+   "jenis": "bagian",
+   "mulai": 5.0,
+   "selesai": 7.4,
+   "bagian": 1,
+   "dari": 3,
+   "judul": "Air ada dua macam",
+   "ket": "No. 8 · Macam-macam Air"
+  },
+  {
+   "jenis": "poin",
+   "mulai": 7.4,
+   "selesai": 29.92,
+   "bagian": 1,
+   "no": 8,
+   "judul": "Macam-macam Air",
+   "angka": null,
+   "arab": "الْمَاءُ قَلِيلٌ وَكَثِيرٌ، فَالْقَلِيلُ: مَا دُونَ الْقُلَّتَيْنِ، وَالْكَثِيرُ: قُلَّتَانِ فَأَكْثَرُ",
+   "kata": [
+    8.1,
+    8.74,
+    9.54,
+    10.86,
+    11.98,
+    12.18,
+    12.5,
+    13.74,
+    14.86,
+    15.54
+   ],
+   "akhir_arab": 16.5,
+   "terjemah": "Air ada dua macam: air yang sedikit dan air yang banyak. Air yang sedikit adalah air yang kurang dari dua qullah dan air yang banyak adalah yang sampai dua qullah atau lebih.",
+   "waktu": [
+    17.3,
+    29.02
+   ]
+  },
+  {
+   "jenis": "bagian",
+   "mulai": 29.92,
+   "selesai": 32.32,
+   "bagian": 2,
+   "dari": 3,
+   "judul": "Jika kejatuhan najis",
+   "ket": "No. 8 · Macam-macam Air"
+  },
+  {
+   "jenis": "poin",
+   "mulai": 32.32,
+   "selesai": 61.373,
+   "bagian": 2,
+   "no": 8,
+   "judul": "Macam-macam Air",
+   "angka": null,
+   "arab": "وَالْقَلِيلُ: يَتَنَجَّسُ بِوُقُوعِ النَّجَاسَةِ فِيهِ وَإِنْ لَمْ يَتَغَيَّرْ، وَالْمَاءُ الْكَثِيرُ: لَا يَتَنَجَّسُ إِلَّا إِذَا تَغَيَّرَ طَعْمُهُ أَوْ لَوْنُهُ أَوْ رِيحُهُ",
+   "kata": [
+    33.02,
+    34.22,
+    34.94,
+    35.58,
+    36.3,
+    36.94,
+    37.26,
+    37.473,
+    38.647,
+    39.14,
+    40.18,
+    40.38,
+    41.18,
+    41.66,
+    41.98,
+    42.62,
+    43.34,
+    43.58,
+    44.3,
+    44.54
+   ],
+   "akhir_arab": 45.26,
+   "terjemah": "Air yang sedikit akan menjadi najis jika kejatuhan najis ke dalamnya, sekalipun tidak berubah. Adapun air yang banyak maka tidak akan menjadi najis kecuali air tersebut telah berubah rasa, warna atau baunya.",
+   "waktu": [
+    46.06,
+    60.473
+   ]
+  },
+  {
+   "jenis": "bagian",
+   "mulai": 61.373,
+   "selesai": 63.773,
+   "bagian": 3,
+   "dari": 3,
+   "judul": "Air dalam pembahasan lain",
+   "ket": "No. 10, 11, 14, 17 & 20"
+  },
+  {
+   "jenis": "pembahasan",
+   "mulai": 63.773,
+   "selesai": 67.213,
+   "bagian": 3,
+   "no": 10,
+   "judul": "Rukun Mandi",
+   "judul_arab": "فُرُوضُ الْغُسْلِ"
+  },
+  {
+   "jenis": "poin",
+   "mulai": 67.213,
+   "selesai": 75.96,
+   "bagian": 3,
+   "no": 10,
+   "judul": "Rukun Mandi",
+   "angka": 2,
+   "arab": "وَتَعْمِيمُ الْبَدَنِ بِالْمَاءِ",
+   "kata": [
+    67.913,
+    68.66,
+    69.22
+   ],
+   "akhir_arab": 70.02,
+   "terjemah": "Meratakan air ke seluruh bagian tubuh dengan sempurna.",
+   "waktu": [
+    70.82,
+    75.06
+   ]
+  },
+  {
+   "jenis": "pembahasan",
+   "mulai": 75.96,
+   "selesai": 80.04,
+   "bagian": 3,
+   "no": 11,
+   "judul": "Syarat Sah Wudhu",
+   "judul_arab": "شُرُوطُ الْوُضُوءِ"
+  },
+  {
+   "jenis": "poin",
+   "mulai": 80.04,
+   "selesai": 90.874,
+   "bagian": 3,
+   "no": 11,
+   "judul": "Syarat Sah Wudhu",
+   "angka": 4,
+   "arab": "وَعَمَّا يَمْنَعُ وُصُولَ الْمَاءِ إِلَى الْبَشَرَةِ",
+   "kata": [
+    80.74,
+    81.3,
+    81.82,
+    82.3,
+    82.78,
+    82.98
+   ],
+   "akhir_arab": 83.82,
+   "terjemah": "Bersih dari segala sesuatu yang bisa menghalangi sampainya air ke kulit.",
+   "waktu": [
+    84.62,
+    89.974
+   ]
+  },
+  {
+   "jenis": "poin",
+   "mulai": 90.874,
+   "selesai": 102.594,
+   "bagian": 3,
+   "no": 11,
+   "judul": "Syarat Sah Wudhu",
+   "angka": 5,
+   "arab": "وَأَنْ لَا يَكُونَ عَلَى الْعُضْوِ مَا يُغَيِّرُ الْمَاءَ",
+   "kata": [
+    91.574,
+    91.867,
+    92.054,
+    92.574,
+    92.814,
+    93.334,
+    93.534,
+    94.134
+   ],
+   "akhir_arab": 95.014,
+   "terjemah": "Tidak ada sesuatu di salah satu anggota wudhu yang merubah keaslian air.",
+   "waktu": [
+    95.814,
+    101.694
+   ]
+  },
+  {
+   "jenis": "poin",
+   "mulai": 102.594,
+   "selesai": 109.727,
+   "bagian": 3,
+   "no": 11,
+   "judul": "Syarat Sah Wudhu",
+   "angka": 8,
+   "arab": "وَالْمَاءُ الطَّهُورُ",
+   "kata": [
+    103.294,
+    103.827
+   ],
+   "akhir_arab": 104.867,
+   "terjemah": "Kesucian air wudhu tersebut.",
+   "waktu": [
+    105.667,
+    108.827
+   ]
+  },
+  {
+   "jenis": "pembahasan",
+   "mulai": 109.727,
+   "selesai": 114.527,
+   "bagian": 3,
+   "no": 14,
+   "judul": "Kondisi yang Dibolehkan Tayammum",
+   "judul_arab": "أَسْبَابُ التَّيَمُّمِ"
+  },
+  {
+   "jenis": "poin",
+   "mulai": 114.527,
+   "selesai": 123.447,
+   "bagian": 3,
+   "no": 14,
+   "judul": "Kondisi yang Dibolehkan Tayammum",
+   "angka": null,
+   "arab": "أَسْبَابُ التَّيَمُّمِ ثَلَاثَةٌ:",
+   "kata": [
+    115.227,
+    115.787,
+    116.507
+   ],
+   "akhir_arab": 117.627,
+   "terjemah": "Sebab-sebab yang membolehkan tayammum ada tiga hal, yaitu:",
+   "waktu": [
+    118.427,
+    122.547
+   ]
+  },
+  {
+   "jenis": "poin",
+   "mulai": 123.447,
+   "selesai": 129.714,
+   "bagian": 3,
+   "no": 14,
+   "judul": "Kondisi yang Dibolehkan Tayammum",
+   "angka": 1,
+   "arab": "فَقْدُ الْمَاءِ",
+   "kata": [
+    124.147,
+    124.494
+   ],
+   "akhir_arab": 125.374,
+   "terjemah": "Tidak ada air untuk berwudhu.",
+   "waktu": [
+    126.174,
+    128.814
+   ]
+  },
+  {
+   "jenis": "poin",
+   "mulai": 129.714,
+   "selesai": 137.714,
+   "bagian": 3,
+   "no": 14,
+   "judul": "Kondisi yang Dibolehkan Tayammum",
+   "angka": 2,
+   "arab": "وَالْمَرَضُ",
+   "kata": [
+    130.414
+   ],
+   "akhir_arab": 131.494,
+   "terjemah": "Ada penyakit yang mengakibatkan tidak boleh memakai air.",
+   "waktu": [
+    132.294,
+    136.814
+   ]
+  },
+  {
+   "jenis": "poin",
+   "mulai": 137.714,
+   "selesai": 151.087,
+   "bagian": 3,
+   "no": 14,
+   "judul": "Kondisi yang Dibolehkan Tayammum",
+   "angka": 3,
+   "arab": "وَالِاحْتِيَاجُ إِلَيْهِ لِعَطَشِ حَيَوَانٍ مُحْتَرَمٍ",
+   "kata": [
+    138.414,
+    139.187,
+    139.627,
+    140.267,
+    140.987
+   ],
+   "akhir_arab": 141.907,
+   "terjemah": "Ada air hanya sekedar mencukupi kebutuhan minum manusia atau binatang yang muhtaram (yang dihormati).",
+   "waktu": [
+    142.707,
+    150.187
+   ]
+  },
+  {
+   "jenis": "pembahasan",
+   "mulai": 151.087,
+   "selesai": 155.207,
+   "bagian": 3,
+   "no": 17,
+   "judul": "Pembatal Tayammum",
+   "judul_arab": "مُبْطِلَاتُ التَّيَمُّمِ"
+  },
+  {
+   "jenis": "poin",
+   "mulai": 155.207,
+   "selesai": 166.514,
+   "bagian": 3,
+   "no": 17,
+   "judul": "Pembatal Tayammum",
+   "angka": 3,
+   "arab": "وَتَوَهُّمُ الْمَاءِ إِنْ تَيَمَّمَ لِفَقْدِهِ",
+   "kata": [
+    155.907,
+    156.614,
+    157.134,
+    157.294,
+    157.894
+   ],
+   "akhir_arab": 158.814,
+   "terjemah": "Ragu-ragu terdapatnya air, apabila dia bertayammum karena tidak ada air.",
+   "waktu": [
+    159.614,
+    165.614
+   ]
+  },
+  {
+   "jenis": "pembahasan",
+   "mulai": 166.514,
+   "selesai": 170.834,
+   "bagian": 3,
+   "no": 20,
+   "judul": "Cara Mensucikan Najis",
+   "judul_arab": "إِزَالَةُ النَّجَاسَةِ"
+  },
+  {
+   "jenis": "poin",
+   "mulai": 170.834,
+   "selesai": 189.474,
+   "bagian": 3,
+   "no": 20,
+   "judul": "Cara Mensucikan Najis",
+   "angka": null,
+   "arab": "الْمُغَلَّظَةُ تَطْهُرُ بِسَبْعِ غَسَلَاتٍ بَعْدَ إِزَالَةِ عَيْنِهَا إِحْدَاهُنَّ بِتُرَابٍ",
+   "kata": [
+    171.534,
+    172.414,
+    172.974,
+    173.494,
+    174.494,
+    174.894,
+    175.574,
+    176.174,
+    176.934
+   ],
+   "akhir_arab": 178.094,
+   "terjemah": "Najis besar (mughallazhah), menyucikannya dengan membasuhnya sebanyak tujuh kali, salah satunya menggunakan debu, setelah hilang zat najisnya.",
+   "waktu": [
+    178.894,
+    188.574
+   ]
+  },
+  {
+   "jenis": "poin",
+   "mulai": 189.474,
+   "selesai": 205.034,
+   "bagian": 3,
+   "no": 20,
+   "judul": "Cara Mensucikan Najis",
+   "angka": null,
+   "arab": "وَالْمُخَفَّفَةُ تَطْهُرُ بِرَشِّ الْمَاءِ عَلَيْهَا مَعَ الْغَلَبَةِ وَإِزَالَةِ عَيْنِهَا",
+   "kata": [
+    190.174,
+    191.094,
+    191.654,
+    192.094,
+    192.534,
+    193.334,
+    193.574,
+    194.294,
+    195.094
+   ],
+   "akhir_arab": 195.894,
+   "terjemah": "Najis ringan (mukhaffafah), menyucikannya dengan memercikkan air secara menyeluruh dan menghilangkan zat najisnya.",
+   "waktu": [
+    196.694,
+    204.134
+   ]
+  },
+  {
+   "jenis": "poin",
+   "mulai": 205.034,
+   "selesai": 217.594,
+   "bagian": 3,
+   "no": 20,
+   "judul": "Cara Mensucikan Najis",
+   "angka": null,
+   "arab": "وَالْمُتَوَسِّطَةُ تَنْقَسِمُ إِلَى قِسْمَيْنِ: عَيْنِيَّةٌ وَحُكْمِيَّةٌ.",
+   "kata": [
+    205.734,
+    206.894,
+    207.574,
+    207.894,
+    208.974,
+    210.054
+   ],
+   "akhir_arab": 211.414,
+   "terjemah": "Najis sedang (mutawassithah) terbagi dua bagian, yaitu:",
+   "waktu": [
+    212.214,
+    216.694
+   ]
+  },
+  {
+   "jenis": "poin",
+   "mulai": 217.594,
+   "selesai": 239.901,
+   "bagian": 3,
+   "no": 20,
+   "judul": "Cara Mensucikan Najis",
+   "angka": 1,
+   "arab": "الْعَيْنِيَّةُ: الَّتِي لَهَا لَوْنٌ وَرِيحٌ وَطَعْمٌ، فَلَا بُدَّ مِنْ إِزَالَةِ لَوْنِهَا وَرِيحِهَا وَطَعْمِهَا",
+   "kata": [
+    218.294,
+    219.414,
+    219.854,
+    220.294,
+    220.934,
+    221.734,
+    222.801,
+    223.094,
+    223.374,
+    223.574,
+    224.174,
+    224.934,
+    225.894
+   ],
+   "akhir_arab": 226.774,
+   "terjemah": "‘Ainiyyah, yaitu najis yang masih nampak warna, bau, atau rasanya, maka cara menyucikan najis ini dengan menghilangkan warna, bau, dan rasanya.",
+   "waktu": [
+    227.574,
+    239.001
+   ]
+  },
+  {
+   "jenis": "poin",
+   "mulai": 239.901,
+   "selesai": 262.074,
+   "bagian": 3,
+   "no": 20,
+   "judul": "Cara Mensucikan Najis",
+   "angka": 2,
+   "arab": "وَالْحُكْمِيَّةُ: الَّتِي لَا لَوْنَ وَلَا رِيحَ وَلَا طَعْمَ لَهَا، يَكْفِيكَ جَرْيُ الْمَاءِ عَلَيْهَا",
+   "kata": [
+    240.601,
+    241.854,
+    242.334,
+    242.654,
+    243.094,
+    243.454,
+    243.934,
+    244.254,
+    244.654,
+    245.534,
+    246.134,
+    246.494,
+    246.934
+   ],
+   "akhir_arab": 247.774,
+   "terjemah": "Hukmiyyah, yaitu najis yang tidak nampak warna, bau dan rasanya, maka cara menyucikan najis ini cukup dengan mengalirkan air pada benda yang terkena najis tersebut.",
+   "waktu": [
+    248.574,
+    261.174
+   ]
+  },
+  {
+   "jenis": "ringkasan",
+   "mulai": 262.074,
+   "selesai": 288.567,
+   "sel": [
+    {
+     "isi": "kurang dari dua qullah",
+     "waktu": [
+      263.274,
+      266.634
+     ]
+    },
+    {
+     "isi": "menjadi najis jika kejatuhan najis ke dalamnya, sekalipun tidak berubah",
+     "waktu": [
+      267.434,
+      273.634
+     ]
+    },
+    {
+     "isi": "sampai dua qullah atau lebih",
+     "waktu": [
+      274.434,
+      277.674
+     ]
+    },
+    {
+     "isi": "tidak akan menjadi najis kecuali air tersebut telah berubah rasa, warna atau baunya",
+     "waktu": [
+      278.474,
+      286.167
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "penutup",
+   "mulai": 288.567,
+   "selesai": 295.3333333333333,
+   "judul": "Macam-macam Air",
+   "teks": [
+    {
+     "isi": "Simpan video ini,",
+     "waktu": [
+      289.367,
+      291.034
+     ]
+    },
+    {
+     "isi": "dan bagikan ke orang yang kamu sayang.",
+     "waktu": [
+      291.384,
+      293.544
+     ]
+    }
+   ]
+  }
+ ]
+}
