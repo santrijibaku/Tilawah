@@ -32,7 +32,7 @@
  "part": [
   {
    "nomor": 1,
-   "durasi": 38.28,
+   "durasi": 50.06,
    "rekaman": "narasi/asbab-2-158/part-1.mp3",
    "bacaan": null,
    "adegan": [
@@ -41,28 +41,28 @@
      "latar": "lukis_shafa_marwah",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
-     "selesai": 11.13
+     "selesai": 11.14
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_kampung_bukit",
      "badge": "MASA JAHILIYAH",
-     "mulai": 11.13,
-     "selesai": 17.33
+     "mulai": 11.14,
+     "selesai": 17.68
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_shafa_marwah_redup",
      "badge": "MERASA BERAT",
-     "mulai": 17.33,
-     "selesai": 22.73
+     "mulai": 17.68,
+     "selesai": 33.63
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_majelis_tanya",
      "badge": "SEBUAH PERTANYAAN",
-     "mulai": 22.73,
-     "selesai": 34.09
+     "mulai": 33.63,
+     "selesai": 45.85
     },
     {
      "jenis": "bersambung",
@@ -70,52 +70,58 @@
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Jawaban dari Allah",
-     "mulai": 34.09,
-     "selesai": 38.28
+     "mulai": 45.85,
+     "selesai": 50.06
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 6.33,
+     "selesai": 6.23,
      "isi": "Berjalan antara *Shafa dan Marwah*, dulu membuat sebagian sahabat merasa *ragu*.",
-     "lama_ucap": 5.04
+     "lama_ucap": 5.14
     },
     {
-     "mulai": 6.33,
-     "selesai": 11.13,
+     "mulai": 6.23,
+     "selesai": 11.14,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 158*.",
-     "lama_ucap": 3.52
+     "lama_ucap": 3.67
     },
     {
-     "mulai": 11.13,
-     "selesai": 17.33,
+     "mulai": 11.14,
+     "selesai": 17.68,
      "isi": "Sebelum masuk Islam, *sebagian kaum Anshar* biasa memulai ihram untuk *sebuah berhala*.",
-     "lama_ucap": 5.28
+     "lama_ucap": 5.3
     },
     {
-     "mulai": 17.33,
-     "selesai": 22.73,
+     "mulai": 17.68,
+     "selesai": 23.28,
      "isi": "Karena itu, mereka *merasa berat* berjalan antara bukit Shafa dan Marwah.",
      "lama_ucap": 4.36
     },
     {
-     "mulai": 22.73,
-     "selesai": 28.21,
-     "isi": "Setelah masuk Islam, mereka *bertanya* kepada Rasulullah ﷺ:",
-     "lama_ucap": 4.72
+     "mulai": 23.28,
+     "selesai": 33.63,
+     "isi": "Sahabat *Anas bin Malik* berkata: \"Kami memandang keduanya termasuk *perkara jahiliyah*. Maka saat Islam datang, kami menahan diri darinya.\"",
+     "lama_ucap": 9.24
     },
     {
-     "mulai": 28.21,
-     "selesai": 34.09,
+     "mulai": 33.63,
+     "selesai": 39.69,
+     "isi": "Setelah masuk Islam, mereka *bertanya* kepada Rasulullah ﷺ:",
+     "lama_ucap": 4.82
+    },
+    {
+     "mulai": 39.69,
+     "selesai": 45.85,
      "isi": "\"Wahai Rasulullah, dahulu kami *merasa berat* berjalan antara Shafa dan Marwah.\"",
      "lama_ucap": 4.92
     },
     {
-     "mulai": 34.09,
-     "selesai": 38.28,
+     "mulai": 45.85,
+     "selesai": 50.06,
      "isi": "Apa jawaban dari Allah? Simak di *part 2*.",
-     "lama_ucap": 2.84
+     "lama_ucap": 2.86
     }
    ]
   },

@@ -39,7 +39,7 @@
  "part": [
   {
    "nomor": 1,
-   "durasi": 40.56,
+   "durasi": 51.6,
    "rekaman": "narasi/asbab-2-125/part-1.mp3",
    "bacaan": null,
    "adegan": [
@@ -48,28 +48,28 @@
      "latar": "lukis_kabah_siang",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
-     "selesai": 10.37
+     "selesai": 10.48
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_kabah_dibangun",
      "badge": "KA'BAH",
-     "mulai": 10.37,
-     "selesai": 16.77
+     "mulai": 10.48,
+     "selesai": 17.16
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_maqam",
      "badge": "MAQAM IBRAHIM",
-     "mulai": 16.77,
-     "selesai": 24.31
+     "mulai": 17.16,
+     "selesai": 34.39
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_usul_umar",
      "badge": "SEBUAH USULAN",
-     "mulai": 24.31,
-     "selesai": 35.6
+     "mulai": 34.39,
+     "selesai": 46.66
     },
     {
      "jenis": "bersambung",
@@ -77,52 +77,58 @@
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Jawaban dari langit",
-     "mulai": 35.6,
-     "selesai": 40.56
+     "mulai": 46.66,
+     "selesai": 51.6
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 5.13,
+     "selesai": 5.04,
      "isi": "Usulan seorang sahabat, ternyata *sama* dengan wahyu yang turun.",
-     "lama_ucap": 3.74
+     "lama_ucap": 3.88
     },
     {
-     "mulai": 5.13,
-     "selesai": 10.37,
+     "mulai": 5.04,
+     "selesai": 10.48,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 125*.",
      "lama_ucap": 4.13
     },
     {
-     "mulai": 10.37,
-     "selesai": 16.77,
+     "mulai": 10.48,
+     "selesai": 17.16,
      "isi": "Di Makkah ada *Ka'bah*, rumah Allah yang dibangun oleh Nabi *Ibrahim* dan Nabi *Ismail*.",
-     "lama_ucap": 5.35
+     "lama_ucap": 5.37
     },
     {
-     "mulai": 16.77,
-     "selesai": 24.31,
+     "mulai": 17.16,
+     "selesai": 24.91,
      "isi": "Di dekatnya ada sebuah batu: *Maqam Ibrahim*, tempat Nabi Ibrahim berdiri saat membangun Ka'bah.",
-     "lama_ucap": 6.44
+     "lama_ucap": 6.5
     },
     {
-     "mulai": 24.31,
-     "selesai": 29.65,
+     "mulai": 24.91,
+     "selesai": 34.39,
+     "isi": "Saat dinding Ka'bah makin tinggi, Nabi Ibrahim berdiri di atas *batu itu*, sementara Nabi Ismail mengangkatkan batu-batu bangunan.",
+     "lama_ucap": 8.31
+    },
+    {
+     "mulai": 34.39,
+     "selesai": 40.51,
      "isi": "Suatu hari, *Umar bin Khattab* berkata kepada Nabi ﷺ:",
-     "lama_ucap": 4.66
+     "lama_ucap": 4.8
     },
     {
-     "mulai": 29.65,
-     "selesai": 35.6,
+     "mulai": 40.51,
+     "selesai": 46.66,
      "isi": "\"Wahai Rasulullah, bagaimana jika kita jadikan *Maqam Ibrahim* sebagai *tempat shalat*?\"",
-     "lama_ucap": 4.84
+     "lama_ucap": 4.85
     },
     {
-     "mulai": 35.6,
-     "selesai": 40.56,
+     "mulai": 46.66,
+     "selesai": 51.6,
      "isi": "Lalu, apa jawaban dari langit? Simak di *part 2*.",
-     "lama_ucap": 3.61
+     "lama_ucap": 3.59
     }
    ]
   },

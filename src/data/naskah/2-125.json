@@ -50,6 +50,7 @@
         "Ini kisah turunnya Al-Baqarah *ayat 125*.",
         "Di Makkah ada *Ka'bah*, rumah Allah yang dibangun oleh Nabi *Ibrahim* dan Nabi *Ismail*.",
         "Di dekatnya ada sebuah batu: *Maqam Ibrahim*, tempat Nabi Ibrahim berdiri saat membangun Ka'bah.",
+        "Saat dinding Ka'bah makin tinggi, Nabi Ibrahim berdiri di atas *batu itu*, sementara Nabi Ismail mengangkatkan batu-batu bangunan.",
         "Suatu hari, *Umar bin Khattab* berkata kepada Nabi ﷺ:",
         "\"Wahai Rasulullah, bagaimana jika kita jadikan *Maqam Ibrahim* sebagai *tempat shalat*?\"",
         "Lalu, apa jawaban dari langit? Simak di *part 2*."
@@ -75,13 +76,13 @@
         },
         {
           "jenis": "ilustrasi",
-          "dari": 4,
+          "dari": 5,
           "latar": "lukis_usul_umar",
           "badge": "SEBUAH USULAN"
         },
         {
           "jenis": "bersambung",
-          "dari": 6,
+          "dari": 7,
           "latar": "lukis_wahyu_fajar",
           "badge": "ASBABUN NUZUL · PART 1",
           "judul": "PART 2",

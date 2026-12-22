@@ -3,28 +3,32 @@
  "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs). File terjemah: segmen pertama = 'Allah berfirman, yang artinya:', lalu satu segmen per potongan arti (terjemah Kemenag).",
  "part-1.mp3": [
   [
-   0.137,
-   8.48
+   0.0,
+   8.489
   ],
   [
-   9.84,
-   13.28
+   9.689,
+   13.129
   ],
   [
-   14.68,
-   19.76
+   14.329,
+   19.429
   ],
   [
-   20.453,
-   28.24
+   20.629,
+   28.416
   ],
   [
-   29.24,
-   32.4
+   29.616,
+   32.811
   ],
   [
-   33.32,
-   37.08
+   33.951,
+   40.741
+  ],
+  [
+   41.811,
+   45.588
   ]
  ],
  "part-2-narasi.mp3": [

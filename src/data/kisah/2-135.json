@@ -32,7 +32,7 @@
  "part": [
   {
    "nomor": 1,
-   "durasi": 38.28,
+   "durasi": 46.79,
    "rekaman": "narasi/asbab-2-135/part-1.mp3",
    "bacaan": null,
    "adegan": [
@@ -41,21 +41,21 @@
      "latar": "lukis_kampung_gang",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
-     "selesai": 14.53
+     "selesai": 14.18
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_ajakan_yahudi",
      "badge": "SEBUAH AJAKAN",
-     "mulai": 14.53,
-     "selesai": 29.09
+     "mulai": 14.18,
+     "selesai": 29.47
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_ajakan_nasrani",
      "badge": "AJAKAN SERUPA",
-     "mulai": 29.09,
-     "selesai": 33.17
+     "mulai": 29.47,
+     "selesai": 41.66
     },
     {
      "jenis": "bersambung",
@@ -63,46 +63,52 @@
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Jawaban dari Allah",
-     "mulai": 33.17,
-     "selesai": 38.28
+     "mulai": 41.66,
+     "selesai": 46.79
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 9.69,
+     "selesai": 9.54,
      "isi": "\"Ikutlah agama kami, niscaya kamu *mendapat petunjuk*.\" Ajakan ini pernah disampaikan kepada Nabi ﷺ.",
-     "lama_ucap": 8.34
+     "lama_ucap": 8.49
     },
     {
-     "mulai": 9.69,
-     "selesai": 14.53,
+     "mulai": 9.54,
+     "selesai": 14.18,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 135*.",
      "lama_ucap": 3.44
     },
     {
-     "mulai": 14.53,
-     "selesai": 20.3,
+     "mulai": 14.18,
+     "selesai": 20.48,
      "isi": "Di Madinah, *seorang pemuka Yahudi* berkata kepada Nabi ﷺ:",
-     "lama_ucap": 5.08
+     "lama_ucap": 5.1
     },
     {
-     "mulai": 20.3,
-     "selesai": 29.09,
+     "mulai": 20.48,
+     "selesai": 29.47,
      "isi": "\"Petunjuk itu hanyalah apa yang *kami ikuti*. Maka ikutilah kami, wahai Muhammad, niscaya engkau mendapat petunjuk.\"",
      "lama_ucap": 7.79
     },
     {
-     "mulai": 29.09,
-     "selesai": 33.17,
+     "mulai": 29.47,
+     "selesai": 33.8,
      "isi": "Dari kalangan *Nasrani*, ada pula yang berkata seperti itu.",
-     "lama_ucap": 3.16
+     "lama_ucap": 3.2
     },
     {
-     "mulai": 33.17,
-     "selesai": 38.28,
+     "mulai": 33.8,
+     "selesai": 41.66,
+     "isi": "Masing-masing merasa agamanya *paling benar*, dan mengajak Nabi ﷺ untuk mengikutinya.",
+     "lama_ucap": 6.79
+    },
+    {
+     "mulai": 41.66,
+     "selesai": 46.79,
      "isi": "Lalu, bagaimana Allah menjawabnya? Simak di *part 2*.",
-     "lama_ucap": 3.76
+     "lama_ucap": 3.78
     }
    ]
   },

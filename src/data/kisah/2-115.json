@@ -32,7 +32,7 @@
  "part": [
   {
    "nomor": 1,
-   "durasi": 43.44,
+   "durasi": 50.77,
    "rekaman": "narasi/asbab-2-115/part-1.mp3",
    "bacaan": null,
    "adegan": [
@@ -41,42 +41,42 @@
      "latar": "lukis_shalat_malam",
      "badge": "ASBABUN NUZUL · PART 1",
      "mulai": 0.0,
-     "selesai": 9.0
+     "selesai": 7.6
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_pasukan_malam",
      "badge": "PASUKAN KECIL",
-     "mulai": 9.0,
-     "selesai": 14.56
+     "mulai": 7.6,
+     "selesai": 18.96
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_gurun_malam",
      "badge": "MALAM GELAP",
-     "mulai": 14.56,
-     "selesai": 19.83
+     "mulai": 18.96,
+     "selesai": 24.51
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_shalat_utara",
      "badge": "KE ARAH UTARA",
-     "mulai": 19.83,
-     "selesai": 26.31
+     "mulai": 24.51,
+     "selesai": 31.74
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_shalat_selatan",
      "badge": "KE ARAH SELATAN",
-     "mulai": 26.31,
-     "selesai": 32.49
+     "mulai": 31.74,
+     "selesai": 38.73
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_garis_pagi",
      "badge": "PAGI HARI",
-     "mulai": 32.49,
-     "selesai": 38.56
+     "mulai": 38.73,
+     "selesai": 45.91
     },
     {
      "jenis": "bersambung",
@@ -84,58 +84,64 @@
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Jawaban Allah",
-     "mulai": 38.56,
-     "selesai": 43.44
+     "mulai": 45.91,
+     "selesai": 50.77
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 4.45,
+     "selesai": 3.59,
      "isi": "Shalat menghadap arah yang *salah*, apakah sia-sia?",
-     "lama_ucap": 2.84
+     "lama_ucap": 2.94
     },
     {
-     "mulai": 4.45,
-     "selesai": 9.0,
+     "mulai": 3.59,
+     "selesai": 7.6,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 115*.",
-     "lama_ucap": 3.04
+     "lama_ucap": 3.27
     },
     {
-     "mulai": 9.0,
-     "selesai": 14.56,
+     "mulai": 7.6,
+     "selesai": 13.4,
      "isi": "Suatu hari, Nabi ﷺ mengutus sebuah *pasukan kecil*.",
-     "lama_ucap": 5.01
+     "lama_ucap": 5.13
     },
     {
-     "mulai": 14.56,
-     "selesai": 19.83,
+     "mulai": 13.4,
+     "selesai": 18.96,
+     "isi": "Kisah ini diceritakan oleh *Jabir bin 'Abdillah*, yang ikut dalam pasukan itu.",
+     "lama_ucap": 4.95
+    },
+    {
+     "mulai": 18.96,
+     "selesai": 24.51,
      "isi": "Di perjalanan, malam begitu *gelap*. Mereka tidak tahu arah *kiblat*.",
-     "lama_ucap": 4.73
+     "lama_ucap": 4.82
     },
     {
-     "mulai": 19.83,
-     "selesai": 26.31,
+     "mulai": 24.51,
+     "selesai": 31.74,
      "isi": "Sebagian berkata: \"Kiblat ke arah *utara*.\" Mereka shalat, lalu membuat *garis* di tanah.",
-     "lama_ucap": 6.34
+     "lama_ucap": 6.49
     },
     {
-     "mulai": 26.31,
-     "selesai": 32.49,
+     "mulai": 31.74,
+     "selesai": 38.73,
      "isi": "Sebagian lagi berkata: \"Kiblat ke arah *selatan*.\" Mereka pun shalat, dan membuat garis.",
-     "lama_ucap": 6.1
+     "lama_ucap": 6.25
     },
     {
-     "mulai": 32.49,
-     "selesai": 38.56,
+     "mulai": 38.73,
+     "selesai": 45.91,
      "isi": "Pagi harinya, matahari terbit. Ternyata garis-garis itu *tidak mengarah ke kiblat*.",
-     "lama_ucap": 6.0
+     "lama_ucap": 6.44
     },
     {
-     "mulai": 38.56,
-     "selesai": 43.44,
+     "mulai": 45.91,
+     "selesai": 50.77,
      "isi": "Lalu, bagaimana shalat mereka? Simak di *part 2*.",
-     "lama_ucap": 3.53
+     "lama_ucap": 3.51
     }
    ]
   },
