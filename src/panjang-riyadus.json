@@ -1,0 +1,309 @@
+{
+ "nomor": 39,
+ "durasi": 193.76666666666668,
+ "rekaman": "narasi/panjang-riyadus-39/gabungan.mp3",
+ "adegan": [
+  {
+   "jenis": "pembuka",
+   "mulai": 0.0,
+   "selesai": 6.38,
+   "teks": [
+    {
+     "isi": "Mereka *tidak ikut* berangkat, tapi pahalanya *sama.*",
+     "arab": false,
+     "mulai": 0.0,
+     "selesai": 4.14,
+     "lama": 3.38
+    },
+    {
+     "isi": "Kok bisa?",
+     "arab": false,
+     "mulai": 4.14,
+     "selesai": 6.38,
+     "lama": 0.76
+    }
+   ],
+   "latar": [
+    "kafilah_kosong@dekat",
+    "kafilah_kosong@samping"
+   ],
+   "mulai_latar": [
+    0.0,
+    4.14
+   ]
+  },
+  {
+   "jenis": "judul",
+   "mulai": 6.38,
+   "selesai": 10.88,
+   "latar": [
+    "lembah"
+   ],
+   "perawi": "Jabir bin 'Abdillah Al-Anshari radhiyallahu 'anhuma",
+   "sumber": "HR. Muslim",
+   "bab": "Bab Ikhlas & Niat",
+   "nomor": 4
+  },
+  {
+   "jenis": "ilustrasi",
+   "mulai": 10.88,
+   "selesai": 17.52,
+   "teks": [
+    {
+     "isi": "Jabir bercerita: kami sedang bersama Nabi ﷺ dalam sebuah *peperangan.*",
+     "arab": false,
+     "mulai": 10.88,
+     "selesai": 17.52,
+     "lama": 5.78
+    }
+   ],
+   "latar": [
+    "lembah@dolly"
+   ],
+   "mulai_latar": [
+    10.88
+   ]
+  },
+  {
+   "jenis": "sabda",
+   "mulai": 17.52,
+   "selesai": 48.9,
+   "teks": [
+    {
+     "isi": "Lalu beliau *bersabda*:",
+     "arab": false,
+     "mulai": 17.52,
+     "selesai": 19.64,
+     "lama": 1.44
+    },
+    {
+     "isi": "",
+     "arab": true,
+     "mulai": 19.64,
+     "selesai": 30.54,
+     "lama": 0
+    },
+    {
+     "isi": "\"Di Madinah ada orang-orang yang *selalu bersama kalian.*\"",
+     "arab": false,
+     "mulai": 30.54,
+     "selesai": 34.7,
+     "lama": 3.57
+    },
+    {
+     "isi": "\"Tidaklah kalian menempuh perjalanan, atau melewati *lembah*, kecuali mereka bersama kalian.\"",
+     "arab": false,
+     "mulai": 34.7,
+     "selesai": 41.06,
+     "lama": 5.8
+    },
+    {
+     "isi": "\"Mereka *tertahan oleh sakit.*\"",
+     "arab": false,
+     "mulai": 41.06,
+     "selesai": 43.78,
+     "lama": 1.88
+    },
+    {
+     "isi": "Dalam riwayat lain: \"Mereka *ikut mendapat pahala* bersama kalian.\"",
+     "arab": false,
+     "mulai": 43.78,
+     "selesai": 48.9,
+     "lama": 4.36
+    }
+   ],
+   "latar": [
+    "lembah_senja@geser",
+    "lembah_senja@rendah",
+    "lembah_senja@orbit",
+    "lembah_senja@mundur",
+    "lembah_senja@dekat"
+   ],
+   "mulai_latar": [
+    17.52,
+    30.54,
+    34.7,
+    41.06,
+    43.78
+   ],
+   "arab": "إِنَّ بِالْمَدِينَةِ لَرِجَالًا مَا سِرْتُمْ مَسِيرًا وَلَا قَطَعْتُمْ وَادِيًا إِلَّا كَانُوا مَعَكُمْ، حَبَسَهُمُ الْمَرَضُ",
+   "kata": [
+    20.12,
+    20.44,
+    21.4,
+    22.52,
+    22.92,
+    23.48,
+    24.44,
+    24.84,
+    25.56,
+    26.36,
+    26.92,
+    27.4,
+    28.6,
+    29.24
+   ],
+   "akhir_arab": 30.04
+  },
+  {
+   "jenis": "ilustrasi",
+   "mulai": 48.9,
+   "selesai": 57.22,
+   "teks": [
+    {
+     "isi": "Dalam riwayat Bukhari dari Anas, ini disabdakan saat pulang dari *Perang Tabuk*:",
+     "arab": false,
+     "mulai": 48.9,
+     "selesai": 54.18,
+     "lama": 4.73
+    },
+    {
+     "isi": "\"Mereka tertahan oleh *uzur.*\"",
+     "arab": false,
+     "mulai": 54.18,
+     "selesai": 57.22,
+     "lama": 2.15
+    }
+   ],
+   "latar": [
+    "rumah@samping",
+    "rumah@dolly"
+   ],
+   "mulai_latar": [
+    48.9,
+    54.18
+   ]
+  },
+  {
+   "jenis": "lengkap",
+   "mulai": 57.22,
+   "selesai": 91.363,
+   "latar": [
+    "lembah_senja"
+   ],
+   "mode": "arab",
+   "isi": "وعن أبي عبد الله جابر بن عبد الله الأنصارى رضي الله عنهما قال: كنا مع النبي صلى الله عليه وسلم في غزاةٍ فقال: \"إن بالمدينة لرجالاً ما سرتم مسيراً، ولا قطعتم وادياً إلا كانوا معكم حبسهم المرض\" وفى رواية: \"إلا شاركوكم في الأجر\" رواه مسلم",
+   "label": "RIWAYAT MUSLIM · DARI JABIR",
+   "ke": 1,
+   "dari": 2
+  },
+  {
+   "jenis": "lengkap",
+   "mulai": 91.363,
+   "selesai": 118.363,
+   "latar": [
+    "lembah_senja"
+   ],
+   "mode": "terjemah",
+   "isi": "Jabir bin Abdillah Al-Anshari radhiyallahu 'anhuma berkata: Kami bersama Nabi ﷺ dalam sebuah peperangan, lalu beliau bersabda, \"Sesungguhnya di Madinah ada orang-orang yang tidaklah kalian menempuh suatu perjalanan dan tidak pula melewati suatu lembah, kecuali mereka bersama kalian. Mereka tertahan oleh sakit.\" Dalam riwayat lain: \"kecuali mereka ikut serta bersama kalian dalam pahala.\" (HR. Muslim).",
+   "label": "RIWAYAT MUSLIM · DARI JABIR",
+   "ke": 1,
+   "dari": 2
+  },
+  {
+   "jenis": "lengkap",
+   "mulai": 118.363,
+   "selesai": 144.649,
+   "latar": [
+    "lembah_senja"
+   ],
+   "mode": "arab",
+   "isi": "ورواه البخاري عن أنس رضي الله عنه قال: رجعنا من غزوة تبوك مع النبي صلى الله عليه وسلم فقال: \" إن أقواماً خلفنا بالمدينة ما سلكنا شعباً ولا وادياً إلا وهم معنا، حبسهم العذر\"",
+   "label": "RIWAYAT AL-BUKHARI · DARI ANAS",
+   "ke": 2,
+   "dari": 2
+  },
+  {
+   "jenis": "lengkap",
+   "mulai": 144.649,
+   "selesai": 165.285,
+   "latar": [
+    "lembah_senja"
+   ],
+   "mode": "terjemah",
+   "isi": "Al-Bukhari meriwayatkan dari Anas radhiyallahu 'anhu: Kami pulang dari Perang Tabuk bersama Nabi ﷺ, lalu beliau bersabda, \"Sesungguhnya ada orang-orang yang kita tinggalkan di Madinah; tidaklah kita melewati jalan di bukit atau lembah, kecuali mereka bersama kita. Mereka tertahan oleh uzur.\"",
+   "label": "RIWAYAT AL-BUKHARI · DARI ANAS",
+   "ke": 2,
+   "dari": 2
+  },
+  {
+   "jenis": "pelajaran",
+   "mulai": 165.285,
+   "selesai": 175.205,
+   "teks": [
+    {
+     "isi": "Niat tulus bisa *menyamai* amal.",
+     "arab": false,
+     "mulai": 165.285,
+     "selesai": 168.325,
+     "lama": 2.35
+    },
+    {
+     "isi": "Uzur yang benar tidak *memutus* pahala.",
+     "arab": false,
+     "mulai": 168.325,
+     "selesai": 171.605,
+     "lama": 2.59
+    },
+    {
+     "isi": "Jangan *mencari-cari* alasan untuk tidak beramal.",
+     "arab": false,
+     "mulai": 171.605,
+     "selesai": 175.205,
+     "lama": 2.74
+    }
+   ],
+   "latar": [
+    "fajar@geser",
+    "fajar@rendah",
+    "fajar@orbit"
+   ],
+   "mulai_latar": [
+    165.285,
+    168.325,
+    171.605
+   ],
+   "poin": [
+    "Niat tulus bisa menyamai amal",
+    "Uzur yang benar tak memutus pahala",
+    "Jangan mencari-cari alasan"
+   ]
+  },
+  {
+   "jenis": "makna",
+   "mulai": 175.205,
+   "selesai": 184.932,
+   "latar": [
+    "fajar"
+   ],
+   "isi": "Orang yang sungguh-sungguh berniat beramal, tetapi terhalang uzur seperti sakit, tetap mendapat pahala seperti orang yang melakukannya."
+  },
+  {
+   "jenis": "penutup",
+   "mulai": 184.932,
+   "selesai": 193.76666666666668,
+   "teks": [
+    {
+     "isi": "*Simpan* video ini,",
+     "arab": false,
+     "mulai": 184.932,
+     "selesai": 186.612,
+     "lama": 1.12
+    },
+    {
+     "isi": "dan *bagikan* ke orang yang kamu sayang.",
+     "arab": false,
+     "mulai": 186.612,
+     "selesai": 190.752,
+     "lama": 2.24
+    }
+   ],
+   "latar": [
+    "fajar"
+   ],
+   "mulai_latar": [
+    184.932
+   ]
+  }
+ ]
+}

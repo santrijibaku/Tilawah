@@ -81,7 +81,7 @@ export const hitungDurasi: CalculateMetadataFunction<HadistProps> = ({props}) =>
 /* ---------- Teks kata per kata ---------- */
 
 type Potong = {teks: string; emas: boolean};
-const pecah = (isi: string) => {
+export const pecah = (isi: string) => {
   // Setiap kata (dipisah spasi) bisa berisi bagian emas: "*kata emas*" -> warna emas.
   // Tanda baca tetap menempel pada kata, tanpa spasi tambahan.
   const kata: Potong[][] = [];
@@ -98,7 +98,7 @@ const pecah = (isi: string) => {
 };
 
 // Warna hex -> rgba, supaya teks redup tanpa 'opacity' (opacity per kata bikin kedip saat render)
-const alfa = (hex: string, a: number) => {
+export const alfa = (hex: string, a: number) => {
   const h = hex.replace('#', '').slice(0, 6);
   const n = parseInt(h, 16);
   return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a.toFixed(3)})`;
@@ -1082,7 +1082,7 @@ const PemandanganDirham: React.FC<{durasi: number; redup?: boolean}> = ({durasi,
   );
 };
 
-const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar: penuh, durasi, redup}) => {
+export const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar: penuh, durasi, redup}) => {
   const [latar, gaya2D] = (penuh ?? '').split('@');
   if (gaya2D && !latar.startsWith('iso_')) {
     return <Gerak2DCtx.Provider value={gaya2D}><Latar latar={latar} durasi={durasi} redup={redup} /></Gerak2DCtx.Provider>;
