@@ -4890,7 +4890,7 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 
 اللَّهُمَّ إِنْ كُنْتُ فَعَلْتُ ذَلِكَ ابْتِغَاءَ وَجْهِكَ فَفَرِّجْ عَنَّا مَا نَحْنُ فِيهِ
 
-"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+"Ya Allah, jika aku melakukannya karena mengharap ridha-Mu, bukakanlah kami dari keadaan ini."
 (Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih)
 
 Amal saleh yang dikerjakan ikhlas karena Allah bisa menjadi wasilah doa dan jalan keluar dari kesulitan: berbakti kepada orang tua, menahan diri dari zina karena takut kepada Allah, dan menunaikan amanah.
@@ -4912,7 +4912,7 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 ```
 3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨
 
-"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+"Ya Allah, jika aku melakukannya karena mengharap ridha-Mu, bukakanlah kami dari keadaan ini."
 (Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih)
 
 Amal saleh yang dikerjakan ikhlas karena Allah bisa menjadi wasilah doa dan jalan keluar dari kesulitan: berbakti kepada orang tua, menahan diri dari zina karena takut kepada Allah, dan menunaikan amanah.
@@ -4933,7 +4933,7 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 ### TikTok
 ```
 3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨
-"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+"Ya Allah, jika aku melakukannya karena mengharap ridha-Mu, bukakanlah kami dari keadaan ini."
 (Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih)
 📖 Riyadus Shalihin no. 12
 
@@ -4955,7 +4955,7 @@ Judul:
 ```
 Deskripsi:
 ```
-"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+"Ya Allah, jika aku melakukannya karena mengharap ridha-Mu, bukakanlah kami dari keadaan ini."
 (Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih)
 📖 Riyadus Shalihin no. 12
 
@@ -4977,7 +4977,7 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 ```
 3 orang terkurung di gua. Yang menyelamatkan: amal ikhlas 🪨
 
-"Ya Allah, jika aku melakukannya karena mengharap wajah-Mu, bukakanlah kami dari keadaan ini."
+"Ya Allah, jika aku melakukannya karena mengharap ridha-Mu, bukakanlah kami dari keadaan ini."
 (Ibnu Umar radhiyallahu 'anhuma · Muttafaq 'alaih) · Riyadus Shalihin no. 12
 
 ✅ Amal ikhlas jadi jalan keluar
@@ -6158,7 +6158,7 @@ Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿
 
 يَضْحَكُ اللَّهُ إِلَى رَجُلَيْنِ يَقْتُلُ أَحَدُهُمَا الْآخَرَ يَدْخُلَانِ الْجَنَّةَ
 
-"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+"Allah tertawa (sesuai keagungan-Nya, tidak serupa dengan makhluk) kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
 (Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
 
 Islam menghapus dosa sebelumnya. Seburuk apa pun masa lalu, Allah bisa memberi hidayah dan akhir yang baik.
@@ -6180,7 +6180,7 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 ```
 Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿
 
-"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+"Allah tertawa (sesuai keagungan-Nya, tidak serupa dengan makhluk) kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
 (Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
 
 Islam menghapus dosa sebelumnya. Seburuk apa pun masa lalu, Allah bisa memberi hidayah dan akhir yang baik.
@@ -6201,7 +6201,7 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 ### TikTok
 ```
 Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿
-"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+"Allah tertawa (sesuai keagungan-Nya, tidak serupa dengan makhluk) kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
 (Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
 📖 Riyadus Shalihin no. 24
 
@@ -6223,7 +6223,7 @@ Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿 #Shorts
 ```
 Deskripsi:
 ```
-"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+"Allah tertawa (sesuai keagungan-Nya, tidak serupa dengan makhluk) kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
 (Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih)
 📖 Riyadus Shalihin no. 24
 
@@ -6245,7 +6245,7 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 ```
 Yang satu membunuh yang lain, tapi keduanya masuk surga? 🌿
 
-"Allah tertawa kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
+"Allah tertawa (sesuai keagungan-Nya, tidak serupa dengan makhluk) kepada dua orang: salah satunya membunuh yang lain, namun keduanya masuk surga."
 (Abu Hurairah radhiyallahu 'anhu · Muttafaq 'alaih) · Riyadus Shalihin no. 24
 
 ✅ Islam menghapus dosa sebelumnya
