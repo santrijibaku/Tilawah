@@ -1,35 +1,36 @@
 # Caption video panjang Safinatun Najah (YouTube)
 
-Belum untuk tayang: (1) matan & terjemah masih bertanda "perlu diperiksa" di naskah/; (2) terjemah Abu Razin hanya diizinkan untuk tujuan non-komersil (lihat `izin_terjemah` di src/safinah.json). Suara narasi & bacaan Arab dibuat dengan AI (ElevenLabs).
+**BELUM UNTUK TAYANG.** Penjelasan Indonesia disusun sendiri dari kitab dan belum diperiksa ustadz (`diverifikasi_ustadz: belum` di bahan-safinah/naskah-air-syekh-nawawi.md). Bacaan matan & hadis juga perlu didengar ustadz. Suara dibuat dengan AI (ElevenLabs). Terjemahan Abu Razin tidak dipakai di video ini.
 
-## out/panjang-safinah-air.mp4 (No. 8, ditambah ketentuan air di No. 10, 11, 14, 17 & 20)
+## out/panjang-safinah-air.mp4 (No. 8, penjelasan Syekh Nawawi)
 
 ### Judul
 ```
-Macam-macam Air: Sedikit, Banyak, dan Jika Kena Najis | Safinatun Najah Bab Thaharah
+Satu Qullah, Dua Qullah: Seberapa Banyak? Penjelasan Syekh Nawawi al-Bantani | Safinatun Najah
 ```
 
 ### Deskripsi
 ```
-Air yang sedikit dan air yang banyak: apa bedanya jika kejatuhan najis?
+Air di bak kejatuhan najis. Masih boleh dipakai wudhu, atau tidak?
 
-Pembahasan Macam-macam Air dari kitab Safinatun Najah, dilanjutkan ketentuan tentang air di pembahasan lain: mandi, wudhu, tayammum, dan mensucikan najis.
+Penjelasan Syekh Nawawi al-Bantani tentang air sedikit dan air banyak, ukuran dua qullah menurut timbangan dan wadahnya, najis yang dimaafkan, air yang berubah, dan air yang mengalir.
 
-0:00 Bagian 1: Air ada dua macam
-0:29 Bagian 2: Jika kejatuhan najis
-1:01 Bagian 3: Air dalam rukun mandi
-1:15 Air dalam syarat sah wudhu
-1:49 Air dan tayammum
-2:31 Pembatal tayammum
-2:46 Cara mensucikan najis
-4:22 Ringkasan
+0:00 Air di bak kejatuhan najis
+0:19 Bagian 1: Air sedikit dan air banyak
+1:12 Bagian 2: Dua qullah itu seberapa?
+2:13 Bagian 3: Kalau kejatuhan najis
+3:53 Bagian 4: Berubah karena benda suci
+4:52 Bagian 5: Air mengalir
+5:19 Ringkasan
 
 Sumber:
 Matan: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
-Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
+Syarah: Kasyifatus Saja, Syekh Muhammad Nawawi al-Bantani, cetakan 1298 H, hlm. 25-27 dan 31
+
+Suara narasi dan bacaan Arab dibuat dengan bantuan AI.
 ```
 
 ### TAG
 ```
-safinatun najah, macam macam air, dua qullah, bab thaharah, fiqih syafii, syarat sah wudhu, tayammum, cara mensucikan najis, ngaji kitab, kitab safinah
+satu qullah, dua qullah, ukuran dua qullah, syekh nawawi al bantani, kasyifatus saja, safinatun najah, macam macam air, air musta'mal, bab thaharah, fiqih syafii, ngaji kitab
 ```

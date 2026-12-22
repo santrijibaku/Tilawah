@@ -39,7 +39,7 @@ const bintang8 = (cx: number, cy: number, r: number) =>
     return `${(cx + rr * Math.cos(a)).toFixed(1)},${(cy + rr * Math.sin(a)).toFixed(1)}`;
   }).join(' ');
 
-const Latar: React.FC = () => {
+export const Latar: React.FC = () => {
   const f = useCurrentFrame();
   const gelombang = (dasar: number, amp: number, fase: number, warna: string) => {
     let d = `M 0 ${dasar}`;
@@ -79,7 +79,7 @@ const Latar: React.FC = () => {
 
 /* ---------- Bagian kecil ---------- */
 
-const useMasuk = () => {
+export const useMasuk = () => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   return (tunda: number): React.CSSProperties => {
@@ -105,15 +105,15 @@ const Isi: React.FC<{isi: string; waktu: Waktu; t: number; warna?: string}> = ({
   );
 };
 
-const Pil: React.FC<{children: React.ReactNode; warna?: string}> = ({children, warna = '#5B2C3E'}) => (
+export const Pil: React.FC<{children: React.ReactNode; warna?: string}> = ({children, warna = '#5B2C3E'}) => (
   <div style={{background: warna, color: KRIM, borderRadius: 999, padding: '9px 28px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 27, letterSpacing: 2}}>{children}</div>
 );
 
-const Kartu: React.FC<{children: React.ReactNode; style?: React.CSSProperties}> = ({children, style}) => (
+export const Kartu: React.FC<{children: React.ReactNode; style?: React.CSSProperties}> = ({children, style}) => (
   <div style={{background: '#FBF5E6', borderRadius: 32, boxShadow: '0 24px 60px #00000055', ...style}}>{children}</div>
 );
 
-const Tengah: React.FC<{children: React.ReactNode; atas?: number}> = ({children, atas = 110}) => (
+export const Tengah: React.FC<{children: React.ReactNode; atas?: number}> = ({children, atas = 110}) => (
   <div style={{position: 'absolute', left: 150, right: 150, top: atas, height: 940 - atas, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', color: KRIM, fontFamily: SERIF_FONT}}>{children}</div>
 );
 
@@ -243,7 +243,7 @@ const Penutup: React.FC<{a: Adegan}> = ({a}) => {
 const PETA: Record<string, React.FC<{a: Adegan}>> = {judul: Judul, bagian: Bagian, pembahasan: Pembahasan, poin: Poin, ringkasan: Ringkasan, penutup: Penutup};
 
 // lebur masuk & keluar tiap adegan
-const Lebur: React.FC<{lama: number; pertama: boolean; children: React.ReactNode}> = ({lama, pertama, children}) => {
+export const Lebur: React.FC<{lama: number; pertama: boolean; children: React.ReactNode}> = ({lama, pertama, children}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 8, lama - 8, lama], [pertama ? 1 : 0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
