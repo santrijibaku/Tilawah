@@ -7,8 +7,8 @@
 set -e
 N=$1
 IN=${IN:-out/hadist-$N-kisah.mp4}; OUT=${OUT:-out/hadist-$N-hook.mp4}; P=${P:-out/pembuka-3d.mp4}
-# H: akhir adegan pembuka (hook) di video -kisah, dari src/hadist.json
-H=$(python3 -c "import json;d=json.load(open('src/hadist.json'));h=[x for x in d['hadist'] if x['nomor']==$N][0];print(h['video']['adegan'][0]['selesai'])")
+# H: akhir adegan pembuka (hook) di video -kisah, dari src/hadist.json (bisa diganti lewat H=<detik>)
+H=${H:-$(python3 -c "import json;d=json.load(open('src/hadist.json'));h=[x for x in d['hadist'] if x['nomor']==$N][0];print(h['video']['adegan'][0]['selesai'])")}
 # Jembatan: klip tokoh ke-2 pembuka 3D, mulai tepat setelah kata 'nih?' tokoh pertama selesai
 B0=4.62
 PD=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$P")
