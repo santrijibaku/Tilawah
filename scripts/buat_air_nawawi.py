@@ -46,6 +46,16 @@ def ucap(nama, s, mulai, a=0, b=None):
     semua = [k for q in SEG[nama] for k in q]
     return bunyi(f"air-nawawi/{nama}.mp3", SEG[nama][s][a:b], mulai, semua)
 
+# Kata "dzira'" di rekaman pertama terdengar "zero"; bagian yang memuatnya diganti rekaman dzira-*.mp3 (ejaan "dzirak").
+GANTI = {("bagian2", 1): (5, "dzira-persegi", 0), ("bagian2", 2): (7, "dzira-bulat", 3), ("bagian2", 3): (7, "dzira-segitiga", 7), ("bagian5", 3): (8, "dzira-ringkas", 0)}
+def ucap_dzira(nama, s, mulai):
+    n, baru, m = GANTI[nama, s]
+    awal = ucap(nama, s, mulai, 0, n)
+    lanjut = ucap(baru, 0, awal[-1][2] + 0.42, m)
+    asli = [k[0] for k in SEG[nama][s]]
+    assert [k[0].strip(",.:").lower() for k in awal + lanjut] == [k.strip(",.:").lower() for k in asli]
+    return [[w, k[1], k[2]] for w, k in zip(asli, awal + lanjut)]
+
 def arab(i, a, b, mulai):
     semua = KLIP[i]["arab"]["kata"]
     return bunyi(f"safinah-{i}/arab.mp3", semua[a:b], mulai, semua)
@@ -73,7 +83,7 @@ def kartu(n):
 
 def syarah(n, nama, s, hlm, kutip=None, a=0, b=None, gambar=None, **x):
     """Penjelasan Syekh Nawawi: kutipan Arab tampil di layar (tidak dibacakan), penjelasannya dinarasikan."""
-    k = ucap(nama, s, t + 0.8, a, b)
+    k = ucap_dzira(nama, s, t + 0.8) if (nama, s) in GANTI else ucap(nama, s, t + 0.8, a, b)
     tambah("syarah", k[-1][2] + 1.1, bagian=n, hlm=hlm, kutip=kutip, teks=rapi(k), gambar=gambar, **x)
 
 def matan(n, i, a, b, nama, s, c=0, d=None, **x):
@@ -129,7 +139,7 @@ syarah(5, "bagian5", 1, "27", "وهي الدفعة التي بين حافتي ا
 # ---------- ringkasan & penutup ----------
 a = ucap("bagian5", 2, t + 0.8); isi = []; s = a[-1][2] + 0.5
 for n in (3, 4, 5):
-    w = ucap("bagian5", n, s); w[1][0] = w[1][0].capitalize(); isi.append(w[1:]); s = w[-1][2] + 0.8
+    w = ucap_dzira("bagian5", n, s) if n == 3 else ucap("bagian5", n, s); w[1][0] = w[1][0].capitalize(); isi.append(w[1:]); s = w[-1][2] + 0.8
 tambah("ringkasan", s + 1.2, pengantar=a, isi=isi)
 semua = [k for q in KLIP["08-2"]["kalimat"] for k in q["kata"]]
 q = {x["id"]: x["kata"] for x in KLIP["08-2"]["kalimat"]}
@@ -139,7 +149,10 @@ tambah("penutup", b[-1][2] + 4.5, teks=[a, b])
 F = round(t * 30); durasi = F / 30; adegan[-1]["selesai"] = durasi
 mix = np.zeros(int(durasi * SR) + SR, np.float32); akhir = 0
 for m, x in potongan:
-    j = int(m * SR); assert j >= akhir - 200, ("tumpang tindih", m); mix[j:j + len(x)] += x; akhir = j + len(x)
+    j = int(m * SR); lebih = max(0, akhir - j)
+    # ekor potongan boleh bertumpuk hanya bila keduanya sunyi
+    assert lebih < 200 or max(np.abs(mix[j:akhir]).max(), np.abs(x[:lebih]).max()) < 0.03, ("tumpang tindih", m, lebih / SR)
+    mix[j:j + len(x)] += x; akhir = j + len(x)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-t", str(durasi), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
                 "-ar", str(SR), "-b:a", "160k", str(N / "air-nawawi/gabungan.mp3")], input=mix.tobytes(), check=True)
 (ROOT / "src/air-nawawi.json").write_text(json.dumps({"durasi": durasi, "adegan": adegan}, ensure_ascii=False, indent=0), "utf-8")

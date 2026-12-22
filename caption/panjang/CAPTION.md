@@ -18,10 +18,10 @@ Penjelasan Syekh Nawawi al-Bantani tentang air sedikit dan air banyak, ukuran du
 0:00 Air di bak kejatuhan najis
 0:19 Bagian 1: Air sedikit dan air banyak
 1:12 Bagian 2: Dua qullah itu seberapa?
-2:13 Bagian 3: Kalau kejatuhan najis
-3:53 Bagian 4: Berubah karena benda suci
-4:52 Bagian 5: Air mengalir
-5:19 Ringkasan
+2:14 Bagian 3: Kalau kejatuhan najis
+3:54 Bagian 4: Berubah karena benda suci
+4:53 Bagian 5: Air mengalir
+5:21 Ringkasan
 
 Sumber:
 Matan: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
