@@ -141,44 +141,44 @@
   },
   {
    "nomor": 2,
-   "durasi": 47.19,
+   "durasi": 47.07,
    "rekaman": "narasi/asbab-2-115/part-2.mp3",
    "bacaan": {
-    "mulai": 14.06,
-    "selesai": 27.15,
+    "mulai": 14.16,
+    "selesai": 27.25,
     "kata": [
-     14.11,
-     15.08,
-     16.06,
-     17.47,
-     18.26,
-     19.05,
-     19.85,
-     20.64,
-     22.02,
-     23.3,
-     24.58,
-     25.87
+     14.21,
+     15.18,
+     16.15,
+     17.57,
+     18.36,
+     19.15,
+     19.94,
+     20.73,
+     22.12,
+     23.4,
+     24.68,
+     25.96
     ],
     "dari_kata": 0,
     "sampai_kata": 11,
-    "adegan_mulai": 10.4,
+    "adegan_mulai": 10.497,
     "terjemah": [
      [
-      10.83,
-      13.03
+      10.93,
+      13.13
      ],
      [
-      14.11,
-      17.03
+      14.21,
+      17.13
      ],
      [
-      17.47,
-      21.43
+      17.57,
+      21.53
      ],
      [
-      22.02,
-      27.15
+      22.12,
+      27.25
      ]
     ]
    },
@@ -188,29 +188,29 @@
      "latar": "lukis_tanya_nabi_sahabat",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
-     "selesai": 6.07
+     "selesai": 6.13
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_wahyu_hujrah",
      "badge": "WAHYU TURUN",
-     "mulai": 6.07,
-     "selesai": 10.4
+     "mulai": 6.13,
+     "selesai": 10.497
     },
     {
      "jenis": "ayat",
      "latar": "lukis_jalan_kafilah",
      "badge": "QS AL-BAQARAH : 115",
      "label_kartu": "QS AL-BAQARAH · AYAT 115",
-     "mulai": 10.4,
-     "selesai": 28.29
+     "mulai": 10.497,
+     "selesai": 28.39
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_garis_pagi",
      "badge": "DI MANA PUN",
-     "mulai": 28.29,
-     "selesai": 42.52
+     "mulai": 28.39,
+     "selesai": 42.46
     },
     {
      "jenis": "bersambung",
@@ -218,70 +218,70 @@
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
-     "mulai": 42.52,
-     "selesai": 47.19
+     "mulai": 42.46,
+     "selesai": 47.07
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 6.07,
+     "selesai": 6.13,
      "isi": "Sepulang dari perjalanan, mereka *bertanya* kepada Nabi ﷺ.",
-     "lama_ucap": 4.68
+     "lama_ucap": 4.8
     },
     {
-     "mulai": 6.07,
-     "selesai": 10.4,
+     "mulai": 6.13,
+     "selesai": 10.497,
      "isi": "Beliau *diam*, lalu Allah menurunkan ayat ini.",
-     "lama_ucap": 3.44
+     "lama_ucap": 3.48
     },
     {
-     "mulai": 10.73,
-     "selesai": 14.01,
+     "mulai": 10.83,
+     "selesai": 14.11,
      "isi": "Allah berfirman, yang artinya:",
      "lama_ucap": 2.2
     },
     {
-     "mulai": 14.01,
-     "selesai": 17.37,
+     "mulai": 14.11,
+     "selesai": 17.47,
      "isi": "Dan kepunyaan Allah-lah *timur dan barat*,",
      "lama_ucap": 2.92
     },
     {
-     "mulai": 17.37,
-     "selesai": 21.92,
+     "mulai": 17.47,
+     "selesai": 22.02,
      "isi": "maka *kemanapun kamu menghadap* di situlah wajah Allah.",
      "lama_ucap": 3.96
     },
     {
-     "mulai": 21.92,
-     "selesai": 27.75,
+     "mulai": 22.02,
+     "selesai": 27.85,
      "isi": "Sesungguhnya Allah *Maha Luas* (rahmat-Nya) lagi *Maha Mengetahui*.",
      "lama_ucap": 5.13
     },
     {
-     "mulai": 28.29,
-     "selesai": 33.68,
+     "mulai": 28.39,
+     "selesai": 33.84,
      "isi": "Jabir berkata: maksudnya, *di mana pun kalian berada*.",
-     "lama_ucap": 3.91
+     "lama_ucap": 3.97
     },
     {
-     "mulai": 33.68,
-     "selesai": 42.52,
+     "mulai": 33.84,
+     "selesai": 42.46,
      "isi": "Ayat ini menenangkan mereka: Allah *Maha Luas* rahmat-Nya, lagi *Maha Mengetahui* usaha hamba-Nya.",
-     "lama_ucap": 7.36
+     "lama_ucap": 7.27
     },
     {
-     "mulai": 42.52,
-     "selesai": 47.19,
+     "mulai": 42.46,
+     "selesai": 47.07,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
-     "lama_ucap": 3.32
+     "lama_ucap": 3.26
     }
    ]
   },
   {
    "nomor": 3,
-   "durasi": 52.45,
+   "durasi": 52.62,
    "rekaman": "narasi/asbab-2-115/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -290,27 +290,27 @@
      "latar": "lukis_garis_pagi",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 13.41
+     "selesai": 13.54
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_masjid_shaf",
      "badge": "QS AL-BAQARAH : 115",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 13.41,
-     "selesai": 32.6,
+     "mulai": 13.54,
+     "selesai": 32.82,
      "ceklis_mulai": [
-      13.41,
-      19.85,
-      25.84
+      13.54,
+      20.07,
+      26.06
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_oasis_fajar",
-     "mulai": 32.6,
-     "selesai": 52.45,
-     "follow_mulai": 46.98
+     "mulai": 32.82,
+     "selesai": 52.62,
+     "follow_mulai": 47.18
     }
    ],
    "teks": [
@@ -322,45 +322,45 @@
     },
     {
      "mulai": 4.78,
-     "selesai": 13.41,
+     "selesai": 13.54,
      "isi": "Ingat kisahnya: di malam gelap, sebuah pasukan shalat ke arah berbeda, dan ternyata *bukan ke arah kiblat*.",
-     "lama_ucap": 7.48
+     "lama_ucap": 7.61
     },
     {
-     "mulai": 13.41,
-     "selesai": 19.85,
+     "mulai": 13.54,
+     "selesai": 20.07,
      "isi": "*Pertama*: saat ragu, *sungguh-sungguh* mencari arah kiblat, lalu shalatlah.",
-     "lama_ucap": 5.3
+     "lama_ucap": 5.38
     },
     {
-     "mulai": 19.85,
-     "selesai": 25.84,
+     "mulai": 20.07,
+     "selesai": 26.06,
      "isi": "*Kedua*: Allah *Maha Luas* rahmat-Nya, tidak memberatkan hamba-Nya.",
      "lama_ucap": 4.84
     },
     {
-     "mulai": 25.84,
-     "selesai": 32.6,
+     "mulai": 26.06,
+     "selesai": 32.82,
      "isi": "*Ketiga*: Allah *Maha Mengetahui*. Di mana pun kita, Dia melihat kita.",
      "lama_ucap": 5.61
     },
     {
-     "mulai": 32.6,
-     "selesai": 39.79,
+     "mulai": 32.82,
+     "selesai": 40.01,
      "isi": "Kisah ini diriwayatkan dari *Jabir bin 'Abdillah*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
      "lama_ucap": 6.04
     },
     {
-     "mulai": 39.79,
-     "selesai": 46.98,
+     "mulai": 40.01,
+     "selesai": 47.18,
      "isi": "Semoga Allah *menerima* shalat kita, di mana pun kita berada. Tulis *aamiin* di kolom komentar.",
-     "lama_ucap": 6.04
+     "lama_ucap": 6.16
     },
     {
-     "mulai": 46.98,
-     "selesai": 52.45,
+     "mulai": 47.18,
+     "selesai": 52.62,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 3.12
+     "lama_ucap": 3.09
     }
    ]
   }

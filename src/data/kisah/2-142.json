@@ -155,61 +155,61 @@
   },
   {
    "nomor": 2,
-   "durasi": 49.68,
+   "durasi": 49.62,
    "rekaman": "narasi/asbab-2-142/part-2.mp3",
    "bacaan": {
-    "mulai": 12.72,
-    "selesai": 35.25,
+    "mulai": 12.97,
+    "selesai": 35.5,
     "kata": [
-     12.77,
-     13.78,
-     14.79,
-     15.8,
-     17.45,
-     18.81,
-     20.52,
-     21.52,
-     22.53,
-     23.53,
-     24.53,
-     26.12,
-     27.2,
-     28.29,
-     29.37,
-     30.53,
-     31.32,
-     32.11,
-     32.89,
-     33.68,
-     34.47
+     13.02,
+     14.03,
+     15.04,
+     16.05,
+     17.7,
+     19.06,
+     20.77,
+     21.77,
+     22.78,
+     23.78,
+     24.78,
+     26.37,
+     27.45,
+     28.54,
+     29.62,
+     30.78,
+     31.57,
+     32.36,
+     33.14,
+     33.93,
+     34.72
     ],
     "dari_kata": 0,
     "sampai_kata": 20,
-    "adegan_mulai": 8.742,
+    "adegan_mulai": 8.993,
     "terjemah": [
      [
-      9.17,
-      11.37
+      9.42,
+      11.62
      ],
      [
-      12.77,
-      16.81
+      13.02,
+      17.06
      ],
      [
-      17.45,
-      20.17
+      17.7,
+      20.42
      ],
      [
-      20.52,
-      25.53
+      20.77,
+      25.78
      ],
      [
-      26.12,
-      30.45
+      26.37,
+      30.7
      ],
      [
-      30.53,
-      35.25
+      30.78,
+      35.5
      ]
     ]
    },
@@ -219,22 +219,22 @@
      "latar": "lukis_bisik_gang_yahudi",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
-     "selesai": 8.742
+     "selesai": 8.993
     },
     {
      "jenis": "ayat",
      "latar": "lukis_wahyu_turun",
      "badge": "QS AL-BAQARAH : 142",
      "label_kartu": "QS AL-BAQARAH · AYAT 142",
-     "mulai": 8.742,
-     "selesai": 36.47
+     "mulai": 8.993,
+     "selesai": 36.73
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_kabah_siang",
      "badge": "TIMUR & BARAT MILIK ALLAH",
-     "mulai": 36.47,
-     "selesai": 44.81
+     "mulai": 36.73,
+     "selesai": 44.84
     },
     {
      "jenis": "bersambung",
@@ -242,76 +242,76 @@
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
-     "mulai": 44.81,
-     "selesai": 49.68
+     "mulai": 44.84,
+     "selesai": 49.62
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 4.24,
+     "selesai": 4.46,
      "isi": "Sebagian orang Yahudi saat itu *mengingkarinya*.",
-     "lama_ucap": 2.71
+     "lama_ucap": 2.99
     },
     {
-     "mulai": 4.24,
-     "selesai": 8.742,
+     "mulai": 4.46,
+     "selesai": 8.993,
      "isi": "Mereka berkata: \"Apa yang *memalingkan* mereka dari kiblatnya?\"",
-     "lama_ucap": 3.54
+     "lama_ucap": 3.57
     },
     {
-     "mulai": 9.07,
-     "selesai": 12.67,
+     "mulai": 9.32,
+     "selesai": 12.92,
      "isi": "Allah berfirman, yang artinya:",
      "lama_ucap": 2.2
     },
     {
-     "mulai": 12.67,
-     "selesai": 17.35,
+     "mulai": 12.92,
+     "selesai": 17.6,
      "isi": "Orang-orang yang *kurang akalnya* diantara manusia akan berkata:",
      "lama_ucap": 4.04
     },
     {
-     "mulai": 17.35,
-     "selesai": 20.42,
+     "mulai": 17.6,
+     "selesai": 20.67,
      "isi": "\"Apakah yang *memalingkan* mereka (umat Islam)",
      "lama_ucap": 2.72
     },
     {
-     "mulai": 20.42,
-     "selesai": 26.02,
+     "mulai": 20.67,
+     "selesai": 26.27,
      "isi": "dari kiblatnya (Baitul Maqdis) yang dahulu mereka telah berkiblat kepadanya?\"",
      "lama_ucap": 5.01
     },
     {
-     "mulai": 26.02,
-     "selesai": 30.43,
+     "mulai": 26.27,
+     "selesai": 30.68,
      "isi": "Katakanlah: \"Kepunyaan Allah-lah *timur dan barat*;",
      "lama_ucap": 4.33
     },
     {
-     "mulai": 30.43,
-     "selesai": 35.85,
+     "mulai": 30.68,
+     "selesai": 36.1,
      "isi": "Dia memberi *petunjuk* kepada siapa yang dikehendaki-Nya ke *jalan yang lurus*\".",
      "lama_ucap": 4.72
     },
     {
-     "mulai": 36.47,
-     "selesai": 44.81,
+     "mulai": 36.73,
+     "selesai": 44.84,
      "isi": "Allah sendiri yang menjawab: *timur dan barat* milik-Nya. Kiblat ditentukan oleh *perintah-Nya*.",
-     "lama_ucap": 6.72
+     "lama_ucap": 6.63
     },
     {
-     "mulai": 44.81,
-     "selesai": 49.68,
+     "mulai": 44.84,
+     "selesai": 49.62,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
-     "lama_ucap": 3.52
+     "lama_ucap": 3.43
     }
    ]
   },
   {
    "nomor": 3,
-   "durasi": 48.33,
+   "durasi": 48.5,
    "rekaman": "narasi/asbab-2-142/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -320,77 +320,77 @@
      "latar": "lukis_kabah_siang",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 14.18
+     "selesai": 14.41
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_masjid_shaf",
      "badge": "QS AL-BAQARAH : 142",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 14.18,
-     "selesai": 31.39,
+     "mulai": 14.41,
+     "selesai": 31.65,
      "ceklis_mulai": [
-      14.18,
-      20.37,
-      26.16
+      14.41,
+      20.62,
+      26.42
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_madinah_malam",
-     "mulai": 31.39,
-     "selesai": 48.33,
-     "follow_mulai": 42.94
+     "mulai": 31.65,
+     "selesai": 48.5,
+     "follow_mulai": 43.12
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 5.31,
+     "selesai": 5.42,
      "isi": "Kiblat berpindah, tapi yang disembah tetap sama: *Allah*.",
-     "lama_ucap": 4.17
+     "lama_ucap": 4.4
     },
     {
-     "mulai": 5.31,
-     "selesai": 14.18,
+     "mulai": 5.42,
+     "selesai": 14.41,
      "isi": "Ingat kisahnya: kiblat berpindah ke Ka'bah, para sahabat langsung *berputar* di tengah shalat, dan sebagian orang *mencemooh*.",
-     "lama_ucap": 7.64
+     "lama_ucap": 7.77
     },
     {
-     "mulai": 14.18,
-     "selesai": 20.37,
+     "mulai": 14.41,
+     "selesai": 20.62,
      "isi": "*Pertama*: timur dan barat *milik Allah*. Arah hanyalah *perintah-Nya*.",
-     "lama_ucap": 4.96
+     "lama_ucap": 4.98
     },
     {
-     "mulai": 20.37,
-     "selesai": 26.16,
+     "mulai": 20.62,
+     "selesai": 26.42,
      "isi": "*Kedua*: taat *seketika*, seperti sahabat yang berputar di tengah shalat.",
-     "lama_ucap": 4.56
+     "lama_ucap": 4.57
     },
     {
-     "mulai": 26.16,
-     "selesai": 31.39,
+     "mulai": 26.42,
+     "selesai": 31.65,
      "isi": "*Ketiga*: jangan goyah oleh *cemoohan* terhadap perintah Allah.",
      "lama_ucap": 4.0
     },
     {
-     "mulai": 31.39,
-     "selesai": 36.79,
+     "mulai": 31.65,
+     "selesai": 37.05,
      "isi": "Kisah ini diriwayatkan dari *Al-Bara' bin 'Azib*, dalam *Shahih Bukhari*.",
      "lama_ucap": 4.17
     },
     {
-     "mulai": 36.79,
-     "selesai": 42.94,
+     "mulai": 37.05,
+     "selesai": 43.12,
      "isi": "Semoga kita termasuk orang yang *taat seketika*. Tulis *aamiin* di kolom komentar.",
-     "lama_ucap": 4.92
+     "lama_ucap": 4.97
     },
     {
-     "mulai": 42.94,
-     "selesai": 48.33,
+     "mulai": 43.12,
+     "selesai": 48.5,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 3.04
+     "lama_ucap": 3.02
     }
    ]
   }

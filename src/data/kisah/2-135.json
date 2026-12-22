@@ -245,7 +245,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 54.36,
+   "durasi": 54.55,
    "rekaman": "narasi/asbab-2-135/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -254,77 +254,77 @@
      "latar": "lukis_jalan_lurus",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 15.69
+     "selesai": 15.89
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_langit_ibrahim",
      "badge": "QS AL-BAQARAH : 135",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 15.69,
-     "selesai": 36.33,
+     "mulai": 15.89,
+     "selesai": 36.57,
      "ceklis_mulai": [
-      15.69,
-      21.98,
-      29.72
+      15.89,
+      22.22,
+      29.96
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_lembah_makkah",
-     "mulai": 36.33,
-     "selesai": 54.36,
-     "follow_mulai": 49.17
+     "mulai": 36.57,
+     "selesai": 54.55,
+     "follow_mulai": 49.29
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 4.76,
+     "selesai": 4.85,
      "isi": "Agama Nabi Ibrahim: *lurus*, dan *bersih dari syirik*.",
-     "lama_ucap": 3.87
+     "lama_ucap": 4.08
     },
     {
-     "mulai": 4.76,
-     "selesai": 15.69,
+     "mulai": 4.85,
+     "selesai": 15.89,
      "isi": "Ingat kisahnya: Nabi ﷺ diajak mengikuti agama mereka, dan Allah mengajarkan jawabannya: *agama Ibrahim yang lurus*.",
-     "lama_ucap": 9.95
+     "lama_ucap": 10.06
     },
     {
-     "mulai": 15.69,
-     "selesai": 21.98,
+     "mulai": 15.89,
+     "selesai": 22.22,
      "isi": "*Pertama*: Islam melanjutkan agama Nabi Ibrahim, yaitu *mengesakan Allah*.",
-     "lama_ucap": 5.31
+     "lama_ucap": 5.35
     },
     {
-     "mulai": 21.98,
-     "selesai": 29.72,
+     "mulai": 22.22,
+     "selesai": 29.96,
      "isi": "*Kedua*: saat diajak meninggalkan keyakinan, jawablah dengan *tenang* dan *jelas*, seperti yang Allah ajarkan.",
      "lama_ucap": 6.76
     },
     {
-     "mulai": 29.72,
-     "selesai": 36.33,
+     "mulai": 29.96,
+     "selesai": 36.57,
      "isi": "*Ketiga*: jauhi syirik, sebab Nabi Ibrahim *bukan* dari golongan orang musyrik.",
      "lama_ucap": 5.63
     },
     {
-     "mulai": 36.33,
-     "selesai": 43.43,
+     "mulai": 36.57,
+     "selesai": 43.67,
      "isi": "Kisah ini diriwayatkan dari *Ibnu Abbas*, dan disebutkan *Al-Wahidi* dalam kitab *Asbabun Nuzul*.",
      "lama_ucap": 6.12
     },
     {
-     "mulai": 43.43,
-     "selesai": 49.17,
+     "mulai": 43.67,
+     "selesai": 49.29,
      "isi": "Semoga Allah meneguhkan kita di atas *tauhid*. Tulis *aamiin* di kolom komentar.",
-     "lama_ucap": 4.76
+     "lama_ucap": 4.77
     },
     {
-     "mulai": 49.17,
-     "selesai": 54.36,
+     "mulai": 49.29,
+     "selesai": 54.55,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 2.84
+     "lama_ucap": 2.91
     }
    ]
   }

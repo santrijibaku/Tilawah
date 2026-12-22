@@ -321,7 +321,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 52.67,
+   "durasi": 52.51,
    "rekaman": "narasi/asbab-2-113/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -330,77 +330,77 @@
      "latar": "lukis_bintang_gurun",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 13.39
+     "selesai": 13.43
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_halaman_duduk",
      "badge": "QS AL-BAQARAH : 113",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 13.39,
-     "selesai": 32.6,
+     "mulai": 13.43,
+     "selesai": 32.67,
      "ceklis_mulai": [
-      13.39,
-      19.34,
-      25.78
+      13.43,
+      19.38,
+      25.82
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_pinggir_madinah",
-     "mulai": 32.6,
-     "selesai": 52.67,
-     "follow_mulai": 47.28
+     "mulai": 32.67,
+     "selesai": 52.51,
+     "follow_mulai": 47.15
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 5.23,
+     "selesai": 5.19,
      "isi": "Setiap perselisihan, kelak Allah sendiri yang akan *mengadilinya*.",
-     "lama_ucap": 3.96
+     "lama_ucap": 4.04
     },
     {
-     "mulai": 5.23,
-     "selesai": 13.39,
+     "mulai": 5.19,
+     "selesai": 13.43,
      "isi": "Ingat kisahnya: pendeta Yahudi dan rombongan Nasrani Najran saling berkata, \"*Kalian tidak di atas apa pun*.\"",
-     "lama_ucap": 6.8
+     "lama_ucap": 6.88
     },
     {
-     "mulai": 13.39,
-     "selesai": 19.34,
+     "mulai": 13.43,
+     "selesai": 19.38,
      "isi": "*Pertama*: jangan menolak kebenaran hanya karena *datang dari pihak lain*.",
      "lama_ucap": 4.59
     },
     {
-     "mulai": 19.34,
-     "selesai": 25.78,
+     "mulai": 19.38,
+     "selesai": 25.82,
      "isi": "*Kedua*: berilmu belum tentu *adil*, jika hati dikuasai fanatisme.",
      "lama_ucap": 5.08
     },
     {
-     "mulai": 25.78,
-     "selesai": 32.6,
+     "mulai": 25.82,
+     "selesai": 32.67,
      "isi": "*Ketiga*: saat berselisih, kembalikan kepada *Allah*, dan jaga lisan.",
-     "lama_ucap": 5.47
+     "lama_ucap": 5.49
     },
     {
-     "mulai": 32.6,
-     "selesai": 39.52,
+     "mulai": 32.67,
+     "selesai": 39.59,
      "isi": "Kisah ini diriwayatkan dari *Ibnu 'Abbas*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
      "lama_ucap": 5.56
     },
     {
-     "mulai": 39.52,
-     "selesai": 47.28,
+     "mulai": 39.59,
+     "selesai": 47.15,
      "isi": "Semoga Allah menjadikan kita *adil*, walau sedang *berbeda pendapat*. Tulis *aamiin* di kolom komentar.",
-     "lama_ucap": 6.4
+     "lama_ucap": 6.32
     },
     {
-     "mulai": 47.28,
-     "selesai": 52.67,
+     "mulai": 47.15,
+     "selesai": 52.51,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 3.04
+     "lama_ucap": 3.01
     }
    ]
   }

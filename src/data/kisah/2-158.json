@@ -267,7 +267,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 53.03,
+   "durasi": 53.1,
    "rekaman": "narasi/asbab-2-158/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -276,71 +276,71 @@
      "latar": "lukis_shafa_marwah",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 13.78
+     "selesai": 13.58
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_shafa_marwah",
      "badge": "QS AL-BAQARAH : 158",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 13.78,
-     "selesai": 38.26,
+     "mulai": 13.58,
+     "selesai": 38.1,
      "ceklis_mulai": [
-      13.78,
-      19.23,
-      29.56
+      13.58,
+      19.05,
+      29.41
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_lembah_makkah",
-     "mulai": 38.26,
-     "selesai": 53.03,
-     "follow_mulai": 47.98
+     "mulai": 38.1,
+     "selesai": 53.1,
+     "follow_mulai": 47.85
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 4.4,
+     "selesai": 4.34,
      "isi": "Allah tidak pernah *menyia-nyiakan* kebaikan hamba-Nya.",
      "lama_ucap": 3.28
     },
     {
-     "mulai": 4.4,
-     "selesai": 13.78,
+     "mulai": 4.34,
+     "selesai": 13.58,
      "isi": "Ingat kisahnya: sebagian sahabat Anshar merasa berat *berjalan antara Shafa dan Marwah*, lalu Allah menurunkan ayat ini.",
-     "lama_ucap": 8.16
+     "lama_ucap": 8.15
     },
     {
-     "mulai": 13.78,
-     "selesai": 19.23,
+     "mulai": 13.58,
+     "selesai": 19.05,
      "isi": "*Pertama*: Shafa dan Marwah adalah bagian dari *syiar Allah*.",
-     "lama_ucap": 4.24
+     "lama_ucap": 4.26
     },
     {
-     "mulai": 19.23,
-     "selesai": 29.56,
+     "mulai": 19.05,
+     "selesai": 29.41,
      "isi": "*Kedua*: saat ragu dalam ibadah, *bertanyalah* kepada yang berilmu, seperti para sahabat bertanya kepada Rasulullah ﷺ.",
-     "lama_ucap": 9.12
+     "lama_ucap": 9.14
     },
     {
-     "mulai": 29.56,
-     "selesai": 38.26,
+     "mulai": 29.41,
+     "selesai": 38.1,
      "isi": "*Ketiga*: siapa yang berbuat kebaikan dengan *kerelaan hati*, Allah *Maha Mensyukuri*, lagi Maha Mengetahui.",
      "lama_ucap": 7.48
     },
     {
-     "mulai": 38.26,
-     "selesai": 47.98,
+     "mulai": 38.1,
+     "selesai": 47.85,
      "isi": "Kisah ini diriwayatkan *Aisyah* radhiyallahu 'anha dalam *Shahih Bukhari dan Muslim*, dan disebutkan *Al-Wahidi* dalam kitab *Asbabun Nuzul*.",
-     "lama_ucap": 8.51
+     "lama_ucap": 8.54
     },
     {
-     "mulai": 47.98,
-     "selesai": 53.03,
+     "mulai": 47.85,
+     "selesai": 53.1,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 2.7
+     "lama_ucap": 2.9
     }
    ]
   }

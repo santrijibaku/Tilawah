@@ -144,48 +144,48 @@
   },
   {
    "nomor": 2,
-   "durasi": 52.32,
+   "durasi": 52.31,
    "rekaman": "narasi/asbab-2-104/part-2.mp3",
    "bacaan": {
-    "mulai": 13.26,
-    "selesai": 29.79,
+    "mulai": 13.32,
+    "selesai": 29.85,
     "kata": [
-     13.31,
-     13.86,
-     14.4,
-     16.11,
-     17.31,
-     18.51,
-     20.64,
-     22.06,
-     23.49,
-     26.11,
-     27.34,
-     28.56
+     13.37,
+     13.91,
+     14.46,
+     16.17,
+     17.37,
+     18.57,
+     20.69,
+     22.12,
+     23.54,
+     26.17,
+     27.39,
+     28.62
     ],
     "dari_kata": 0,
     "sampai_kata": 11,
-    "adegan_mulai": 9.12,
+    "adegan_mulai": 9.178,
     "terjemah": [
      [
-      9.74,
-      11.99
+      9.8,
+      12.05
      ],
      [
-      13.31,
-      14.95
+      13.37,
+      15.01
      ],
      [
-      16.11,
-      19.71
+      16.17,
+      19.77
      ],
      [
-      20.64,
-      24.91
+      20.69,
+      24.97
      ],
      [
-      26.11,
-      29.79
+      26.17,
+      29.85
      ]
     ]
    },
@@ -195,22 +195,22 @@
      "latar": "lukis_wahyu_masjid",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
-     "selesai": 9.12
+     "selesai": 9.178
     },
     {
      "jenis": "ayat",
      "latar": "lukis_madinah_pagi",
      "badge": "QS AL-BAQARAH : 104",
      "label_kartu": "QS AL-BAQARAH · AYAT 104",
-     "mulai": 9.12,
-     "selesai": 30.89
+     "mulai": 9.178,
+     "selesai": 30.92
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_bisik_gang_yahudi",
      "badge": "DIPELINTIR",
-     "mulai": 30.89,
-     "selesai": 47.77
+     "mulai": 30.92,
+     "selesai": 47.85
     },
     {
      "jenis": "bersambung",
@@ -218,76 +218,76 @@
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
-     "mulai": 47.77,
-     "selesai": 52.32
+     "mulai": 47.85,
+     "selesai": 52.31
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 4.51,
+     "selesai": 4.55,
      "isi": "Maka Allah melarang orang beriman memakai *kata itu*.",
-     "lama_ucap": 3.2
+     "lama_ucap": 3.24
     },
     {
-     "mulai": 4.51,
-     "selesai": 9.12,
+     "mulai": 4.55,
+     "selesai": 9.178,
      "isi": "Gantinya, ucapkan kata yang *tidak bisa disalahartikan*.",
-     "lama_ucap": 3.76
+     "lama_ucap": 3.81
     },
     {
-     "mulai": 9.64,
-     "selesai": 13.21,
+     "mulai": 9.7,
+     "selesai": 13.27,
      "isi": "Allah berfirman, yang artinya:",
      "lama_ucap": 2.25
     },
     {
-     "mulai": 13.21,
-     "selesai": 16.01,
+     "mulai": 13.27,
+     "selesai": 16.07,
      "isi": "Hai orang-orang yang beriman,",
      "lama_ucap": 1.64
     },
     {
-     "mulai": 16.01,
-     "selesai": 20.54,
+     "mulai": 16.07,
+     "selesai": 20.59,
      "isi": "janganlah kamu katakan (kepada Muhammad): \"*Raa'ina*\",",
      "lama_ucap": 3.6
     },
     {
-     "mulai": 20.54,
-     "selesai": 26.01,
+     "mulai": 20.59,
+     "selesai": 26.07,
      "isi": "tetapi katakanlah: \"*Unzhurna*\", dan \"*dengarlah*\".",
-     "lama_ucap": 4.27
+     "lama_ucap": 4.28
     },
     {
-     "mulai": 26.01,
-     "selesai": 30.39,
+     "mulai": 26.07,
+     "selesai": 30.45,
      "isi": "Dan bagi orang-orang yang kafir *siksaan yang pedih*.",
      "lama_ucap": 3.68
     },
     {
-     "mulai": 30.89,
-     "selesai": 40.61,
+     "mulai": 30.92,
+     "selesai": 40.82,
      "isi": "Bagaimana dipelintir? Sebagian orang Yahudi saat itu mengucapkannya sambil *memutar lidah*, dengan maksud *celaan* dalam bahasa mereka.",
-     "lama_ucap": 8.32
+     "lama_ucap": 8.5
     },
     {
-     "mulai": 40.61,
-     "selesai": 47.77,
+     "mulai": 40.82,
+     "selesai": 47.85,
      "isi": "Sedangkan *Unzhurna* juga bermakna \"*perhatikanlah kami*\", tapi tidak bisa dipelintir.",
      "lama_ucap": 5.76
     },
     {
-     "mulai": 47.77,
-     "selesai": 52.32,
+     "mulai": 47.85,
+     "selesai": 52.31,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
-     "lama_ucap": 3.2
+     "lama_ucap": 3.11
     }
    ]
   },
   {
    "nomor": 3,
-   "durasi": 49.5,
+   "durasi": 49.6,
    "rekaman": "narasi/asbab-2-104/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -296,77 +296,77 @@
      "latar": "lukis_menuju_masjid",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 13.39
+     "selesai": 13.44
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_salam_gang",
      "badge": "QS AL-BAQARAH : 104",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 13.39,
-     "selesai": 30.19,
+     "mulai": 13.44,
+     "selesai": 30.29,
      "ceklis_mulai": [
-      13.39,
-      19.63,
-      25.03
+      13.44,
+      19.73,
+      25.13
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_kampung_senja",
-     "mulai": 30.19,
-     "selesai": 49.5,
-     "follow_mulai": 44.39
+     "mulai": 30.29,
+     "selesai": 49.6,
+     "follow_mulai": 44.34
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 5.43,
+     "selesai": 5.37,
      "isi": "Allah menjaga *kehormatan* Nabi-Nya, sampai pada *pilihan kata*.",
      "lama_ucap": 4.32
     },
     {
-     "mulai": 5.43,
-     "selesai": 13.39,
+     "mulai": 5.37,
+     "selesai": 13.44,
      "isi": "Ingat kisahnya: kata *Raa'ina* yang maksudnya baik, dipelintir sebagian orang Yahudi saat itu menjadi *ejekan*.",
-     "lama_ucap": 6.76
+     "lama_ucap": 6.87
     },
     {
-     "mulai": 13.39,
-     "selesai": 19.63,
+     "mulai": 13.44,
+     "selesai": 19.73,
      "isi": "*Pertama*: jaga *adab* dalam berbicara, terutama kepada yang dimuliakan.",
-     "lama_ucap": 5.04
+     "lama_ucap": 5.08
     },
     {
-     "mulai": 19.63,
-     "selesai": 25.03,
+     "mulai": 19.73,
+     "selesai": 25.13,
      "isi": "*Kedua*: pilih kata yang *jelas*, yang tidak bisa diplesetkan.",
      "lama_ucap": 4.2
     },
     {
-     "mulai": 25.03,
-     "selesai": 30.19,
+     "mulai": 25.13,
+     "selesai": 30.29,
      "isi": "*Ketiga*: *dengarkan* baik-baik, seperti perintah ayat ini.",
      "lama_ucap": 3.96
     },
     {
-     "mulai": 30.19,
-     "selesai": 37.43,
+     "mulai": 30.29,
+     "selesai": 37.53,
      "isi": "Kisah ini diriwayatkan dari *'Atha' bin Abi Rabah*, dan dibahas *Al-Wahidi* dalam *Asbabun Nuzul*.",
      "lama_ucap": 6.04
     },
     {
-     "mulai": 37.43,
-     "selesai": 44.39,
+     "mulai": 37.53,
+     "selesai": 44.34,
      "isi": "Semoga Allah menjaga *lisan* kita dari kata yang menyakiti. Tulis *aamiin* di kolom komentar.",
-     "lama_ucap": 5.76
+     "lama_ucap": 5.74
     },
     {
-     "mulai": 44.39,
-     "selesai": 49.5,
+     "mulai": 44.34,
+     "selesai": 49.6,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 2.76
+     "lama_ucap": 2.9
     }
    ]
   }
