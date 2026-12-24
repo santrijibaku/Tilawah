@@ -389,14 +389,15 @@ def load_image_bg(path):
 class ClipBG:
     """Klip video animasi (mis. klip/A.mp4) sebagai latar adegan; diputar merentang sepanjang adegan."""
 
-    def __init__(self, path):
+    def __init__(self, path, rng=(0.0, 1.0)):
+        self.r0, self.r1 = rng
         self.cap = cv2.VideoCapture(path)
         self.n = int(self.cap.get(cv2.CAP_PROP_FRAME_COUNT))
         self.pos, self.frame = -1, None
         ok, fr = self.cap.read()
         if not ok or self.n <= 0:
             raise ValueError(path)
-        self.pos, self.frame = 0, fr
+        self.pos, self.frame, self.prev = 0, fr, fr
         self.strength = None
 
     def _prep(self, fr):
@@ -411,16 +412,21 @@ class ClipBG:
         return top_shade(fr, strength=self.strength)
 
     def at(self, t01):
-        i = int(round(min(1, max(0, t01)) * (self.n - 1)))
+        u = self.r0 + (self.r1 - self.r0) * min(1, max(0, t01))
+        f = u * (self.n - 1)
+        i = min(self.n - 1, int(math.floor(f)) + 1)   # baca sampai frame sesudahnya
+        frac = f - (i - 1)
         if i < self.pos:
-            self.cap.set(cv2.CAP_PROP_POS_FRAMES, i)
-            self.pos = i - 1
+            self.cap.set(cv2.CAP_PROP_POS_FRAMES, max(0, i - 1))
+            ok, fr = self.cap.read()
+            self.frame, self.pos = fr, max(0, i - 1)
         while self.pos < i:
             ok, fr = self.cap.read()
             if not ok:
                 break
-            self.frame, self.pos = fr, self.pos + 1
-        return self._prep(self.frame)
+            self.prev, self.frame, self.pos = self.frame, fr, self.pos + 1
+        out = self.frame if frac >= 1 or self.prev is None else cv2.addWeighted(self.prev, 1 - frac, self.frame, frac, 0)
+        return self._prep(out)
 
 
 def scene_bg(bg, t01):
@@ -573,6 +579,23 @@ def scene_pan(idx):
     return 0.04 * (1 if idx % 2 == 0 else -1)
 
 
+TRANS = 1.2   # lama transisi antaradegan (detik)
+
+
+def zoom_center(fr, s):
+    """Perbesar dari tengah dengan faktor s (>=1)."""
+    if s <= 1.0001:
+        return fr
+    vw, vh = int(round(W / s)), int(round(H / s))
+    x0, y0 = (W - vw) // 2, int((H - vh) * 0.55)
+    return cv2.resize(fr[y0:y0 + vh, x0:x0 + vw], (W, H), interpolation=cv2.INTER_LINEAR)
+
+
+def ease(x):
+    x = min(1.0, max(0.0, x))
+    return x * x * (3 - 2 * x)
+
+
 def render(t, total, bounds, bgs, tl, tag):
     idx = len(bounds) - 1
     for k, (sc, a, b) in enumerate(bounds):
@@ -585,18 +608,21 @@ def render(t, total, bounds, bgs, tl, tag):
     fr = camera(scene_bg(bgs[sc], t01), t01, zoom=0.04 if isinstance(bgs[sc], ClipBG) else 0.06, pan=scene_pan(idx))
     # kedip cahaya halus
     fr = cv2.convertScaleAbs(fr, alpha=1.0 + 0.03 * math.sin(t * 2.2), beta=0)
-    # transisi: crossfade dari adegan sebelumnya (0.5 dtk), atau dari hitam di awal
+    # transisi "maju ke depan": adegan lama terus diperbesar sambil memudar,
+    # adegan baru masuk sedikit diperbesar lalu kembali normal; di awal video muncul dari hitam
     ts = t - a
-    fin = min(1, ts / 0.5)
-    if ts < 0.5:
+    if ts < TRANS:
+        p = ease(ts / TRANS)
         if idx > 0:
             pc = bounds[idx - 1][0]
             prev = camera(scene_bg(bgs[pc], 1.0), 1.0, zoom=0.04 if isinstance(bgs[pc], ClipBG) else 0.06, pan=scene_pan(idx - 1))
-            fr = cv2.addWeighted(fr, fin, prev, 1 - fin, 0)
+            prev = zoom_center(prev, 1 + 0.35 * p)
+            fr = zoom_center(fr, 1.12 - 0.12 * p)
+            fr = cv2.addWeighted(fr, p, prev, 1 - p, 0)
         else:
-            fr = (fr.astype(np.float32) * fin).astype(np.uint8)
+            fr = (fr.astype(np.float32) * min(1, ts / 0.6)).astype(np.uint8)
     # teks: muncul setelah 0.25 dtk, hilang 0.35 dtk sebelum ganti adegan
-    ta = min(1, max(0, (ts - 0.25) / 0.45))
+    ta = min(1, max(0, (ts - (TRANS * 0.7 if idx > 0 else 0.25)) / 0.45))
     if not last:
         ta *= min(1, max(0, (b - t) / 0.35))
     fr = blend_rgba(fr, tl[sc], ta)
@@ -633,7 +659,7 @@ def main(cfg):
     for k in list(bgs):
         cp = os.path.join(clip_dir, f'{k}.mp4')
         if os.path.exists(cp):
-            bgs[k] = ClipBG(cp)
+            bgs[k] = ClipBG(cp, tuple(cfg.get('clip_range', {}).get(k, (0.0, 1.0))))
     tl = {k: text_layer(v) for k, v in TEXTS.items()}
     tag = tag_layer()
 
