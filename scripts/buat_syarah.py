@@ -74,6 +74,12 @@ def ucap(nama, teks, mulai):
         else: h.append([w[n], k[n][1], k[n][2]]); n += 1
     return h
 
+def ganti(nama, baru, teks, mulai):
+    """Kalimat yang direkam ulang: ambil dari berkas `baru`, lewati kata yang sama di rekaman lama."""
+    if not baru: return ucap(nama, teks, mulai)
+    letak[nama] = letak.get(nama, 0) + len(teks.split())
+    return ucap(baru, teks, mulai)
+
 def petik(k):
     k[0][0] = "“" + k[0][0]; k[-1][0] += "”"; return k
 
@@ -100,11 +106,11 @@ for n, b in enumerate(D["bagian"], 1):
             h = "hadis-" + q["hadis"]
             buka = ucap(f, q["buka"], t + 0.7)
             ar = bunyi(f"syarah-{ID}/{h}.mp3", W[h], 0, len(W[h]), buka[-1][2] + 0.6)
-            k = petik(ucap(f, q["arti"], ar[-1][2] + 0.7)); x = {}
+            k = petik(ganti(f, q.get("rekam_arti"), q["arti"], ar[-1][2] + 0.7)); x = {}
             if q.get("teks"): x["teks2"] = ucap(f, q["teks"], k[-1][2] + 0.6)
             tambah("matan", x.get("teks2", k)[-1][2] + 1.2, bagian=n, label=f"SABDA NABI ﷺ · DIKUTIP DI HLM. {q['hlm']}", arab=ar, pengantar=buka, teks=k, **x)
         else:
-            k = ucap(f, q["teks"], t + 0.8)
+            k = ganti(f, q.get("rekam"), q["teks"], t + 0.8)
             tambah("syarah", k[-1][2] + 1.1, bagian=n, hlm=q["hlm"], kutip=q["kutip"], teks=k, gambar=q.get("gambar"), daftar=q.get("daftar"))
 a = ucap("ringkasan", D["ringkasan"]["buka"], t + 0.8); isi = []; s = a[-1][2] + 0.5
 for q in D["ringkasan"]["isi"]: isi.append(ucap("ringkasan", q, s)); s = isi[-1][-1][2] + 0.7

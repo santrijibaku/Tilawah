@@ -27,7 +27,11 @@ type Adegan = {
 export type DataSyarah = {id: string; judul: string; hlm: string; durasi: number; adegan: Adegan[]};
 type Isian = {a: Adegan; t: number; d: DataSyarah};
 
-const saat = (kata: Kata[], awal: string, ke = 0) => (kata.filter((k) => k[0].toLowerCase().startsWith(awal))[ke] ?? kata[0])[1];
+// "kata@1" = kemunculan kedua dari kata itu
+const saat = (kata: Kata[], kunci: string) => {
+  const [awal, ke] = kunci.split('@');
+  return (kata.filter((k) => k[0].toLowerCase().startsWith(awal))[Number(ke ?? 0)] ?? kata[0])[1];
+};
 
 /* ---------- Gambar ---------- */
 
@@ -56,6 +60,32 @@ const Bangunan: React.FC<{lebar: number; aktif?: number; tumbuh?: boolean}> = ({
       })}
       <path d="M 450 14 L 868 128 L 32 128 Z" fill="#D9A63E" /><rect x={32} y={126} width={836} height={30} fill="#C08A2C" />
       <text x={450} y={104} textAnchor="middle" fontFamily={SERIF_FONT} fontWeight={700} fontSize={48} fill={TINTA}>ISLAM</text>
+    </svg>
+  );
+};
+
+const IMAN = ['Allah', 'Malaikat', 'Kitab', 'Rasul', 'Hari akhir', 'Takdir'];
+// Enam rukun iman mengelilingi pusat IMAN; `aktif` = yang disorot (undefined: semuanya)
+const Lingkar: React.FC<{lebar: number; aktif?: number; tumbuh?: boolean}> = ({lebar, aktif, tumbuh}) => {
+  const f = useCurrentFrame();
+  return (
+    <svg viewBox="0 0 900 470" style={{width: lebar}}>
+      {IMAN.map((r, i) => {
+        const o = tumbuh ? muncul(f / FPS, 0.3 + i * 0.28) : 1;
+        const sd = Math.PI * (1 - i / 5);
+        const x = 450 + Math.cos(sd) * 355, y = 396 - Math.sin(sd) * 330;
+        const nyala = aktif === undefined || aktif === i;
+        const w = 40 + r.length * 17;
+        return (
+          <g key={r} opacity={(nyala ? 1 : 0.4) * o}>
+            <line x1={450} y1={380} x2={x} y2={y} stroke="#D9A63E" strokeWidth={nyala ? 6 : 3} strokeDasharray={nyala ? undefined : '10 10'} />
+            <rect x={x - w / 2} y={y - 34} width={w} height={68} rx={34} fill={nyala ? '#F4E3BC' : '#D9C79E'} stroke="#D9A63E" strokeWidth={5} />
+            <text x={x} y={y + 11} textAnchor="middle" fontFamily={SERIF_FONT} fontWeight={700} fontSize={32} fill={TINTA}>{r}</text>
+          </g>
+        );
+      })}
+      <circle cx={450} cy={380} r={82} fill={HIJAU} stroke="#D9A63E" strokeWidth={8} />
+      <text x={450} y={395} textAnchor="middle" fontFamily={SERIF_FONT} fontWeight={700} fontSize={44} fill={KRIM}>IMAN</text>
     </svg>
   );
 };
@@ -110,11 +140,11 @@ const Barisan: React.FC<{x: Daftar; kata: Kata[]; t: number}> = ({x, kata, t}) =
 
 const Label: React.FC<{children: React.ReactNode}> = ({children}) => <div style={{fontWeight: 700, fontSize: 26, letterSpacing: 3, color: COKLAT}}>{children}</div>;
 
-const Hook: React.FC<Isian> = ({a, t}) => {
+const Hook: React.FC<Isian> = ({a, t, d}) => {
   const n = Math.max(0, a.kalimat!.filter((k) => t >= k[0][1] - 0.15).length - 1);
   return (
     <Tengah atas={90}>
-      <Bangunan lebar={900} tumbuh />
+      {d.id === 'rukun-iman' ? <Lingkar lebar={900} tumbuh /> : <Bangunan lebar={900} tumbuh />}
       <div style={{fontWeight: 700, fontSize: 68, lineHeight: 1.3, marginTop: 44, height: 180, maxWidth: 1500}}><Ucap kata={a.kalimat![n]} t={t} warna={KRIM} redup={0.28} /></div>
     </Tengah>
   );
@@ -128,7 +158,7 @@ const Judul: React.FC<Isian> = ({a, d}) => {
       <div style={{fontWeight: 700, fontSize: 112, lineHeight: 1.15, marginTop: 14, ...m(4)}}>{d.judul}</div>
       <div style={{fontSize: 42, marginTop: 16, ...m(8)}}>Penjelasan Syekh Nawawi al-Bantani</div>
       <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 60, color: EMAS, direction: 'rtl', lineHeight: 1.6, ...m(11)}}>كاشفة السجا شرح سفينة النجا</div>
-      <div style={{display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 20, marginTop: 26, width: 1380}}>
+      <div style={{display: 'grid', gridTemplateColumns: `repeat(${(a.daftar as string[]).length > 6 ? 4 : 3}, 1fr)`, gap: 20, marginTop: 26, width: 1380}}>
         {(a.daftar as string[]).map((x, i) => (
           <Kartu key={i} style={{boxSizing: 'border-box', padding: '18px 28px', textAlign: 'left', ...m(16 + i * 4)}}>
             <div style={{fontWeight: 700, fontSize: 22, letterSpacing: 2, color: SOROT}}>BAGIAN {i + 1}</div>
@@ -145,12 +175,14 @@ const jumlahBagian = (d: DataSyarah) => d.adegan.filter((x) => x.jenis === 'bagi
 const Bagian: React.FC<Isian> = ({a, d}) => {
   const m = useMasuk();
   const tiang = RUKUN.findIndex((r) => a.judul!.startsWith(r));
+  const iman = d.id === 'rukun-iman' ? a.bagian! - 2 : -1;
   return (
     <Tengah>
       <div style={{fontWeight: 700, fontSize: 46, letterSpacing: 8, color: EMAS, ...m(0)}}>BAGIAN {a.bagian}/{jumlahBagian(d)}</div>
       <div style={{width: 260, height: 2, background: alfa(EMAS, 0.6), margin: '22px 0', ...m(4)}} />
       <div style={{fontWeight: 700, fontSize: 96, lineHeight: 1.2, ...m(7)}}>{a.judul}</div>
       {tiang >= 0 && <div style={{marginTop: 40, ...m(10)}}><Bangunan lebar={720} aktif={tiang} /></div>}
+      {iman >= 0 && <div style={{marginTop: 34, ...m(10)}}><Lingkar lebar={780} aktif={iman} /></div>}
     </Tengah>
   );
 };
@@ -159,14 +191,17 @@ const Matan: React.FC<Isian> = ({a, t}) => {
   const m = useMasuk();
   const teks = a.teks as Kata[];
   const buka = 0.3 + 0.7 * muncul(t, teks[0][1] - 0.3);
+  const n = a.arab!.length;
+  const padat = n > 18; // hadis panjang
+  const besar = padat ? 38 : a.pengantar && teks.length > 16 ? 44 : 50;
   return (
     <Tengah>
-      <Kartu style={{width: '100%', boxSizing: 'border-box', padding: '40px 64px 46px', ...m(0)}}>
+      <Kartu style={{width: '100%', boxSizing: 'border-box', padding: n > 10 && a.pengantar ? '28px 60px 32px' : '40px 64px 46px', ...m(0)}}>
         <Label>{a.label}</Label>
-        {a.pengantar && <div style={{fontWeight: 700, fontSize: 44, lineHeight: 1.4, marginTop: 16}}><Ucap kata={a.pengantar} t={t} /></div>}
-        <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: a.arab!.length > 10 ? 72 : a.arab!.length > 6 ? 86 : 104, lineHeight: 1.75, direction: 'rtl', textWrap: 'balance', marginTop: 8}}><Bacaan kata={a.arab!} t={t} /></div>
-        <div style={{marginTop: 22, background: '#F6E3B8', borderRadius: 20, padding: '24px 40px', fontWeight: 700, fontSize: 50, lineHeight: 1.4, opacity: buka}}><Ucap kata={teks} t={t} /></div>
-        {a.teks2 && <div style={{fontWeight: 700, fontSize: 42, lineHeight: 1.4, marginTop: 26}}><Ucap kata={a.teks2} t={t} /></div>}
+        {a.pengantar && <div style={{fontWeight: 700, fontSize: padat ? 38 : 44, lineHeight: 1.4, marginTop: padat ? 8 : 16}}><Ucap kata={a.pengantar} t={t} /></div>}
+        <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: padat ? 56 : n > 10 ? 72 : n > 6 ? 86 : 104, lineHeight: 1.75, direction: 'rtl', textWrap: 'balance', marginTop: 8}}><Bacaan kata={a.arab!} t={t} /></div>
+        <div style={{marginTop: padat ? 14 : 22, background: '#F6E3B8', borderRadius: 20, padding: padat ? '16px 36px' : '24px 40px', fontWeight: 700, fontSize: besar, lineHeight: 1.4, opacity: buka}}><Ucap kata={teks} t={t} /></div>
+        {a.teks2 && <div style={{fontWeight: 700, fontSize: padat ? 34 : 42, lineHeight: 1.4, marginTop: padat ? 14 : 26}}><Ucap kata={a.teks2} t={t} /></div>}
       </Kartu>
     </Tengah>
   );
@@ -208,13 +243,14 @@ const Syarah: React.FC<Isian> = ({a, t}) => {
 
 const Ringkasan: React.FC<Isian> = ({a, t}) => {
   const m = useMasuk();
+  const rapat = a.isi!.length > 5;
   return (
     <Tengah atas={90}>
       <div style={{fontWeight: 700, fontSize: 56, marginBottom: 24, ...m(0)}}><Ucap kata={a.pengantar!} t={t} warna={KRIM} /></div>
       {a.isi!.map((k, i) => {
         const o = muncul(t, k[0][1] - 0.4);
         return (
-          <Kartu key={i} style={{width: '100%', boxSizing: 'border-box', padding: '18px 40px', marginBottom: 18, display: 'flex', alignItems: 'center', gap: 34, textAlign: 'left', opacity: o, transform: `translateY(${(1 - o) * 30}px)`}}>
+          <Kartu key={i} style={{width: '100%', boxSizing: 'border-box', padding: rapat ? '12px 40px' : '18px 40px', marginBottom: rapat ? 14 : 18, display: 'flex', alignItems: 'center', gap: 34, textAlign: 'left', opacity: o, transform: `translateY(${(1 - o) * 30}px)`}}>
             <span style={{width: 70, height: 70, borderRadius: 35, background: '#D9A63E', color: 'white', fontWeight: 700, fontSize: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>{i + 1}</span>
             <div style={{fontWeight: 700, fontSize: 44, lineHeight: 1.35}}><Ucap kata={k} t={t} /></div>
           </Kartu>

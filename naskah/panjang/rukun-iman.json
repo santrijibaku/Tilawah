@@ -1,0 +1,75 @@
+{
+ "id": "rukun-iman",
+ "judul": "Enam Rukun Iman",
+ "kitab": "Kasyifatus Saja syarah Safinatun Najah, Syekh Muhammad Nawawi al-Bantani, cetakan 1298 H / 1881 M, hlm. 10-16 (archive.org: AAlexandrina-066208)",
+ "hlm": "10–16",
+ "terjemah": "susunan sendiri; tidak memakai terjemah Abu Razin",
+ "persetujuan": "belum diperiksa",
+ "matan": "02",
+ "ucapan": {"qadha": "qadaa"},
+ "hook": ["Kita beriman kepada Allah, malaikat, kitab, rasul, hari akhir, dan takdir.", "Tetapi, apa saja yang harus kita yakini dari setiap rukunnya?"],
+ "hook_judul": "Mari kita baca penjelasan Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja, syarah Safinatun Najah.",
+ "bagian": [
+  {"judul": "Arti iman", "segmen": [
+   {"matan": [1, 4], "teks": "Rukun iman ada enam."},
+   {"hlm": "10", "kutip": "فالإيمان لغة مطلق التصديق ... وشرعا التصديق بجميع ما جاء به النبي صلى الله عليه وسلم مما علم من الدين بالضرورة", "teks": "Menurut bahasa, iman adalah membenarkan. Menurut syariat, iman adalah membenarkan semua yang dibawa Nabi, yang sudah diketahui dengan pasti sebagai bagian dari agama."},
+   {"hlm": "10", "kutip": "أن تقول تلك النفس أي القلب رضيت بما جاء به النبي صلى الله عليه وسلم", "teks": "Membenarkan di sini bukan sekadar tahu. Hati merasa mantap, lalu berkata: aku rela dengan apa yang dibawa Nabi."},
+   {"hlm": "10–11", "kutip": "مراتب الإيمان خمسة ... والواجب على الشخص أحد القسمين الأولين", "teks": "Iman ada lima tingkat. Pertama, iman taklid: yakin dengan mengikuti perkataan orang lain, tanpa tahu dalilnya. Iman ini sah, tetapi ia berdosa bila sebenarnya mampu mencari dalil. Kedua, iman ilmu: mengenal akidah beserta dalilnya. Ketiga, iman 'iyan: hati selalu merasa diawasi Allah. Lalu keempat, iman haq, dan kelima, iman hakikat. Yang wajib bagi kita adalah salah satu dari dua tingkat pertama. Tiga tingkat berikutnya adalah karunia Allah, bagi hamba yang Dia kehendaki.", "daftar": {"judul": "TINGKATAN IMAN", "nomor": true, "baris": [["Taklid", "mengikuti", "pertama"], ["Ilmu", "dengan dalil", "kedua"], ["'Iyan", "merasa diawasi", "ketiga"], ["Haq", "karunia Allah", "keempat"], ["Hakikat", "karunia Allah", "kelima"]]}},
+   {"hlm": "16", "hadis": "iman", "rekam_arti": "arti-hadis-iman", "buka": "Ketika Malaikat Jibril bertanya tentang iman, Nabi shallallahu 'alaihi wasallam menjawab:", "arti": "Engkau beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari akhir, serta beriman kepada takdir, yang baik, dan yang buruk.", "teks": "Hadis ini diriwayatkan oleh Muslim."}
+  ]},
+  {"judul": "Iman kepada Allah", "pendek": "Allah", "segmen": [
+   {"matan": [4, 7], "teks": "Engkau beriman kepada Allah."},
+   {"hlm": "11", "kutip": "أن الله تعالى موجود قديم باق مخالف للحوادث مستغن عن كل شيء واحد قادر مريد عالم حي سميع بصير متكلم", "teks": "Secara rinci, kita meyakini bahwa Allah itu ada, tidak berawal, dan tidak berakhir. Dia berbeda dengan makhluk, dan tidak membutuhkan apa pun. Dia Maha Esa, Mahakuasa, Maha Berkehendak, Maha Mengetahui, Mahahidup, Maha Mendengar, Maha Melihat, dan Maha Berfirman."},
+   {"hlm": "11", "kutip": "وعلى الإجمال أن لله كمالات لا تتناهى", "teks": "Secara umum, kita meyakini bahwa kesempurnaan Allah tidak ada batasnya."},
+   {"hlm": "11", "kutip": "من ترك أربع كلمات كمل إيمانه أين وكيف ومتى وكم", "teks": "Ada empat pertanyaan yang perlu ditinggalkan tentang Allah: di mana, bagaimana, kapan, dan berapa. Kalau ada yang bertanya, di mana Allah? Jawabnya: Dia tidak di suatu tempat, dan tidak dilalui waktu. Bagaimana Allah? Jawabnya: tidak ada sesuatu pun yang serupa dengan-Nya. Kapan Allah ada? Jawabnya: Dia awal tanpa permulaan, dan akhir tanpa penghabisan. Berapa Allah? Jawabnya: Dia satu.", "daftar": {"judul": "EMPAT PERTANYAAN", "baris": [["Di mana?", "tidak di suatu tempat", "kalau"], ["Bagaimana?", "tidak ada yang serupa", "bagaimana@1"], ["Kapan?", "tanpa permulaan", "kapan@1"], ["Berapa?", "satu", "berapa@1"]]}}
+  ]},
+  {"judul": "Iman kepada malaikat", "pendek": "Malaikat", "segmen": [
+   {"matan": [7, 8], "teks": "Kepada malaikat-malaikat-Nya."},
+   {"hlm": "11", "kutip": "أجسام نورانية لطيفة ليسوا ذكورا ولا إناثا ... لا يأكلون ولا يشربون ولا يتناكحون ولا يتوالدون ولا ينامون", "teks": "Malaikat adalah makhluk dari cahaya, yang berjisim halus. Mereka bukan laki-laki dan bukan perempuan. Mereka tidak makan, tidak minum, tidak menikah, tidak beranak, dan tidak tidur."},
+   {"hlm": "11", "kutip": "بالغون في الكثرة إلى حد لا يعلمه إلا الله تعالى", "teks": "Jumlah mereka sangat banyak, dan hanya Allah yang mengetahuinya. Tetapi, malaikat yang disebutkan namanya wajib kita imani satu per satu. Di antaranya: Jibril, Mikail, Israfil, dan Izrail. Lalu Munkar dan Nakir, Ridwan dan Malik, serta Raqib dan Atid.", "daftar": {"judul": "DI ANTARA NAMANYA", "baris": [["Jibril · Mikail", "", "jibril"], ["Israfil · Izrail", "", "israfil"], ["Munkar · Nakir", "", "munkar"], ["Ridwan · Malik", "", "ridwan"], ["Raqib · Atid", "", "raqib"]]}},
+   {"hlm": "11", "kutip": "أن جبريل أفضل الملائكة مطلقا حتى من إسرافيل على الأصح", "teks": "Siapa malaikat yang paling utama? Syekh Ahmad al-Qalyubi berkata: menurut pendapat yang lebih sahih, Malaikat Jibril."}
+  ]},
+  {"judul": "Iman kepada kitab-kitab", "pendek": "Kitab-kitab", "segmen": [
+   {"matan": [8, 9], "teks": "Kepada kitab-kitab-Nya."},
+   {"hlm": "12", "kutip": "معنى الإيمان بالكتب التصديق بأنها كلام الله المنزل على رسله عليهم الصلاة والسلام وكل ما تضمنته حق", "teks": "Maksudnya, membenarkan bahwa kitab-kitab itu adalah kalam Allah yang diturunkan kepada para rasul, dan bahwa semua isinya benar."},
+   {"hlm": "12", "kutip": "والحق عدم حصر الكتب في عدد معين", "teks": "Berapa jumlah kitab? Yang masyhur, seratus empat. Tetapi Syekh as-Suhaimi berkata: yang benar, jumlahnya tidak dibatasi pada angka tertentu."},
+   {"hlm": "12", "kutip": "يجب معرفة الكتب الأربعة تفصيلا", "teks": "Yang wajib diketahui secara rinci ada empat. Taurat untuk Nabi Musa, Zabur untuk Nabi Dawud, Injil untuk Nabi Isa, dan Al-Qur'an untuk Nabi Muhammad.", "daftar": {"judul": "EMPAT KITAB", "nomor": true, "baris": [["Taurat", "Nabi Musa", "taurat"], ["Zabur", "Nabi Dawud", "zabur"], ["Injil", "Nabi Isa", "injil"], ["Al-Qur'an", "Nabi Muhammad ﷺ", "al-qur'an"]]}},
+   {"hlm": "12", "hadis": "wahyu", "buka": "Bagaimana wahyu datang kepada Nabi? Beliau menjawab:", "arti": "Kadang wahyu datang kepadaku seperti dentang lonceng, dan itulah yang paling berat bagiku. Lalu ia berhenti, dan aku sudah hafal apa yang dikatakannya. Kadang malaikat datang kepadaku berupa seorang laki-laki, lalu berbicara kepadaku, dan aku hafal apa yang ia katakan.", "teks": "Hadis ini diriwayatkan oleh al-Bukhari dan Muslim."}
+  ]},
+  {"judul": "Iman kepada para rasul", "pendek": "Para rasul", "segmen": [
+   {"matan": [9, 10], "teks": "Kepada rasul-rasul-Nya."},
+   {"hlm": "13", "kutip": "أن الله تعالى أرسل للخلق رسلا رجالا لا يعلم عددهم إلا الله", "teks": "Allah mengutus para rasul kepada makhluk, dan hanya Dia yang mengetahui jumlahnya. Yang pertama Nabi Adam. Yang terakhir dan paling utama, Nabi Muhammad."},
+   {"hlm": "13", "kutip": "صادقون ... معصومون من الوقوع في محرم أو مكروه ... مبلغون ... حاذقون", "teks": "Ada empat sifat yang wajib bagi para rasul. Mereka jujur dalam semua perkataannya. Mereka terjaga dari yang haram dan yang makruh. Mereka menyampaikan semua yang diperintahkan untuk disampaikan. Dan mereka cerdas, sehingga mampu mematahkan bantahan orang yang menentang.", "daftar": {"judul": "EMPAT SIFAT RASUL", "nomor": true, "baris": [["Jujur", "", "jujur"], ["Terjaga (ma'shum)", "", "terjaga"], ["Menyampaikan", "", "menyampaikan"], ["Cerdas", "", "cerdas,"]]}},
+   {"hlm": "13", "kutip": "وهم المذكورون في القرآن ستة وعشرون أو خمسة وعشرون", "teks": "Yang disebutkan di dalam Al-Qur'an ada dua puluh enam, atau dua puluh lima. Tetapi kita wajib beriman kepada semua nabi, baik yang namanya disebut dalam Al-Qur'an maupun yang tidak."},
+   {"hlm": "13–14", "kutip": "وأولو العزم منهم خمسة ... والمراد من العزم هنا الصبر وتحمل المشاق أو الجزم", "teks": "Di antara mereka ada lima rasul ulul azmi, yaitu yang sabar dan kuat menanggung kesulitan. Urutannya dari yang paling utama: Nabi Muhammad, Nabi Ibrahim, Nabi Musa, Nabi Isa, lalu Nabi Nuh.", "daftar": {"judul": "ULUL AZMI", "nomor": true, "baris": [["Nabi Muhammad ﷺ", "", "muhammad"], ["Nabi Ibrahim", "", "ibrahim"], ["Nabi Musa", "", "musa"], ["Nabi Isa", "", "isa"], ["Nabi Nuh", "", "nuh"]]}}
+  ]},
+  {"judul": "Iman kepada hari akhir", "pendek": "Hari akhir", "segmen": [
+   {"matan": [10, 12], "teks": "Kepada hari akhir."},
+   {"hlm": "14", "kutip": "بأن تصدق بوجوده وبجميع ما اشتمل عليه كالحشر والحساب والجزاء والجنة والنار", "teks": "Kita membenarkan bahwa hari akhir itu ada, beserta semua yang terjadi di dalamnya: dikumpulkannya manusia, hisab, balasan, surga, dan neraka."},
+   {"hlm": "14", "kutip": "سمي بذلك لأنه لا ليل بعده ولا نهار", "teks": "Mengapa disebut hari akhir? Karena sesudahnya tidak ada lagi malam dan tidak ada lagi siang."},
+   {"hlm": "14", "kutip": "وأوله من النفخة الثانية إلى ما لا يتناهى وهو الحق", "teks": "Kapan mulainya? Menurut pendapat yang benar, sejak tiupan sangkakala yang kedua, sampai tidak ada batasnya."},
+   {"hlm": "14", "kutip": "وهو أخف من صلاة مكتوبة في الدنيا بالنسبة إلى المؤمن الصالح", "teks": "Bagi orang kafir, lamanya lima puluh ribu tahun, karena dahsyatnya. Bagi mukmin yang saleh, lebih ringan daripada satu shalat wajib di dunia. Dan bagi mukmin yang bermaksiat, di antara keduanya."}
+  ]},
+  {"judul": "Iman kepada takdir", "pendek": "Takdir", "segmen": [
+   {"matan": [12, 18], "teks": "Kepada takdir, yang baik dan yang buruk, dari Allah Ta'ala."},
+   {"hlm": "14", "kutip": "أن الله تعالى قدر الخير والشر قبل خلق الخلق وأن جميع الكائنات بقضاء الله وقدره", "rekam": "qadha", "teks": "Syekh al-Fasyani menjelaskan: kita meyakini bahwa Allah menakdirkan yang baik dan yang buruk sebelum menciptakan makhluk, dan bahwa semua yang ada terjadi dengan qadha dan qadar Allah."},
+   {"hlm": "15", "kutip": "فإرادة الله المتعلقة أزلا بأنك تصير عالما قضاء وإيجاد العلم فيك بعد وجودك على وفق الإرادة قدر", "rekam": "qadha", "teks": "Apa bedanya qadha dan qadar? Menurut ulama Asy'ariyah, qadha adalah kehendak Allah sejak azali. Qadar adalah ketika Allah mewujudkannya sesuai kehendak itu. Contohnya, Allah menghendaki sejak azali bahwa engkau akan menjadi orang berilmu. Itulah qadha. Lalu, setelah engkau ada, Allah mewujudkan ilmu itu pada dirimu. Itulah qadar."},
+   {"hlm": "15", "kutip": "وليس للعبد إلا مجرد الميل حالة الاختيار ولذلك طلب بالتوبة والإقلاع والندم", "teks": "Apakah berarti kita tidak bertanggung jawab? Tidak. Ketika memilih, seorang hamba punya kecenderungan. Karena itulah ia diminta bertobat, berhenti dari dosa, dan menyesal, dan karena itu pula ada pahala dan siksa."},
+   {"hlm": "15", "kutip": "نسب الهداية والإطعام والشفاء لله والمرض لنفسه فلم يقل أمرضني تأدبا منه", "teks": "Kita juga diajari beradab. Nabi Ibrahim berkata, Allah yang memberiku petunjuk, memberiku makan, dan menyembuhkanku. Tetapi tentang sakit, beliau berkata: apabila aku sakit. Beliau tidak berkata: Allah membuatku sakit. Itu adalah adab, padahal semuanya adalah perbuatan Allah."}
+  ]}
+ ],
+ "ringkasan": {"buka": "Jadi, enam rukun iman itu adalah:", "isi": ["Allah: sempurna, dan tidak ada yang serupa dengan-Nya.", "Malaikat: makhluk dari cahaya, yang selalu jujur.", "Kitab: kalam Allah yang diturunkan kepada para rasul.", "Rasul: jujur, terjaga, menyampaikan, dan cerdas.", "Hari akhir: hisab, balasan, surga, dan neraka.", "Takdir: yang baik dan yang buruk, dari Allah."]},
+ "catatan": [
+  "Nama الفشني ditulis dan dibaca 'al-Fasyani', sama seperti video rukun Islam. Ada yang membacanya 'al-Fasyni'; mohon dipastikan ustadz.",
+  "Kata 'qadha' sudah direkam ulang agar akhirnya tidak terdengar 'k'; mohon didengarkan (menit 8:10-8:50).",
+  "Kalimat 'tidak di suatu tempat' (hlm. 11) mengikuti kitab: ليس في مكان ولا يمر عليه زمان.",
+  "Tingkat iman ke-4 dan ke-5 (haq, hakikat) hanya disebut namanya. Penjelasan kitab (melihat Allah dengan hati, fana) tidak dibawakan karena mudah disalahpahami tanpa guru.",
+  "Kitab menyebut sebelas nama malaikat; Ruman tidak disebut di video, karena itu dipakai kata 'di antaranya'.",
+  "Kedudukan paling utama Malaikat Jibril adalah pendapat al-Qalyubi; kitab juga menukil pendapat lain (ar-Razi, al-Ghazali).",
+  "Hari akhir dan qadha-qadar: kitab menukil beberapa pendapat; video hanya memakai yang disebut 'wa huwal haqq' (hlm. 14) dan pendapat Asy'ariyah yang disebut masyhur (hlm. 15).",
+  "Hadis lonceng dibacakan dengan lafal Shahih al-Bukhari no. 2; di kitab ada beda kecil (في مثل صلصلة ... وقد وعيت ما قال). Hadis Jibril dibacakan dengan lafal Shahih Muslim no. 8, sama dengan kitab.",
+  "'Selalu jujur' di ringkasan berasal dari 'صادقون فيما أخبروا به عن الله تعالى' (hlm. 11).",
+  "Kata pengantar 'Bukan sekadar tahu' dan 'Apakah berarti kita tidak bertanggung jawab? Tidak.' adalah susunan sendiri untuk menyambung penjelasan.",
+  "Dilewati: isi suhuf Nabi Ibrahim dan Nabi Musa (riwayat Abu Dzar), kutipan Taurat, riwayat sebab turun QS asy-Syura: 51, hadis takdir riwayat at-Tirmidzi, dan urutan keutamaan malaikat, wali, dan sahabat, karena derajat riwayat atau perbedaan pendapatnya perlu dinilai ustadz."
+ ]
+}
