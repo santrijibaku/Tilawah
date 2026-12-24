@@ -23,3 +23,8 @@ boleh tampil sebagai bayangan.
 (gpt-image-2.5). D2 dan G2 adalah adegan lanjutan; G2 memakai gambar G.
 
     python3 render_dajjal.py config_ilustrasi.json
+
+## Klip animasi (`klip/`)
+
+Kalau ada `klip/<adegan>.mp4`, klip itu dipakai sebagai latar adegan (diputar merentang sepanjang adegan),
+menggantikan gambar diam. `klip/A.mp4` dibuat dengan ElevenLabs LTX-2 Fast dari `img/A.png` (6 detik, ±1.450 kredit).

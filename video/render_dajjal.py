@@ -386,6 +386,47 @@ def load_image_bg(path):
     return im[y0:y0 + H2, x0:x0 + W2].copy()
 
 
+class ClipBG:
+    """Klip video animasi (mis. klip/A.mp4) sebagai latar adegan; diputar merentang sepanjang adegan."""
+
+    def __init__(self, path):
+        self.cap = cv2.VideoCapture(path)
+        self.n = int(self.cap.get(cv2.CAP_PROP_FRAME_COUNT))
+        self.pos, self.frame = -1, None
+        ok, fr = self.cap.read()
+        if not ok or self.n <= 0:
+            raise ValueError(path)
+        self.pos, self.frame = 0, fr
+        self.strength = None
+
+    def _prep(self, fr):
+        h, w = fr.shape[:2]
+        k = max(W2 / w, H2 / h)
+        fr = cv2.resize(fr, (int(math.ceil(w * k)), int(math.ceil(h * k))), interpolation=cv2.INTER_LINEAR)
+        y0, x0 = (fr.shape[0] - H2) // 2, (fr.shape[1] - W2) // 2
+        fr = fr[y0:y0 + H2, x0:x0 + W2]
+        if self.strength is None:
+            lum = float(cv2.cvtColor(fr[:1000], cv2.COLOR_BGR2GRAY).mean())
+            self.strength = float(np.clip(0.45 + (lum - 60) / 180, 0.45, 0.85))
+        return top_shade(fr, strength=self.strength)
+
+    def at(self, t01):
+        i = int(round(min(1, max(0, t01)) * (self.n - 1)))
+        if i < self.pos:
+            self.cap.set(cv2.CAP_PROP_POS_FRAMES, i)
+            self.pos = i - 1
+        while self.pos < i:
+            ok, fr = self.cap.read()
+            if not ok:
+                break
+            self.frame, self.pos = fr, self.pos + 1
+        return self._prep(self.frame)
+
+
+def scene_bg(bg, t01):
+    return bg.at(t01) if isinstance(bg, ClipBG) else bg
+
+
 # ---------------------------------------------------------------- teks
 def wrap(draw, text, font, maxw, **kw):
     words, lines, cur = text.split(' '), [], ''
@@ -541,7 +582,7 @@ def render(t, total, bounds, bgs, tl, tag):
     sc, a, b = bounds[idx]
     last = idx == len(bounds) - 1
     t01 = min(1, max(0, (t - a) / max(0.1, b - a)))
-    fr = camera(bgs[sc], t01, zoom=0.06, pan=scene_pan(idx))
+    fr = camera(scene_bg(bgs[sc], t01), t01, zoom=0.04 if isinstance(bgs[sc], ClipBG) else 0.06, pan=scene_pan(idx))
     # kedip cahaya halus
     fr = cv2.convertScaleAbs(fr, alpha=1.0 + 0.03 * math.sin(t * 2.2), beta=0)
     # transisi: crossfade dari adegan sebelumnya (0.5 dtk), atau dari hitam di awal
@@ -550,7 +591,7 @@ def render(t, total, bounds, bgs, tl, tag):
     if ts < 0.5:
         if idx > 0:
             pc = bounds[idx - 1][0]
-            prev = camera(bgs[pc], 1.0, zoom=0.06, pan=scene_pan(idx - 1))
+            prev = camera(scene_bg(bgs[pc], 1.0), 1.0, zoom=0.04 if isinstance(bgs[pc], ClipBG) else 0.06, pan=scene_pan(idx - 1))
             fr = cv2.addWeighted(fr, fin, prev, 1 - fin, 0)
         else:
             fr = (fr.astype(np.float32) * fin).astype(np.uint8)
@@ -587,6 +628,12 @@ def main(cfg):
         if base != k and not any(os.path.exists(os.path.join(img_dir, f'{k}.{e}')) for e in ('png', 'jpg', 'jpeg', 'webp')) \
                 and any(os.path.exists(os.path.join(img_dir, f'{base}.{e}')) for e in ('png', 'jpg', 'jpeg', 'webp')):
             bgs[k] = bgs[base]
+    # kalau ada klip/<adegan>.mp4 (animasi), pakai klip itu sebagai latar adegan
+    clip_dir = cfg.get('clip_dir', os.path.join(HERE, 'klip'))
+    for k in list(bgs):
+        cp = os.path.join(clip_dir, f'{k}.mp4')
+        if os.path.exists(cp):
+            bgs[k] = ClipBG(cp)
     tl = {k: text_layer(v) for k, v in TEXTS.items()}
     tag = tag_layer()
 
