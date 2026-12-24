@@ -55,12 +55,12 @@ Penjelasan Syekh Nawawi al-Bantani tentang arti Islam dan rukunnya, makna syahad
 
 0:00 Lima rukun Islam
 0:17 Bagian 1: Arti Islam dan rukunnya
-1:09 Bagian 2: Syahadat
-2:14 Bagian 3: Shalat
-3:33 Bagian 4: Zakat
-5:31 Bagian 5: Puasa Ramadhan
-6:29 Bagian 6: Haji
-7:01 Ringkasan
+1:10 Bagian 2: Syahadat
+2:15 Bagian 3: Shalat
+3:35 Bagian 4: Zakat
+5:33 Bagian 5: Puasa Ramadhan
+6:30 Bagian 6: Haji
+7:03 Ringkasan
 
 Sumber:
 Matan: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami

@@ -45,6 +45,18 @@ def bunyi(f, semua, i, j, mulai):
     potongan.append((mulai + p - a, y))
     return [[k[0], round(k[1] - a + mulai, 3), round(k[2] - a + mulai, 3)] for k in kata]
 
+def betulkan_awal():
+    """Waktu mulai kata sesudah jeda kadang tercatat terlambat (awal kata terpotong): mundurkan sampai bunyinya benar-benar mulai."""
+    for n, w in W.items():
+        x = wav(f"syarah-{ID}/{n}.mp3")
+        keras = lambda d: np.sqrt(np.mean(x[max(0, int((d - 0.01) * SR)):int((d + 0.01) * SR) + 1] ** 2)) > 0.007
+        for i in range(1, len(w)):
+            if w[i][1] - w[i - 1][2] <= 0.3: continue
+            s = w[i][1]
+            while s > w[i - 1][2] + 0.1 and keras(s): s -= 0.01
+            if w[i][1] - s > 0.05: print(f"awal kata dibetulkan: {n} {w[i][0]} {w[i][1]:.2f} -> {s:.2f}"); w[i][1] = round(s, 3)
+betulkan_awal()
+
 def lafal(teks):
     for a, b in D["ucapan"].items(): teks = teks.replace(a, b)
     return teks

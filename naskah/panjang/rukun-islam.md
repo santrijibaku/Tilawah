@@ -38,7 +38,7 @@ Narasi: Bersaksi di sini artinya meyakini. Yaitu meyakini bahwa tidak ada yang d
 
 Kitab (hanya tampil), hlm. 6: وهو متصف بكل كمال لا نهاية له ... ومنزه عن كل نقص ومنفرد بالملك والتدبير واحد في ذاته وصفاته وأفعاله
 
-Narasi: Allah memiliki segala kesempurnaan yang tidak ada batasnya. Dia suci dari segala kekurangan. Hanya Dia yang memiliki kerajaan dan mengatur segalanya. Dia esa dalam zat-Nya, sifat-Nya, dan perbuatan-Nya.
+Narasi: Allah memiliki segala kesempurnaan yang tidak ada batasnya. Dia suci dari segala kekurangan. Hanya Dia yang memiliki kerajaan dan mengatur segalanya. Dia esa dalam Dzat-Nya, sifat-Nya, dan perbuatan-Nya.
 
 Kitab (hanya tampil), hlm. 6: (وأن محمدا) ابن عبد الله بن عبد المطلب بن هاشم بن عبد مناف
 
