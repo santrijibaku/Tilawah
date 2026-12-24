@@ -26,7 +26,7 @@ export type Kata = [string, number, number];
 type Adegan = {
   jenis: string; mulai: number; selesai: number; bagian?: number; judul?: string; hlm?: string; label?: string;
   kutip?: string | null; gambar?: string | null; arab?: Kata[]; pengantar?: Kata[]; teks?: Kata[] | Kata[][]; teks2?: Kata[];
-  kalimat?: Kata[][]; daftar?: string[]; isi?: Kata[][];
+  kalimat?: Kata[][]; daftar?: string[]; chip?: [string, string][]; isi?: Kata[][];
 };
 const adegan = data.adegan as unknown as Adegan[];
 const jepit = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
@@ -72,10 +72,11 @@ const Wadah: React.FC<{a: Adegan; t: number}> = ({a, t}) => {
   const f = useCurrentFrame();
   const riak = Math.sin(f / 14) * 2;
   const garis = {stroke: COKLAT, strokeWidth: 5, strokeLinejoin: 'round' as const};
-  if (a.gambar === 'persegi') {
+  if (a.gambar === 'persegi' || a.gambar === 'cm') {
+    const cm = a.gambar === 'cm';
     const r = 1.25 * DZ, k = 0.5 * r, x = 190, y = 190, b = y + r;
     const at = b - (r - 14) * isi + riak;
-    const p = [saat(a, 'panjangnya'), saat(a, 'lebarnya'), saat(a, 'dalamnya')].map((m) => muncul(t, m));
+    const p = (cm ? [saat(a, 'enam'), saat(a, 'enam') + 0.25, saat(a, 'enam') + 0.5] : [saat(a, 'panjangnya'), saat(a, 'lebarnya'), saat(a, 'dalamnya')]).map((m) => muncul(t, m));
     return (
       <svg viewBox="0 0 620 560" style={{width: '100%'}}>
         <path d={`M ${x} ${b} L ${x + r} ${b} L ${x + r + k} ${b - k} L ${x + k} ${b - k} Z`} fill="#EADBB9" {...garis} />
@@ -83,9 +84,10 @@ const Wadah: React.FC<{a: Adegan; t: number}> = ({a, t}) => {
         <path d={`M ${x} ${at} L ${x + r} ${at} L ${x + r + k} ${at - k} L ${x + k} ${at - k} Z`} fill={AIR_TERANG} opacity={0.9} />
         <path d={`M ${x + k} ${b - k} L ${x + k} ${y - k}`} fill="none" {...garis} opacity={0.35} />
         <path d={`M ${x} ${y} L ${x + r} ${y} L ${x + r} ${b} L ${x} ${b} Z M ${x} ${y} L ${x + k} ${y - k} L ${x + r + k} ${y - k} L ${x + r} ${y} M ${x + r + k} ${y - k} L ${x + r + k} ${b - k} L ${x + r} ${b}`} fill="none" {...garis} />
-        <Ukur x1={x} y1={b + 30} x2={x + r} y2={b + 30} teks="panjang 1¼ dzira'" tx={x + r / 2} ty={b + 78} o={p[0]} />
-        <Ukur x1={x + r + 24} y1={b + 14} x2={x + r + k + 24} y2={b - k + 14} teks="lebar 1¼" tx={x + r + k / 2 + 52} ty={b - k / 2 + 46} o={p[1]} jangkar="start" />
-        <Ukur x1={x - 28} y1={y} x2={x - 28} y2={b} teks="dalam 1¼" tx={x - 46} ty={y + r / 2 + 10} o={p[2]} jangkar="end" />
+        <Ukur x1={x} y1={b + 30} x2={x + r} y2={b + 30} teks={cm ? '± 60 cm' : "panjang 1¼ dzira'"} tx={x + r / 2} ty={b + 78} o={p[0]} />
+        <Ukur x1={x + r + 24} y1={b + 14} x2={x + r + k + 24} y2={b - k + 14} teks={cm ? '± 60 cm' : 'lebar 1¼'} tx={x + r + k / 2 + 52} ty={b - k / 2 + 46} o={p[1]} jangkar="start" />
+        <Ukur x1={x - 28} y1={y} x2={x - 28} y2={b} teks={cm ? '± 60 cm' : 'dalam 1¼'} tx={x - 46} ty={y + r / 2 + 10} o={p[2]} jangkar="end" />
+        {cm && <text x={x + r / 2} y={b - 62} textAnchor="middle" fontFamily={SERIF_FONT} fontWeight={700} fontSize={31} fill="white" opacity={muncul(t, saat(a, 'dua'))}>± 216 liter</text>}
       </svg>
     );
   }
@@ -282,11 +284,16 @@ const Syarah: React.FC<{a: Adegan; t: number}> = ({a, t}) => {
   const ukuran = g ? (n > 40 ? 35 : n > 25 ? 41 : 46) : n > 34 ? 46 : n > 24 ? 50 : 56;
   const isi = (
     <div style={{flex: 1, textAlign: g ? 'left' : 'center'}}>
-      <Label>PENJELASAN SYEKH NAWAWI · HLM. {a.hlm}</Label>
+      <Label>{a.label ?? `PENJELASAN SYEKH NAWAWI · HLM. ${a.hlm}`}</Label>
       {a.kutip && (
         <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: g ? 46 : a.kutip.length > 80 ? 52 : 60, lineHeight: 1.75, direction: 'rtl', textWrap: 'balance', textAlign: g ? 'right' : 'center', color: HIJAU, marginTop: 10}}>{a.kutip}</div>
       )}
       <div style={{fontWeight: 700, fontSize: ukuran, lineHeight: 1.42, marginTop: a.kutip ? 16 : 24}}><Ucap kata={teks} t={t} /></div>
+      {a.chip && (
+        <div style={{display: 'flex', gap: 26, justifyContent: 'center', marginTop: 28}}>
+          {a.chip.map(([n, k]) => <div key={n} style={{background: alfa(HIJAU, 0.18 + 0.82 * Math.min(1, muncul(t, saat(a, k)))), color: KRIM, borderRadius: 999, padding: '12px 54px', fontWeight: 700, fontSize: 40}}>{n}</div>)}
+        </div>
+      )}
     </div>
   );
   return (

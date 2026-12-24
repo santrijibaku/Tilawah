@@ -4,7 +4,7 @@ Penjelasan Indonesia disusun sendiri dari kitab; terjemahan Abu Razin tidak dipa
 
 | Video | Teks | Bacaan Arab |
 |---|---|---|
-| panjang-safinah-air.mp4 | dikonfirmasi & di-ACC pemilik, 22 Des 2026 | belum didengar ustadz |
+| panjang-safinah-air.mp4 | di-ACC pemilik 22 Des 2026; tambahan ukuran cm & contoh hewan 24 Des 2026 | belum didengar ustadz |
 | panjang-safinah-rukun-islam.mp4 | **belum diperiksa** (naskah/panjang/rukun-islam.json) | belum didengar ustadz |
 
 ## out/panjang-safinah-air.mp4 (No. 8, penjelasan Syekh Nawawi)
@@ -23,14 +23,15 @@ Penjelasan Syekh Nawawi al-Bantani tentang air sedikit dan air banyak, ukuran du
 0:00 Air di bak kejatuhan najis
 0:19 Bagian 1: Air sedikit dan air banyak
 1:12 Bagian 2: Dua qullah itu seberapa?
-2:14 Bagian 3: Kalau kejatuhan najis
-3:54 Bagian 4: Berubah karena benda suci
-4:53 Bagian 5: Air mengalir
-5:21 Ringkasan
+2:26 Bagian 3: Kalau kejatuhan najis
+4:12 Bagian 4: Berubah karena benda suci
+5:11 Bagian 5: Air mengalir
+5:38 Ringkasan
 
 Sumber:
 Matan: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 Syarah: Kasyifatus Saja, Syekh Muhammad Nawawi al-Bantani, cetakan 1298 H, hlm. 25-27 dan 31
+Ukuran ± 60 cm (± 216 liter) adalah tambahan menurut mayoritas ulama, bukan dari kitab ini.
 
 Suara narasi dan bacaan Arab dibuat dengan bantuan AI.
 ```

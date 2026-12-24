@@ -3,7 +3,7 @@ judul: Satu Qullah, Dua Qullah: Penjelasan Syekh Nawawi al-Bantani
 kitab: Kasyifatus Saja syarah Safinatun Najah, Syekh Muhammad Nawawi al-Bantani
 cetakan: al-Mathba'ah al-Maimaniyyah, 1298 H / 1881 M, hlm. 25-27 dan 31 (archive.org: AAlexandrina-066208)
 terjemah: susunan sendiri, tidak memakai terjemah Abu Razin
-persetujuan: teks dikonfirmasi dan di-ACC pemilik, 22 Desember 2026
+persetujuan: teks dikonfirmasi dan di-ACC pemilik, 22 Desember 2026; tambahan ukuran cm dan contoh hewan disetujui pemilik, 24 Desember 2026
 ---
 
 **Arab** = kutipan kitab (tanpa harakat, sesuai cetakan). **Narasi** = yang dibacakan. **Layar** = gambar yang ditampilkan.
@@ -40,6 +40,11 @@ Tanda `...` pada kutipan Arab berarti ada kata yang dilewati.
 
 **Layar:** bak kubus, tiap sisi berlabel 1 1/4 dzira'.
 
+### Ukuran sekarang (tambahan, bukan dari kitab)
+**Narasi:** Kalau dengan ukuran sekarang, berapa? Menurut mayoritas ulama, setiap sisinya kira-kira enam puluh sentimeter. Isinya kira-kira dua ratus enam belas liter.
+
+**Layar:** bak kubus, tiap sisi ± 60 cm, isi ± 216 liter. Label: "Tambahan · Ukuran sekarang".
+
 ### Wadah bulat
 **Arab:** وفي المدور ذراعان عمقا بذراع الحديد وذراع عرضا بذراع الآدمي فكان ذلك بذراع اليد ذراعا عرضا وذراعين ونصفا عمقا
 
@@ -67,7 +72,7 @@ Tanda `...` pada kutipan Arab berarti ada kata yang dilewati.
 ### Najis yang dimaafkan (hlm. 25-26)
 **Arab:** وخرج بالنجاسة المنجسة النجس المعفو عنه كميتة لا دم لها سائل ونجس لا يدركه طرف معتدل ... كما إذا عف الذباب على نجس رطب ثم وقع في ماء قليل أو مائع فإنه لا ينجس
 
-**Narasi:** Tetapi ada najis yang dimaafkan. Contohnya bangkai binatang yang darahnya tidak mengalir. Contoh lain, najis yang tidak terlihat oleh mata yang normal, seperti lalat yang hinggap di najis yang basah, lalu jatuh ke air yang sedikit. Air itu tidak menjadi najis.
+**Narasi:** Tetapi ada najis yang dimaafkan. Contohnya bangkai binatang yang darahnya tidak mengalir, seperti nyamuk, lalat, semut, dan kutu. Contoh lain, najis yang tidak terlihat oleh mata yang normal, seperti lalat yang hinggap di najis yang basah, lalu jatuh ke air yang sedikit. Air itu tidak menjadi najis.
 
 **Arab:** والضابط في جميع ذلك أن العفو منوط بما يشق الاحتراز عنه غالبا
 
@@ -128,8 +133,9 @@ Tanda `...` pada kutipan Arab berarti ada kata yang dilewati.
 
 ## Catatan untuk ustadz
 1. **Satu qullah.** Pada halaman yang dibaca, Syekh Nawawi hanya memberi ukuran dua qullah. Kalimat "air satu qullah masih termasuk air sedikit" adalah kesimpulan dari matan. Bila dibagi dua, satu qullah = 250 rithl Baghdad; angka ini tidak dimasukkan karena tidak tertulis di kitab.
-2. **Ukuran liter / sentimeter tidak dimasukkan** karena tidak ada di kitab dan pendapat ulama masa kini berbeda-beda. Bila ustadz ingin menambahkannya, mohon beri angka dan sumbernya.
+2. **Ukuran ± 60 cm / ± 216 liter** tidak ada di Kasyifatus Saja; ditambahkan atas permintaan (pesan suara) dan pilihan pemilik. Angkanya dari sumber sekunder di internet (antara lain PISS-KTB no. 0738), yang merujuk Ghayatul Muna syarah Safinatun Najah hlm. 161; kitabnya belum dicek langsung. Pendapat lain: Imam Nawawi ± 55,9 cm, Imam Rafi'i ± 56,1 cm.
 3. **Rithl Thaif dilewati.** Kitab menulis 327 2/3 rithl (196 dirham per rithl). Hasil kalinya sekitar 64.223 dirham, tidak persis sama dengan 64.285 5/7 dirham pada timbangan Baghdad, Makkah, dan Mesir.
 4. **Air musta'mal.** Mohon diperiksa agar penonton awam tidak bingung: dua qullah boleh berasal dari air musta'mal (Bagian 1), sedangkan air musta'mal yang sedikit tidak sah untuk wudhu (Bagian 4). Arti "air musta'mal" belum dijelaskan dalam naskah karena tidak ada di bagian kitab yang dikutip.
 5. **Yang diringkas:** daftar najis yang dimaafkan lebih panjang di kitab; cara menaksir perubahan bila najisnya tidak berasa, berwarna, dan berbau juga tidak dimasukkan.
 6. "Sumur atau tong" pada wadah bulat adalah contoh tambahan, tidak ada di kitab.
+7. **Nyamuk, lalat, semut, dan kutu** adalah contoh tambahan pada kutipan hlm. 25. Di bagian lain kitab, Syekh Nawawi mencontohkan kutu (كالقمل). Yang dimaksud adalah bangkainya; darah kutu di air sedikit tidak dimaafkan (hlm. 25-26). Syarat lain, yaitu tidak mengubah air dan tidak sengaja dimasukkan, tidak disebut di video.

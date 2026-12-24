@@ -29,6 +29,18 @@ def sunyi(x, d, kiri, kanan):
     e = [np.sqrt(np.mean(x[max(0, int((q - 0.012) * SR)):int((q + 0.012) * SR) + 1] ** 2)) for q in c]
     return float(min((q for q, v in zip(c, e) if v <= min(e) + 0.0015), key=lambda q: abs(q - d)))
 
+def betulkan_awal():
+    """Waktu mulai kata sesudah jeda kadang tercatat terlambat (awal kata terpotong): mundurkan sampai bunyinya benar-benar mulai."""
+    for n, seg in SEG.items():
+        x = wav(f"air-nawawi/{n}.mp3"); w = [k for q in seg for k in q]
+        keras = lambda d: np.sqrt(np.mean(x[max(0, int((d - 0.01) * SR)):int((d + 0.01) * SR) + 1] ** 2)) > 0.007
+        for i in range(1, len(w)):
+            if w[i][1] - w[i - 1][2] <= 0.3: continue
+            s = w[i][1]
+            while s > w[i - 1][2] + 0.1 and keras(s): s -= 0.01
+            if w[i][1] - s > 0.05: print(f"awal kata dibetulkan: {n} {w[i][0]} {w[i][1]:.2f} -> {s:.2f}"); w[i][1] = round(s, 3)
+betulkan_awal()
+
 def bunyi(f, kata, mulai, semua):
     """Bunyikan rentang kata; hasil: kata dengan waktu di garis waktu video."""
     x = wav(f); a, b = kata[0][1], kata[-1][2]
@@ -109,6 +121,7 @@ syarah(1, "bagian1", 2, "25", "من محض الماء يقينا ولو مستع
 kartu(2)
 syarah(2, "bagian2", 0, "25", "وقدرهما بالوزن خمسمائة رطل بالبغدادي", gambar="timbangan")
 syarah(2, "bagian2", 1, "25", "في المربع ذراع وربع طولا وعرضا وعمقا بذراع الآدمي وهو شبران تقريبا", gambar="persegi")
+syarah(2, "ukuran-cm", 0, "", gambar="cm", label="TAMBAHAN · UKURAN SEKARANG")
 syarah(2, "bagian2", 2, "25", "وفي المدور ... بذراع اليد ذراعا عرضا وذراعين ونصفا عمقا", gambar="bulat")
 syarah(2, "bagian2", 3, "25", "وفي المثلث ... ذراع ونصف طولا وعرضا وذراعان عمقا بذراع الآدمي", gambar="segitiga")
 # ---------- 3 ----------
@@ -120,7 +133,8 @@ w1 = ucap("bagian3a", 2, ar[-1][2] + 0.7); w1[0][0] = "“" + w1[0][0]; w1[-1][0
 w2 = ucap("bagian3a", 3, w1[-1][2] + 0.6)
 w2 = [[("“najis.”" if i == 3 else k[0]), k[1], k[2]] for i, k in enumerate(w2)]
 tambah("matan", w2[-1][2] + 1.2, bagian=3, label="SABDA NABI ﷺ · DIKUTIP DI HLM. 25", arab=ar, pengantar=rapi(buka), teks=w1, teks2=w2)
-syarah(3, "bagian3a", 4, "25", "وخرج بالنجاسة المنجسة النجس المعفو عنه كميتة لا دم لها سائل ونجس لا يدركه طرف معتدل")
+syarah(3, "bangkai", 0, "25", "وخرج بالنجاسة المنجسة النجس المعفو عنه كميتة لا دم لها سائل", chip=[["Nyamuk", "nyamuk"], ["Lalat", "lalat"], ["Semut", "semut"], ["Kutu", "kutu"]])
+syarah(3, "bagian3a", 4, "25", "ونجس لا يدركه طرف معتدل ... كما إذا عف الذباب على نجس رطب ثم وقع في ماء قليل", a=12)
 syarah(3, "bagian3a", 5, "26", "أن العفو منوط بما يشق الاحتراز عنه غالبا")
 matan(3, "08-2", 9, 21, "bagian3b", 0, gambar="sifat")
 syarah(3, "bagian3b", 1, "26", "ولا فرق في التغير بالنجس بين الكثير واليسير")
