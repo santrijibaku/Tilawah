@@ -2,7 +2,7 @@
 
 Sumber: Kasyifatus Saja syarah Safinatun Najah, Syekh Muhammad Nawawi al-Bantani, cetakan 1298 H / 1881 M, hlm. 6-10 (archive.org: AAlexandrina-066208)
 
-Persetujuan: belum diperiksa
+Persetujuan: teks di-ACC pemilik, 24 Desember 2026
 
 **Pembuka.** Islam dibangun di atas lima perkara. Kita mungkin sudah hafal kelimanya. Tetapi, apa maksud setiap rukunnya? Mari kita baca penjelasan Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja, syarah Safinatun Najah.
 
