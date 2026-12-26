@@ -3,6 +3,7 @@ import {UjiIso} from './UjiIso';
 import React from 'react';
 import {Uji3D} from './Uji3D';
 import {UjiTokoh} from './UjiTokoh';
+import {UjiObjek} from './UjiObjek';
 import {Composition} from 'remotion';
 import {HadistShorts, hadistDefaults, hitungDurasi} from './HadistShorts';
 import {Pembuka3D, DURASI_PEMBUKA_3D, durasiPembuka3D} from './Pembuka3D';
@@ -42,6 +43,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="UjiCahaya" component={UjiCahaya} durationInFrames={90} fps={30} width={1080} height={1920}
         defaultProps={{varian: 'sosok_samar' as const}} />
       <Composition id="UjiTokoh" component={UjiTokoh} durationInFrames={4} fps={30} width={1080} height={1920} />
+      <Composition id="UjiObjek" component={UjiObjek} durationInFrames={9} fps={30} width={1080} height={1920} />
       <Composition id="Uji3D" component={Uji3D} durationInFrames={389} fps={30} width={1080} height={1920} />
     </>
 );

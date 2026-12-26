@@ -443,19 +443,25 @@ const buatPasir = (kunci: string, warna: string, ulang: [number, number], baris:
       b.strokeStyle = 'rgba(0,0,0,0.35)';
       b.lineWidth = 6;
       b.strokeRect(x + 3, y + 3, w - 6, h - 6);
-      // gompal di tepi
-      for (let k = 0; k < 6; k++) {
+      // gompal kecil tak beraturan di tepi
+      for (let k = 0; k < 3; k++) {
         const ex = x + r() * w;
-        const ey = r() > 0.5 ? y + r() * 6 : y + h - r() * 6;
-        const s = 3 + r() * 9;
-        m.fillStyle = rgb(0.78);
-        m.beginPath();
-        m.arc(ex, ey, s, 0, Math.PI * 2);
-        m.fill();
-        b.fillStyle = 'rgba(40,40,40,0.9)';
-        b.beginPath();
-        b.arc(ex, ey, s, 0, Math.PI * 2);
-        b.fill();
+        const atas = r() > 0.5;
+        const ey = atas ? y + 1 : y + h - 1;
+        const n = 5 + Math.floor(r() * 3);
+        const s0 = 2 + r() * 5;
+        m.fillStyle = rgb(0.88);
+        b.fillStyle = 'rgba(60,60,60,0.8)';
+        for (const ctx of [m, b]) {
+          ctx.beginPath();
+          for (let q = 0; q < n; q++) {
+            const a = (q / n) * Math.PI * 2;
+            const rr = s0 * (0.5 + r() * 0.8);
+            ctx.lineTo(ex + Math.cos(a) * rr * 1.6, ey + Math.sin(a) * rr * 0.6);
+          }
+          ctx.closePath();
+          ctx.fill();
+        }
       }
       x += bw;
     }
@@ -468,9 +474,9 @@ const buatPasir = (kunci: string, warna: string, ulang: [number, number], baris:
     const x = r() * W;
     const y = r() * W;
     const s = 0.8 + r() * 1.8;
-    m.fillStyle = `rgba(80,50,25,${0.12 + r() * 0.18})`;
+    m.fillStyle = `rgba(80,50,25,${0.06 + r() * 0.1})`;
     m.fillRect(x, y, s, s);
-    b.fillStyle = `rgba(0,0,0,${0.3 + r() * 0.3})`;
+    b.fillStyle = `rgba(0,0,0,${0.2 + r() * 0.25})`;
     b.fillRect(x, y, s, s);
   }
   const mkT = (c: HTMLCanvasElement, srgb: boolean) => {
@@ -685,3 +691,79 @@ export const Pendar: React.FC<{p: V3; s: number; opa?: number; warna?: string}> 
     <spriteMaterial map={getPendar()} color={warna} transparent opacity={opa} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
   </sprite>
 );
+
+// helai rambut/jenggot: garis halus memanjang (peta warna + tonjolan)
+let _rambut: {map: THREE.CanvasTexture; bump: THREE.CanvasTexture} | null = null;
+export const getRambut = () => {
+  if (_rambut) return _rambut;
+  const W = 256;
+  const mk = () => {
+    const c = document.createElement('canvas');
+    c.width = c.height = W;
+    return c;
+  };
+  const cm = mk();
+  const cb = mk();
+  const m = cm.getContext('2d')!;
+  const b = cb.getContext('2d')!;
+  const r = rng(303);
+  m.fillStyle = '#8A8A8A';
+  m.fillRect(0, 0, W, W);
+  b.fillStyle = '#707070';
+  b.fillRect(0, 0, W, W);
+  for (let k = 0; k < 2600; k++) {
+    const x = r() * W;
+    const y = r() * W;
+    const L = 10 + r() * 30;
+    const v = Math.round(90 + r() * 140);
+    m.strokeStyle = `rgba(${v},${v},${v},0.5)`;
+    b.strokeStyle = r() > 0.5 ? 'rgba(255,255,255,0.4)' : 'rgba(0,0,0,0.4)';
+    for (const c of [m, b]) {
+      c.lineWidth = 0.7;
+      c.beginPath();
+      c.moveTo(x, y);
+      c.quadraticCurveTo(x + (r() - 0.5) * 6, y + L / 2, x + (r() - 0.5) * 4, y + L);
+      c.stroke();
+    }
+  }
+  const t = (c: HTMLCanvasElement, srgb: boolean) => {
+    const x = new THREE.CanvasTexture(c);
+    x.wrapS = x.wrapT = THREE.RepeatWrapping;
+    x.repeat.set(3, 3);
+    if (srgb) x.colorSpace = THREE.SRGBColorSpace;
+    return x;
+  };
+  return (_rambut = {map: t(cm, true), bump: t(cb, false)});
+};
+
+// lilitan kain sorban: lipatan miring berulang
+let _lilit: THREE.CanvasTexture | null = null;
+export const getLilit = () => {
+  if (_lilit) return _lilit;
+  const c = document.createElement('canvas');
+  c.width = 512;
+  c.height = 128;
+  const g = c.getContext('2d')!;
+  const r = rng(404);
+  g.fillStyle = '#808080';
+  g.fillRect(0, 0, 512, 128);
+  for (let i = -10; i < 40; i++) {
+    const x = i * 18 + r() * 6;
+    const gr = g.createLinearGradient(x, 0, x + 18, 0);
+    gr.addColorStop(0, '#3A3A3A');
+    gr.addColorStop(0.55, '#E8E8E8');
+    gr.addColorStop(1, '#3A3A3A');
+    g.fillStyle = gr;
+    g.beginPath();
+    g.moveTo(x, 0);
+    g.lineTo(x + 18, 0);
+    g.lineTo(x + 18 + 40, 128);
+    g.lineTo(x + 40, 128);
+    g.closePath();
+    g.fill();
+  }
+  _lilit = new THREE.CanvasTexture(c);
+  _lilit.wrapS = _lilit.wrapT = THREE.RepeatWrapping;
+  _lilit.repeat.set(2, 1);
+  return _lilit;
+};

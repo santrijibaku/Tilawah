@@ -121,3 +121,12 @@ Umpan balik pemilik: "peci mengambang dll". Diperiksa dengan foto dekat 4 sudut 
 - Teknik baru: batu pasir potong (blok tak sama panjang, lapisan endapan, nat, tepi gompal, pori, noise berlapis + peta tonjolan) untuk rumah dan masjid; noise pada lantai (pasir tertiup, bagian aus); jendela kisi rapat (mashrabiya); daun pintu kayu berukir bintang delapan, terbuka menempel dinding; bayangan lembut (PCF soft); pendar lampu (sprite aditif, pengganti bloom yang ringan); color grading ringan (saturasi/kontras + gradasi hangat).
 - Render dengan `scripts/render_bagi.sh` 4 proses: 389 frame = 113 detik. Lonjakan kecerahan hanya di frame sapuan cahaya (95–105, 228–236, 293–299), sama dengan v3.
 - Video: arsip-uji/uji-3d-v4.mp4. Teks dan narasi tidak diubah.
+
+## 3l. Uji 3D v5 — objek realis, tekstur foto Poly Haven, kain tokoh (cabang `riyadus-3d`)
+Umpan balik pemilik: "Perbaiki dulu objek-objeknya. Bikin karakter realis seperti contoh tanpa menghilangkan ciri khas santri langit." Lalu: "Pelajari skill dari video itu" (5 alat membangun dunia 3D).
+- Alat dari video: Poly Haven dipakai (tekstur dan HDRI CC0, gratis). Hunyuan3D-2, UniRig, dan MapAnything butuh GPU sehingga tidak bisa jalan di sini. mcp-for-blender tidak diperlukan.
+- Objek baru (`src/Objek3D.tsx`): pohon kurma (batang bersisik, pelepah berdaun, tandan kurma), guci tanah liat, keranjang anyaman berisi kurma, bangku kayu, kantong kain berikat, lentera besi gantung (api + pendar), kambing (bulu, tanduk, menunduk makan, tanpa mata), kolam air mancur batu, tenda kain bergaris.
+- Tekstur foto (`public/polyhaven`, CC0): batu pasir untuk masjid, rumah, dan lantai; kayu untuk bangku; linen untuk gamis. HDRI gurun `goegap` dipakai sebagai cahaya pantul. Semua tekstur dimuat dulu sebelum render dimulai agar tidak ada frame kosong.
+- Tokoh: lipatan kain jatuh di jubah (makin dalam ke keliman), keliman bergelombang, lis emas ikut bentuk jubah (tidak melayang), tekstur linen + kilau kain, rambut/jenggot bertekstur helai, lilitan sorban bertekstur, peci sedikit lebih rendah. Ciri santri langit tetap: tanpa wajah, sorban/peci, lis emas, warna gamis.
+- Render 4 proses: 389 frame. Lonjakan kecerahan hanya di frame sapuan cahaya (95–105, 230–238, 293–298).
+- Video: arsip-uji/uji-3d-v5.mp4; foto periksa: tokoh-v5.png, objek-v5.png. Teks dan narasi tidak diubah.

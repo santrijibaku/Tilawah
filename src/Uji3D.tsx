@@ -1,17 +1,24 @@
-import {Sapu, Tangga3D, Bangku3D, Guci3D, Keranjang3D, TembokRendah3D, Kisi3D, Tenda3D, Sebar, Debu, BerkasCahaya} from './Detail3D';
-import React, {useLayoutEffect} from 'react';
+import {Sapu, Tangga3D, TembokRendah3D, Kisi3D, Sebar, Debu, BerkasCahaya} from './Detail3D';
+import {AirMancur3D, Bangku3D, Guci3D, Kambing3D, Kantong3D, Keranjang3D, Lentera3D, Palem3D, Tenda3D} from './Objek3D';
+import {useHDRI, usePramuatPH} from './PolyHaven';
+import React, {useLayoutEffect, useMemo} from 'react';
 import {AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
 import {Akun, Subtitle, clamp, ez} from './UjiKarakter';
-import {AirMancur3D, Kambing3D, Kantong3D, Lantai, Lentera3D, Manusia, Masjid3D, Palem3D, Ruang3D, Rumah3D, V3, ease, mix, mixV, sm} from './Dunia3D';
+import {Lantai, Manusia, Masjid3D, Ruang3D, Rumah3D, V3, ease, mix, mixV, sm} from './Dunia3D';
 
 // UJI 3D — hadist 40 (teks dan suara lama). Tokoh 3D berkerangka, kamera sinematik yang tenang (tanpa zoom ekstrem), transisi balik halaman kitab.
 
 const Cam: React.FC<{pos: V3; look: V3; fov: number}> = ({pos, look, fov}) => {
-  const {camera} = useThree();
+  const {camera, scene, gl} = useThree();
+  // pencahayaan lingkungan (IBL): logam, kaca, dan air memantulkan sekitar
+  const hdr = useHDRI('goegap');
+  const env = useMemo(() => (hdr ? new THREE.PMREMGenerator(gl).fromEquirectangular(hdr).texture : null), [gl, hdr]);
   useLayoutEffect(() => {
+    scene.environment = env;
+    scene.environmentIntensity = 0.45;
     camera.position.set(...pos);
     camera.lookAt(...look);
     const c = camera as THREE.PerspectiveCamera;
@@ -216,9 +223,9 @@ const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> 
       <Lentera3D p={[-2.6, 0, -2.6]} f={f} />
       <Lentera3D p={[3.4, 0, -5.2]} f={f} />
       <AirMancur3D p={[2.4, 0, -6.4]} f={f} />
-      <Kambing3D p={[-5.6 + Math.sin(f / 55) * 0.4, 0, 4.4]} rotY={0.9} f={f} />
-      <Kambing3D p={[-3.9, 0, 5.2 + Math.sin(f / 61) * 0.3]} rotY={-0.4} f={f} />
-      <Kambing3D p={[-6.9, 0, 3.6]} rotY={2.2} f={f} />
+      <Kambing3D p={[-5.6 + Math.sin(f / 55) * 0.4, 0, 4.4]} rotY={0.9} f={f} seed={1} />
+      <Kambing3D p={[-3.9, 0, 5.2 + Math.sin(f / 61) * 0.3]} rotY={-0.4} f={f} seed={2} warna="#7A5A3E" belang="#2E241D" />
+      <Kambing3D p={[-6.9, 0, 3.6]} rotY={2.2} f={f} seed={3} warna="#3A302A" belang="#EDE3D0" />
       <Tangga3D p={[-6, 0, -12.1]} lebar={2.6} n={3} />
       <TembokRendah3D p={[-3.2, 0, -9.6]} panjang={5} />
       <TembokRendah3D p={[7.4, 0, -9.6]} panjang={4} />
@@ -321,8 +328,10 @@ const Interior: React.FC = () => {
 };
 
 export const Uji3D: React.FC = () => {
+  const phSiap = usePramuatPH();
   const frame = useCurrentFrame();
   const redup = interpolate(frame, [372, 389], [1, 0], clamp);
+  if (!phSiap) return <AbsoluteFill style={{background: '#1a100a'}} />;
   return (
     <AbsoluteFill style={{background: '#1a100a'}}>
       <AbsoluteFill style={{filter: 'saturate(1.06) contrast(1.05)'}}>

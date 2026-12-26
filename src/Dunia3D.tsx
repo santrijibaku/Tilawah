@@ -1,4 +1,5 @@
-import {Batu, BatuPasir, fbm, BayangKontak, DaunPintu3D, KisiRapat3D, Pendar, getTenun} from './Detail3D';
+import {BahanPH} from './PolyHaven';
+import {Batu, BatuPasir, fbm, getRambut, getLilit, BayangKontak, DaunPintu3D, KisiRapat3D, Pendar, getTenun} from './Detail3D';
 import React, {useEffect, useMemo} from 'react';
 import * as THREE from 'three';
 
@@ -23,7 +24,7 @@ const UP = new THREE.Vector3(0, 1, 0);
 
 /* ------------------------------------------------------------------ ruas (tulang berotot) */
 
-export const Ruas: React.FC<{a: THREE.Vector3; b: THREE.Vector3; r1: number; r2: number; color: string; rough?: number}> = ({a, b, r1, r2, color, rough = 0.85}) => {
+export const Ruas: React.FC<{a: THREE.Vector3; b: THREE.Vector3; r1: number; r2: number; color: string; rough?: number; bahan?: React.ReactNode}> = ({a, b, r1, r2, color, rough = 0.85, bahan}) => {
   const d = b.clone().sub(a);
   const len = Math.max(1e-4, d.length());
   const q = new THREE.Quaternion().setFromUnitVectors(UP, d.clone().normalize());
@@ -32,15 +33,15 @@ export const Ruas: React.FC<{a: THREE.Vector3; b: THREE.Vector3; r1: number; r2:
     <group position={mid} quaternion={q}>
       <mesh castShadow>
         <cylinderGeometry args={[r2, r1, len, 20, 1]} />
-        <meshStandardMaterial color={color} roughness={rough} />
+        {bahan ?? <meshStandardMaterial color={color} roughness={rough} />}
       </mesh>
       <mesh position={[0, -len / 2, 0]} castShadow>
         <sphereGeometry args={[r1, 16, 12]} />
-        <meshStandardMaterial color={color} roughness={rough} />
+        {bahan ?? <meshStandardMaterial color={color} roughness={rough} />}
       </mesh>
       <mesh position={[0, len / 2, 0]} castShadow>
         <sphereGeometry args={[r2, 16, 12]} />
-        <meshStandardMaterial color={color} roughness={rough} />
+        {bahan ?? <meshStandardMaterial color={color} roughness={rough} />}
       </mesh>
     </group>
   );
@@ -81,9 +82,10 @@ const PROFIL: [number, number][] = [
   [0.085, 1.49],
 ];
 
-const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: number, jalan: number, f: number, tebal: number) => {
-  const pts = PROFIL.map(([r, y]) => new THREE.Vector2(r + inflate, y));
-  const g = new THREE.LatheGeometry(pts, phiLen < 6 ? 10 : 44, phiStart, phiLen);
+const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: number, jalan: number, f: number, tebal: number, prof: [number, number][] = PROFIL) => {
+  const cur = new THREE.CatmullRomCurve3(prof.map(([r, y]) => new THREE.Vector3(r + inflate, y, 0)), false, 'centripetal');
+  const pts = cur.getPoints(prof.length < 4 ? 2 : 44).map((q) => new THREE.Vector2(q.x, q.y));
+  const g = new THREE.LatheGeometry(pts, phiLen < 6 ? 16 : 80, phiStart, phiLen);
   const pos = g.attributes.position as THREE.BufferAttribute;
   const stride = 0.27 * jalan;
   for (let i = 0; i < pos.count; i++) {
@@ -98,6 +100,13 @@ const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: numb
     z += sisi * stride * Math.sin(fase) * w * 0.85;
     y += Math.abs(sisi) * Math.max(0, Math.cos(fase + (sisi > 0 ? 0 : Math.PI))) * 0.02 * jalan * w;
     z += 0.012 * Math.sin(Math.atan2(x, z) * 3 + f * 0.13) * w;
+    // lipatan kain: makin dalam ke arah keliman, mengerut di sabuk, halus di dada
+    const th = Math.atan2(z, x);
+    const dalamLipat = y < 1.02 ? 0.045 * Math.pow(Math.max(0, 1 - y / 1.02), 0.6) + 0.004 : 0.006 * sm(y, 1.08, 1.2) * (1 - sm(y, 1.36, 1.44));
+    const lipat = 1 + dalamLipat * (0.6 * Math.sin(7 * th + 0.5 + jalan * Math.sin(fase) * 0.3) + 0.4 * Math.sin(13 * th + 1.3));
+    x *= lipat;
+    z *= lipat;
+    if (y < 0.07) y += 0.01 * Math.sin(9 * th + 0.7) * (1 - y / 0.07);
     x += 0.008 * Math.sin(f * 0.07 + y * 4) * w;
     pos.setXYZ(i, x, y, z * (1 + tebal));
   }
@@ -165,6 +174,7 @@ export const Manusia: React.FC<{
     // lengan ikut badan (puntir dan condong) hanya untuk posisi bahu; target sudah dalam ruang lokal karakter
     return {S, E, W};
   };
+  const kainGamis = <BahanPH nama="rough_linen" warna={false} tint={gamis} ulang={[10, 7]} normal={1} sheen={0.25} rough={0.95} />;
   const kanan = lengan(-1, tangan.kanan);
   const kiri = lengan(1, tangan.kiri);
 
@@ -179,10 +189,13 @@ export const Manusia: React.FC<{
 
   const gJubah = useMemo(() => buatJubah(0, Math.PI * 2, 0, fase, jalan, f, 0), [fase, jalan, f]);
   const gDepan = useMemo(() => buatJubah(-0.2, 0.4, 0.006, fase, jalan, f, 0), [fase, jalan, f]);
+  // lis emas keliman: pita tipis yang ikut berubah bentuk bersama jubah (tidak melayang)
+  const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, f, 0, [[0.3235, 0.045], [0.3215, 0.075]]), [fase, jalan, f]);
   useEffect(() => () => {
     gJubah.dispose();
     gDepan.dispose();
-  }, [gJubah, gDepan]);
+    gLis.dispose();
+  }, [gJubah, gDepan, gLis]);
 
   const hand = (S: {E: THREE.Vector3; W: THREE.Vector3}, sisi: number) => {
     const dir = S.W.clone().sub(S.E).normalize();
@@ -219,8 +232,8 @@ export const Manusia: React.FC<{
 
   const lengannya = (S: {S: THREE.Vector3; E: THREE.Vector3; W: THREE.Vector3}, sisi: number) => (
     <group>
-      <Ruas a={S.S} b={S.E} r1={0.062} r2={0.056} color={gamis} />
-      <Ruas a={S.E} b={S.W} r1={0.056} r2={0.07} color={gamis} />
+      <Ruas a={S.S} b={S.E} r1={0.062} r2={0.056} color={gamis} bahan={kainGamis} />
+      <Ruas a={S.E} b={S.W} r1={0.056} r2={0.074} color={gamis} bahan={kainGamis} />
       {hand(S, sisi)}
     </group>
   );
@@ -246,15 +259,14 @@ export const Manusia: React.FC<{
       {/* badan atas bergerak (bob, puntir, condong) */}
       <group position={[0, bobY, 0]} rotation={[condong, puntir, 0]}>
         <mesh geometry={gJubah} castShadow receiveShadow>
-          <meshStandardMaterial color={gamis} roughness={0.88} side={THREE.DoubleSide} bumpMap={getTenun()} bumpScale={0.35} />
+          <BahanPH nama="rough_linen" warna={false} tint={gamis} ulang={[10, 7]} normal={1} sheen={0.25} rough={0.95} side={THREE.DoubleSide} />
         </mesh>
         <mesh geometry={gDepan}>
-          <meshStandardMaterial color={dalam} roughness={0.85} side={THREE.DoubleSide} />
+          <BahanPH nama="rough_linen" warna={false} tint={dalam} ulang={[3, 7]} normal={0.8} sheen={0.2} rough={0.95} side={THREE.DoubleSide} />
         </mesh>
         {/* lis emas hem dan leher */}
-        <mesh position={[0, 0.07, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 0.9, 1]}>
-          <torusGeometry args={[0.316 + 0.004, 0.007, 8, 48]} />
-          <meshStandardMaterial color="#C9A24A" metalness={0.5} roughness={0.35} />
+        <mesh geometry={gLis}>
+          <meshStandardMaterial color="#C9A24A" metalness={0.6} roughness={0.35} side={THREE.DoubleSide} />
         </mesh>
         {/* sabuk */}
         <mesh position={[0, 1.03, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 0.78, 1]}>
@@ -269,7 +281,7 @@ export const Manusia: React.FC<{
         {[-1, 1].map((s) => (
           <mesh key={s} position={[s * 0.185, 1.385, 0]} scale={[1, 0.7, 0.9]} castShadow>
             <sphereGeometry args={[0.068, 16, 12]} />
-            <meshStandardMaterial color={gamis} roughness={0.88} bumpMap={getTenun()} bumpScale={0.35} />
+            {kainGamis}
           </mesh>
         ))}
         {lengannya(kanan, -1)}
@@ -297,24 +309,24 @@ export const Manusia: React.FC<{
             ))}
             <mesh position={[0, 0.006, -0.014]} scale={[0.095, 0.12, 0.108]} castShadow>
               <sphereGeometry args={[1, 32, 20, 0, Math.PI * 2, 0, 1.95]} />
-              <meshStandardMaterial color="#2B2019" roughness={0.95} />
+              <meshStandardMaterial color="#3A2B20" map={getRambut().map} bumpMap={getRambut().bump} bumpScale={1.5} roughness={0.85} />
             </mesh>
             {jenggot && (
               <mesh position={[0, -0.075, 0.032]} scale={[0.074, 0.085, 0.07]} castShadow>
                 <sphereGeometry args={[1, 24, 16]} />
-                <meshStandardMaterial color="#2E221A" roughness={0.95} />
+                <meshStandardMaterial color="#3A2B20" map={getRambut().map} bumpMap={getRambut().bump} bumpScale={2} roughness={0.85} />
               </mesh>
             )}
             {sorban ? (
               <group position={[0, 0.115, 0]}>
                 <mesh scale={[0.122, 0.095, 0.132]}>
                   <sphereGeometry args={[1, 32, 20]} />
-                  <meshStandardMaterial color={kain} roughness={0.9} />
+                  <meshPhysicalMaterial color={kain} roughness={0.9} bumpMap={getLilit()} bumpScale={1} sheen={0.6} sheenRoughness={0.8} sheenColor="#FFFFFF" />
                 </mesh>
                 {[0, 1, 2].map((i) => (
                   <mesh key={i} position={[0, -0.022 + i * 0.03, 0]} rotation={[Math.PI / 2 + (i - 1) * 0.12, 0.1 * (i - 1), (i - 1) * 0.1]}>
-                    <torusGeometry args={[0.118 - i * 0.012, 0.024, 12, 36]} />
-                    <meshStandardMaterial color={i % 2 ? '#E4D8BC' : kain} roughness={0.92} />
+                    <torusGeometry args={[0.118 - i * 0.012, 0.024, 16, 48]} />
+                    <meshPhysicalMaterial color={i % 2 ? '#E4D8BC' : kain} roughness={0.92} bumpMap={getLilit()} bumpScale={1.5} sheen={0.6} sheenRoughness={0.8} sheenColor="#FFFFFF" />
                   </mesh>
                 ))}
                 <group position={[-0.07, -0.02, -0.1]} rotation={[0.1, 0, Math.sin(f / 19) * 0.06 + jalan * Math.sin(fase) * 0.1]}>
@@ -326,15 +338,15 @@ export const Manusia: React.FC<{
               </group>
             ) : (
               <group position={[0, 0, -0.004]} rotation={[-0.06, 0, 0]}>
-                <mesh position={[0, 0.079, 0]} scale={[0.097, 0.094, 0.109]} castShadow>
+                <mesh position={[0, 0.07, 0]} scale={[0.097, 0.084, 0.109]} castShadow>
                   <cylinderGeometry args={[0.95, 1, 1, 32, 1, true]} />
                   <meshStandardMaterial color="#22222D" roughness={0.8} side={THREE.DoubleSide} bumpMap={getTenun()} bumpScale={0.3} />
                 </mesh>
-                <mesh position={[0, 0.126, 0]} scale={[0.0925, 0.008, 0.1037]}>
+                <mesh position={[0, 0.112, 0]} scale={[0.0925, 0.008, 0.1037]}>
                   <sphereGeometry args={[1, 28, 10]} />
                   <meshStandardMaterial color="#22222D" roughness={0.8} />
                 </mesh>
-                <mesh position={[0, 0.036, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[0.098, 0.11, 0.098]}>
+                <mesh position={[0, 0.032, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[0.098, 0.11, 0.098]}>
                   <torusGeometry args={[1, 0.05, 6, 40]} />
                   <meshStandardMaterial color="#C9A24A" metalness={0.5} roughness={0.35} />
                 </mesh>
@@ -390,46 +402,11 @@ const useTekstur = (buat: (c: CanvasRenderingContext2D, w: number, h: number) =>
   }, []);
 
 export const Lantai: React.FC<{ukuran?: number; y?: number}> = ({ukuran = 80, y = 0}) => {
-  const tex = useTekstur(
-    (c, w, h) => {
-      const r = rng(11);
-      c.fillStyle = '#D5BB8B';
-      c.fillRect(0, 0, w, h);
-      const n = 4;
-      const sz = w / n;
-      for (let i = 0; i < n; i++)
-        for (let j = 0; j < n; j++) {
-          const v = 0.88 + r() * 0.2;
-          c.fillStyle = `rgb(${Math.round(214 * v)},${Math.round(188 * v)},${Math.round(140 * v)})`;
-          c.fillRect(i * sz, j * sz, sz, sz);
-          for (let k = 0; k < 120; k++) {
-            c.fillStyle = `rgba(${r() > 0.5 ? '255,245,220' : '110,80,40'},${0.04 + r() * 0.06})`;
-            c.fillRect(i * sz + r() * sz, j * sz + r() * sz, 1 + r() * 3, 1 + r() * 3);
-          }
-        }
-      // noise berlapis: pasir tertiup, bagian aus, noda
-      fbm(c, w, h, 41, 5, 0.28, 'rgb(240,222,185)', 'rgb(150,110,65)');
-      c.strokeStyle = 'rgba(120,85,45,0.55)';
-      c.lineWidth = 3;
-      for (let i = 0; i <= n; i++) {
-        c.beginPath();
-        c.moveTo(i * sz, 0);
-        c.lineTo(i * sz, h);
-        c.stroke();
-        c.beginPath();
-        c.moveTo(0, i * sz);
-        c.lineTo(w, i * sz);
-        c.stroke();
-      }
-    },
-    1024,
-    1024,
-    [ukuran / 4, ukuran / 4],
-  );
+  void useTekstur;
   return (
     <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, y, 0]} receiveShadow>
       <planeGeometry args={[ukuran, ukuran]} />
-      <meshStandardMaterial map={tex} roughness={0.95} />
+      <BahanPH nama="sandstone_blocks_08" ulang={[ukuran / 3, ukuran / 3]} tint="#F4E6CC" />
     </mesh>
   );
 };
@@ -492,7 +469,7 @@ export const Masjid3D: React.FC<{lebar?: number; tinggi?: number}> = ({lebar = 1
     <group key={key} position={[px, 0, 0.2]}>
       <mesh position={[0, 6.2, 0]} castShadow>
         <cylinderGeometry args={[0.55, 0.7, 12.4, 24]} />
-        <BatuPasir warna="#DCC293" ulang={[6, 4]} baris={10} seed={8} bump={1.6} />
+        <BahanPH nama="old_sandstone_02" ulang={[1.5, 5]} tint="#F2E2C4" />
       </mesh>
       {[4.5, 8.2].map((y) => (
         <mesh key={y} position={[0, y, 0]} castShadow>
@@ -517,7 +494,7 @@ export const Masjid3D: React.FC<{lebar?: number; tinggi?: number}> = ({lebar = 1
   return (
     <group>
       <mesh geometry={geo} position={[0, 0, 0]} castShadow receiveShadow>
-        <BatuPasir warna="#D9BD8C" ulang={[0.9, 0.9]} baris={9} seed={3} />
+        <BahanPH nama="old_sandstone_02" ulang={[0.4, 0.4]} tint="#F2E2C4" />
       </mesh>
       <mesh position={[lebar / 2, 3.2, -1.4]} receiveShadow>
         <boxGeometry args={[lebar, tinggi, 2]} />
@@ -526,7 +503,7 @@ export const Masjid3D: React.FC<{lebar?: number; tinggi?: number}> = ({lebar = 1
       {tepi}
       <mesh position={[lebar / 2, tinggi + 0.7, 2.2]} castShadow>
         <cylinderGeometry args={[3.6, 3.9, 1.4, 40]} />
-        <BatuPasir warna="#D9BD8C" ulang={[8, 1]} baris={5} seed={9} />
+        <BahanPH nama="old_sandstone_02" ulang={[9, 0.6]} tint="#F2E2C4" />
       </mesh>
       <mesh position={[lebar / 2, tinggi + 1.4, 2.2]} castShadow>
         <sphereGeometry args={[3.5, 48, 28, 0, Math.PI * 2, 0, Math.PI / 2]} />
@@ -580,19 +557,19 @@ export const Rumah3D: React.FC<{lebar?: number; dalam?: number; tinggi?: number}
   return (
     <group>
       <mesh geometry={depan} castShadow receiveShadow>
-        <BatuPasir warna="#CBA675" ulang={[0.55, 0.5]} baris={8} seed={14} />
+        <BahanPH nama="sandstone_blocks_04" ulang={[0.4, 0.4]} />
       </mesh>
       <mesh position={[lebar / 2, tinggi / 2, -dalam]} castShadow receiveShadow>
         <boxGeometry args={[lebar, tinggi, 0.35]} />
-        <BatuPasir warna="#CBA675" ulang={[0.55, 0.5]} baris={8} seed={14} />
+        <BahanPH nama="sandstone_blocks_04" ulang={[2.4, 1.3]} />
       </mesh>
       <mesh position={[0.17, tinggi / 2, -dalam / 2]} castShadow receiveShadow>
         <boxGeometry args={[0.35, tinggi, dalam]} />
-        <BatuPasir warna="#CBA675" ulang={[0.55, 0.5]} baris={8} seed={14} />
+        <BahanPH nama="sandstone_blocks_04" ulang={[2, 1.3]} />
       </mesh>
       <mesh position={[lebar - 0.17, tinggi / 2, -dalam / 2]} castShadow receiveShadow>
         <boxGeometry args={[0.35, tinggi, dalam]} />
-        <BatuPasir warna="#CBA675" ulang={[0.55, 0.5]} baris={8} seed={14} />
+        <BahanPH nama="sandstone_blocks_04" ulang={[2, 1.3]} />
       </mesh>
       <mesh position={[lebar / 2, tinggi + 0.12, -dalam / 2]} castShadow>
         <boxGeometry args={[lebar + 0.4, 0.24, dalam + 0.4]} />
