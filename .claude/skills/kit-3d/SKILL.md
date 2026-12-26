@@ -11,7 +11,7 @@ Semua bahan ada di `kit-3d/` (lihat `kit-3d/README.md` untuk daftar file). Skill
 - Balas pemilik dalam bahasa Indonesia sederhana dan singkat.
 - TEKS LAMA TIDAK DIUBAH (Arab, terjemah, caption, sumber, narasi). Yang diganti hanya visual.
 - Rasulullah ﷺ: hanya **sosok cahaya** (bentuk jubah + sorban dari cahaya lembut tembus pandang, TANPA wajah, tanpa warna kulit, tanpa rincian) dengan kaligrafi **محمد** di atas dan **ﷺ** di bawahnya, kecil, di tengah tubuh cahaya (`SosokNur3D` + `NamaNur3D`). Bisa juga hanya kaligrafi. Wajib diperiksa ustadz sebelum tayang.
-- Malaikat tidak digambar. Tokoh lain TANPA WAJAH. Surga tidak digambar. Tidak ada adegan membunuh atau hukuman had. Tema akhir zaman tanpa sosok.
+- Malaikat tidak digambar. Tokoh lain: ikuti `ATURAN-TOKOH.md` (sejak 26 Des 2026 boleh berwajah generik yang konsisten, kecuali Nabi & malaikat; perempuan tetap tanpa wajah sampai ada arahan). Surga tidak digambar. Tidak ada adegan membunuh atau hukuman had. Tema akhir zaman tanpa sosok.
 - Tidak mengarang kisah, dalil, atau hukum. Naskah atau terjemah buatan AI ditandai "perlu diperiksa ustadz".
 - Musik tidak dipakai kecuali disetujui ustadz.
 - Tindakan publik, pengeluaran, atau penghapusan butuh izin pemilik. Jangan minta kata sandi, kode verifikasi, kunci API, data KTP, atau data pembayaran.

@@ -25,7 +25,7 @@ Ambil kit 3D santri langit dari cabang `kit-3d` di repo ini, lalu pakai untuk vi
 6. Aturan tetap:
    - Teks lama tidak diubah.
    - Rasulullah ﷺ hanya sosok cahaya tanpa wajah, dengan kaligrafi محمد di atas dan ﷺ di bawah, kecil di tengah tubuh cahaya.
-   - Tokoh lain tanpa wajah. Malaikat dan surga tidak digambar.
+   - Tokoh lain: ikuti `ATURAN-TOKOH.md` (boleh berwajah generik yang konsisten, kecuali Nabi & malaikat). Malaikat dan surga tidak digambar.
    - Tidak mengarang kisah, dalil, atau hukum.
    - Musik hanya bila disetujui ustadz.
    - Uji pendek dulu dan tunggu izin pemilik sebelum render penuh.
