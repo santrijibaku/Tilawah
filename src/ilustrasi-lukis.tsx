@@ -2,7 +2,6 @@ import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, Loop, OffthreadVideo, random, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {FilterKedalaman, KameraKonteks} from './kamera';
 import {ModeHalus, SAPU, SAPU_AWAL} from './transisi';
-import {ARABIC_FONT, SERIF_FONT} from './fonts-kisah';
 import infoMajelis from '../public/latar-ai/majelis/info.json';
 import infoBerbalik from '../public/latar-ai/berbalik/info.json';
 import infoShalat1 from '../public/latar-ai/shalat-1/info.json';
@@ -329,9 +328,9 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
   const f = useCurrentFrame();
   // berdiri: tiang cahaya tinggi & ramping (setinggi orang dewasa di adegan); duduk: lebih rendah & lebar
   // tinggiP/lebarP: samakan dengan tinggi tokoh lain di adegan supaya terasa SOSOK bercahaya (bukan titik)
-  // masukan pemilik: cahaya diperbesar & diperpanjang + penanda nama, supaya jelas ini kehadiran Nabi ﷺ (tetap tanpa figur)
-  const tinggi = tinggiP ?? (duduk ? 380 : 600);
-  const lebar = lebarP ?? (duduk ? 300 : 230);
+  // masukan pemilik: cahaya diperbesar & DIPERPANJANG supaya jelas ini kehadiran Nabi ﷺ (tanpa kaligrafi, tanpa figur)
+  const tinggi = tinggiP ?? (duduk ? 420 : 700);
+  const lebar = lebarP ?? (duduk ? 290 : 230);
   const intiP = true;
   const pusatY = tanah - tinggi * 0.55;
   const denyut = 0.92 + 0.08 * Math.sin(f / 17);
@@ -377,15 +376,6 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
         }} />
       ) : null}
       <Butiran jumlah={14} warna="#FFF3D0" atas={tanah - tinggi - 80} bawah={tanah} naik ukuran={4} />
-      {/* penanda nama di atas cahaya */}
-      <div style={{
-        // di tengah tiang cahaya (selalu ikut terlihat bersama cahayanya, tidak terpotong tepi atas/kartu)
-        position: 'absolute', left: x - 160, top: tanah - tinggi * 0.66, width: 320, textAlign: 'center',
-        opacity: kuat < 0.7 ? 0 : Math.min(1, kuat), textShadow: '0 0 10px rgba(255,252,236,1), 0 0 22px rgba(255,236,190,0.9)',
-      }}>
-        <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 44, color: '#5A3608', direction: 'rtl', lineHeight: 1.35}}>مُحَمَّدٌ رَسُولُ ٱللَّهِ ﷺ</div>
-        <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 21, color: '#6B4310', letterSpacing: 0.3}}>Muhammad Rasulullah ﷺ</div>
-      </div>
     </>
   );
 };

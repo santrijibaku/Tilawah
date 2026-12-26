@@ -53,8 +53,8 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
 4. Kalau ragu, kirim gambar diam ke pemilik dulu. Jangan langsung render penuh.
 
 ## 9. Kehadiran Nabi ﷺ (masukan pemilik, 27 Des 2026)
-- Jangan hanya setitik cahaya. Pakai **tiang cahaya besar** setinggi orang (berdiri atau duduk) dengan inti terang,
-  dan **penanda nama** di tengah cahaya: «مُحَمَّدٌ رَسُولُ ٱللَّهِ ﷺ» + «Muhammad Rasulullah ﷺ» (komponen `HadirNabi`).
+- Jangan hanya setitik cahaya. Pakai **tiang cahaya besar dan memanjang** setinggi orang (berdiri atau duduk) dengan
+  inti terang (komponen `HadirNabi`). **Tanpa kaligrafi nama** (pemilik: tidak perlu bila cahaya sudah memanjang).
 - Tetap tanpa bentuk tubuh atau wajah (`ATURAN-TOKOH.md`).
 - Cahaya harus **masuk bingkai** (jangan di tepi layar) dan tidak tertutup kartu atau teks.
 - Sahabat yang berbicara kepada beliau duduk atau berdiri **menghadap cahaya**, sambil menunduk (adab).
