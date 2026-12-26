@@ -1,0 +1,42 @@
+# Riwayat uji gerak/animasi video (Remotion) — 26 Desember 2026
+
+Cabang: `skill-remotion` (dibuat dari `claude/friendly-babbage-wfkiuz`). Cabang video yang sedang tayang TIDAK diubah.
+Semua ini UJI COBA, belum dipakai di video yang tayang.
+
+## 1. Skill terpasang (di .claude/skills/)
+| Skill | Sumber | Commit | Isi |
+|---|---|---|---|
+| 7 skill resmi Remotion (best-practices, markup, captions, multimedia, render, studio, docs) | remotion-dev/skills v4.0.551 | 2e29497 | panduan resmi; markup memuat aturan teks Arab (dir=rtl, animasi per kata), light leaks, transisi |
+| gsap-animation | notedit/happy-skills (MIT) | 8946b3a | GSAP + Remotion: timeline, DrawSVG, SplitText, easing |
+Semua sudah dipindai: hanya markdown dan contoh kode. Skill Remotion lain (maps, saas, license, create, elements, interactivity, upgrade) sengaja tidak dipasang.
+Catatan khusus: `.claude/skills/gsap-animation/rules/catatan-tilawah.md` (Arab: pecah per KATA, jangan per huruf).
+
+## 2. Uji A — UjiHidup (`src/UjiHidup.tsx`, video `arsip-uji/uji-hidup.mp4`)
+Adegan kartu "Sabda Rasulullah" (teks hadis Riyadus no. 5), 10 detik, 1080x1920.
+Isi: latar gradasi yang bernapas, debu emas, kartu masuk dengan pegas lalu melayang halus, kata Arab satu per satu (blur ke tajam + pendar emas), terjemah per kata dengan sorot emas, dua sapuan cahaya (light leak).
+Temuan: light leak terlalu kuat memutihkan kartu → opasitas diturunkan (0,28/0,22) dan hanya digambar saat bergerak; kartu masih agak memucat sebentar sekitar detik ke-1.
+Perbandingan dengan video yang sudah tayang: `arsip-uji/banding-lama-vs-baru.mp4`.
+
+## 3. Uji B — UjiGsap (`src/UjiGsap.tsx`, video `arsip-uji/uji-gsap.mp4`)
+Adegan yang sama, geraknya diatur satu timeline GSAP: bingkai emas tipis digambar (DrawSVG), kata Arab per kata (stagger + pendar), garis emas, terjemah naik dari balik "topeng" (overflow hidden), kata sorot berubah emas.
+Temuan: (1) memberi skala pada kata di dalam topeng terpotong → sorot hanya warna; (2) cara kerja: timeline GSAP dibuat berhenti lalu `seek(frame/fps)` tiap frame; (3) tidak memakai light leak supaya kartu tidak memutih.
+Belum diuji: SplitText per kata otomatis, MorphSVG, bunyi/suara, video penuh 60 detik.
+
+## 4. Cara menjalankan ulang
+- `npm ci` lalu `npx remotion studio` (komposisi `UjiHidup`, `UjiGsap`), atau render: `npx remotion render src/index.ts UjiGsap out/uji-gsap.mp4`.
+- Di sandbox Claude: tambahkan `--browser-executable=/usr/bin/google-chrome` (unduhan Chrome Remotion diblokir). Render 10 detik ± 1 menit.
+- Dependensi tambahan di cabang ini: `@remotion/effects@4.0.549` dan `gsap@3.15.1` (sudah di package.json).
+
+## 5. Alat lain yang diteliti dan TIDAK dipasang (alasan)
+- Everything Claude Code (ECC): kerangka komunitas; SEO-nya untuk situs web, bukan akun sosial.
+- Skill Perplexity: butuh kunci API; saya sudah punya pencarian web.
+- HyperFrames (HeyGen): HTML→video; tidak perlu pindah dari Remotion; boleh diuji berdampingan nanti.
+- Firecrawl: pengambil data situs, nilai kecil untuk kita; tidak cocok untuk media sosial; kunci API dimasukkan sendiri oleh pemilik.
+- Graphify: peta pengetahuan kode/dokumen; manfaat kecil, ubah pengaturan Claude Code.
+- Composio: penghubung 1000+ aplikasi; kebutuhan sudah tertutup Windsor + Buffer + ElevenLabs.
+- jcode: pengganti Claude Code di terminal; tidak relevan. "Hyperphy": tidak ditemukan skill dengan nama itu.
+- Kandidat animasi lain (belum dipasang): LottieFiles motion-design, Motion Graphics Skill Pack (charlie947, 15 skill), GSAP resmi greensock/gsap-skills (untuk web).
+
+## 6. Keputusan yang masih menunggu
+- Pilih tampilan mana (A, B, atau video lama) untuk kartu sabda Riyadus; bila dipilih, terapkan lewat cabang kerja dan hanya dengan izin.
+- Jangan pecah teks Arab per huruf.

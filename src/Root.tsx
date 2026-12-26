@@ -1,4 +1,6 @@
 import {UjiCahaya} from './UjiCahaya';
+import {UjiHidup} from './UjiHidup';
+import {UjiGsap} from './UjiGsap';
 import React from 'react';
 import {Composition} from 'remotion';
 import {HadistShorts, hadistDefaults, hitungDurasi} from './HadistShorts';
@@ -37,5 +39,7 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{varian: 'umum'}} calculateMetadata={({props}) => ({durationInFrames: durasiPembuka3D((props as {varian?: string}).varian)})} />
     <Composition id="UjiCahaya" component={UjiCahaya} durationInFrames={90} fps={30} width={1080} height={1920}
         defaultProps={{varian: 'sosok_samar' as const}} />
+    <Composition id="UjiHidup" component={UjiHidup} durationInFrames={300} fps={30} width={1080} height={1920} />
+      <Composition id="UjiGsap" component={UjiGsap} durationInFrames={300} fps={30} width={1080} height={1920} />
     </>
 );
