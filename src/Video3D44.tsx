@@ -83,7 +83,7 @@ const LANGIT: Record<Waktu, {bg: string; kabut: [number, number]; atas: string; 
   pagi: {bg: '#F1DDB8', kabut: [24, 90], atas: '#D6E4F0', bawah: '#E0C395', hemi: 1.45, mat: '#FFE6B8', matI: 2.9, matP: [7, 10, 6]},
 };
 
-const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; children?: React.ReactNode}> = ({f, waktu, udara, children}) => {
+export const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; children?: React.ReactNode}> = ({f, waktu, udara, children}) => {
   const L = LANGIT[waktu];
   const kabut: [number, number] = udara ? [L.kabut[0] + 22, L.kabut[1] + 50] : L.kabut;
   return (
