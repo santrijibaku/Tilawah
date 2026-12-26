@@ -3,7 +3,6 @@ import {AbsoluteFill, Easing, Img, interpolate, Loop, OffthreadVideo, random, Se
 import {FilterKedalaman, KameraKonteks} from './kamera';
 import {ModeHalus, SAPU, SAPU_AWAL} from './transisi';
 import infoMajelis from '../public/latar-ai/majelis/info.json';
-import infoUlama from '../public/latar-ai/ulama/info.json';
 import infoBerbalik from '../public/latar-ai/berbalik/info.json';
 import infoShalat1 from '../public/latar-ai/shalat-1/info.json';
 import infoShalat2 from '../public/latar-ai/shalat-2/info.json';
@@ -336,7 +335,7 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
   const hadapKiri = x > 540; // menghadap ke arah para sahabat (di sisi tengah layar)
   // duduk: siluet menghadap depan (lembar ulama/2: duduk di bantal, tangan menerangkan) -> para sahabat duduk melingkar
   // di depan beliau, jadi arah hadap & jaraknya jelas. Lebih besar dari sahabat: berwibawa (masukan pemilik)
-  const sil = duduk ? {l: {folder: 'ulama', info: infoUlama as Info[]}, i: 2, t: 330} : {l: BISIK, i: 4, t: 500};
+  const sil = duduk ? {l: MAKAN, i: 2, t: 310} : {l: BISIK, i: 4, t: 500}; // duduk bersila menghadap depan (pilihan pemilik)
   const dSil = sil.l.info[sil.i];
   const sS = sil.t / (dSil.h - (dSil.tumit ?? 0));
   const srcSil = staticFile(`latar-ai/${sil.l.folder}/${sil.i}.png`);
