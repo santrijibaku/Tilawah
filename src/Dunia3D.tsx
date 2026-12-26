@@ -72,6 +72,48 @@ export const Ruas: React.FC<{a: THREE.Vector3; b: THREE.Vector3; r1: number; r2:
   );
 };
 
+// Lengan baju dari kain: kerut memanjang dan cincin kerut di dekat siku, bukan pipa licin
+const _lb: Record<string, THREE.BufferGeometry> = {};
+const getLenganBaju = (r1: number, r2: number, sikuDiAtas: boolean) => {
+  const key = `${r1}-${r2}-${sikuDiAtas}`;
+  if (!_lb[key]) {
+    const g = new THREE.CylinderGeometry(1, 1, 1, 28, 14, true);
+    const pos = g.attributes.position;
+    for (let i = 0; i < pos.count; i++) {
+      const x = pos.getX(i), y = pos.getY(i) + 0.5, z = pos.getZ(i); // y: 0 = ujung a (r1), 1 = ujung b (r2)
+      const th = Math.atan2(z, x);
+      const dekatSiku = sikuDiAtas ? ss(0.55, 1, y) : ss(0.45, 0, y);
+      const kerut = 1 + 0.05 * Math.sin(5 * th + y * 4.2) * (0.5 + 0.5 * Math.sin(y * 9 + th)) + 0.04 * dekatSiku * Math.sin(y * 34 + 2 * th);
+      const r = (r1 + (r2 - r1) * y) * kerut;
+      pos.setXYZ(i, x * r, y - 0.5, z * r);
+    }
+    g.computeVertexNormals();
+    _lb[key] = g;
+  }
+  return _lb[key];
+};
+const LenganKain: React.FC<{a: THREE.Vector3; b: THREE.Vector3; r1: number; r2: number; atas: boolean; bahan: React.ReactNode}> = ({a, b, r1, r2, atas, bahan}) => {
+  const d = b.clone().sub(a);
+  const len = Math.max(1e-4, d.length());
+  const q = new THREE.Quaternion().setFromUnitVectors(UP, d.clone().normalize());
+  const mid = a.clone().add(b).multiplyScalar(0.5);
+  return (
+    <group position={mid} quaternion={q}>
+      <mesh geometry={getLenganBaju(r1, r2, atas)} scale={[1, len, 1]} castShadow>
+        {bahan}
+      </mesh>
+      <mesh position={[0, -len / 2, 0]} castShadow>
+        <sphereGeometry args={[r1 * 1.02, 16, 12]} />
+        {bahan}
+      </mesh>
+      <mesh position={[0, len / 2, 0]} castShadow>
+        <sphereGeometry args={[r2 * 1.02, 16, 12]} />
+        {bahan}
+      </mesh>
+    </group>
+  );
+};
+
 const ik = (S: THREE.Vector3, T: THREE.Vector3, l1: number, l2: number, hint: THREE.Vector3) => {
   const d = T.clone().sub(S);
   let dist = Math.max(0.06, d.length());
@@ -107,7 +149,7 @@ const PROFIL: [number, number][] = [
   [0.085, 1.49],
 ];
 
-const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: number, jalan: number, f: number, tebal: number, prof: [number, number][] = PROFIL) => {
+const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: number, jalan: number, f: number, tebal: number, prof: [number, number][] = PROFIL, ayun = 0) => {
   const cur = new THREE.CatmullRomCurve3(prof.map(([r, y]) => new THREE.Vector3(r + inflate, y, 0)), false, 'centripetal');
   const pts = cur.getPoints(prof.length < 4 ? 2 : 44).map((q) => new THREE.Vector2(q.x, q.y));
   const g = new THREE.LatheGeometry(pts, phiLen < 6 ? 16 : 80, phiStart, phiLen);
@@ -133,6 +175,8 @@ const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: numb
     z *= lipat;
     if (y < 0.07) y += 0.01 * Math.sin(9 * th + 0.7) * (1 - y / 0.07);
     x += 0.008 * Math.sin(f * 0.07 + y * 4) * w;
+    // keliman tertinggal saat berat badan pindah (kain punya berat, tidak kaku ikut badan)
+    x += ayun * w;
     pos.setXYZ(i, x, y, z * (1 + tebal));
   }
   g.computeVertexNormals();
@@ -156,7 +200,7 @@ const pahat = (x: number, y: number, z: number) => {
   let sz = 1 - 0.1 * Math.pow(u, 1.5) + 0.06 * ss(0, -0.8, z) * ss(-0.4, 0.5, y);
   // muka lebih datar dari bola
   const depan = ss(0.15, 0.7, z);
-  sz -= 0.05 * depan * ss(0.2, 0.7, Math.abs(x));
+  sz -= 0.025 * depan * ss(0.2, 0.7, Math.abs(x));
   let px = x * sx;
   let py = y;
   let pz = z * sz;
@@ -170,11 +214,11 @@ const pahat = (x: number, y: number, z: number) => {
   pz += muka * (0.07 * g2(x, 0, 0.06, 1) * batang + 0.075 * g2(x, y + 0.32, 0.075, 0.07) + 0.035 * (g2(x - 0.08, y + 0.37, 0.05, 0.045) + g2(x + 0.08, y + 0.37, 0.05, 0.045)));
   // tulang pipi
   const pipi = g2(Math.abs(x) - 0.55, y + 0.12, 0.16, 0.12);
-  pz += 0.03 * muka * pipi;
-  px += Math.sign(x) * 0.03 * pipi * muka;
+  pz += 0.045 * muka * pipi;
+  px += Math.sign(x) * 0.035 * pipi * muka;
   // pipi bawah sedikit cekung, garis rahang tegas
   px -= Math.sign(x) * 0.025 * g2(Math.abs(x) - 0.62, y + 0.45, 0.14, 0.12) * muka;
-  px += Math.sign(x) * 0.04 * g2(Math.abs(x) - 0.62, y + 0.72, 0.18, 0.1) * ss(-0.5, 0.2, z);
+  px += Math.sign(x) * 0.025 * g2(Math.abs(x) - 0.62, y + 0.72, 0.2, 0.12) * ss(-0.5, 0.2, z);
   // dagu
   pz += 0.04 * muka * g2(x, y + 0.86, 0.24, 0.11);
   py -= 0.03 * g2(x, z - 0.6, 0.3, 0.3) * ss(-0.6, -0.95, y);
@@ -251,6 +295,172 @@ const getRambutG = () => {
   }
   return _rambut;
 };
+/* ---- lukis berlapis (belajar dari video "17.780 bentuk, 7.000 helai"): sapuan airbrush lembut untuk kulit, lalu helai rambut satu per satu ---- */
+// Kulit kepala: peta UV bola (u=0,25 = depan muka, v = tinggi). Ribuan sapuan lembut tembus pandang: rona pipi/hidung/telinga,
+// bayangan di bawah alis dan rahang, belang halus, lalu pori-pori. Tanpa mata dan mulut.
+let _kulit: {map: THREE.CanvasTexture; bump: THREE.CanvasTexture} | null = null;
+const getKulit = () => {
+  if (!_kulit) {
+    const W = 2048, H = 1024;
+    const c1 = document.createElement('canvas');
+    c1.width = W;
+    c1.height = H;
+    const c = c1.getContext('2d')!;
+    const r = rng(404);
+    c.fillStyle = '#C99468';
+    c.fillRect(0, 0, W, H);
+    const sapu = (u: number, v: number, rad: number, warna: string, a: number) => {
+      const x = (((u % 1) + 1) % 1) * W, y = v * H;
+      for (const dx of [0, -W, W]) {
+        const g = c.createRadialGradient(x + dx, y, 0, x + dx, y, rad);
+        g.addColorStop(0, warna.replace('A', String(a)));
+        g.addColorStop(1, warna.replace('A', '0'));
+        c.fillStyle = g;
+        c.fillRect(x + dx - rad, y - rad, rad * 2, rad * 2);
+      }
+    };
+    // 1) belang halus seluruh kulit (sapuan besar, sangat tipis)
+    for (let i = 0; i < 2500; i++) sapu(r(), r(), 20 + r() * 70, r() < 0.5 ? 'rgba(214,160,120,A)' : 'rgba(170,112,78,A)', 0.04 + r() * 0.05);
+    // 2) rona: pipi, ujung hidung, dagu, telinga
+    const rona = (u: number, v: number, su: number, sv: number, n: number, a: number) => {
+      for (let i = 0; i < n; i++) {
+        const gu = (r() + r() + r() - 1.5) * su, gv = (r() + r() + r() - 1.5) * sv;
+        sapu(u + gu, v + gv, 10 + r() * 30, 'rgba(196,104,84,A)', a * (0.5 + r()));
+      }
+    };
+    rona(0.25 - 0.08, 0.57, 0.07, 0.08, 500, 0.008);
+    rona(0.25 + 0.08, 0.57, 0.07, 0.08, 500, 0.008);
+    rona(0.25, 0.6, 0.02, 0.04, 200, 0.008);
+    rona(0.0, 0.5, 0.03, 0.06, 300, 0.012);
+    rona(0.5, 0.5, 0.03, 0.06, 300, 0.012);
+    // 3) bayangan lembut hanya di bawah rahang (TIDAK ada bayangan di daerah mata, supaya tidak tampak seperti mata/alis)
+    for (let i = 0; i < 1500; i++) sapu(r(), 0.92 + r() * 0.08, 15 + r() * 40, 'rgba(110,66,42,A)', 0.02 + r() * 0.03);
+    // 5) pori-pori dan bintik
+    for (let i = 0; i < 40000; i++) {
+      c.fillStyle = `rgba(${r() < 0.5 ? '110,60,40' : '230,180,150'},${0.05 + r() * 0.08})`;
+      const d = 1 + r() * 2;
+      c.fillRect(r() * W, r() * H, d, d);
+    }
+    // peta tonjolan: pori-pori dan kerut halus
+    const c2 = document.createElement('canvas');
+    c2.width = 1024;
+    c2.height = 512;
+    const b = c2.getContext('2d')!;
+    b.fillStyle = '#808080';
+    b.fillRect(0, 0, 1024, 512);
+    for (let i = 0; i < 30000; i++) {
+      b.fillStyle = `rgba(${r() < 0.6 ? '40,40,40' : '200,200,200'},${0.15 + r() * 0.25})`;
+      b.beginPath();
+      b.arc(r() * 1024, r() * 512, 0.6 + r() * 1.1, 0, Math.PI * 2);
+      b.fill();
+    }
+    const map = new THREE.CanvasTexture(c1);
+    map.colorSpace = THREE.SRGBColorSpace;
+    map.anisotropy = 8;
+    const bump = new THREE.CanvasTexture(c2);
+    _kulit = {map, bump};
+  }
+  return _kulit;
+};
+// Kulit tangan dan kaki: sapuan lembut yang sama, diulang
+let _kulitT: THREE.CanvasTexture | null = null;
+const getKulitTangan = () => {
+  if (!_kulitT) {
+    const c1 = document.createElement('canvas');
+    c1.width = c1.height = 512;
+    const c = c1.getContext('2d')!;
+    const r = rng(405);
+    c.fillStyle = '#C99468';
+    c.fillRect(0, 0, 512, 512);
+    for (let i = 0; i < 900; i++) {
+      const x = r() * 512, y = r() * 512, rad = 10 + r() * 40;
+      const g = c.createRadialGradient(x, y, 0, x, y, rad);
+      const w = r() < 0.5 ? '214,160,120' : r() < 0.5 ? '170,112,78' : '196,110,88';
+      g.addColorStop(0, `rgba(${w},${0.05 + r() * 0.06})`);
+      g.addColorStop(1, `rgba(${w},0)`);
+      c.fillStyle = g;
+      c.fillRect(x - rad, y - rad, rad * 2, rad * 2);
+    }
+    for (let i = 0; i < 8000; i++) {
+      c.fillStyle = `rgba(${r() < 0.5 ? '110,60,40' : '230,180,150'},${0.05 + r() * 0.08})`;
+      c.fillRect(r() * 512, r() * 512, 1.5, 1.5);
+    }
+    _kulitT = new THREE.CanvasTexture(c1);
+    _kulitT.colorSpace = THREE.SRGBColorSpace;
+    _kulitT.wrapS = _kulitT.wrapT = THREE.RepeatWrapping;
+  }
+  return _kulitT;
+};
+
+// Helai rambut satu per satu: tiap helai = batang tipis meruncing, 2 ruas, melengkung mengikuti arah tumbuh.
+// akar: titik di daerah rambut/jenggot pada kepala pahatan; arah: gravitasi diproyeksikan ke permukaan.
+const buatHelai = (n: number, seed: number, pilih: (x: number, y: number, z: number) => number, arahG: THREE.Vector3, panjang: (y: number, z: number) => number, warna: [string, string]) => {
+  const r = rng(seed);
+  const pos: number[] = [];
+  const col: number[] = [];
+  const cA = new THREE.Color(warna[0]), cB = new THREE.Color(warna[1]);
+  const v = new THREE.Vector3(), nrm = new THREE.Vector3(), t = new THREE.Vector3(), s1 = new THREE.Vector3(), s2 = new THREE.Vector3();
+  let dibuat = 0;
+  for (let coba = 0; coba < n * 20 && dibuat < n; coba++) {
+    // titik acak di bola satuan
+    const zz = r() * 2 - 1, ph = r() * Math.PI * 2, rr = Math.sqrt(1 - zz * zz);
+    const x = rr * Math.cos(ph), y = zz, z = rr * Math.sin(ph);
+    if (r() > pilih(x, y, z)) continue;
+    dibuat++;
+    const [a, b, cc] = pahat(x, y, z);
+    nrm.set(a / UK.x, b / UK.y, cc / UK.z).normalize();
+    const akar = new THREE.Vector3(a, b, cc).addScaledVector(nrm, 0.002);
+    t.copy(arahG).addScaledVector(nrm, -arahG.dot(nrm));
+    t.x += (r() - 0.5) * 0.5;
+    t.z += (r() - 0.5) * 0.3;
+    t.addScaledVector(nrm, -t.dot(nrm)).normalize();
+    const L = panjang(y, z) * (0.7 + r() * 0.6);
+    // ruas: akar -> tengah (sedikit keluar dari kulit) -> ujung (rebah ke permukaan)
+    const tengah = akar.clone().addScaledVector(t, L * 0.5).addScaledVector(nrm, L * 0.22);
+    const ujung = akar.clone().addScaledVector(t, L).addScaledVector(nrm, L * 0.18 + (r() - 0.5) * L * 0.2);
+    s1.crossVectors(t, nrm).normalize();
+    s2.crossVectors(s1, t).normalize();
+    const tebal = 0.0007 + r() * 0.0004;
+    const cincin = (p: THREE.Vector3, w: number) => [0, 1, 2].map((k) => {
+      const a2 = (k / 3) * Math.PI * 2;
+      return p.clone().addScaledVector(s1, Math.cos(a2) * w).addScaledVector(s2, Math.sin(a2) * w);
+    });
+    const R0 = cincin(akar, tebal), R1 = cincin(tengah, tebal * 0.7);
+    const ck = cA.clone().lerp(cB, r() * 0.6);
+    const cu = ck.clone().lerp(cB, 0.5);
+    const tri = (p: THREE.Vector3, q: THREE.Vector3, w: THREE.Vector3, c0: THREE.Color, c1: THREE.Color, c2: THREE.Color) => {
+      pos.push(p.x, p.y, p.z, q.x, q.y, q.z, w.x, w.y, w.z);
+      col.push(c0.r, c0.g, c0.b, c1.r, c1.g, c1.b, c2.r, c2.g, c2.b);
+    };
+    for (let k = 0; k < 3; k++) {
+      const k2 = (k + 1) % 3;
+      tri(R0[k], R0[k2], R1[k2], ck, ck, ck);
+      tri(R0[k], R1[k2], R1[k], ck, ck, ck);
+      tri(R1[k], R1[k2], ujung, ck, ck, cu);
+    }
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  g.computeVertexNormals();
+  return g;
+};
+const daerahRambut = (x: number, y: number, z: number) => {
+  const belakang = ss(0.1, -0.6, z);
+  const garis = 0.5 * ss(-0.1, 0.5, z) + 0.12 * (1 - belakang) - 0.62 * belakang;
+  return ss(garis + 0.02, garis + 0.1, y);
+};
+const daerahJenggot = (x: number, y: number, z: number) => {
+  const batasAtas = -0.02 - 0.46 * ss(0.15, 0.6, z) - 0.05 * ss(0.6, 0.95, z) * (1 - Math.abs(x));
+  return ss(batasAtas - 0.02, batasAtas - 0.12, y) * ss(-0.5, -0.15, z);
+};
+let _helaiR: THREE.BufferGeometry | null = null;
+let _helaiJ: THREE.BufferGeometry | null = null;
+const getHelaiRambut = () =>
+  (_helaiR ??= buatHelai(3500, 71, daerahRambut, new THREE.Vector3(0, -1, -0.5), () => 0.013, ['#2E2219', '#5A4330']));
+const getHelaiJenggot = () =>
+  (_helaiJ ??= buatHelai(4500, 72, daerahJenggot, new THREE.Vector3(0, -1, 0.35), (y, z) => 0.01 + 0.014 * ss(-0.5, -0.95, y) * ss(0, 0.8, z), ['#2A1E15', '#5C4532']));
+
 // Telinga: cakram tipis dengan lekuk tepi
 let _telinga: THREE.BufferGeometry | null = null;
 const getTelinga = () => {
@@ -291,14 +501,26 @@ export const Manusia: React.FC<{
   const inv = useMemo(() => new THREE.Matrix4().makeRotationY(-rotY), [rotY]);
   const toLocal = (p: V3) => new THREE.Vector3((p[0] - x) / skala, (p[1] - tinggi) / skala, (p[2] - z) / skala).applyMatrix4(inv);
 
-  const nafas = Math.sin(f / 26);
+  // tiap tokoh punya irama sendiri (tidak bergerak serempak)
+  const o = useMemo(() => [...gamis].reduce((a, ch) => a + ch.charCodeAt(0) * 7, 0) % 200, [gamis]);
+  const fo = f + o;
+  const nafas = Math.sin(fo / 26);
+  // berdiri: berat badan pindah pelan kiri-kanan, badan atas sedikit miring berlawanan (bukan patung)
+  const geserBerat = (1 - jalan) * (Math.sin(fo / 53) * 0.7 + Math.sin(fo / 31) * 0.3);
+  const miring = -geserBerat * 0.018 + jalan * Math.sin(fase) * 0.015;
+  // kepala: gerak kecil sendiri, menoleh-menunduk-memiring (3-6 derajat), sedikit terlambat dari badan
+  const kepalaHidup = {
+    toleh: (1 - jalan * 0.6) * (Math.sin(fo / 67) * 0.05 + Math.sin(fo / 29) * 0.015),
+    tunduk: Math.sin(fo / 43 + 1) * 0.025,
+    miring: Math.sin(fo / 59 + 2) * 0.045 + geserBerat * 0.02,
+  };
   // gerak dari rekaman: saat jalan pakai klip jalan (mengikuti fase langkah), saat berdiri pakai klip diam (mengikuti waktu)
   const uj = uJalan(fase);
   const ud = uDiam(f);
   const diam = 1 - jalan;
   const bobY = (jalan * ambilS(KLIP.walk.pinggulY, uj) + diam * ambilS(KLIP.idle.pinggulY, ud) * 3) * 1.75 + nafas * 0.002;
   const puntir = jalan * ambilS(KLIP.walk.putar, uj) * 0.8 + diam * ambilS(KLIP.idle.putar, ud) * 2;
-  const condong = jalan * 0.045 + diam * ambilS(KLIP.idle.condong, ud) * 0.6 + Math.sin(f / 91) * 0.004;
+  const condong = jalan * 0.045 + diam * ambilS(KLIP.idle.condong, ud) * 0.6 + Math.sin(fo / 91) * 0.008 + nafas * 0.004;
   const kepalaRek = {
     toleh: jalan * ambilS(KLIP.walk.toleh, uj) * 0.6 + diam * ambilS(KLIP.idle.toleh, ud) * 0.8,
     tunduk: jalan * ambilS(KLIP.walk.tunduk, uj) * 0.5 + diam * ambilS(KLIP.idle.tunduk, ud) * 0.8,
@@ -308,12 +530,16 @@ export const Manusia: React.FC<{
     const w = ambilV(sisi > 0 ? KLIP.walk.tanganKiri : KLIP.walk.tanganKanan, uj);
     const d = ambilV(sisi > 0 ? KLIP.idle.tanganKiri : KLIP.idle.tanganKanan, ud);
     const v = [0, 1, 2].map((k) => (jalan * w[k] + diam * d[k]) * 0.56);
+    // diam: tangan sedikit ke depan dan siku agak menekuk, bergerak pelan (tidak lurus seperti tiang)
+    v[2] += diam * (0.06 + Math.sin(fo / 41 + sisi) * 0.015);
+    v[1] += diam * (0.035 + Math.sin(fo / 37 + sisi * 2) * 0.01);
     // jaga tangan di luar badan berjubah (tidak menembus kain)
     v[0] = sisi * Math.max(0.035, Math.abs(v[0]));
     return v;
   };
 
-  const bahu = (sisi: number) => new THREE.Vector3(sisi * 0.2, 1.4 + nafas * 0.002, 0);
+  // bahu naik saat menarik napas; bahu yang menahan berat sedikit turun
+  const bahu = (sisi: number) => new THREE.Vector3(sisi * 0.2 + geserBerat * 0.012, 1.4 + nafas * 0.004 - sisi * geserBerat * 0.008, 0);
   const lengan = (sisi: number, target?: V3 | null) => {
     const S = bahu(sisi);
     const r = tanganRek(sisi);
@@ -324,6 +550,7 @@ export const Manusia: React.FC<{
     return {S, E, W};
   };
   const kainGamis = <BahanPH nama="rough_linen" warna={false} tint={gamis} ulang={[10, 7]} normal={1} sheen={0.25} rough={0.95} />;
+  const kainGamisDS = <BahanPH nama="rough_linen" warna={false} tint={gamis} ulang={[3, 2]} normal={1} sheen={0.25} rough={0.95} side={THREE.DoubleSide} />;
   const kanan = lengan(-1, tangan.kanan);
   const kiri = lengan(1, tangan.kiri);
 
@@ -338,10 +565,11 @@ export const Manusia: React.FC<{
   const kk = kaki(1);
   const kr = kaki(-1);
 
-  const gJubah = useMemo(() => buatJubah(0, Math.PI * 2, 0, fase, jalan, f, 0), [fase, jalan, f]);
-  const gDepan = useMemo(() => buatJubah(-0.2, 0.4, 0.006, fase, jalan, f, 0), [fase, jalan, f]);
+  const ayunKain = -(1 - jalan) * (Math.sin((fo - 14) / 53) * 0.7 + Math.sin((fo - 9) / 31) * 0.3) * 0.022 - jalan * Math.sin(fase - 0.6) * 0.012;
+  const gJubah = useMemo(() => buatJubah(0, Math.PI * 2, 0, fase, jalan, fo, 0, PROFIL, ayunKain), [fase, jalan, fo, ayunKain]);
+  const gDepan = useMemo(() => buatJubah(-0.2, 0.4, 0.006, fase, jalan, fo, 0, PROFIL, ayunKain), [fase, jalan, fo, ayunKain]);
   // lis emas keliman: pita tipis yang ikut berubah bentuk bersama jubah (tidak melayang)
-  const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, f, 0, [[0.3235, 0.045], [0.3215, 0.075]]), [fase, jalan, f]);
+  const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, fo, 0, [[0.3235, 0.045], [0.3215, 0.075]], ayunKain), [fase, jalan, fo, ayunKain]);
   useEffect(() => () => {
     gJubah.dispose();
     gDepan.dispose();
@@ -365,17 +593,17 @@ export const Manusia: React.FC<{
         {/* telapak dan jari */}
         <mesh position={[0, 0.06, 0]} scale={[1, 1, 0.55]} castShadow>
           <sphereGeometry args={[0.04, 16, 12]} />
-          <meshStandardMaterial color={KULIT} roughness={0.7} />
+          <meshStandardMaterial color="#FFFFFF" map={getKulitTangan()} roughness={0.68} />
         </mesh>
         {[-0.024, -0.008, 0.008, 0.024].map((fx, i) => (
           <mesh key={i} position={[fx, 0.115 - Math.abs(fx) * 0.5, 0.004]} castShadow>
             <capsuleGeometry args={[0.0075, 0.05 - Math.abs(fx) * 0.4, 4, 8]} />
-            <meshStandardMaterial color={KULIT} roughness={0.7} />
+            <meshStandardMaterial color="#FFFFFF" map={getKulitTangan()} roughness={0.68} />
           </mesh>
         ))}
         <mesh position={[sisi * 0.04, 0.075, 0.012]} rotation={[0.3, 0, sisi * 0.9]} castShadow>
           <capsuleGeometry args={[0.009, 0.04, 4, 8]} />
-          <meshStandardMaterial color={KULIT} roughness={0.7} />
+          <meshStandardMaterial color="#FFFFFF" map={getKulitTangan()} roughness={0.68} />
         </mesh>
       </group>
     );
@@ -383,8 +611,8 @@ export const Manusia: React.FC<{
 
   const lengannya = (S: {S: THREE.Vector3; E: THREE.Vector3; W: THREE.Vector3}, sisi: number) => (
     <group>
-      <Ruas a={S.S} b={S.E} r1={0.062} r2={0.056} color={gamis} bahan={kainGamis} />
-      <Ruas a={S.E} b={S.W} r1={0.056} r2={0.074} color={gamis} bahan={kainGamis} />
+      <LenganKain a={S.S} b={S.E} r1={0.064} r2={0.058} atas bahan={kainGamisDS} />
+      <LenganKain a={S.E} b={S.W} r1={0.058} r2={0.074} atas={false} bahan={kainGamisDS} />
       {hand(S, sisi)}
     </group>
   );
@@ -398,7 +626,7 @@ export const Manusia: React.FC<{
         <group key={i} position={k.p} rotation={[k.ang, 0, 0]}>
           <mesh position={[0, 0.02, 0.04]} scale={[1, 0.5, 2.4]} castShadow>
             <sphereGeometry args={[0.05, 14, 10]} />
-            <meshStandardMaterial color={KULIT} roughness={0.7} />
+            <meshStandardMaterial color="#FFFFFF" map={getKulitTangan()} roughness={0.68} />
           </mesh>
           <mesh position={[0, 0.004, 0.045]} scale={[1.1, 0.35, 2.7]} castShadow>
             <sphereGeometry args={[0.05, 14, 10]} />
@@ -408,7 +636,7 @@ export const Manusia: React.FC<{
       ))}
 
       {/* badan atas bergerak (bob, puntir, condong) */}
-      <group position={[0, bobY, 0]} rotation={[condong, puntir, 0]}>
+      <group position={[geserBerat * 0.012, bobY, 0]} rotation={[condong, puntir, miring]}>
         <mesh geometry={gJubah} castShadow receiveShadow>
           <BahanPH nama="rough_linen" warna={false} tint={gamis} ulang={[10, 7]} normal={1} sheen={0.25} rough={0.95} side={THREE.DoubleSide} />
         </mesh>
@@ -438,6 +666,11 @@ export const Manusia: React.FC<{
         {lengannya(kanan, -1)}
         {lengannya(kiri, 1)}
 
+        {/* pundak: lereng dari leher ke bahu */}
+        <mesh position={[0, 1.415 + nafas * 0.003, -0.01]} scale={[0.2, 0.06, 0.12]} castShadow>
+          <sphereGeometry args={[1, 28, 16]} />
+          {kainGamis}
+        </mesh>
         {/* leher dan kepala */}
         <mesh position={[0, 1.5, 0]} castShadow>
           <cylinderGeometry args={[0.052, 0.064, 0.12, 20]} />
@@ -447,10 +680,10 @@ export const Manusia: React.FC<{
           <torusGeometry args={[0.095, 0.012, 8, 28]} />
           <meshStandardMaterial color="#C9A24A" metalness={0.5} roughness={0.35} />
         </mesh>
-        <group position={[0, kepalaY + 0.03, 0]} rotation={[tunduk + kepalaRek.tunduk, toleh + kepalaRek.toleh, 0]}>
+        <group position={[0, kepalaY + 0.03, 0]} rotation={[tunduk + kepalaRek.tunduk + kepalaHidup.tunduk, toleh + kepalaRek.toleh + kepalaHidup.toleh, kepalaHidup.miring]}>
           <group position={[0, 0.1, 0.01]}>
             <mesh geometry={getKepala()} castShadow receiveShadow>
-              <meshPhysicalMaterial vertexColors roughness={0.62} sheen={0.35} sheenRoughness={0.6} sheenColor="#F2B48C" clearcoat={0.08} clearcoatRoughness={0.6} />
+              <meshPhysicalMaterial map={getKulit().map} bumpMap={getKulit().bump} bumpScale={0.6} roughness={0.6} sheen={0.35} sheenRoughness={0.6} sheenColor="#F2B48C" clearcoat={0.08} clearcoatRoughness={0.6} />
             </mesh>
             {[-1, 1].map((s) => (
               <group key={s} position={[s * 0.088, -0.012, -0.012]} rotation={[0, s * 0.35, s * 0.08]}>
@@ -462,6 +695,15 @@ export const Manusia: React.FC<{
             <mesh geometry={getRambutG()} castShadow>
               <meshStandardMaterial color="#3E2E22" map={getRambut().map} bumpMap={getRambut().bump} bumpScale={1.5} roughness={0.85} />
             </mesh>
+            {/* helai rambut satu per satu di atas lapisan rambut */}
+            <mesh geometry={getHelaiRambut()}>
+              <meshStandardMaterial vertexColors roughness={0.55} />
+            </mesh>
+            {jenggot && (
+              <mesh geometry={getHelaiJenggot()}>
+                <meshStandardMaterial vertexColors roughness={0.6} />
+              </mesh>
+            )}
             {jenggot && (
               <mesh geometry={getJenggot()} castShadow>
                 <meshStandardMaterial color="#4A3626" map={getRambut().map} bumpMap={getRambut().bump} bumpScale={3} roughness={0.92} />

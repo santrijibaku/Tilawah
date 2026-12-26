@@ -9,6 +9,7 @@
     "render:all": "node scripts/render-all.mjs"
   },
   "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
     "@fontsource/amiri": "^5.3.1",
     "@fontsource/inter": "^5.3.1",
     "@fontsource/lora": "^5.3.1",
@@ -21,6 +22,7 @@
     "postprocessing": "^6.36.6",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
+    "recast-navigation": "^0.44.0",
     "remotion": "^4.0.549",
     "three": "^0.169.0"
   },

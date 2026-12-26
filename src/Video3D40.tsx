@@ -3,6 +3,7 @@ import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
 import {Debu, BerkasCahaya, Pendar} from './Detail3D';
 import {Guci3D, Kantong3D, Keranjang3D, Koin3D, Lentera3D, NamaNur3D, SosokNur3D} from './Objek3D';
 import {usePramuatPH} from './PolyHaven';
+import KOIN_FISIKA from './koin-fisika.json';
 import {HadistShorts} from './HadistShorts';
 import {Manusia, Ruang3D, V3, ease, mix, mixV, sm} from './Dunia3D';
 import {Adegan1, Adegan2, Burung, DuniaLuar, Interior, Kanvas, SapuL, STEP, buatJalur, gerak, lw} from './Uji3D';
@@ -31,7 +32,7 @@ const IsiRuang: React.FC<{f: number; tokoh?: React.ReactNode}> = ({f, tokoh}) =>
     <Keranjang3D p={[2.4, 0, -0.4]} isi={false} />
     <Lentera3D p={[1.55, 0, 1.3]} f={f} />
     {/* dinar di atas karpet dan kantong yang terbuka */}
-    <Koin3D p={[0.05, 0.012, 0.45]} n={110} sebar={0.3} tumpuk={[12, 7, 16, 5, 9]} seed={2} />
+    <Koin3D p={[0.05, 0.007, 0.45]} n={110} sebar={0.3} tumpuk={[12, 7, 16, 5, 9]} seed={2} fisika={KOIN_FISIKA} />
     <Kantong3D p={[0.42, 0.155, 0.2]} f={0} />
     {/* dinar yang disisihkan di meja rendah */}
     <Koin3D p={[-1.35, 0.318, -1.2]} n={30} sebar={0.15} tumpuk={[9, 6]} seed={5} />

@@ -946,7 +946,7 @@ const koinBump = () => {
   return _koinBump;
 };
 
-export const Koin3D: React.FC<{p: V3; n?: number; sebar?: number; tumpuk?: number[]; seed?: number; s?: number}> = ({p, n = 40, sebar = 0.35, tumpuk = [7, 4, 10], seed = 1, s = 1}) => {
+export const Koin3D: React.FC<{p: V3; n?: number; sebar?: number; tumpuk?: number[]; seed?: number; s?: number; fisika?: number[][]}> = ({p, n = 40, sebar = 0.35, tumpuk = [7, 4, 10], seed = 1, s = 1, fisika}) => {
   const mats = useMemo(() => {
     const r = rng(seed * 97 + 5);
     const out: THREE.Matrix4[] = [];
@@ -963,6 +963,11 @@ export const Koin3D: React.FC<{p: V3; n?: number; sebar?: number; tumpuk?: numbe
         out.push(new THREE.Matrix4().compose(new THREE.Vector3(cx + (r() - 0.5) * 0.004, 0.0014 + i * 0.0024, cz + (r() - 0.5) * 0.004), q, new THREE.Vector3(1, 1, 1)));
       }
     });
+    // tersebar dari simulasi fisika (scripts/fisika_koin.mts): letak alami, tidak saling tembus
+    if (fisika) {
+      fisika.forEach(([x, y, z, qx, qy, qz, qw]) => out.push(new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion(qx, qy, qz, qw), new THREE.Vector3(1, 1, 1))));
+      return out;
+    }
     // tersebar: datar di lantai, sebagian bersandar miring pada koin lain
     for (let i = 0; i < n; i++) {
       const rr = Math.sqrt(r()) * sebar;
@@ -973,7 +978,7 @@ export const Koin3D: React.FC<{p: V3; n?: number; sebar?: number; tumpuk?: numbe
       out.push(new THREE.Matrix4().compose(new THREE.Vector3(Math.cos(a) * rr, 0.0013 + (miring > 0.2 ? 0.0035 : 0) + (r() < 0.2 ? 0.0024 : 0), Math.sin(a) * rr), q, new THREE.Vector3(1, 1, 1)));
     }
     return out;
-  }, [n, sebar, tumpuk, seed]);
+  }, [n, sebar, tumpuk, seed, fisika]);
   const ref = React.useRef<THREE.InstancedMesh>(null);
   React.useLayoutEffect(() => {
     if (!ref.current) return;

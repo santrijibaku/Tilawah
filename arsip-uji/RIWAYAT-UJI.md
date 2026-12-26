@@ -184,3 +184,27 @@ Pemilik: "Untuk saat ini oke. Render."
 - Disambung lagi dengan `scripts/gabung_hook.sh`. Hasil: `out/hadist-40-3d.mp4` (66,2 detik: hook 9,0 + pengantar 5,4 + cerita) dan `out/hadist-40-3d-kisah.mp4` (60,9 detik).
 - Sosok cahaya Rasulullah ﷺ tetap PERLU DIPERIKSA USTADZ sebelum tayang.
 - Pemilik: "Koin ada yang hilang dalam video." Koin di karpet hanya 1 mm di atas karpet, jadi efek lensa membuat sebagian koin tenggelam. Diperbaiki: karpet diturunkan ke 2 mm, lantai kayu di -2 cm, koin di meja dinaikkan 6 mm. Render ulang penuh. Koin lengkap di semua bidikan; lonjakan kecerahan hanya di frame sapuan. Aturan: beri jarak minimal ±1 cm antara benda tipis dan permukaan di bawahnya bila memakai efek lensa.
+
+## 3r. Uji 3D v9: tokoh tidak kaku, lukis berlapis, render lebih cepat, fisika dan pencari jalan (cabang `riyadus-3d`)
+Pemilik: pelajari video "17.780 bentuk, 7.000 helai rambut"; "masih terlalu kaku" (gerak, jubah, bentuk badan, kepala); cari skill di GitHub; sekalian skill render cepat; pelajari video "20 repo GitHub gratis".
+- **Lukis berlapis** (dari video 17.780 bentuk): kulit kepala dari ribuan sapuan airbrush lembut (belang halus, rona tipis, bayangan rahang, pori-pori) + tonjolan pori. Rambut 3.500 helai dan jenggot 4.500 helai dibuat satu per satu, meruncing dan melengkung. TIDAK ada bayangan di daerah mata (percobaan pertama tampak seperti mata/alis, jadi dihapus).
+- **Tidak kaku** (aturan dari skill GitHub `WinkLore/cartoon-shorts-kit`, MIT: kepala bergerak 40–50% dari badan, miring 3–6°, tangan tidak lurus seperti tiang):
+  - tiap tokoh punya irama sendiri;
+  - berat badan pindah kiri-kanan dan badan atas miring berlawanan;
+  - napas mengangkat bahu;
+  - kepala menoleh, menunduk, dan memiring pelan;
+  - tangan sedikit ke depan dengan siku menekuk;
+  - keliman jubah tertinggal saat badan bergeser;
+  - lengan baju dari kain berkerut (bukan pipa);
+  - ada pundak dari leher ke bahu;
+  - pipi lebih bulat dan muka kurang datar.
+- **Render cepat** (cara dari skill GitHub `mhdibrahimcn/fast-video-render`, MIT: ukur dulu, perbaikan murah dulu, cek mutu dengan SSIM). Mesin ini 4 CPU tanpa GPU. Mode bawaan baru: penghalus tepi SMAA + kabur lensa setengah resolusi.
+  - Per frame: 8,2 → 5,2 detik (−37%). SSIM 0,99 dibanding mode lama.
+  - Bayangan lunak vs biasa: tidak berbeda waktunya.
+  - Uji v9 (389 frame): 6 menit 1 detik (v8: 7 menit 56 detik). Mode lama masih ada: `--props='{"mode":"a"}'`.
+- **Dari video "20 repo"**, yang belum kita punya dan bisa jalan tanpa GPU:
+  - **Rapier** (fisika, Apache-2.0): `scripts/fisika_koin.mts`. Dinar dijatuhkan dari genggaman dan dari mulut kantong, memantul, lalu diam. Koin yang berdiri di tepinya dijatuhkan ulang. Hasil di `src/koin-fisika.json` (prop `fisika` di `Koin3D`), dipakai di video 40.
+  - **Recast** (pencari jalan, MIT): `scripts/cari_jalur.mts x1 z1 x2 z2 [lapang]` mencari jalan memutari benda dengan jarak aman 0,3 m.
+  - Lainnya (TRELLIS, ComfyUI, ACE-Step, Blender, Unity, Godot) butuh GPU atau program lain, atau tidak sesuai (musik perlu izin ustadz; suara sudah memakai ElevenLabs).
+- Koin karpet di video 40 kini 5 mm di atas karpet (sebelumnya melayang ±1 cm setelah karpet diturunkan).
+- Kedip v9: hanya di frame sapuan dan frame 213 (tokoh latar lewat di belakang Ma'n, wajar).
