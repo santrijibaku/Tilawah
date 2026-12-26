@@ -1,0 +1,48 @@
+---
+name: komik-berjalan
+description: Membuat video gaya KOMIK BERJALAN (motion comic) untuk santri_langit.id dari aset lukis yang SUDAH ADA (latar-ai, lembar tokoh, peta kedalaman) supaya hemat kredit. Pakai saat diminta gaya komik, panel komik, balon kata, motion comic, atau saat ingin video baru tanpa banyak kredit gambar/video.
+---
+
+# Komik berjalan (motion comic) — hemat kredit
+
+Tujuan: kredit yang sudah dipakai untuk gaya lukis tidak sia-sia. Semua lukisan latar (`public/latar-ai/*.png`),
+lembar tokoh (`public/latar-ai/<folder>/`), peta kedalaman (`public/kedalaman/`) dan adegan lukis
+(`latarLukis()` di `src/ilustrasi-lukis.tsx`) dipakai ulang di dalam panel komik. Kode: `src/KomikBerjalan.tsx`
+(`HalamanKomik`, `Panel`, contoh `KomikUji`).
+
+## Kenapa hemat
+Di komik, gerak tidak harus dianimasikan penuh. Penonton menerima "pose kunci" per panel:
+panel 1 tokoh di pintu, panel 2 tokoh sudah di masjid. Jadi tidak perlu klip video jalan (Kling ±2.400 kredit/shot).
+- Pose baru cukup 1 gambar lembar pose (±190 kredit untuk 8 pose), bukan video.
+- Siklus jalan yang sudah ada dipakai ulang: `jalan-v2` (42 gambar), `jalan`, `jalan-tua`, `ihram-tawaf`, `ihram-sai`.
+- Gerak "hidup" gratis dari kode: kamera pelan di dalam panel, parallax kedalaman, napas/goyang (`TokohUrutan`),
+  debu/cahaya, balon kata muncul dengan pegas, panel masuk satu per satu.
+
+## Anggaran gerak (urutan prioritas, pakai yang paling murah dulu)
+1. Gratis: kamera dalam panel (zoom 1,0 -> 1,1), parallax kedalaman, partikel, panel muncul, balon/kotak narasi.
+2. Gratis: tokoh yang sudah ada (lembar pose & siklus jalan) diletakkan di adegan.
+3. Murah (±190 kredit): satu lembar pose baru (8 pose, latar transparan, `gpt-image-2.5-sunburst`), lalu
+   `python3 scripts/potong_lembar.py <lembar-satu-baris.png> 8 public/latar-ai/<folder>` (lembar 2x4 digabung dulu jadi 1 baris).
+4. Mahal (hindari): klip video AI. Hanya bila pemilik setuju, dengan `estimate_only` dulu.
+
+## Tata letak halaman 1080x1920
+- 3-4 panel per halaman, jarak antarpanel (gutter) 30-40 px, bingkai tinta 6 px, bayangan offset.
+- Pola: lebar atas (1000x560) -> dua panel tegak (480x640) -> lebar bawah (1000x380). Panel boleh miring ±1°.
+- Satu kalimat narasi = satu panel (atau satu balon). Panel berikutnya muncul tepat saat kalimatnya dibaca (`muncul` = frame mulai kalimat dari `waktu.json`).
+- Setelah halaman penuh: ganti halaman dengan sapuan cahaya emas (`Sapu` di `src/transisi.tsx`) atau geser halaman.
+- Kotak narasi (krem, bingkai tinta) untuk narator; balon putih untuk ucapan tokoh. Teks tetap sama dengan naskah (tidak diubah).
+- Kartu ayat, pelajaran, dan penutup tetap memakai kartu lama (konsisten dengan seri).
+
+## Aturan isi (wajib, lihat `ATURAN-TOKOH.md`)
+- Nabi ﷺ dan malaikat: hanya cahaya/simbol/kaligrafi, tanpa figur. Ucapan Nabi ﷺ ditulis di KOTAK NARASI ("Rasulullah ﷺ bersabda: ..."), bukan balon yang keluar dari cahaya.
+- Tokoh lain: boleh berwajah generik yang konsisten (pembaruan 26 Des 2026, menunggu konfirmasi ustadz); sementara tetap tanpa wajah. Perempuan tetap tanpa wajah, pakaian sopan.
+- Thawaf & sa'i: jamaah berihram (lembar `ihram-tawaf`, `ihram-sai`).
+- Nama yang tidak ada di riwayat diganti keterangan. Yahudi/Nasrani terhormat, tanpa simbol agama. Tanpa berhala.
+- Isi balon dan kotak harus sama dengan sumber (kitab/hadits) yang dipakai naskah.
+
+## Cara kerja
+1. Daftar aset yang ada: `ls public/latar-ai` dan kasus `case 'lukis_...'` di `latarLukis()`.
+2. Petakan tiap kalimat naskah ke satu panel: pilih `latar` yang cocok, `fokus` (titik di adegan 1080x1920), `zoom`.
+3. Uji gambar diam dulu (`npx remotion still KomikUji ... --frame=<akhir>`), lalu uji pendek ±10-13 detik, kirim ke pemilik, tunggu izin.
+4. Render: `scripts/render-semua.sh` (sudah `--concurrency=4`); cek kedip `python3 scripts/cek_kedip.py`.
+5. Balas pemilik dalam bahasa Indonesia sederhana; sebut sisa kredit bila ada pemakaian.
