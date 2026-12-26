@@ -130,3 +130,18 @@ Umpan balik pemilik: "Perbaiki dulu objek-objeknya. Bikin karakter realis sepert
 - Tokoh: lipatan kain jatuh di jubah (makin dalam ke keliman), keliman bergelombang, lis emas ikut bentuk jubah (tidak melayang), tekstur linen + kilau kain, rambut/jenggot bertekstur helai, lilitan sorban bertekstur, peci sedikit lebih rendah. Ciri santri langit tetap: tanpa wajah, sorban/peci, lis emas, warna gamis.
 - Render 4 proses: 389 frame. Lonjakan kecerahan hanya di frame sapuan cahaya (95–105, 230–238, 293–298).
 - Video: arsip-uji/uji-3d-v5.mp4; foto periksa: tokoh-v5.png, objek-v5.png. Teks dan narasi tidak diubah.
+
+## 3m. Video 40 penuh versi 3D (cabang `riyadus-3d`)
+Pemilik: "Lanjut buat 40 penuh"; "hook di depan, baru tokoh 3D sebagai pengantar sebentar, lanjut cerita"; "untuk Rasul jangan cuma sinar saja, mungkin agak ada bentuk supaya dikenal"; "tambahkan nama Muhammad Arab", kecil, di tengah tubuh cahaya, atas-bawah.
+- Komposisi `Hadist3D40` (`src/Video3D40.tsx`): teks, kartu sabda, label, dan suara diambil utuh dari `HadistShorts` (mode `tanpaLatar`). Yang diganti hanya latar 3D di bawahnya. Teks diberi kotak gelap lembut agar terbaca; isinya tidak berubah.
+- Bidikan mengikuti kalimat:
+  - hook: dinar di karpet, dekat lalu dari samping;
+  - Yazid memegang kantong dinar;
+  - kisah di masjid (sama dengan v5);
+  - sabda: Yazid dan Ma'n berjalan lalu berdiri menunduk di depan masjid, menghadap **sosok cahaya Rasulullah ﷺ** (bentuk jubah dan sorban dari cahaya, tanpa wajah) dengan kaligrafi **محمد** di atas dan **ﷺ** di bawah, kecil di tengah tubuh cahaya;
+  - pelajaran dan penutup: dinar dari tiga sudut.
+  Semua pergantian memakai sapuan cahaya.
+- Koin dinar baru (`Koin3D`), sosok cahaya (`SosokNur3D`), kaligrafi nama (`NamaNur3D`).
+- Render 4 proses: 1826 frame dalam 16 menit 25 detik. Lonjakan kecerahan hanya di frame sapuan.
+- Disambung dengan `scripts/gabung_hook.sh`: hook (0–9 detik), tokoh pengantar `pembuka-3d.mp4` (5,4 detik), lalu cerita. Hasil: `out/hadist-40-3d.mp4` (66 detik). Versi tanpa pengantar: `out/hadist-40-3d-kisah.mp4`.
+- Sosok cahaya Rasulullah ﷺ PERLU DIPERIKSA USTADZ sebelum tayang.

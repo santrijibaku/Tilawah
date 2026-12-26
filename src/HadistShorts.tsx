@@ -12,6 +12,8 @@ import {latarIso, PETA_ISO_45} from './adeganIso';
 
 // mode uji isometrik: latar lama diganti adegan isometrik
 const IsoCtx = React.createContext(false);
+// mode 3D: latar digambar lapisan 3D di bawahnya; di sini hanya teks, kartu, label, suara
+const TanpaLatarCtx = React.createContext(false);
 
 loadFonts();
 
@@ -68,7 +70,7 @@ type Hadist = (typeof data.hadist)[number] & {
   pelajaran?: string[];
 };
 
-export type HadistProps = {index: number; iso?: boolean};
+export type HadistProps = {index: number; iso?: boolean; tanpaLatar?: boolean};
 export const hadistDefaults: HadistProps = {index: 0};
 
 const ambil = (index: number): Hadist => (data.hadist[index] ?? data.hadist[0]) as Hadist;
@@ -110,11 +112,12 @@ const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({is
   // Ikuti kecepatan ucapan narator bila diketahui
   const lamaMuncul = lamaUcap !== undefined ? s(lamaUcap) * 0.9 : Math.min(durasi * 0.65, kata.length * 7);
   const keluar = interpolate(f, [durasi - 8, durasi], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  return (
+  const kotak = React.useContext(TanpaLatarCtx) && kata.length > 0;
+  const isi2 = (
     <div
       style={{
-        position: 'absolute',
-        top: 1420,
+        position: kotak ? 'relative' : 'absolute',
+        top: kotak ? 0 : 1420,
         left: 110,
         right: 110,
         textAlign: 'center',
@@ -122,7 +125,8 @@ const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({is
         fontWeight: 700,
         fontSize: 58,
         lineHeight: 1.35,
-        opacity: keluar,
+        opacity: kotak ? 1 : keluar,
+        ...(kotak ? {left: 0, right: 0} : {}),
       }}
     >
       {kata.map((k, i) => {
@@ -147,6 +151,12 @@ const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({is
           </span>
         );
       })}
+    </div>
+  );
+  if (!kotak) return isi2;
+  return (
+    <div style={{position: 'absolute', top: 1400, left: 70, right: 70, display: 'flex', justifyContent: 'center', opacity: keluar}}>
+      <div style={{position: 'relative', padding: '20px 34px', borderRadius: 34, background: 'rgba(24,16,10,0.55)', boxShadow: '0 12px 40px rgba(0,0,0,0.25)'}}>{isi2}</div>
     </div>
   );
 };
@@ -1083,6 +1093,7 @@ const PemandanganDirham: React.FC<{durasi: number; redup?: boolean}> = ({durasi,
 };
 
 const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar: penuh, durasi, redup}) => {
+  if (React.useContext(TanpaLatarCtx)) return null;
   const [latar, gaya2D] = (penuh ?? '').split('@');
   if (gaya2D && !latar.startsWith('iso_')) {
     return <Gerak2DCtx.Provider value={gaya2D}><Latar latar={latar} durasi={durasi} redup={redup} /></Gerak2DCtx.Provider>;
@@ -1592,9 +1603,11 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
 
 /* ---------- Komposisi utama ---------- */
 
-export const HadistShorts: React.FC<HadistProps> = ({index, iso}) => (
+export const HadistShorts: React.FC<HadistProps> = ({index, iso, tanpaLatar}) => (
   <IsoCtx.Provider value={!!iso}>
-    <HadistShortsIsi index={index} />
+    <TanpaLatarCtx.Provider value={!!tanpaLatar}>
+      <HadistShortsIsi index={index} />
+    </TanpaLatarCtx.Provider>
   </IsoCtx.Provider>
 );
 
@@ -1613,7 +1626,7 @@ const HadistShortsIsi: React.FC<HadistProps> = ({index}) => {
     );
   }
   return (
-    <AbsoluteFill style={{background: '#140F0B'}}>
+    <AbsoluteFill style={{background: React.useContext(TanpaLatarCtx) ? undefined : '#140F0B'}}>
       {v.adegan.map((a, i) => (
         <Sequence key={`a${i}`} from={s(a.mulai)} durationInFrames={s(a.selesai - a.mulai)}>
           <Masuk>

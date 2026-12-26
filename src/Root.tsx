@@ -2,6 +2,7 @@ import {UjiCahaya} from './UjiCahaya';
 import {UjiIso} from './UjiIso';
 import React from 'react';
 import {Uji3D} from './Uji3D';
+import {Hadist3D40, DURASI_3D_40} from './Video3D40';
 import {UjiTokoh} from './UjiTokoh';
 import {UjiObjek} from './UjiObjek';
 import {Composition} from 'remotion';
@@ -45,5 +46,6 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="UjiTokoh" component={UjiTokoh} durationInFrames={4} fps={30} width={1080} height={1920} />
       <Composition id="UjiObjek" component={UjiObjek} durationInFrames={9} fps={30} width={1080} height={1920} />
       <Composition id="Uji3D" component={Uji3D} durationInFrames={389} fps={30} width={1080} height={1920} />
+      <Composition id="Hadist3D40" component={Hadist3D40} durationInFrames={DURASI_3D_40} fps={30} width={1080} height={1920} />
     </>
 );

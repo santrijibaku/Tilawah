@@ -1,4 +1,5 @@
 import React, {useMemo} from 'react';
+import {continueRender, delayRender} from 'remotion';
 import * as THREE from 'three';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
@@ -885,3 +886,212 @@ export const Tenda3D: React.FC<{p: V3; w: number; d: number; warna?: string; f: 
     </group>
   );
 };
+
+// Koin dinar emas: tersebar di permukaan + beberapa tumpukan. Satu InstancedMesh (ringan), logam memantulkan lingkungan.
+let _koinGeo: THREE.BufferGeometry | null = null;
+const koinGeo = () => {
+  if (_koinGeo) return _koinGeo;
+  // profil koin: tepi sedikit menebal, muka sedikit cekung (kesan cetakan tangan)
+  const pts = [
+    [0.0, 0.0016],
+    [0.016, 0.0013],
+    [0.0205, 0.0019],
+    [0.0225, 0.0012],
+    [0.0225, -0.0012],
+    [0.0205, -0.0019],
+    [0.016, -0.0013],
+    [0.0, -0.0016],
+  ].map(([x, y]) => new THREE.Vector2(x, y));
+  const g = new THREE.LatheGeometry(pts, 36);
+  // koin tidak bulat sempurna
+  const pos = g.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const a = Math.atan2(pos.getZ(i), pos.getX(i));
+    const w = 1 + 0.035 * Math.sin(a * 2 + 0.7) + 0.02 * Math.sin(a * 5);
+    pos.setX(i, pos.getX(i) * w);
+    pos.setZ(i, pos.getZ(i) * w);
+  }
+  g.scale(0.55, 0.7, 0.55); // dinar sekitar 2,5 cm
+  g.computeVertexNormals();
+  return (_koinGeo = g);
+};
+let _koinBump: THREE.CanvasTexture | null = null;
+const koinBump = () => {
+  if (_koinBump) return _koinBump;
+  const c = document.createElement('canvas');
+  c.width = c.height = 128;
+  const g = c.getContext('2d')!;
+  g.fillStyle = '#808080';
+  g.fillRect(0, 0, 128, 128);
+  // cincin tulisan di tepi + titik-titik di tengah (tanpa huruf yang terbaca)
+  g.strokeStyle = '#C8C8C8';
+  g.lineWidth = 3;
+  g.beginPath();
+  g.arc(64, 64, 50, 0, Math.PI * 2);
+  g.stroke();
+  g.beginPath();
+  g.arc(64, 64, 30, 0, Math.PI * 2);
+  g.stroke();
+  const r = rng(77);
+  for (let i = 0; i < 46; i++) {
+    const a = (i / 46) * Math.PI * 2;
+    g.fillStyle = r() > 0.5 ? '#D8D8D8' : '#505050';
+    g.fillRect(64 + Math.cos(a) * 40 - 2, 64 + Math.sin(a) * 40 - 3, 4, 6);
+  }
+  for (let i = 0; i < 9; i++) {
+    g.fillStyle = '#D0D0D0';
+    g.fillRect(48 + r() * 30, 50 + r() * 28, 3 + r() * 6, 2);
+  }
+  _koinBump = new THREE.CanvasTexture(c);
+  return _koinBump;
+};
+
+export const Koin3D: React.FC<{p: V3; n?: number; sebar?: number; tumpuk?: number[]; seed?: number; s?: number}> = ({p, n = 40, sebar = 0.35, tumpuk = [7, 4, 10], seed = 1, s = 1}) => {
+  const mats = useMemo(() => {
+    const r = rng(seed * 97 + 5);
+    const out: THREE.Matrix4[] = [];
+    const q = new THREE.Quaternion();
+    const e = new THREE.Euler();
+    // tumpukan
+    tumpuk.forEach((jml, k) => {
+      const a = (k / Math.max(1, tumpuk.length)) * Math.PI * 2 + 0.6;
+      const cx = Math.cos(a) * sebar * 0.32;
+      const cz = Math.sin(a) * sebar * 0.32;
+      for (let i = 0; i < jml; i++) {
+        e.set((r() - 0.5) * 0.05, r() * 6, (r() - 0.5) * 0.05);
+        q.setFromEuler(e);
+        out.push(new THREE.Matrix4().compose(new THREE.Vector3(cx + (r() - 0.5) * 0.004, 0.0014 + i * 0.0024, cz + (r() - 0.5) * 0.004), q, new THREE.Vector3(1, 1, 1)));
+      }
+    });
+    // tersebar: datar di lantai, sebagian bersandar miring pada koin lain
+    for (let i = 0; i < n; i++) {
+      const rr = Math.sqrt(r()) * sebar;
+      const a = r() * Math.PI * 2;
+      const miring = r() < 0.18 ? 0.25 + r() * 0.3 : (r() - 0.5) * 0.04;
+      e.set(miring, r() * 6, (r() - 0.5) * 0.04);
+      q.setFromEuler(e);
+      out.push(new THREE.Matrix4().compose(new THREE.Vector3(Math.cos(a) * rr, 0.0013 + (miring > 0.2 ? 0.0035 : 0) + (r() < 0.2 ? 0.0024 : 0), Math.sin(a) * rr), q, new THREE.Vector3(1, 1, 1)));
+    }
+    return out;
+  }, [n, sebar, tumpuk, seed]);
+  const ref = React.useRef<THREE.InstancedMesh>(null);
+  React.useLayoutEffect(() => {
+    if (!ref.current) return;
+    mats.forEach((m, i) => ref.current!.setMatrixAt(i, m));
+    ref.current.instanceMatrix.needsUpdate = true;
+  }, [mats]);
+  return (
+    <group position={p} scale={s}>
+      <instancedMesh ref={ref} args={[koinGeo(), undefined, mats.length]} castShadow receiveShadow>
+        <meshStandardMaterial color="#E2B34C" metalness={1} roughness={0.32} bumpMap={koinBump()} bumpScale={1.5} envMapIntensity={1.6} />
+      </instancedMesh>
+    </group>
+  );
+};
+
+// Sosok cahaya (untuk Rasulullah ﷺ): hanya bentuk jubah dan sorban dari cahaya lembut, tembus pandang,
+// TANPA wajah, tanpa warna kulit, tanpa rincian. Beberapa lapis cangkang aditif = kesan kabur bercahaya.
+let _sosok: {jubah: THREE.BufferGeometry; kepala: THREE.BufferGeometry; sorban: THREE.BufferGeometry} | null = null;
+const sosokGeo = () => {
+  if (_sosok) return _sosok;
+  const jubah = new THREE.LatheGeometry(
+    [
+      [0.0, 0.0],
+      [0.3, 0.0],
+      [0.3, 0.05],
+      [0.25, 0.6],
+      [0.2, 1.05],
+      [0.21, 1.3],
+      [0.17, 1.42],
+      [0.06, 1.47],
+      [0.0, 1.47],
+    ].map(([x, y]) => new THREE.Vector2(x, y)),
+    40,
+  );
+  const kepala = new THREE.SphereGeometry(0.1, 24, 16);
+  kepala.scale(1, 1.18, 1.05);
+  const sorban = new THREE.SphereGeometry(0.125, 24, 16);
+  sorban.scale(1, 0.62, 1.05);
+  return (_sosok = {jubah, kepala, sorban});
+};
+
+const LapisNur: React.FC<{geo: THREE.BufferGeometry; pos?: V3; opa: number}> = ({geo, pos = [0, 0, 0], opa}) => (
+  <>
+    {[1, 1.06, 1.14, 1.25].map((k, i) => (
+      <mesh key={i} geometry={geo} position={pos} scale={k} renderOrder={10 + i}>
+        <meshBasicMaterial color={i === 0 ? '#FFFBEF' : '#FFE9B5'} transparent opacity={opa * [0.5, 0.25, 0.14, 0.08][i]} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
+      </mesh>
+    ))}
+  </>
+);
+
+export const SosokNur3D: React.FC<{p: V3; rotY?: number; f: number; kuat?: number}> = ({p, rotY = 0, f, kuat = 1}) => {
+  const g = sosokGeo();
+  const d = 1 + Math.sin(f / 14) * 0.02;
+  return (
+    <group position={p} rotation={[0, rotY, 0]}>
+      <LapisNur geo={g.jubah} opa={kuat} />
+      <LapisNur geo={g.kepala} pos={[0, 1.58, 0]} opa={kuat} />
+      <LapisNur geo={g.sorban} pos={[0, 1.68, -0.005]} opa={kuat} />
+      <Pendar p={[0, 1.1, 0]} s={2.6 * d} opa={0.55 * kuat} warna="#FFF3D2" />
+      <Pendar p={[0, 1.0, 0]} s={5.5 * d} opa={0.25 * kuat} warna="#FFE4A8" />
+      <pointLight position={[0, 1.3, 0.4]} intensity={4 * kuat} distance={7} decay={1.6} color="#FFEBC4" />
+    </group>
+  );
+};
+
+// Nama "محمد ﷺ" dalam kaligrafi emas di depan sosok cahaya (selalu menghadap kamera).
+// Gambar ulang setelah font Amiri siap supaya huruf Arab tidak jatuh ke font cadangan.
+export const NamaNur3D: React.FC<{p: V3; lebar?: number; atas?: string; bawah?: string}> = ({p, lebar = 0.5, atas = 'محمد', bawah = 'ﷺ'}) => {
+  const teks = atas + bawah;
+  const [siap, setSiap] = React.useState(() => typeof document !== 'undefined' && document.fonts.check('700 160px Amiri', teks));
+  React.useEffect(() => {
+    if (siap) return;
+    const h = delayRender('font nama');
+    document.fonts
+      .load('700 160px Amiri', teks)
+      .then(() => setSiap(true))
+      .finally(() => continueRender(h));
+  }, [siap, teks]);
+  const tex = useMemo(() => {
+    const c = document.createElement('canvas');
+    c.width = 512;
+    c.height = 640;
+    const g = c.getContext('2d')!;
+    g.textAlign = 'center';
+    g.textBaseline = 'middle';
+    g.direction = 'rtl';
+    // dua baris: nama di atas, shalawat di bawah
+    const baris: [string, number, number][] = [
+      [atas, 200, 230],
+      [bawah, 150, 470],
+    ];
+    const gr = g.createLinearGradient(0, 80, 0, 600);
+    gr.addColorStop(0, '#FFE7A6');
+    gr.addColorStop(0.5, '#E2B04A');
+    gr.addColorStop(1, '#B07A22');
+    baris.forEach(([t, uk, y]) => {
+      g.font = `700 ${uk}px Amiri, serif`;
+      g.shadowColor = 'rgba(255,215,130,0.95)';
+      g.shadowBlur = 36;
+      g.fillStyle = '#B9852A';
+      g.fillText(t, 256, y);
+      g.shadowBlur = 0;
+      g.lineWidth = 4;
+      g.strokeStyle = 'rgba(90,55,10,0.55)';
+      g.strokeText(t, 256, y);
+      g.fillStyle = gr;
+      g.fillText(t, 256, y);
+    });
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    return t;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [siap, atas, bawah]);
+  return (
+    <sprite position={p} scale={[lebar, lebar * 1.25, 1]} renderOrder={30}>
+      <spriteMaterial map={tex} transparent depthWrite={false} depthTest={false} toneMapped={false} />
+    </sprite>
+  );
+};
+

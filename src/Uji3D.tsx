@@ -11,7 +11,7 @@ import {Lantai, Manusia, Masjid3D, Ruang3D, Rumah3D, V3, ease, mix, mixV, sm} fr
 
 // UJI 3D — hadist 40 (teks dan suara lama). Tokoh 3D berkerangka, kamera sinematik yang tenang (tanpa zoom ekstrem), transisi balik halaman kitab.
 
-const Cam: React.FC<{pos: V3; look: V3; fov: number}> = ({pos, look, fov}) => {
+export const Cam: React.FC<{pos: V3; look: V3; fov: number}> = ({pos, look, fov}) => {
   const {camera, scene, gl} = useThree();
   // pencahayaan lingkungan (IBL): logam, kaca, dan air memantulkan sekitar
   const hdr = useHDRI('goegap');
@@ -30,13 +30,13 @@ const Cam: React.FC<{pos: V3; look: V3; fov: number}> = ({pos, look, fov}) => {
   return null;
 };
 
-const angLerp = (a: number, b: number, t: number) => {
+export const angLerp = (a: number, b: number, t: number) => {
   const d = ((((b - a + Math.PI) % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI)) - Math.PI;
   return a + d * t;
 };
-const lw = (x: number, z: number, rot: number, l: V3): V3 => [x + l[0] * Math.cos(rot) + l[2] * Math.sin(rot), l[1], z - l[0] * Math.sin(rot) + l[2] * Math.cos(rot)];
+export const lw = (x: number, z: number, rot: number, l: V3): V3 => [x + l[0] * Math.cos(rot) + l[2] * Math.sin(rot), l[1], z - l[0] * Math.sin(rot) + l[2] * Math.cos(rot)];
 
-const buatJalur = (pts: [number, number][]) => {
+export const buatJalur = (pts: [number, number][]) => {
   const c = new THREE.CatmullRomCurve3(pts.map(([x, z]) => new THREE.Vector3(x, 0, z)), false, 'centripetal');
   const len = c.getLength();
   return {
@@ -50,9 +50,9 @@ const buatJalur = (pts: [number, number][]) => {
   };
 };
 
-const SapuL: React.FC<{a: number; b: number; children: React.ReactNode}> = ({a, b, children}) => <Sapu a={a} b={b} f={useCurrentFrame()}>{children}</Sapu>;
+export const SapuL: React.FC<{a: number; b: number; children: React.ReactNode}> = ({a, b, children}) => <Sapu a={a} b={b} f={useCurrentFrame()}>{children}</Sapu>;
 
-const STEP = 0.52;
+export const STEP = 0.52;
 const PTUKAR: V3 = [-0.5, 1.12, 0.0];
 const P2: V3 = [0.25, 1.12, 0.2];
 
@@ -64,7 +64,7 @@ const jT1 = buatJalur([[-6, -6.5], [6, -6.2]]);
 const jT2 = buatJalur([[7, -8.5], [-5, -8.2]]);
 
 // gerak berjalan dengan percepatan dan perlambatan: langkah kaki mengikuti jarak, sehingga kaki tidak meluncur
-const gerak = (t: number, t0: number, len: number, v: number, R = 10) => {
+export const gerak = (t: number, t0: number, len: number, v: number, R = 10) => {
   const T = len / v + R;
   const u = t - t0;
   if (u <= 0) return {d: 0, j: 0, T};
@@ -78,9 +78,9 @@ const gerak = (t: number, t0: number, len: number, v: number, R = 10) => {
 };
 const angDiff = (a: number, b: number) => ((((a - b + Math.PI) % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI)) - Math.PI;
 const hd = (x: number, z: number, r: number, tx: number, tz: number) => Math.max(-1.1, Math.min(1.1, angDiff(Math.atan2(tx - x, tz - z), r)));
-const eS = (tg: number, a: number, b: number) => ease(sm(tg, a, b));
+export const eS = (tg: number, a: number, b: number) => ease(sm(tg, a, b));
 
-const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> = ({tg, jamaah = true, bayangLebar = 14}) => {
+export const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number; kisah?: boolean; lapang?: boolean; children?: React.ReactNode}> = ({tg, jamaah = true, bayangLebar = 14, kisah = true, lapang = false, children}) => {
   const f = tg;
   // ---- Yazid (ayah): datang, menyerahkan kantong, pulang
   const gA = gerak(tg, -12, jY1.len, 0.047);
@@ -222,7 +222,7 @@ const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> 
       <Palem3D p={[10, 0, -9]} f={f} seed={5} s={1.2} />
       <Lentera3D p={[-2.6, 0, -2.6]} f={f} />
       <Lentera3D p={[3.4, 0, -5.2]} f={f} />
-      <AirMancur3D p={[2.4, 0, -6.4]} f={f} />
+      {!lapang && <AirMancur3D p={[2.4, 0, -6.4]} f={f} />}
       <Kambing3D p={[-5.6 + Math.sin(f / 55) * 0.4, 0, 4.4]} rotY={0.9} f={f} seed={1} />
       <Kambing3D p={[-3.9, 0, 5.2 + Math.sin(f / 61) * 0.3]} rotY={-0.4} f={f} seed={2} warna="#7A5A3E" belang="#2E241D" />
       <Kambing3D p={[-6.9, 0, 3.6]} rotY={2.2} f={f} seed={3} warna="#3A302A" belang="#EDE3D0" />
@@ -233,9 +233,9 @@ const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> 
       <Bangku3D p={[4.2, 0, -2.4]} rotY={-0.5} />
       <Guci3D p={[-1.2, 0, -4.2]} s={1.1} />
       <Guci3D p={[-0.8, 0, -4.4]} s={0.8} warna="#8F5B38" />
-      <Guci3D p={[3.0, 0, -7.4]} s={1.2} warna="#B27A48" />
+      {!lapang && <Guci3D p={[3.0, 0, -7.4]} s={1.2} warna="#B27A48" />}
       <Keranjang3D p={[-3.5, 0, -2.2]} />
-      <Keranjang3D p={[2.0, 0, -4.4]} />
+      {!lapang && <Keranjang3D p={[2.0, 0, -4.4]} />}
       <Tenda3D p={[-2.0, 2.5, -8.8]} w={4} d={2.4} f={f} />
       <Sebar n={60} x={[-12, 10]} z={[-9, 6]} seed={5} jenis="batu" />
       <Sebar n={45} x={[-12, 10]} z={[-9, 6]} seed={8} jenis="rumput" />
@@ -243,6 +243,7 @@ const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> 
       <BerkasCahaya p={[3, 4, -2]} rot={[0.1, -0.5, 0.45]} w={3} h={9} opa={0.14} />
       <BerkasCahaya p={[-2, 4, -4]} rot={[0.1, -0.5, 0.45]} w={2.2} h={9} opa={0.1} />
 
+      {kisah && <>
       <Manusia x={t1.x} z={t1.z} rotY={t1.rot} f={f} fase={(Math.PI * tg * 0.04) / STEP} jalan={1} gamis="#7B6A52" jenggot />
       <Manusia x={t2.x} z={t2.z} rotY={t2.rot} f={f} fase={(Math.PI * tg * 0.038) / STEP} jalan={1} gamis="#6C7F7A" sorban={false} />
       {walkers.map((w) =>
@@ -251,22 +252,24 @@ const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> 
         ) : null,
       )}
 
-      {!yDalam && <Manusia x={yx} z={yz} rotY={yr} f={f} fase={yFase} jalan={yJalan} gamis="#7A5C42" tangan={{kanan: tanganY}} toleh={kepalaY} tunduk={tundukY} />}
+      {!yDalam && <Manusia x={yx} z={yz} rotY={yr} f={f} fase={yFase} jalan={yJalan} gamis="#7A5C42" jenggot tangan={{kanan: tanganY}} toleh={kepalaY} tunduk={tundukY} />}
       <Manusia x={lx} z={lz} rotY={lr} f={f} gamis="#8A7448" kain="#E4D7BC" jenggot tangan={{kanan: tanganL}} toleh={kepalaL} tunduk={tundukL} />
       {mTampak && <Manusia x={mx} z={mz} rotY={mr} f={f} fase={mFase} jalan={mJalan} gamis="#3F7C7C" kain="#D8CDB8" sorban={false} tangan={{kanan: tKananM, kiri: tKiriM}} tunduk={tundukM} />}
       {bagTampak && !(tg >= 100 && tg < 101) && <Kantong3D p={bag} f={f} />}
+      </>}
+      {children}
     </>
   );
 };
 
-const Kanvas: React.FC<{children: React.ReactNode; pos: V3; look: V3; fov: number}> = ({children, pos, look, fov}) => (
+export const Kanvas: React.FC<{children: React.ReactNode; pos: V3; look: V3; fov: number}> = ({children, pos, look, fov}) => (
   <ThreeCanvas width={1080} height={1920} shadows="soft" camera={{position: pos, fov, near: 0.1, far: 300}} gl={{antialias: true}}>
     <Cam pos={pos} look={look} fov={fov} />
     {children}
   </ThreeCanvas>
 );
 
-const Adegan1: React.FC = () => {
+export const Adegan1: React.FC = () => {
   const f = Math.min(useCurrentFrame(), 100);
   const t = ease(sm(f, 0, 100));
   return (
@@ -276,7 +279,7 @@ const Adegan1: React.FC = () => {
   );
 };
 
-const Adegan2: React.FC<{offset: number}> = ({offset}) => {
+export const Adegan2: React.FC<{offset: number}> = ({offset}) => {
   const tg = Math.max(101, useCurrentFrame() + offset);
   const t = ease(sm(tg, 101, 224));
   return (
@@ -286,7 +289,7 @@ const Adegan2: React.FC<{offset: number}> = ({offset}) => {
   );
 };
 
-const Burung: React.FC<{offset: number}> = ({offset}) => {
+export const Burung: React.FC<{offset: number}> = ({offset}) => {
   const tg = useCurrentFrame() + offset;
   const t = ease(sm(tg, 218, 310));
   return (
@@ -296,7 +299,7 @@ const Burung: React.FC<{offset: number}> = ({offset}) => {
   );
 };
 
-const Interior: React.FC = () => {
+export const Interior: React.FC = () => {
   const g = useCurrentFrame();
   const t = ease(sm(g, 0, 108));
   const wc = ease(sm(g, 70, 108));
