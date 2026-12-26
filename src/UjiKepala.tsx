@@ -15,7 +15,7 @@ const Cam: React.FC<{pos: [number, number, number]; look: [number, number, numbe
   camera.updateProjectionMatrix();
   return null;
 };
-export const UjiKepala: React.FC<{peci?: boolean}> = ({peci = false}) => {
+export const UjiKepala: React.FC<{peci?: boolean; wajah?: boolean}> = ({peci = false, wajah = false}) => {
   const phSiap = usePramuatPH();
   const f = useCurrentFrame();
   const sudut = [0, 0.75, 1.57, 3.14][f % 4];
@@ -28,7 +28,7 @@ export const UjiKepala: React.FC<{peci?: boolean}> = ({peci = false}) => {
         <ambientLight intensity={0.45} />
         <hemisphereLight args={['#FFF3E0', '#8A6A4A', 0.6]} />
         <directionalLight position={[2.5, 4, 3]} intensity={2.4} castShadow />
-        <Manusia x={0} z={0} rotY={0} f={0} gamis={peci ? '#3F7C7C' : '#7A5C42'} kain="#EDE2CA" sorban={!peci} jenggot={!peci} />
+        <Manusia x={0} z={0} rotY={0} f={0} gamis={peci ? '#3F7C7C' : '#7A5C42'} kain="#EDE2CA" sorban={!peci} jenggot={!peci || wajah} wajah={wajah} />
       </ThreeCanvas>
     </AbsoluteFill>
   );

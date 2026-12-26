@@ -1,0 +1,324 @@
+import React from 'react';
+import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
+import {BerkasCahaya, Debu, Pendar, Sebar} from './Detail3D';
+import {Lentera3D, NamaNur3D, Palem3D, SosokNur3D} from './Objek3D';
+import {usePramuatPH} from './PolyHaven';
+import {HadistShorts} from './HadistShorts';
+import {Lantai, Manusia, V3, ease, isyaratKepala, mix, mixV, sm} from './Dunia3D';
+import {DuniaLuar, Kanvas, SapuL, STEP, buatJalur, gerak, lw} from './Uji3D';
+
+// VIDEO 44 VERSI 3D (Riyadus no. 9, "dua muslim bertemu dengan pedangnya").
+// Teks, kartu, dan suara diambil utuh dari HadistShorts (hadist.json, index 43). Yang diganti hanya latar.
+// Adab: tidak ada adegan berkelahi atau membunuh. Pedang tetap di sarungnya; ketegangan cukup dari sikap tubuh.
+
+export const DURASI_3D_44 = 1535; // 51.17 detik
+
+type Kam = {a: V3; b: V3; la: V3; lb: V3; fov?: number; udara?: boolean};
+const kamera = (k: Kam, f: number, lama: number): {pos: V3; look: V3; fov: number} => {
+  const t = ease(sm(f, 0, lama));
+  return {pos: mixV(k.a, k.b, t), look: mixV(k.la, k.lb, t), fov: k.fov ?? 34};
+};
+
+/* ---------- pedang bersarung di pinggang kiri ---------- */
+// letak gagang (titik pelindung tangan) di badan tokoh: x + = kiri tokoh, z + = depan
+const PINGGANG: V3 = [0.235, 0.97, 0.1];
+const MIRING = 1.02; // ujung sarung condong ke belakang
+// titik genggam di gagang (untuk tangan kanan), dalam koordinat badan
+const GENGGAM: V3 = [PINGGANG[0], PINGGANG[1] + 0.075 * Math.cos(MIRING), PINGGANG[2] + 0.075 * Math.sin(MIRING)];
+
+const Pedang3D: React.FC<{x: number; z: number; rot: number}> = ({x, z, rot}) => {
+  const kulit = <meshStandardMaterial color="#3A2416" roughness={0.62} />;
+  const emas = <meshStandardMaterial color="#B98F45" metalness={0.85} roughness={0.32} />;
+  const besi = <meshStandardMaterial color="#5B534C" metalness={0.8} roughness={0.4} />;
+  return (
+    <group position={[x, 0, z]} rotation={[0, rot, 0]}>
+      <group position={PINGGANG}>
+        <group rotation={[0, 0, 0.1]}>
+          <group rotation={[MIRING, 0, 0]}>
+            {/* sarung kulit */}
+            <mesh position={[0, -0.36, 0]} castShadow>
+              <boxGeometry args={[0.045, 0.68, 0.02]} />
+              {kulit}
+            </mesh>
+            <mesh position={[0, -0.71, 0]} castShadow>
+              <boxGeometry args={[0.05, 0.05, 0.026]} />
+              {emas}
+            </mesh>
+            <mesh position={[0, -0.04, 0]} castShadow>
+              <boxGeometry args={[0.052, 0.04, 0.026]} />
+              {emas}
+            </mesh>
+            {/* pelindung tangan */}
+            <mesh position={[0, 0.0, 0]} castShadow>
+              <boxGeometry args={[0.15, 0.018, 0.03]} />
+              {besi}
+            </mesh>
+            {/* gagang dan pangkal */}
+            <mesh position={[0, 0.075, 0]} castShadow>
+              <cylinderGeometry args={[0.014, 0.016, 0.13, 10]} />
+              {kulit}
+            </mesh>
+            <mesh position={[0, 0.148, 0]} castShadow>
+              <sphereGeometry args={[0.022, 12, 10]} />
+              {emas}
+            </mesh>
+          </group>
+        </group>
+      </group>
+    </group>
+  );
+};
+
+/* ---------- padang terbuka: senja, malam, atau pagi ---------- */
+type Waktu = 'senja' | 'malam' | 'pagi';
+const LANGIT: Record<Waktu, {bg: string; kabut: [number, number]; atas: string; bawah: string; hemi: number; mat: string; matI: number; matP: V3}> = {
+  senja: {bg: '#E7A974', kabut: [18, 70], atas: '#F2C196', bawah: '#7A4A2C', hemi: 1.15, mat: '#FFB577', matI: 2.6, matP: [-9, 5, -10]},
+  malam: {bg: '#141B2C', kabut: [12, 55], atas: '#4A5F86', bawah: '#1B1712', hemi: 0.55, mat: '#A9BFE6', matI: 1.0, matP: [6, 9, -6]},
+  pagi: {bg: '#F1DDB8', kabut: [24, 90], atas: '#D6E4F0', bawah: '#E0C395', hemi: 1.45, mat: '#FFE6B8', matI: 2.9, matP: [7, 10, 6]},
+};
+
+const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; children?: React.ReactNode}> = ({f, waktu, udara, children}) => {
+  const L = LANGIT[waktu];
+  const kabut: [number, number] = udara ? [L.kabut[0] + 22, L.kabut[1] + 50] : L.kabut;
+  return (
+    <>
+      <color attach="background" args={[L.bg]} />
+      <fog attach="fog" args={[L.bg, kabut[0], kabut[1]]} />
+      <hemisphereLight args={[L.atas, L.bawah, L.hemi]} />
+      <directionalLight position={L.matP} intensity={L.matI} color={L.mat} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-9} shadow-camera-right={9} shadow-camera-top={9} shadow-camera-bottom={-9} shadow-camera-near={1} shadow-camera-far={60} shadow-bias={-0.0004} />
+      <Lantai ukuran={120} />
+      {/* bukit pasir di kejauhan */}
+      {[[-14, -26, 9, 2.2], [3, -30, 12, 2.8], [18, -24, 8, 1.8], [-24, -14, 7, 1.6], [24, -10, 8, 2]].map(([x, z, r, h], i) => (
+        <mesh key={i} position={[x, 0, z]} scale={[r, h, r * 0.7]} receiveShadow>
+          <sphereGeometry args={[1, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2]} />
+          <meshStandardMaterial color={waktu === 'malam' ? '#5D5345' : '#D9B27E'} roughness={1} />
+        </mesh>
+      ))}
+      <Palem3D p={[-6.5, 0, -7]} f={f} seed={1} s={1.15} />
+      <Palem3D p={[7.5, 0, -8.5]} f={f} seed={2} s={1.25} />
+      <Palem3D p={[-9, 0, 3]} f={f} seed={3} s={1.05} />
+      <Sebar n={70} x={[-14, 14]} z={[-14, 8]} seed={11} jenis="batu" />
+      <Sebar n={40} x={[-14, 14]} z={[-14, 8]} seed={12} jenis="rumput" />
+      {waktu === 'malam' ? (
+        <>
+          <Pendar p={[9, 14, -30]} s={5} opa={0.9} warna="#E8EEFF" />
+          <Pendar p={[9, 14, -30]} s={16} opa={0.18} warna="#9FB4E0" />
+          <Lentera3D p={[-2.3, 0, -1.6]} f={f} />
+          <Debu f={f} pusat={[0, 0.8, 0]} sebar={[8, 2, 6]} n={40} warna="#C9D4F0" />
+        </>
+      ) : (
+        <>
+          <Debu f={f} pusat={[0, 0.6, 0]} sebar={[12, 3, 8]} />
+          <BerkasCahaya p={[-3, 4, -3]} rot={[0.1, 0.5, -0.45]} w={3} h={9} opa={0.1} />
+        </>
+      )}
+      {children}
+    </>
+  );
+};
+
+/* ---------- tokoh bersenjata (pedang di pinggang) ---------- */
+type Tokoh = {x: number; z: number; rot: number; gamis: string; kain?: string; sorban?: boolean; jenggot?: boolean; pegang?: number; tunduk?: number; toleh?: number; fase?: number; jalan?: number; kanan?: V3 | null; kiri?: V3 | null};
+const Bersenjata: React.FC<{t: Tokoh; f: number}> = ({t, f}) => {
+  // pegang 0..1: tangan kanan berpindah dari sisi badan ke gagang pedang
+  const sisi = lw(t.x, t.z, t.rot, [-0.17, 0.86, 0.07]);
+  const gagang = lw(t.x, t.z, t.rot, GENGGAM);
+  const kanan = t.kanan !== undefined ? t.kanan : (t.pegang ?? 0) > 0 ? mixV(sisi, gagang, ease(t.pegang ?? 0)) : null;
+  return (
+    <>
+      <Manusia x={t.x} z={t.z} rotY={t.rot} f={f} fase={t.fase} jalan={t.jalan} gamis={t.gamis} kain={t.kain} sorban={t.sorban} jenggot={t.jenggot} tunduk={t.tunduk} toleh={t.toleh} tangan={{kanan, kiri: t.kiri}} wajah />
+      <Pedang3D x={t.x} z={t.z} rot={t.rot} />
+    </>
+  );
+};
+
+// arah menghadap: rot 0 = menghadap +z
+const HADAP_KANAN = Math.PI / 2; // menghadap +x
+const HADAP_KIRI = -Math.PI / 2; // menghadap -x
+
+/* ---------- 1. pembuka: dua kelompok berhadapan di padang senja ---------- */
+const KELOMPOK_A = [
+  {x: -2.6, z: 0, gamis: '#7A5C42', jenggot: true},
+  {x: -3.5, z: -1.0, gamis: '#8A7448', sorban: false},
+  {x: -3.6, z: 0.9, gamis: '#6B4E36', jenggot: true},
+];
+const KELOMPOK_B = [
+  {x: 2.6, z: 0, gamis: '#3F6A7C', jenggot: true},
+  {x: 3.5, z: 0.95, gamis: '#4F6E5C', sorban: false},
+  {x: 3.6, z: -0.9, gamis: '#5B5F7A', jenggot: true},
+];
+const DuaKelompok: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, mulai}) => {
+  const f = useCurrentFrame();
+  const g = f + mulai;
+  const c = kamera(k, f, lama);
+  const pegang = sm(g, 30, 70);
+  return (
+    <Kanvas pos={c.pos} look={c.look} fov={c.fov} blur={k.udara ? 1 : 3}>
+      <Padang f={g} waktu="senja" udara={k.udara}>
+        {KELOMPOK_A.map((p, i) => (
+          <Bersenjata key={`a${i}`} f={g + i * 23} t={{...p, rot: HADAP_KANAN, pegang: i === 0 ? pegang : 0}} />
+        ))}
+        {KELOMPOK_B.map((p, i) => (
+          <Bersenjata key={`b${i}`} f={g + 40 + i * 17} t={{...p, rot: HADAP_KIRI, pegang: i === 0 ? pegang : 0}} />
+        ))}
+      </Padang>
+    </Kanvas>
+  );
+};
+
+/* ---------- 2. sabda: dua orang berhadapan di malam hari, tangan di gagang ---------- */
+const DuaMalam: React.FC<{k: Kam; lama: number; mulai: number; fokus?: number}> = ({k, lama, mulai, fokus}) => {
+  const f = useCurrentFrame();
+  const g = f + mulai;
+  const c = kamera(k, f, lama);
+  const pegang = sm(g, 20, 60);
+  return (
+    <Kanvas pos={c.pos} look={c.look} fov={c.fov} fokus={fokus}>
+      <Padang f={g} waktu="malam">
+        <Bersenjata f={g} t={{x: -0.9, z: 0, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, pegang}} />
+        <Bersenjata f={g + 60} t={{x: 0.9, z: 0, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, pegang}} />
+      </Padang>
+    </Kanvas>
+  );
+};
+
+/* ---------- 3. Abu Bakrah bertanya kepada Rasulullah ﷺ di depan masjid ---------- */
+const Bertanya: React.FC<{k: Kam; lama: number}> = ({k, lama}) => {
+  const f = useCurrentFrame();
+  const c = kamera(k, f, lama);
+  // tangan kanan sedikit terangkat saat bertanya, kepala memiring
+  const x = 1.75, z = -10.2, rot = Math.PI;
+  const sisi = lw(x, z, rot, [-0.17, 0.86, 0.07]);
+  const tanya = lw(x, z, rot, [-0.16, 1.08, 0.3]);
+  const angkat = ease(sm(f, 20, 45)) - ease(sm(f, 120, 150));
+  return (
+    <Kanvas pos={c.pos} look={c.look} fov={c.fov}>
+      <DuniaLuar tg={f + 400} kisah={false} lapang bayangLebar={12}>
+        <SosokNur3D p={[2, 0, -11.55]} f={f} kuat={0.95} />
+        <NamaNur3D p={[2, 1.2, -11.55]} lebar={0.3} />
+        <Pendar p={[2, 2.0, -12.2]} s={9} opa={0.2} warna="#FFE7B0" />
+        <Manusia x={x} z={z} rotY={rot} f={f} gamis="#6E5A44" jenggot wajah tangan={{kanan: angkat > 0 ? mixV(sisi, tanya, angkat) : null}} toleh={0.04 * angkat} tunduk={0.04 + 0.03 * Math.sin(f / 20) * angkat} />
+      </DuniaLuar>
+    </Kanvas>
+  );
+};
+
+/* ---------- 4. niat yang tersembunyi: satu orang sendirian, menggenggam gagang ---------- */
+const NiatTersembunyi: React.FC<{k: Kam; lama: number}> = ({k, lama}) => {
+  const f = useCurrentFrame();
+  const c = kamera(k, f, lama);
+  const pegang = 0.35 + 0.65 * sm(f, 10, 50);
+  return (
+    <Kanvas pos={c.pos} look={c.look} fov={c.fov}>
+      <Padang f={f} waktu="malam">
+        <Bersenjata f={f} t={{x: 0, z: 0, rot: 0.35, gamis: '#3F6A7C', jenggot: true, pegang, tunduk: 0.12 * ease(sm(f, 30, 90))}} />
+        {/* bara merah redup di dada: niat buruk yang disimpan */}
+        <Pendar p={lw(0, 0, 0.35, [0.02, 1.22, 0.16])} s={0.5 + 0.1 * Math.sin(f / 9)} opa={0.35 * ease(sm(f, 40, 100))} warna="#C2412B" />
+      </Padang>
+    </Kanvas>
+  );
+};
+
+/* ---------- 5. berdamai: dua saudara saling mendekat dan berjabat tangan ---------- */
+const jA = buatJalur([[-1.45, 0.0], [-0.9, 0.02], [-0.4, 0.0]]);
+const jB = buatJalur([[1.45, 0.0], [0.9, -0.02], [0.4, 0.0]]);
+const JABAT0 = 120; // frame (sejak adegan mulai) tangan mulai terulur
+const Berdamai: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, mulai}) => {
+  const f = useCurrentFrame();
+  const g = f + mulai;
+  const c = kamera(k, f, lama);
+  const gA = gerak(g, 10, jA.len, 0.02);
+  const gB = gerak(g, 16, jB.len, 0.02);
+  const pA = jA.at(gA.d);
+  const pB = jB.at(gB.d);
+  // tangan kanan bertemu di tengah, sedikit di depan dada
+  const temu: V3 = [mix(pA.x, pB.x, 0.5), 1.0, 0.03];
+  const uluran = ease(sm(g, JABAT0, JABAT0 + 25));
+  const goyang = uluran * Math.sin(Math.max(0, g - JABAT0 - 25) / 6) * 0.025 * (1 - sm(g, JABAT0 + 60, JABAT0 + 80));
+  const tA = mixV(lw(pA.x, pA.z, HADAP_KANAN, [-0.17, 0.86, 0.07]), [temu[0] - 0.035, temu[1] + goyang, 0], uluran);
+  const tB = mixV(lw(pB.x, pB.z, HADAP_KIRI, [-0.17, 0.86, 0.07]), [temu[0] + 0.035, temu[1] + goyang, 0], uluran);
+  // tangan kiri menyentuh lengan saudaranya setelah berjabat
+  const peluk = ease(sm(g, JABAT0 + 45, JABAT0 + 75));
+  const kiriA = peluk > 0 ? mixV(lw(pA.x, pA.z, HADAP_KANAN, [0.17, 0.86, 0.07]), lw(pB.x, pB.z, HADAP_KIRI, [-0.2, 1.18, 0.02]), peluk * 0.85) : null;
+  const angguk = isyaratKepala('angguk', g - (JABAT0 + 30));
+  return (
+    <Kanvas pos={c.pos} look={c.look} fov={c.fov} blur={k.udara ? 1 : 3}>
+      <Padang f={g} waktu="pagi" udara={k.udara}>
+        <Bersenjata f={g} t={{x: pA.x, z: pA.z, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, fase: (Math.PI * gA.d) / STEP, jalan: gA.j, kanan: uluran > 0 ? tA : null, kiri: kiriA, tunduk: angguk.tunduk, toleh: angguk.toleh}} />
+        <Bersenjata f={g + 60} t={{x: pB.x, z: pB.z, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, fase: (Math.PI * gB.d) / STEP, jalan: gB.j, kanan: uluran > 0 ? tB : null, tunduk: angguk.tunduk * 0.8, toleh: -angguk.toleh * 0.8}} />
+        {/* saudara ketiga yang mendamaikan, berdiri di belakang */}
+        <Manusia x={0.1} z={-1.5} rotY={0} f={g + 30} gamis="#8A7448" kain="#E4D7BC" jenggot wajah toleh={0.15 * Math.sin(g / 70)} />
+      </Padang>
+    </Kanvas>
+  );
+};
+
+/* ---------- susunan gambar (frame video kisah; teks dari hadist.json) ---------- */
+type Shot = {dari: number; sampai: number; isi: (lama: number) => React.ReactNode; redup?: boolean};
+const SHOT: Shot[] = [
+  // 0–5,58 dtk: pembuka — dari balik bahu kelompok kiri (rendah), lalu gambar udara isometrik
+  {dari: 0, sampai: 100, isi: (l) => <DuaKelompok lama={l} mulai={0} k={{a: [-6.2, 0.6, 2.9], b: [-5.6, 0.66, 2.6], la: [2.8, 1.2, -0.3], lb: [2.8, 1.15, -0.3]}} />},
+  {dari: 100, sampai: 167, isi: (l) => <DuaKelompok lama={l} mulai={92} k={{udara: true, fov: 20, a: [-15, 15, 2.4], b: [-14.4, 14.2, 4.2], la: [0, 0.6, 0], lb: [0, 0.6, 0]}} />},
+  // 5,58–25,2 dtk: sabda di malam hari (mundur, lalu dekat ke tangan di gagang)
+  {dari: 167, sampai: 543, redup: true, isi: (l) => <DuaMalam lama={l} mulai={0} k={{a: [-2.2, 1.45, 4.4], b: [-2.9, 1.65, 5.8], la: [0, 1.75, 0], lb: [0, 1.7, 0]}} />},
+  {dari: 543, sampai: 756, redup: true, isi: (l) => <DuaMalam lama={l} mulai={376} k={{a: [2.4, 1.6, 0.62], b: [2.15, 1.56, 0.5], la: [-0.9, 1.75, 0], lb: [-0.9, 1.72, 0]}} />},
+  // 25,2–30,64 dtk: Abu Bakrah bertanya (dari samping)
+  {dari: 756, sampai: 919, redup: true, isi: (l) => <Bertanya lama={l} k={{a: [5.6, 1.7, -7.5], b: [5.2, 1.7, -7.2], la: [1.9, 1.35, -10.9], lb: [1.9, 1.35, -10.9]}} />},
+  // 30,64–36,08 dtk: niat tersembunyi (kamera maju pelan)
+  {dari: 919, sampai: 1082, redup: true, isi: (l) => <NiatTersembunyi lama={l} k={{a: [1.0, 1.4, 3.6], b: [0.7, 1.3, 2.4], la: [0, 1.15, 0], lb: [0, 1.15, 0]}} />},
+  // 36,08–45,2 dtk: pelajaran — berdamai (geser, rendah, memutar)
+  {dari: 1082, sampai: 1189, redup: true, isi: (l) => <Berdamai lama={l} mulai={0} k={{a: [-3.4, 1.6, 5.0], b: [-1.6, 1.6, 5.6], la: [0, 1.75, 0], lb: [0, 1.75, 0]}} />},
+  {dari: 1189, sampai: 1260, redup: true, isi: (l) => <Berdamai lama={l} mulai={107} k={{a: [0.9, 0.8, 3.3], b: [0.8, 0.85, 3.0], la: [0, 1.6, 0], lb: [0, 1.6, 0]}} />},
+  {dari: 1260, sampai: 1356, redup: true, isi: (l) => <Berdamai lama={l} mulai={178} k={{a: [2.6, 1.45, 2.6], b: [1.6, 1.45, 3.2], la: [0, 1.7, 0], lb: [0, 1.7, 0]}} />},
+  // 45,2 dtk–akhir: penutup — gambar udara isometrik, naik pelan
+  {dari: 1356, sampai: DURASI_3D_44, redup: true, isi: (l) => <Berdamai lama={l} mulai={274} k={{udara: true, fov: 16, a: [-12, 12.5, 10], b: [-12.6, 14, 9.2], la: [0, 0.7, 0], lb: [0, 0.6, 0]}} />},
+];
+
+const Redup: React.FC = () => <AbsoluteFill style={{background: '#1A140F', opacity: 0.35}} />;
+
+const AWAL = 8;
+const SAPU = 14;
+const Lapis: React.FC<{dari: number; sampai: number; akhir: boolean; children: React.ReactNode; redup?: boolean}> = ({dari, sampai, akhir, children, redup}) => {
+  const mulai = Math.max(0, dari - AWAL);
+  const g = 4;
+  const lama = sampai - mulai + (akhir ? 0 : SAPU - g);
+  const isi = (
+    <AbsoluteFill>
+      {children}
+      {redup && <Redup />}
+    </AbsoluteFill>
+  );
+  return (
+    <Sequence from={mulai} durationInFrames={lama} layout="none">
+      {akhir ? isi : <SapuL a={sampai - mulai - g} b={sampai - mulai - g + SAPU}>{isi}</SapuL>}
+    </Sequence>
+  );
+};
+
+export const Latar3D44: React.FC = () => (
+  <AbsoluteFill style={{background: '#1a100a'}}>
+    <AbsoluteFill style={{filter: 'saturate(1.06) contrast(1.05)'}}>
+      {[...SHOT].reverse().map((s, i) => {
+        const mulai = Math.max(0, s.dari - AWAL);
+        return (
+          <Lapis key={s.dari} dari={s.dari} sampai={s.sampai} akhir={i === 0} redup={s.redup}>
+            {s.isi(s.sampai - mulai)}
+          </Lapis>
+        );
+      })}
+    </AbsoluteFill>
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(255,214,150,0.10) 0%, rgba(255,255,255,0) 45%, rgba(40,20,0,0.10) 100%)', mixBlendMode: 'soft-light'}} />
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(20,8,0,0.4) 100%)'}} />
+  </AbsoluteFill>
+);
+
+export const Hadist3D44: React.FC = () => {
+  const siap = usePramuatPH();
+  if (!siap) return <AbsoluteFill style={{background: '#1a100a'}} />;
+  return (
+    <AbsoluteFill>
+      <Latar3D44 />
+      <HadistShorts index={43} tanpaLatar />
+    </AbsoluteFill>
+  );
+};
