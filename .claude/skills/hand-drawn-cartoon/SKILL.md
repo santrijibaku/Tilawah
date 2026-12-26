@@ -5,6 +5,8 @@ license: MIT
 compatibility: HyperFrames (Node 22+, FFmpeg) with GSAP and inline SVG. Fonts from Google Fonts.
 ---
 
+> **WAJIB:** baca dan ikuti `LOGIKA-ADEGAN.md` (kisah nyata: tokoh konsisten, pose sesuai cerita, tidak melayang, percakapan berhadapan, proporsi, bersandar pada benda nyata). Periksa gambar diam per adegan sebelum render penuh.
+
 # Hand-drawn Cartoon
 
 A small character acts out one idea on a paper stage. The lines are inked and slightly alive, as if redrawn every couple of frames. It should feel handmade, warm and funny, like a storybook page that moves.

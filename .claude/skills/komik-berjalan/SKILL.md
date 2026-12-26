@@ -3,6 +3,8 @@ name: komik-berjalan
 description: Membuat video gaya KOMIK BERJALAN (motion comic) untuk santri_langit.id dari aset lukis yang SUDAH ADA (latar-ai, lembar tokoh, peta kedalaman) supaya hemat kredit. Pakai saat diminta gaya komik, panel komik, balon kata, motion comic, atau saat ingin video baru tanpa banyak kredit gambar/video.
 ---
 
+> **WAJIB:** baca dan ikuti `LOGIKA-ADEGAN.md` (kisah nyata: tokoh konsisten, pose sesuai cerita, tidak melayang, percakapan berhadapan, proporsi, bersandar pada benda nyata). Periksa gambar diam per adegan sebelum render penuh.
+
 # Komik berjalan (motion comic) — hemat kredit
 
 Tujuan: kredit yang sudah dipakai untuk gaya lukis tidak sia-sia. Semua lukisan latar (`public/latar-ai/*.png`),

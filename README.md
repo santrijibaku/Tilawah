@@ -45,3 +45,7 @@ npm run render                # hasil: out/asbab-nuzul-2-144.mp4
 > ⚠️ Ringkasan & pelajaran di `src/data/ringkasan.ts` **perlu diperiksa** oleh ustadz/ahli sebelum dipublikasikan.
 
 Sumber data: Al-Wahidi, *Asbab al-Nuzul* (spa5k/tafsir_api), teks Arab dari api.alquran.cloud, audio dari everyayah.com.
+
+## Aturan wajib
+- `ATURAN-TOKOH.md` (adab penggambaran tokoh)
+- `LOGIKA-ADEGAN.md` (adegan harus logis & nyata seperti kejadian sebenarnya)

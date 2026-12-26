@@ -3,6 +3,8 @@ name: animated-documentary
 description: Make a cartoon documentary (true story, 3-12 min, 16:9) entirely in code with Claude - no AI video model. Capsule-head characters drawn in code, painted layered sets with parallax, text painted onto things in the world, hard cuts on narration words, ElevenLabs narrator, rendered with Remotion. Use when the user asks for an animated documentary, a cartoon history/true-story video, "a video like the Spruce Goose one", or says "use the animated documentary skill".
 ---
 
+> **WAJIB:** baca dan ikuti `LOGIKA-ADEGAN.md` (kisah nyata: tokoh konsisten, pose sesuai cerita, tidak melayang, percakapan berhadapan, proporsi, bersandar pada benda nyata). Periksa gambar diam per adegan sebelum render penuh.
+
 # Animated documentary in code
 
 You (Claude) build the whole film as code: every character, set, light, sign and camera move is drawn on a canvas each

@@ -3,6 +3,8 @@ name: kit-3d
 description: Membuat video 3D gaya santri langit (Remotion + three.js) untuk seri mana pun (Riyadus, Asbabun Nuzul, dll.). Pakai saat diminta adegan 3D, tokoh 3D tanpa wajah, gerak/animasi tokoh dan kamera, transisi sapuan cahaya, tekstur foto Poly Haven, sosok cahaya Nabi ﷺ, atau mempercepat render 3D. Kode ada di folder kit-3d/.
 ---
 
+> **WAJIB:** baca dan ikuti `LOGIKA-ADEGAN.md` (kisah nyata: tokoh konsisten, pose sesuai cerita, tidak melayang, percakapan berhadapan, proporsi, bersandar pada benda nyata). Periksa gambar diam per adegan sebelum render penuh.
+
 # Kit 3D santri langit
 
 Semua bahan ada di `kit-3d/` (lihat `kit-3d/README.md` untuk daftar file). Skill ini berisi aturan dan cara kerja yang sudah diuji di video Riyadus no. 40.

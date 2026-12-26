@@ -1,0 +1,53 @@
+# Logika Adegan — Wajib untuk Semua Video
+
+Kisah-kisah ini **cerita nyata**. Setiap adegan harus tergambar **logis dan masuk akal seperti kejadian sebenarnya**.
+Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 Des 2026, kisah 2:187).
+
+## 1. Tokoh konsisten
+- Satu tokoh = satu lembar tokoh (pakaian, ikat pinggang, sorban sama) dari awal sampai akhir.
+- **Jangan** memakai lembar jalan umum atau lembar orang lain untuk tokoh yang sudah punya lembar sendiri,
+  karena pakaiannya akan berganti seolah orang lain.
+- Posisi tokoh harus nyambung antar-adegan. Contoh: tertidur bersandar di tempayan, lalu saat istri datang ia masih
+  di tempayan itu, bukan tiba-tiba berbaring di tempat lain.
+
+## 2. Pose harus cocok dengan cerita
+- Pose tidak boleh bertentangan dengan riwayat. Contoh: tidak memanggul kurma kalau di rumah tidak ada makanan.
+- Pose tidak boleh menimbulkan salah tafsir. Contoh: menyeka keringat sambil menunduk tampak seperti menangis atau
+  menutup muka, jadi jangan dipakai untuk "pulang lalu bertanya".
+- Pakai pose secukupnya. Lebih baik 2 pose yang tepat daripada 3 pose yang janggal.
+
+## 3. Berjalan dan berpindah
+- Pose diam yang digeser tampak **melayang** (kaki tidak menapak). **Jangan dipakai.**
+- Memotong kaki lalu digerakkan (wayang) tampak **kasar**. **Jangan dipakai.**
+- Pilihan yang benar:
+  - tokoh **sudah tiba** di tempat (pose asli);
+  - tokoh **memudar** masuk atau keluar (misalnya masuk ke dalam rumah);
+  - siklus jalan asli dari lembar jalan **milik tokoh itu sendiri**, kalau ada.
+
+## 4. Percakapan
+- Dua tokoh yang bercakap harus **berhadapan** dan **arah wajahnya bertemu**.
+  - Yang lebih rendah menengadah, yang lebih tinggi (misalnya di tangga) menunduk ke arahnya.
+- Yang berbicara **bergerak**: tangan, anggukan, badan.
+  - Yang mendengar memberi **respons**: menatap, lalu menunduk sedih atau mengangguk.
+- Jangan ada tangan yang menempel ke kusen atau benda tanpa alasan. Tempatkan tokoh di ruang yang lapang.
+
+## 5. Proporsi dan kedalaman
+- Tokoh yang **lebih dekat ke kamera tampak lebih besar**.
+- Laki-laki dewasa umumnya tidak lebih pendek dari istrinya. Cek tinggi kedua tokoh di bingkai yang sama.
+- Kaki menapak di lantai atau tanah yang sesuai, tidak di atas dinding atau perabot.
+
+## 6. Hubungan dengan benda
+- Pose bersandar harus **bersandar pada benda nyata** (dinding, tempayan, tiang).
+- Pose duduk ada di lantai atau tikar, pose berlutut di dekat benda yang dipegang.
+- Benda yang dibawa sesuai cerita (periuk berasap saat membawa makanan).
+
+## 7. Keadaan tubuh dan waktu
+- Mengantuk: kepala terkulai pelan, lalu tersentak.
+  - Tertidur: napas pelan dan dalam, kepala terkulai ke bahu.
+- Waktu berlalu lama boleh memakai **timelapse**: lampu meredup, cahaya bulan bergeser.
+
+## 8. Cara memeriksa sebelum render penuh
+1. Ambil gambar diam dari setiap adegan bertokoh dan periksa poin 1–7 satu per satu.
+2. Perbesar wajah, kepala, kaki, dan sambungan gerak (cari bayangan ganda atau potongan kasar).
+3. Lihat dua adegan yang bersambung berdampingan, untuk mengecek apakah tempat dan pose nyambung.
+4. Kalau ragu, kirim gambar diam ke pemilik dulu. Jangan langsung render penuh.

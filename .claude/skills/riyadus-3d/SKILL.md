@@ -3,6 +3,8 @@ name: riyadus-3d
 description: Membuat atau memperbaiki video Riyadus Shalihin bergaya 3D (three.js di Remotion) untuk @santri_langit.id. Pakai saat diminta adegan 3D, tokoh 3D tanpa wajah, membuat 3D lebih realistis/detail, atau mempercepat render 3D.
 ---
 
+> **WAJIB:** baca dan ikuti `LOGIKA-ADEGAN.md` (kisah nyata: tokoh konsisten, pose sesuai cerita, tidak melayang, percakapan berhadapan, proporsi, bersandar pada benda nyata). Periksa gambar diam per adegan sebelum render penuh.
+
 # Video Riyadus 3D (Remotion + three.js)
 
 ## Aturan tetap (dari pemilik dan ustadz)
