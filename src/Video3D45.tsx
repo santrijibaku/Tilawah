@@ -8,6 +8,7 @@ import {HadistShorts} from './HadistShorts';
 import {Manusia, V3, ease, mix, mixV, sm} from './Dunia3D';
 import {DuniaLuar, Kanvas, SapuL, STEP, buatJalur, gerak, lw} from './Uji3D';
 import {CahayaMasjid, MasjidDalam3D, SHAF_Z} from './MasjidDalam3D';
+import {PohonGurun3D} from './Pohon3D';
 
 // VIDEO 45 VERSI 3D (Riyadus no. 10: langkah ke masjid, derajat diangkat, kesalahan dihapus, malaikat mendoakan).
 // Teks, kartu, dan suara diambil utuh dari HadistShorts (hadist.json, index 44). Yang diganti hanya latar.
@@ -111,6 +112,12 @@ const NodaLenyap: React.FC<{d: number; x: number; z: number}> = ({d, x, z}) => (
 
 const Luar: React.FC<{g: number; jamaah?: boolean; children: React.ReactNode}> = ({g, jamaah = false, children}) => (
   <DuniaLuar tg={g} kisah={false} jamaah={jamaah} lapang={false}>
+    {/* pohon dan semak gurun di awal jalan (latar saat kamera melihat ke belakang tokoh) */}
+    <PohonGurun3D p={[3.8, 0, 9.4]} f={g} jenis="akasia" seed={1} />
+    <PohonGurun3D p={[-1.9, 0, 10.2]} f={g} jenis="bidara" seed={2} rotY={1.2} />
+    <PohonGurun3D p={[-1.3, 0, 6.4]} f={g} jenis="semak" seed={3} />
+    <PohonGurun3D p={[2.1, 0, 2.6]} f={g} jenis="semak" seed={4} rotY={2} />
+    <PohonGurun3D p={[-0.8, 0, 13]} f={g} jenis="akasia" seed={5} s={1.2} />
     {children}
   </DuniaLuar>
 );
@@ -124,12 +131,12 @@ const Langkah: React.FC<{lama: number; t0: number; mulai: number; dekat?: boolea
   const maju = [Math.sin(p.rot), 0, Math.cos(p.rot)];
   const t = ease(sm(f, 0, lama));
   // kamera tetap di lorong jalan (kiri-kanan jalan penuh rumah, pohon, kolam): di depan tokoh, atau di belakangnya
-  const depan = belakang ? -mix(2.6, 2.3, t) : dekat ? mix(2.2, 1.9, t) : mix(3.4, 3.0, t);
-  const samping = belakang ? 0.55 : dekat ? 0.4 : 1.5;
-  const tinggi = belakang ? 1.65 : dekat ? 1.6 : mix(2.5, 2.2, t);
+  const depan = belakang ? -mix(2.6, 2.3, t) : dekat ? mix(2.2, 1.9, t) : mix(3.9, 3.5, t);
+  const samping = belakang ? 0.55 : dekat ? 0.4 : 0.7;
+  const tinggi = belakang ? 1.65 : dekat ? 1.6 : mix(2.25, 2.0, t);
   const pos: V3 = [p.x + kiri[0] * samping + maju[0] * depan, tinggi, p.z + kiri[2] * samping + maju[2] * depan];
   const lihat = belakang ? 4 : -0.6;
-  const look: V3 = [p.x + maju[0] * lihat, belakang ? 1.45 : dekat ? 1.45 : 0.45, p.z + maju[2] * lihat];
+  const look: V3 = [p.x + maju[0] * lihat, belakang ? 1.45 : dekat ? 1.45 : 0.8, p.z + maju[2] * lihat];
   const niat = dekat ? ease(sm(f, 10, 60)) : 0;
   const dada = lw(p.x, p.z, p.rot, [0, 1.18, 0.3]);
   return (
