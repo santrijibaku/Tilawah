@@ -76,17 +76,17 @@ const YazidDinar: React.FC<{lama: number}> = ({lama}) => {
 };
 
 /* ---------- Yazid dan Ma'n menghadap Rasulullah ﷺ (hanya cahaya, tanpa sosok) ---------- */
-const jY = buatJalur([[1.45, -3.4], [1.5, -7.0], [1.55, -10.4]]);
-const jM = buatJalur([[2.55, -3.7], [2.5, -7.2], [2.45, -10.45]]);
+export const jY = buatJalur([[1.45, -3.4], [1.5, -7.0], [1.55, -10.4]]);
+export const jMa = buatJalur([[2.55, -3.7], [2.5, -7.2], [2.45, -10.45]]);
 
 const Mengadu: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, mulai}) => {
   const f = useCurrentFrame();
   const g = f + mulai; // waktu sejak adegan sabda dimulai
   const c = kamera(k, f, lama);
   const gY = gerak(g, 0, jY.len, 0.042);
-  const gM = gerak(g, 6, jM.len, 0.042);
+  const gM = gerak(g, 6, jMa.len, 0.042);
   const pY = jY.at(gY.d);
-  const pM = jM.at(gM.d);
+  const pM = jMa.at(gM.d);
   const tunduk = 0.08 * ease(sm(g, 175, 205));
   const kiri = lw(pM.x, pM.z, pM.rot, [0.1, 1.1, 0.27]);
   const kanan = lw(pM.x, pM.z, pM.rot, [-0.1, 1.1, 0.27]);

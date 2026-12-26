@@ -145,3 +145,13 @@ Pemilik: "Lanjut buat 40 penuh"; "hook di depan, baru tokoh 3D sebagai pengantar
 - Render 4 proses: 1826 frame dalam 16 menit 25 detik. Lonjakan kecerahan hanya di frame sapuan.
 - Disambung dengan `scripts/gabung_hook.sh`: hook (0–9 detik), tokoh pengantar `pembuka-3d.mp4` (5,4 detik), lalu cerita. Hasil: `out/hadist-40-3d.mp4` (66 detik). Versi tanpa pengantar: `out/hadist-40-3d-kisah.mp4`.
 - Sosok cahaya Rasulullah ﷺ PERLU DIPERIKSA USTADZ sebelum tayang.
+
+## 3n. Uji 3D v6 — belajar dari video "5 hal yang saya ubah" (cabang `riyadus-3d`)
+Video referensi (Blender × Claude, kafe): (1) gerak dari rumus → rekaman gerak asli (Mixamo), (2) kamera diam → seperti lensa asli (latar kabur + goyang tangan), (3) warna polos → tekstur dan cahaya Poly Haven, (4) tokoh menembus kursi → ada batas, (5) suara pas momennya (langkah, cangkir, laci kasir, uang). Gambarnya tidak ditiru.
+- (2) Lensa: `DepthOfField` (@react-three/postprocessing) di `Kanvas`. Fokus pada titik yang dilihat kamera, latar dan depan yang jauh jadi kabur. Goyang tangan halus (`goyang()`): gelombang pelan 2–6 detik, beberapa milimeter, tanpa roll.
+- (3) Poly Haven sudah dipakai sejak v5.
+- (4) Cek tabrakan: `src/Tabrakan.ts` + `npx tsx scripts/cek_tabrakan.ts`. Ditemukan jamaah latar menembus kolam, lentera, guci, tiang tenda, tembok rendah, dan palem. Jalur diperbaiki: lewat lajur kosong dan celah tembok. Hasil: aman, termasuk antar tokoh.
+- (5) Suara (bukan musik): langkah kaki tepat saat kaki menapak (dihitung dari jarak tempuh per langkah 0,52 m), gemerisik kantong dan gemerincing koin saat serah terima. Suara dibuat sintetis (`scripts/buat_sfx.py`, bebas lisensi), pelan di bawah narasi.
+- (1) Mixamo butuh akun Adobe pemilik. Belum dipakai.
+- Render 4 proses: 389 frame dalam 8 menit 41 detik (±2x lebih lama karena efek lensa). Lonjakan kecerahan hanya di frame sapuan.
+- Video: arsip-uji/uji-3d-v6.mp4.

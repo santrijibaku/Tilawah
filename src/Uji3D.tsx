@@ -1,18 +1,32 @@
 import {Sapu, Tangga3D, TembokRendah3D, Kisi3D, Sebar, Debu, BerkasCahaya} from './Detail3D';
 import {AirMancur3D, Bangku3D, Guci3D, Kambing3D, Kantong3D, Keranjang3D, Lentera3D, Palem3D, Tenda3D} from './Objek3D';
 import {useHDRI, usePramuatPH} from './PolyHaven';
+import {Bunyi, Suara, bunyiLangkah, frameLangkah} from './Suara3D';
 import React, {useLayoutEffect, useMemo} from 'react';
 import {AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
+import {EffectComposer, DepthOfField} from '@react-three/postprocessing';
 import * as THREE from 'three';
 import {Akun, Subtitle, clamp, ez} from './UjiKarakter';
 import {Lantai, Manusia, Masjid3D, Ruang3D, Rumah3D, V3, ease, mix, mixV, sm} from './Dunia3D';
 
 // UJI 3D — hadist 40 (teks dan suara lama). Tokoh 3D berkerangka, kamera sinematik yang tenang (tanpa zoom ekstrem), transisi balik halaman kitab.
 
-export const Cam: React.FC<{pos: V3; look: V3; fov: number}> = ({pos, look, fov}) => {
+// goyang tangan halus: gabungan gelombang pelan (periode 2–6 detik), tanpa roll, beberapa milimeter saja
+export const goyang = (f: number, kuat = 1): {p: V3; l: V3} => {
+  const n = (a: number, b: number, c: number) => Math.sin(f / a + c) * 0.6 + Math.sin(f / b + c * 1.7) * 0.4;
+  return {
+    p: [n(53, 31, 0.3) * 0.012 * kuat, n(67, 41, 1.1) * 0.008 * kuat, n(71, 37, 2.3) * 0.006 * kuat],
+    l: [n(47, 29, 3.1) * 0.01 * kuat, n(59, 33, 0.7) * 0.007 * kuat, 0],
+  };
+};
+
+export const Cam: React.FC<{pos: V3; look: V3; fov: number; tangan?: number}> = ({pos: pos0, look: look0, fov, tangan = 1}) => {
   const {camera, scene, gl} = useThree();
+  const g = goyang(useCurrentFrame(), tangan);
+  const pos: V3 = [pos0[0] + g.p[0], pos0[1] + g.p[1], pos0[2] + g.p[2]];
+  const look: V3 = [look0[0] + g.l[0], look0[1] + g.l[1], look0[2] + g.l[2]];
   // pencahayaan lingkungan (IBL): logam, kaca, dan air memantulkan sekitar
   const hdr = useHDRI('goegap');
   const env = useMemo(() => (hdr ? new THREE.PMREMGenerator(gl).fromEquirectangular(hdr).texture : null), [gl, hdr]);
@@ -56,12 +70,20 @@ export const STEP = 0.52;
 const PTUKAR: V3 = [-0.5, 1.12, 0.0];
 const P2: V3 = [0.25, 1.12, 0.2];
 
-const jY1 = buatJalur([[-2.6, -1.2], [-1.7, -0.6], [-0.9, -0.1]]);
-const jY2 = buatJalur([[-0.9, -0.1], [-2.5, 0.8], [-5.2, 0.9]]);
-const jM = buatJalur([[0.65, 0.05], [-1.8, 1.7], [-3.8, 1.5], [-5.2, 0.9]]);
-const jM0 = buatJalur([[2.8, 0.3], [1.7, 0.15], [0.65, 0.05]]);
-const jT1 = buatJalur([[-6, -6.5], [6, -6.2]]);
-const jT2 = buatJalur([[7, -8.5], [-5, -8.2]]);
+export const jY1 = buatJalur([[-2.6, -1.2], [-1.7, -0.6], [-0.9, -0.1]]);
+export const jY2 = buatJalur([[-0.9, -0.1], [-2.5, 0.8], [-5.2, 0.9]]);
+export const jM = buatJalur([[0.65, 0.05], [-1.8, 1.7], [-3.8, 1.5], [-5.2, 0.9]]);
+export const jM0 = buatJalur([[2.8, 0.3], [1.7, 0.15], [0.65, 0.05]]);
+// jamaah latar menuju masjid: lewat lajur kosong (antara tiang tenda dan kolam, atau di kanan kolam), lalu celah tembok rendah
+export const JAMAAH = [
+  {jalur: buatJalur([[-8, -3.6], [-3.0, -6.0], [0.5, -6.2], [0.55, -9.6], [1.2, -12.2]]), v: 0.032, tunda: 0},
+  {jalur: buatJalur([[-5, -5.6], [-1.6, -5.8], [0.55, -6.4], [0.6, -9.6], [1.5, -12.2]]), v: 0.032, tunda: 60},
+  {jalur: buatJalur([[-2, -2.6], [0.4, -4.0], [0.55, -6.4], [0.6, -9.6], [1.8, -12.2]]), v: 0.03, tunda: 150},
+  {jalur: buatJalur([[2.8, -1.4], [3.0, -3.0], [3.9, -4.4], [4.45, -6.4], [4.4, -9.6], [3.0, -12.2]]), v: 0.032, tunda: 0},
+  {jalur: buatJalur([[7, -6.0], [5.2, -6.6], [4.5, -7.6], [4.45, -9.6], [2.7, -12.2]]), v: 0.03, tunda: 150},
+];
+export const jT1 = buatJalur([[-6, -6.5], [-2.5, -6.1], [0.5, -6.6], [0.6, -9.6], [2.2, -12.4]]);
+export const jT2 = buatJalur([[7, -8.5], [-5, -8.2]]);
 
 // gerak berjalan dengan percepatan dan perlambatan: langkah kaki mengikuti jarak, sehingga kaki tidak meluncur
 export const gerak = (t: number, t0: number, len: number, v: number, R = 10) => {
@@ -182,10 +204,9 @@ export const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: nu
   const t1 = jT1.at(tg * 0.04);
   const t2 = jT2.at(tg * 0.038);
   const walkers = jamaah
-    ? Array.from({length: 6}, (_, k) => {
-        const jp = buatJalur([[-8 + k * 3, -3.2 - (k % 3) * 1.4], [2 + ((k % 3) - 1) * 0.9, -12.2]]);
-        const d = Math.max(0, tg * (0.028 + (k % 3) * 0.004) - k * 0.4);
-        return {k, p: jp.at(d), d, len: jp.len};
+    ? JAMAAH.map((j, k) => {
+        const d = Math.max(0, (tg - j.tunda) * j.v);
+        return {k, p: j.jalur.at(d), d, len: j.jalur.len};
       })
     : [];
 
@@ -244,7 +265,7 @@ export const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: nu
       <BerkasCahaya p={[-2, 4, -4]} rot={[0.1, -0.5, 0.45]} w={2.2} h={9} opa={0.1} />
 
       {kisah && <>
-      <Manusia x={t1.x} z={t1.z} rotY={t1.rot} f={f} fase={(Math.PI * tg * 0.04) / STEP} jalan={1} gamis="#7B6A52" jenggot />
+      {tg * 0.04 < jT1.len - 0.3 && <Manusia x={t1.x} z={t1.z} rotY={t1.rot} f={f} fase={(Math.PI * tg * 0.04) / STEP} jalan={1} gamis="#7B6A52" jenggot />}
       <Manusia x={t2.x} z={t2.z} rotY={t2.rot} f={f} fase={(Math.PI * tg * 0.038) / STEP} jalan={1} gamis="#6C7F7A" sorban={false} />
       {walkers.map((w) =>
         w.d < w.len - 0.3 ? (
@@ -262,12 +283,21 @@ export const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: nu
   );
 };
 
-export const Kanvas: React.FC<{children: React.ReactNode; pos: V3; look: V3; fov: number}> = ({children, pos, look, fov}) => (
-  <ThreeCanvas width={1080} height={1920} shadows="soft" camera={{position: pos, fov, near: 0.1, far: 300}} gl={{antialias: true}}>
-    <Cam pos={pos} look={look} fov={fov} />
-    {children}
-  </ThreeCanvas>
-);
+// lensa: latar dan depan yang jauh dari titik fokus jadi kabur (seperti kamera asli). Fokus bawaan = titik yang dilihat kamera.
+export const Kanvas: React.FC<{children: React.ReactNode; pos: V3; look: V3; fov: number; fokus?: number; blur?: number; tangan?: number}> = ({children, pos, look, fov, fokus, blur = 3, tangan = 1}) => {
+  const jarak = fokus ?? Math.hypot(pos[0] - look[0], pos[1] - look[1], pos[2] - look[2]);
+  return (
+    <ThreeCanvas width={1080} height={1920} shadows="soft" camera={{position: pos, fov, near: 0.1, far: 300}} gl={{antialias: true}}>
+      <Cam pos={pos} look={look} fov={fov} tangan={tangan} />
+      {children}
+      {blur > 0 && (
+        <EffectComposer multisampling={4}>
+          <DepthOfField worldFocusDistance={jarak} worldFocusRange={Math.max(1.2, jarak * 0.35)} bokehScale={blur} />
+        </EffectComposer>
+      )}
+    </ThreeCanvas>
+  );
+};
 
 export const Adegan1: React.FC = () => {
   const f = Math.min(useCurrentFrame(), 100);
@@ -330,6 +360,31 @@ export const Interior: React.FC = () => {
   );
 };
 
+// suara pas momennya untuk adegan luar (frame = tg)
+export const jarakYazid = (tg: number): number | null => {
+  const gA = gerak(tg, -12, jY1.len, 0.047);
+  const gB = gerak(tg, 98, jY2.len, 0.045);
+  if (tg > 98 + gB.T - 3) return null;
+  return tg < 98 ? gA.d : jY1.len + gB.d;
+};
+export const jarakMan = (tg: number): number | null => {
+  if (tg < 94) return null;
+  const gC = gerak(tg, 96, jM0.len, 0.05);
+  const gD = gerak(tg, 190, jM.len, 0.06);
+  if (tg > 190 + gD.T - 3) return null;
+  return tg < 190 ? gC.d : jM0.len + gD.d;
+};
+export const BUNYI_LUAR: Bunyi[] = [
+  ...bunyiLangkah(frameLangkah(jarakYazid, -12, 280, STEP), 0.32, 0),
+  ...bunyiLangkah(frameLangkah(jarakMan, 94, 280, STEP), 0.3, 2),
+  // Yazid menyerahkan kantong kepada laki-laki di masjid
+  {f: 64, file: 'sfx/kantong.wav', vol: 0.35},
+  {f: 69, file: 'sfx/gemerincing.wav', vol: 0.12},
+  // laki-laki itu menyerahkan kantong kepada Ma'n
+  {f: 162, file: 'sfx/kantong.wav', vol: 0.35},
+  {f: 168, file: 'sfx/gemerincing.wav', vol: 0.12},
+];
+
 export const Uji3D: React.FC = () => {
   const phSiap = usePramuatPH();
   const frame = useCurrentFrame();
@@ -339,6 +394,7 @@ export const Uji3D: React.FC = () => {
     <AbsoluteFill style={{background: '#1a100a'}}>
       <AbsoluteFill style={{filter: 'saturate(1.06) contrast(1.05)'}}>
       <Audio src={staticFile('narasi/hadist-40-elevenlabs/narasi-lengkap.mp3')} trimBefore={460} trimAfter={460 + 389} />
+      <Suara bunyi={BUNYI_LUAR.filter((b) => b.f < 281)} />
       <Sequence from={281} durationInFrames={108} layout="none">
         <AbsoluteFill>
           <Interior />
