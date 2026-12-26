@@ -524,6 +524,12 @@ export const Manusia: React.FC<{
   sorban?: boolean;
   jenggot?: boolean;
   tangan?: Tangan;
+  // genggam 0..1: jari menekuk dan sasaran tangan dianggap titik tengah telapak (bukan pergelangan)
+  genggam?: {kanan?: number; kiri?: number};
+  // putar telapak di sekitar lengan bawah (radian)
+  putarTangan?: {kanan?: number; kiri?: number};
+  // putaran pinggang tambahan (radian, + = dada berputar ke kiri tokoh)
+  putar?: number;
   tunduk?: number;
   toleh?: number;
   skala?: number;
@@ -531,7 +537,7 @@ export const Manusia: React.FC<{
   wajah?: boolean;
   varian?: Partial<Varian>;
   tutup?: Tutup;
-}> = ({x, z, rotY, f, fase = 0, jalan = 0, gamis, baju = 'gamis', tas = false, luar = '#2B2622', dalam = '#EFE3C8', kain = '#EDE2CA', sorban = true, jenggot = false, tangan = {}, tunduk = 0, toleh = 0, skala = 1, tinggi = 0, wajah = false, varian, tutup}) => {
+}> = ({x, z, rotY, f, fase = 0, jalan = 0, gamis, baju = 'gamis', tas = false, luar = '#2B2622', dalam = '#EFE3C8', kain = '#EDE2CA', sorban = true, jenggot = false, tangan = {}, genggam = {}, putarTangan = {}, putar = 0, tunduk = 0, toleh = 0, skala = 1, tinggi = 0, wajah = false, varian, tutup}) => {
   const V = useMemo(() => varianDari(gamis + (dalam ?? ''), varian), [gamis, dalam, varian]);
   const tutupK: Tutup = tutup ?? (sorban ? 'sorban' : 'peci');
   const lb = wajah ? V.badan : 1;
@@ -562,7 +568,7 @@ export const Manusia: React.FC<{
   const ud = uDiam(f);
   const diam = 1 - jalan;
   const bobY = (jalan * ambilS(KLIP.walk.pinggulY, uj) + diam * ambilS(KLIP.idle.pinggulY, ud) * 3) * 1.75 + nafas * 0.002;
-  const puntir = jalan * ambilS(KLIP.walk.putar, uj) * 0.8 + diam * ambilS(KLIP.idle.putar, ud) * 2;
+  const puntir = jalan * ambilS(KLIP.walk.putar, uj) * 0.8 + diam * ambilS(KLIP.idle.putar, ud) * 2 + putar;
   const condong = jalan * 0.045 + diam * ambilS(KLIP.idle.condong, ud) * 0.6 + Math.sin(fo / 91) * 0.008 + nafas * 0.004;
   const kepalaRek = {
     toleh: jalan * ambilS(KLIP.walk.toleh, uj) * 0.6 + diam * ambilS(KLIP.idle.toleh, ud) * 0.8,
@@ -583,12 +589,31 @@ export const Manusia: React.FC<{
 
   // bahu naik saat menarik napas; bahu yang menahan berat sedikit turun
   const bahu = (sisi: number) => new THREE.Vector3(sisi * 0.2 + geserBerat * 0.012, 1.4 + nafas * 0.004 - sisi * geserBerat * 0.008, 0);
+  // ruang badan atas (ikut bergeser, puntir, condong, miring): sasaran tangan dihitung di ruang ini supaya tepat kena
+  const badanAtasInv = new THREE.Matrix4()
+    .compose(new THREE.Vector3(geserBerat * 0.012, bobY, 0), new THREE.Quaternion().setFromEuler(new THREE.Euler(condong, puntir, miring)), new THREE.Vector3(1, 1, 1))
+    .invert();
   const lengan = (sisi: number, target?: V3 | null) => {
     const S = bahu(sisi);
     const r = tanganRek(sisi);
-    const T = target ? toLocal(target) : new THREE.Vector3(S.x + r[0], S.y + r[1], r[2] + 0.04);
+    let T = target ? toLocal(target).applyMatrix4(badanAtasInv) : new THREE.Vector3(S.x + r[0], S.y + r[1], r[2] + 0.04);
+    const g = (sisi > 0 ? genggam.kiri : genggam.kanan) ?? 0;
     const hint = new THREE.Vector3(sisi * 0.55, -1, -0.45);
-    const {E, W} = ik(S, T, 0.29, 0.27, hint);
+    let {E, W} = ik(S, T, 0.29, 0.27, hint);
+    if (target && g > 0) {
+      // sasaran = titik tengah kepalan (bukan pergelangan): koreksi berulang sampai kepalan tepat di sasaran
+      const roll = (sisi > 0 ? putarTangan.kiri : putarTangan.kanan) ?? 0;
+      const sk = wajah ? 1.3 : 1;
+      const k = Math.min(1, g * 1.5);
+      let Tw = T.clone();
+      for (let it = 0; it < 4; it++) {
+        const dir = W.clone().sub(E).normalize();
+        const q = new THREE.Quaternion().setFromUnitVectors(UP, dir).multiply(new THREE.Quaternion().setFromAxisAngle(UP, roll));
+        const kepal = W.clone().add(new THREE.Vector3(0, 0.085 * sk, 0.02 * sk * g).applyQuaternion(q));
+        Tw = Tw.add(T.clone().sub(kepal).multiplyScalar(k));
+        ({E, W} = ik(S, Tw, 0.29, 0.27, hint));
+      }
+    }
     // lengan ikut badan (puntir dan condong) hanya untuk posisi bahu; target sudah dalam ruang lokal karakter
     return {S, E, W};
   };
@@ -634,7 +659,9 @@ export const Manusia: React.FC<{
 
   const hand = (S: {E: THREE.Vector3; W: THREE.Vector3}, sisi: number) => {
     const dir = S.W.clone().sub(S.E).normalize();
-    const q = new THREE.Quaternion().setFromUnitVectors(UP, dir);
+    const roll = (sisi > 0 ? putarTangan.kiri : putarTangan.kanan) ?? 0;
+    const q = new THREE.Quaternion().setFromUnitVectors(UP, dir).multiply(new THREE.Quaternion().setFromAxisAngle(UP, roll));
+    const c = (sisi > 0 ? genggam.kiri : genggam.kanan) ?? 0;
     return (
       <group userData={{bagian: 'tangan'}} position={S.W} quaternion={q} scale={wajah ? 1.3 : 1}>
         {/* manset */}
@@ -651,13 +678,25 @@ export const Manusia: React.FC<{
           <sphereGeometry args={[0.04, 16, 12]} />
           <meshStandardMaterial color="#FFFFFF" map={getKulitTangan()} roughness={0.68} />
         </mesh>
-        {[-0.024, -0.008, 0.008, 0.024].map((fx, i) => (
-          <mesh key={i} position={[fx, 0.115 - Math.abs(fx) * 0.5, 0.004]} castShadow>
-            <capsuleGeometry args={[0.0075, 0.05 - Math.abs(fx) * 0.4, 4, 8]} />
-            <meshStandardMaterial color="#FFFFFF" map={getKulitTangan()} roughness={0.68} />
-          </mesh>
-        ))}
-        <mesh position={[sisi * 0.04, 0.075, 0.012]} rotation={[0.3, 0, sisi * 0.9]} castShadow>
+        {/* jari dua ruas: menekuk ke arah telapak (+z) sebanyak c */}
+        {[-0.024, -0.008, 0.008, 0.024].map((fx, i) => {
+          const L = 0.05 - Math.abs(fx) * 0.4;
+          return (
+            <group key={i} position={[fx, 0.09 - Math.abs(fx) * 0.5 - L * 0.3, 0.004]} rotation={[c * 1.45, 0, 0]}>
+              <mesh position={[0, L * 0.3, 0]} castShadow>
+                <capsuleGeometry args={[0.0078, L * 0.45, 4, 8]} />
+                <meshStandardMaterial color="#FFFFFF" map={getKulitTangan()} roughness={0.68} />
+              </mesh>
+              <group position={[0, L * 0.62, 0]} rotation={[c * 1.35, 0, 0]}>
+                <mesh position={[0, L * 0.22, 0]} castShadow>
+                  <capsuleGeometry args={[0.0072, L * 0.32, 4, 8]} />
+                  <meshStandardMaterial color="#FFFFFF" map={getKulitTangan()} roughness={0.68} />
+                </mesh>
+              </group>
+            </group>
+          );
+        })}
+        <mesh position={[sisi * (0.04 - c * 0.01), 0.075 + c * 0.01, 0.012 + c * 0.014]} rotation={[0.3 + c * 0.7, 0, sisi * (0.9 - c * 0.45)]} castShadow>
           <capsuleGeometry args={[0.009, 0.04, 4, 8]} />
           <meshStandardMaterial color="#FFFFFF" map={getKulitTangan()} roughness={0.68} />
         </mesh>
@@ -669,7 +708,7 @@ export const Manusia: React.FC<{
   const lengannya = (S: {S: THREE.Vector3; E: THREE.Vector3; W: THREE.Vector3}, sisi: number) => (
     <group>
       <LenganKain a={S.S} b={S.E} r1={0.064 * (wajah ? (berkain ? 0.85 : 1.22) : 1)} r2={0.058 * (wajah ? 1.22 : 1)} atas bahan={kainGamisDS} />
-      <LenganKain a={S.E} b={S.W} r1={0.058 * (wajah ? 1.22 : 1)} r2={0.074 * (wajah ? 1.22 : 1)} atas={false} bahan={kainGamisDS} />
+      <group userData={{bagian: 'lenganBawah'}}><LenganKain a={S.E} b={S.W} r1={0.058 * (wajah ? 1.22 : 1)} r2={0.074 * (wajah ? 1.22 : 1)} atas={false} bahan={kainGamisDS} /></group>
       {hand(S, sisi)}
     </group>
   );

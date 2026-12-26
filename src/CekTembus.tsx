@@ -84,7 +84,12 @@ const Pemeriksa: React.FC = () => {
     for (const a of semua) {
       if (a.cek === 'penutup') {
         for (const b of semua) if (b.tokoh === a.tokoh && b.bagian !== 'kepala' && b.cek !== 'penutup' && tembus(a, b)) catat(a, b);
-      } else if (a.cek === 'pedang') {
+      } else if (a.bagian === 'tangan' || a.bagian === 'lenganBawah') {
+        // tangan/lengan bawah menembus badan sendiri (jubah, zirah, dada); sabuk dan lengan lain tidak dihitung
+        for (const b of semua)
+          if (b.tokoh === a.tokoh && !b.bagian && b.cek !== 'penutup' && !(b.mesh.geometry.type === 'TorusGeometry') && tembus(a, b)) catat(a, b);
+      }
+      if (a.cek === 'pedang') {
         for (const b of semua) if (b.tokoh && b.bagian !== 'tangan' && b.cek !== 'pedang' && tembus(a, b)) catat(a, b);
       }
     }

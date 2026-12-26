@@ -142,7 +142,7 @@ const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; children?: Rea
 };
 
 /* ---------- tokoh bersenjata (pedang di pinggang) ---------- */
-type Tokoh = {baju?: Baju; tegang?: boolean; tutup?: Tutup; x: number; z: number; rot: number; gamis: string; kain?: string; sorban?: boolean; jenggot?: boolean; pegang?: number; tunduk?: number; toleh?: number; fase?: number; jalan?: number; kanan?: V3 | null; kiri?: V3 | null};
+type Tokoh = {gK?: number; gKi?: number; rollK?: number; baju?: Baju; tegang?: boolean; tutup?: Tutup; x: number; z: number; rot: number; gamis: string; kain?: string; sorban?: boolean; jenggot?: boolean; pegang?: number; tunduk?: number; toleh?: number; fase?: number; jalan?: number; kanan?: V3 | null; kiri?: V3 | null};
 const Bersenjata: React.FC<{t: Tokoh; f: number}> = ({t, f}) => {
   // pegang 0..1: tangan kanan berpindah dari sisi badan ke gagang pedang
   const sisi = lw(t.x, t.z, t.rot, [-0.17, 0.86, 0.07]);
@@ -151,16 +151,23 @@ const Bersenjata: React.FC<{t: Tokoh; f: number}> = ({t, f}) => {
   const gagang = lw(t.x, t.z, t.rot, genggam(dx));
   // tangan kiri memegang mulut sarung (lengan tidak menabrak pedang yang tergantung)
   const kiriSarung = lw(t.x, t.z, t.rot, [PINGGANG[0] + dx + 0.03, 0.92, 0.13]);
-  const kanan = t.kanan !== undefined ? t.kanan : (t.pegang ?? 0) > 0 ? mixV(sisi, gagang, ease(t.pegang ?? 0)) : null;
+  const pg = ease(t.pegang ?? 0);
+  const kanan = t.kanan !== undefined ? t.kanan : pg > 0 ? mixV(sisi, gagang, pg) : null;
+  // jari menggenggam gagang / tangan saudara; pinggang berputar ke arah pedang supaya lengan tidak memotong badan
+  const gg = {kanan: t.kanan !== undefined ? t.gK ?? 0 : pg, kiri: t.kiri !== undefined ? t.gKi ?? 0 : 0.7};
+  const rollK = t.kanan !== undefined ? t.rollK ?? 0 : ROLL_GAGANG * pg;
   return (
     <>
-      <Manusia x={t.x} z={t.z} rotY={t.rot} f={f} fase={t.fase} jalan={t.jalan} gamis={t.gamis} kain={t.kain} sorban={t.sorban} jenggot={t.jenggot} tunduk={t.tunduk} toleh={t.toleh} tangan={{kanan, kiri: t.kiri !== undefined ? t.kiri : kiriSarung}} wajah baju={baju} tutup={t.tutup ?? 'syimagh'} varian={t.tegang ? TEGANG : undefined} />
+      <Manusia x={t.x} z={t.z} rotY={t.rot} f={f} fase={t.fase} jalan={t.jalan} gamis={t.gamis} kain={t.kain} sorban={t.sorban} jenggot={t.jenggot} tunduk={t.tunduk} toleh={t.toleh} tangan={{kanan, kiri: t.kiri !== undefined ? t.kiri : kiriSarung}} genggam={gg} putar={0.38 * pg} putarTangan={{kanan: rollK, kiri: ROLL_SARUNG}} wajah baju={baju} tutup={t.tutup ?? 'syimagh'} varian={t.tegang ? TEGANG : undefined} />
       <Pedang3D x={t.x} z={t.z} rot={t.rot} dx={dx} />
     </>
   );
 };
 
 const TEGANG = {ekspresi: 'tegang' as const};
+const ROLL_GAGANG = 0;
+const ROLL_SARUNG = 0;
+const ROLL_JABAT = Math.PI / 2;
 // arah menghadap: rot 0 = menghadap +z
 const HADAP_KANAN = Math.PI / 2; // menghadap +x
 const HADAP_KIRI = -Math.PI / 2; // menghadap -x
@@ -264,8 +271,8 @@ const Berdamai: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, mul
   const temu: V3 = [mix(pA.x, pB.x, 0.5), 1.0, 0.03];
   const uluran = ease(sm(g, JABAT0, JABAT0 + 25));
   const goyang = uluran * Math.sin(Math.max(0, g - JABAT0 - 25) / 6) * 0.025 * (1 - sm(g, JABAT0 + 60, JABAT0 + 80));
-  const tA = mixV(lw(pA.x, pA.z, HADAP_KANAN, [-0.17, 0.86, 0.07]), [temu[0] - 0.035, temu[1] + goyang, 0], uluran);
-  const tB = mixV(lw(pB.x, pB.z, HADAP_KIRI, [-0.17, 0.86, 0.07]), [temu[0] + 0.035, temu[1] + goyang, 0], uluran);
+  const tA = mixV(lw(pA.x, pA.z, HADAP_KANAN, [-0.17, 0.86, 0.07]), [temu[0] - 0.012, temu[1] + goyang, 0.008], uluran);
+  const tB = mixV(lw(pB.x, pB.z, HADAP_KIRI, [-0.17, 0.86, 0.07]), [temu[0] + 0.012, temu[1] + goyang, -0.008], uluran);
   // tangan kiri menyentuh lengan saudaranya setelah berjabat
   const peluk = ease(sm(g, JABAT0 + 45, JABAT0 + 75));
   const kiriA = peluk > 0 ? mixV(lw(pA.x, pA.z, HADAP_KANAN, [0.17, 0.86, 0.07]), lw(pB.x, pB.z, HADAP_KIRI, [-0.2, 1.18, 0.02]), peluk * 0.85) : null;
@@ -273,8 +280,8 @@ const Berdamai: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, mul
   return (
     <Kanvas pos={c.pos} look={c.look} fov={c.fov} blur={k.udara ? 1 : 3}>
       <Padang f={g} waktu="pagi" udara={k.udara}>
-        <Bersenjata f={g} t={{x: pA.x, z: pA.z, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, baju: 'polos', fase: (Math.PI * gA.d) / STEP, jalan: gA.j, kanan: uluran > 0 ? tA : null, kiri: kiriA, tunduk: angguk.tunduk, toleh: angguk.toleh}} />
-        <Bersenjata f={g + 60} t={{x: pB.x, z: pB.z, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, tutup: 'sorban', fase: (Math.PI * gB.d) / STEP, jalan: gB.j, kanan: uluran > 0 ? tB : null, tunduk: angguk.tunduk * 0.8, toleh: -angguk.toleh * 0.8}} />
+        <Bersenjata f={g} t={{x: pA.x, z: pA.z, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, baju: 'polos', fase: (Math.PI * gA.d) / STEP, jalan: gA.j, kanan: uluran > 0 ? tA : null, gK: uluran * 0.6, rollK: ROLL_JABAT * uluran, kiri: kiriA, gKi: peluk * 0.5, tunduk: angguk.tunduk, toleh: angguk.toleh}} />
+        <Bersenjata f={g + 60} t={{x: pB.x, z: pB.z, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, tutup: 'sorban', fase: (Math.PI * gB.d) / STEP, jalan: gB.j, kanan: uluran > 0 ? tB : null, gK: uluran * 0.6, rollK: ROLL_JABAT * uluran, tunduk: angguk.tunduk * 0.8, toleh: -angguk.toleh * 0.8}} />
         {/* saudara ketiga yang mendamaikan, berdiri di belakang */}
         <Manusia x={0.1} z={-1.5} rotY={0} f={g + 30} gamis="#EFEBE2" baju="bisht" luar="#3A2E24" kain="#E4D7BC" jenggot wajah tutup="ghutra" toleh={0.15 * Math.sin(g / 70)} />
       </Padang>
