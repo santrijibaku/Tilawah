@@ -1646,6 +1646,51 @@ const AdeganKerjaSumur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: 
   </Panggung>
 );
 
+// WAYANG JALAN (buatan sendiri, 0 kredit): satu pose tokoh dipotong jadi badan + 2 kaki (scripts/potong_wayang.py),
+// lalu digerakkan seperti melangkah: kaki yang menapak diam di tanah (tidak meluncur), kaki yang lain terangkat
+// melengkung ke depan, badan naik-turun & bergoyang sedikit. Dipakai bila tokoh punya lembar pose tapi tidak punya siklus jalan.
+const WayangJalan: React.FC<{folder: string; info: Info; x0: number; x1: number; y: number; s: number; dari: number; sampai: number; langkah?: number}> = ({
+  folder, info, x0, x1, y, s, dari, sampai, langkah = 60,
+}) => {
+  const f = useCurrentFrame();
+  const halusW = React.useContext(ModeHalus);
+  if (f < dari) return null;
+  const p = interpolate(f, [dari, sampai], [0, 1], {...klem, easing: Easing.inOut(Easing.sin)});
+  const D = x1 - x0;
+  const n = Math.max(1, Math.round(Math.abs(D) / (2 * langkah)));
+  const L = Math.abs(D) / n; // panjang satu siklus (2 langkah), dibulatkan supaya berhenti dengan kaki rapat
+  const g = Math.abs(D) * p;
+  const x = x0 + D * p;
+  const jalan = f < sampai;
+  const kaki = (geserFase: number) => {
+    const ph = (((g / L + geserFase) % 1) + 1) % 1;
+    if (!jalan) return {dx: 0, dy: 0};
+    if (ph < 0.5) return {dx: (L / 4 - ph * L) / s, dy: 0}; // menapak: bergerak mundur relatif badan = diam di tanah
+    const u = (ph - 0.5) / 0.5; // mengayun ke depan sambil terangkat
+    return {dx: (-L / 4 + (L / 2) * (0.5 - 0.5 * Math.cos(Math.PI * u))) / s, dy: -Math.sin(Math.PI * u) * 18};
+  };
+  const ka = kaki(0), kb = kaki(0.5);
+  const fasa = (g / L) * Math.PI * 2;
+  const naik = jalan ? -Math.abs(Math.cos(fasa)) * 5 : 0; // badan naik saat kaki melintas
+  const goyang = jalan ? 1.1 * Math.sin(fasa) : 0;
+  const kiri = x - info.kepala * s, atas = y - info.h * s;
+  const didih = halusW ? `url(#didih${Math.floor(f / 2) % 3}) ` : '';
+  const lapis = (nama: string, dx: number, dy: number) => (
+    <Img src={staticFile(`latar-ai/${folder}/${nama}.png`)}
+      style={{position: 'absolute', left: kiri + dx * s, top: atas + dy * s, width: info.w * s, height: info.h * s, filter: `${didih}drop-shadow(0 4px 4px rgba(0,0,0,0.28))`}} />
+  );
+  return (
+    <>
+      <BayanganTanah x={x} y={y} lebar={300 * s} opacity={0.3} />
+      <div style={{position: 'absolute', inset: 0, transformOrigin: `${x}px ${y}px`, transform: `rotate(${goyang}deg)`}}>
+        {lapis('kaki-kiri', ka.dx, ka.dy)}
+        {lapis('kaki-kanan', kb.dx, kb.dy)}
+        {lapis('badan', 0, naik)}
+      </div>
+    </>
+  );
+};
+
 // Pulang saat berbuka: kamera mundur dari pintu yang terbuka, ia berjalan pulang & bertanya; istri muncul di pintu
 const PULANG = {x0: -110, skala: 0.46, mulai: 0.06, selesai: 0.56};
 const AdeganPulangRumah: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
@@ -1663,9 +1708,13 @@ const AdeganPulangRumah: React.FC<{durasi: number; redup?: boolean}> = ({durasi:
       {/* Mode halus: tokoh yang SAMA (lembar kerja/rumah: baju pendek, ikat pinggang coklat) berjalan pulang sambil menyeka
           keringat, lalu berhenti & bertanya. Dulu memakai lembar jalan umum (jubah panjang + selendang) -> tampak berganti orang. */}
       {halus ? (
+        <div style={{position: 'absolute', inset: 0, opacity: interpolate(f, [tiba, tiba + 10], [1, 0], klem)}}>
+          <WayangJalan folder="wayang-pulang" info={infoKerja[4] as Info} x0={PULANG.x0 + 40} x1={xh} y={1250} s={sR} dari={mulai} sampai={tiba} />
+        </div>
+      ) : null}
+      {halus ? (
         <Peran
           babak={[
-            {g: {l: KERJA, i: 4}, dari: mulai, x: PULANG.x0 + 40, y: 1250, s: sR, jangkar: 'kepala', ke: [xh, 1250, sR], sampai: tiba, langkah: true},
             {g: {l: RUMAH, i: 0}, dari: tiba, x: xh, y: 1250, s: sR, cermin: true, jangkar: 'kepala', bicara: true},
           ]}
           pudar={10}

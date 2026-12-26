@@ -65,3 +65,11 @@ panel 1 tokoh di pintu, panel 2 tokoh sudah di masjid. Jadi tidak perlu klip vid
 - Bahan & cahaya asli: sudah ada (Poly Haven di kit-3d; lukisan AI di seri lukis).
 - Tidak saling tembus: `Keramaian` di mode halus diurutkan menurut kedalaman (y kaki) dan jarak minimal antarorang dinaikkan.
 - Suara: tidak dipakai (permintaan pemilik).
+
+## Wayang jalan buatan sendiri (0 kredit)
+- Tokoh punya lembar pose tapi tidak punya siklus jalan -> potong satu pose berdiri:
+  `python3 scripts/potong_wayang.py <pose.png> public/latar-ai/<folder> <y_kelim_jubah> <x_tengah_kaki> [terang_jubah=100]`
+  (kaki = piksel gelap di bawah kelim; jubah tetap ikut badan).
+- Pakai `WayangJalan` (src/ilustrasi-lukis.tsx): kaki menapak diam di tanah, kaki lain terangkat melengkung, badan naik-turun.
+- Contoh: 2:187 adegan pulang (`wayang-pulang` dari `kerja/4.png`). Jangan pakai lembar jalan umum untuk tokoh bernama
+  yang sudah punya lembar sendiri (pakaian jadi berganti).
