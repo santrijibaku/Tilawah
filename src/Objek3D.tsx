@@ -1030,11 +1030,11 @@ const LapisNur: React.FC<{geo: THREE.BufferGeometry; pos?: V3; opa: number}> = (
   </>
 );
 
-export const SosokNur3D: React.FC<{p: V3; rotY?: number; f: number; kuat?: number}> = ({p, rotY = 0, f, kuat = 1}) => {
+export const SosokNur3D: React.FC<{p: V3; rotY?: number; f: number; kuat?: number; skala?: number}> = ({p, rotY = 0, f, kuat = 1, skala = 1}) => {
   const g = sosokGeo();
   const d = 1 + Math.sin(f / 14) * 0.02;
   return (
-    <group position={p} rotation={[0, rotY, 0]}>
+    <group position={p} rotation={[0, rotY, 0]} scale={skala}>
       <LapisNur geo={g.jubah} opa={kuat} />
       <LapisNur geo={g.kepala} pos={[0, 1.58, 0]} opa={kuat} />
       <LapisNur geo={g.sorban} pos={[0, 1.68, -0.005]} opa={kuat} />
@@ -1100,3 +1100,13 @@ export const NamaNur3D: React.FC<{p: V3; lebar?: number; atas?: string; bawah?: 
   );
 };
 
+
+// Sosok Rasulullah ﷺ (bentuk tetap untuk semua video): sosok cahaya sedikit lebih besar dari orang biasa
+// supaya berwibawa, dengan nama محمد ﷺ di dada. Malaikat memakai SosokNur3D biasa tanpa nama.
+export const SKALA_RASUL = 1.12;
+export const Rasul3D: React.FC<{p: V3; rotY?: number; f: number; kuat?: number}> = ({p, rotY = 0, f, kuat = 1}) => (
+  <>
+    <SosokNur3D p={p} rotY={rotY} f={f} kuat={kuat} skala={SKALA_RASUL} />
+    <NamaNur3D p={[p[0], p[1] + 1.2 * SKALA_RASUL, p[2]]} lebar={0.3 * SKALA_RASUL} />
+  </>
+);

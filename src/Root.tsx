@@ -4,6 +4,7 @@ import React from 'react';
 import {Uji3D} from './Uji3D';
 import {Hadist3D40, DURASI_3D_40} from './Video3D40';
 import {Hadist3D44, Latar3D44, DURASI_3D_44} from './Video3D44';
+import {Hadist3D45, Latar3D45, DURASI_3D_45} from './Video3D45';
 import {UjiTokoh} from './UjiTokoh';
 import {UjiKepala} from './UjiKepala';
 import {UjiWajah} from './UjiWajah';
@@ -54,5 +55,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="Latar3D44" component={Latar3D44} durationInFrames={DURASI_3D_44} fps={30} width={1080} height={1920} />
       <Composition id="UjiWajah" component={UjiWajah} durationInFrames={6} fps={30} width={1080} height={1920} />
       <Composition id="Hadist3D44" component={Hadist3D44} durationInFrames={DURASI_3D_44} fps={30} width={1080} height={1920} />
+      <Composition id="Latar3D45" component={Latar3D45} durationInFrames={DURASI_3D_45} fps={30} width={1080} height={1920} />
+      <Composition id="Hadist3D45" component={Hadist3D45} durationInFrames={DURASI_3D_45} fps={30} width={1080} height={1920} />
     </>
 );

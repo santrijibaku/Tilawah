@@ -151,7 +151,7 @@ const PROFIL: [number, number][] = [
   [0.085, 1.49],
 ];
 
-const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: number, jalan: number, f: number, tebal: number, prof: [number, number][] = PROFIL, ayun = 0) => {
+const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: number, jalan: number, f: number, tebal: number, prof: [number, number][] = PROFIL, ayun = 0, duduk = 0) => {
   const cur = new THREE.CatmullRomCurve3(prof.map(([r, y]) => new THREE.Vector3(r + inflate, y, 0)), false, 'centripetal');
   const pts = cur.getPoints(prof.length < 4 ? 2 : 44).map((q) => new THREE.Vector2(q.x, q.y));
   const g = new THREE.LatheGeometry(pts, phiLen < 6 ? 16 : 80, phiStart, phiLen);
@@ -190,6 +190,14 @@ const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: numb
     z += 0.006 * Math.sin(f * 0.05 - bawahSabuk * 3.5 + 1.3) * bebas;
     // keliman tertinggal saat berat badan pindah (kain punya berat, tidak kaku ikut badan)
     x += ayun * w;
+    // duduk (iftirasy): kain di bawah sabuk turun ke lantai, melebar, dan maju menutup lutut yang terlipat
+    if (duduk > 0 && y < 1.02) {
+      const t = (1.02 - y) / 1.02;
+      y = 1.02 - t * (1.02 - 0.55 * duduk);
+      const sb = duduk * Math.pow(t, 0.8);
+      x *= 1 + 0.55 * sb;
+      z = z > 0 ? z * (1 + 1.3 * sb) + 0.1 * sb : z * (1 + 0.6 * sb);
+    }
     pos.setXYZ(i, x, y, z * (1 + tebal));
   }
   g.computeVertexNormals();
@@ -530,6 +538,8 @@ export const Manusia: React.FC<{
   putarTangan?: {kanan?: number; kiri?: number};
   // putaran pinggang tambahan (radian, + = dada berputar ke kiri tokoh)
   putar?: number;
+  // duduk 0..1: berdiri -> duduk iftirasy di lantai (badan turun 0,55 m)
+  duduk?: number;
   tunduk?: number;
   toleh?: number;
   skala?: number;
@@ -537,7 +547,7 @@ export const Manusia: React.FC<{
   wajah?: boolean;
   varian?: Partial<Varian>;
   tutup?: Tutup;
-}> = ({x, z, rotY, f, fase = 0, jalan = 0, gamis, baju = 'gamis', tas = false, luar = '#2B2622', dalam = '#EFE3C8', kain = '#EDE2CA', sorban = true, jenggot = false, tangan = {}, genggam = {}, putarTangan = {}, putar = 0, tunduk = 0, toleh = 0, skala = 1, tinggi = 0, wajah = false, varian, tutup}) => {
+}> = ({x, z, rotY, f, fase = 0, jalan = 0, gamis, baju = 'gamis', tas = false, luar = '#2B2622', dalam = '#EFE3C8', kain = '#EDE2CA', sorban = true, jenggot = false, tangan = {}, genggam = {}, putarTangan = {}, putar = 0, duduk = 0, tunduk = 0, toleh = 0, skala = 1, tinggi = 0, wajah = false, varian, tutup}) => {
   const V = useMemo(() => varianDari(gamis + (dalam ?? ''), varian), [gamis, dalam, varian]);
   const tutupK: Tutup = tutup ?? (sorban ? 'sorban' : 'peci');
   const lb = wajah ? V.badan : 1;
@@ -546,7 +556,7 @@ export const Manusia: React.FC<{
   const inv = useMemo(() => new THREE.Matrix4().makeRotationY(-rotY), [rotY]);
   const lbR = wajah ? varianDari(gamis + (dalam ?? ''), varian).badan : 1;
   const toLocal = (p: V3) => {
-    const v = new THREE.Vector3((p[0] - x) / skala, (p[1] - tinggi) / skala, (p[2] - z) / skala).applyMatrix4(inv);
+    const v = new THREE.Vector3((p[0] - x) / skala, (p[1] - tinggi) / skala + 0.55 * duduk, (p[2] - z) / skala).applyMatrix4(inv);
     return new THREE.Vector3(v.x / lbR, v.y, v.z / (0.5 + 0.5 * lbR));
   };
 
@@ -634,21 +644,21 @@ export const Manusia: React.FC<{
   const kr = kaki(-1);
 
   const ayunKain = -(1 - jalan) * (Math.sin((fo - 14) / 53) * 0.7 + Math.sin((fo - 9) / 31) * 0.3) * 0.022 - jalan * Math.sin(fase - 0.6) * 0.012;
-  const gJubah = useMemo(() => buatJubah(0, Math.PI * 2, 0, fase, jalan, fo, 0, PROFIL, ayunKain), [fase, jalan, fo, ayunKain]);
-  const gDepan = useMemo(() => buatJubah(-0.2, 0.4, 0.006, fase, jalan, fo, 0, PROFIL, ayunKain), [fase, jalan, fo, ayunKain]);
+  const gJubah = useMemo(() => buatJubah(0, Math.PI * 2, 0, fase, jalan, fo, 0, PROFIL, ayunKain, duduk), [fase, jalan, fo, ayunKain, duduk]);
+  const gDepan = useMemo(() => buatJubah(-0.2, 0.4, 0.006, fase, jalan, fo, 0, PROFIL, ayunKain, duduk), [fase, jalan, fo, ayunKain, duduk]);
   // lis emas keliman: pita tipis yang ikut berubah bentuk bersama jubah (tidak melayang)
-  const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, fo, 0, [[0.3015, 0.045], [0.2995, 0.075]], ayunKain), [fase, jalan, fo, ayunKain]);
+  const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, fo, 0, [[0.3015, 0.045], [0.2995, 0.075]], ayunKain, duduk), [fase, jalan, fo, ayunKain, duduk]);
   const gLapis = useMemo(() => {
     if (baju === 'bisht')
       return [
-        buatJubah(0.42, Math.PI * 2 - 0.84, 0.016, fase, jalan, fo, 0, PROFIL, ayunKain),
-        buatJubah(0.36, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain),
-        buatJubah(Math.PI * 2 - 0.43, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain),
+        buatJubah(0.42, Math.PI * 2 - 0.84, 0.016, fase, jalan, fo, 0, PROFIL, ayunKain, duduk),
+        buatJubah(0.36, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain, duduk),
+        buatJubah(Math.PI * 2 - 0.43, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain, duduk),
       ];
-    if (baju === 'perang') return [buatJubah(0, Math.PI * 2, 0.012, fase, jalan, fo, 0, PROFIL_ZIRAH, ayunKain)];
-    if (baju === 'polos') return [buatJubah(-0.014, 0.028, 0.004, fase, jalan, fo, 0, PROFIL_PLAKET, ayunKain)];
+    if (baju === 'perang') return [buatJubah(0, Math.PI * 2, 0.012, fase, jalan, fo, 0, PROFIL_ZIRAH, ayunKain, duduk)];
+    if (baju === 'polos') return [buatJubah(-0.014, 0.028, 0.004, fase, jalan, fo, 0, PROFIL_PLAKET, ayunKain, duduk)];
     return [];
-  }, [baju, fase, jalan, fo, ayunKain]);
+  }, [baju, fase, jalan, fo, ayunKain, duduk]);
   useEffect(() => () => {
     gJubah.dispose();
     gDepan.dispose();
@@ -717,8 +727,9 @@ export const Manusia: React.FC<{
   return (
     <group userData={{tokoh: `${gamis}${dalam}${baju}`}} position={[x, tinggi, z]} rotation={[0, rotY, 0]} scale={[skala * lb, skala, skala * (0.5 + 0.5 * lb)]}>
       <BayangKontak r={0.55} />
-      {/* kaki / sandal */}
-      {[kk, kr].map((k, i) => (
+      <group position={[0, -0.55 * duduk, 0]}>
+      {/* kaki / sandal (tersembunyi di bawah kain saat duduk) */}
+      {duduk < 0.4 && [kk, kr].map((k, i) => (
         <group key={i} position={k.p} rotation={[k.ang, 0, 0]}>
           <mesh position={[0, 0.02, 0.04]} scale={[1, 0.5, 2.4]} castShadow>
             <sphereGeometry args={[0.05, 14, 10]} />
@@ -911,6 +922,7 @@ export const Manusia: React.FC<{
             ))}</group>}
           </group>
         </group>
+      </group>
       </group>
     </group>
   );
