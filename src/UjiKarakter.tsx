@@ -8,14 +8,14 @@ loadFonts();
 // Teks dan suara = yang sudah tayang (tidak diubah). Yang diuji: karakter baru "santri langit" (tanpa wajah),
 // kamera bergerak berlapis (parallax), tekstur kertas, subtitle kapsul. Semua gambar dirancang sendiri.
 
-const W = 1080;
-const H = 1920;
-const EMAS = '#F2C46D';
+export const W = 1080;
+export const H = 1920;
+export const EMAS = '#F2C46D';
 const KULIT = '#C99468';
 const KULIT_GELAP = '#A87650';
 
-const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const ez = (f: number, a: number, b: number, dari = 0, ke = 1, e: (t: number) => number = Easing.inOut(Easing.cubic)) =>
+export const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const ez = (f: number, a: number, b: number, dari = 0, ke = 1, e: (t: number) => number = Easing.inOut(Easing.cubic)) =>
   interpolate(f, [a, b], [dari, ke], {...clamp, easing: e});
 
 /* ------------------------------------------------------------------ KARAKTER */
@@ -23,7 +23,7 @@ const ez = (f: number, a: number, b: number, dari = 0, ke = 1, e: (t: number) =>
 type Titik = [number, number];
 type Pose = {kanan: Titik; kiri: Titik; tunduk?: number; miring?: number};
 
-const Lengan: React.FC<{sx: number; sy: number; tujuan: Titik; warna: string; belakang?: boolean}> = ({sx, sy, tujuan, warna, belakang}) => {
+export const Lengan: React.FC<{sx: number; sy: number; tujuan: Titik; warna: string; belakang?: boolean}> = ({sx, sy, tujuan, warna, belakang}) => {
   const [hx, hy] = tujuan;
   const mx = (sx + hx) / 2 + (hx > sx ? 16 : -16);
   const my = (sy + hy) / 2 + 26;
@@ -41,7 +41,7 @@ const Lengan: React.FC<{sx: number; sy: number; tujuan: Titik; warna: string; be
   );
 };
 
-const Tokoh: React.FC<{
+export const Tokoh: React.FC<{
   x: number;
   y: number;
   skala: number;
@@ -55,7 +55,9 @@ const Tokoh: React.FC<{
   jalan?: number;
   f: number;
   id: string;
-}> = ({x, y, skala, arah, gamis, dalam = '#F1E6CF', kepala, kain = '#EFE4CC', jenggot, pose, jalan = 0, f, id}) => {
+  punggung?: boolean;
+  lebar?: number;
+}> = ({x, y, skala, arah, gamis, dalam = '#F1E6CF', kepala, kain = '#EFE4CC', jenggot, pose, jalan = 0, f, id, punggung, lebar = 1}) => {
   const bob = jalan * Math.abs(Math.sin(f / 4.2)) * 9;
   const nafas = 1 + Math.sin(f / 22) * 0.006;
   const miringJalan = jalan * Math.sin(f / 8.4) * 1.6;
@@ -64,7 +66,7 @@ const Tokoh: React.FC<{
   const tunduk = pose.tunduk ?? 0;
   const miring = pose.miring ?? 0;
   return (
-    <g transform={`translate(${x} ${y - bob}) scale(${arah * skala} ${skala * nafas}) rotate(${miringJalan})`}>
+    <g transform={`translate(${x} ${y - bob}) scale(${arah * skala * lebar} ${skala * nafas}) rotate(${miringJalan})`}>
       <defs>
         <linearGradient id={`sh-${id}`} x1="0" x2="1" y1="0" y2="0">
           <stop offset="0" stopColor="rgba(255,238,205,0.30)" />
@@ -90,8 +92,10 @@ const Tokoh: React.FC<{
 
         {/* badan: gamis panjang */}
         <path d="M -50 -246 Q -58 -120 -80 -6 Q 0 10 80 -6 Q 58 -120 50 -246 Q 0 -262 -50 -246 Z" fill={gamis} />
-        <path d="M -20 -250 Q -24 -120 -34 -4 Q 0 6 34 -4 Q 24 -120 20 -250 Z" fill={dalam} />
-        <path d="M -20 -250 Q -24 -120 -34 -4 M 20 -250 Q 24 -120 34 -4" stroke={EMAS} strokeWidth={3.5} fill="none" opacity={0.85} />
+        {!punggung && <path d="M -20 -250 Q -24 -120 -34 -4 Q 0 6 34 -4 Q 24 -120 20 -250 Z" fill={dalam} />}
+        {!punggung && <path d="M -20 -250 Q -24 -120 -34 -4 M 20 -250 Q 24 -120 34 -4" stroke={EMAS} strokeWidth={3.5} fill="none" opacity={0.85} />}
+        {punggung && <path d="M 0 -252 Q 3 -120 0 -6" stroke="rgba(0,0,0,0.22)" strokeWidth={6} fill="none" />}
+        {punggung && <path d="M -34 -246 Q 0 -218 34 -246" stroke={EMAS} strokeWidth={3.5} fill="none" opacity={0.8} />}
         <path d="M -42 -196 Q -48 -110 -62 -24 M 40 -206 Q 48 -110 64 -22 M -6 -110 Q -8 -56 -12 -10" stroke="rgba(0,0,0,0.14)" strokeWidth={6} strokeLinecap="round" fill="none" />
         <path d="M -80 -6 Q 0 10 80 -6" stroke="rgba(0,0,0,0.24)" strokeWidth={9} fill="none" />
         <path d="M -50 -246 Q -58 -120 -80 -6 Q 0 10 80 -6 Q 58 -120 50 -246 Q 0 -262 -50 -246 Z" fill={`url(#sh-${id})`} />
@@ -104,26 +108,53 @@ const Tokoh: React.FC<{
         {/* kepala */}
         <g transform={`translate(${tunduk * 0.9} ${tunduk * 0.7}) rotate(${tunduk + miring} 0 -262)`}>
           <g transform="translate(0 -300)">
-            <ellipse cx={-41} cy={6} rx={7} ry={12} fill={KULIT_GELAP} />
-            <ellipse cx={0} cy={0} rx={41} ry={47} fill={`url(#kp-${id})`} />
-            {jenggot && <path d="M -36 4 Q -38 54 0 62 Q 38 54 36 4 Q 22 32 0 32 Q -22 32 -36 4 Z" fill="#2E221A" />}
-            
-            {kepala === 'sorban' ? (
+            {punggung ? (
               <g>
-                <ellipse cx={0} cy={-26} rx={56} ry={37} fill={kain} />
-                <path d="M -52 -18 Q 0 -52 52 -18 M -54 -30 Q 0 -66 54 -30 M -44 -44 Q 0 -70 44 -44" stroke="rgba(90,60,30,0.18)" strokeWidth={5} fill="none" />
-                <path d="M -46 -40 Q -10 -64 30 -56" stroke="rgba(255,255,255,0.6)" strokeWidth={6} strokeLinecap="round" fill="none" />
-                <path d="M -50 -12 Q 0 -30 50 -12" stroke="rgba(90,60,30,0.28)" strokeWidth={7} fill="none" />
-                <g transform={`rotate(${ayunKain * 2.2} 34 -14)`}>
-                  <path d="M 32 -18 Q 68 8 52 72 L 36 66 Q 46 20 24 -2 Z" fill={kain} />
-                  <path d="M 32 -18 Q 68 8 52 72 L 36 66 Q 46 20 24 -2 Z" fill="rgba(90,60,30,0.14)" />
-                </g>
+                <ellipse cx={0} cy={0} rx={41} ry={47} fill="#2A1D14" />
+                <ellipse cx={0} cy={34} rx={26} ry={14} fill={KULIT_GELAP} />
+                <ellipse cx={-40} cy={6} rx={7} ry={12} fill={KULIT_GELAP} />
+                <ellipse cx={40} cy={6} rx={7} ry={12} fill={KULIT_GELAP} />
+                {kepala === 'sorban' ? (
+                  <g>
+                    <ellipse cx={0} cy={-18} rx={58} ry={42} fill={kain} />
+                    <path d="M -54 -8 Q 0 -40 54 -8 M -56 -22 Q 0 -58 56 -22 M -46 -38 Q 0 -64 46 -38" stroke="rgba(90,60,30,0.18)" strokeWidth={5} fill="none" />
+                    <path d="M -44 -36 Q -10 -60 28 -54" stroke="rgba(255,255,255,0.55)" strokeWidth={6} strokeLinecap="round" fill="none" />
+                    <g transform={`rotate(${Math.sin(f / 19) * 2} 0 10)`}>
+                      <path d="M -17 10 Q -24 70 -16 128 L 16 128 Q 24 70 17 10 Z" fill={kain} />
+                      <path d="M -17 10 Q -24 70 -16 128 L 16 128 Q 24 70 17 10 Z" fill="rgba(90,60,30,0.16)" />
+                    </g>
+                  </g>
+                ) : (
+                  <g>
+                    <path d="M -43 12 Q -43 -66 0 -70 Q 43 -66 43 12 Q 0 -6 -43 12 Z" fill="#22222D" />
+                    <path d="M -43 12 Q 0 -6 43 12" stroke="#C9A24A" strokeWidth={4} fill="none" />
+                    <path d="M -30 -50 Q -8 -66 14 -62" stroke="rgba(255,255,255,0.2)" strokeWidth={5} strokeLinecap="round" fill="none" />
+                  </g>
+                )}
               </g>
             ) : (
               <g>
-                <path d="M -42 -20 Q -42 -66 0 -70 Q 42 -66 42 -20 Q 0 -34 -42 -20 Z" fill="#22222D" />
-                <path d="M -42 -20 Q 0 -34 42 -20" stroke="#C9A24A" strokeWidth={4} fill="none" />
-                <path d="M -30 -50 Q -8 -66 14 -62" stroke="rgba(255,255,255,0.2)" strokeWidth={5} strokeLinecap="round" fill="none" />
+                <ellipse cx={-41} cy={6} rx={7} ry={12} fill={KULIT_GELAP} />
+                <ellipse cx={0} cy={0} rx={41} ry={47} fill={`url(#kp-${id})`} />
+                {jenggot && <path d="M -36 4 Q -38 54 0 62 Q 38 54 36 4 Q 22 32 0 32 Q -22 32 -36 4 Z" fill="#2E221A" />}
+                {kepala === 'sorban' ? (
+                  <g>
+                    <ellipse cx={0} cy={-26} rx={56} ry={37} fill={kain} />
+                    <path d="M -52 -18 Q 0 -52 52 -18 M -54 -30 Q 0 -66 54 -30 M -44 -44 Q 0 -70 44 -44" stroke="rgba(90,60,30,0.18)" strokeWidth={5} fill="none" />
+                    <path d="M -46 -40 Q -10 -64 30 -56" stroke="rgba(255,255,255,0.6)" strokeWidth={6} strokeLinecap="round" fill="none" />
+                    <path d="M -50 -12 Q 0 -30 50 -12" stroke="rgba(90,60,30,0.28)" strokeWidth={7} fill="none" />
+                    <g transform={`rotate(${ayunKain * 2.2} 34 -14)`}>
+                      <path d="M 32 -18 Q 68 8 52 72 L 36 66 Q 46 20 24 -2 Z" fill={kain} />
+                      <path d="M 32 -18 Q 68 8 52 72 L 36 66 Q 46 20 24 -2 Z" fill="rgba(90,60,30,0.14)" />
+                    </g>
+                  </g>
+                ) : (
+                  <g>
+                    <path d="M -42 -20 Q -42 -66 0 -70 Q 42 -66 42 -20 Q 0 -34 -42 -20 Z" fill="#22222D" />
+                    <path d="M -42 -20 Q 0 -34 42 -20" stroke="#C9A24A" strokeWidth={4} fill="none" />
+                    <path d="M -30 -50 Q -8 -66 14 -62" stroke="rgba(255,255,255,0.2)" strokeWidth={5} strokeLinecap="round" fill="none" />
+                  </g>
+                )}
               </g>
             )}
           </g>
@@ -137,7 +168,7 @@ const Tokoh: React.FC<{
 };
 
 // Kantong dinar kecil (koordinat dunia). Berkilau.
-const Kantong: React.FC<{x: number; y: number; f: number; skala?: number}> = ({x, y, f, skala = 1}) => {
+export const Kantong: React.FC<{x: number; y: number; f: number; skala?: number}> = ({x, y, f, skala = 1}) => {
   const kilau = 0.55 + Math.sin(f / 5) * 0.25;
   return (
     <g transform={`translate(${x} ${y}) scale(${skala})`}>
@@ -151,11 +182,11 @@ const Kantong: React.FC<{x: number; y: number; f: number; skala?: number}> = ({x
   );
 };
 
-const tangan = (x: number, y: number, s: number, arah: number, p: Titik): Titik => [x + arah * p[0] * s, y + (p[1] + 12) * s];
+export const tangan = (x: number, y: number, s: number, arah: number, p: Titik): Titik => [x + arah * p[0] * s, y + (p[1] + 12) * s];
 
 /* ------------------------------------------------------------------ LATAR */
 
-const Kertas: React.FC = () => (
+export const Kertas: React.FC = () => (
   <svg width={W} height={H} style={{position: 'absolute', inset: 0, mixBlendMode: 'multiply', opacity: 0.36, pointerEvents: 'none'}}>
     <filter id="kertas" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="7" />
@@ -170,7 +201,7 @@ const Kertas: React.FC = () => (
   </svg>
 );
 
-const Debu: React.FC<{f: number; warna?: string; jumlah?: number}> = ({f, warna = '#FFE2A8', jumlah = 22}) => (
+export const Debu: React.FC<{f: number; warna?: string; jumlah?: number}> = ({f, warna = '#FFE2A8', jumlah = 22}) => (
   <g>
     {Array.from({length: jumlah}, (_, i) => {
       const x = ((i * 397) % 1000) / 1000 * W;
@@ -184,7 +215,7 @@ const Debu: React.FC<{f: number; warna?: string; jumlah?: number}> = ({f, warna 
   </g>
 );
 
-const Pohon: React.FC<{x: number; y: number; skala: number; arah: number; f: number}> = ({x, y, skala, arah, f}) => {
+export const Pohon: React.FC<{x: number; y: number; skala: number; arah: number; f: number}> = ({x, y, skala, arah, f}) => {
   const gerak = Math.sin(f / 30) * 1.5;
   return (
     <g transform={`translate(${x} ${y}) scale(${arah * skala} ${skala})`} style={{filter: 'blur(4px)'}}>
@@ -201,7 +232,7 @@ const Pohon: React.FC<{x: number; y: number; skala: number; arah: number; f: num
   );
 };
 
-const Masjid: React.FC = () => (
+export const Masjid: React.FC = () => (
   <g>
     <rect x={90} y={760} width={900} height={300} fill="#E9D3A8" />
     <rect x={90} y={760} width={900} height={18} fill="#CDAE7B" />
@@ -452,7 +483,7 @@ const BARIS = [
   {mulai: 8.38, selesai: 12.96, lama: 4.5, isi: 'Ayahku berkata: "Demi Allah, bukan *kamu* yang aku maksud."'},
 ];
 
-const Subtitle: React.FC = () => {
+export const Subtitle: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps;
@@ -493,7 +524,7 @@ const Subtitle: React.FC = () => {
   );
 };
 
-const Akun: React.FC = () => (
+export const Akun: React.FC = () => (
   <div style={{position: 'absolute', right: 56, top: 70, display: 'flex', alignItems: 'center', gap: 14, fontFamily: SERIF_FONT, color: '#fff', fontSize: 32, textShadow: '0 2px 12px rgba(0,0,0,0.55)'}}>
     <Img src={staticFile('brand/logo-santri-langit-2.jpg')} style={{width: 58, height: 58, borderRadius: '50%', objectFit: 'cover', border: '2px solid rgba(255,255,255,0.8)'}} />
     santri_langit.id

@@ -31,6 +31,15 @@ Latar: masjid siang (kubah, menara, tanah berubin berperspektif, langit), rumah 
 Temuan: daun palem latar depan menutupi kepala tokoh → dipindah ke sudut atas; tanda baca subtitle sempat terpisah dari kata → diperbaiki; sky agak hijau-pucat karena tekstur kertas → tekstur dikurangi.
 Belum diuji: wajah (sengaja tidak), adegan sabda/kartu, lonjakan ke seluruh 60 detik, transisi antaradegan selain crossfade 9 frame.
 
+
+## 3c. Uji D — UjiKedalaman (`src/UjiKedalaman.tsx`, video `arsip-uji/uji-kedalaman.mp4`)
+Pemilik akun menilai Uji C masih datar (kedalaman dan perspektif belum diadaptasi). Benar: Uji C hanya parallax dan lantai berperspektif; tokoh sejajar satu bidang, tampak depan, kamera setinggi mata.
+Perbaikan di Uji D, potongan sama (hadist 40, 15,34–28,30 s, teks dan suara lama):
+- Proyeksi perspektif sungguhan: tiap tokoh punya jarak (z); ukuran dan posisi kaki dihitung dari jarak; kamera bergerak maju (dolly) dan menggeser, jadi parallax tokoh benar-benar berubah.
+- Tokoh dilihat dari BELAKANG (Yazid besar di depan, over-the-shoulder), tokoh kecil di kejauhan, Ma'n berjalan dari jauh MENDEKAT kamera lalu berbalik dan berjalan MENJAUH (mengecil).
+- Lantai: garis ubin menyatu di cakrawala, baris ubin bergerak mengikuti kamera; kabut tipis di latar jauh; rumah: permadani berperspektif, tokoh depan besar, tiang buram di tepi.
+Temuan: bingkai awal Yazid terpotong saat kamera terlalu dekat → jarak kamera dikurangi. Keterbatasan: tokoh hanya punya pandangan depan dan belakang (belum samping/tiga perempat); belum ada close-up dan transisi bermakna selain pudar silang; jalan masih sederhana.
+
 ## 4. Cara menjalankan ulang
 - `npm ci` lalu `npx remotion studio` (komposisi `UjiHidup`, `UjiGsap`), atau render: `npx remotion render src/index.ts UjiGsap out/uji-gsap.mp4`.
 - Di sandbox Claude: tambahkan `--browser-executable=/usr/bin/google-chrome` (unduhan Chrome Remotion diblokir). Render 10 detik ± 1 menit.
