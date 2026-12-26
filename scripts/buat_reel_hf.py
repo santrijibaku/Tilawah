@@ -89,7 +89,7 @@ def daftar(a):
             m = saat(ws, k); o += f'<div class="bt2" data-a="{m:.3f}"><div class="bk"><span>{n}: {isi}</span><small>{ket}</small></div><div class="sel">' + "".join(f'<i class="{"ya" if j < isi else ""}" style="--w:{"#B9643C" if n == "Fakir" else "#E2B04A"}"><b></b></i>' for j in range(10)) + "</div></div>"
         return o + "</div>"
     return ""
-penuh = lambda a: bool(a.get("daftar") or a.get("gambar") == "butuh")
+penuh = lambda a: bool((a.get("pengantar") and len(a["arab"]) + len(a["teks"]) > 28) or a.get("daftar") or a.get("gambar") == "butuh")
 
 def buat(ID, nama=None):
     D = json.loads((ROOT / f"src/reel/{ID}.json").read_text("utf-8")); ASLI = ID; ID = D.get("sumber", ID); seri = "sumber" in D; T = D["durasi"]; A = D["adegan"]
@@ -111,14 +111,14 @@ def buat(ID, nama=None):
         if a["jenis"] == "hook":
             isi = '<div class="hook">' + "".join(f'<div class="baris-hook" data-a="{k[0][1]:.3f}">' + " ".join(f'<span class="topeng"><span class="h{" emas" if w[0] in TEKAN[ID] else ""}" data-a="{w[1]:.3f}">{E(w[0])}</span></span>' for w in k) + "</div>" for k in a["kalimat"]) + "</div>"
         elif a["jenis"] == "bagian":
-            isi = f'<div class="hook buka"><div class="bk1">BAGIAN {D["episode"]}</div><div class="bk2">{E(D["judul"])}</div></div>'
+            isi = f'<div class="hook buka"><div class="bk1">BAGIAN {D["episode"]}{" · " + E(D["awalan"].strip().upper()) if D.get("awalan") else ""}</div><div class="bk2">{E(D["judul"])}</div></div>'
         elif a["jenis"] == "penutup":
             isi = '<div class="tutup"><div class="tt">' + "<br>".join(" ".join(f'<span class="topeng"><span class="h" data-a="{w[1]:.3f}">{E(w[0])}</span></span>' for w in k) for k in a["teks"]) + f'</div><div class="lanjut"><b>{E(D["bersambung"][0]) if seri else "EPISODE BERIKUTNYA"}</b><span>{E(D["bersambung"][1] if seri else D["lanjut"])}</span></div><div class="sumber"><b>SUMBER</b>Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami<br>Kasyifatus Saja, Syekh Muhammad Nawawi al-Bantani</div></div>'
         else:
             matan = a["jenis"] == "matan"
             if matan:
-                n = len(a["arab"]); fs = 88 if a.get("pengantar") else 78 if n > 8 else 86 if n > 4 else 112
-                dalam = f'<div class="label">{E(a.get("label") or "MATAN SAFINATUN NAJAH")}</div>' + (f'<div class="antar">{kata(a["pengantar"], "id")}</div>' if a.get("pengantar") else "") + f'<div class="arab" style="font-size:{fs}px">{kata(a["arab"], "ar")}</div><div class="arti">{kata(a["teks"], "id")}</div>' + (f'<div class="antar rw">{kata(a["teks2"], "id")}</div>' if a.get("teks2") else "")
+                n = len(a["arab"]); fs = (50 if n > 18 else 60 if pn else 88) if a.get("pengantar") else 78 if n > 8 else 86 if n > 4 else 112
+                dalam = f'<div class="label">{E(a.get("label") or "MATAN SAFINATUN NAJAH")}</div>' + (f'<div class="antar">{kata(a["pengantar"], "id")}</div>' if a.get("pengantar") else "") + f'<div class="arab" style="font-size:{fs}px">{kata(a["arab"], "ar")}</div><div class="arti"{' style="font-size:36px;margin-top:10px;padding:14px 24px"' if len(a["teks"]) > 30 else ' style="font-size:40px;margin-top:12px;padding:16px 24px"' if pn else ""}>{kata(a["teks"], "id")}</div>' + (f'<div class="antar rw">{kata(a["teks2"], "id")}</div>' if a.get("teks2") else "")
             else:
                 ly = layar(a["teks"]); besar = 46 if max(map(len, ly)) > 18 else 50
                 dalam = f'<div class="label">PENJELASAN SYEKH NAWAWI · HLM. {a["hlm"]}</div><div class="kutip" style="font-size:{40 if len(a["kutip"]) > 90 else 48}px">{E(a["kutip"])}</div><div class="tumpuk" style="font-size:{besar}px">' + "".join(f'<div class="ly" data-a="{l[0][1]:.3f}">{kata(l, "id")}</div>' for l in ly) + "</div>" + daftar(a)
@@ -128,7 +128,7 @@ def buat(ID, nama=None):
         r = a["rukun"]
         if a["jenis"] in ("matan", "syarah") and r != lalu:
             z = next((b["mulai"] for b in A[i:] if b["rukun"] != r or b["jenis"] == "penutup"), T)
-            teks = f'<i>{r}</i>{E(NAMA[ID][r-1])}' if r else E("Lima Rukun Islam" if seri else D["judul"])
+            teks = f'<i>{r}</i>{E(NAMA[ID][r-1])}' if r else E({"rukun-islam": "Lima Rukun Islam", "rukun-iman": "Enam Rukun Iman"}[ID] if seri else D["judul"])
             judul.append(f'<div id="j{r}" class="clip judul" data-start="{a["mulai"]:.3f}" data-duration="{z - a["mulai"]:.3f}" data-track-index="2"><div class="jt">{teks}</div></div>'); lalu = r
     bab = []
     for a in A:
@@ -221,7 +221,8 @@ else{tl.fromTo(".alas",{y:26,opacity:1},{y:0,opacity:1,duration:.6,ease:"power3.
 if(!D.buka)tl.to("#wadah",{scale:1.03,duration:D.t1-2.6,transformOrigin:"50% 50%",ease:"sine.inOut"},2.4);
 // kecil ke atas
 tl.to("#wadah",{scale:.68,y:-66,duration:.95,ease:"power3.inOut"},D.t1-.25);
-if(D.buka){const r=D.bab[0][0],m=1.15;for(let i=0;i<N;i++)if(i!==r-1)tl.to(id(i),{opacity:i<r-1?.62:0,duration:.6},m);tl.to("#s"+r,{opacity:1,duration:.6},m);tl.to("#t"+r,{y:-22,duration:.3,ease:"power2.out"},m).to("#t"+r,{y:0,duration:.6,ease:"bounce.out"},m+.3);
+if(D.buka){const r=D.bab.length?D.bab[0][0]:0,m=iman?1.9:1.15;if(r)for(let i=0;i<N;i++)if(i!==r-1){tl.to(id(i),{opacity:i<r-1?.62:0,duration:.6},m);if(iman)tl.to("#g"+(i+1),{opacity:i<r-1?.62:.05,duration:.6},m)}
+ if(r)tl.to("#s"+r,{opacity:1,duration:.6},m);tl.to("#t"+r,{y:-22,duration:.3,ease:"power2.out"},m).to("#t"+r,{y:0,duration:.6,ease:"bounce.out"},m+.3);
  tl.fromTo(".bk1",{opacity:0,y:30,letterSpacing:"26px"},{opacity:1,y:0,letterSpacing:"10px",duration:.8,ease:"power3.out"},.1);tl.fromTo(".bk2",{opacity:0,y:70,scale:.86},{opacity:1,y:0,scale:1,duration:.8,ease:"back.out(1.7)"},.95);tl.to(".buka",{y:-50,opacity:0,duration:.3,ease:"power2.in"},D.t1-.32)}
 const redup=(i,o,m)=>{tl.to(id(i),{opacity:o,duration:.6},m);if(iman)tl.to("#g"+(i+1),{opacity:Math.max(o,.05),duration:.6},m)};
 D.bab.forEach(([r,m0],b)=>{const m=b||!D.buka?m0:D.t1;
@@ -238,7 +239,7 @@ D.bab.forEach(([r,m0],b)=>{const m=b||!D.buka?m0:D.t1;
 });
 hidup("#medali svg.cincin",{scale:1},{scale:1.025},2.2);
 // adegan daftar: panggung menyingkir, judul naik, kartu penuh
-D.penuh.forEach(([m,z])=>{tl.to("#wadah,#medali",{opacity:0,duration:.35,ease:"power2.in"},m-.3).to("#wadah,#medali",{opacity:1,duration:.5},z-.1);
+D.penuh.forEach(([m,z])=>{tl.to("#wadah,#medali",{opacity:0,duration:.35,ease:"power2.in"},m-.3).to(z>D.akhir-.6?"#wadah":"#wadah,#medali",{opacity:1,duration:.5},z-.1);
  q(".judul").forEach(j=>{const a=+j.dataset.start,b=a+ +j.dataset.duration;if(a<z&&b>m)tl.to(j,{y:-322,duration:.6,ease:"power3.inOut"},m-.3).to(j,{y:0,duration:.6,ease:"power3.inOut"},z-.35)})});
 q(".br").forEach(b=>{const a=+b.dataset.a,z=+b.dataset.z;tl.fromTo(b,{opacity:.25,x:-26,scale:.985},{opacity:1,x:0,scale:1,backgroundColor:"#F6DB98",boxShadow:"inset 0 0 0 4px #D9A63E",duration:.45,ease:"back.out(1.7)"},a-.12);tl.to(b,{backgroundColor:"#F8EBCB",boxShadow:"inset 0 0 0 0px #D9A63E",duration:.4},z-.15)});
 q(".bt2").forEach(b=>{const a=+b.dataset.a;tl.fromTo(b,{opacity:.4},{opacity:1,duration:.4},a-.1);tl.fromTo(b.querySelectorAll(".ya b"),{scaleY:0},{scaleY:1,duration:.4,ease:"back.out(1.6)",stagger:.07},a-.05)});

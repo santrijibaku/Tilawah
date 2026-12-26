@@ -1,0 +1,16 @@
+{
+ "id": "pembuka-seri",
+ "judul": "Penjelasan Safinatun Najah",
+ "status": "DRAF, menunggu ACC. Belum direkam.",
+ "sumber": "Kasyifatus Saja (Syekh Nawawi al-Bantani), mukadimah, hlm. 2, cetakan 1298 H; perkenalan penulis dan kitab dari naskah pengantar-1 dan pengantar-2 (src/safinah.json).",
+ "adegan": [
+  {"jenis": "hook", "teks": "Bagi banyak santri, inilah pelajaran fiqih yang pertama: Safinatun Najah. Artinya, perahu keselamatan.", "dasar": "pengantar-2"},
+  {"jenis": "syarah", "teks": "Penulisnya Syekh Salim bin Sumair al-Hadhrami. Beliau berasal dari Hadhramaut, dan wafat di Batavia.", "arab": "للشيخ العالم الفاضل سالم بن سمير الحضرمي إقليما والبتاوي وفاة", "dasar": "hlm. 2; pengantar-1"},
+  {"jenis": "syarah", "teks": "Lalu Syekh Nawawi al-Bantani, ulama dari Tanara, Banten, menulis penjelasannya. Namanya Kasyifatus Saja.", "arab": "وسميتها كاشفة السجا في شرح سفينة النجا", "dasar": "hlm. 2"},
+  {"jenis": "syarah", "teks": "Beliau menulis: catatan ini melengkapi masalah-masalahnya, mengurai yang sulit, dan merinci yang masih umum.", "arab": "تتمم مسائله وتفك مشكله وتفصل مجمله", "dasar": "hlm. 2"},
+  {"jenis": "syarah", "teks": "Untuk siapa? “Sebagai pengingat bagi diriku, dan bagi orang-orang yang masih kurang seperti aku.”", "arab": "وضعتها لتكون تذكرة لنفسي وللقاصرين مثلي من أبناء جنسي", "dasar": "hlm. 2"},
+  {"jenis": "syarah", "teks": "Apa yang beliau harapkan? Hanya doa seorang yang saleh, yang mengambil manfaat dari satu masalah di dalamnya, lalu manfaat itu kembali kepada beliau di dalam kubur.", "arab": "وما حملني على جمعها إلا رجاء دعوة رجل صالح ينتفع منها بمسئلة فيعود نفعها علي في قبري", "dasar": "hlm. 2"},
+  {"jenis": "ajakan", "teks": "Di seri ini, kita pelajari penjelasan beliau, satu bab demi satu bab. Kita mulai dari rukun Islam."},
+  {"jenis": "tutup", "teks": "Simpan video ini, dan bagikan ke orang yang kamu sayang.", "bersambung": "Rukun Islam · Bagian 1: Arti Islam"}
+ ]
+}

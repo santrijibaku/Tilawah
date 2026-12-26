@@ -8,3 +8,4 @@ Cara membuat: `scripts/buat_reel_syarah.py` (isi & suara) -> `scripts/buat_reel_
 
 - `rukun-islam/`: seri 5 bagian, penjabaran lengkap video panjang (kecuali hadis kurma sedekah di bagian Zakat).
 - `ringkas/`: versi satu video per bab.
+- `rukun-iman/`: seri 7 bagian, penjabaran lengkap video panjang.

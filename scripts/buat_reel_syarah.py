@@ -22,12 +22,15 @@ SERI = {"rukun-islam": {"kepala": "RUKUN ISLAM", "tutup": ("SERI BERIKUTNYA", "E
     ("Shalat", [(13, 2, None), (14, 2, None), (15, 2, None), (16, 2, None), (17, 2, None), (18, 2, None), (19, 2, None), (36, 0, None)]),
     # hadis kurma sedekah (adegan 26, 23 detik) hanya ada di video panjang, agar bagian ini tidak hampir 2 menit
     ("Zakat", [(20, 3, None), (21, 3, None), (22, 3, None), (23, 3, None), (24, 3, None), (25, 3, None), (36, 0, None)]),
-    ("Puasa & Haji", [(27, 4, None), (28, 4, None), (29, 4, None), (30, 4, None), (32, 5, None), (33, 5, None), (34, 5, None), (36, 0, None)])]}}
+    ("Puasa & Haji", [(27, 4, None), (28, 4, None), (29, 4, None), (30, 4, None), (32, 5, None), (33, 5, None), (34, 5, None), (36, 0, None)])]},
+ "rukun-iman": {"kepala": "RUKUN IMAN", "awalan": "Iman kepada ", "tutup": ("SERI BERIKUTNYA", "Makna Laa Ilaaha Illallah"), "bagian": [
+    (nama, [(i, r, None) for i in range(a, z + 1)] + [(43, 0, None)]) for r, (nama, a, z) in enumerate([
+        ("Arti Iman", 2, 7), ("Allah", 8, 12), ("Malaikat", 13, 17), ("Kitab-Kitab", 18, 23), ("Para Rasul", 24, 29), ("Hari Akhir", 30, 35), ("Takdir", 36, 41)])]}}
 for bab, q in SERI.items():
     J = [x[0] for x in q["bagian"]]
     for n, (nama, adg) in enumerate(q["bagian"], 1):
-        PILIH[f"{bab}-{n}"] = {"sumber": bab, "episode": n, "adegan": adg, "judul": nama, "kepala": f"{q['kepala']} · BAGIAN {n}/{len(J)}",
-                               "bersambung": ["BERSAMBUNG KE BAGIAN " + str(n + 1), J[n]] if n < len(J) else list(q["tutup"]), "lanjut": ""}
+        PILIH[f"{bab}-{n}"] = {"sumber": bab, "episode": n, "adegan": adg, "judul": nama, "awalan": q.get("awalan", "") if n > 1 else "", "kepala": f"{q['kepala']} · BAGIAN {n}/{len(J)}",
+                               "bersambung": ["BERSAMBUNG KE BAGIAN " + str(n + 1), q.get("awalan", "") + J[n]] if n < len(J) else list(q["tutup"]), "lanjut": ""}
 AWAL, AKHIR = 0.35, 0.6
 
 def daun(x):
@@ -68,5 +71,5 @@ for ID, P in PILIH.items():
     y = np.concatenate(suara)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", str(SR), "-b:a", "192k",
                     str(ROOT / f"public/narasi/reel-syarah/{ID}.mp3")], input=y.tobytes(), check=True)
-    (ROOT / f"src/reel/{ID}.json").write_text(json.dumps({"id": ID, "judul": P.get("judul", D["judul"]), **{k: P[k] for k in ("sumber", "kepala", "bersambung") if k in P}, "episode": P["episode"], "lanjut": P["lanjut"], "durasi": round(t, 4), "adegan": keluar}, ensure_ascii=False, indent=0), "utf-8")
+    (ROOT / f"src/reel/{ID}.json").write_text(json.dumps({"id": ID, "judul": P.get("judul", D["judul"]), **{k: P[k] for k in ("sumber", "kepala", "awalan", "bersambung") if k in P}, "episode": P["episode"], "lanjut": P["lanjut"], "durasi": round(t, 4), "adegan": keluar}, ensure_ascii=False, indent=0), "utf-8")
     print(ID, round(t, 2), "s", round(t * 30), "frame; tepi paling keras", max(tepi))
