@@ -176,3 +176,10 @@ Pemilik: "Bisa perbaiki bentuk 3D tokoh, lebih detail muka dll." Pilihan pemilik
 - Render 389 frame tanpa kedip (lonjakan hanya di frame sapuan). Video: arsip-uji/uji-3d-v8.mp4.
 - Pemilik: "Suara koin hilangkan." Gemerincing koin dihapus. Yang tersisa hanya gemerisik kantong saat serah terima. File suara koin dan langkah yang tidak dipakai lagi dihapus dari public/sfx.
 - Pemilik: suara kantong juga dihilangkan. Sekarang tidak ada efek suara sama sekali, hanya narasi. `src/Suara3D.tsx` disimpan untuk keperluan nanti.
+
+## 3q. Video 40 penuh versi 3D, pembaruan v8 (cabang `riyadus-3d`)
+Pemilik: "Untuk saat ini oke. Render."
+- Semua perbaikan v6–v8 diterapkan: efek lensa, goyang tangan, jalur tanpa tabrakan, gerak rekaman Mixamo, kepala dipahat. Tidak ada efek suara (hanya narasi). Teks tidak berubah.
+- Ditemukan 1 frame cacat (frame 346): lantai kayu tembus ke atas karpet, karena kedalaman pada efek lensa kurang teliti. Diperbaiki dengan menurunkan lantai kayu 2 cm di bawah karpet. Render ulang penuh 1826 frame (±34 menit). Lonjakan kecerahan hanya di frame sapuan.
+- Disambung lagi dengan `scripts/gabung_hook.sh`. Hasil: `out/hadist-40-3d.mp4` (66,2 detik: hook 9,0 + pengantar 5,4 + cerita) dan `out/hadist-40-3d-kisah.mp4` (60,9 detik).
+- Sosok cahaya Rasulullah ﷺ tetap PERLU DIPERIKSA USTADZ sebelum tayang.
