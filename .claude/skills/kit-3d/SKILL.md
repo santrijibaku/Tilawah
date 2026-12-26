@@ -53,7 +53,7 @@ Penyambungan: `kit-3d/scripts/gabung_hook.sh (P=kit-3d/pengantar/pembuka-3d.mp4)
 ### Catatan untuk video lukis 2D (Asbabun Nuzul, 26 Des 2026)
 - `render_bagi.sh` hanya mempercepat adegan three.js (WebGL tanpa GPU berjalan satu utas). Untuk video lukis 2D, uji 13 detik: satu proses `--concurrency=4` = 3 menit 39 detik, `render_bagi.sh` 4 proses = 5 menit 56 detik (lebih lambat karena bundel, daftar komposisi, dan render suara terpisah). Jadi untuk lukis 2D pakai `scripts/render-semua.sh` (sudah `--concurrency=4`).
 - `render_bagi.sh` sekarang bisa uji sebagian: `MULAI=360 AKHIR=749 bash scripts/render_bagi.sh ...`. Chrome bawaan = headless shell Playwright; `GL` kosong = bawaan Remotion (isi `GL=angle` untuk three.js).
-- Mode `halus` di AsbabKisah (`src/transisi.tsx`): sapuan cahaya emas antaradegan dan antarbidikan, kamera tanpa roll/tilt/hentakan, goyang tangan dikecilkan, color grading hangat. Aktif dengan props `"halus": true` (atau `HALUS=1 scripts/render-semua.sh k:p`).
+- Mode `halus` di AsbabKisah (`src/transisi.tsx`): lebur halus antaradegan dan antarbidikan (sapuan cahaya emas DIHAPUS atas permintaan pemilik 26 Des 2026, jangan dipakai lagi di seri asbab), kamera tanpa roll/tilt/hentakan, goyang tangan dikecilkan, color grading hangat. Aktif dengan props `"halus": true` (atau `HALUS=1 scripts/render-semua.sh k:p`).
 
 ## Skill pendukung
 `threejs-*` (MIT, cloudai-x/threejs-skills), `gsap-animation`, `remotion-best-practices`.

@@ -29,7 +29,7 @@ panel 1 tokoh di pintu, panel 2 tokoh sudah di masjid. Jadi tidak perlu klip vid
 - 3-4 panel per halaman, jarak antarpanel (gutter) 30-40 px, bingkai tinta 6 px, bayangan offset.
 - Pola: lebar atas (1000x560) -> dua panel tegak (480x640) -> lebar bawah (1000x380). Panel boleh miring ±1°.
 - Satu kalimat narasi = satu panel (atau satu balon). Panel berikutnya muncul tepat saat kalimatnya dibaca (`muncul` = frame mulai kalimat dari `waktu.json`).
-- Setelah halaman penuh: ganti halaman dengan sapuan cahaya emas (`Sapu` di `src/transisi.tsx`) atau geser halaman.
+- Setelah halaman penuh: ganti halaman (panel baru masuk satu per satu). Jangan pakai sapuan cahaya emas (dihapus atas permintaan pemilik).
 - Kotak narasi (krem, bingkai tinta) untuk narator; balon putih untuk ucapan tokoh. Teks tetap sama dengan naskah (tidak diubah).
 - Kartu ayat, pelajaran, dan penutup tetap memakai kartu lama (konsisten dengan seri).
 

@@ -174,7 +174,8 @@ export const LapisanKomik: React.FC<{adegan: AdeganK[]; teks: TeksK[]; tema: Tem
   if (!aktif) return null;
   const awal = Math.round(aktif[0].mulai * fps);
   const akhir = Math.round(aktif[aktif.length - 1].selesai * fps);
-  const masuk = interpolate(f, [awal, awal + 8], [0, 1], {extrapolateRight: 'clamp'});
+  // kertas selalu penuh (tidak memudar) supaya pergantian halaman tidak berkedip gelap; panel masuk sendiri-sendiri
+  const masuk = 1;
   const kal = teks.filter((t) => t.mulai <= detik + 0.05 && t.mulai >= aktif[0].mulai - 0.05).pop();
   const kalMulai = kal ? Math.round(kal.mulai * fps) : 0;
   const kalMasuk = interpolate(f, [kalMulai, kalMulai + 7], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
