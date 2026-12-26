@@ -380,10 +380,8 @@ export const BUNYI_LUAR: Bunyi[] = [
   // suara langkah dihapus (pemilik: mengganggu)
   // Yazid menyerahkan kantong kepada laki-laki di masjid
   {f: 64, file: 'sfx/kantong.wav', vol: 0.35},
-  {f: 69, file: 'sfx/gemerincing.wav', vol: 0.12},
   // laki-laki itu menyerahkan kantong kepada Ma'n
   {f: 162, file: 'sfx/kantong.wav', vol: 0.35},
-  {f: 168, file: 'sfx/gemerincing.wav', vol: 0.12},
 ];
 
 export const Uji3D: React.FC = () => {

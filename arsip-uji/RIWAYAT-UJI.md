@@ -174,3 +174,4 @@ Pemilik: "Bisa perbaiki bentuk 3D tokoh, lebih detail muka dll." Pilihan pemilik
 - Rambut dan jenggot mengikuti bentuk kepala: rambut sampai tengkuk dan berhenti di atas telinga; jenggot dari cambang ke rahang dan dagu. Tepinya halus. Telinga dibuat berlekuk, leher sedikit lebih besar.
 - Komposisi cek kepala dari dekat: `UjiKepala` (depan, 3/4, samping, belakang; prop `peci`). Hasilnya: arsip-uji/kepala-v8.png.
 - Render 389 frame tanpa kedip (lonjakan hanya di frame sapuan). Video: arsip-uji/uji-3d-v8.mp4.
+- Pemilik: "Suara koin hilangkan." Gemerincing koin dihapus. Yang tersisa hanya gemerisik kantong saat serah terima. File suara koin dan langkah yang tidak dipakai lagi dihapus dari public/sfx.
