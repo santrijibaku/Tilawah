@@ -124,7 +124,7 @@ export const ReelSyarah: React.FC<{d: DataReel}> = ({d}) => {
         const lama = s(x.selesai) - s(x.mulai);
         return <Sequence key={i} from={s(x.mulai)} durationInFrames={lama}><Lebur lama={lama} pertama={i === 0}><Adeganku a={x} d={d} /></Lebur></Sequence>;
       })}
-      <div style={{position: 'absolute', left: 90, right: 90, top: 1522, height: 6, background: '#ffffff22', borderRadius: 3}}>
+      <div style={{position: 'absolute', left: 90, right: 90, top: 1546, height: 6, background: '#ffffff22', borderRadius: 3}}>
         <div style={{width: `${(f / s(d.durasi)) * 100}%`, height: '100%', background: EMAS, borderRadius: 3}} />
       </div>
       <Audio src={staticFile(`narasi/reel-syarah/${d.id}.mp3`)} />
