@@ -46,6 +46,14 @@ Penerapan untuk Riyadus (saran, belum diuji):
 - Berat di CPU (uji dulu waktunya): bloom/AO/color grading lewat `@react-three/postprocessing`, refleksi air.
 - Video ber-Blender (Claude + Blender) memakai alat lain; Blender gratis tapi render realistis butuh GPU atau sangat lama di CPU.
 
+## 5 alat dari video referensi "bikin dunia 3D bareng Claude" (dinilai untuk proyek ini)
+1. **MapAnything** (facebookresearch) - beberapa foto/video -> model 3D ukuran asli. Butuh GPU; kita tidak punya foto lokasi asli. TIDAK dipakai.
+2. **mcp-for-blender** (ahujasid/blender-mcp) - Claude mengendalikan Blender dengan bahasa biasa. Untuk sesi di komputer pemilik yang ada Blender. Di sandbox cukup `blender --background --python skrip.py` tanpa MCP.
+3. **Hunyuan3D-2** (Tencent) - satu foto -> model 3D detail. Butuh GPU besar. Alternatif gratis: web resmi Hunyuan3D; pemilik membuat model (tokoh TANPA WAJAH, benda) lalu mengirim file .glb, Claude memasangnya di three.js.
+4. **UniRig** (VAST-AI-Research) - memasang rangka (rig) otomatis ke model. Butuh GPU. Alternatif: rangka sendiri (sudah ada di `Manusia`) atau auto-rig gratis Mixamo oleh pemilik.
+5. **Poly Haven** - perpustakaan gratis CC0: tekstur foto (batu pasir, plester, kayu, kain), HDRI langit (pencahayaan realistis), model benda. Paling berguna dan ringan di CPU. Butuh akses host `api.polyhaven.com` dan `dl.polyhaven.org`.
+Urutan yang disarankan: (a) Poly Haven untuk tekstur + HDRI, (b) model .glb dari Hunyuan3D web bila perlu benda khusus, (c) gerak tetap dari kerangka kita sendiri.
+
 ## Cara di repo ini
 - Pustaka: `src/Dunia3D.tsx` (tokoh `Manusia`, masjid, rumah, palem) dan `src/Detail3D.tsx` (tekstur batu berelief, tenun, tangga, guci, debu, `Sapu`). Contoh koreografi: `src/Uji3D.tsx` (waktu global `tg`, fungsi `gerak`). Semua ada di cabang `skill-remotion`.
 - Tekstur dibuat dengan canvas (bukan filter SVG feTurbulence layar penuh, itu bikin kedip).
