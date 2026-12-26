@@ -11,8 +11,8 @@ E = html.escape
 AR = "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFC,U+200C-200F"
 
 NAMA = {"rukun-islam": ["Syahadat", "Shalat", "Zakat", "Puasa Ramadhan", "Haji"],
-        "rukun-iman": ["Iman kepada Allah", "Iman kepada malaikat", "Iman kepada kitab-kitab", "Iman kepada para rasul", "Iman kepada hari akhir", "Iman kepada takdir"]}
-TEKAN = {"rukun-islam": {"lima", "perkara.", "maksud"}, "rukun-iman": {"Allah,", "malaikat,", "kitab,", "rasul,", "akhir,", "takdir.", "yakini"}}
+        "rukun-iman": ["Iman kepada Allah", "Iman kepada malaikat", "Iman kepada kitab-kitab", "Iman kepada para rasul", "Iman kepada hari akhir", "Iman kepada takdir"], "pembuka": []}
+TEKAN = {"rukun-islam": {"lima", "perkara.", "maksud"}, "rukun-iman": {"Allah,", "malaikat,", "kitab,", "rasul,", "akhir,", "takdir.", "yakini"}, "pembuka": {"Safinatun", "Najah,", "Kasyifatus", "Saja."}}
 
 # ---------- Gambar panggung ----------
 def bintang8(cx, cy, r, dalam=0.62):
@@ -40,11 +40,26 @@ def rasi():
     o.append('<g id="atap"><circle cx="450" cy="372" r="150" fill="url(#gSinar)" opacity=".55"/><circle cx="450" cy="372" r="84" fill="#2F6B42" stroke="#E2B04A" stroke-width="8"/><text x="450" y="388" text-anchor="middle" font-size="46" fill="#FFF8E8">IMAN</text></g></svg>')
     return "".join(o)
 
+def kitab():
+    """Panggung pembuka: dua kitab berdampingan (matan dan syarahnya)."""
+    o = ['<svg id="panggung" viewBox="0 0 900 470" width="900" height="470" style="overflow:visible">',
+         '<g class="alas"><rect x="60" y="424" width="780" height="22" rx="8" fill="#C9A66B"/><rect x="36" y="444" width="828" height="22" rx="8" fill="#A9834B"/></g><g id="atap"></g>']
+    for i, (x, w, tebal, j, warna, gelap) in enumerate([(130, 250, 22, ("Safinatun", "Najah"), "#2F6B42", "#1F4B2E"), (500, 270, 62, ("Kasyifatus", "Saja"), "#7A2F42", "#54202E")]):
+        c = x + w / 2; y = 44
+        def buku(kulit, sisi, emas, kertas, huruf):
+            hias = (f'<g transform="translate({c} 312)"><path d="M 4 -56 C 30 -40 46 -16 48 4 L 4 4 Z M -4 -46 C -24 -30 -36 -12 -38 4 L -4 4 Z" fill="{emas}"/><path d="M -54 12 L 54 12 C 48 28 40 34 34 34 L -36 34 C -44 30 -50 22 -54 12 Z" fill="{emas}"/></g>' if i == 0 else
+                    f'<g fill="none" stroke="{emas}" stroke-width="4"><polygon points="{bintang8(c, 305, 52, .76)}"/><polygon points="{bintang8(c, 305, 32, .66)}" fill="{emas}"/></g>')
+            return (f'<path d="M {x+w} {y+8} l {tebal} 12 V 424 H {x+w} Z" fill="{kertas}"/>' + "".join(f'<path d="M {x+w+q} {y+12+q*12/tebal:.0f} V 420" stroke="{sisi}" stroke-opacity=".28" stroke-width="2"/>' for q in range(8, tebal, 8)) +
+                    f'<rect x="{x}" y="{y}" width="{w}" height="380" rx="10" fill="{kulit}"/><rect x="{x}" y="{y}" width="26" height="380" rx="8" fill="{sisi}"/><rect x="{x+40}" y="{y+18}" width="{w-58}" height="344" rx="12" fill="none" stroke="{emas}" stroke-width="5"/><rect x="{x+50}" y="{y+28}" width="{w-78}" height="324" rx="8" fill="none" stroke="{emas}" stroke-width="2"/>'
+                    f'<text x="{c+11}" y="{y+100}" text-anchor="middle" font-size="31" fill="{huruf}">{j[0]}</text><text x="{c+11}" y="{y+148}" text-anchor="middle" font-size="31" fill="{huruf}">{j[1]}</text><g transform="translate(11 0)">{hias}</g>')
+        o.append(f'<g class="tiang" id="t{i+1}"><ellipse class="sinar" id="s{i+1}" cx="{c}" cy="230" rx="260" ry="290" fill="url(#gSinar)" opacity="0"/>{buku("#3E4364", "#30344F", "#7E8099", "#8B8DA3", "#B9BBCB")}<g class="nyala" id="n{i+1}">{buku(warna, gelap, "#E8BC5C", "#F3E3BD", "#FFF3D6")}</g></g>')
+    return "".join(o) + "</svg>"
+
 # ---------- Ikon 300x300 yang bergerak ----------
 def sinarbulat(n, r1, r2, w=5, kelas="ray"):
     return f'<g class="{kelas}">' + "".join(f'<line x1="{150+r1*math.cos(a):.1f}" y1="{150+r1*math.sin(a):.1f}" x2="{150+(r2 if i%2 else r2-14)*math.cos(a):.1f}" y2="{150+(r2 if i%2 else r2-14)*math.sin(a):.1f}" stroke="#F2C46D" stroke-width="{w}" stroke-linecap="round"/>' for i in range(n) for a in [2 * math.pi * i / n]) + "</g>"
 LENTERA = '<g class="ayun"><line x1="150" y1="{a}" x2="150" y2="{b}" stroke="#E2B04A" stroke-width="4"/><g transform="translate(150 {b})"><circle class="api" cx="0" cy="44" r="62" fill="url(#gSinar)"/><path d="M -20 12 L 20 12 L 30 26 L -30 26 Z" fill="#E2B04A"/><path d="M -28 26 L 28 26 L 22 70 L -22 70 Z" fill="#FFE9B0" stroke="#E2B04A" stroke-width="4"/><path class="api" d="M 0 34 C 10 46 9 60 0 62 C -9 60 -10 46 0 34 Z" fill="#E8792B"/><rect x="-28" y="70" width="56" height="9" rx="3" fill="#E2B04A"/><path d="M -8 12 A 8 8 0 0 1 8 12" fill="none" stroke="#E2B04A" stroke-width="4"/></g></g>'
-IKON = {
+IKON = {"pembuka": [],
  "rukun-islam": [
   sinarbulat(20, 98, 124) + '<g class="denyut"><path d="M150 220 C 84 172 76 132 96 110 C 114 92 140 98 150 122 C 160 98 186 92 204 110 C 224 132 216 172 150 220 Z" fill="#E2B04A"/><path d="M150 202 C 100 164 96 136 108 122 C 122 110 142 116 150 142 C 158 116 178 110 192 122 C 204 136 200 164 150 202 Z" fill="#FFF1C9"/></g>',
   '<path d="M 76 236 L 76 140 C 76 96 122 82 150 48 C 178 82 224 96 224 140 L 224 236 Z" fill="#203A5C" stroke="#E2B04A" stroke-width="7"/><path d="M 98 236 L 98 146 C 98 114 130 104 150 78 C 170 104 202 114 202 146 L 202 236 Z" fill="#17284A"/>' + LENTERA.format(a=78, b=108) + '<path d="M 104 236 L 196 236 L 214 262 L 86 262 Z" fill="#8E3B46" stroke="#E2B04A" stroke-width="4"/>',
@@ -89,6 +104,8 @@ def daftar(a):
             m = saat(ws, k); o += f'<div class="bt2" data-a="{m:.3f}"><div class="bk"><span>{n}: {isi}</span><small>{ket}</small></div><div class="sel">' + "".join(f'<i class="{"ya" if j < isi else ""}" style="--w:{"#B9643C" if n == "Fakir" else "#E2B04A"}"><b></b></i>' for j in range(10)) + "</div></div>"
         return o + "</div>"
     return ""
+def kolom(a):
+    return '<div class="kol">' + "".join(f'<div class="kl2 w{i+1}" data-a="{m:.3f}"><small>{E(s)}</small><b>{E(u)}</b><span>{E(v)}</span></div>' for i, (m, s, u, v) in enumerate(a["kolom"])) + "</div>" if a.get("kolom") else ""
 penuh = lambda a: bool((a.get("pengantar") and len(a["arab"]) + len(a["teks"]) > 28) or a.get("daftar") or a.get("gambar") == "butuh")
 
 def buat(ID, nama=None):
@@ -121,14 +138,14 @@ def buat(ID, nama=None):
                 dalam = f'<div class="label">{E(a.get("label") or "MATAN SAFINATUN NAJAH")}</div>' + (f'<div class="antar">{kata(a["pengantar"], "id")}</div>' if a.get("pengantar") else "") + f'<div class="arab" style="font-size:{fs}px">{kata(a["arab"], "ar")}</div><div class="arti"{' style="font-size:36px;margin-top:10px;padding:14px 24px"' if len(a["teks"]) > 30 else ' style="font-size:40px;margin-top:12px;padding:16px 24px"' if pn else ""}>{kata(a["teks"], "id")}</div>' + (f'<div class="antar rw">{kata(a["teks2"], "id")}</div>' if a.get("teks2") else "")
             else:
                 ly = layar(a["teks"]); besar = 46 if max(map(len, ly)) > 18 else 50
-                dalam = f'<div class="label">PENJELASAN SYEKH NAWAWI · HLM. {a["hlm"]}</div><div class="kutip" style="font-size:{40 if len(a["kutip"]) > 90 else 48}px">{E(a["kutip"])}</div><div class="tumpuk" style="font-size:{besar}px">' + "".join(f'<div class="ly" data-a="{l[0][1]:.3f}">{kata(l, "id")}</div>' for l in ly) + "</div>" + daftar(a)
+                dalam = f'<div class="label">{E(a["label"]) if ID == "pembuka" else "PENJELASAN SYEKH NAWAWI · HLM. " + a["hlm"]}</div>' + (f'<div class="kutip" style="font-size:{40 if len(a["kutip"]) > 90 else 48}px">{E(a["kutip"])}</div>' if a["kutip"] else "") + f'<div class="tumpuk" style="font-size:{besar}px">' + "".join(f'<div class="ly" data-a="{l[0][1]:.3f}">{kata(l, "id")}</div>' for l in ly) + "</div>" + daftar(a) + kolom(a)
             sudut = "".join(f'<svg class="sudut u{q}" width="64" height="64" viewBox="0 0 64 64"><path d="M 6 58 L 6 26 L 16 16 L 26 6 L 58 6" fill="none" stroke="#D9A63E" stroke-width="4" stroke-linecap="round"/><polygon points="{bintang8(15, 15, 7)}" fill="#D9A63E"/></svg>' for q in range(4))
             isi = f'<div class="kartu{" penuh" if pn else ""}">{sudut}{dalam}</div>'
         adegan.append(f"<div {kls}>{isi}</div>")
         r = a["rukun"]
         if a["jenis"] in ("matan", "syarah") and r != lalu:
             z = next((b["mulai"] for b in A[i:] if b["rukun"] != r or b["jenis"] == "penutup"), T)
-            teks = f'<i>{r}</i>{E(NAMA[ID][r-1])}' if r else E({"rukun-islam": "Lima Rukun Islam", "rukun-iman": "Enam Rukun Iman"}[ID] if seri else D["judul"])
+            teks = f'<i>{r}</i>{E(NAMA[ID][r-1])}' if r else E({"rukun-islam": "Lima Rukun Islam", "rukun-iman": "Enam Rukun Iman", "pembuka": "Safinatun Najah & Syarahnya"}[ID] if seri else D["judul"])
             judul.append(f'<div id="j{r}" class="clip judul" data-start="{a["mulai"]:.3f}" data-duration="{z - a["mulai"]:.3f}" data-track-index="2"><div class="jt">{teks}</div></div>'); lalu = r
     bab = []
     for a in A:
@@ -139,7 +156,7 @@ def buat(ID, nama=None):
             if pj and abs(pj[-1][1] - a["mulai"]) < .01: pj[-1][1] = a["selesai"]
             else: pj.append([a["mulai"], a["selesai"]])
     ikon = "".join(f'<svg class="ikon" id="i{n+1}" viewBox="0 0 300 300" width="250" height="250">{x}</svg>' for n, x in enumerate(IKON[ID]))
-    data = {"penuh": pj, "buka": A[0]["jenis"] == "bagian", "hadis": next((a["arab"][0][1] for a in A if a.get("pengantar")), 0), "T": T, "jenis": ID, "bab": bab, "t1": A[1]["mulai"], "akhir": A[-1]["mulai"], "kini": [[a["mulai"], a["selesai"], a["jenis"]] for a in A]}
+    data = {"penuh": pj, "buka": A[0]["jenis"] == "bagian", "hadis": next((a["arab"][0][1] for a in A if a.get("pengantar")), 0), "T": T, "jenis": ID, "fokus": [f for a in A for f in a.get("fokus", [])], "bab": bab, "t1": A[1]["mulai"], "akhir": A[-1]["mulai"], "kini": [[a["mulai"], a["selesai"], a["jenis"]] for a in A]}
     H = f'''<!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920"><title>{E(D["judul"])}</title>
 <script src="assets/gsap.min.js"></script><style>
@@ -165,6 +182,7 @@ def buat(ID, nama=None):
 .penuh{{top:565px;padding:30px 46px 34px}}.penuh .tumpuk{{min-height:180px;font-size:44px!important;margin-top:8px}}.dj{{font-size:26px;letter-spacing:3px;color:#7A5A3A;margin:14px 0 10px;text-align:left}}.df{{display:flex;flex-direction:column;gap:10px}}.df.dua{{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(3,auto)}}
 .br{{display:flex;align-items:center;gap:20px;background:#F8EBCB;border-radius:18px;padding:6px 22px;font-size:37px;text-align:left;box-shadow:inset 0 0 0 0 #D9A63E}}.br em{{font-style:normal;width:46px;height:46px;line-height:44px;border-radius:50%;background:#D9A63E;color:#fff;text-align:center;font-size:30px;flex-shrink:0}}.br span{{flex:1;white-space:nowrap}}.br small{{font-size:34px;color:#2F5D3A;text-align:right}}
 .bt2{{margin-bottom:12px}}.bk{{display:flex;justify-content:space-between;align-items:baseline;font-size:42px}}.bk small{{font-size:32px;color:#7A5A3A}}.sel{{display:flex;gap:8px;margin-top:8px}}.sel i{{flex:1;height:46px;border:3px solid #B79A72;border-radius:11px;overflow:hidden}}.sel i:nth-child(5){{margin-right:14px}}.sel b{{display:block;height:100%;background:var(--w);transform-origin:0 100%}}.sel i:not(.ya) b{{display:none}}
+.kol{{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}}.kl2{{border-radius:22px;padding:18px 14px 22px;color:#FFF3D6}}.w1{{background:#2F6B42}}.w2{{background:#7A2F42}}.kl2 small{{display:block;font-size:28px;color:#F2D48C}}.kl2 b{{display:block;font-size:52px;line-height:1.3}}.kl2 span{{display:block;font-size:31px;font-weight:400;line-height:1.3}}
 .tutup{{position:absolute;left:70px;right:70px;top:870px;text-align:center}}.tt{{font-size:64px;line-height:1.3}}.lanjut{{display:inline-block;margin-top:38px;border:3px solid #F2C46D;border-radius:24px;padding:18px 44px 22px;background:#0b103088}}.lanjut b,.sumber b{{display:block;font-size:25px;letter-spacing:4px;color:#F2C46D}}.lanjut span{{font-size:48px}}.sumber{{margin-top:26px;font-weight:400;font-size:30px;line-height:1.42}}
 </style></head><body>
 <div id="root" data-composition-id="{ASLI}" data-start="0" data-width="1080" data-height="1920" data-fps="30" data-duration="{T:.3f}">
@@ -182,7 +200,7 @@ def buat(ID, nama=None):
 <g id="kapal"><g id="goyang"><circle id="lampu" cx="70" cy="-40" r="90" fill="url(#gSinar)"/><path d="M 0 -6 L 0 -236" stroke="#C9B38A" stroke-width="6"/><path class="layar" d="M 6 -226 C 60 -170 104 -90 108 -22 L 6 -22 Z" fill="#FBF3E2"/><path class="layar" d="M -6 -200 C -50 -150 -86 -80 -90 -26 L -6 -26 Z" fill="#E6D8B8"/><path id="panji" d="M 0 -236 C 14 -250 26 -238 44 -248 L 44 -228 C 26 -218 14 -230 0 -216 Z" fill="#F2C46D"/><path d="M -124 0 L 126 0 C 116 30 98 46 84 48 L -88 48 C -104 40 -118 22 -124 0 Z" fill="#7A5A3A"/><path d="M -124 0 L 126 0 L 122 12 L -120 12 Z" fill="#A67F55"/><circle cx="70" cy="-34" r="9" fill="#FFE9B0"/><path d="M 70 -25 L 70 0" stroke="#C9B38A" stroke-width="4"/></g></g>
 {ombak("o2", 1758, 26, 300, "#172350")}{ombak("o3", 1822, 24, 420, "#0E1738")}{debu}</svg></div>
 <div id="kepala"><div class="pil">{E(D["kepala"]) if seri else "SAFINATUN NAJAH · EPISODE " + str(D["episode"])}</div><div class="mrk"><img src="assets/logo.jpg" alt="">santri_langit.id</div></div>
-<div id="wadah">{bangunan() if ID == "rukun-islam" else rasi()}</div>
+<div id="wadah">{ {"rukun-islam": bangunan, "rukun-iman": rasi, "pembuka": kitab}[ID]() }</div>
 <div id="medali"><svg class="cincin" viewBox="0 0 300 300"><circle cx="150" cy="150" r="146" fill="#131C44" fill-opacity=".85"/><circle id="lingkar" cx="150" cy="150" r="144" fill="none" stroke="#E2B04A" stroke-width="5" stroke-dasharray="905" transform="rotate(-90 150 150)"/></svg>{ikon}</div>
 {"".join(judul)}
 {"".join(adegan)}
@@ -244,6 +262,9 @@ D.penuh.forEach(([m,z])=>{tl.to("#wadah,#medali",{opacity:0,duration:.35,ease:"p
 q(".br").forEach(b=>{const a=+b.dataset.a,z=+b.dataset.z;tl.fromTo(b,{opacity:.25,x:-26,scale:.985},{opacity:1,x:0,scale:1,backgroundColor:"#F6DB98",boxShadow:"inset 0 0 0 4px #D9A63E",duration:.45,ease:"back.out(1.7)"},a-.12);tl.to(b,{backgroundColor:"#F8EBCB",boxShadow:"inset 0 0 0 0px #D9A63E",duration:.4},z-.15)});
 q(".bt2").forEach(b=>{const a=+b.dataset.a;tl.fromTo(b,{opacity:.4},{opacity:1,duration:.4},a-.1);tl.fromTo(b.querySelectorAll(".ya b"),{scaleY:0},{scaleY:1,duration:.4,ease:"back.out(1.6)",stagger:.07},a-.05)});
 if(!iman&&D.hadis){tl.to(".tiang",{y:120,opacity:0,duration:.35,stagger:.04,ease:"power2.in"},D.hadis-2.2).to(".tiang",{y:0,opacity:1,duration:.7,stagger:.36,ease:"back.out(1.3)"},D.hadis);tl.to("#atap",{y:-30,duration:.5},D.hadis-2.1).to("#atap",{y:0,duration:.5,ease:"bounce.out"},D.hadis+2.1)}
+// pembuka: kitab yang sedang dibahas menyala, yang lain meredup; kolom perbandingan muncul
+D.fokus.forEach(([m,r])=>{for(let i=0;i<N;i++){const y=!r||i===r-1;tl.to(id(i),{opacity:y?1:.3,duration:.5},m-.15);tl.to("#s"+(i+1),{opacity:y?.85:0,duration:.6},m-.15);if(y)tl.to("#t"+(i+1),{y:-16,duration:.28,ease:"power2.out"},m-.05).to("#t"+(i+1),{y:0,duration:.6,ease:"bounce.out"},m+.23)}});
+q(".kl2").forEach(k=>tl.fromTo(k,{opacity:0,y:40,scale:.92},{opacity:1,y:0,scale:1,duration:.6,ease:"back.out(1.7)"},+k.dataset.a-.05));
 // ikon bergerak
 q(".ray").forEach(r=>tl.fromTo(r,{rotation:0,svgOrigin:"150 150"},{rotation:T*7,svgOrigin:"150 150",duration:T,ease:"none"},0));q(".ray2").forEach(r=>tl.fromTo(r,{rotation:0,svgOrigin:"150 150"},{rotation:-T*10,svgOrigin:"150 150",duration:T,ease:"none"},0));
 hidup(".denyut",{scale:.95,transformOrigin:"50% 50%"},{scale:1.05},.95);hidup(".api",{scale:.93,opacity:.75,transformOrigin:"50% 60%"},{scale:1.08,opacity:1},.62);hidup(".ayun",{rotation:-7,svgOrigin:"150 70"},{rotation:7,svgOrigin:"150 70"},1.5);

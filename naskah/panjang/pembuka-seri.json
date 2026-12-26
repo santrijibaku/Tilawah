@@ -1,25 +1,25 @@
 {
  "id": "pembuka-seri",
  "judul": "Penjelasan Safinatun Najah",
- "status": "DRAF, menunggu ACC. Belum direkam.",
+ "status": "Pembuka diganti sesuai permintaan pemilik 26 Des 2026.",
  "sumber": "Kasyifatus Saja (Syekh Nawawi al-Bantani), mukadimah, hlm. 2, cetakan 1298 H; perkenalan penulis dan kitab dari naskah pengantar-1 dan pengantar-2 (src/safinah.json).",
  "adegan": [
   {
    "jenis": "hook",
-   "teks": "Bagi banyak santri, inilah pelajaran fiqih yang pertama: Safinatun Najah. Artinya, perahu keselamatan.",
-   "dasar": "pengantar-2"
+   "teks": "Setelah penayangan Safinatun Najah, banyak yang meminta penjelasannya. Maka, kita buatkan serinya, berdasarkan kitab Kasyifatus Saja. Apa itu, dan siapa penulisnya?",
+   "dasar": "kalimat pemilik"
   },
   {
    "jenis": "syarah",
-   "teks": "Penulisnya Syekh Salim bin Sumair al-Hadhrami. Beliau berasal dari Hadhramaut, dan wafat di Batavia.",
-   "arab": "للشيخ العالم الفاضل سالم بن سمير الحضرمي إقليما والبتاوي وفاة",
-   "dasar": "hlm. 2; pengantar-1"
-  },
-  {
-   "jenis": "syarah",
-   "teks": "Lalu, apa itu Kasyifatus Saja? Itulah kitab penjelasan atas Safinatun Najah, yang ditulis Syekh Nawawi al-Bantani, ulama dari Tanara, Banten.",
+   "teks": "Kasyifatus Saja adalah kitab penjelasan atas Safinatun Najah. Penulisnya Syekh Nawawi al-Bantani, ulama dari Tanara, Banten.",
    "arab": "وسميتها كاشفة السجا في شرح سفينة النجا",
    "dasar": "hlm. 2"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Safinatun Najah sendiri artinya perahu keselamatan. Penulisnya Syekh Salim bin Sumair al-Hadhrami. Beliau berasal dari Hadhramaut, dan wafat di Batavia.",
+   "arab": "للشيخ العالم الفاضل سالم بن سمير الحضرمي إقليما والبتاوي وفاة",
+   "dasar": "hlm. 2; pengantar-1"
   },
   {
    "jenis": "banding",
