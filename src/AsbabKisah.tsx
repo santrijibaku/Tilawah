@@ -9,6 +9,7 @@ import {
 import {latarKiblat} from './ilustrasi-kiblat';
 import {GayaKonteks, latarLukis} from './ilustrasi-lukis';
 import {kemajuanSapu, ModeHalus, Sapu, SAPU, SAPU_AWAL} from './transisi';
+import {jadiPanel, LapisanKomik, TemaKomik} from './KomikBerjalan';
 import {adaSinematik, LapisanSinematik, pakaiSentuhan, SentuhanSinematik} from './AsbabSinematik';
 
 // Bila part memakai gambar sinematik, latar adegan diganti lapisan sinematik (teks & kartu tetap)
@@ -68,7 +69,7 @@ type Kisah = {
 };
 
 // kisah = "<surah>-<ayat>", misalnya "2-144"; part = 1, 2, 3
-export type AsbabKisahProps = {kisah: string; part: number; gaya?: string; halus?: boolean};
+export type AsbabKisahProps = {kisah: string; part: number; gaya?: string; halus?: boolean; komik?: TemaKomik; subjudul?: string};
 export const asbabKisahDefaults: AsbabKisahProps = {kisah: '2-144', part: 1};
 
 const ambilKisah = (kisah: string): Kisah => ((KISAH as Record<string, unknown>)[kisah] ?? KISAH['2-144']) as Kisah;
@@ -1254,9 +1255,9 @@ const AdeganHalus: React.FC<{awal: number; lama: number; akhir: boolean; childre
 
 /* ---------- Komposisi utama ---------- */
 
-export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus: halusProp}) => {
+export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus: halusProp, komik, subjudul}) => {
   const data = ambilKisah(kisah);
-  const halus = halusProp ?? false;
+  const halus = (halusProp ?? false) || !!komik;
   const p = ambil(kisah, part);
   const sinematik = adaSinematik(kisah, part);
   return (
@@ -1272,7 +1273,7 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus:
             const lama = s(a.selesai) - mulai;
             const awal = i > 0 ? Math.min(AWAL, mulai) : 0;
             const akhir = i === p.adegan.length - 1;
-            const isi = (
+            const isi = komik && jadiPanel(a) ? null : (
               <>
                 <IsiAdegan a={a} p={p} data={data} />
                 {a.badge && <Badge isi={a.badge} />}
@@ -1297,6 +1298,7 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus:
           <Kalimat isi={t.isi} durasi={s(t.selesai - t.mulai)} lamaUcap={t.lama_ucap} />
         </Sequence>
       ))}
+      {komik ? <LapisanKomik adegan={p.adegan} teks={p.teks} tema={komik} subjudul={subjudul} /> : null}
       <Audio src={staticFile(p.rekaman)} />
       <Merek />
     </AbsoluteFill>
