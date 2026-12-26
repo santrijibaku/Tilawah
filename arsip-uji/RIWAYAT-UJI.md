@@ -105,3 +105,7 @@ Umpan balik F3: zoom ekstrem hilangkan; bentuk manusia tidak seperti manusia; ya
 - Pelajaran teknis: `ThreeCanvas` memakai frameloop "demand" → objek yang dimuat async baru tampil di frame berikutnya (still tunggal kosong; video benar). Root FBX sudah berskala 0.01 → pakai scale 0.01 pada primitive. Tekstur TGA tidak terbaca FBXLoader.
 - Kesimpulan sementara: tetap pakai `Manusia` prosedural (Dunia3D) untuk video; Rocketbox hanya dipertimbangkan jika wajah bisa dihaluskan polos dan pakaian dirapikan.
 - Video: arsip-uji/uji-rocketbox.mp4
+
+## 3i. Uji 3D v2 — gerak dihaluskan dan disesuaikan cerita
+- Perbaikan: langkah kaki mengikuti jarak dengan percepatan/perlambatan (tidak meluncur); kantong selalu dipegang tangan yang membawanya (Yazid → laki-laki di masjid → Ma'n → dibawa ke dada); kepala menoleh mendahului badan; sedikit menunduk saat menyerahkan/menerima; Ma'n datang dari luar layar; rumah didekatkan agar Ma'n sempat tiba sebelum adegan dalam rumah; kambing digeser dari jalur.
+- Video: arsip-uji/uji-3d-v2.mp4. Teks, narasi, kamera tidak diubah.

@@ -47,115 +47,127 @@ const STEP = 0.52;
 const PTUKAR: V3 = [-0.5, 1.12, 0.0];
 const P2: V3 = [0.25, 1.12, 0.2];
 
-const jY1 = buatJalur([[-3.1, -1.5], [-2.0, -0.7], [-0.9, -0.1]]);
-const jY2 = buatJalur([[-0.9, -0.1], [-4.0, 0.9], [-8.1, 0.9]]);
-const jM = buatJalur([[0.65, 0.05], [-2.0, 1.7], [-5.6, 1.4], [-8.1, 0.9]]);
-const jM0 = buatJalur([[2.6, 0.3], [1.6, 0.15], [0.65, 0.05]]);
+const jY1 = buatJalur([[-2.6, -1.2], [-1.7, -0.6], [-0.9, -0.1]]);
+const jY2 = buatJalur([[-0.9, -0.1], [-2.5, 0.8], [-5.2, 0.9]]);
+const jM = buatJalur([[0.65, 0.05], [-1.8, 1.7], [-3.8, 1.5], [-5.2, 0.9]]);
+const jM0 = buatJalur([[2.8, 0.3], [1.7, 0.15], [0.65, 0.05]]);
 const jT1 = buatJalur([[-6, -6.5], [6, -6.2]]);
 const jT2 = buatJalur([[7, -8.5], [-5, -8.2]]);
 
+// gerak berjalan dengan percepatan dan perlambatan: langkah kaki mengikuti jarak, sehingga kaki tidak meluncur
+const gerak = (t: number, t0: number, len: number, v: number, R = 10) => {
+  const T = len / v + R;
+  const u = t - t0;
+  if (u <= 0) return {d: 0, j: 0, T};
+  if (u >= T) return {d: len, j: 0, T};
+  if (u < R) return {d: (0.5 * v * u * u) / R, j: u / R, T};
+  if (u > T - R) {
+    const w = T - u;
+    return {d: len - (0.5 * v * w * w) / R, j: w / R, T};
+  }
+  return {d: v * (u - R / 2), j: 1, T};
+};
+const angDiff = (a: number, b: number) => ((((a - b + Math.PI) % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI)) - Math.PI;
+const hd = (x: number, z: number, r: number, tx: number, tz: number) => Math.max(-1.1, Math.min(1.1, angDiff(Math.atan2(tx - x, tz - z), r)));
+const eS = (tg: number, a: number, b: number) => ease(sm(tg, a, b));
+
 const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> = ({tg, jamaah = true, bayangLebar = 14}) => {
   const f = tg;
-  // ---- Yazid (ayah)
-  const dY1 = Math.min(jY1.len, tg * 0.047);
-  const kedatangan = tg < 52;
-  const dY2 = Math.max(0, (tg - 90) * 0.045);
+  // ---- Yazid (ayah): datang, menyerahkan kantong, pulang
+  const gA = gerak(tg, -12, jY1.len, 0.047);
+  const gB = gerak(tg, 98, jY2.len, 0.045);
+  const rotPergiY = jY2.at(0).rot;
   let yx: number, yz: number, yr: number, yJalan: number, yFase: number;
-  if (tg < 90) {
-    const p = jY1.at(dY1);
+  if (tg < 98) {
+    const p = jY1.at(gA.d);
     yx = p.x;
     yz = p.z;
-    yr = angLerp(p.rot, Math.PI / 2, ease(sm(tg, 38, 54)));
-    yJalan = kedatangan ? 1 - ease(sm(tg, 44, 54)) : 0;
-    yFase = (Math.PI * dY1) / STEP;
+    yr = tg < 82 ? angLerp(p.rot, Math.PI / 2, eS(tg, 28, 44)) : angLerp(Math.PI / 2, rotPergiY, eS(tg, 82, 108));
+    yJalan = gA.j;
+    yFase = (Math.PI * gA.d) / STEP;
   } else {
-    const p = jY2.at(dY2);
+    const p = jY2.at(gB.d);
     yx = p.x;
     yz = p.z;
-    yr = angLerp(Math.PI / 2, p.rot, ease(sm(tg, 82, 100)));
-    yJalan = ease(sm(tg, 90, 98));
-    yFase = (Math.PI * (jY1.len + dY2)) / STEP;
+    yr = tg < 108 ? angLerp(Math.PI / 2, rotPergiY, eS(tg, 82, 108)) : p.rot;
+    yJalan = gB.j;
+    yFase = (Math.PI * (jY1.len + gB.d)) / STEP;
   }
-  const yDalam = tg > 90 + jY2.len / 0.045 - 4;
-  const ulurY = ez(tg, 50, 68, 0, 1, Easing.inOut(Easing.sin)) - ez(tg, 84, 98, 0, 1, Easing.inOut(Easing.sin));
+  const yDalam = tg > 98 + gB.T - 3;
   const restY = lw(yx, yz, yr, [-0.16, 0.86, 0.06]);
-  const tanganY: V3 | null = ulurY > 0.01 ? mixV(restY, PTUKAR, ulurY) : null;
+  let tanganY: V3 | null = null;
+  if (tg >= 50 && tg < 68) tanganY = mixV(restY, PTUKAR, eS(tg, 50, 68));
+  else if (tg >= 68 && tg < 78) tanganY = PTUKAR;
+  else if (tg >= 78 && tg < 94) tanganY = mixV(PTUKAR, restY, eS(tg, 78, 94));
+  const kepalaY = tg < 76 ? 0 : Math.max(-1, Math.min(1, angDiff(rotPergiY, yr) * eS(tg, 76, 96)));
+  const tundukY = 0.06 * (eS(tg, 48, 64) - eS(tg, 80, 94));
 
-  // ---- laki-laki di masjid (L)
+  // ---- laki-laki di masjid (L): menerima titipan lalu menyerahkan kepada Ma'n
   const lx = -0.15, lz = 0;
-  const lr = angLerp(-Math.PI / 2, Math.PI / 2, ease(sm(tg, 104, 130)));
-  const ulurL1 = ez(tg, 58, 72, 0, 1, Easing.inOut(Easing.sin)) - ez(tg, 86, 98, 0, 1, Easing.inOut(Easing.sin));
-  const pegang = ez(tg, 90, 104, 0, 1, Easing.inOut(Easing.sin)) - ez(tg, 134, 142, 0, 1, Easing.inOut(Easing.sin));
-  const ulurL2 = ez(tg, 138, 152, 0, 1, Easing.inOut(Easing.sin)) - ez(tg, 168, 182, 0, 1, Easing.inOut(Easing.sin));
+  const lr = angLerp(-Math.PI / 2, Math.PI / 2, eS(tg, 112, 152));
   const restL = lw(lx, lz, lr, [-0.16, 0.86, 0.06]);
   const holdL = lw(lx, lz, lr, [-0.12, 1.0, 0.26]);
   let tanganL: V3 | null = null;
-  if (ulurL1 > 0.01) tanganL = mixV(restL, PTUKAR, ulurL1);
-  else if (ulurL2 > 0.01) tanganL = mixV(holdL, P2, ulurL2);
-  else if (pegang > 0.01) tanganL = mixV(restL, holdL, pegang);
+  if (tg >= 58 && tg < 72) tanganL = mixV(restL, PTUKAR, eS(tg, 58, 72));
+  else if (tg >= 72 && tg < 92) {
+    const t = eS(tg, 72, 92);
+    tanganL = [mix(PTUKAR[0], holdL[0], t), mix(PTUKAR[1], holdL[1], t) + Math.sin(t * Math.PI) * 0.05, mix(PTUKAR[2], holdL[2], t)];
+  } else if (tg >= 92 && tg < 144) tanganL = holdL;
+  else if (tg >= 144 && tg < 158) tanganL = mixV(holdL, P2, eS(tg, 144, 158));
+  else if (tg >= 158 && tg < 172) tanganL = P2;
+  else if (tg >= 172 && tg < 186) tanganL = mixV(P2, restL, eS(tg, 172, 186));
 
-  // ---- Ma'n (anak)
-  const dM0 = Math.min(jM0.len, Math.max(0, (tg - 101) * 0.053));
-  const datangM = tg >= 101 && dM0 < jM0.len - 0.01;
-  const dM = Math.max(0, (tg - 178) * 0.066);
+  // ---- Ma'n (anak): datang, menerima kantong, membawanya pulang
+  const gC = gerak(tg, 96, jM0.len, 0.05);
+  const gD = gerak(tg, 190, jM.len, 0.06);
+  const rotPergiM = jM.at(0).rot;
   let mx: number, mz: number, mr: number, mJalan: number, mFase: number;
-  if (tg < 178) {
-    const p = jM0.at(dM0);
+  if (tg < 190) {
+    const p = jM0.at(gC.d);
     mx = p.x;
     mz = p.z;
-    mr = angLerp(p.rot, -Math.PI / 2, ease(sm(dM0, jM0.len * 0.6, jM0.len)));
-    mJalan = datangM ? 1 : 0;
-    if (!datangM && tg >= 101) mJalan = 0;
-    mFase = (Math.PI * dM0) / STEP;
-    if (tg < 101) mJalan = 0;
+    mr = tg < 180 ? angLerp(p.rot, -Math.PI / 2, ease(sm(gC.d, jM0.len * 0.7, jM0.len))) : angLerp(-Math.PI / 2, rotPergiM, eS(tg, 180, 200));
+    mJalan = gC.j;
+    mFase = (Math.PI * gC.d) / STEP;
   } else {
-    const p = jM.at(dM);
+    const p = jM.at(gD.d);
     mx = p.x;
     mz = p.z;
-    mr = angLerp(-Math.PI / 2, p.rot, ease(sm(tg, 168, 186)));
-    mJalan = ease(sm(tg, 176, 186));
-    mFase = (Math.PI * (jM0.len + dM)) / STEP;
+    mr = tg < 200 ? angLerp(-Math.PI / 2, rotPergiM, eS(tg, 180, 200)) : p.rot;
+    mJalan = gD.j;
+    mFase = (Math.PI * (jM0.len + gD.d)) / STEP;
   }
-  const mDalam = tg > 178 + jM.len / 0.066 - 3;
-  const mTampak = tg >= 100 && !mDalam;
-  const ambilM = ez(tg, 148, 160, 0, 1, Easing.inOut(Easing.sin));
-  const dekapM = ez(tg, 160, 176, 0, 1, Easing.inOut(Easing.sin));
+  const mDalam = tg > 190 + gD.T - 3;
+  const mTampak = tg >= 94 && !mDalam;
   const restM = lw(mx, mz, mr, [0.16, 0.86, 0.06]);
+  const restMk = lw(mx, mz, mr, [-0.16, 0.86, 0.06]);
   const dadaKiri = lw(mx, mz, mr, [0.1, 1.1, 0.27]);
   const dadaKanan = lw(mx, mz, mr, [-0.1, 1.1, 0.27]);
+  const dadaTengah = lw(mx, mz, mr, [0, 1.07, 0.31]);
   let tKiriM: V3 | null = null;
   let tKananM: V3 | null = null;
-  if (ambilM > 0.01 && dekapM < 0.01) tKiriM = mixV(restM, P2, ambilM);
-  else if (dekapM >= 0.01) {
-    tKiriM = mixV(P2, dadaKiri, dekapM);
-    tKananM = mixV(lw(mx, mz, mr, [-0.16, 0.86, 0.06]), dadaKanan, dekapM);
-  }
-  if (tg >= 186) {
+  if (tg >= 156 && tg < 168) tKiriM = mixV(restM, P2, eS(tg, 156, 168));
+  else if (tg >= 168 && tg < 184) {
+    const e = eS(tg, 168, 184);
+    tKiriM = mixV(P2, dadaKiri, e);
+    tKananM = mixV(restMk, dadaKanan, e);
+  } else if (tg >= 184) {
     tKiriM = dadaKiri;
     tKananM = dadaKanan;
   }
+  const tundukM = 0.1 * (eS(tg, 166, 184) - eS(tg, 196, 214));
 
-  // ---- kantong dinar
+  // ---- kantong dinar mengikuti tangan yang memegangnya
   let bag: V3;
-  if (tg < 66) bag = mixV(restY, PTUKAR, 1);
-  else if (tg < 90) {
-    const t = ease(sm(tg, 66, 90));
-    const a = PTUKAR;
-    const b = tanganL ?? holdL;
-    bag = [mix(a[0], b[0], t), mix(a[1], b[1], t) + Math.sin(t * Math.PI) * 0.12, mix(a[2], b[2], t)];
-  } else if (tg < 138) bag = lw(lx, lz, lr, [-0.12, 1.0, 0.26]);
-  else if (tg < 152) bag = tanganL ?? P2;
-  else if (tg < 166) {
-    const t = ease(sm(tg, 152, 166));
-    bag = mixV(P2, lw(mx, mz, mr, [0.0, 1.08, 0.3]), t);
-  } else bag = lw(mx, mz, mr, [0, 1.07, 0.31]);
-  if (tg >= 66 && tg < 90) {
-    const t = ease(sm(tg, 66, 90));
-    const a = PTUKAR;
-    const b = lw(lx, lz, lr, [-0.12, 1.0, 0.26]);
-    bag = [mix(a[0], b[0], t), mix(a[1], b[1], t) + Math.sin(t * Math.PI) * 0.12, mix(a[2], b[2], t)];
-  }
+  if (tg < 72) bag = tanganY ?? restY;
+  else if (tg < 168) bag = tanganL ?? holdL;
+  else if (tg < 184) bag = mixV(P2, dadaTengah, eS(tg, 168, 184));
+  else bag = dadaTengah;
   const bagTampak = !(mDalam && tg > 200);
+
+  // arah pandang L: Yazid, lalu Ma'n
+  const kepalaL = mix(hd(lx, lz, lr, yx, yz), hd(lx, lz, lr, mx, mz), eS(tg, 112, 134));
+  const tundukL = 0.05 * (eS(tg, 56, 70) - eS(tg, 86, 100));
 
   // ---- latar bergerak
   const t1 = jT1.at(tg * 0.04);
@@ -191,7 +203,7 @@ const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> 
       <group position={[-6, 0, -13]}>
         <Masjid3D />
       </group>
-      <group position={[-9.5, 0, -1]}>
+      <group position={[-6.7, 0, -1]}>
         <Rumah3D />
       </group>
       <Palem3D p={[-3.8, 0, -4.5]} f={f} seed={1} s={1.05} />
@@ -202,9 +214,9 @@ const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> 
       <Lentera3D p={[-2.6, 0, -2.6]} f={f} />
       <Lentera3D p={[3.4, 0, -5.2]} f={f} />
       <AirMancur3D p={[2.4, 0, -6.4]} f={f} />
-      <Kambing3D p={[-5.6 + Math.sin(f / 55) * 0.4, 0, 2.6]} rotY={0.9} f={f} />
-      <Kambing3D p={[-4.9, 0, 3.4 + Math.sin(f / 61) * 0.3]} rotY={-0.4} f={f} />
-      <Kambing3D p={[-6.3, 0, 1.6]} rotY={2.2} f={f} />
+      <Kambing3D p={[-5.6 + Math.sin(f / 55) * 0.4, 0, 4.4]} rotY={0.9} f={f} />
+      <Kambing3D p={[-3.9, 0, 5.2 + Math.sin(f / 61) * 0.3]} rotY={-0.4} f={f} />
+      <Kambing3D p={[-6.9, 0, 3.6]} rotY={2.2} f={f} />
 
       <Manusia x={t1.x} z={t1.z} rotY={t1.rot} f={f} fase={(Math.PI * tg * 0.04) / STEP} jalan={1} gamis="#7B6A52" jenggot />
       <Manusia x={t2.x} z={t2.z} rotY={t2.rot} f={f} fase={(Math.PI * tg * 0.038) / STEP} jalan={1} gamis="#6C7F7A" sorban={false} />
@@ -214,9 +226,9 @@ const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> 
         ) : null,
       )}
 
-      {!yDalam && <Manusia x={yx} z={yz} rotY={yr} f={f} fase={yFase} jalan={yJalan} gamis="#7A5C42" tangan={{kanan: tanganY}} toleh={0} />}
-      <Manusia x={lx} z={lz} rotY={lr} f={f} gamis="#8A7448" kain="#E4D7BC" jenggot tangan={{kanan: tanganL}} />
-      {mTampak && <Manusia x={mx} z={mz} rotY={mr} f={f} fase={mFase} jalan={mJalan} gamis="#3F7C7C" kain="#D8CDB8" sorban={false} tangan={{kanan: tKananM, kiri: tKiriM}} tunduk={0.08 * dekapM} />}
+      {!yDalam && <Manusia x={yx} z={yz} rotY={yr} f={f} fase={yFase} jalan={yJalan} gamis="#7A5C42" tangan={{kanan: tanganY}} toleh={kepalaY} tunduk={tundukY} />}
+      <Manusia x={lx} z={lz} rotY={lr} f={f} gamis="#8A7448" kain="#E4D7BC" jenggot tangan={{kanan: tanganL}} toleh={kepalaL} tunduk={tundukL} />
+      {mTampak && <Manusia x={mx} z={mz} rotY={mr} f={f} fase={mFase} jalan={mJalan} gamis="#3F7C7C" kain="#D8CDB8" sorban={false} tangan={{kanan: tKananM, kiri: tKiriM}} tunduk={tundukM} />}
       {bagTampak && !(tg >= 100 && tg < 101) && <Kantong3D p={bag} f={f} />}
     </>
   );
