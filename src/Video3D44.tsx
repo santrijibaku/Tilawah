@@ -5,6 +5,7 @@ import {Lentera3D, NamaNur3D, Palem3D, SosokNur3D} from './Objek3D';
 import {usePramuatPH} from './PolyHaven';
 import {HadistShorts} from './HadistShorts';
 import {Lantai, Manusia, V3, ease, isyaratKepala, mix, mixV, sm} from './Dunia3D';
+import type {Tutup} from './TokohKartun';
 import {DuniaLuar, Kanvas, SapuL, STEP, buatJalur, gerak, lw} from './Uji3D';
 
 // VIDEO 44 VERSI 3D (Riyadus no. 9, "dua muslim bertemu dengan pedangnya").
@@ -73,7 +74,7 @@ const Pedang3D: React.FC<{x: number; z: number; rot: number}> = ({x, z, rot}) =>
 type Waktu = 'senja' | 'malam' | 'pagi';
 const LANGIT: Record<Waktu, {bg: string; kabut: [number, number]; atas: string; bawah: string; hemi: number; mat: string; matI: number; matP: V3}> = {
   senja: {bg: '#E7A974', kabut: [18, 70], atas: '#F2C196', bawah: '#7A4A2C', hemi: 1.15, mat: '#FFB577', matI: 2.6, matP: [-9, 5, -10]},
-  malam: {bg: '#141B2C', kabut: [12, 55], atas: '#4A5F86', bawah: '#1B1712', hemi: 0.55, mat: '#A9BFE6', matI: 1.0, matP: [6, 9, -6]},
+  malam: {bg: '#141B2C', kabut: [12, 55], atas: '#5A70A0', bawah: '#2A2219', hemi: 0.8, mat: '#A9BFE6', matI: 1.0, matP: [6, 9, -6]},
   pagi: {bg: '#F1DDB8', kabut: [24, 90], atas: '#D6E4F0', bawah: '#E0C395', hemi: 1.45, mat: '#FFE6B8', matI: 2.9, matP: [7, 10, 6]},
 };
 
@@ -118,7 +119,7 @@ const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; children?: Rea
 };
 
 /* ---------- tokoh bersenjata (pedang di pinggang) ---------- */
-type Tokoh = {x: number; z: number; rot: number; gamis: string; kain?: string; sorban?: boolean; jenggot?: boolean; pegang?: number; tunduk?: number; toleh?: number; fase?: number; jalan?: number; kanan?: V3 | null; kiri?: V3 | null};
+type Tokoh = {tegang?: boolean; tutup?: Tutup; x: number; z: number; rot: number; gamis: string; kain?: string; sorban?: boolean; jenggot?: boolean; pegang?: number; tunduk?: number; toleh?: number; fase?: number; jalan?: number; kanan?: V3 | null; kiri?: V3 | null};
 const Bersenjata: React.FC<{t: Tokoh; f: number}> = ({t, f}) => {
   // pegang 0..1: tangan kanan berpindah dari sisi badan ke gagang pedang
   const sisi = lw(t.x, t.z, t.rot, [-0.17, 0.86, 0.07]);
@@ -126,26 +127,27 @@ const Bersenjata: React.FC<{t: Tokoh; f: number}> = ({t, f}) => {
   const kanan = t.kanan !== undefined ? t.kanan : (t.pegang ?? 0) > 0 ? mixV(sisi, gagang, ease(t.pegang ?? 0)) : null;
   return (
     <>
-      <Manusia x={t.x} z={t.z} rotY={t.rot} f={f} fase={t.fase} jalan={t.jalan} gamis={t.gamis} kain={t.kain} sorban={t.sorban} jenggot={t.jenggot} tunduk={t.tunduk} toleh={t.toleh} tangan={{kanan, kiri: t.kiri}} wajah />
+      <Manusia x={t.x} z={t.z} rotY={t.rot} f={f} fase={t.fase} jalan={t.jalan} gamis={t.gamis} kain={t.kain} sorban={t.sorban} jenggot={t.jenggot} tunduk={t.tunduk} toleh={t.toleh} tangan={{kanan, kiri: t.kiri}} wajah tutup={t.tutup ?? 'syimagh'} varian={t.tegang ? TEGANG : undefined} />
       <Pedang3D x={t.x} z={t.z} rot={t.rot} />
     </>
   );
 };
 
+const TEGANG = {ekspresi: 'tegang' as const};
 // arah menghadap: rot 0 = menghadap +z
 const HADAP_KANAN = Math.PI / 2; // menghadap +x
 const HADAP_KIRI = -Math.PI / 2; // menghadap -x
 
 /* ---------- 1. pembuka: dua kelompok berhadapan di padang senja ---------- */
 const KELOMPOK_A = [
-  {x: -2.6, z: 0, gamis: '#7A5C42', jenggot: true},
-  {x: -3.5, z: -1.0, gamis: '#8A7448', sorban: false},
-  {x: -3.6, z: 0.9, gamis: '#6B4E36', jenggot: true},
+  {x: -2.6, z: 0, gamis: '#7A5C42', jenggot: true, tutup: 'syimagh' as Tutup},
+  {x: -3.5, z: -1.0, gamis: '#8A7448', tutup: 'sorban' as Tutup},
+  {x: -3.6, z: 0.9, gamis: '#6B4E36', jenggot: true, tutup: 'syimagh' as Tutup},
 ];
 const KELOMPOK_B = [
-  {x: 2.6, z: 0, gamis: '#3F6A7C', jenggot: true},
-  {x: 3.5, z: 0.95, gamis: '#4F6E5C', sorban: false},
-  {x: 3.6, z: -0.9, gamis: '#5B5F7A', jenggot: true},
+  {x: 2.6, z: 0, gamis: '#3F6A7C', jenggot: true, tutup: 'sorban' as Tutup},
+  {x: 3.5, z: 0.95, gamis: '#4F6E5C', tutup: 'syimagh' as Tutup},
+  {x: 3.6, z: -0.9, gamis: '#5B5F7A', jenggot: true, tutup: 'sorban' as Tutup},
 ];
 const DuaKelompok: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, mulai}) => {
   const f = useCurrentFrame();
@@ -156,10 +158,10 @@ const DuaKelompok: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, 
     <Kanvas pos={c.pos} look={c.look} fov={c.fov} blur={k.udara ? 1 : 3}>
       <Padang f={g} waktu="senja" udara={k.udara}>
         {KELOMPOK_A.map((p, i) => (
-          <Bersenjata key={`a${i}`} f={g + i * 23} t={{...p, rot: HADAP_KANAN, pegang: i === 0 ? pegang : 0}} />
+          <Bersenjata key={`a${i}`} f={g + i * 23} t={{...p, rot: HADAP_KANAN, pegang: i === 0 ? pegang : 0, tegang: true}} />
         ))}
         {KELOMPOK_B.map((p, i) => (
-          <Bersenjata key={`b${i}`} f={g + 40 + i * 17} t={{...p, rot: HADAP_KIRI, pegang: i === 0 ? pegang : 0}} />
+          <Bersenjata key={`b${i}`} f={g + 40 + i * 17} t={{...p, rot: HADAP_KIRI, pegang: i === 0 ? pegang : 0, tegang: true}} />
         ))}
       </Padang>
     </Kanvas>
@@ -175,8 +177,8 @@ const DuaMalam: React.FC<{k: Kam; lama: number; mulai: number; fokus?: number}> 
   return (
     <Kanvas pos={c.pos} look={c.look} fov={c.fov} fokus={fokus}>
       <Padang f={g} waktu="malam">
-        <Bersenjata f={g} t={{x: -0.9, z: 0, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, pegang}} />
-        <Bersenjata f={g + 60} t={{x: 0.9, z: 0, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, pegang}} />
+        <Bersenjata f={g} t={{x: -0.9, z: 0, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, pegang, tegang: true}} />
+        <Bersenjata f={g + 60} t={{x: 0.9, z: 0, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, pegang, tutup: 'sorban', tegang: true}} />
       </Padang>
     </Kanvas>
   );
@@ -197,7 +199,7 @@ const Bertanya: React.FC<{k: Kam; lama: number}> = ({k, lama}) => {
         <SosokNur3D p={[2, 0, -11.55]} f={f} kuat={0.95} />
         <NamaNur3D p={[2, 1.2, -11.55]} lebar={0.3} />
         <Pendar p={[2, 2.0, -12.2]} s={9} opa={0.2} warna="#FFE7B0" />
-        <Manusia x={x} z={z} rotY={rot} f={f} gamis="#6E5A44" jenggot wajah tangan={{kanan: angkat > 0 ? mixV(sisi, tanya, angkat) : null}} toleh={0.04 * angkat} tunduk={0.04 + 0.03 * Math.sin(f / 20) * angkat} />
+        <Manusia x={x} z={z} rotY={rot} f={f} gamis="#6E5A44" jenggot wajah tutup="sorban" tangan={{kanan: angkat > 0 ? mixV(sisi, tanya, angkat) : null}} toleh={0.04 * angkat} tunduk={0.04 + 0.03 * Math.sin(f / 20) * angkat} />
       </DuniaLuar>
     </Kanvas>
   );
@@ -211,7 +213,7 @@ const NiatTersembunyi: React.FC<{k: Kam; lama: number}> = ({k, lama}) => {
   return (
     <Kanvas pos={c.pos} look={c.look} fov={c.fov}>
       <Padang f={f} waktu="malam">
-        <Bersenjata f={f} t={{x: 0, z: 0, rot: 0.35, gamis: '#3F6A7C', jenggot: true, pegang, tunduk: 0.12 * ease(sm(f, 30, 90))}} />
+        <Bersenjata f={f} t={{x: 0, z: 0, rot: 0.35, gamis: '#3F6A7C', jenggot: true, tutup: 'sorban', tegang: true, pegang, tunduk: 0.12 * ease(sm(f, 30, 90))}} />
         {/* bara merah redup di dada: niat buruk yang disimpan */}
         <Pendar p={lw(0, 0, 0.35, [0.02, 1.22, 0.16])} s={0.5 + 0.1 * Math.sin(f / 9)} opa={0.35 * ease(sm(f, 40, 100))} warna="#C2412B" />
       </Padang>
@@ -245,9 +247,9 @@ const Berdamai: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, mul
     <Kanvas pos={c.pos} look={c.look} fov={c.fov} blur={k.udara ? 1 : 3}>
       <Padang f={g} waktu="pagi" udara={k.udara}>
         <Bersenjata f={g} t={{x: pA.x, z: pA.z, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, fase: (Math.PI * gA.d) / STEP, jalan: gA.j, kanan: uluran > 0 ? tA : null, kiri: kiriA, tunduk: angguk.tunduk, toleh: angguk.toleh}} />
-        <Bersenjata f={g + 60} t={{x: pB.x, z: pB.z, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, fase: (Math.PI * gB.d) / STEP, jalan: gB.j, kanan: uluran > 0 ? tB : null, tunduk: angguk.tunduk * 0.8, toleh: -angguk.toleh * 0.8}} />
+        <Bersenjata f={g + 60} t={{x: pB.x, z: pB.z, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, tutup: 'sorban', fase: (Math.PI * gB.d) / STEP, jalan: gB.j, kanan: uluran > 0 ? tB : null, tunduk: angguk.tunduk * 0.8, toleh: -angguk.toleh * 0.8}} />
         {/* saudara ketiga yang mendamaikan, berdiri di belakang */}
-        <Manusia x={0.1} z={-1.5} rotY={0} f={g + 30} gamis="#8A7448" kain="#E4D7BC" jenggot wajah toleh={0.15 * Math.sin(g / 70)} />
+        <Manusia x={0.1} z={-1.5} rotY={0} f={g + 30} gamis="#8A7448" kain="#E4D7BC" jenggot wajah tutup="syimagh" toleh={0.15 * Math.sin(g / 70)} />
       </Padang>
     </Kanvas>
   );

@@ -3,6 +3,7 @@ import MOCAP from './gerak-mocap.json';
 import {Batu, BatuPasir, fbm, getRambut, getLilit, BayangKontak, DaunPintu3D, KisiRapat3D, Pendar, getTenun} from './Detail3D';
 import React, {useEffect, useMemo} from 'react';
 import * as THREE from 'three';
+import {KepalaKartun, KerahKartun, Tutup, Varian, varianDari} from './TokohKartun';
 
 // Dunia 3D "santri langit": manusia berkerangka (proporsi 7,5 kepala, IK lengan, siklus langkah), jubah berkain yang bergerak,
 // serta masjid, rumah, palem, ubin, dan ruang dalam. Satuan: meter. Karakter menghadap +z. Tanpa wajah (arahan ustadz).
@@ -496,11 +497,20 @@ export const Manusia: React.FC<{
   skala?: number;
   tinggi?: number;
   wajah?: boolean;
-}> = ({x, z, rotY, f, fase = 0, jalan = 0, gamis, dalam = '#EFE3C8', kain = '#EDE2CA', sorban = true, jenggot = false, tangan = {}, tunduk = 0, toleh = 0, skala = 1, tinggi = 0, wajah = false}) => {
+  varian?: Partial<Varian>;
+  tutup?: Tutup;
+}> = ({x, z, rotY, f, fase = 0, jalan = 0, gamis, dalam = '#EFE3C8', kain = '#EDE2CA', sorban = true, jenggot = false, tangan = {}, tunduk = 0, toleh = 0, skala = 1, tinggi = 0, wajah = false, varian, tutup}) => {
+  const V = useMemo(() => varianDari(gamis + (dalam ?? ''), varian), [gamis, dalam, varian]);
+  const tutupK: Tutup = tutup ?? (sorban ? 'sorban' : 'peci');
+  const lb = wajah ? V.badan : 1;
   const KULIT = '#C99468';
   const KULIT2 = '#B7825A';
   const inv = useMemo(() => new THREE.Matrix4().makeRotationY(-rotY), [rotY]);
-  const toLocal = (p: V3) => new THREE.Vector3((p[0] - x) / skala, (p[1] - tinggi) / skala, (p[2] - z) / skala).applyMatrix4(inv);
+  const lbR = wajah ? varianDari(gamis + (dalam ?? ''), varian).badan : 1;
+  const toLocal = (p: V3) => {
+    const v = new THREE.Vector3((p[0] - x) / skala, (p[1] - tinggi) / skala, (p[2] - z) / skala).applyMatrix4(inv);
+    return new THREE.Vector3(v.x / lbR, v.y, v.z / (0.5 + 0.5 * lbR));
+  };
 
   // tiap tokoh punya irama sendiri (tidak bergerak serempak)
   const o = useMemo(() => [...gamis].reduce((a, ch) => a + ch.charCodeAt(0) * 7, 0) % 200, [gamis]);
@@ -620,7 +630,7 @@ export const Manusia: React.FC<{
 
   const kepalaY = 1.5;
   return (
-    <group position={[x, tinggi, z]} rotation={[0, rotY, 0]} scale={skala}>
+    <group position={[x, tinggi, z]} rotation={[0, rotY, 0]} scale={[skala * lb, skala, skala * (0.5 + 0.5 * lb)]}>
       <BayangKontak r={0.55} />
       {/* kaki / sandal */}
       {[kk, kr].map((k, i) => (
@@ -677,13 +687,14 @@ export const Manusia: React.FC<{
           <cylinderGeometry args={[0.052, 0.064, 0.12, 20]} />
           <meshStandardMaterial color={KULIT2} roughness={0.75} />
         </mesh>
+        {wajah && <group position={[0, 1.49, 0.005]}><KerahKartun /></group>}
         <mesh position={[0, 1.47, 0.0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 0.8, 1]}>
           <torusGeometry args={[0.095, 0.012, 8, 28]} />
           <meshStandardMaterial color="#C9A24A" metalness={0.5} roughness={0.35} />
         </mesh>
         <group position={[0, kepalaY + 0.03, 0]} rotation={[tunduk + kepalaRek.tunduk + kepalaHidup.tunduk, toleh + kepalaRek.toleh + kepalaHidup.toleh, kepalaHidup.miring]}>
-          <group position={[0, wajah ? 0.125 : 0.1, 0.01]} scale={wajah ? 1.3 : 1}>
-            {wajah && <WajahKartun f={f} />}
+          <group position={[0, wajah ? 0.118 : 0.1, 0.01]} scale={wajah ? [1.25 / lb, 1.25, 1.25 / (0.5 + 0.5 * lb)] : 1}>
+            {wajah ? <KepalaKartun f={f} fase={fase} jalan={jalan} v={V} tutup={tutupK} /> : <>
             <mesh geometry={getKepala()} castShadow receiveShadow>
               <meshPhysicalMaterial map={getKulit().map} bumpMap={getKulit().bump} bumpScale={0.6} roughness={0.6} sheen={0.35} sheenRoughness={0.6} sheenColor="#F2B48C" clearcoat={0.08} clearcoatRoughness={0.6} />
             </mesh>
@@ -711,9 +722,8 @@ export const Manusia: React.FC<{
                 <meshStandardMaterial color="#4A3626" map={getRambut().map} bumpMap={getRambut().bump} bumpScale={3} roughness={0.92} />
               </mesh>
             )}
-            {wajah ? (
-              <Syimagh f={f + fase} jalan={jalan} />
-            ) : sorban ? (
+            </>}
+            {(!wajah || tutupK === 'sorban' || tutupK === 'peci') && <group position={[0, wajah ? 0.004 : 0, wajah ? -0.006 : 0]} scale={wajah ? [0.92, 0.8, 0.92] : 1}>{((wajah ? tutupK === 'sorban' : sorban) ? (
               <group position={[0, 0.115, 0]}>
                 <mesh scale={[0.122, 0.095, 0.132]}>
                   <sphereGeometry args={[1, 32, 20]} />
@@ -747,7 +757,7 @@ export const Manusia: React.FC<{
                   <meshStandardMaterial color="#C9A24A" metalness={0.5} roughness={0.35} />
                 </mesh>
               </group>
-            )}
+            ))}</group>}
           </group>
         </group>
       </group>
@@ -755,140 +765,6 @@ export const Manusia: React.FC<{
   );
 };
 
-
-/* ------------------------------------------------------------------ gaya kartun berwajah (pilihan pemilik, 26 Des 2026) */
-// Mata besar bulat, alis tebal, hidung bulat, senyum; kepala dibesarkan 1,3x. Koordinat dalam satuan kepala (sebelum skala).
-const HITAM = '#1E1712';
-export const WajahKartun: React.FC<{f: number}> = ({f}) => {
-  // kedip pelan sesekali (bukan kedip cepat berulang)
-  const siklus = f % 150;
-  const kedip = siklus < 5 ? Math.sin((siklus / 5) * Math.PI) : 0;
-  return (
-    <group>
-      {[-1, 1].map((s) => (
-        <group key={s} position={[s * 0.031, 0.012, 0.084]}>
-          {/* bola mata */}
-          <mesh scale={[1, 1 - 0.9 * kedip, 1]}>
-            <sphereGeometry args={[0.021, 24, 18]} />
-            <meshPhysicalMaterial color="#FBF8F2" roughness={0.25} clearcoat={0.6} />
-          </mesh>
-          {kedip < 0.5 && (
-            <group position={[s * -0.002, 0, 0.0165]}>
-              <mesh scale={[1, 1, 0.45]}>
-                <sphereGeometry args={[0.0115, 20, 14]} />
-                <meshStandardMaterial color="#5A3A22" roughness={0.35} />
-              </mesh>
-              <mesh position={[0, 0, 0.004]} scale={[1, 1, 0.4]}>
-                <sphereGeometry args={[0.0062, 16, 12]} />
-                <meshStandardMaterial color="#0E0A08" roughness={0.3} />
-              </mesh>
-              <mesh position={[0.003, 0.004, 0.0068]}>
-                <sphereGeometry args={[0.0022, 8, 6]} />
-                <meshBasicMaterial color="#FFFFFF" toneMapped={false} />
-              </mesh>
-            </group>
-          )}
-          {/* kelopak atas (kulit) */}
-          <mesh position={[0, 0.006, 0.002]} rotation={[-0.35, 0, 0]} scale={[1.08, 0.55, 1.05]}>
-            <sphereGeometry args={[0.0215, 20, 10, 0, Math.PI * 2, 0, Math.PI * 0.42]} />
-            <meshStandardMaterial color="#C48E62" roughness={0.6} />
-          </mesh>
-          {/* alis tebal */}
-          <mesh position={[s * 0.002, 0.032, 0.014]} rotation={[0, 0, Math.PI / 2 + s * 0.18]}>
-            <capsuleGeometry args={[0.0058, 0.024, 4, 10]} />
-            <meshStandardMaterial color={HITAM} roughness={0.9} />
-          </mesh>
-        </group>
-      ))}
-      {/* hidung bulat */}
-      <mesh position={[0, -0.028, 0.104]} scale={[1, 0.9, 0.85]}>
-        <sphereGeometry args={[0.019, 20, 14]} />
-        <meshStandardMaterial color="#C08A5E" roughness={0.55} />
-      </mesh>
-      {/* kumis */}
-      {[-1, 1].map((s) => (
-        <mesh key={s} position={[s * 0.016, -0.05, 0.1]} rotation={[0, 0, s * 1.35]}>
-          <capsuleGeometry args={[0.006, 0.02, 4, 8]} />
-          <meshStandardMaterial color={HITAM} roughness={0.9} />
-        </mesh>
-      ))}
-      {/* senyum: mulut terbuka sedikit, gigi atas */}
-      <group position={[0, -0.067, 0.097]} rotation={[-0.25, 0, 0]}>
-        <mesh scale={[1.5, 0.75, 0.5]}>
-          <sphereGeometry args={[0.014, 20, 10, 0, Math.PI * 2, Math.PI * 0.5, Math.PI * 0.5]} />
-          <meshStandardMaterial color="#5A1F1A" roughness={0.6} side={THREE.DoubleSide} />
-        </mesh>
-        <mesh position={[0, -0.0015, 0.003]} scale={[1.25, 0.3, 0.4]}>
-          <sphereGeometry args={[0.0135, 16, 8, 0, Math.PI * 2, Math.PI * 0.5, Math.PI * 0.5]} />
-          <meshStandardMaterial color="#F6F1E6" roughness={0.4} side={THREE.DoubleSide} />
-        </mesh>
-      </group>
-    </group>
-  );
-};
-
-// kain syimagh kotak-kotak merah-putih
-let _syimagh: THREE.CanvasTexture | null = null;
-const getSyimagh = () => {
-  if (!_syimagh) {
-    const N = 256;
-    const c = document.createElement('canvas');
-    c.width = c.height = N;
-    const x = c.getContext('2d')!;
-    x.fillStyle = '#F4EFE6';
-    x.fillRect(0, 0, N, N);
-    const k = N / 16;
-    x.fillStyle = '#B8232B';
-    for (let i = 0; i < 16; i++)
-      for (let j = 0; j < 16; j++) {
-        if ((i + j) % 2 === 0) x.fillRect(i * k + 2, j * k + 2, k - 4, k - 4);
-        else {
-          x.fillRect(i * k + k / 2 - 1.5, j * k + 3, 3, k - 6);
-          x.fillRect(i * k + 3, j * k + k / 2 - 1.5, k - 6, 3);
-        }
-      }
-    _syimagh = new THREE.CanvasTexture(c);
-    _syimagh.wrapS = _syimagh.wrapT = THREE.RepeatWrapping;
-    _syimagh.repeat.set(3, 1.5);
-    _syimagh.colorSpace = THREE.SRGBColorSpace;
-    _syimagh.anisotropy = 4;
-  }
-  return _syimagh;
-};
-
-export const Syimagh: React.FC<{f: number; jalan: number}> = ({f, jalan}) => {
-  const kain = <meshStandardMaterial map={getSyimagh()} roughness={0.85} side={THREE.DoubleSide} />;
-  const buka = 0.62; // lebar bukaan muka (radian, tiap sisi)
-  const ayun = Math.sin(f / 23) * 0.02 + jalan * 0.03;
-  return (
-    <group position={[0, 0.006, -0.004]}>
-      {/* tutup kepala, menutup dahi */}
-      <mesh scale={[0.098, 0.124, 0.11]} castShadow>
-        <sphereGeometry args={[1, 40, 20, 0, Math.PI * 2, 0, Math.PI * 0.36]} />
-        {kain}
-      </mesh>
-      {/* sisi pipi dan belakang, muka terbuka */}
-      <mesh scale={[0.1, 0.124, 0.112]} castShadow>
-        <sphereGeometry args={[1, 40, 20, Math.PI / 2 + buka, Math.PI * 2 - 2 * buka, Math.PI * 0.34, Math.PI * 0.4]} />
-        {kain}
-      </mesh>
-      {/* jatuh ke bahu */}
-      <group rotation={[ayun, 0, 0]}>
-        <mesh position={[0, -0.12, -0.012]} castShadow>
-          <cylinderGeometry args={[0.105, 0.17, 0.14, 40, 1, true, buka * 1.1, Math.PI * 2 - 2 * buka * 1.1]} />
-          {kain}
-        </mesh>
-      </group>
-      {/* agal: dua lingkar tali hitam */}
-      {[0, 1].map((i) => (
-        <mesh key={i} position={[0, 0.068 + i * 0.015, -0.006]} rotation={[Math.PI / 2 + 0.12, 0, 0]} scale={[1, 1.1, 1]}>
-          <torusGeometry args={[0.09 - i * 0.004, 0.007, 10, 40]} />
-          <meshStandardMaterial color="#141212" roughness={0.6} />
-        </mesh>
-      ))}
-    </group>
-  );
-};
 
 /* ------------------------------------------------------------------ benda */
 
