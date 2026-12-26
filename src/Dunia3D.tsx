@@ -952,7 +952,7 @@ export const Ruang3D: React.FC<{f: number}> = ({f}) => {
         <planeGeometry args={[7, 7]} />
         <meshStandardMaterial map={lantaiKayu} roughness={0.7} />
       </mesh>
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.012, 0.4]} receiveShadow>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.002, 0.4]} receiveShadow>
         <planeGeometry args={[3.6, 3.0]} />
         {/* polygonOffset: karpet selalu di atas lantai kayu (mencegah lantai tembus sekejap saat kamera bergoyang) */}
         <meshStandardMaterial map={karpet} roughness={0.95} polygonOffset polygonOffsetFactor={-2} polygonOffsetUnits={-2} />

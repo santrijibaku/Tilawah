@@ -34,7 +34,7 @@ const IsiRuang: React.FC<{f: number; tokoh?: React.ReactNode}> = ({f, tokoh}) =>
     <Koin3D p={[0.05, 0.012, 0.45]} n={110} sebar={0.3} tumpuk={[12, 7, 16, 5, 9]} seed={2} />
     <Kantong3D p={[0.42, 0.155, 0.2]} f={0} />
     {/* dinar yang disisihkan di meja rendah */}
-    <Koin3D p={[-1.35, 0.312, -1.2]} n={30} sebar={0.15} tumpuk={[9, 6]} seed={5} />
+    <Koin3D p={[-1.35, 0.318, -1.2]} n={30} sebar={0.15} tumpuk={[9, 6]} seed={5} />
     {tokoh}
   </>
 );
