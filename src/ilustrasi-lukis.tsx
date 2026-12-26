@@ -322,13 +322,14 @@ const TokohUrutan: React.FC<{
 // Kehadiran Rasulullah ﷺ TANPA sosok: cahaya setinggi orang (berdiri/duduk) yang menerpa tanah & orang
 // di sekitarnya, kolam cahaya di tanah, jejak kaki di pasir menuju tempat beliau, butiran cahaya naik.
 // Bentuknya hanya tiang cahaya lembut, bukan siluet manusia.
-const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: number; jejak?: 'kiri' | 'kanan'; sinar?: boolean}> = ({
-  x, tanah = 1215, duduk, kuat = 1, jejak, sinar = true,
+const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: number; jejak?: 'kiri' | 'kanan'; sinar?: boolean; tinggiP?: number; lebarP?: number}> = ({
+  x, tanah = 1215, duduk, kuat = 1, jejak, sinar = true, tinggiP, lebarP,
 }) => {
   const f = useCurrentFrame();
   // berdiri: tiang cahaya tinggi & ramping (setinggi orang dewasa di adegan); duduk: lebih rendah & lebar
-  const tinggi = duduk ? 250 : 440;
-  const lebar = duduk ? 220 : 150;
+  // tinggiP/lebarP: samakan dengan tinggi tokoh lain di adegan supaya terasa SOSOK bercahaya (bukan titik)
+  const tinggi = tinggiP ?? (duduk ? 250 : 440);
+  const lebar = lebarP ?? (duduk ? 220 : 150);
   const pusatY = tanah - tinggi * 0.55;
   const denyut = 0.92 + 0.08 * Math.sin(f / 17);
   const langkah = jejak ? Array.from({length: 8}).map((_, i) => {
@@ -364,6 +365,14 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
           : 'radial-gradient(ellipse 50% 50% at 50% 50%, rgba(255,252,236,0.98) 0%, rgba(255,242,206,0.8) 45%, rgba(255,226,160,0.25) 68%, rgba(255,214,140,0) 80%)',
         filter: 'blur(8px)', opacity: Math.min(1, 1.15 * kuat * denyut),
       }} />
+      {tinggiP ? (
+        // inti cahaya yang lebih padat: terasa ada sosok yang hadir, tetap tanpa garis/bentuk tubuh & wajah
+        <div style={{
+          position: 'absolute', left: x - lebar * 0.32, top: tanah - tinggi * 0.92, width: lebar * 0.64, height: tinggi * 0.92, borderRadius: '50% 50% 40% 40%', mixBlendMode: 'screen',
+          background: 'radial-gradient(ellipse 50% 50% at 50% 55%, rgba(255,255,248,1) 0%, rgba(255,248,224,0.85) 50%, rgba(255,236,190,0) 100%)',
+          filter: 'blur(14px)', opacity: Math.min(1, kuat * denyut),
+        }} />
+      ) : null}
       <Butiran jumlah={14} warna="#FFF3D0" atas={tanah - tinggi - 80} bawah={tanah} naik ukuran={4} />
     </>
   );
@@ -1514,6 +1523,25 @@ const AdeganMenujuMasjid: React.FC<{durasi: number; redup?: boolean}> = ({durasi
   </Panggung>
 );
 
+// 2:187: kejadian disampaikan kepada Nabi ﷺ. Seorang sahabat duduk berbicara sambil menunduk di hadapan beliau;
+// Nabi ﷺ = sosok cahaya setinggi orang duduk (tanpa bentuk tubuh/wajah), beberapa sahabat lain duduk mendengar.
+const kepalaMenunduk = (f: number): Bagian[] => {
+  const kalimat = 0.5 + 0.5 * Math.sin(f / 23);
+  const aktif = interpolate(kalimat, [0.2, 0.5], [0, 1], klem);
+  return [
+    {cx: 275, cy: 95, rx: 130, ry: 140, px: 272, py: 215, sudut: 9 + aktif * 2 * Math.max(0, Math.sin(f / 7))},
+    {cx: 445, cy: 315, rx: 110, ry: 90, px: 352, py: 360, sudut: aktif * (5 * Math.sin(f / 6.5) - 2)},
+  ];
+};
+const AdeganLaporNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
+  <Panggung latar="masjid-luar" durasi={d} redup={redup} zoom={[1.04, 1.12]} titik="55% 60%" geser={[0, 0]}>
+    <HadirNabi x={830} tanah={1255} duduk kuat={1.15} tinggiP={380} lebarP={300} />
+    <TokohUrutan urutan={[{g: {l: MAJELIS, i: 3}, mulai: 0}]} x={150} y={1215} skala={0.42} goyang={0.6} tunda={30} hormatKe={830} />
+    <Peran babak={[{g: {l: MAJELIS, i: 1}, dari: 0, x: 470, y: 1262, s: 0.55, bicara: true, bagian: kepalaMenunduk}]} />
+    <Butiran jumlah={14} atas={600} bawah={1250} warna="#FFEBC0" />
+  </Panggung>
+);
+
 // Halaman rumah yang teduh: dua-tiga orang duduk berbincang di bawah pohon
 const AdeganHalamanDuduk: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
   <Panggung latar="halaman-pohon" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} titik="50% 62%" geser={[-8, 8]}>
@@ -1657,15 +1685,20 @@ const AdeganTidurAwal: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d
 );
 
 // Bekerja seharian di kebun & sumur di bawah terik matahari
+// Mencangkul (kerja/2.png): badan atas + cangkul terayun naik-turun pelan di pinggang (topeng lembut)
+const cangkulAyun = (f: number): Bagian[] => [
+  {cx: 330, cy: 300, rx: 300, ry: 330, px: 300, py: 420, sudut: -4 * Math.max(0, Math.sin(f / 9))},
+];
+
 const AdeganKerjaSumur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
   <Panggung latar="kampung-sumur" durasi={d} redup={redup} jalur={[[0, 1.25, 430, 1000], [d, 1.02, 560, 990]]}>
     <Cahaya x={190} y={422} r={460} warna="#FFD58A" kuat={0.6} />
     <Sinar x={190} y={422} r={680} warna="#FFE9B8" kuat={0.28} />
     <Peran
       babak={[
-        {g: {l: KERJA, i: 0}, dari: 0, x: 560, y: 1185, s: 0.5, cermin: true},
-        {g: {l: KERJA, i: 1}, dari: Math.round(d * 0.36), x: 610, y: 1190, s: 0.5, ke: [800, 1235, 0.53], sampai: Math.round(d * 0.72), langkah: true},
-        {g: {l: KERJA, i: 4}, dari: Math.round(d * 0.74), x: 805, y: 1235, s: 0.53},
+        // pose tali (tidak tersambung ke kerekan) diganti (masukan pemilik): membawa ember dari sumur, lalu mencangkul
+        {g: {l: KERJA, i: 1}, dari: 0, x: 600, y: 1190, s: 0.5},
+        {g: {l: KERJA, i: 2}, dari: Math.round(d * 0.48), x: 790, y: 1235, s: 0.53, bagian: cangkulAyun},
       ]}
     />
     <Butiran jumlah={20} atas={500} bawah={1300} naik />
@@ -1952,8 +1985,8 @@ const AdeganPingsan: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, 
         />
         <Peran
           babak={[
-            {g: {l: PINGSAN, i: 3}, dari: t(0.52), x: 1260, y: 1260, s: 0.56, ke: [820, 1278, 0.56], sampai: t(0.8), langkah: true},
-            {g: {l: PINGSAN, i: 4}, dari: t(0.82), x: 800, y: 1285, s: 0.56},
+            // satu penolong saja (dulu berganti pakaian: putih-hijau -> bergaris). Datang memudar, berlutut menolong.
+            {g: {l: PINGSAN, i: 4}, dari: t(0.6), x: 800, y: 1285, s: 0.56},
           ]}
           pudar={10}
         />
@@ -2090,6 +2123,7 @@ const RAGAM: Record<string, (d: number, r?: boolean) => React.ReactNode> = {
   lukis_kemah_malam: (d, r) => <AdeganKemahMalam durasi={d} redup={r} />,
   lukis_salam_gang: (d, r) => <AdeganSalamGang durasi={d} redup={r} />,
   lukis_menuju_masjid: (d, r) => <AdeganMenujuMasjid durasi={d} redup={r} />,
+  lukis_k_lapor_nabi: (d, r) => <AdeganLaporNabi durasi={d} redup={r} />,
 };
 
 // Gaya lukis-3D: daftar gambar AI ('lukis3d:a,b,c'); tiap shot kamera (+-5 dtk) ganti gambar berikutnya
