@@ -14,6 +14,7 @@ import infoWarga from '../public/latar-ai/warga/info.json';
 import infoIhramTawaf from '../public/latar-ai/ihram-tawaf/info.json';
 import infoIhramSai from '../public/latar-ai/ihram-sai/info.json';
 import infoBerbisik from '../public/latar-ai/berbisik/info.json';
+import infoCelairJalan from '../public/latar-ai/celair-jalan/info.json';
 import infoNajran from '../public/latar-ai/najran/info.json';
 import infoUmar from '../public/latar-ai/sahabat/umar/info.json';
 import infoKerja from '../public/latar-ai/kerja/info.json';
@@ -72,6 +73,8 @@ const PUTIH_SAHABAT = 'grayscale(0.85) sepia(0.35) brightness(1.18)';
 const warnaTetap = (g: Gambar) => WARNA_TETAP[`${g.l.folder}/${g.i}`];
 const JALAN: Lembar = {folder: 'jalan-v2', info: infoJalan as Info[], siklus: {perGambar: 1.25, maju: 13.1}};
 const JALAN_TUA: Lembar = {folder: 'jalan-tua', info: infoJalanTua};
+// Uji gaya cel anime + cat air (26 Des 2026): siklus jalan 8 gambar, hadap kanan, lelaki bersorban
+const CELAIR_JALAN: Lembar = {folder: 'celair-jalan', info: infoCelairJalan};
 // Warga pasar: 0 bicara (hadap kanan), 1 mendengar (hadap kiri), 2 pedagang kurma, 3 pembawa kendi (hadap kiri), 4 tua bertongkat
 const WARGA: Lembar = {folder: 'warga', info: infoWarga};
 // jamaah berihram (2 kain putih tanpa jahitan, kepala terbuka): thawaf = bahu kanan terbuka (idhthiba'), sa'i = kedua bahu tertutup
@@ -2035,3 +2038,20 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
 // Dipakai juga oleh video pengantar (src/PengantarLukis.tsx)
 export {Panggung, TokohUrutan, Cahaya, Sinar, Butiran, Malam, Sprite, MAJELIS};
 export type {Lembar, Gambar, Info};
+
+
+// UJI GERAK gaya cel anime + cat air: latar uji (16:9, dipotong tegak) + satu tokoh berjalan lalu berhenti.
+export const UjiGerakCelair: React.FC = () => {
+  const f = useCurrentFrame();
+  const z = interpolate(f, [0, 240], [1.0, 1.06]);
+  return (
+    <AbsoluteFill style={{background: '#000'}}>
+      <ModeHalus.Provider value>
+        <AbsoluteFill style={{transform: `scale(${z})`, transformOrigin: '50% 80%'}}>
+          <Img src={staticFile('latar-ai/uji-celair-kampung-gang.png')} style={{position: 'absolute', left: (1080 - 3413) / 2 + 60, top: 0, width: 3413, height: 1920}} />
+          <Pejalan l={CELAIR_JALAN} x0={-60} y={1690} skala={1.55} mulai={8} majuPerGambar={16} perGambar={4} selesai={175} />
+        </AbsoluteFill>
+      </ModeHalus.Provider>
+    </AbsoluteFill>
+  );
+};

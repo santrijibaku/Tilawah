@@ -7,6 +7,7 @@ import { AsbabKisah, asbabKisahDefaults, hitungDurasiAsbab } from "./AsbabKisah"
 import { ContohSiluet } from "./ContohSiluet";
 import { PengantarLukis, pengantarLukisDefaults, hitungDurasiPengantarLukis } from "./PengantarLukis";
 import { KomikUji, DURASI_KOMIK_UJI } from "./KomikBerjalan";
+import { UjiGerakCelair } from "./ilustrasi-lukis";
 import { PengantarAsbab, pengantarAsbabDefaults, hitungDurasiPengantarAsbab } from "./PengantarAsbab";
 
 export const FPS = 30;
@@ -23,6 +24,7 @@ export const RemotionRoot: React.FC = () => {
     {/* Gaya kisah bergambar (seperti video hadist Riyadus Shalihin), dibagi beberapa part.
         Pilih part lewat props, misalnya --props='{"part":2}' */}
     {/* Uji gaya komik berjalan (motion comic) dari aset lukis yang sudah ada */}
+    <Composition id="UjiGerakCelair" component={UjiGerakCelair} durationInFrames={240} fps={FPS} width={1080} height={1920} />
     <Composition id="KomikUji" component={KomikUji} durationInFrames={DURASI_KOMIK_UJI} fps={FPS} width={1080} height={1920} />
     <Composition
       id="AsbabNuzulKisah"

@@ -52,3 +52,8 @@ panel 1 tokoh di pintu, panel 2 tokoh sudah di masjid. Jadi tidak perlu klip vid
 - Komik: kertas halaman tidak memudar saat ganti halaman (dulu ada kedip gelap ±0,3 dtk).
 - Video contoh tidak perlu dirender kalau pemilik tidak meminta; cukup gambar diam untuk dicek.
 - Pemakaian: props `"komik":"asbab"` (seri Asbabun Nuzul) atau `"komik":"sahabat","subjudul":"..."` (seri Kisah Sahabat) pada `AsbabNuzulKisah`.
+
+## Uji gaya cel anime + cat air (26 Des 2026)
+- Latar contoh: `public/latar-ai/uji-celair-kampung-gang.png` (edit dari lukisan lama, 433 kredit, keluar 16:9 -> lain kali minta 9:16).
+- Lembar jalan 8 pose: `public/latar-ai/celair-jalan/` (190 kredit; lembar asli `lembar-celair-jalan-asli.png`), dipakai lewat `CELAIR_JALAN` + `Pejalan` (`majuPerGambar` 16, `perGambar` 4).
+- Komposisi uji: `UjiGerakCelair` (8 dtk). Gerak lebih halus: satu klip video AI siklus jalan dibuat SEKALI lalu dipotong jadi lembar (cara `jalan-v2`, mirip skill sprite-gen).
