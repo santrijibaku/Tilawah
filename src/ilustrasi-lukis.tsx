@@ -192,8 +192,14 @@ const BayanganKontak: React.FC<{x0: number; x1: number; y: number; skala: number
   );
 };
 
-const Sprite: React.FC<{g: Gambar; x: number; y: number; skala: number; jangkar?: Jangkar; opacity?: number; cermin?: boolean; kontak?: boolean}> = ({
-  g, x, y, skala, jangkar = 'tumit', opacity = 1, cermin, kontak = true,
+// Bagian tubuh yang digerakkan di dalam satu gambar (kepala mengangguk, tangan bergerak): elips bertopeng lembut
+// (tepi memudar, bukan potongan keras) yang diputar pada titik sendi. Koordinat dalam piksel gambar asli.
+export type Bagian = {cx: number; cy: number; rx: number; ry: number; px: number; py: number; sudut: number};
+const topeng = (b: Bagian, k: number, balik: boolean) =>
+  `radial-gradient(${b.rx * k}px ${b.ry * k}px at ${b.cx * k}px ${b.cy * k}px, ${balik ? 'transparent' : '#000'} 62%, ${balik ? '#000' : 'transparent'} 100%)`;
+
+const Sprite: React.FC<{g: Gambar; x: number; y: number; skala: number; jangkar?: Jangkar; opacity?: number; cermin?: boolean; kontak?: boolean; bagian?: Bagian[]}> = ({
+  g, x, y, skala, jangkar = 'tumit', opacity = 1, cermin, kontak = true, bagian,
 }) => {
   const d = g.l.info[g.i];
   const halusS = React.useContext(ModeHalus);
@@ -206,6 +212,20 @@ const Sprite: React.FC<{g: Gambar; x: number; y: number; skala: number; jangkar?
       {kontak
         ? (d.kontak ?? []).map(([a, b], k) => <BayanganKontak key={k} x0={keLayar(a)} x1={keLayar(b)} y={y} skala={skala} opacity={opacity} />)
         : null}
+      {bagian && bagian.length ? (
+        <div style={{position: 'absolute', left: kiri, top: y - d.h * skala, width: d.w * skala, height: d.h * skala, opacity,
+          transform: cermin ? 'scaleX(-1)' : undefined,
+          filter: `${halusS ? `url(#didih${Math.floor(fS / 2) % 3}) ` : ''}drop-shadow(0 4px 4px rgba(0,0,0,0.28))`}}>
+          <Img src={staticFile(`latar-ai/${g.l.folder}/${g.i}.png`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%',
+            maskImage: bagian.map((b) => topeng(b, skala, true)).join(', '), WebkitMaskImage: bagian.map((b) => topeng(b, skala, true)).join(', '),
+            maskComposite: 'intersect', WebkitMaskComposite: 'source-in'}} />
+          {bagian.map((b, k) => (
+            <Img key={k} src={staticFile(`latar-ai/${g.l.folder}/${g.i}.png`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%',
+              maskImage: topeng(b, skala, false), WebkitMaskImage: topeng(b, skala, false),
+              transformOrigin: `${b.px * skala}px ${b.py * skala}px`, transform: `rotate(${b.sudut}deg)`}} />
+          ))}
+        </div>
+      ) : (
       <Img
         src={staticFile(`latar-ai/${g.l.folder}/${g.i}.png`)}
         style={{
@@ -215,6 +235,7 @@ const Sprite: React.FC<{g: Gambar; x: number; y: number; skala: number; jangkar?
           filter: `${halusS ? `url(#didih${Math.floor(fS / 2) % 3}) ` : ''}drop-shadow(0 4px 4px rgba(0,0,0,0.28))`,
         }}
       />
+      )}
     </>
   );
 };
@@ -1543,6 +1564,8 @@ type Babak = {
   g: Gambar; dari: number; x: number; y: number; s: number;
   ke?: [number, number, number]; // x, y, skala tujuan; bergerak dari 'dari' sampai 'sampai' (atau babak berikutnya)
   sampai?: number; cermin?: boolean; langkah?: boolean; bicara?: boolean; hilang?: number; jangkar?: Jangkar;
+  bagian?: (f: number) => Bagian[]; // kepala/tangan yang digerakkan (topeng lembut)
+  tidur?: boolean; // napas tidur: lebih dalam & lambat
 };
 const Peran: React.FC<{babak: Babak[]; pudar?: number; warna?: string}> = ({babak, pudar = 14, warna}) => {
   const f = useCurrentFrame();
@@ -1569,12 +1592,12 @@ const Peran: React.FC<{babak: Babak[]; pudar?: number; warna?: string}> = ({baba
         const lompat = gerak && b.langkah ? -Math.abs(Math.sin(fasa)) * (halus ? 4 : 10) * s : 0;
         let miring = gerak && b.langkah ? (halus ? 0.7 : 1.5) * Math.sin(fasa) : 0.4 * Math.sin((f + i * 17) / 37);
         if (b.bicara) miring += 0.5 * Math.sin(f / 9) * (0.5 + 0.5 * Math.sin(f / 41));
-        const napas = 1 + 0.009 * Math.sin((f + i * 11) / 13);
+        const napas = b.tidur && halus ? 1 + 0.018 * Math.sin((f + i * 11) / 24) : 1 + 0.009 * Math.sin((f + i * 11) / 13);
         return (
           <div key={i} style={{position: 'absolute', inset: 0, opacity: op}}>
             <BayanganTanah x={x} y={y} lebar={360 * s} opacity={0.32} />
             <div style={{position: 'absolute', inset: 0, transformOrigin: `${x}px ${y}px`, transform: `translateY(${lompat}px) rotate(${miring}deg) scaleY(${napas})`, filter: warna ?? warnaTetap(b.g)}}>
-              <Sprite g={b.g} x={x} y={y} skala={s} jangkar={b.jangkar ?? 'tengah'} cermin={b.cermin} kontak={!gerak} />
+              <Sprite g={b.g} x={x} y={y} skala={s} jangkar={b.jangkar ?? 'tengah'} cermin={b.cermin} kontak={!gerak} bagian={halus && b.bagian ? b.bagian(f) : undefined} />
             </div>
           </div>
         );
@@ -1693,13 +1716,38 @@ const WayangJalan: React.FC<{folder: string; info: Info; x0: number; x1: number;
 
 // Pulang saat berbuka: kamera mundur dari pintu yang terbuka, ia berjalan pulang & bertanya; istri muncul di pintu
 const PULANG = {x0: -110, skala: 0.46, mulai: 0.06, selesai: 0.56};
+// Suami (rumah/0.png 372x838) mengangkat kepala sedikit supaya pandangannya bertemu istri yang berdiri di tangga pintu.
+const kepalaSuamiMenengadah = (dari: number) => (f: number): Bagian[] => [
+  {cx: 215, cy: 55, rx: 125, ry: 135, px: 215, py: 155,
+    sudut: interpolate(f, [dari + 6, dari + 26], [0, 12], {...klem, easing: Easing.inOut(Easing.sin)}) + 0.8 * Math.sin(f / 19)},
+];
+
+// Adegan periuk kosong: suami tetap memandang istri (kepala terangkat), lalu menunduk lelah setelah istri pergi.
+// (Mode lama memakai pose menyeka keringat; diganti karena janggal.)
+const kepalaSuamiPeriuk = (tunduk: number) => (f: number): Bagian[] => [
+  {cx: 215, cy: 55, rx: 125, ry: 135, px: 215, py: 155,
+    sudut: 12 - interpolate(f, [tunduk, tunduk + 30], [0, 20], {...klem, easing: Easing.inOut(Easing.sin)}) + 0.8 * Math.sin(f / 19)},
+];
+
+// Istri menjawab (lembar istri pose 0, tangan terangkat): tangan bergerak menyertai kalimat, kepala mengangguk pelan.
+// Koordinat piksel gambar istri/0.png (386x874). Gerak per kalimat: aktif, lalu jeda.
+const gerakIstriMenjawab = (f: number): Bagian[] => {
+  const kalimat = 0.5 + 0.5 * Math.sin(f / 23);
+  const aktif = interpolate(kalimat, [0.2, 0.5], [0, 1], klem);
+  return [
+    {cx: 330, cy: 160, rx: 95, ry: 145, px: 296, py: 262, sudut: aktif * (7 * Math.sin(f / 6.5) - 3) + 2 * Math.sin(f / 31)},
+    {cx: 185, cy: 70, rx: 105, ry: 140, px: 185, py: 190, sudut: 5 + aktif * 2.5 * Math.max(0, Math.sin(f / 8)) + 1.0 * Math.sin(f / 27)},
+  ];
+};
+
 const AdeganPulangRumah: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
   const f = useCurrentFrame();
   const halus = React.useContext(ModeHalus);
   const mulai = Math.round(d * PULANG.mulai), selesai = Math.round(d * PULANG.selesai) - mulai;
   const xh = xHentiPejalan(JALAN, PULANG.x0, PULANG.skala, selesai);
   const tiba = mulai + selesai + 4;
-  const sR = (PULANG.skala * 797) / 838;
+  // suami lebih dekat ke kamera daripada istri (di tangga pintu) -> harus tampak lebih tinggi (masukan pemilik)
+  const sR = ((PULANG.skala * 797) / 838) * (React.useContext(ModeHalus) ? 1.3 : 1);
   return (
     <Panggung latar="depan-rumah" durasi={d} redup={redup} jalur={[[0, 2.4, 720, 880], [d * 0.1, 2.4, 720, 880], [d * 0.48, 1.0, 540, 980], [d, 1.08, 560, 1080]]}>
       <Cahaya x={720} y={900} r={280} warna="#FFC070" kuat={0.55 + 0.08 * Math.sin(f / 5)} />
@@ -1707,17 +1755,15 @@ const AdeganPulangRumah: React.FC<{durasi: number; redup?: boolean}> = ({durasi:
       <Peran babak={[{g: {l: ISTRI, i: 0}, dari: Math.round(d * 0.66), x: 735, y: 1072, s: 0.42, cermin: true}]} />
       {/* Mode halus: tokoh yang SAMA (lembar kerja/rumah: baju pendek, ikat pinggang coklat) berjalan pulang sambil menyeka
           keringat, lalu berhenti & bertanya. Dulu memakai lembar jalan umum (jubah panjang + selendang) -> tampak berganti orang. */}
-      {halus ? (
-        <div style={{position: 'absolute', inset: 0, opacity: interpolate(f, [tiba, tiba + 10], [1, 0], klem)}}>
-          <WayangJalan folder="wayang-pulang" info={infoKerja[4] as Info} x0={PULANG.x0 + 40} x1={xh} y={1250} s={sR} dari={mulai} sampai={tiba} />
-        </div>
-      ) : null}
+      {/* Mode halus: tokoh SUDAH tiba di depan pintu (pose asli lembar rumah, tanpa potongan) saat kamera mundur,
+          lalu bertanya. Pose menyeka keringat/wayang tidak dipakai (masukan pemilik: janggal & potongan kasar). */}
       {halus ? (
         <Peran
           babak={[
-            {g: {l: RUMAH, i: 0}, dari: tiba, x: xh, y: 1250, s: sR, cermin: true, jangkar: 'kepala', bicara: true},
+            {g: {l: RUMAH, i: 0}, dari: mulai, x: xh, y: 1250, s: sR, cermin: true, jangkar: 'kepala', bagian: kepalaSuamiMenengadah(Math.round(d * 0.66))},
+            {g: {l: RUMAH, i: 0}, dari: tiba, x: xh, y: 1250, s: sR, cermin: true, jangkar: 'kepala', bicara: true, bagian: kepalaSuamiMenengadah(Math.round(d * 0.66))},
           ]}
-          pudar={10}
+          pudar={14}
         />
       ) : (
         <>
@@ -1737,7 +1783,8 @@ const xPulang = (d: number) => xHentiPejalan(JALAN, PULANG.x0, PULANG.skala, Mat
 const AdeganPeriukKosong: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
   const a = Math.round(d * 0.4);
   const d2 = d - a;
-  const sR = (PULANG.skala * 797) / 838;
+  // suami lebih dekat ke kamera daripada istri (di tangga pintu) -> harus tampak lebih tinggi (masukan pemilik)
+  const sR = ((PULANG.skala * 797) / 838) * (React.useContext(ModeHalus) ? 1.3 : 1);
   const xm = xPulang(183); // durasi adegan pulang (21,91-28,02 dtk)
   return (
     <AbsoluteFill>
@@ -1753,14 +1800,13 @@ const AdeganPeriukKosong: React.FC<{durasi: number; redup?: boolean}> = ({durasi
           <Cahaya x={360} y={560} r={420} warna="#FFB070" kuat={0.35} />
           <Peran
             babak={[
-              {g: {l: ISTRI, i: 0}, dari: 0, x: 735, y: 1072, s: 0.42, cermin: true, bicara: true},
+              {g: {l: ISTRI, i: 0}, dari: 0, x: 735, y: 1072, s: 0.42, cermin: true, bicara: true, bagian: gerakIstriMenjawab},
               {g: {l: ISTRI, i: 1}, dari: Math.round(d2 * 0.34), x: 715, y: 1080, s: 0.42, ke: [-170, 1160, 0.47], sampai: d2 + 20, langkah: true},
             ]}
           />
           <Peran
             babak={[
-              {g: {l: RUMAH, i: 0}, dari: 0, x: xm, y: 1250, s: sR, cermin: true, jangkar: 'kepala'},
-              {g: {l: KERJA, i: 4}, dari: Math.round(d2 * 0.55), x: xm, y: 1250, s: sR, jangkar: 'kepala'},
+              {g: {l: RUMAH, i: 0}, dari: 0, x: xm, y: 1250, s: sR, cermin: true, jangkar: 'kepala', bagian: kepalaSuamiPeriuk(Math.round(d2 * 0.4))},
             ]}
           />
         </Panggung>
@@ -1770,14 +1816,49 @@ const AdeganPeriukKosong: React.FC<{durasi: number; redup?: boolean}> = ({durasi
 };
 
 // Kelelahan: duduk, terkantuk, lalu tertidur; kamar makin gelap
+// TIMELAPSE malam (opsi, 0 kredit): waktu terasa berlalu cepat. Lampu berkedip cepat & makin redup (minyak habis),
+// cahaya bulan kebiruan bergeser melintasi dinding & lantai. Dipakai di adegan menunggu -> tertidur.
+const TimelapseMalam: React.FC<{durasi: number}> = ({durasi: d}) => {
+  const f = useCurrentFrame();
+  const p = interpolate(f, [0, d], [0, 1], klem);
+  const kedip = 0.5 + 0.5 * Math.sin(f * 1.9) * Math.sin(f * 0.73);
+  const redupLampu = 1 - 0.55 * p;
+  const bx = interpolate(p, [0, 1], [-80, 760]);
+  const by = interpolate(p, [0, 1], [520, 1180]);
+  return (
+    <>
+      <Cahaya x={820} y={362} r={330 * (1 - 0.3 * p)} warna="#FFB45A" kuat={(0.25 + 0.2 * kedip) * redupLampu} />
+      <AbsoluteFill style={{background: `rgba(8,10,30,${0.3 * p})`, mixBlendMode: 'multiply'}} />
+      <AbsoluteFill style={{
+        background: `radial-gradient(420px 260px at ${bx}px ${by}px, rgba(150,180,255,${0.16 + 0.12 * p}) 0%, rgba(150,180,255,0) 100%)`,
+        mixBlendMode: 'screen', transform: 'skewX(-18deg)',
+      }} />
+    </>
+  );
+};
+
+// Menunggu sampai tertidur (lembar rumah 1-3), 0 kredit: kepala terkantuk-kantuk (terkulai pelan, tersentak bangun),
+// lalu tenggelam pelan saat tertidur, lalu terkulai ke bahu saat bersandar. Koordinat piksel gambar asli.
+const kepalaTerkantuk = (f: number): Bagian[] => {
+  const t = ((f + 10) % 26) / 26;
+  const turun = t < 0.82 ? Math.pow(t / 0.82, 1.6) : 1 - (t - 0.82) / 0.18; // terkulai pelan, tersentak cepat
+  return [{cx: 210, cy: 70, rx: 135, ry: 140, px: 228, py: 158, sudut: -13 * turun}];
+};
+const kepalaTenggelam = (dari: number) => (f: number): Bagian[] => [
+  {cx: 190, cy: 60, rx: 135, ry: 140, px: 215, py: 152, sudut: -interpolate(f, [dari, dari + 60], [0, 6], {...klem, easing: Easing.out(Easing.sin)}) - 1.2 * Math.sin(f / 24)},
+];
+const kepalaTerkulai = (dari: number) => (f: number): Bagian[] => [
+  {cx: 545, cy: 60, rx: 125, ry: 135, px: 540, py: 152, sudut: interpolate(f, [dari, dari + 45], [0, 7], {...klem, easing: Easing.inOut(Easing.sin)}) + 1.2 * Math.sin(f / 24)},
+];
+
 const AdeganTertidur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
   <Panggung latar="kamar-malam" durasi={d} redup={redup} jalur={[[0, 1.0, 540, 1000], [d, 1.32, 500, 1170]]}>
-    <LampuKamar />
+    {React.useContext(ModeHalus) ? <TimelapseMalam durasi={d} /> : <LampuKamar />}
     <Peran
       babak={[
-        {g: {l: RUMAH, i: 1}, dari: 0, x: 600, y: 1345, s: 0.8, jangkar: 'kepala'},
-        {g: {l: RUMAH, i: 2}, dari: Math.round(d * 0.28), x: 600, y: 1345, s: 0.8, jangkar: 'kepala'},
-        {g: {l: RUMAH, i: 3}, dari: Math.round(d * 0.62), x: 640, y: 1350, s: 0.76, jangkar: 'kepala'},
+        {g: {l: RUMAH, i: 1}, dari: 0, x: 600, y: 1345, s: 0.8, jangkar: 'kepala', bagian: kepalaTerkantuk},
+        {g: {l: RUMAH, i: 2}, dari: Math.round(d * 0.28), x: 600, y: 1345, s: 0.8, jangkar: 'kepala', tidur: true, bagian: kepalaTenggelam(Math.round(d * 0.28))},
+        {g: {l: RUMAH, i: 3}, dari: Math.round(d * 0.62), x: 640, y: 1350, s: 0.76, jangkar: 'kepala', tidur: true, bagian: kepalaTerkulai(Math.round(d * 0.62))},
       ]}
       pudar={10}
     />

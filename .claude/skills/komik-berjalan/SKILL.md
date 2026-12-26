@@ -73,3 +73,13 @@ panel 1 tokoh di pintu, panel 2 tokoh sudah di masjid. Jadi tidak perlu klip vid
 - Pakai `WayangJalan` (src/ilustrasi-lukis.tsx): kaki menapak diam di tanah, kaki lain terangkat melengkung, badan naik-turun.
 - Contoh: 2:187 adegan pulang (`wayang-pulang` dari `kerja/4.png`). Jangan pakai lembar jalan umum untuk tokoh bernama
   yang sudah punya lembar sendiri (pakaian jadi berganti).
+- CATATAN PEMILIK: wayang jalan (kaki dipotong) dinilai KASAR -> jangan dipakai lagi. Pose menyeka keringat untuk berjalan
+  pulang juga janggal. Lebih baik tokoh "sudah tiba" (pose asli) daripada jalan potongan.
+
+## Gerak bagian tubuh bertopeng lembut (0 kredit) - `bagian` di Babak/Sprite
+- Kepala/tangan dalam satu gambar diputar di titik sendi dengan topeng elips berpinggir lembut (tidak ada potongan keras).
+  Inti topeng 62%: buat elips cukup BESAR agar seluruh kepala ada di inti (kalau tidak, tepi sorban tampak ganda).
+- Percakapan: pastikan arah wajah BERTEMU (suami menengadah ke istri di tangga, istri menunduk ke suami) dan tokoh
+  yang lebih dekat kamera tampak lebih tinggi (2:187 suami x1,3 di mode halus). Tangan yang bicara ikut bergerak per kalimat.
+- Tidur: kepala terkantuk (terkulai pelan, tersentak), `tidur: true` = napas dalam & lambat.
+- Timelapse (opsi): `TimelapseMalam` - lampu berkedip cepat & meredup, cahaya bulan bergeser. Untuk adegan menunggu lama.
