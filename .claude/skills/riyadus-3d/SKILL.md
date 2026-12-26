@@ -8,12 +8,26 @@ description: Membuat atau memperbaiki video Riyadus Shalihin bergaya 3D (three.j
 ## Aturan tetap (dari pemilik dan ustadz)
 - Balas pemilik dalam bahasa Indonesia sederhana, singkat.
 - TEKS LAMA TIDAK DIUBAH: Arab, terjemah, caption, sumber, narasi. Yang diganti hanya visual.
-- Rasulullah ﷺ: sosok cahaya (bentuk jubah + sorban dari cahaya lembut, TANPA wajah, tanpa rincian) dengan kaligrafi محمد di atas dan ﷺ di bawah, kecil di tengah tubuh cahaya (`SosokNur3D`, `NamaNur3D`; disetujui pemilik 26 Des 2026, tetap diperiksa ustadz). Malaikat tidak digambar. Tokoh lain TANPA WAJAH. Surga tidak digambar. Tidak ada adegan membunuh atau hukuman had. Tema akhir zaman tanpa sosok.
+- Rasulullah ﷺ: sosok cahaya (bentuk jubah + sorban dari cahaya lembut, TANPA wajah, tanpa rincian) dengan kaligrafi محمد di atas dan ﷺ di bawah, kecil di tengah tubuh cahaya (`SosokNur3D`, `NamaNur3D`; baku, lihat bagian "Sosok Rasulullah ﷺ — BAKU"). Malaikat tidak digambar. Tokoh lain TANPA WAJAH. Surga tidak digambar. Tidak ada adegan membunuh atau hukuman had. Tema akhir zaman tanpa sosok.
 - Tidak mengarang kisah atau dalil. Yang belum diperiksa ustadz ditandai.
 - Gerak: tidak berkedip, tanpa zoom ekstrem, satu gerak kamera pelan per adegan, tanpa roll/whip pan. Transisi: sapuan garis cahaya emas tipis (`Sapu`), bukan balik halaman.
 - Gerak logis: barang dipegang tangan yang membawanya, kepala menoleh mendahului badan, langkah mengikuti jarak (tidak meluncur).
 - Setiap uji diarsipkan di `arsip-uji/` dan dicatat di `arsip-uji/RIWAYAT-UJI.md`.
 - Uji pendek dulu, kirim ke pemilik, tunggu izin sebelum render penuh.
+
+## Sosok Rasulullah ﷺ — BAKU, harus sama di semua video (disetujui pemilik 26 Des 2026: "oke asal konsisten")
+Pakai persis seperti ini, jangan diubah bentuk, warna, atau ukurannya:
+```tsx
+// x, z = posisi berdiri; rotY = arah hadap (0 = menghadap +z)
+<SosokNur3D p={[x, 0, z]} rotY={rotY} f={frame} kuat={1} />
+<NamaNur3D p={[x, 1.2, z]} lebar={0.3} />   // محمد di atas, ﷺ di bawah, tepat di tengah tubuh cahaya
+<Pendar p={[x, 2.0, z - 0.65]} s={9} opa={0.22} warna="#FFE7B0" />   // pendar lembut di belakang
+```
+- Tinggi sama dengan tokoh lain (±1,75 m), berdiri tegak, diam (hanya pendar bernapas pelan). Tanpa wajah, tanpa warna kulit, tanpa tangan atau rincian.
+- Kaligrafi: font Amiri tebal, emas bergradasi, dua baris (محمد besar di atas, ﷺ lebih kecil di bawah). Selalu di titik tengah tubuh (x dan z sama dengan sosok), tidak di depan atau samping.
+- `kuat` boleh naik pelan 0,85 → 1 saat adegan dimulai. Tidak berkedip, tidak bergerak berpindah tempat.
+- Tokoh lain di depannya menunduk (`tunduk` ±0,08) dan berdiri sekitar 1 m darinya.
+- Contoh dipakai: `contoh/Video3D40.tsx` → `Mengadu` (adegan sabda).
 
 ## Konsep video 3D (disetujui pemilik, video 40)
 - Urutan: hook (adegan pembuka video kisah) → tokoh 3D pengantar sebentar (`pembuka-3d.mp4`) → cerita. Sambung dengan `scripts/gabung_hook.sh` (IN/OUT/P bisa diganti).
