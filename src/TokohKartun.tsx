@@ -50,7 +50,7 @@ export const varianDari = (benih: string, timpa: Partial<Varian> = {}): Varian =
     kumis: r() > 0.12,
     senyum: r() > 0.45 ? 'lebar' : 'tipis',
     kulit: KULIT_PILIHAN[Math.floor(r() * KULIT_PILIHAN.length)],
-    bulu: BULU_PILIHAN[Math.floor(r() * BULU_PILIHAN.length)],
+    bulu: r() > 0.82 ? '#9C968E' : BULU_PILIHAN[Math.floor(r() * BULU_PILIHAN.length)],
     badan: 0.94 + r() * 0.18,
     ekspresi: 'senang',
   };
@@ -58,7 +58,7 @@ export const varianDari = (benih: string, timpa: Partial<Varian> = {}): Varian =
 };
 
 /* ---------------- bentuk kepala ---------------- */
-const R = {x: 0.1, y: 0.112, z: 0.1};
+const R = {x: 0.098, y: 0.121, z: 0.1};
 type Bentuk = {lebar: number; pipi: number; rahang: number};
 // titik bola satuan -> permukaan kepala kartun
 const pahatKartun = (x: number, y: number, z: number, b: Bentuk): [number, number, number] => {
@@ -92,10 +92,16 @@ const getKepalaKartun = (b0: Bentuk) => {
   if (!_kepala.has(k)) {
     const g = new THREE.SphereGeometry(1, 96, 72);
     const p = g.attributes.position;
+    const warna: number[] = [];
     for (let i = 0; i < p.count; i++) {
-      const [x, y, z] = pahatKartun(p.getX(i), p.getY(i), p.getZ(i), b);
+      const [ux, uy, uz] = [p.getX(i), p.getY(i), p.getZ(i)];
+      const [x, y, z] = pahatKartun(ux, uy, uz, b);
       p.setXYZ(i, x, y, z);
+      // putih = warna kulit apa adanya; pipi sedikit kemerahan (dikalikan dengan warna kulit)
+      const rona = 0.16 * g2(Math.abs(ux) - 0.5, uy + 0.22, 0.16, 0.13) * ss(0.2, 0.6, uz);
+      warna.push(1, 1 - rona * 0.9, 1 - rona);
     }
+    g.setAttribute('color', new THREE.Float32BufferAttribute(warna, 3));
     g.computeVertexNormals();
     _kepala.set(k, g);
   }
@@ -260,7 +266,7 @@ const getLis = () => {
 /* ---------------- syimagh: tirai kain dengan bukaan muka ---------------- */
 const BUKA = 0.74; // setengah lebar bukaan muka (radian dari depan)
 const Y_ATAS = 0.048; // tepi atas tirai (di bawah tutup kepala)
-const Y_BAWAH = -0.25; // ujung kain di bahu
+const Y_BAWAH = -0.33; // ujung kain di bahu
 const jariTirai = (v: number, phi: number) => {
   // v 0 = atas, 1 = bawah. Mengikuti pipi lalu melebar ke bahu; bagian belakang sedikit lebih jauh
   const belakang = 0.5 - 0.5 * Math.cos(phi);
@@ -315,7 +321,7 @@ const getLisDepan = () => {
       const t = k / 12;
       const phi = -BUKA + 2 * BUKA * t;
       const r = 0.112;
-      pts.push(new THREE.Vector3(r * Math.sin(phi), Y_ATAS + 0.006 + 0.008 * Math.sin(Math.PI * t), r * Math.cos(phi) - 0.002));
+      pts.push(new THREE.Vector3(r * Math.sin(phi), Y_ATAS + 0.006 + 0.014 * Math.pow(Math.sin(Math.PI * t), 3), r * Math.cos(phi) + 0.002 + 0.006 * Math.pow(Math.sin(Math.PI * t), 3)));
     }
     for (let k = 0; k <= 10; k++) pts.push(tepi(k / 10, BUKA));
     const kurva = new THREE.CatmullRomCurve3(pts, false, 'centripetal');
@@ -324,28 +330,49 @@ const getLisDepan = () => {
   return _lisG;
 };
 
-export const SyimaghKartun: React.FC<{f: number; jalan: number}> = ({f, jalan}) => {
+export const SyimaghKartun: React.FC<{f: number; jalan: number; putih?: boolean; zirah?: boolean}> = ({f, jalan, putih, zirah}) => {
   if (!_kainCap) _kainCap = kainRepeat(5, 2);
   if (!_kainTirai) _kainTirai = kainRepeat(9, 3);
   const ayun = Math.sin(f / 23) * 0.012 + jalan * 0.02;
   return (
     <group>
       {/* tutup kepala */}
-      <mesh position={[0, 0.0, -0.003]} scale={[0.116, 0.13, 0.12]} castShadow>
+      {zirah && (
+        <group>
+          {/* topi baja berujung runcing */}
+          <mesh position={[0, 0.02, -0.003]} scale={[0.122, 0.14, 0.126]} castShadow>
+            <sphereGeometry args={[1, 40, 20, 0, Math.PI * 2, 0, Math.PI * 0.42]} />
+            <meshStandardMaterial color="#9EA4AA" metalness={0.85} roughness={0.28} />
+          </mesh>
+          <mesh position={[0, 0.172, -0.003]} castShadow>
+            <coneGeometry args={[0.022, 0.06, 16]} />
+            <meshStandardMaterial color="#9EA4AA" metalness={0.85} roughness={0.28} />
+          </mesh>
+          <mesh position={[0, 0.072, -0.003]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 1.05, 1]}>
+            <torusGeometry args={[0.112, 0.008, 8, 40]} />
+            <meshStandardMaterial color="#7A6A50" metalness={0.6} roughness={0.4} />
+          </mesh>
+        </group>
+      )}
+      <mesh visible={!zirah} position={[0, 0.0, -0.003]} scale={[0.116, 0.13, 0.12]} castShadow>
         <sphereGeometry args={[1, 48, 24, 0, Math.PI * 2, 0, Math.PI * 0.37]} />
-        <meshStandardMaterial map={_kainCap} roughness={0.85} side={THREE.DoubleSide} />
+        <meshStandardMaterial map={putih ? null : _kainCap} color={putih ? '#F4F2EC' : '#FFFFFF'} roughness={0.85} side={THREE.DoubleSide} />
       </mesh>
       {/* tirai: sisi muka, belakang, jatuh ke bahu */}
       <group rotation={[ayun, 0, 0]}>
         <mesh geometry={getTirai()} castShadow>
-          <meshStandardMaterial map={_kainTirai} roughness={0.85} side={THREE.DoubleSide} />
+          {zirah ? (
+            <meshStandardMaterial map={getZirah()} bumpMap={getZirah()} bumpScale={2} color="#D8DCE0" metalness={0.75} roughness={0.42} side={THREE.DoubleSide} />
+          ) : (
+            <meshStandardMaterial map={putih ? null : _kainTirai} color={putih ? '#F4F2EC' : '#FFFFFF'} roughness={0.85} side={THREE.DoubleSide} />
+          )}
         </mesh>
-        <mesh geometry={getLisDepan()} castShadow>
-          <meshStandardMaterial map={getLis()} roughness={0.8} />
+        <mesh geometry={getLisDepan()} castShadow visible={!zirah}>
+          <meshStandardMaterial map={putih ? null : getLis()} color={putih ? '#EDEAE2' : '#FFFFFF'} roughness={0.8} />
         </mesh>
       </group>
       {/* agal: dua lingkar tali hitam tebal, condong ke belakang */}
-      {[0, 1].map((i) => (
+      {!zirah && [0, 1].map((i) => (
         <mesh key={i} position={[0, 0.07 + i * 0.017, -0.012]} rotation={[Math.PI / 2 + 0.16, 0, 0]} scale={[1, 1.08, 1]} castShadow>
           <torusGeometry args={[0.1 - i * 0.006, 0.0085, 12, 48]} />
           <meshStandardMaterial color="#141212" roughness={0.55} />
@@ -475,29 +502,30 @@ const Mulut: React.FC<{v: Varian}> = ({v}) => {
   );
 };
 
-const Hidung: React.FC<{v: Varian}> = ({v}) => (
-  <group position={[0, -0.02, 0.09]} scale={v.hidung}>
-    <group position={[0, 0.02, -0.09]}>
-    {/* pangkal hidung landai (menyatu ke dahi, tidak menonjol) */}
-    <mesh position={[0, -0.011, 0.087]} scale={[0.85, 1.4, 0.7]}>
-      <sphereGeometry args={[0.012, 20, 14]} />
-      <meshPhysicalMaterial color={v.kulit} roughness={0.5} sheen={0.4} sheenColor="#F6C3A0" />
-    </mesh>
-    {/* ujung hidung bulat besar */}
-    <mesh position={[0, -0.025, 0.104]} scale={[1.05, 0.95, 0.92]}>
-      <sphereGeometry args={[0.0185, 28, 20]} />
-      <meshPhysicalMaterial color={v.kulit} roughness={0.42} sheen={0.5} sheenColor="#F8C8A8" clearcoat={0.15} />
-    </mesh>
-    {/* cuping kiri-kanan */}
-    {[-1, 1].map((s) => (
-      <mesh key={s} position={[s * 0.0175, -0.031, 0.095]} scale={[1, 0.85, 0.9]}>
-        <sphereGeometry args={[0.0105, 18, 14]} />
-        <meshPhysicalMaterial color={v.kulit} roughness={0.5} />
+const Hidung: React.FC<{v: Varian}> = ({v}) => {
+  const kulit = <meshPhysicalMaterial color={v.kulit} roughness={0.45} sheen={0.45} sheenColor="#F8C8A8" />;
+  return (
+    <group position={[0, -0.02, 0.09]} scale={v.hidung}>
+      {/* batang hidung: dari sela mata turun ke ujung, menyatu ke muka */}
+      <mesh position={[0, 0.008, 0.003]} rotation={[0.35, 0, 0]} scale={[0.85, 1.7, 0.7]}>
+        <sphereGeometry args={[0.011, 24, 16]} />
+        {kulit}
       </mesh>
-    ))}
+      {/* ujung hidung lonjong membulat, sedikit kemerahan */}
+      <mesh position={[0, -0.007, 0.012]} scale={[0.95, 1.28, 0.9]}>
+        <sphereGeometry args={[0.0165, 28, 20]} />
+        <meshPhysicalMaterial color={v.kulit} roughness={0.4} sheen={0.5} sheenColor="#F8C0A0" clearcoat={0.15} emissive="#802010" emissiveIntensity={0.04} />
+      </mesh>
+      {/* cuping */}
+      {[-1, 1].map((s) => (
+        <mesh key={s} position={[s * 0.0155, -0.013, 0.004]} scale={[1, 0.8, 0.9]}>
+          <sphereGeometry args={[0.0095, 18, 14]} />
+          {kulit}
+        </mesh>
+      ))}
     </group>
-  </group>
-);
+  );
+};
 
 const Kumis: React.FC<{v: Varian}> = ({v}) => (
   <group position={[0, -0.046, 0.101]}>
@@ -525,7 +553,32 @@ const Dagu: React.FC<{v: Varian}> = ({v}) => (
 );
 
 /* ---------------- kepala lengkap ---------------- */
-export type Tutup = 'syimagh' | 'sorban' | 'peci' | 'tanpa';
+// Tekstur zirah rantai: cincin kecil berselang-seling (dipakai warna dan tonjolan)
+let _zirah: THREE.CanvasTexture | null = null;
+export const getZirah = () => {
+  if (_zirah) return _zirah;
+  const c = document.createElement('canvas');
+  c.width = c.height = 128;
+  const g = c.getContext('2d')!;
+  g.fillStyle = '#3A3D42';
+  g.fillRect(0, 0, 128, 128);
+  for (let j = 0; j < 9; j++)
+    for (let i = 0; i < 9; i++) {
+      const x = i * 16 + (j % 2) * 8;
+      const y = j * 15;
+      g.strokeStyle = '#C9CDD2';
+      g.lineWidth = 3;
+      g.beginPath();
+      g.ellipse(x, y, 6, 5, 0, 0, Math.PI * 2);
+      g.stroke();
+    }
+  _zirah = new THREE.CanvasTexture(c);
+  _zirah.wrapS = _zirah.wrapT = THREE.RepeatWrapping;
+  _zirah.repeat.set(10, 5);
+  _zirah.colorSpace = THREE.SRGBColorSpace;
+  return _zirah;
+};
+export type Tutup = 'syimagh' | 'ghutra' | 'helm' | 'ikat' | 'sorban' | 'peci' | 'tanpa';
 export const KepalaKartun: React.FC<{f: number; fase?: number; jalan?: number; v: Varian; tutup: Tutup}> = ({f, fase = 0, jalan = 0, v, tutup}) => {
   // kedip pelan sesekali (tiap ±5 detik, tidak serempak antar tokoh karena f sudah digeser per tokoh)
   const siklus = ((f % 157) + 157) % 157;
@@ -535,7 +588,7 @@ export const KepalaKartun: React.FC<{f: number; fase?: number; jalan?: number; v
   return (
     <group>
       <mesh geometry={getKepalaKartun(b)} castShadow receiveShadow>
-        <meshPhysicalMaterial color={v.kulit} roughness={0.5} sheen={0.45} sheenRoughness={0.5} sheenColor="#F6C3A0" clearcoat={0.12} clearcoatRoughness={0.5} />
+        <meshPhysicalMaterial color={v.kulit} vertexColors roughness={0.5} sheen={0.45} sheenRoughness={0.5} sheenColor="#F6C3A0" clearcoat={0.12} clearcoatRoughness={0.5} />
       </mesh>
       <Mata s={-1} kedip={kedip} v={v} />
       <Mata s={1} kedip={kedip} v={v} />
@@ -548,13 +601,26 @@ export const KepalaKartun: React.FC<{f: number; fase?: number; jalan?: number; v
         </mesh>
       )}
       {v.jenggot !== 'tanpa' && <Dagu v={v} />}
-      {tutup === 'syimagh' ? (
-        <SyimaghKartun f={f + fase} jalan={jalan} />
+      {tutup === 'syimagh' || tutup === 'ghutra' || tutup === 'helm' ? (
+        <SyimaghKartun f={f + fase} jalan={jalan} putih={tutup === 'ghutra'} zirah={tutup === 'helm'} />
       ) : (
         <>
           <mesh geometry={getRambutKartun(b)} castShadow>
             {bulu}
           </mesh>
+          {tutup === 'ikat' && (
+            <group>
+              {/* kain ikat kepala sederhana dengan simpul di belakang */}
+              <mesh position={[0, 0.045, -0.006]} rotation={[Math.PI / 2 - 0.12, 0, 0]} scale={[0.99, 1.04, 1]}>
+                <torusGeometry args={[0.096, 0.012, 10, 44]} />
+                <meshStandardMaterial color="#B9A37E" roughness={0.95} />
+              </mesh>
+              <mesh position={[0.01, 0.03, -0.108]} rotation={[0.3, 0, 0.4]} scale={[1, 1.6, 0.6]}>
+                <sphereGeometry args={[0.014, 12, 10]} />
+                <meshStandardMaterial color="#B9A37E" roughness={0.95} />
+              </mesh>
+            </group>
+          )}
           {/* telinga kartun */}
           {[-1, 1].map((s) => (
             <mesh key={s} position={[s * 0.097 * v.lebar, -0.005, -0.008]} rotation={[0, s * 0.4, 0]} scale={[0.45, 1, 0.75]}>

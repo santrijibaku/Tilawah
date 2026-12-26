@@ -3,7 +3,7 @@ import MOCAP from './gerak-mocap.json';
 import {Batu, BatuPasir, fbm, getRambut, getLilit, BayangKontak, DaunPintu3D, KisiRapat3D, Pendar, getTenun} from './Detail3D';
 import React, {useEffect, useMemo} from 'react';
 import * as THREE from 'three';
-import {KepalaKartun, KerahKartun, Tutup, Varian, varianDari} from './TokohKartun';
+import {getZirah, KepalaKartun, KerahKartun, Tutup, Varian, varianDari} from './TokohKartun';
 
 // Dunia 3D "santri langit": manusia berkerangka (proporsi 7,5 kepala, IK lengan, siklus langkah), jubah berkain yang bergerak,
 // serta masjid, rumah, palem, ubin, dan ruang dalam. Satuan: meter. Karakter menghadap +z. Tanpa wajah (arahan ustadz).
@@ -183,6 +183,23 @@ const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: numb
   g.computeVertexNormals();
   return g;
 };
+
+const PROFIL_ZIRAH: [number, number][] = [
+  [0.262, 0.7],
+  [0.222, 0.9],
+  [0.196, 1.06],
+  [0.2, 1.2],
+  [0.224, 1.33],
+  [0.233, 1.41],
+  [0.18, 1.458],
+];
+const PROFIL_PLAKET: [number, number][] = [
+  [0.19, 1.16],
+  [0.215, 1.33],
+  [0.225, 1.41],
+  [0.17, 1.46],
+];
+export type Baju = 'gamis' | 'polos' | 'bisht' | 'perang' | 'kerja';
 
 /* ------------------------------------------------------------------ manusia */
 
@@ -487,6 +504,9 @@ export const Manusia: React.FC<{
   fase?: number;
   jalan?: number;
   gamis: string;
+  baju?: Baju;
+  tas?: boolean;
+  luar?: string;
   dalam?: string;
   kain?: string;
   sorban?: boolean;
@@ -499,7 +519,7 @@ export const Manusia: React.FC<{
   wajah?: boolean;
   varian?: Partial<Varian>;
   tutup?: Tutup;
-}> = ({x, z, rotY, f, fase = 0, jalan = 0, gamis, dalam = '#EFE3C8', kain = '#EDE2CA', sorban = true, jenggot = false, tangan = {}, tunduk = 0, toleh = 0, skala = 1, tinggi = 0, wajah = false, varian, tutup}) => {
+}> = ({x, z, rotY, f, fase = 0, jalan = 0, gamis, baju = 'gamis', tas = false, luar = '#2B2622', dalam = '#EFE3C8', kain = '#EDE2CA', sorban = true, jenggot = false, tangan = {}, tunduk = 0, toleh = 0, skala = 1, tinggi = 0, wajah = false, varian, tutup}) => {
   const V = useMemo(() => varianDari(gamis + (dalam ?? ''), varian), [gamis, dalam, varian]);
   const tutupK: Tutup = tutup ?? (sorban ? 'sorban' : 'peci');
   const lb = wajah ? V.badan : 1;
@@ -560,8 +580,8 @@ export const Manusia: React.FC<{
     // lengan ikut badan (puntir dan condong) hanya untuk posisi bahu; target sudah dalam ruang lokal karakter
     return {S, E, W};
   };
-  const kainGamis = <BahanPH nama="rough_linen" warna={false} tint={gamis} ulang={[10, 7]} normal={1} sheen={0.25} rough={0.95} />;
-  const kainGamisDS = <BahanPH nama="rough_linen" warna={false} tint={gamis} ulang={[3, 2]} normal={1} sheen={0.25} rough={0.95} side={THREE.DoubleSide} />;
+  const kainGamis = <BahanPH nama="rough_linen" warna={false} tint={baju === 'bisht' ? luar : gamis} ulang={[10, 7]} normal={1} sheen={0.25} rough={0.95} />;
+  const kainGamisDS = <BahanPH nama="rough_linen" warna={false} tint={baju === 'bisht' ? luar : gamis} ulang={[3, 2]} normal={1} sheen={0.25} rough={0.95} side={THREE.DoubleSide} />;
   const kanan = lengan(-1, tangan.kanan);
   const kiri = lengan(1, tangan.kiri);
 
@@ -581,21 +601,34 @@ export const Manusia: React.FC<{
   const gDepan = useMemo(() => buatJubah(-0.2, 0.4, 0.006, fase, jalan, fo, 0, PROFIL, ayunKain), [fase, jalan, fo, ayunKain]);
   // lis emas keliman: pita tipis yang ikut berubah bentuk bersama jubah (tidak melayang)
   const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, fo, 0, [[0.3235, 0.045], [0.3215, 0.075]], ayunKain), [fase, jalan, fo, ayunKain]);
+  const gLapis = useMemo(() => {
+    if (baju === 'bisht')
+      return [
+        buatJubah(0.42, Math.PI * 2 - 0.84, 0.016, fase, jalan, fo, 0, PROFIL, ayunKain),
+        buatJubah(0.36, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain),
+        buatJubah(Math.PI * 2 - 0.43, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain),
+      ];
+    if (baju === 'perang') return [buatJubah(0, Math.PI * 2, 0.012, fase, jalan, fo, 0, PROFIL_ZIRAH, ayunKain)];
+    if (baju === 'polos') return [buatJubah(-0.014, 0.028, 0.004, fase, jalan, fo, 0, PROFIL_PLAKET, ayunKain)];
+    return [];
+  }, [baju, fase, jalan, fo, ayunKain]);
   useEffect(() => () => {
     gJubah.dispose();
     gDepan.dispose();
     gLis.dispose();
-  }, [gJubah, gDepan, gLis]);
+    gLapis.forEach((g) => g.dispose());
+  }, [gJubah, gDepan, gLis, gLapis]);
+  const warnaLengan = baju === 'bisht' ? luar : gamis;
 
   const hand = (S: {E: THREE.Vector3; W: THREE.Vector3}, sisi: number) => {
     const dir = S.W.clone().sub(S.E).normalize();
     const q = new THREE.Quaternion().setFromUnitVectors(UP, dir);
     return (
-      <group position={S.W} quaternion={q}>
+      <group position={S.W} quaternion={q} scale={wajah ? 1.3 : 1}>
         {/* manset */}
         <mesh position={[0, 0.0, 0]} castShadow>
           <cylinderGeometry args={[0.052, 0.062, 0.045, 18]} />
-          <meshStandardMaterial color={gamis} roughness={0.85} bumpMap={getTenun()} bumpScale={0.6} />
+          <meshStandardMaterial color={warnaLengan} roughness={0.85} bumpMap={getTenun()} bumpScale={0.6} />
         </mesh>
         <mesh position={[0, -0.02, 0]}>
           <torusGeometry args={[0.058, 0.008, 8, 24]} />
@@ -622,8 +655,8 @@ export const Manusia: React.FC<{
 
   const lengannya = (S: {S: THREE.Vector3; E: THREE.Vector3; W: THREE.Vector3}, sisi: number) => (
     <group>
-      <LenganKain a={S.S} b={S.E} r1={0.064} r2={0.058} atas bahan={kainGamisDS} />
-      <LenganKain a={S.E} b={S.W} r1={0.058} r2={0.074} atas={false} bahan={kainGamisDS} />
+      <LenganKain a={S.S} b={S.E} r1={0.064 * (wajah ? 1.22 : 1)} r2={0.058 * (wajah ? 1.22 : 1)} atas bahan={kainGamisDS} />
+      <LenganKain a={S.E} b={S.W} r1={0.058 * (wajah ? 1.22 : 1)} r2={0.074 * (wajah ? 1.22 : 1)} atas={false} bahan={kainGamisDS} />
       {hand(S, sisi)}
     </group>
   );
@@ -649,24 +682,90 @@ export const Manusia: React.FC<{
       {/* badan atas bergerak (bob, puntir, condong) */}
       <group position={[geserBerat * 0.012, bobY, 0]} rotation={[condong, puntir, miring]}>
         <mesh geometry={gJubah} castShadow receiveShadow>
-          <BahanPH nama="rough_linen" warna={false} tint={gamis} ulang={[10, 7]} normal={1} sheen={0.25} rough={0.95} side={THREE.DoubleSide} />
+          <BahanPH nama="rough_linen" warna={false} tint={gamis} ulang={baju === 'kerja' ? [16, 11] : [10, 7]} normal={baju === 'kerja' ? 2 : 1} sheen={baju === 'kerja' ? 0.05 : 0.25} rough={0.95} side={THREE.DoubleSide} />
         </mesh>
-        <mesh geometry={gDepan}>
-          <BahanPH nama="rough_linen" warna={false} tint={dalam} ulang={[3, 7]} normal={0.8} sheen={0.2} rough={0.95} side={THREE.DoubleSide} />
-        </mesh>
-        {/* lis emas hem dan leher */}
+        {baju === 'gamis' && (
+          <mesh geometry={gDepan}>
+            <BahanPH nama="rough_linen" warna={false} tint={dalam} ulang={[3, 7]} normal={0.8} sheen={0.2} rough={0.95} side={THREE.DoubleSide} />
+          </mesh>
+        )}
+        {/* lis keliman: emas untuk gamis/bisht, senada untuk baju polos dan perang */}
         <mesh geometry={gLis}>
-          <meshStandardMaterial color="#C9A24A" metalness={0.6} roughness={0.35} side={THREE.DoubleSide} />
+          {baju === 'gamis' || baju === 'bisht' ? (
+            <meshStandardMaterial color="#C9A24A" metalness={0.6} roughness={0.35} side={THREE.DoubleSide} />
+          ) : (
+            <meshStandardMaterial color={gamis} roughness={0.8} side={THREE.DoubleSide} />
+          )}
         </mesh>
-        {/* sabuk */}
-        <mesh position={[0, 1.03, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 0.78, 1]}>
-          <torusGeometry args={[0.187, 0.03, 12, 40]} />
-          <meshStandardMaterial color="#B88A4A" roughness={0.6} />
+        {/* lapisan baju: bisht terbuka bertepi emas, zirah rantai, atau plaket kancing */}
+        {baju === 'bisht' && (
+          <>
+            <mesh geometry={gLapis[0]} castShadow>
+              <BahanPH nama="rough_linen" warna={false} tint={luar} ulang={[10, 7]} normal={0.8} sheen={0.5} rough={0.8} side={THREE.DoubleSide} />
+            </mesh>
+            {[1, 2].map((i) => (
+              <mesh key={i} geometry={gLapis[i]}>
+                <meshStandardMaterial color="#C9A24A" metalness={0.65} roughness={0.3} side={THREE.DoubleSide} />
+              </mesh>
+            ))}
+          </>
+        )}
+        {baju === 'perang' && (
+          <>
+            <mesh geometry={gLapis[0]} castShadow>
+              <meshStandardMaterial map={getZirah()} bumpMap={getZirah()} bumpScale={2} color="#D8DCE0" metalness={0.75} roughness={0.42} side={THREE.DoubleSide} />
+            </mesh>
+            {/* pelindung bahu kulit */}
+            {[-1, 1].map((sd) => (
+              <mesh key={sd} position={[sd * 0.2, 1.39, 0]} rotation={[0, 0, sd * -0.35]} scale={[1.15, 0.6, 1.0]} castShadow>
+                <sphereGeometry args={[0.078, 18, 12, 0, Math.PI * 2, 0, Math.PI * 0.6]} />
+                <meshStandardMaterial color="#5A3A22" roughness={0.65} />
+              </mesh>
+            ))}
+          </>
+        )}
+        {baju === 'polos' && (
+          <>
+            <mesh geometry={gLapis[0]}>
+              <meshStandardMaterial color={gamis} roughness={0.9} emissive="#000000" side={THREE.DoubleSide} />
+            </mesh>
+            {[1.24, 1.31, 1.38].map((yy) => (
+              <mesh key={yy} position={[0, yy, 0.152 + (yy - 1.24) * 0.12]}>
+                <sphereGeometry args={[0.007, 10, 8]} />
+                <meshStandardMaterial color="#D8D0C0" roughness={0.4} />
+              </mesh>
+            ))}
+          </>
+        )}
+        {tas && (
+          <group>
+            {/* tali selempang dari bahu kanan ke pinggang kiri */}
+            <mesh position={[-0.02, 1.2, 0.0]} rotation={[0, 0, 0.75]} scale={[1, 1, 0.82]}>
+              <torusGeometry args={[0.255, 0.009, 6, 40, Math.PI * 0.62]} />
+              <meshStandardMaterial color="#6A4A2C" roughness={0.8} />
+            </mesh>
+            <mesh position={[-0.2, 0.93, 0.13]} rotation={[0, -0.5, 0]} scale={[1, 1.1, 0.55]} castShadow>
+              <sphereGeometry args={[0.085, 18, 14]} />
+              <meshStandardMaterial color="#9C7A4E" roughness={0.9} bumpMap={getTenun()} bumpScale={2} />
+            </mesh>
+          </group>
+        )}
+        {/* sabuk: kulit lebar bergesper untuk perang, kain untuk lainnya */}
+        <mesh position={[0, 1.03, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 0.78, baju === 'perang' ? 1.8 : 1]}>
+          <torusGeometry args={[baju === 'perang' ? 0.205 : 0.187, baju === 'kerja' ? 0.014 : 0.03, 12, 40]} />
+          <meshStandardMaterial color={baju === 'perang' ? '#4A2E1A' : baju === 'kerja' ? '#9A8460' : '#B88A4A'} roughness={baju === 'kerja' ? 0.95 : 0.6} bumpMap={baju === 'kerja' ? getTenun() : null} bumpScale={2} />
         </mesh>
-        <mesh position={[0.07, 0.86, 0.14]} rotation={[0.1, 0, 0.12]}>
-          <boxGeometry args={[0.07, 0.3, 0.02]} />
-          <meshStandardMaterial color="#B88A4A" roughness={0.6} />
-        </mesh>
+        {baju === 'kerja' ? null : baju === 'perang' ? (
+          <mesh position={[0, 1.03, 0.165]} rotation={[0.15, 0, 0]}>
+            <boxGeometry args={[0.06, 0.06, 0.015]} />
+            <meshStandardMaterial color="#B8B8B0" metalness={0.8} roughness={0.3} />
+          </mesh>
+        ) : (
+          <mesh position={[0.07, 0.86, 0.14]} rotation={[0.1, 0, 0.12]}>
+            <boxGeometry args={[0.07, 0.3, 0.02]} />
+            <meshStandardMaterial color="#B88A4A" roughness={0.6} />
+          </mesh>
+        )}
         {/* bahu */}
         {[-1, 1].map((s) => (
           <mesh key={s} position={[s * 0.185, 1.385, 0]} scale={[1, 0.7, 0.9]} castShadow>
@@ -693,7 +792,7 @@ export const Manusia: React.FC<{
           <meshStandardMaterial color="#C9A24A" metalness={0.5} roughness={0.35} />
         </mesh>
         <group position={[0, kepalaY + 0.03, 0]} rotation={[tunduk + kepalaRek.tunduk + kepalaHidup.tunduk, toleh + kepalaRek.toleh + kepalaHidup.toleh, kepalaHidup.miring]}>
-          <group position={[0, wajah ? 0.118 : 0.1, 0.01]} scale={wajah ? [1.25 / lb, 1.25, 1.25 / (0.5 + 0.5 * lb)] : 1}>
+          <group position={[0, wajah ? 0.15 : 0.1, 0.01]} scale={wajah ? [1.5 / lb, 1.5, 1.5 / (0.5 + 0.5 * lb)] : 1}>
             {wajah ? <KepalaKartun f={f} fase={fase} jalan={jalan} v={V} tutup={tutupK} /> : <>
             <mesh geometry={getKepala()} castShadow receiveShadow>
               <meshPhysicalMaterial map={getKulit().map} bumpMap={getKulit().bump} bumpScale={0.6} roughness={0.6} sheen={0.35} sheenRoughness={0.6} sheenColor="#F2B48C" clearcoat={0.08} clearcoatRoughness={0.6} />
