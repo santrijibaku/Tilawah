@@ -102,7 +102,7 @@ def buat(ID, nama=None):
     debu = "".join(f'<circle class="db" cx="{acak.randint(40, 1040)}" cy="{acak.randint(900, 1650)}" r="{acak.choice([2.5, 3.5, 4.5])}" fill="#F2C46D" opacity="0"/>' for _ in range(22))
     def ombak(id_, y, amp, lam, warna):
         n = math.ceil((1080 + 80) / lam) + 3
-        d = f"M {-lam} {y}" + "".join(f" q {lam/4} {-amp} {lam/2} 0 q {lam/4} {amp} {lam/2} 0" for _ in range(n + 1)) + f" V 1990 H {-lam} Z"
+        d = f"M {-lam} {y}" + "".join(f" q {lam/4} {-amp} {lam/2} 0 q {lam/4} {amp} {lam/2} 0" for _ in range(n + 1)) + f" V 2300 H {-lam} Z"
         return f'<path id="{id_}" class="ombak" data-lam="{lam}" d="{d}" fill="{warna}"/>'
     kilau = "".join(f'<rect class="kl" x="{850 + acak.randint(-90, 60)}" y="{1728 + i * 20}" width="{acak.randint(50, 130)}" height="4" rx="2" fill="#F4E6B8" opacity=".25"/>' for i in range(8))
     adegan = []; judul = []; lalu = -1
@@ -148,7 +148,7 @@ def buat(ID, nama=None):
 *{{box-sizing:border-box;margin:0}}body{{background:#0B1029}}
 #root{{position:relative;width:1080px;height:1920px;overflow:hidden;background:linear-gradient(#0B1130,#1C2350 58%,#3A3266 88%);font-family:Lora;font-weight:700;color:#FBF3E2}}
 #dunia,.adegan{{position:absolute;inset:0}}#dunia svg.penuh{{position:absolute;left:0;top:0}}
-#kepala{{position:absolute;top:384px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:5}}
+#kepala{{position:absolute;top:312px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:5}}
 #kepala .pil{{background:#5B2C3E;border-radius:99px;padding:9px 24px;font-size:25px;letter-spacing:2px}}#kepala .mrk{{display:flex;align-items:center;gap:10px;font:italic 400 28px Lora;color:#fff}}#kepala img{{width:46px;height:46px;border-radius:50%;border:2px solid #ffffffaa}}
 #wadah{{position:absolute;left:90px;top:470px;width:900px;height:470px;z-index:2}}#panggung{{font-family:Lora;font-weight:700}}
 #medali{{position:absolute;left:700px;top:480px;width:300px;height:300px;z-index:2;opacity:0}}#medali .cincin{{position:absolute;inset:0}}.ikon{{position:absolute;left:25px;top:25px;opacity:0}}
@@ -165,7 +165,7 @@ def buat(ID, nama=None):
 .penuh{{top:565px;padding:30px 46px 34px}}.penuh .tumpuk{{min-height:180px;font-size:44px!important;margin-top:8px}}.dj{{font-size:26px;letter-spacing:3px;color:#7A5A3A;margin:14px 0 10px;text-align:left}}.df{{display:flex;flex-direction:column;gap:10px}}.df.dua{{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(3,auto)}}
 .br{{display:flex;align-items:center;gap:20px;background:#F8EBCB;border-radius:18px;padding:6px 22px;font-size:37px;text-align:left;box-shadow:inset 0 0 0 0 #D9A63E}}.br em{{font-style:normal;width:46px;height:46px;line-height:44px;border-radius:50%;background:#D9A63E;color:#fff;text-align:center;font-size:30px;flex-shrink:0}}.br span{{flex:1;white-space:nowrap}}.br small{{font-size:34px;color:#2F5D3A;text-align:right}}
 .bt2{{margin-bottom:12px}}.bk{{display:flex;justify-content:space-between;align-items:baseline;font-size:42px}}.bk small{{font-size:32px;color:#7A5A3A}}.sel{{display:flex;gap:8px;margin-top:8px}}.sel i{{flex:1;height:46px;border:3px solid #B79A72;border-radius:11px;overflow:hidden}}.sel i:nth-child(5){{margin-right:14px}}.sel b{{display:block;height:100%;background:var(--w);transform-origin:0 100%}}.sel i:not(.ya) b{{display:none}}
-.tutup{{position:absolute;left:70px;right:70px;top:870px;text-align:center}}.tt{{font-size:64px;line-height:1.3}}.lanjut{{display:inline-block;margin-top:38px;border:3px solid #F2C46D;border-radius:24px;padding:18px 44px 22px;background:#0b103088}}.lanjut b,.sumber b{{display:block;font-size:25px;letter-spacing:4px;color:#F2C46D}}.lanjut span{{font-size:48px}}.sumber{{margin-top:36px;font-weight:400;font-size:30px;line-height:1.5}}
+.tutup{{position:absolute;left:70px;right:70px;top:870px;text-align:center}}.tt{{font-size:64px;line-height:1.3}}.lanjut{{display:inline-block;margin-top:38px;border:3px solid #F2C46D;border-radius:24px;padding:18px 44px 22px;background:#0b103088}}.lanjut b,.sumber b{{display:block;font-size:25px;letter-spacing:4px;color:#F2C46D}}.lanjut span{{font-size:48px}}.sumber{{margin-top:26px;font-weight:400;font-size:30px;line-height:1.42}}
 </style></head><body>
 <div id="root" data-composition-id="{ASLI}" data-start="0" data-width="1080" data-height="1920" data-fps="30" data-duration="{T:.3f}">
 <div id="dunia"><svg class="penuh" width="1080" height="1920" viewBox="0 0 1080 1920" style="overflow:visible"><defs>
@@ -201,11 +201,11 @@ const putar=(t,dari,ke,lama,mulai=0)=>tl.fromTo(t,dari,{...ke,duration:lama,ease
 hidup("#dunia",{scale:1.02,x:-6,y:0},{scale:1.07,x:8,y:-10,transformOrigin:"50% 60%"},17);
 q(".bt").forEach((b,i)=>{if(i%2)hidup(b,{opacity:.15},{opacity:.95},1.4+rnd()*2.4)});
 tl.fromTo("#mandala",{rotation:0,svgOrigin:"540 705"},{rotation:T*1.6,svgOrigin:"540 705",duration:T,ease:"none"},0);
-hidup("#bulan",{y:0},{y:16},9);hidup("#hb",{scale:.92,transformOrigin:"50% 50%"},{scale:1.12},3.6);
+hidup("#bulan",{y:-92},{y:-78},9);hidup("#hb",{scale:.92,transformOrigin:"50% 50%"},{scale:1.12},3.6);
 q(".awan").forEach((a,i)=>tl.fromTo(a,{x:i?120:-160},{x:i?-260:240,duration:T,ease:"none"},0));
 [["#o1",15],["#o2",9],["#o3",7]].forEach(([o,l],i)=>{const lam=+document.querySelector(o).dataset.lam;putar(o,{x:0},{x:-lam},l);hidup(o,{y:0},{y:i%2?12:-10},3.1+i*.7)});
 q(".kl").forEach(k=>hidup(k,{opacity:.05,scaleX:.5,transformOrigin:"50% 50%"},{opacity:.4,scaleX:1.15},1+rnd()*1.3));
-tl.fromTo("#kapal",{x:170,y:1728},{x:890,duration:T,ease:"none"},0);
+tl.fromTo("#kapal",{x:170,y:1728},{x:850,duration:T,ease:"none"},0);
 hidup("#goyang",{rotation:-3.2,y:-5,svgOrigin:"0 20"},{rotation:3.4,y:7,svgOrigin:"0 20"},2.3);
 hidup(".layar",{scaleX:.93,svgOrigin:"0 0"},{scaleX:1.05,svgOrigin:"0 0"},1.9);hidup("#panji",{skewY:-9,scaleX:.88,svgOrigin:"0 -232"},{skewY:9,scaleX:1.1,svgOrigin:"0 -232"},.55);hidup("#lampu",{opacity:.55},{opacity:1},.8);
 q(".db").forEach(d=>{const l=6+rnd()*5,m=rnd()*6,n=Math.ceil((T-m)/l);tl.fromTo(d,{y:0},{y:-520-rnd()*300,duration:l,ease:"none",repeat:n},m);hidup(d,{x:-18},{x:22},1.7+rnd());tl.fromTo(d,{opacity:0},{keyframes:[{opacity:.75,duration:l*.3},{opacity:.4,duration:l*.4},{opacity:0,duration:l*.3}],repeat:n},m)});
