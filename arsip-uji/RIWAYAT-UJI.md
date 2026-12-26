@@ -51,6 +51,15 @@ Permintaan pemilik akun: tingkatkan sudut pandang tokoh, lalu close-up, transisi
 Temuan: ekor sorban di sudut tiga perempat sempat menutupi wajah (diperbaiki dengan posisi ekor menurut sudut); filter blur membuat render lebih lama (± 2 menit untuk 13 detik).
 Keterbatasan: gerak tangan masih kaku (dua ruas), profil wajah masih sederhana, tokoh belum berjalan dengan kaki terlihat jelas, tilt memakai transformasi 2D (bukan 3D sungguhan), denah dari atas masih sederhana.
 
+
+## 3e. Uji F — UjiTenang (`src/UjiTenang.tsx`, video `arsip-uji/uji-tenang.mp4`)
+Umpan balik pemilik akun atas Uji E: "Bikin pusing pergerakan kameranya" + minta gerak tubuh tokoh lebih rapi dan mulus.
+Perubahan (potongan, teks, dan suara sama):
+- Kamera: hanya satu gerak pelan per adegan. Dibuang: whip pan, tilt naik/turun, roll, kemiringan 3D saat crane, dive-zoom cepat. Zoom close-up hanya 1,5x (bukan 2,7x) dengan latar sedikit buram. Pergantian adegan = pudar lembut (lewat gelap singkat) dan pudar silang ke denah.
+- Tubuh tokoh (`TokohYaw`): siklus langkah sinus (naik-turun halus 2x per langkah), pinggul goyang, badan sedikit condong saat berjalan dan saat menjangkau, bahu dan lengan mengayun berlawanan kaki, kaki terangkat saat melangkah, kepala menstabilkan diri (tidak ikut terguncang), napas dan goyang diam yang sangat halus, lengan naik-turun pelan mengikuti napas.
+Aturan yang dipelajari: gerak kamera cukup satu jenis per adegan, lambat (lebih dari 1,5 detik), tanpa roll; transisi cepat/whip dihindari untuk penonton Shorts.
+Catatan: UjiSinema (Uji E) tetap disimpan sebagai pembanding "terlalu banyak gerak".
+
 ## 4. Cara menjalankan ulang
 - `npm ci` lalu `npx remotion studio` (komposisi `UjiHidup`, `UjiGsap`), atau render: `npx remotion render src/index.ts UjiGsap out/uji-gsap.mp4`.
 - Di sandbox Claude: tambahkan `--browser-executable=/usr/bin/google-chrome` (unduhan Chrome Remotion diblokir). Render 10 detik ± 1 menit.

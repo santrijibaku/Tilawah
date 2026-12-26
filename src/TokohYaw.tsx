@@ -38,13 +38,30 @@ export const TokohYaw: React.FC<{
   const depan = sm(c, -0.15, 0.3);
   const belakang = sm(-c, 0.25, 0.85);
 
-  const bob = jalan * Math.abs(Math.sin(f / 4.2)) * 9;
-  const nafas = 1 + Math.sin(f / 22) * 0.006;
-  const miringJalan = jalan * Math.sin(f / 8.4) * 1.6;
-  const langkah = jalan * Math.sin(f / 4.2) * (6 + 22 * sn);
-  const ayunKain = Math.sin(f / 19) * 2 + jalan * Math.sin(f / 5) * 3;
+  // gerak tubuh yang halus: siklus langkah sinus (naik-turun 2x per langkah), pinggul goyang, bahu dan lengan mengayun berlawanan kaki,
+  // kaki terangkat saat melangkah, badan condong ke arah jangkauan, kepala menstabilkan diri (tidak ikut terguncang).
+  const fase = f / 8.4;
+  const ayun = jalan * Math.sin(fase);
+  const bob = jalan * (0.5 - 0.5 * Math.cos(2 * fase)) * 8;
+  const goyangX = ayun * 3;
+  const nafasGelombang = Math.sin(f / 26);
+  const nafas = 1 + nafasGelombang * 0.006;
+  const idleGoyang = Math.sin(f / 61) * 0.5 * (1 - Math.min(1, jalan));
+  const langkah = ayun * (6 + 22 * sn);
+  const angkat1 = jalan * Math.max(0, Math.sin(fase)) * 9;
+  const angkat2 = jalan * Math.max(0, -Math.sin(fase)) * 9;
+  const ayunKain = Math.sin(f / 19) * 2 + jalan * Math.sin(fase + 1.1) * 3;
   const tunduk = pose.tunduk ?? 0;
   const miring = pose.miring ?? 0;
+  const jangkau = (pose.kanan[0] - 62) + Math.max(0, pose.kiri[0] + 60);
+  const condong = jangkau * 0.035 + jalan * 1.6 * sn + idleGoyang;
+  const miringJalan = ayun * 1.2 + condong;
+  const kepalaStabil = -ayun * 0.9 + jalan * Math.sin(2 * fase) * 0.7 + jangkau * 0.012;
+  // ayunan lengan saat berjalan (hanya lengan yang sedang santai)
+  const lemasKanan = Math.max(0, 1 - Math.abs(pose.kanan[0] - 62) / 30) * jalan;
+  const lemasKiri = Math.max(0, 1 - Math.abs(pose.kiri[0] + 60) / 30) * jalan;
+  const kananAyun: [number, number] = [pose.kanan[0] + sn * 30 * -ayun * lemasKanan, pose.kanan[1] - ac * 6 * Math.abs(ayun) * lemasKanan];
+  const kiriAyun: [number, number] = [pose.kiri[0] + sn * 30 * ayun * lemasKiri, pose.kiri[1] - ac * 6 * Math.abs(ayun) * lemasKiri];
 
   const sx = 46 * bw;
   const faceRx = 41 * (0.8 + 0.2 * ac);
@@ -57,7 +74,7 @@ export const TokohYaw: React.FC<{
   const hidungOp = sm(sn, 0.3, 0.9) * (1 - belakang);
 
   return (
-    <g transform={`translate(${x} ${y - bob}) scale(${arah * skala} ${skala * nafas}) rotate(${miringJalan})`}>
+    <g transform={`translate(${x} ${y - bob}) scale(${arah * skala} ${skala * nafas}) translate(${goyangX} 0) rotate(${miringJalan})`}>
       <defs>
         <linearGradient id={`sh-${id}`} x1="0" x2="1" y1="0" y2="0">
           <stop offset="0" stopColor="rgba(255,238,205,0.30)" />
@@ -73,11 +90,11 @@ export const TokohYaw: React.FC<{
       <ellipse cx={6 + sn * 10} cy={4} rx={70 + 24 * ac} ry={16} fill="#2A1608" opacity={0.28} />
 
       {/* sandal: samping = langkah maju-mundur, depan = bergantian kecil */}
-      <ellipse cx={-26 * bw + langkah} cy={-3} rx={22 + 4 * sn} ry={9} fill="#5B3B22" />
-      <ellipse cx={28 * bw - langkah} cy={-3} rx={22 + 4 * sn} ry={9} fill="#5B3B22" />
+      <ellipse cx={-26 * bw + langkah} cy={-3 - angkat1} rx={22 + 4 * sn} ry={9} fill="#5B3B22" />
+      <ellipse cx={28 * bw - langkah} cy={-3 - angkat2} rx={22 + 4 * sn} ry={9} fill="#5B3B22" />
 
       <g transform={`skewX(${ayunKain * 0.35})`}>
-        <Lengan sx={-sx} sy={-238} tujuan={pose.kiri} warna={gamis} belakang />
+        <Lengan sx={-sx} sy={-238 + nafasGelombang * 1.2} tujuan={kiriAyun} warna={gamis} belakang />
 
         {/* badan */}
         <g transform={`scale(${bw} 1)`}>
@@ -100,7 +117,7 @@ export const TokohYaw: React.FC<{
         <path d="M -15 -266 L 15 -266 L 13 -240 L -13 -240 Z" fill={KULIT_GELAP} />
 
         {/* kepala */}
-        <g transform={`translate(${tunduk * 0.9} ${tunduk * 0.7}) rotate(${tunduk + miring} 0 -262)`}>
+        <g transform={`translate(${tunduk * 0.9} ${tunduk * 0.7}) rotate(${tunduk + miring + kepalaStabil} 0 -262)`}>
           <g transform={`translate(${kepalaGeser} -300)`}>
             {/* telinga */}
             <ellipse cx={-41 * ac - 3 * sn} cy={6} rx={7} ry={12} fill={KULIT_GELAP} />
@@ -140,7 +157,7 @@ export const TokohYaw: React.FC<{
           </g>
         </g>
 
-        <Lengan sx={sx} sy={-238} tujuan={pose.kanan} warna={gamis} />
+        <Lengan sx={sx} sy={-238 + nafasGelombang * 1.2} tujuan={kananAyun} warna={gamis} />
       </g>
     </g>
   );
