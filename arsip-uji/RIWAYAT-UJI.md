@@ -155,3 +155,15 @@ Video referensi (Blender × Claude, kafe): (1) gerak dari rumus → rekaman gera
 - (1) Mixamo butuh akun Adobe pemilik. Belum dipakai.
 - Render 4 proses: 389 frame dalam 8 menit 41 detik (±2x lebih lama karena efek lensa). Lonjakan kecerahan hanya di frame sapuan.
 - Video: arsip-uji/uji-3d-v6.mp4.
+
+## 3o. Uji 3D v7 — gerak dari rekaman Mixamo, suara langkah dihapus (cabang `riyadus-3d`)
+Pemilik: "Suara langkah mengganggu, hilangkan saja. Gerak bisa ambil dari stok gratis Mixamo."
+- Suara langkah dihapus. Gemerisik kantong dan gemerincing koin saat serah terima tetap ada.
+- Stok Mixamo butuh login akun Adobe, jadi tidak diunduh langsung. Rekaman gerak Mixamo yang ikut di contoh resmi three.js (`Xbot.glb`: walk, idle, agree, headShake) diambil kurvanya dengan `scripts/ambil_mocap.py` → `src/gerak-mocap.json`.
+- `Manusia` kini memakai rekaman itu:
+  - jalan: naik-turun dan putar pinggul, ayun tangan, gerak kaki (diskalakan supaya satu langkah = 0,52 m, kaki tidak meluncur), goyang kepala;
+  - berdiri: pindah berat badan, tangan, dan kepala dari klip diam.
+  Bentuk tokoh tidak berubah. Fungsi `isyaratKepala('angguk' | 'geleng', t)` untuk isyarat.
+- Adegan rumah: ayah menggeleng pelan saat berkata "bukan kamu yang aku maksud".
+- Lensa, goyang tangan, dan cek tabrakan sama dengan v6. Render 389 frame: 7 menit 56 detik. Lonjakan kecerahan hanya di frame sapuan.
+- Video: arsip-uji/uji-3d-v7.mp4.

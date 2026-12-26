@@ -1,7 +1,7 @@
 import {Sapu, Tangga3D, TembokRendah3D, Kisi3D, Sebar, Debu, BerkasCahaya} from './Detail3D';
 import {AirMancur3D, Bangku3D, Guci3D, Kambing3D, Kantong3D, Keranjang3D, Lentera3D, Palem3D, Tenda3D} from './Objek3D';
 import {useHDRI, usePramuatPH} from './PolyHaven';
-import {Bunyi, Suara, bunyiLangkah, frameLangkah} from './Suara3D';
+import {Bunyi, Suara} from './Suara3D';
 import React, {useLayoutEffect, useMemo} from 'react';
 import {AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
@@ -9,7 +9,7 @@ import {useThree} from '@react-three/fiber';
 import {EffectComposer, DepthOfField} from '@react-three/postprocessing';
 import * as THREE from 'three';
 import {Akun, Subtitle, clamp, ez} from './UjiKarakter';
-import {Lantai, Manusia, Masjid3D, Ruang3D, Rumah3D, V3, ease, mix, mixV, sm} from './Dunia3D';
+import {Lantai, Manusia, Masjid3D, Ruang3D, Rumah3D, V3, ease, isyaratKepala, mix, mixV, sm} from './Dunia3D';
 
 // UJI 3D — hadist 40 (teks dan suara lama). Tokoh 3D berkerangka, kamera sinematik yang tenang (tanpa zoom ekstrem), transisi balik halaman kitab.
 
@@ -339,6 +339,8 @@ export const Interior: React.FC = () => {
   const anakX = 0.6, anakZ = 0.25, anakR = -1.35;
   const restA = lw(ayahX, ayahZ, ayahR, [-0.16, 0.86, 0.06]);
   const tunjuk = lw(ayahX, ayahZ, ayahR, [-0.12, 1.3, 0.42]);
+  // "bukan kamu yang aku maksud": menggeleng pelan (rekaman gerak kepala)
+  const geleng = isyaratKepala('geleng', g - 44);
   const tA: V3 | null = tegur > 0.01 ? mixV(restA, [tunjuk[0], tunjuk[1] + goyang, tunjuk[2]], tegur) : null;
   const dadaK = lw(anakX, anakZ, anakR, [0.1, 1.1, 0.27]);
   const dadaR = lw(anakX, anakZ, anakR, [-0.1, 1.1, 0.27]);
@@ -353,7 +355,7 @@ export const Interior: React.FC = () => {
       <BerkasCahaya p={[2.2, 2.2, -1.5]} rot={[0, 0.3, 0.6]} w={1.6} h={5} opa={0.16} />
       <Guci3D p={[-2.1, 0, -0.6]} s={1.3} />
       <Keranjang3D p={[2.4, 0, -0.4]} isi={false} />
-      <Manusia x={ayahX} z={ayahZ} rotY={ayahR} f={g} gamis="#7A5C42" jenggot tangan={{kanan: tA}} />
+      <Manusia x={ayahX} z={ayahZ} rotY={ayahR} f={g} gamis="#7A5C42" jenggot tangan={{kanan: tA}} toleh={geleng.toleh * 0.8} tunduk={geleng.tunduk * 0.8} />
       <Manusia x={anakX} z={anakZ} rotY={anakR} f={g} gamis="#3F7C7C" kain="#D8CDB8" sorban={false} tangan={{kanan: dadaR, kiri: dadaK}} tunduk={0.05 + 0.18 * ez(g, 12, 40, 0, 1)} />
       <Kantong3D p={kantong} f={g} />
     </Kanvas>
@@ -375,8 +377,7 @@ export const jarakMan = (tg: number): number | null => {
   return tg < 190 ? gC.d : jM0.len + gD.d;
 };
 export const BUNYI_LUAR: Bunyi[] = [
-  ...bunyiLangkah(frameLangkah(jarakYazid, -12, 280, STEP), 0.32, 0),
-  ...bunyiLangkah(frameLangkah(jarakMan, 94, 280, STEP), 0.3, 2),
+  // suara langkah dihapus (pemilik: mengganggu)
   // Yazid menyerahkan kantong kepada laki-laki di masjid
   {f: 64, file: 'sfx/kantong.wav', vol: 0.35},
   {f: 69, file: 'sfx/gemerincing.wav', vol: 0.12},

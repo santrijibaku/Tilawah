@@ -1,4 +1,5 @@
 import {BahanPH} from './PolyHaven';
+import MOCAP from './gerak-mocap.json';
 import {Batu, BatuPasir, fbm, getRambut, getLilit, BayangKontak, DaunPintu3D, KisiRapat3D, Pendar, getTenun} from './Detail3D';
 import React, {useEffect, useMemo} from 'react';
 import * as THREE from 'three';
@@ -21,6 +22,30 @@ const rng = (seed: number) => {
 };
 
 const UP = new THREE.Vector3(0, 1, 0);
+
+/* ------------------------------------------------------------------ gerak rekaman (Mixamo, dari contoh three.js Xbot) */
+// Kurva diambil dengan scripts/ambil_mocap.py: jalan (1 siklus = 2 langkah), diam, angguk, geleng. Satuan dinormalkan (tinggi badan / panjang lengan).
+type Klip = {n: number; pinggulY: number[]; putar: number[]; condong: number[]; toleh: number[]; tunduk: number[]; tanganKiri: number[][]; tanganKanan: number[][]; kakiKiri: number[][]; kakiKanan: number[][]};
+const KLIP = MOCAP as unknown as Record<'walk' | 'idle' | 'agree' | 'headShake', Klip>;
+const putarU = (u: number) => ((u % 1) + 1) % 1;
+const ambilS = (a: number[], u: number) => {
+  const x = putarU(u) * a.length;
+  const i = Math.floor(x);
+  const t = x - i;
+  return a[i % a.length] * (1 - t) + a[(i + 1) % a.length] * t;
+};
+const ambilV = (a: number[][], u: number) => [0, 1, 2].map((k) => ambilS(a.map((v) => v[k]), u));
+// fase langkah kita: kaki kiri paling depan saat fase = π/2; di rekaman itu frame 6 dari 29
+const uJalan = (fase: number) => (fase - Math.PI / 2) / (2 * Math.PI) + 6 / KLIP.walk.n;
+const uDiam = (f: number) => f / KLIP.idle.n;
+// isyarat kepala dari rekaman: angguk / geleng, `t` = frame sejak isyarat mulai
+export const isyaratKepala = (jenis: 'angguk' | 'geleng', t: number) => {
+  const k = jenis === 'angguk' ? KLIP.agree : KLIP.headShake;
+  if (t < 0 || t >= k.n) return {toleh: 0, tunduk: 0};
+  const u = t / k.n;
+  const masuk = Math.min(1, t / 6) * Math.min(1, (k.n - t) / 6);
+  return {toleh: ambilS(k.toleh, u) * masuk, tunduk: ambilS(k.tunduk, u) * masuk};
+};
 
 /* ------------------------------------------------------------------ ruas (tulang berotot) */
 
@@ -160,15 +185,32 @@ export const Manusia: React.FC<{
   const toLocal = (p: V3) => new THREE.Vector3((p[0] - x) / skala, (p[1] - tinggi) / skala, (p[2] - z) / skala).applyMatrix4(inv);
 
   const nafas = Math.sin(f / 26);
-  const bobY = jalan * 0.022 * (1 - Math.cos(2 * fase)) * 0.5 + nafas * 0.002;
-  const puntir = jalan * 0.07 * Math.sin(fase) + Math.sin(f / 73) * 0.012 * (1 - jalan);
-  const condong = jalan * 0.045 + Math.sin(f / 91) * 0.006;
-  const ayun = (sisi: number) => jalan * 0.17 * Math.sin(fase + (sisi > 0 ? Math.PI : 0));
+  // gerak dari rekaman: saat jalan pakai klip jalan (mengikuti fase langkah), saat berdiri pakai klip diam (mengikuti waktu)
+  const uj = uJalan(fase);
+  const ud = uDiam(f);
+  const diam = 1 - jalan;
+  const bobY = (jalan * ambilS(KLIP.walk.pinggulY, uj) + diam * ambilS(KLIP.idle.pinggulY, ud) * 3) * 1.75 + nafas * 0.002;
+  const puntir = jalan * ambilS(KLIP.walk.putar, uj) * 0.8 + diam * ambilS(KLIP.idle.putar, ud) * 2;
+  const condong = jalan * 0.045 + diam * ambilS(KLIP.idle.condong, ud) * 0.6 + Math.sin(f / 91) * 0.004;
+  const kepalaRek = {
+    toleh: jalan * ambilS(KLIP.walk.toleh, uj) * 0.6 + diam * ambilS(KLIP.idle.toleh, ud) * 0.8,
+    tunduk: jalan * ambilS(KLIP.walk.tunduk, uj) * 0.5 + diam * ambilS(KLIP.idle.tunduk, ud) * 0.8,
+  };
+  // posisi tangan bebas: pergelangan relatif bahu dari rekaman (satuan panjang lengan 0,56 m)
+  const tanganRek = (sisi: number) => {
+    const w = ambilV(sisi > 0 ? KLIP.walk.tanganKiri : KLIP.walk.tanganKanan, uj);
+    const d = ambilV(sisi > 0 ? KLIP.idle.tanganKiri : KLIP.idle.tanganKanan, ud);
+    const v = [0, 1, 2].map((k) => (jalan * w[k] + diam * d[k]) * 0.56);
+    // jaga tangan di luar badan berjubah (tidak menembus kain)
+    v[0] = sisi * Math.max(0.035, Math.abs(v[0]));
+    return v;
+  };
 
   const bahu = (sisi: number) => new THREE.Vector3(sisi * 0.2, 1.4 + nafas * 0.002, 0);
   const lengan = (sisi: number, target?: V3 | null) => {
     const S = bahu(sisi);
-    const T = target ? toLocal(target) : new THREE.Vector3(sisi * 0.15, S.y - 0.58, ayun(sisi) + 0.02);
+    const r = tanganRek(sisi);
+    const T = target ? toLocal(target) : new THREE.Vector3(S.x + r[0], S.y + r[1], r[2] + 0.04);
     const hint = new THREE.Vector3(sisi * 0.55, -1, -0.45);
     const {E, W} = ik(S, T, 0.29, 0.27, hint);
     // lengan ikut badan (puntir dan condong) hanya untuk posisi bahu; target sudah dalam ruang lokal karakter
@@ -178,10 +220,12 @@ export const Manusia: React.FC<{
   const kanan = lengan(-1, tangan.kanan);
   const kiri = lengan(1, tangan.kiri);
 
+  // kaki dari rekaman jalan: maju-mundur diskalakan supaya satu langkah = STEP 0,52 m (kaki tidak meluncur), angkat ±10 cm
   const kaki = (sisi: number) => {
     const fs = fase + (sisi > 0 ? 0 : Math.PI);
-    const zz = jalan * 0.26 * Math.sin(fs);
-    const yy = jalan * Math.max(0, Math.cos(fs)) * 0.09;
+    const k = ambilV(sisi > 0 ? KLIP.walk.kakiKiri : KLIP.walk.kakiKanan, uj);
+    const zz = jalan * k[2] * 1.18;
+    const yy = jalan * k[1] * 1.0;
     return {p: new THREE.Vector3(sisi * 0.1, yy, zz + 0.05), ang: -jalan * Math.cos(fs) * 0.3};
   };
   const kk = kaki(1);
@@ -296,7 +340,7 @@ export const Manusia: React.FC<{
           <torusGeometry args={[0.095, 0.012, 8, 28]} />
           <meshStandardMaterial color="#C9A24A" metalness={0.5} roughness={0.35} />
         </mesh>
-        <group position={[0, kepalaY + 0.03, 0]} rotation={[tunduk, toleh, 0]}>
+        <group position={[0, kepalaY + 0.03, 0]} rotation={[tunduk + kepalaRek.tunduk, toleh + kepalaRek.toleh, 0]}>
           <group position={[0, 0.1, 0.01]}>
             <mesh geometry={getKepala()} scale={[1, 1, 1.13]} castShadow>
               <meshStandardMaterial color={KULIT} roughness={0.7} />
