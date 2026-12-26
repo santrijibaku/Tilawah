@@ -2041,15 +2041,79 @@ export type {Lembar, Gambar, Info};
 
 
 // UJI GERAK gaya cel anime + cat air: latar uji (16:9, dipotong tegak) + satu tokoh berjalan lalu berhenti.
+// Teknik kartun alami (dari skill hand-drawn-cartoon & cartoon-shorts-kit, 0 kredit):
+// - garis "mendidih": 3 filter getar halus bergantian tiap 2 frame (12 fps), kuat di tokoh, sangat lemah di latar
+// - antisipasi -> gerak -> mantap: condong ke belakang sebelum melangkah, condong maju sedikit saat berhenti lalu tenang
+// - dunia hidup: burung melintas, debu cahaya melayang, napas saat diam (dari Pejalan)
+const DidihDef: React.FC = () => (
+  <svg width={0} height={0} style={{position: 'absolute'}}>
+    {[2, 9, 17].map((seed, k) => (
+      <React.Fragment key={k}>
+        <filter id={`didih${k}`} x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves={2} seed={seed} />
+          <feDisplacementMap in="SourceGraphic" scale={3.2} />
+        </filter>
+        <filter id={`didihL${k}`}>
+          <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves={1} seed={seed + 3} />
+          <feDisplacementMap in="SourceGraphic" scale={1.6} />
+        </filter>
+      </React.Fragment>
+    ))}
+  </svg>
+);
+
+const BurungKartun: React.FC<{f: number; mulai: number; y: number; skala: number; cepat: number}> = ({f, mulai, y, skala, cepat}) => {
+  const t = f - mulai;
+  if (t < 0) return null;
+  const x = 1150 - t * cepat;
+  if (x < -80) return null;
+  const kepak = Math.sin(t * 0.55) * 9;
+  return (
+    <svg style={{position: 'absolute', left: x, top: y + Math.sin(t / 17) * 12, overflow: 'visible'}} width={1} height={1}>
+      <path d={`M ${-22 * skala} ${kepak * skala} Q ${-10 * skala} ${-6 * skala} 0 0 Q ${10 * skala} ${-6 * skala} ${22 * skala} ${kepak * skala}`}
+        fill="none" stroke="#4a3526" strokeWidth={3.2 * skala} strokeLinecap="round" />
+    </svg>
+  );
+};
+
+const DebuCahaya: React.FC<{f: number}> = ({f}) => (
+  <>
+    {Array.from({length: 18}, (_, k) => {
+      const x0 = random(`dc-x${k}`) * 1080, y0 = 700 + random(`dc-y${k}`) * 1000;
+      const x = x0 + Math.sin((f + k * 40) / 47) * 30 + f * 0.25;
+      const y = y0 - f * (0.15 + random(`dc-v${k}`) * 0.25);
+      const a = 0.25 + 0.35 * Math.sin((f + k * 23) / 29) ** 2;
+      const r = 2 + random(`dc-r${k}`) * 3;
+      return <div key={k} style={{position: 'absolute', left: x, top: y, width: r * 2, height: r * 2, borderRadius: '50%', background: '#fff3cf', opacity: a, filter: 'blur(1px)'}} />;
+    })}
+  </>
+);
+
 export const UjiGerakCelair: React.FC = () => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, 240], [1.0, 1.06]);
+  const didih = Math.floor(f / 2) % 3; // ganti tiap 2 frame
+  // antisipasi (f 0-12): condong ke belakang lalu melangkah; mantap (f 178-205): condong maju sedikit lalu tegak
+  const condong = interpolate(f, [0, 8, 14], [0, -1.6, 0.6], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})
+    + (f > 14 && f < 178 ? 0.6 : 0)
+    + interpolate(f, [178, 186, 196, 206], [0.6, 1.4, -0.3, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) * (f >= 178 ? 1 : 0);
+  // perkiraan letak kaki tokoh untuk titik putar condong
+  const xKaki = -60 + 6.2 * Math.max(0, Math.min(f, 186) - 8);
   return (
     <AbsoluteFill style={{background: '#000'}}>
+      <DidihDef />
       <ModeHalus.Provider value>
         <AbsoluteFill style={{transform: `scale(${z})`, transformOrigin: '50% 80%'}}>
-          <Img src={staticFile('latar-ai/uji-celair-kampung-gang.png')} style={{position: 'absolute', left: (1080 - 3413) / 2 + 60, top: 0, width: 3413, height: 1920}} />
-          <Pejalan l={CELAIR_JALAN} x0={-60} y={1690} skala={1.55} mulai={8} majuPerGambar={16} perGambar={4} selesai={175} />
+          <AbsoluteFill style={{filter: `url(#didihL${didih})`}}>
+            <Img src={staticFile('latar-ai/uji-celair-kampung-gang.png')} style={{position: 'absolute', left: (1080 - 3413) / 2 + 60, top: 0, width: 3413, height: 1920}} />
+          </AbsoluteFill>
+          <BurungKartun f={f} mulai={20} y={330} skala={1} cepat={5.5} />
+          <BurungKartun f={f} mulai={34} y={290} skala={0.8} cepat={5.1} />
+          <BurungKartun f={f} mulai={120} y={420} skala={0.7} cepat={4.6} />
+          <AbsoluteFill style={{filter: `url(#didih${didih})`, transformOrigin: `${xKaki}px 1690px`, transform: `rotate(${condong}deg)`}}>
+            <Pejalan l={CELAIR_JALAN} x0={-60} y={1690} skala={1.55} mulai={12} majuPerGambar={16} perGambar={4} selesai={170} />
+          </AbsoluteFill>
+          <DebuCahaya f={f} />
         </AbsoluteFill>
       </ModeHalus.Provider>
     </AbsoluteFill>
