@@ -1,6 +1,7 @@
 import {UjiCahaya} from './UjiCahaya';
 import {UjiHidup} from './UjiHidup';
 import {UjiGsap} from './UjiGsap';
+import {UjiKarakter} from './UjiKarakter';
 import React from 'react';
 import {Composition} from 'remotion';
 import {HadistShorts, hadistDefaults, hitungDurasi} from './HadistShorts';
@@ -41,5 +42,6 @@ export const RemotionRoot: React.FC = () => (
         defaultProps={{varian: 'sosok_samar' as const}} />
     <Composition id="UjiHidup" component={UjiHidup} durationInFrames={300} fps={30} width={1080} height={1920} />
       <Composition id="UjiGsap" component={UjiGsap} durationInFrames={300} fps={30} width={1080} height={1920} />
+      <Composition id="UjiKarakter" component={UjiKarakter} durationInFrames={389} fps={30} width={1080} height={1920} />
     </>
 );

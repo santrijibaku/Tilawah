@@ -22,6 +22,15 @@ Adegan yang sama, geraknya diatur satu timeline GSAP: bingkai emas tipis digamba
 Temuan: (1) memberi skala pada kata di dalam topeng terpotong → sorot hanya warna; (2) cara kerja: timeline GSAP dibuat berhenti lalu `seek(frame/fps)` tiap frame; (3) tidak memakai light leak supaya kartu tidak memutih.
 Belum diuji: SplitText per kata otomatis, MorphSVG, bunyi/suara, video penuh 60 detik.
 
+
+## 3b. Uji C — UjiKarakter (`src/UjiKarakter.tsx`, video `arsip-uji/uji-karakter.mp4`)
+Potongan kisah Ma'n bin Yazid (Riyadus no. 5 / hadist 40), 15,34–28,30 detik (12,97 detik). Teks, urutan adegan, dan suara = yang sudah tayang (diambil dari `hadist.json` dan `narasi-lengkap.mp3`), tidak diubah.
+Dipelajari dari video referensi pihak lain (hanya TEKNIK, bukan gambar): kamera bergerak berlapis (parallax), satu adegan satu makna, tekstur kertas, subtitle kapsul gelap dengan kata kunci emas, Arab besar.
+Karakter baru "santri langit" (dirancang sendiri, tetap TANPA WAJAH sesuai arahan ustadz): badan bervolume dengan bayangan dan cahaya tepi, gamis + dalaman krem dengan garis emas (warna brand), sorban berlapis/peci, jenggot, lengan dua ruas dengan manset emas, tangan, sandal, bayangan di tanah, napas, ayun kain, berjalan (naik-turun + condong), berbalik badan, gestur menegur, menunduk.
+Latar: masjid siang (kubah, menara, tanah berubin berperspektif, langit), rumah sore (jendela, berkas cahaya, lentera, permadani). Kamera dolly, parallax 5 lapis, debu cahaya, vinyet, tekstur kertas.
+Temuan: daun palem latar depan menutupi kepala tokoh → dipindah ke sudut atas; tanda baca subtitle sempat terpisah dari kata → diperbaiki; sky agak hijau-pucat karena tekstur kertas → tekstur dikurangi.
+Belum diuji: wajah (sengaja tidak), adegan sabda/kartu, lonjakan ke seluruh 60 detik, transisi antaradegan selain crossfade 9 frame.
+
 ## 4. Cara menjalankan ulang
 - `npm ci` lalu `npx remotion studio` (komposisi `UjiHidup`, `UjiGsap`), atau render: `npx remotion render src/index.ts UjiGsap out/uji-gsap.mp4`.
 - Di sandbox Claude: tambahkan `--browser-executable=/usr/bin/google-chrome` (unduhan Chrome Remotion diblokir). Render 10 detik ± 1 menit.
@@ -36,6 +45,11 @@ Belum diuji: SplitText per kata otomatis, MorphSVG, bunyi/suara, video penuh 60 
 - Composio: penghubung 1000+ aplikasi; kebutuhan sudah tertutup Windsor + Buffer + ElevenLabs.
 - jcode: pengganti Claude Code di terminal; tidak relevan. "Hyperphy": tidak ditemukan skill dengan nama itu.
 - Kandidat animasi lain (belum dipasang): LottieFiles motion-design, Motion Graphics Skill Pack (charlie947, 15 skill), GSAP resmi greensock/gsap-skills (untuk web).
+
+## 5b. Aturan yang dipegang (instruksi pemilik akun, 26 Des 2026)
+- Teks lama JANGAN diubah (Arab, terjemah, caption, sumber).
+- Tiru TEKNIK video referensi, bukan bentuk gambarnya (orang/benda/logo/suara). Tokoh dan benda dirancang sendiri.
+- Aturan tokoh ustadz tetap: Nabi dan malaikat tidak digambar sebagai figur; sahabat boleh dengan adab (di sini tanpa wajah).
 
 ## 6. Keputusan yang masih menunggu
 - Pilih tampilan mana (A, B, atau video lama) untuk kartu sabda Riyadus; bila dipilih, terapkan lewat cabang kerja dan hanya dengan izin.
