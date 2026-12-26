@@ -1583,11 +1583,14 @@ const Peran: React.FC<{babak: Babak[]; pudar?: number; warna?: string}> = ({baba
         const op = Math.min(masuk, keluar, hilang);
         if (op <= 0) return null;
         const akhir = b.sampai ?? berikut ?? b.dari + 1;
-        const p = b.ke ? interpolate(f, [b.dari, akhir], [0, 1], {...klem, easing: Easing.inOut(Easing.sin)}) : 0;
+        // mode halus: pose diam yang "berjalan" (meluncur) tampak melayang (masukan pemilik) -> tidak digeser;
+        // tokoh langsung muncul memudar di tempat tujuan
+        const tanpaLuncur = halus && b.langkah && !!b.ke;
+        const p = b.ke ? (tanpaLuncur ? 1 : interpolate(f, [b.dari, akhir], [0, 1], {...klem, easing: Easing.inOut(Easing.sin)})) : 0;
         const x = b.ke ? b.x + (b.ke[0] - b.x) * p : b.x;
         const y = b.ke ? b.y + (b.ke[1] - b.y) * p : b.y;
         const s = b.ke ? b.s + (b.ke[2] - b.s) * p : b.s;
-        const gerak = !!b.ke && f < akhir;
+        const gerak = !!b.ke && f < akhir && !tanpaLuncur;
         const fasa = ((f - b.dari) * Math.PI) / 8;
         const lompat = gerak && b.langkah ? -Math.abs(Math.sin(fasa)) * (halus ? 4 : 10) * s : 0;
         let miring = gerak && b.langkah ? (halus ? 0.7 : 1.5) * Math.sin(fasa) : 0.4 * Math.sin((f + i * 17) / 37);
@@ -1858,9 +1861,29 @@ const kepalaTerkulai = (dari: number) => (f: number): Bagian[] => [
   {cx: 545, cy: 60, rx: 125, ry: 135, px: 540, py: 152, sudut: interpolate(f, [dari, dari + 45], [0, 7], {...klem, easing: Easing.inOut(Easing.sin)}) + 1.2 * Math.sin(f / 24)},
 ];
 
-const AdeganTertidur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
+// Mode halus (masukan pemilik): cukup 2 gambar - duduk terkantuk (rumah/2), lalu tertidur bersandar (rumah/3)
+// pada tempayan besar di sudut kamar supaya sandarannya nyata. Kamera mendekat ke tempayan.
+const AdeganTertidurHalus: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+  const ganti = Math.round(d * 0.45);
+  return (
+    <Panggung latar="kamar-malam" durasi={d} redup={redup} jalur={[[0, 1.05, 600, 960], [d, 1.3, 640, 980]]}>
+      <TimelapseMalam durasi={d} />
+      <Peran
+        babak={[
+          {g: {l: RUMAH, i: 2}, dari: 0, x: 600, y: 1075, s: 0.6, tidur: true, bagian: (f) => kepalaTerkantuk(f).map((b) => ({...b, cx: 190, cy: 60, px: 215, py: 152}))},
+          {g: {l: RUMAH, i: 3}, dari: ganti, x: 492, y: 1078, s: 0.62, tidur: true, bagian: kepalaTerkulai(ganti)},
+        ]}
+        pudar={16}
+      />
+      <Gelap dari={d * 0.4} sampai={d} ke={0.22} />
+    </Panggung>
+  );
+};
+
+const AdeganTertidur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) =>
+  React.useContext(ModeHalus) ? <AdeganTertidurHalus durasi={d} redup={redup} /> : (
   <Panggung latar="kamar-malam" durasi={d} redup={redup} jalur={[[0, 1.0, 540, 1000], [d, 1.32, 500, 1170]]}>
-    {React.useContext(ModeHalus) ? <TimelapseMalam durasi={d} /> : <LampuKamar />}
+    <LampuKamar />
     <Peran
       babak={[
         {g: {l: RUMAH, i: 1}, dari: 0, x: 600, y: 1345, s: 0.8, jangkar: 'kepala', bagian: kepalaTerkantuk},
@@ -1875,19 +1898,34 @@ const AdeganTertidur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d,
 
 // Istri kembali membawa mangkuk makanan, menaruhnya di dekatnya; kamera mendorong ekstrem ke mangkuk berasap
 const AdeganRugilah: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
-  const s = 0.74, x = 790, y = 1255;
-  const bx = x - 232 * s, by = y - 104 * s; // letak mangkuk pada pose berlutut (dicerminkan)
+  const halusR = React.useContext(ModeHalus);
+  // mode halus: suami masih tertidur bersandar di tempayan (sama dengan adegan tertidur), istri berlutut di dekat kakinya
+  const s = halusR ? 0.55 : 0.74, x = halusR ? 150 : 790, y = halusR ? 1112 : 1255;
+  const bx = halusR ? x + 232 * s : x - 232 * s, by = y - 104 * s; // letak mangkuk pada pose berlutut
   const taruh = Math.round(d * 0.33);
   return (
     <Panggung latar="kamar-malam" durasi={d} redup={redup} jalur={[[0, 1.0, 540, 1000], [d * 0.5, 1.06, 600, 1100], [d * 0.82, 2.7, bx, by - 20], [d, 2.85, bx, by - 20]]}>
       <LampuKamar />
-      <Peran babak={[{g: {l: RUMAH, i: 4}, dari: 0, x: 300, y: 1350, s: 0.72, cermin: true}]} />
+      {halusR ? (
+        <Peran babak={[{g: {l: RUMAH, i: 3}, dari: 0, x: 492, y: 1078, s: 0.62, tidur: true, bagian: kepalaTerkulai(-60)}]} />
+      ) : (
+        <Peran babak={[{g: {l: RUMAH, i: 4}, dari: 0, x: 300, y: 1350, s: 0.72, cermin: true}]} />
+      )}
       <Peran
         babak={[
-          {g: {l: ISTRI, i: 2}, dari: 0, x: 1260, y: 1250, s, ke: [x, y, s], sampai: taruh - 4, langkah: true, cermin: true},
-          {g: {l: ISTRI, i: 3}, dari: taruh, x, y, s, cermin: true},
+          // mode halus: tidak digambar berjalan (masukan pemilik: tampak melayang) - istri memudar masuk, berdiri membawa
+          // mangkuk di dekat suami, lalu berlutut menaruhnya
+          ...(halusR
+            ? [
+                {g: {l: ISTRI, i: 2}, dari: Math.round(d * 0.08), x: x + 40, y, s},
+                {g: {l: ISTRI, i: 3}, dari: taruh, x, y, s},
+              ]
+            : [
+                {g: {l: ISTRI, i: 2}, dari: 0, x: 1260, y: 1250, s, ke: [x, y, s] as [number, number, number], sampai: taruh - 4, langkah: true, cermin: true},
+                {g: {l: ISTRI, i: 3}, dari: taruh, x, y, s, cermin: true},
+              ]),
         ]}
-        pudar={16}
+        pudar={halusR ? 22 : 16}
       />
       <Uap x={bx} y={by} skala={0.8} dari={taruh + 10} />
     </Panggung>
