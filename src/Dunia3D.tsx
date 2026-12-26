@@ -141,22 +141,129 @@ const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: numb
 
 /* ------------------------------------------------------------------ manusia */
 
-let _kepala: THREE.LatheGeometry | null = null;
+// Kepala dipahat seperti patung: dahi, alis, tulang pipi, hidung, rahang, dagu, telinga. TANPA mata dan mulut (adab: tokoh tanpa wajah).
+// Dibuat dari bola rapat yang permukaannya digeser (x kanan, y atas, z depan; satuan bola satuan, lalu diskalakan ke ukuran kepala).
+const g2 = (a: number, b: number, sa: number, sb: number) => Math.exp(-(a * a) / (2 * sa * sa) - (b * b) / (2 * sb * sb));
+const ss = (a: number, b: number, v: number) => {
+  const t = Math.max(0, Math.min(1, (v - a) / (b - a)));
+  return t * t * (3 - 2 * t);
+};
+const UK = {x: 0.091, y: 0.118, z: 0.104};
+const pahat = (x: number, y: number, z: number) => {
+  // bentuk telur: rahang lebih sempit, belakang kepala penuh
+  const u = Math.max(0, -y);
+  let sx = 1 - 0.2 * Math.pow(u, 1.5);
+  let sz = 1 - 0.1 * Math.pow(u, 1.5) + 0.06 * ss(0, -0.8, z) * ss(-0.4, 0.5, y);
+  // muka lebih datar dari bola
+  const depan = ss(0.15, 0.7, z);
+  sz -= 0.05 * depan * ss(0.2, 0.7, Math.abs(x));
+  let px = x * sx;
+  let py = y;
+  let pz = z * sz;
+  const muka = depan;
+  // alis dan dahi
+  pz += 0.045 * muka * g2(x, y - 0.2, 0.4, 0.08);
+  // ceruk bawah alis (dangkal, bukan mata)
+  pz -= 0.035 * muka * (g2(x - 0.32, y - 0.06, 0.15, 0.09) + g2(x + 0.32, y - 0.06, 0.15, 0.09));
+  // hidung: batang dari alis ke ujung, cuping melebar di bawah
+  const batang = ss(0.12, -0.05, y) * ss(-0.42, -0.3, y);
+  pz += muka * (0.07 * g2(x, 0, 0.06, 1) * batang + 0.075 * g2(x, y + 0.32, 0.075, 0.07) + 0.035 * (g2(x - 0.08, y + 0.37, 0.05, 0.045) + g2(x + 0.08, y + 0.37, 0.05, 0.045)));
+  // tulang pipi
+  const pipi = g2(Math.abs(x) - 0.55, y + 0.12, 0.16, 0.12);
+  pz += 0.03 * muka * pipi;
+  px += Math.sign(x) * 0.03 * pipi * muka;
+  // pipi bawah sedikit cekung, garis rahang tegas
+  px -= Math.sign(x) * 0.025 * g2(Math.abs(x) - 0.62, y + 0.45, 0.14, 0.12) * muka;
+  px += Math.sign(x) * 0.04 * g2(Math.abs(x) - 0.62, y + 0.72, 0.18, 0.1) * ss(-0.5, 0.2, z);
+  // dagu
+  pz += 0.04 * muka * g2(x, y + 0.86, 0.24, 0.11);
+  py -= 0.03 * g2(x, z - 0.6, 0.3, 0.3) * ss(-0.6, -0.95, y);
+  return [px * UK.x, py * UK.y, pz * UK.z];
+};
+let _kepala: THREE.BufferGeometry | null = null;
 const getKepala = () => {
   if (!_kepala) {
-    const pts: THREE.Vector2[] = [];
-    const N = 40;
-    for (let i = 0; i <= N; i++) {
-      const t = Math.PI * (i / N);
-      const y = -Math.cos(t) * 0.118;
-      const u = Math.max(0, -y / 0.118);
-      const r = Math.sin(t) * 0.092 * (1 - 0.22 * Math.pow(u, 1.6));
-      pts.push(new THREE.Vector2(Math.max(r, 0.0001), y));
+    const g = new THREE.SphereGeometry(1, 96, 72);
+    const pos = g.attributes.position;
+    const warna: number[] = [];
+    const dasar = new THREE.Color('#C99468');
+    const merah = new THREE.Color('#C07E5E');
+    const gelap = new THREE.Color('#A8724F');
+    for (let i = 0; i < pos.count; i++) {
+      const [x, y, z] = [pos.getX(i), pos.getY(i), pos.getZ(i)];
+      const [a, b, c] = pahat(x, y, z);
+      pos.setXYZ(i, a, b, c);
+      // warna kulit tidak rata: pipi dan hidung sedikit kemerahan, ceruk alis sedikit gelap
+      const k = dasar.clone();
+      const muka = ss(0.15, 0.7, z);
+      k.lerp(merah, Math.min(1, 0.55 * muka * (g2(Math.abs(x) - 0.45, y + 0.2, 0.18, 0.14) + g2(x, y + 0.33, 0.1, 0.1))));
+      k.lerp(gelap, 0.35 * muka * (g2(x - 0.33, y - 0.06, 0.16, 0.08) + g2(x + 0.33, y - 0.06, 0.16, 0.08)));
+      warna.push(k.r, k.g, k.b);
     }
-    _kepala = new THREE.LatheGeometry(pts, 40);
-    _kepala.computeVertexNormals();
+    g.setAttribute('color', new THREE.Float32BufferAttribute(warna, 3));
+    g.computeVertexNormals();
+    _kepala = g;
   }
   return _kepala;
+};
+// Jenggot mengikuti rahang: kulit kepala bagian bawah digeser keluar, sisanya masuk ke dalam kepala (tersembunyi)
+let _jenggot: THREE.BufferGeometry | null = null;
+const getJenggot = () => {
+  if (!_jenggot) {
+    const g = new THREE.SphereGeometry(1, 128, 96);
+    const pos = g.attributes.position;
+    for (let i = 0; i < pos.count; i++) {
+      const [x, y, z] = [pos.getX(i), pos.getY(i), pos.getZ(i)];
+      const [a, b, c] = pahat(x, y, z);
+      // daerah jenggot: dari cambang (samping, sejajar telinga) turun ke rahang dan dagu; di depan mulai di bawah hidung
+      const batasAtas = -0.02 - 0.46 * ss(0.15, 0.6, z) - 0.05 * ss(0.6, 0.95, z) * (1 - Math.abs(x));
+      const ada = ss(batasAtas + 0.04, batasAtas - 0.14, y) * ss(-0.6, -0.2, z);
+      const tebal = ada * (0.0035 + 0.007 * ss(-0.3, -0.95, y) + 0.002 * ss(0.5, 0.9, z)) - 0.003 * (1 - ada);
+      const n = new THREE.Vector3(a / UK.x, b / UK.y, c / UK.z).normalize();
+      const k = 1; // di luar daerah: tenggelam sedikit di bawah kulit, jadi tepinya halus
+      const turun = ada * 0.012 * ss(-0.7, -1, y) * ss(0, 0.8, z); // ujung dagu memanjang sedikit
+      pos.setXYZ(i, a * k + n.x * tebal, b * k + n.y * tebal - turun, c * k + n.z * tebal);
+    }
+    g.computeVertexNormals();
+    _jenggot = g;
+  }
+  return _jenggot;
+};
+// Rambut mengikuti bentuk kepala: garis rambut di atas telinga, turun sampai tengkuk di belakang
+let _rambut: THREE.BufferGeometry | null = null;
+const getRambutG = () => {
+  if (!_rambut) {
+    const g = new THREE.SphereGeometry(1, 128, 96);
+    const pos = g.attributes.position;
+    for (let i = 0; i < pos.count; i++) {
+      const [x, y, z] = [pos.getX(i), pos.getY(i), pos.getZ(i)];
+      const [a, b, c] = pahat(x, y, z);
+      const belakang = ss(0.1, -0.6, z);
+      const garis = 0.5 * ss(-0.1, 0.5, z) + 0.12 * (1 - belakang) - 0.62 * belakang;
+      const ada = ss(garis - 0.06, garis + 0.06, y);
+      const tebal = ada * (0.0045 + 0.004 * ss(0.2, 0.9, y)) - 0.003 * (1 - ada);
+      const n = new THREE.Vector3(a / UK.x, b / UK.y, c / UK.z).normalize();
+      const k = 1;
+      pos.setXYZ(i, a * k + n.x * tebal, b * k + n.y * tebal, c * k + n.z * tebal);
+    }
+    g.computeVertexNormals();
+    _rambut = g;
+  }
+  return _rambut;
+};
+// Telinga: cakram tipis dengan lekuk tepi
+let _telinga: THREE.BufferGeometry | null = null;
+const getTelinga = () => {
+  if (!_telinga) {
+    const pts: THREE.Vector2[] = [];
+    for (let i = 0; i <= 12; i++) {
+      const t = i / 12;
+      pts.push(new THREE.Vector2(Math.sin(t * Math.PI) * 0.5 + 0.0001, -Math.cos(t * Math.PI) * 0.5 - 0.12 * Math.sin(t * Math.PI * 2)));
+    }
+    _telinga = new THREE.LatheGeometry(pts, 20);
+    _telinga.computeVertexNormals();
+  }
+  return _telinga;
 };
 
 export type Tangan = {kanan?: V3 | null; kiri?: V3 | null};
@@ -333,7 +440,7 @@ export const Manusia: React.FC<{
 
         {/* leher dan kepala */}
         <mesh position={[0, 1.5, 0]} castShadow>
-          <cylinderGeometry args={[0.05, 0.058, 0.1, 16]} />
+          <cylinderGeometry args={[0.052, 0.064, 0.12, 20]} />
           <meshStandardMaterial color={KULIT2} roughness={0.75} />
         </mesh>
         <mesh position={[0, 1.47, 0.0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 0.8, 1]}>
@@ -342,23 +449,22 @@ export const Manusia: React.FC<{
         </mesh>
         <group position={[0, kepalaY + 0.03, 0]} rotation={[tunduk + kepalaRek.tunduk, toleh + kepalaRek.toleh, 0]}>
           <group position={[0, 0.1, 0.01]}>
-            <mesh geometry={getKepala()} scale={[1, 1, 1.13]} castShadow>
-              <meshStandardMaterial color={KULIT} roughness={0.7} />
+            <mesh geometry={getKepala()} castShadow receiveShadow>
+              <meshPhysicalMaterial vertexColors roughness={0.62} sheen={0.35} sheenRoughness={0.6} sheenColor="#F2B48C" clearcoat={0.08} clearcoatRoughness={0.6} />
             </mesh>
             {[-1, 1].map((s) => (
-              <mesh key={s} position={[s * 0.088, -0.008, -0.004]} scale={[0.011, 0.026, 0.018]} castShadow>
-                <sphereGeometry args={[1, 12, 10]} />
-                <meshStandardMaterial color={KULIT2} roughness={0.75} />
-              </mesh>
+              <group key={s} position={[s * 0.088, -0.012, -0.012]} rotation={[0, s * 0.35, s * 0.08]}>
+                <mesh geometry={getTelinga()} scale={[0.014, 0.05, 0.03]} rotation={[0, 0, 0]} castShadow>
+                  <meshStandardMaterial color={KULIT2} roughness={0.7} />
+                </mesh>
+              </group>
             ))}
-            <mesh position={[0, 0.006, -0.014]} scale={[0.095, 0.12, 0.108]} castShadow>
-              <sphereGeometry args={[1, 32, 20, 0, Math.PI * 2, 0, 1.95]} />
-              <meshStandardMaterial color="#3A2B20" map={getRambut().map} bumpMap={getRambut().bump} bumpScale={1.5} roughness={0.85} />
+            <mesh geometry={getRambutG()} castShadow>
+              <meshStandardMaterial color="#3E2E22" map={getRambut().map} bumpMap={getRambut().bump} bumpScale={1.5} roughness={0.85} />
             </mesh>
             {jenggot && (
-              <mesh position={[0, -0.075, 0.032]} scale={[0.074, 0.085, 0.07]} castShadow>
-                <sphereGeometry args={[1, 24, 16]} />
-                <meshStandardMaterial color="#3A2B20" map={getRambut().map} bumpMap={getRambut().bump} bumpScale={2} roughness={0.85} />
+              <mesh geometry={getJenggot()} castShadow>
+                <meshStandardMaterial color="#4A3626" map={getRambut().map} bumpMap={getRambut().bump} bumpScale={3} roughness={0.92} />
               </mesh>
             )}
             {sorban ? (

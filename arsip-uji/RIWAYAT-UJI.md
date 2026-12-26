@@ -167,3 +167,10 @@ Pemilik: "Suara langkah mengganggu, hilangkan saja. Gerak bisa ambil dari stok g
 - Adegan rumah: ayah menggeleng pelan saat berkata "bukan kamu yang aku maksud".
 - Lensa, goyang tangan, dan cek tabrakan sama dengan v6. Render 389 frame: 7 menit 56 detik. Lonjakan kecerahan hanya di frame sapuan.
 - Video: arsip-uji/uji-3d-v7.mp4.
+
+## 3p. Uji 3D v8 — kepala tokoh dipahat (cabang `riyadus-3d`)
+Pemilik: "Bisa perbaiki bentuk 3D tokoh, lebih detail muka dll." Pilihan pemilik: pahatan TANPA mata dan mulut (tetap sesuai adab tokoh tanpa wajah).
+- Kepala baru (`pahat()` di Dunia3D): bentuk telur, dahi dan alis, ceruk dangkal di bawah alis, batang dan ujung hidung, tulang pipi, garis rahang, dagu. Warna kulit tidak rata: pipi dan hidung sedikit kemerahan. Bahan kulit memakai sheen.
+- Rambut dan jenggot mengikuti bentuk kepala: rambut sampai tengkuk dan berhenti di atas telinga; jenggot dari cambang ke rahang dan dagu. Tepinya halus. Telinga dibuat berlekuk, leher sedikit lebih besar.
+- Komposisi cek kepala dari dekat: `UjiKepala` (depan, 3/4, samping, belakang; prop `peci`). Hasilnya: arsip-uji/kepala-v8.png.
+- Render 389 frame tanpa kedip (lonjakan hanya di frame sapuan). Video: arsip-uji/uji-3d-v8.mp4.
