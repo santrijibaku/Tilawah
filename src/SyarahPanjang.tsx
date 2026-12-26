@@ -37,7 +37,7 @@ const saat = (kata: Kata[], kunci: string) => {
 
 const RUKUN = ['Syahadat', 'Shalat', 'Zakat', 'Puasa', 'Haji'];
 // Bangunan Islam dengan lima tiang; `aktif` = tiang yang disorot (undefined: semuanya)
-const Bangunan: React.FC<{lebar: number; aktif?: number; tumbuh?: boolean}> = ({lebar, aktif, tumbuh}) => {
+export const Bangunan: React.FC<{lebar: number; aktif?: number; tumbuh?: boolean}> = ({lebar, aktif, tumbuh}) => {
   const f = useCurrentFrame();
   return (
     <svg viewBox="0 0 900 470" style={{width: lebar}}>
@@ -66,7 +66,7 @@ const Bangunan: React.FC<{lebar: number; aktif?: number; tumbuh?: boolean}> = ({
 
 const IMAN = ['Allah', 'Malaikat', 'Kitab', 'Rasul', 'Hari akhir', 'Takdir'];
 // Enam rukun iman mengelilingi pusat IMAN; `aktif` = yang disorot (undefined: semuanya)
-const Lingkar: React.FC<{lebar: number; aktif?: number; tumbuh?: boolean}> = ({lebar, aktif, tumbuh}) => {
+export const Lingkar: React.FC<{lebar: number; aktif?: number; tumbuh?: boolean}> = ({lebar, aktif, tumbuh}) => {
   const f = useCurrentFrame();
   return (
     <svg viewBox="0 0 900 470" style={{width: lebar}}>

@@ -1,0 +1,62 @@
+{
+ "id": "kalimat-tauhid",
+ "judul": "Makna Laa Ilaaha Illallah",
+ "kitab": "Kasyifatus Saja syarah Safinatun Najah, Syekh Muhammad Nawawi al-Bantani, cetakan 1298 H / 1881 M, hlm. 17-19 (archive.org: AAlexandrina-066208)",
+ "hlm": "17–19",
+ "terjemah": "susunan sendiri; tidak memakai terjemah Abu Razin",
+ "persetujuan": "belum diperiksa",
+ "matan": "03",
+ "ucapan": {},
+ "hook_arab": "لَا إِلٰهَ إِلَّا اللهُ",
+ "hook": ["Laa ilaaha illallah.", "Kalimat ini kita ucapkan setiap hari.", "Tetapi, apa artinya, dan apa yang dituntut dari kita?"],
+ "hook_judul": "Mari kita baca penjelasan Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja, syarah Safinatun Najah.",
+ "bagian": [
+  {"judul": "Arti kalimatnya", "segmen": [
+   {"matan": [1, 13], "teks": "Makna Laa ilaaha illallah adalah: tidak ada yang disembah dengan benar di alam ini selain Allah."},
+   {"hlm": "17", "kutip": "أي لا يستحق أن يذل له كل شيء إلا الله", "teks": "Maksudnya, hanya Allah yang berhak membuat segala sesuatu merendahkan diri kepada-Nya."},
+   {"hlm": "17", "kutip": "أن المعبود بباطل له وجود في نفسه في الخارج ... فلم ينف في لا إله إلا الله إلا المعبود بحق غير الله", "teks": "Bukankah ada orang yang menyembah berhala, matahari, dan bulan? Benda-benda itu memang ada, dan memang disembah. Tetapi, semuanya disembah dengan batil. Yang ditiadakan oleh kalimat ini adalah adanya yang berhak disembah selain Allah."},
+   {"hlm": "18", "kutip": "والقصد بهذه الجملة الرد على من يعتقد الشركة", "teks": "Jadi, tujuan kalimat ini adalah membantah orang yang meyakini bahwa Allah memiliki sekutu."}
+  ]},
+  {"judul": "Nama dan keutamaannya", "segmen": [
+   {"hlm": "17", "kutip": "في بيان مفتاح الجنة وهي كلمة التوحيد وكلمة الإخلاص وكلمة النجاة", "teks": "Syekh Nawawi menyebutnya kunci surga. Kalimat ini juga punya tiga nama lain: kalimat tauhid, kalimat ikhlas, dan kalimat keselamatan.", "daftar": {"judul": "NAMA-NAMANYA", "baris": [["Kunci surga", "", "kunci"], ["Kalimat tauhid", "", "tauhid"], ["Kalimat ikhlas", "", "ikhlas"], ["Kalimat keselamatan", "", "keselamatan"]]}},
+   {"hlm": "17", "kutip": "وقد ذكرت في القرآن في سبعة وثلاثين موضعا", "teks": "Beliau menyebutkan, kalimat ini ada di tiga puluh tujuh tempat di dalam Al-Qur'an."},
+   {"hlm": "18", "kutip": "وأفضل الكلام بعده لا إله إلا الله فهي أفضل من الحمد على الصحيح لأنها تنفي الكفر", "teks": "Syekh as-Suhaimi berkata: ucapan yang paling utama adalah Al-Qur'an. Sesudahnya adalah Laa ilaaha illallah. Menurut pendapat yang sahih, kalimat ini lebih utama daripada ucapan alhamdulillah, karena ia meniadakan kekufuran."}
+  ]},
+  {"judul": "Dua belas kewajiban", "segmen": [
+   {"hlm": "18", "kutip": "إن كلمة لا إله إلا الله اثنا عشر حرفا فلا جرم أي فلا بد أنه وجب بها اثنتا عشرة فريضة", "teks": "Sebagian ulama berkata: kalimat Laa ilaaha illallah terdiri dari dua belas huruf. Maka, dengannya ada dua belas kewajiban. Enam kewajiban lahir, dan enam kewajiban batin."},
+   {"hlm": "18", "kutip": "أما الظاهرة فالطهارة والصلاة والزكاة والصوم والحج والجهاد", "teks": "Enam yang lahir adalah bersuci, shalat, zakat, puasa, haji, dan jihad.", "daftar": {"judul": "KEWAJIBAN LAHIR", "nomor": true, "baris": [["Bersuci", "", "bersuci"], ["Shalat", "", "shalat"], ["Zakat", "", "zakat"], ["Puasa", "", "puasa"], ["Haji", "", "haji"], ["Jihad", "", "jihad"]]}},
+   {"hlm": "18", "kutip": "وأما الجهاد الأكبر فهو مجاهدة النفس", "teks": "Tentang jihad, beliau menjelaskan: jihad yang paling besar adalah melawan hawa nafsu diri sendiri."},
+   {"hlm": "18", "kutip": "وأما الباطنة فالتوكل والتفويض والصبر والرضا والزهد والتوبة", "teks": "Enam yang batin adalah tawakal, tafwidh, sabar, ridha, zuhud, dan tobat. Mari kita lihat satu per satu.", "daftar": {"judul": "KEWAJIBAN BATIN", "nomor": true, "baris": [["Tawakal", "", "tawakal"], ["Tafwidh", "", "tafwidh"], ["Sabar", "", "sabar"], ["Ridha", "", "ridha"], ["Zuhud", "", "zuhud"], ["Tobat", "", "tobat"]]}}
+  ]},
+  {"judul": "Tawakal", "segmen": [
+   {"hlm": "18", "kutip": "هو ثقة القلب بالوكيل الحق تعالى بحيث يسكن عن الاضطراب عند تعذر الأسباب", "teks": "Tawakal adalah percayanya hati kepada Allah. Hati tetap tenang, dan tidak goyah, ketika jalan-jalan usaha terasa buntu."},
+   {"hlm": "18", "hadis": "burung", "buka": "Nabi shallallahu 'alaihi wasallam bersabda:", "arti": "Seandainya kalian bertawakal kepada Allah dengan sebenar-benarnya, tentu Dia memberi kalian rezeki, seperti Dia memberi rezeki kepada burung. Pagi hari ia pergi dalam keadaan lapar, dan sore hari ia pulang dalam keadaan kenyang.", "teks": "Hadis ini diriwayatkan oleh at-Tirmidzi dan Ibnu Majah."},
+   {"hlm": "18", "kutip": "فذكر أنها تغدو وتروح في طلب الرزق ... وليس المراد بالتوكل ترك الكسب بالكلية", "teks": "Perhatikan, burung itu tetap pergi dan pulang untuk mencari rezeki. Jadi, tawakal bukan berarti berhenti bekerja sama sekali."},
+   {"hlm": "18", "kutip": "وسئل الإمام أحمد رضي الله عنه عن رجل جلس في بيته أو في المسجد وقال لا أعمل شيئا حتى يأتيني رزقي فقال هذا رجل جهل العلم", "teks": "Imam Ahmad pernah ditanya tentang seseorang yang hanya duduk di rumah atau di masjid, lalu berkata: aku tidak akan bekerja sampai rezekiku datang. Imam Ahmad menjawab: orang ini tidak mengerti ilmu."}
+  ]},
+  {"judul": "Tafwidh dan sabar", "segmen": [
+   {"hlm": "18", "kutip": "هو التسليم لله في جميع أموره وهو أعلى من التوكل", "teks": "Tafwidh adalah berserah diri kepada Allah dalam semua urusan. Tingkatnya lebih tinggi daripada tawakal."},
+   {"hlm": "18", "kutip": "قال الغزالي وهو إرادة أن يحفظ الله عليك مصالحك فيما لا تأمن فيه من الخطر وضد التفويض الطمع", "teks": "Imam al-Ghazali berkata: tafwidh adalah menginginkan agar Allah menjaga kebaikanmu, dalam perkara yang engkau tidak merasa aman dari bahayanya. Lawannya adalah tamak."},
+   {"hlm": "18", "kutip": "الصبر حبس النفس على كريه تتحمله وعن لذيذ تفارقه", "teks": "Sabar adalah menahan diri. Menahan diri untuk menanggung yang tidak disukai, dan menahan diri untuk meninggalkan yang disukai."}
+  ]},
+  {"judul": "Ridha dan zuhud", "segmen": [
+   {"hlm": "18", "kutip": "هو غنى القلب بما قسم وقال العلماء الرضا ترك السخط", "teks": "Ridha adalah kayanya hati dengan apa yang sudah dibagikan Allah. Para ulama juga berkata: ridha adalah tidak marah terhadap ketentuan-Nya."},
+   {"hlm": "18", "kutip": "هو أن لا يكون ما في أيدي الناس أوثق مما عند الله", "teks": "Zuhud adalah tidak lebih percaya pada apa yang ada di tangan manusia, daripada apa yang ada di sisi Allah."},
+   {"hlm": "18", "kutip": "وليس الزهد هو ترك الحلال وإضاعة المال", "teks": "Jadi, zuhud bukan meninggalkan yang halal, dan bukan pula menyia-nyiakan harta."}
+  ]},
+  {"judul": "Tobat", "segmen": [
+   {"hlm": "19", "kutip": "ولها ثلاثة أركان ... فإن تعلقت به فلها شرط رابع وهو رد الظلامة إلى صاحبها أو تحصيل البراءة منه", "teks": "Tobat punya tiga rukun. Pertama, berhenti dari dosanya. Kedua, menyesal karena Allah, bukan karena tertimpa musibah. Ketiga, bertekad tidak mengulanginya selamanya. Kalau dosanya berkaitan dengan orang lain, ada syarat keempat: mengembalikan haknya, atau meminta kerelaannya.", "daftar": {"judul": "RUKUN TOBAT", "nomor": true, "baris": [["Berhenti", "", "pertama"], ["Menyesal", "karena Allah", "kedua"], ["Bertekad", "tidak mengulangi", "ketiga"], ["Hak orang lain", "dikembalikan", "keempat"]]}},
+   {"hlm": "19", "kutip": "إلهي عبدك الآبق رجع إلى بابك عبدك العاصي رجع إلى الصلح عبدك المذنب أتاك بالعذر فاعف عني بجودك وتقبل مني بفضلك وانظر إلي برحمتك", "teks": "Imam al-Ghazali mengajarkan doa ini ketika bertobat: Tuhanku, hamba-Mu yang lari telah kembali ke pintu-Mu. Hamba-Mu yang bermaksiat telah kembali berdamai. Hamba-Mu yang berdosa datang meminta maaf kepada-Mu. Maafkanlah aku dengan kemurahan-Mu, terimalah aku dengan karunia-Mu, dan pandanglah aku dengan rahmat-Mu."}
+  ]}
+ ],
+ "ringkasan": {"buka": "Jadi, ingat empat hal:", "isi": ["Laa ilaaha illallah artinya tidak ada yang berhak disembah selain Allah.", "Kalimat ini adalah kunci surga, kalimat tauhid, ikhlas, dan keselamatan.", "Lahirnya: bersuci, shalat, zakat, puasa, haji, dan jihad.", "Batinnya: tawakal, tafwidh, sabar, ridha, zuhud, dan tobat."]},
+ "catatan": [
+  "'Tiga puluh tujuh tempat di dalam Al-Qur'an' mengikuti kitab (hlm. 17); tidak dihitung ulang.",
+  "Kitab menyebut perang untuk menegakkan agama sebagai jihad kecil dan melawan nafsu sebagai jihad besar (hlm. 18). Video hanya membawakan penjelasan jihad besar.",
+  "Hadis burung dibacakan dengan lafal Sunan Ibnu Majah no. 4164; di kitab tanpa kata أنكم (لو توكلتم على الله). Riwayat at-Tirmidzi no. 2344 berbeda sedikit; beliau menilainya hasan sahih.",
+  "Dilewati karena derajatnya perlu dinilai ustadz: 'siapa mengucapkannya tiga kali sehari menjadi kafarat' (pentahqiq kitab tidak menemukannya di kitab hadis yang masyhur), riwayat Ka'ab al-Ahbar, 'rezekiku di bawah bayang-bayang tombakku', hadis 'siapa ingin menjadi orang paling mulia', dan riwayat dua rakaat orang alim yang zuhud.",
+  "Dilewati juga: pembahasan i'rab, tata cara tobat al-Ghazali yang lengkap (shalat empat rakaat dan seterusnya), doa Ibnu Abi, dan doa penghilang sedih (hlm. 20).",
+  "Kitab mensyaratkan kerelaan pemilik hak diminta secara rinci, tidak secara umum (تفصيلا لا إجمالا); rincian ini tidak disebut di video.",
+  "'Bukankah ada orang yang menyembah berhala...' dan 'Perhatikan, burung itu...' adalah kalimat penghubung susunan sendiri."
+ ]
+}

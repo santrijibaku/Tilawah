@@ -118,7 +118,7 @@ const Laut: React.FC = () => {
   );
 };
 
-const Latar: React.FC = () => (
+export const Latar: React.FC = () => (
   <AbsoluteFill>
     <svg width={1080} height={1920} viewBox="0 0 1080 1920">
       <Langit suasana="malam" />
