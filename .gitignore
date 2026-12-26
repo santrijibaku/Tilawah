@@ -3,3 +3,5 @@ __pycache__/
 hyperframes/*/assets/
 hyperframes/*/.hyperframes/
 hyperframes/*/renders/
+reel-serial/work-*/
+reel-serial/.*.hf-transaction-*/
