@@ -83,3 +83,10 @@ Catatan: UjiSinema (Uji E) tetap disimpan sebagai pembanding "terlalu banyak ger
 ## 6. Keputusan yang masih menunggu
 - Pilih tampilan mana (A, B, atau video lama) untuk kartu sabda Riyadus; bila dipilih, terapkan lewat cabang kerja dan hanya dengan izin.
 - Jangan pecah teks Arab per huruf.
+
+## 3f. Uji F2 dan F3 — UjiTenang2 / UjiTenang3 (26 Des)
+Umpan balik: zoom ekstrem masih bikin pusing; transisi tiru lampiran; bird's-eye kurang hidup; video **berkedip**; tokoh/objek/latar kurang detail ("hampir seperti 3D"); transisi harus menandakan dunia cerita berdasarkan kitab; bird's-eye jangan full atas.
+- **F2 (`uji-tenang-2.mp4`)**: zoom 1,2x, transisi sobekan kertas + titik halftone, bird's-eye top-down hidup. Hasil: BERKEDIP.
+- **Penyebab kedip**: tekstur kertas dibuat dengan filter SVG feTurbulence layar penuh yang kadang tidak ter-render -> kecerahan loncat 160<->195. **Solusi**: tekstur dibakar jadi PNG (`public/brand/kertas.png`, dibuat dengan numpy) dan dipasang lewat `<Img>` multiply. Uji kedip: rata-rata kecerahan per frame, tidak ada lonjakan balik.
+- **F3 (`uji-tenang-3.mp4`, `src/UjiTenang3.tsx`, `src/TokohDetail.tsx`)**: tokoh detail (volume gradien silinder, lipatan jubah, sabuk dengan ujung, leher, telinga, sorban berlapis, sandal, tangan berjari, lengan berlengan lebar, manset emas; tetap tanpa wajah); latar: lantai kotak-kotak berperspektif; bird's-eye MIRING (60->47 derajat) dengan bangunan kotak berdinding, lengkung, jendela, kubah berbayang, menara, palem, kambing, jamaah berjalan, air mancur; transisi **balik halaman kitab** (adegan jadi halaman berbingkai emas lalu dibalik dari kanan ke kiri, menyingkap adegan berikut).
+- **Pelajaran teknis**: (1) jangan pakai CSS 3D (perspective/rotateX) untuk tanah karena menimpa elemen lain; hitung proyeksi miring sendiri di SVG. (2) Render video yang memakai CSS 3D (balik halaman) harus `--concurrency=1 --image-format=png`; dengan concurrency 2 + JPEG, frame bagian balik halaman berpetak-petak (5x2).
