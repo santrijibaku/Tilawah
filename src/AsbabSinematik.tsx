@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, random, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {DaunDepan, Kamera, KameraKonteks, SinarMatahari} from './kamera';
+import {FILTER_HALUS, GradasiHangat, kemajuanSapu, Sapu, SAPU_AWAL} from './transisi';
 import shots089p3 from './data/sinematik/2-089-3.json';
 import shots097p2 from './data/sinematik/2-097-2.json';
 import shots097p3 from './data/sinematik/2-097-3.json';
@@ -167,17 +168,11 @@ const AsapEmas: React.FC<{durasi: number; kunci: string}> = ({durasi, kunci}) =>
   );
 };
 
-export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; children: React.ReactNode}> = ({latar, durasi, children}) => {
-  const f = useCurrentFrame();
-  // adegan dipecah jadi beberapa shot (+-5 detik): tiap shot punya sudut & gerak kamera sendiri
-  // adegan 'lukis_k_*' punya kamera cerita sendiri (zoom ke benda dsb.): satu shot, hanya goyang kamera tangan
-  const sendiri = (latar ?? '').startsWith('lukis_k_');
-  const nShot = sendiri ? 1 : Math.max(1, Math.round(durasi / 150));
-  const panjang = durasi / nShot;
-  const ke = Math.min(nShot - 1, Math.floor(f / panjang));
+// gerak kamera satu shot (ke) pada frame f; halus = aturan kit-3d (tanpa roll/tilt/hentakan, goyang tangan sangat kecil)
+const kameraShot = (latar: string | undefined, sendiri: boolean, ke: number, panjang: number, f: number, halus: boolean) => {
   const fs = f - ke * panjang;
   const r = random(`gerak-${latar}-${ke}`);
-  const t = interpolate(fs, [0, panjang], [0, 1], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
+  const t = interpolate(fs, [0, panjang], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
   // gerak kamera sinematik: zoom in, zoom out, crane dari atas / dari bawah, geser diagonal, putar pelan
   let s = 1.06, x = 0, y = 0, rx = 0, rz = 0;
   const jenis = (Math.floor(r * 7) + ke * 3) % 7; // shot berurutan selalu beda gerak
@@ -188,37 +183,73 @@ export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; childr
   else if (jenis === 4) { s = 1.05 + 0.07 * t; x = -34 + 68 * t; y = 24 - 40 * t; } // dorong diagonal
   else if (jenis === 5) { s = 1.12 - 0.06 * t; x = 34 - 68 * t; }           // tarik sambil geser
   else { s = 1.1 + 0.05 * t; rz = -1.2 + 2.4 * t; }                        // putar pelan + dorong
+  if (halus) { rx = 0; rz = 0; } // kit-3d: tanpa tilt & roll (bikin pusing); crane cukup naik/turun
   if (sendiri) { s = 1.0; x = 0; y = 0; rx = 0; rz = 0; }
-  x += 4 * Math.sin(f / 23); y += 3 * Math.sin(f / 31 + 1); // goyang kamera tangan
-  const masuk = interpolate(f, [0, LEBUR + 4], [1.05, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const g = halus ? 0.35 : 1; // goyang kamera tangan
+  x += g * 4 * Math.sin(f / 23); y += g * 3 * Math.sin(f / 31 + 1);
+  const masuk = halus ? 1 : interpolate(f, [0, LEBUR + 4], [1.05, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   // parallax 2.5D searah gerak kamera: bagian dekat & jauh bergeser berlawanan terhadap tokoh
   const u = 2 * t - 1;
   const px = sendiri ? 0.25 * Math.sin(f / 70) : jenis === 4 ? -u : jenis === 5 ? u : jenis === 6 ? 0.5 * u : 0.25 * Math.sin(f / 70);
   const py = sendiri ? 0.2 * Math.sin(f / 90) : jenis === 0 ? 0.8 * u : jenis === 1 ? -0.8 * u : jenis === 2 ? u : jenis === 3 ? -u : 0.3 * u;
   // fokus kamera: tiap shot mulai agak tajam lalu latar jauh pelan-pelan kabur (perhatian ke tokoh)
-  const kabur = interpolate(fs, [0, Math.min(panjang * 0.5, 75)], [ke === 0 ? 0.3 : 1.2, 2.4], {extrapolateRight: 'clamp'});
+  const kabur = interpolate(fs, [0, Math.min(panjang * 0.5, 75)], [ke === 0 ? 0.3 : 1.2, 2.4], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const kam: Kamera = {px, py, kabur, ke};
-  // bingkai tiap shot: lebar -> dekat tengah -> dekat kiri/kanan (sudut berbeda), dengan kilat lembut di potongan
+  // bingkai tiap shot: lebar -> dekat tengah -> dekat kiri/kanan (sudut berbeda)
   const BINGKAI: [number, string][] = [[1, '50% 60%'], [1.2, '50% 62%'], [1.16, '32% 62%'], [1.08, '50% 58%'], [1.16, '68% 62%']];
   const [dekat, pusat] = sendiri ? [1, '50% 50%'] : BINGKAI[ke % BINGKAI.length];
-  const kilat = ke > 0 ? interpolate(fs, [0, 6], [0.14, 0], {extrapolateRight: 'clamp'}) : 0;
+  return {kam, dekat, pusat, gaya: `perspective(1800px) translate(${x}px, ${y}px) rotateX(${rx}deg) rotate(${rz}deg) scale(${s * masuk})`, fs};
+};
+
+export const SentuhanSinematik: React.FC<{latar?: string; durasi: number; halus?: boolean; children: React.ReactNode}> = ({latar, durasi, halus = false, children}) => {
+  const f = useCurrentFrame();
+  // adegan dipecah jadi beberapa shot (+-5 detik): tiap shot punya sudut & gerak kamera sendiri
+  // adegan 'lukis_k_*' punya kamera cerita sendiri (zoom ke benda dsb.): satu shot, hanya goyang kamera tangan
+  const sendiri = (latar ?? '').startsWith('lukis_k_');
+  const nShot = sendiri ? 1 : Math.max(1, Math.round(durasi / 150));
+  const panjang = durasi / nShot;
+  const ke = Math.min(nShot - 1, Math.floor(f / panjang));
+  const lapis = (k: number) => {
+    const c = kameraShot(latar, sendiri, k, panjang, f, halus);
+    return (
+      <KameraKonteks.Provider value={c.kam}>
+        <AbsoluteFill style={{transformOrigin: c.pusat, transform: `scale(${c.dekat})`}}>
+          <AbsoluteFill style={{transform: c.gaya}}>{children}</AbsoluteFill>
+        </AbsoluteFill>
+      </KameraKonteks.Provider>
+    );
+  };
+  const cur = kameraShot(latar, sendiri, ke, panjang, f, halus);
+  // halus: pergantian shot di dalam adegan = sapuan cahaya emas (shot baru sudah ada di bawah)
+  let isi: React.ReactNode;
+  if (halus) {
+    const kb = Math.min(nShot - 1, Math.floor((f + SAPU_AWAL) / panjang)); // shot yang sedang/akan masuk
+    const batas = kb * panjang;
+    const p = kb > 0 ? kemajuanSapu(f, batas) : 1;
+    isi = p < 1 ? (
+      <>
+        {lapis(kb)}
+        <Sapu p={p}>{lapis(kb - 1)}</Sapu>
+      </>
+    ) : lapis(kb);
+  } else {
+    isi = lapis(ke);
+  }
+  const kilat = !halus && ke > 0 ? interpolate(cur.fs, [0, 6], [0.14, 0], {extrapolateRight: 'clamp'}) : 0;
   const tigaD = (latar ?? '').startsWith('lukis3d:');
   const luar = !tigaD && /pasar|kampung|pinggir|kebun|oasis|sumur|gang|warga|debat|datang|jalan|madinah_pagi|najran|halaman/.test(latar ?? '');
   const malam = /malam|bintang|kemah|atap/.test(latar ?? '');
   const acak = random(`daun-${latar}`);
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
-      <KameraKonteks.Provider value={kam}>
-        <AbsoluteFill style={{transformOrigin: pusat, transform: `scale(${dekat})`}}>
-          <AbsoluteFill style={{transform: `perspective(1800px) translate(${x}px, ${y}px) rotateX(${rx}deg) rotate(${rz}deg) scale(${s * masuk})`}}>{children}</AbsoluteFill>
-        </AbsoluteFill>
-      </KameraKonteks.Provider>
+      <AbsoluteFill style={{filter: halus ? FILTER_HALUS : undefined}}>{isi}</AbsoluteFill>
       {!malam && luar ? <SinarMatahari sisi={acak < 0.5 ? 'kiri' : 'kanan'} durasi={durasi} /> : null}
-      {luar && acak > 0.3 ? <DaunDepan kam={kam} sisi={acak < 0.65 ? 'kiri' : 'kanan'} durasi={durasi} /> : null}
+      {luar && acak > 0.3 ? <DaunDepan kam={cur.kam} sisi={acak < 0.65 ? 'kiri' : 'kanan'} durasi={durasi} /> : null}
       {kilat > 0 ? <AbsoluteFill style={{backgroundColor: '#FFF4DE', opacity: kilat}} /> : null}
       {tigaD ? <AsapEmas durasi={durasi} kunci={latar ?? ''} /> : null}
       <Bocor durasi={durasi} />
       {efekLatar(latar).map((e) => <Partikel key={e} jenis={e} durasi={durasi} />)}
+      {halus ? <GradasiHangat /> : null}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)'}} />
     </AbsoluteFill>
   );

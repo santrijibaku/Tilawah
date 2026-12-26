@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, Loop, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {FilterKedalaman, KameraKonteks} from './kamera';
+import {ModeHalus, SAPU, SAPU_AWAL} from './transisi';
 import infoMajelis from '../public/latar-ai/majelis/info.json';
 import infoBerbalik from '../public/latar-ai/berbalik/info.json';
 import infoShalat1 from '../public/latar-ai/shalat-1/info.json';
@@ -1724,8 +1725,12 @@ const Seri: React.FC<{daftar: string[]; durasi: number; redup?: boolean}> = ({da
   const ke = Math.min(nShot - 1, kam?.ke ?? Math.floor(f / panjang));
   const mulai = Math.round(ke * panjang);
   const lama = Math.round((ke + 1) * panjang) - mulai;
+  // mode halus: shot berikutnya sudah ada sebelum sapuan cahaya, shot lama bertahan sampai tersapu
+  const halus = React.useContext(ModeHalus);
+  const awal = halus ? Math.min(mulai, SAPU_AWAL + 2) : 0;
+  const sisa = halus ? SAPU + 2 : 0;
   return (
-    <Sequence key={ke} from={mulai} durationInFrames={lama + 1}>
+    <Sequence key={ke} from={mulai - awal} durationInFrames={lama + 1 + awal + sisa}>
       {latarLukis(daftar[ke % daftar.length], lama, redup)}
     </Sequence>
   );

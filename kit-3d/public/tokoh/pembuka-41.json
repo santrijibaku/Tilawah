@@ -1,0 +1,163 @@
+{
+ "sumber": "Suara: ElevenLabs eleven_v4 (peci krem: Fahri, peci rajut/pencerita: Maulana). Gerak bicara: HeyGen Avatar 6 dari tokoh-kiri.png & tokoh-kanan.png",
+ "klip": [
+  {
+   "file": "tokoh/bicara-kiri.mp4",
+   "lama": 4.6
+  },
+  {
+   "file": "tokoh/bicara-41.mp4",
+   "lama": 6.44
+  }
+ ],
+ "akhir": "tokoh/akhir-41.png",
+ "kata": [
+  {
+   "t": "Assalamu'alaikum,",
+   "m": 0.08,
+   "s": 1.12
+  },
+  {
+   "t": "sahabat",
+   "m": 1.2,
+   "s": 1.44
+  },
+  {
+   "t": "santri",
+   "m": 1.52,
+   "s": 1.76
+  },
+  {
+   "t": "langit!",
+   "m": 1.88,
+   "s": 2.24
+  },
+  {
+   "t": "Hari",
+   "m": 2.56,
+   "s": 2.8
+  },
+  {
+   "t": "ini",
+   "m": 3.0,
+   "s": 3.2
+  },
+  {
+   "t": "ada",
+   "m": 3.36,
+   "s": 3.52
+  },
+  {
+   "t": "kisah",
+   "m": 3.56,
+   "s": 3.76
+  },
+  {
+   "t": "apa,",
+   "m": 3.92,
+   "s": 4.2
+  },
+  {
+   "t": "nih?",
+   "m": 4.24,
+   "s": 4.6
+  },
+  {
+   "t": "Kisah",
+   "m": 4.67,
+   "s": 4.92
+  },
+  {
+   "t": "sahabat",
+   "m": 5.0,
+   "s": 5.4
+  },
+  {
+   "t": "yang",
+   "m": 5.48,
+   "s": 5.56
+  },
+  {
+   "t": "sakit",
+   "m": 5.64,
+   "s": 5.96
+  },
+  {
+   "t": "parah,",
+   "m": 6.04,
+   "s": 6.72
+  },
+  {
+   "t": "dan",
+   "m": 6.92,
+   "s": 7.08
+  },
+  {
+   "t": "ingin",
+   "m": 7.16,
+   "s": 7.32
+  },
+  {
+   "t": "menyedekahkan",
+   "m": 7.4,
+   "s": 8.04
+  },
+  {
+   "t": "hampir",
+   "m": 8.12,
+   "s": 8.6
+  },
+  {
+   "t": "semua",
+   "m": 8.68,
+   "s": 8.92
+  },
+  {
+   "t": "hartanya.",
+   "m": 9.04,
+   "s": 9.72
+  },
+  {
+   "t": "Simak",
+   "m": 9.96,
+   "s": 10.2
+  },
+  {
+   "t": "sampai",
+   "m": 10.28,
+   "s": 10.44
+  },
+  {
+   "t": "habis,",
+   "m": 10.52,
+   "s": 10.84
+  },
+  {
+   "t": "ya!",
+   "m": 10.92,
+   "s": 11.24
+  }
+ ],
+ "kalimat": [
+  [
+   0,
+   3
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   15,
+   20
+  ],
+  [
+   21,
+   24
+  ]
+ ]
+}
