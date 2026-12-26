@@ -85,3 +85,12 @@ Urutan yang disarankan: (a) Poly Haven untuk tekstur + HDRI, (b) model .glb dari
 - **4 proses terpisah, masing-masing `--concurrency=1` dan rentang `--frames` sendiri: 96 frame = 23 detik (±2,5x lebih cepat).** Hasil frame sama dengan render satu proses.
 - Pakai `scripts/render_bagi.sh` (bagi frame ke N proses, gabung tanpa geser waktu, lalu pasang audio).
 - Lebih cepat lagi (gratis): render di komputer pemilik yang punya kartu grafis (`npx remotion render ... --gl=angle`).
+
+## Teknik baru (uji v6–v9, cabang `riyadus-3d`)
+- **Lensa:** `Kanvas` memakai DepthOfField. Mode render bawaan 'c' (SMAA + kabur setengah resolusi) 37% lebih cepat dari mode lama 'a' dengan SSIM 0,99. Benda tipis (koin, kain) harus berjarak ≥ 5 mm dari permukaan di bawahnya, kalau tidak, benda itu "tenggelam" karena kedalaman efek lensa kurang teliti.
+- **Gerak:** kurva rekaman Mixamo (`src/gerak-mocap.json`, dari contoh resmi three.js) untuk jalan dan diam. Tiap tokoh punya irama sendiri. Berat badan pindah, napas mengangkat bahu, kepala menoleh, menunduk, dan memiring pelan (3–6°), keliman jubah tertinggal. Isyarat `isyaratKepala('angguk' | 'geleng', t)`.
+- **Kepala:** dipahat tanpa mata dan mulut. Kulit dari ribuan sapuan airbrush lembut, rambut dan jenggot dibuat helai demi helai. JANGAN memberi bayangan di daerah mata karena akan tampak seperti mata atau alis.
+- **Tabrakan:** `npx tsx scripts/cek_tabrakan.ts`. **Cari jalan otomatis:** `npx tsx scripts/cari_jalur.mts x1 z1 x2 z2 [lapang]` (Recast).
+- **Fisika:** `npx tsx scripts/fisika_koin.mts` (Rapier) membuat letak dinar alami → `src/koin-fisika.json`.
+- **Suara efek:** pemilik tidak mau (langkah, koin, kantong dihapus). Hanya narasi.
+- Cek kepala dari dekat: komposisi `UjiKepala`, skrip `scripts/foto_kepala.sh`.
