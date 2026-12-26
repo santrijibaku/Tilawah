@@ -95,7 +95,7 @@ Urutan yang disarankan: (a) Poly Haven untuk tekstur + HDRI, (b) model .glb dari
 - Cek kepala dari dekat: komposisi `UjiKepala`, skrip `scripts/foto_kepala.sh`.
 
 ## Aturan konsep: menghidupkan tokoh, benda, dan lingkungan (dari video referensi "jungle cabin", 26 Des 2026)
-Ambil TEKNIKNYA saja, bukan gambarnya. Setiap adegan baru diperiksa dengan daftar 11 lapis ini, dari yang paling murah:
+**Teknik lama di atas TIDAK dihilangkan**; daftar ini tambahan untuk memperkaya, dan terus ditambah setiap ada teknik baru yang terbukti (pesan pemilik 26 Des 2026). Ambil TEKNIKNYA saja, bukan gambarnya. Setiap adegan baru diperiksa dengan daftar 11 lapis ini, dari yang paling murah:
 1. **Permukaan bertekstur, bukan datar** (displacement/normal): tebing, dinding bata, batu, tanah diberi tekstur foto Poly Haven (`BahanPH`) + tonjolan. Tidak ada bidang polos satu warna yang luas.
 2. **Bentuk bercabang alami** (pohon fraktal): pohon/semak/pelepah tumbuh bercabang dan tidak sama satu dengan yang lain (pakai `seed`).
 3. **Daun dan kain tipis dari kartu ber-alpha** (alpha masking): pakis, rumput, sulur, pelepah atap, tirai kain = bidang ber-tekstur alpha (`alphaTest`), banyak, berlapis, bergoyang pelan.
