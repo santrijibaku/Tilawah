@@ -1650,6 +1650,7 @@ const AdeganKerjaSumur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: 
 const PULANG = {x0: -110, skala: 0.46, mulai: 0.06, selesai: 0.56};
 const AdeganPulangRumah: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
   const f = useCurrentFrame();
+  const halus = React.useContext(ModeHalus);
   const mulai = Math.round(d * PULANG.mulai), selesai = Math.round(d * PULANG.selesai) - mulai;
   const xh = xHentiPejalan(JALAN, PULANG.x0, PULANG.skala, selesai);
   const tiba = mulai + selesai + 4;
@@ -1659,10 +1660,24 @@ const AdeganPulangRumah: React.FC<{durasi: number; redup?: boolean}> = ({durasi:
       <Cahaya x={720} y={900} r={280} warna="#FFC070" kuat={0.55 + 0.08 * Math.sin(f / 5)} />
       <Cahaya x={360} y={560} r={420} warna="#FFB070" kuat={0.4} />
       <Peran babak={[{g: {l: ISTRI, i: 0}, dari: Math.round(d * 0.66), x: 735, y: 1072, s: 0.42, cermin: true}]} />
-      <div style={{position: 'absolute', inset: 0, opacity: interpolate(f, [tiba + 6, tiba + 14], [1, 0], klem)}}>
-        <Pejalan l={JALAN} x0={PULANG.x0} y={1250} skala={PULANG.skala} mulai={mulai} selesai={selesai} warna={WARNA_PAKAIAN[1]} />
-      </div>
-      <Peran babak={[{g: {l: RUMAH, i: 0}, dari: tiba, x: xh, y: 1250, s: sR, cermin: true, jangkar: 'kepala', bicara: true}]} pudar={12} />
+      {/* Mode halus: tokoh yang SAMA (lembar kerja/rumah: baju pendek, ikat pinggang coklat) berjalan pulang sambil menyeka
+          keringat, lalu berhenti & bertanya. Dulu memakai lembar jalan umum (jubah panjang + selendang) -> tampak berganti orang. */}
+      {halus ? (
+        <Peran
+          babak={[
+            {g: {l: KERJA, i: 4}, dari: mulai, x: PULANG.x0 + 40, y: 1250, s: sR, jangkar: 'kepala', ke: [xh, 1250, sR], sampai: tiba, langkah: true},
+            {g: {l: RUMAH, i: 0}, dari: tiba, x: xh, y: 1250, s: sR, cermin: true, jangkar: 'kepala', bicara: true},
+          ]}
+          pudar={10}
+        />
+      ) : (
+        <>
+          <div style={{position: 'absolute', inset: 0, opacity: interpolate(f, [tiba + 6, tiba + 14], [1, 0], klem)}}>
+            <Pejalan l={JALAN} x0={PULANG.x0} y={1250} skala={PULANG.skala} mulai={mulai} selesai={selesai} warna={WARNA_PAKAIAN[1]} />
+          </div>
+          <Peran babak={[{g: {l: RUMAH, i: 0}, dari: tiba, x: xh, y: 1250, s: sR, cermin: true, jangkar: 'kepala', bicara: true}]} pudar={12} />
+        </>
+      )}
       <Butiran jumlah={14} atas={500} bawah={1250} warna="#FFD9A0" />
     </Panggung>
   );
