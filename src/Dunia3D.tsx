@@ -137,13 +137,14 @@ const ik = (S: THREE.Vector3, T: THREE.Vector3, l1: number, l2: number, hint: TH
 /* ------------------------------------------------------------------ jubah (kain) */
 
 const PROFIL: [number, number][] = [
-  [0.32, 0.04],
-  [0.305, 0.18],
-  [0.28, 0.4],
-  [0.245, 0.64],
+  [0.298, 0.04],
+  [0.286, 0.18],
+  [0.266, 0.4],
+  [0.24, 0.64],
   [0.21, 0.9],
-  [0.185, 1.06],
-  [0.19, 1.2],
+  [0.186, 1.03],
+  [0.199, 1.1],
+  [0.192, 1.2],
   [0.215, 1.33],
   [0.225, 1.41],
   [0.17, 1.46],
@@ -165,17 +166,28 @@ const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: numb
     x *= 1 + 0.05 * sm(y, 1.2, 1.4);
     const w = Math.pow(Math.max(0, 1 - y / 0.75), 1.4);
     const sisi = Math.max(-1, Math.min(1, x / 0.11));
-    z += sisi * stride * Math.sin(fase) * w * 0.85;
+    // kaki mendorong kain, keliman menyusul belakangan (lag makin besar ke bawah) dan terdorong ke belakang
+    z += sisi * stride * Math.sin(fase - 0.9 * w) * w * 0.85 - 0.028 * jalan * w;
     y += Math.abs(sisi) * Math.max(0, Math.cos(fase + (sisi > 0 ? 0 : Math.PI))) * 0.02 * jalan * w;
     z += 0.012 * Math.sin(Math.atan2(x, z) * 3 + f * 0.13) * w;
     // lipatan kain: makin dalam ke arah keliman, mengerut di sabuk, halus di dada
     const th = Math.atan2(z, x);
-    const dalamLipat = y < 1.02 ? 0.045 * Math.pow(Math.max(0, 1 - y / 1.02), 0.6) + 0.004 : 0.006 * sm(y, 1.08, 1.2) * (1 - sm(y, 1.36, 1.44));
-    const lipat = 1 + dalamLipat * (0.6 * Math.sin(7 * th + 0.5 + jalan * Math.sin(fase) * 0.3) + 0.4 * Math.sin(13 * th + 1.3));
+    // lipatan menggantung dari sabuk: lekuk tajam (bukan gelombang halus), dan mengumpul rapat tepat di bawah sabuk
+    const bawahSabuk = Math.max(0, 1 - y / 1.02);
+    const dalamLipat = y < 1.02 ? 0.05 * Math.pow(bawahSabuk, 0.5) + 0.004 : 0.006 * sm(y, 1.08, 1.2) * (1 - sm(y, 1.36, 1.44));
+    const F = 0.5 * Math.sin(6 * th + 0.5 + jalan * Math.sin(fase) * 0.3) + 0.3 * Math.sin(11 * th + 1.3 + 0.4 * bawahSabuk) + 0.2 * Math.sin(17 * th + 2.1);
+    const tajam = Math.sign(F) * Math.pow(Math.abs(F), 0.65);
+    const kerut = 0.014 * sm(y, 0.82, 0.98) * (1 - sm(y, 0.99, 1.03)) * Math.sin(23 * th + 0.8);
+    const gelembung = 0.01 * sm(y, 1.03, 1.08) * (1 - sm(y, 1.08, 1.18)) * (0.6 + 0.4 * Math.sin(5 * th));
+    const lipat = 1 + dalamLipat * tajam + kerut + gelembung;
     x *= lipat;
     z *= lipat;
-    if (y < 0.07) y += 0.01 * Math.sin(9 * th + 0.7) * (1 - y / 0.07);
-    x += 0.008 * Math.sin(f * 0.07 + y * 4) * w;
+    // keliman tidak rata, mengikuti lipatan
+    if (y < 0.1) y += (0.012 * Math.sin(5 * th + 1) + 0.006 * Math.sin(11 * th + 0.3) + 0.008 * tajam) * (1 - y / 0.1);
+    // angin: gelombang merambat dari sabuk ke bawah (fase tertinggal makin ke bawah), kain bawah paling bebas
+    const bebas = Math.pow(bawahSabuk, 1.2);
+    x += (0.011 * Math.sin(f * 0.07 - bawahSabuk * 4.5) + 0.004 * Math.sin(f * 0.17 - bawahSabuk * 7 + th * 2)) * bebas;
+    z += 0.006 * Math.sin(f * 0.05 - bawahSabuk * 3.5 + 1.3) * bebas;
     // keliman tertinggal saat berat badan pindah (kain punya berat, tidak kaku ikut badan)
     x += ayun * w;
     pos.setXYZ(i, x, y, z * (1 + tebal));
@@ -600,7 +612,7 @@ export const Manusia: React.FC<{
   const gJubah = useMemo(() => buatJubah(0, Math.PI * 2, 0, fase, jalan, fo, 0, PROFIL, ayunKain), [fase, jalan, fo, ayunKain]);
   const gDepan = useMemo(() => buatJubah(-0.2, 0.4, 0.006, fase, jalan, fo, 0, PROFIL, ayunKain), [fase, jalan, fo, ayunKain]);
   // lis emas keliman: pita tipis yang ikut berubah bentuk bersama jubah (tidak melayang)
-  const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, fo, 0, [[0.3235, 0.045], [0.3215, 0.075]], ayunKain), [fase, jalan, fo, ayunKain]);
+  const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, fo, 0, [[0.3015, 0.045], [0.2995, 0.075]], ayunKain), [fase, jalan, fo, ayunKain]);
   const gLapis = useMemo(() => {
     if (baju === 'bisht')
       return [
@@ -624,7 +636,7 @@ export const Manusia: React.FC<{
     const dir = S.W.clone().sub(S.E).normalize();
     const q = new THREE.Quaternion().setFromUnitVectors(UP, dir);
     return (
-      <group position={S.W} quaternion={q} scale={wajah ? 1.3 : 1}>
+      <group userData={{bagian: 'tangan'}} position={S.W} quaternion={q} scale={wajah ? 1.3 : 1}>
         {/* manset */}
         <mesh position={[0, 0.0, 0]} castShadow>
           <cylinderGeometry args={[0.052, 0.062, 0.045, 18]} />
@@ -653,9 +665,10 @@ export const Manusia: React.FC<{
     );
   };
 
+  const berkain = wajah && (tutupK === 'syimagh' || tutupK === 'ghutra' || tutupK === 'helm');
   const lengannya = (S: {S: THREE.Vector3; E: THREE.Vector3; W: THREE.Vector3}, sisi: number) => (
     <group>
-      <LenganKain a={S.S} b={S.E} r1={0.064 * (wajah ? 1.22 : 1)} r2={0.058 * (wajah ? 1.22 : 1)} atas bahan={kainGamisDS} />
+      <LenganKain a={S.S} b={S.E} r1={0.064 * (wajah ? (berkain ? 0.85 : 1.22) : 1)} r2={0.058 * (wajah ? 1.22 : 1)} atas bahan={kainGamisDS} />
       <LenganKain a={S.E} b={S.W} r1={0.058 * (wajah ? 1.22 : 1)} r2={0.074 * (wajah ? 1.22 : 1)} atas={false} bahan={kainGamisDS} />
       {hand(S, sisi)}
     </group>
@@ -663,7 +676,7 @@ export const Manusia: React.FC<{
 
   const kepalaY = 1.5;
   return (
-    <group position={[x, tinggi, z]} rotation={[0, rotY, 0]} scale={[skala * lb, skala, skala * (0.5 + 0.5 * lb)]}>
+    <group userData={{tokoh: `${gamis}${dalam}${baju}`}} position={[x, tinggi, z]} rotation={[0, rotY, 0]} scale={[skala * lb, skala, skala * (0.5 + 0.5 * lb)]}>
       <BayangKontak r={0.55} />
       {/* kaki / sandal */}
       {[kk, kr].map((k, i) => (
@@ -717,7 +730,7 @@ export const Manusia: React.FC<{
             </mesh>
             {/* pelindung bahu kulit */}
             {[-1, 1].map((sd) => (
-              <mesh key={sd} position={[sd * 0.2, 1.39, 0]} rotation={[0, 0, sd * -0.35]} scale={[1.15, 0.6, 1.0]} castShadow>
+              <mesh key={sd} visible={tutupK !== 'helm'} position={[sd * 0.2, 1.39, 0]} rotation={[0, 0, sd * -0.35]} scale={[1.15, 0.6, 1.0]} castShadow>
                 <sphereGeometry args={[0.078, 18, 12, 0, Math.PI * 2, 0, Math.PI * 0.6]} />
                 <meshStandardMaterial color="#5A3A22" roughness={0.65} />
               </mesh>
@@ -768,7 +781,7 @@ export const Manusia: React.FC<{
         )}
         {/* bahu */}
         {[-1, 1].map((s) => (
-          <mesh key={s} position={[s * 0.185, 1.385, 0]} scale={[1, 0.7, 0.9]} castShadow>
+          <mesh key={s} visible={!berkain} position={[s * 0.185, 1.385, 0]} scale={[1, 0.7, 0.9]} castShadow>
             <sphereGeometry args={[0.068, 16, 12]} />
             {kainGamis}
           </mesh>
@@ -791,7 +804,7 @@ export const Manusia: React.FC<{
           <torusGeometry args={[0.095, 0.012, 8, 28]} />
           <meshStandardMaterial color="#C9A24A" metalness={0.5} roughness={0.35} />
         </mesh>
-        <group position={[0, kepalaY + 0.03, 0]} rotation={[tunduk + kepalaRek.tunduk + kepalaHidup.tunduk, toleh + kepalaRek.toleh + kepalaHidup.toleh, kepalaHidup.miring]}>
+        <group userData={{bagian: 'kepala'}} position={[0, kepalaY + 0.03, 0]} rotation={[tunduk + kepalaRek.tunduk + kepalaHidup.tunduk, toleh + kepalaRek.toleh + kepalaHidup.toleh, kepalaHidup.miring]}>
           <group position={[0, wajah ? 0.15 : 0.1, 0.01]} scale={wajah ? [1.5 / lb, 1.5, 1.5 / (0.5 + 0.5 * lb)] : 1}>
             {wajah ? <KepalaKartun f={f} fase={fase} jalan={jalan} v={V} tutup={tutupK} /> : <>
             <mesh geometry={getKepala()} castShadow receiveShadow>

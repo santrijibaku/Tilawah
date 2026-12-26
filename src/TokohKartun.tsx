@@ -266,11 +266,11 @@ const getLis = () => {
 /* ---------------- syimagh: tirai kain dengan bukaan muka ---------------- */
 const BUKA = 0.74; // setengah lebar bukaan muka (radian dari depan)
 const Y_ATAS = 0.048; // tepi atas tirai (di bawah tutup kepala)
-const Y_BAWAH = -0.33; // ujung kain di bahu
+const Y_BAWAH = -0.27; // ujung kain di bahu
 const jariTirai = (v: number, phi: number) => {
   // v 0 = atas, 1 = bawah. Mengikuti pipi lalu melebar ke bahu; bagian belakang sedikit lebih jauh
   const belakang = 0.5 - 0.5 * Math.cos(phi);
-  return 0.116 + 0.004 * belakang + 0.008 * ss(0.25, 0.55, v) + 0.035 * Math.pow(ss(0.5, 1, v), 1.4);
+  return 0.116 + 0.004 * belakang + 0.008 * ss(0.25, 0.55, v) + (0.07 + 0.03 * Math.pow(Math.sin(phi), 2) + 0.012 * belakang) * Math.pow(ss(0.25, 1, v), 1.25);
 };
 let _tirai: THREE.BufferGeometry | null = null;
 const getTirai = () => {
@@ -284,7 +284,7 @@ const getTirai = () => {
       for (let i = 0; i <= NU; i++) {
         const u = i / NU;
         const phi = BUKA + u * (Math.PI * 2 - 2 * BUKA);
-        const r = jariTirai(v, phi);
+        const r = jariTirai(v, phi) + 0.007 * Math.pow(v, 1.4) * Math.sign(Math.sin(phi * 9 + 0.6)) * Math.pow(Math.abs(Math.sin(phi * 9 + 0.6)), 0.7);
         // lipatan lembut memanjang di kain yang jatuh
         const lipat = 0.003 * Math.sin(phi * 9) * ss(0.4, 1, v);
         const y = Y_ATAS + (Y_BAWAH - Y_ATAS) * v;
@@ -335,7 +335,7 @@ export const SyimaghKartun: React.FC<{f: number; jalan: number; putih?: boolean;
   if (!_kainTirai) _kainTirai = kainRepeat(9, 3);
   const ayun = Math.sin(f / 23) * 0.012 + jalan * 0.02;
   return (
-    <group>
+    <group userData={{cek: 'penutup'}}>
       {/* tutup kepala */}
       {zirah && (
         <group>
@@ -359,7 +359,7 @@ export const SyimaghKartun: React.FC<{f: number; jalan: number; putih?: boolean;
         <meshStandardMaterial map={putih ? null : _kainCap} color={putih ? '#F4F2EC' : '#FFFFFF'} roughness={0.85} side={THREE.DoubleSide} />
       </mesh>
       {/* tirai: sisi muka, belakang, jatuh ke bahu */}
-      <group rotation={[ayun, 0, 0]}>
+      <group rotation={[ayun, 0, 0]} scale={zirah ? [1.1, 1, 1.12] : 1}>
         <mesh geometry={getTirai()} castShadow>
           {zirah ? (
             <meshStandardMaterial map={getZirah()} bumpMap={getZirah()} bumpScale={2} color="#D8DCE0" metalness={0.75} roughness={0.42} side={THREE.DoubleSide} />
@@ -459,6 +459,12 @@ const getMulut = () => {
       pts.push(new THREE.Vector3(t * L, bawah(t) - 0.0018, 0.0045 - 0.004 * t * t));
     }
     const bibir = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.0032, 8, false);
+    // lengkungkan mengikuti muka (tanpa ini ujung mulut menonjol saat dilihat dari samping)
+    for (const g of [dalam, gigi, bibir]) {
+      const p = g.attributes.position;
+      for (let i = 0; i < p.count; i++) p.setZ(i, p.getZ(i) - 16 * p.getX(i) * p.getX(i));
+      g.computeVertexNormals();
+    }
     _mulut = {dalam, gigi, bibir};
   }
   return _mulut;
@@ -481,7 +487,7 @@ const Mulut: React.FC<{v: Varian}> = ({v}) => {
       </group>
     );
   return (
-    <group position={[0, -0.056, 0.089]} rotation={[-0.32, 0, 0]}>
+    <group position={[0, -0.056, 0.084]} rotation={[-0.32, 0, 0]}>
       <mesh geometry={m.dalam}>
         <meshStandardMaterial color="#4A1712" roughness={0.6} />
       </mesh>

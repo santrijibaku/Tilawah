@@ -1,4 +1,5 @@
-import {Sapu, Tangga3D, TembokRendah3D, Kisi3D, Sebar, Debu, BerkasCahaya} from './Detail3D';
+import {CekTembus} from './CekTembus';
+import {Sapu, Tangga3D, TembokRendah3D, Kisi3D, Sebar, PasirTerbang, BerkasCahaya} from './Detail3D';
 import {AirMancur3D, Bangku3D, Guci3D, Kambing3D, Kantong3D, Keranjang3D, Lentera3D, Palem3D, Tenda3D} from './Objek3D';
 import {useHDRI, usePramuatPH} from './PolyHaven';
 import React, {useLayoutEffect, useMemo} from 'react';
@@ -263,7 +264,7 @@ export const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: nu
       <Tenda3D p={[-2.0, 2.5, -8.8]} w={4} d={2.4} f={f} />
       <Sebar n={60} x={[-12, 10]} z={[-9, 6]} seed={5} jenis="batu" />
       <Sebar n={45} x={[-12, 10]} z={[-9, 6]} seed={8} jenis="rumput" />
-      <Debu f={f} pusat={[-1, 0.2, -1]} sebar={[14, 4, 10]} />
+      <PasirTerbang f={f} pusat={[-1, 0, -1]} sebar={[14, 0.5, 10]} />
       <BerkasCahaya p={[3, 4, -2]} rot={[0.1, -0.5, 0.45]} w={3} h={9} opa={0.14} />
       <BerkasCahaya p={[-2, 4, -4]} rot={[0.1, -0.5, 0.45]} w={2.2} h={9} opa={0.1} />
 
@@ -293,6 +294,7 @@ export const Kanvas: React.FC<{children: React.ReactNode; pos: V3; look: V3; fov
     <ThreeCanvas width={1080} height={1920} shadows="soft" camera={{position: pos, fov, near: 0.1, far: 300}} gl={{antialias: MODE === 'a'}}>
       <Cam pos={pos} look={look} fov={fov} tangan={tangan} />
       {children}
+      <CekTembus />
       {blur > 0 && (
         <EffectComposer multisampling={MODE === 'a' ? 4 : 0}>
           <DepthOfField worldFocusDistance={jarak} worldFocusRange={Math.max(1.2, jarak * 0.35)} bokehScale={blur} resolutionScale={MODE === 'a' ? 1 : 0.5} />
@@ -355,7 +357,7 @@ export const Interior: React.FC = () => {
       <hemisphereLight args={['#9A8268', '#4A3220', 1.3]} />
       <directionalLight position={[3, 5, 8]} intensity={0.9} color="#FFD9A0" />
       <Ruang3D f={g} />
-      <Debu f={g} pusat={[0, 0.1, 0]} sebar={[6, 3, 4]} n={70} />
+      <PasirTerbang f={g} pusat={[0, 0, 0]} sebar={[6, 0.5, 4]} n={90} />
       <BerkasCahaya p={[2.2, 2.2, -1.5]} rot={[0, 0.3, 0.6]} w={1.6} h={5} opa={0.16} />
       <Guci3D p={[-2.1, 0, -0.6]} s={1.3} />
       <Keranjang3D p={[2.4, 0, -0.4]} isi={false} />

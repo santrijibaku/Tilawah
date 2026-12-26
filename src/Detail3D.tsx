@@ -767,3 +767,58 @@ export const getLilit = () => {
   _lilit.repeat.set(2, 1);
   return _lilit;
 };
+
+// Pasir terbang: butiran halus berwarna pasir, rendah dekat tanah, tertiup ke samping (pengganti "debu" bulat yang mirip salju)
+export const PasirTerbang: React.FC<{f: number; pusat: V3; sebar: V3; n?: number; warna?: string; angin?: number}> = ({f, pusat, sebar, n = 160, warna = '#D9B98A', angin = 0.05}) => {
+  const ref = useRef<THREE.InstancedMesh>(null!);
+  const dasar = useMemo(() => {
+    const r = rng(91);
+    return Array.from({length: n}, () => ({x: r(), y: Math.pow(r(), 2.2), z: r(), v: 0.6 + r() * 0.8, ph: r() * 6.28, s: 0.5 + r()}));
+  }, [n]);
+  useLayoutEffect(() => {
+    const o = new THREE.Object3D();
+    dasar.forEach((d, i) => {
+      const x = (((d.x + (f * angin * d.v) / sebar[0]) % 1) + 1) % 1;
+      // hembusan: naik turun kecil, sesekali meloncat dari permukaan
+      const loncat = Math.max(0, Math.sin(f * 0.09 * d.v + d.ph)) * 0.08;
+      o.position.set(pusat[0] + (x - 0.5) * sebar[0], pusat[1] + d.y * sebar[1] + loncat, pusat[2] + (d.z - 0.5) * sebar[2] + Math.sin(f * 0.02 + d.ph) * 0.15);
+      o.rotation.set(0, 0, 0.12 * Math.sin(f * 0.07 + d.ph));
+      o.scale.set(0.035 * d.s * (0.6 + 0.8 * d.v), 0.0035 * d.s, 0.0035 * d.s);
+      o.updateMatrix();
+      ref.current.setMatrixAt(i, o.matrix);
+    });
+    ref.current.instanceMatrix.needsUpdate = true;
+  });
+  return (
+    <instancedMesh ref={ref} args={[undefined, undefined, n]} frustumCulled={false}>
+      <boxGeometry args={[1, 1, 1]} />
+      <meshBasicMaterial color={warna} transparent opacity={0.4} depthWrite={false} />
+    </instancedMesh>
+  );
+};
+
+// Bara api: percikan kecil jingga naik dari api, meliuk, lalu padam
+export const BaraApi: React.FC<{f: number; p: V3; n?: number}> = ({f, p, n = 28}) => {
+  const ref = useRef<THREE.InstancedMesh>(null!);
+  const dasar = useMemo(() => {
+    const r = rng(55);
+    return Array.from({length: n}, () => ({t0: r(), v: 0.7 + r() * 0.6, ph: r() * 6.28, rx: (r() - 0.5) * 0.25, rz: (r() - 0.5) * 0.25}));
+  }, [n]);
+  useLayoutEffect(() => {
+    const o = new THREE.Object3D();
+    dasar.forEach((d, i) => {
+      const t = (d.t0 + (f / 70) * d.v) % 1;
+      o.position.set(p[0] + d.rx + Math.sin(t * 9 + d.ph) * 0.08 * t, p[1] + 0.2 + t * 1.6, p[2] + d.rz + Math.cos(t * 7 + d.ph) * 0.08 * t);
+      o.scale.setScalar(0.012 * (1 - t) + 0.002);
+      o.updateMatrix();
+      ref.current.setMatrixAt(i, o.matrix);
+    });
+    ref.current.instanceMatrix.needsUpdate = true;
+  });
+  return (
+    <instancedMesh ref={ref} args={[undefined, undefined, n]} frustumCulled={false}>
+      <sphereGeometry args={[1, 6, 6]} />
+      <meshBasicMaterial color="#FFA04A" transparent opacity={0.9} depthWrite={false} toneMapped={false} />
+    </instancedMesh>
+  );
+};

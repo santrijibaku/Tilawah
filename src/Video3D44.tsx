@@ -1,10 +1,13 @@
 import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
-import {BerkasCahaya, Debu, Pendar, Sebar} from './Detail3D';
-import {Lentera3D, NamaNur3D, Palem3D, SosokNur3D} from './Objek3D';
+import {BaraApi, BerkasCahaya, PasirTerbang, Pendar, Sebar} from './Detail3D';
+import {BukitPasir, TanahGurun, tinggiGurun} from './Terrain3D';
+import {Langit3D} from './Langit3D';
+import {ApiUnggun3D, JejakKaki, KemahBadui3D, Pelana3D, Sumur3D, Unta3D} from './Perkemahan3D';
+import {Guci3D, Kambing3D, Lentera3D, NamaNur3D, Palem3D, SosokNur3D} from './Objek3D';
 import {usePramuatPH} from './PolyHaven';
 import {HadistShorts} from './HadistShorts';
-import {Lantai, Manusia, V3, ease, isyaratKepala, mix, mixV, sm} from './Dunia3D';
+import {Manusia, V3, ease, isyaratKepala, mix, mixV, sm} from './Dunia3D';
 import type {Tutup} from './TokohKartun';
 import type {Baju} from './Dunia3D';
 import {DuniaLuar, Kanvas, SapuL, STEP, buatJalur, gerak, lw} from './Uji3D';
@@ -26,15 +29,16 @@ const kamera = (k: Kam, f: number, lama: number): {pos: V3; look: V3; fov: numbe
 const PINGGANG: V3 = [0.235, 0.97, 0.1];
 const MIRING = 1.02; // ujung sarung condong ke belakang
 // titik genggam di gagang (untuk tangan kanan), dalam koordinat badan
-const GENGGAM: V3 = [PINGGANG[0], PINGGANG[1] + 0.075 * Math.cos(MIRING), PINGGANG[2] + 0.075 * Math.sin(MIRING)];
+// dx: pedang digeser keluar bila memakai zirah, supaya sarung tidak tenggelam di dalam baju perang
+const genggam = (dx: number): V3 => [PINGGANG[0] + dx, PINGGANG[1] + 0.075 * Math.cos(MIRING), PINGGANG[2] + 0.075 * Math.sin(MIRING)];
 
-const Pedang3D: React.FC<{x: number; z: number; rot: number}> = ({x, z, rot}) => {
+const Pedang3D: React.FC<{x: number; z: number; rot: number; dx?: number}> = ({x, z, rot, dx = 0}) => {
   const kulit = <meshStandardMaterial color="#3A2416" roughness={0.62} />;
   const emas = <meshStandardMaterial color="#B98F45" metalness={0.85} roughness={0.32} />;
   const besi = <meshStandardMaterial color="#5B534C" metalness={0.8} roughness={0.4} />;
   return (
-    <group position={[x, 0, z]} rotation={[0, rot, 0]}>
-      <group position={PINGGANG}>
+    <group userData={{cek: 'pedang'}} position={[x, 0, z]} rotation={[0, rot, 0]}>
+      <group position={[PINGGANG[0] + dx, PINGGANG[1], PINGGANG[2]]}>
         <group rotation={[0, 0, 0.1]}>
           <group rotation={[MIRING, 0, 0]}>
             {/* sarung kulit */}
@@ -88,29 +92,47 @@ const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; children?: Rea
       <fog attach="fog" args={[L.bg, kabut[0], kabut[1]]} />
       <hemisphereLight args={[L.atas, L.bawah, L.hemi]} />
       <directionalLight position={L.matP} intensity={L.matI} color={L.mat} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-9} shadow-camera-right={9} shadow-camera-top={9} shadow-camera-bottom={-9} shadow-camera-near={1} shadow-camera-far={60} shadow-bias={-0.0004} />
-      <Lantai ukuran={120} />
+      <Langit3D f={f} waktu={waktu} />
+      <TanahGurun warna={waktu === 'malam' ? '#8E8270' : '#E7C995'} />
       {/* bukit pasir di kejauhan */}
-      {[[-14, -26, 9, 2.2], [3, -30, 12, 2.8], [18, -24, 8, 1.8], [-24, -14, 7, 1.6], [24, -10, 8, 2]].map(([x, z, r, h], i) => (
-        <mesh key={i} position={[x, 0, z]} scale={[r, h, r * 0.7]} receiveShadow>
-          <sphereGeometry args={[1, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2]} />
-          <meshStandardMaterial color={waktu === 'malam' ? '#5D5345' : '#D9B27E'} roughness={1} />
-        </mesh>
+      {([[-14, -26, 9, 2.6, 0.2], [3, -32, 13, 3.4, -0.1], [18, -24, 8, 2.2, 0.4], [-25, -13, 7, 1.9, 0.9], [25, -10, 8, 2.3, -0.8]] as const).map(([x, z, r, h, rt], i) => (
+        <BukitPasir key={i} p={[x, 0, z]} lebar={r} tinggi={h} rot={rt} warna={waktu === 'malam' ? '#7C705E' : '#E2BE85'} />
       ))}
       <Palem3D p={[-6.5, 0, -7]} f={f} seed={1} s={1.15} />
       <Palem3D p={[7.5, 0, -8.5]} f={f} seed={2} s={1.25} />
       <Palem3D p={[-9, 0, 3]} f={f} seed={3} s={1.05} />
-      <Sebar n={70} x={[-14, 14]} z={[-14, 8]} seed={11} jenis="batu" />
+      {/* suasana perkemahan: kemah, unta, sumur, kambing, barang bawaan, jejak kaki */}
+      <KemahBadui3D p={[-7.5, 0, -9]} rotY={0.3} f={f} />
+      <KemahBadui3D p={[7.5, 0, -12.5]} rotY={-0.4} w={5} f={f} />
+      <KemahBadui3D p={[12.5, 0, -3]} rotY={-1.25} w={3.6} f={f} />
+      <Unta3D p={[-4.8, 0, -6.6]} rotY={0.9} f={f} />
+      <Unta3D p={[9.2, 0, -6.2]} rotY={-2.2} f={f} warna="#A87C4E" seed={2} />
+      <Unta3D p={[-10.5, 0, -1.5]} rotY={2.4} f={f} warna="#C29766" seed={3} />
+      <Sumur3D p={[4.8, 0, -6.2]} f={f} />
+      <Kambing3D p={[-8.6, tinggiGurun(-8.6, -5.4), -5.4]} rotY={0.5} f={f} seed={1} />
+      <Kambing3D p={[-9.4, tinggiGurun(-9.4, -6.3), -6.3]} rotY={-0.7} f={f + 40} warna="#3A3430" seed={2} />
+      <Guci3D p={[-6.1, tinggiGurun(-6.1, -7.4), -7.4]} s={1.1} />
+      <Guci3D p={[-5.8, tinggiGurun(-5.8, -7.75), -7.75]} s={0.8} warna="#B9774A" />
+      <Guci3D p={[5.7, tinggiGurun(5.7, -5.7), -5.7]} s={0.9} />
+      <Pelana3D p={[-3.7, 0, -4.7]} rotY={0.6} />
+      <Pelana3D p={[8.0, 0, -9.3]} rotY={-0.9} />
+      <JejakKaki dari={[-6.5, 4.5]} ke={[-1.3, 0.5]} n={16} />
+      <JejakKaki dari={[6.2, 4.0]} ke={[1.5, 0.4]} n={14} />
+      <JejakKaki dari={[4.4, -5.4]} ke={[1.0, -2.2]} n={9} />
+      {waktu === 'malam' && <ApiUnggun3D p={[-1.6, 0, -3.6]} f={f} />}
+      <Sebar n={110} x={[-16, 16]} z={[-16, 9]} seed={11} jenis="batu" />
       <Sebar n={40} x={[-14, 14]} z={[-14, 8]} seed={12} jenis="rumput" />
       {waktu === 'malam' ? (
         <>
           <Pendar p={[9, 14, -30]} s={5} opa={0.9} warna="#E8EEFF" />
           <Pendar p={[9, 14, -30]} s={16} opa={0.18} warna="#9FB4E0" />
           <Lentera3D p={[-2.3, 0, -1.6]} f={f} />
-          <Debu f={f} pusat={[0, 0.8, 0]} sebar={[8, 2, 6]} n={40} warna="#C9D4F0" />
+          <PasirTerbang f={f} pusat={[0, 0, 0]} sebar={[14, 0.5, 10]} n={90} warna="#8C8272" angin={0.03} />
+          <BaraApi f={f} p={[-1.6, tinggiGurun(-1.6, -3.6), -3.6]} />
         </>
       ) : (
         <>
-          <Debu f={f} pusat={[0, 0.6, 0]} sebar={[12, 3, 8]} />
+          <PasirTerbang f={f} pusat={[0, 0, 0]} sebar={[16, 0.6, 12]} />
           <BerkasCahaya p={[-3, 4, -3]} rot={[0.1, 0.5, -0.45]} w={3} h={9} opa={0.1} />
         </>
       )}
@@ -124,12 +146,16 @@ type Tokoh = {baju?: Baju; tegang?: boolean; tutup?: Tutup; x: number; z: number
 const Bersenjata: React.FC<{t: Tokoh; f: number}> = ({t, f}) => {
   // pegang 0..1: tangan kanan berpindah dari sisi badan ke gagang pedang
   const sisi = lw(t.x, t.z, t.rot, [-0.17, 0.86, 0.07]);
-  const gagang = lw(t.x, t.z, t.rot, GENGGAM);
+  const baju = t.baju ?? (t.tegang ? 'perang' : 'gamis');
+  const dx = baju === 'perang' ? 0.065 : 0;
+  const gagang = lw(t.x, t.z, t.rot, genggam(dx));
+  // tangan kiri memegang mulut sarung (lengan tidak menabrak pedang yang tergantung)
+  const kiriSarung = lw(t.x, t.z, t.rot, [PINGGANG[0] + dx + 0.03, 0.92, 0.13]);
   const kanan = t.kanan !== undefined ? t.kanan : (t.pegang ?? 0) > 0 ? mixV(sisi, gagang, ease(t.pegang ?? 0)) : null;
   return (
     <>
-      <Manusia x={t.x} z={t.z} rotY={t.rot} f={f} fase={t.fase} jalan={t.jalan} gamis={t.gamis} kain={t.kain} sorban={t.sorban} jenggot={t.jenggot} tunduk={t.tunduk} toleh={t.toleh} tangan={{kanan, kiri: t.kiri}} wajah baju={t.baju ?? (t.tegang ? 'perang' : 'gamis')} tutup={t.tutup ?? 'syimagh'} varian={t.tegang ? TEGANG : undefined} />
-      <Pedang3D x={t.x} z={t.z} rot={t.rot} />
+      <Manusia x={t.x} z={t.z} rotY={t.rot} f={f} fase={t.fase} jalan={t.jalan} gamis={t.gamis} kain={t.kain} sorban={t.sorban} jenggot={t.jenggot} tunduk={t.tunduk} toleh={t.toleh} tangan={{kanan, kiri: t.kiri !== undefined ? t.kiri : kiriSarung}} wajah baju={baju} tutup={t.tutup ?? 'syimagh'} varian={t.tegang ? TEGANG : undefined} />
+      <Pedang3D x={t.x} z={t.z} rot={t.rot} dx={dx} />
     </>
   );
 };
