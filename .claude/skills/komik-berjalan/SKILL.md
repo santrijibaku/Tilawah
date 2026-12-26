@@ -46,3 +46,9 @@ panel 1 tokoh di pintu, panel 2 tokoh sudah di masjid. Jadi tidak perlu klip vid
 3. Uji gambar diam dulu (`npx remotion still KomikUji ... --frame=<akhir>`), lalu uji pendek ±10-13 detik, kirim ke pemilik, tunggu izin.
 4. Render: `scripts/render-semua.sh` (sudah `--concurrency=4`); cek kedip `python3 scripts/cek_kedip.py`.
 5. Balas pemilik dalam bahasa Indonesia sederhana; sebut sisa kredit bila ada pemakaian.
+
+## Catatan render berikutnya (dari pemilik, 26 Des 2026)
+- Sapuan cahaya emas DIHAPUS di semua gaya. Transisi = lebur halus (`Sapu` di `src/transisi.tsx` sekarang memudar).
+- Komik: kertas halaman tidak memudar saat ganti halaman (dulu ada kedip gelap ±0,3 dtk).
+- Video contoh tidak perlu dirender kalau pemilik tidak meminta; cukup gambar diam untuk dicek.
+- Pemakaian: props `"komik":"asbab"` (seri Asbabun Nuzul) atau `"komik":"sahabat","subjudul":"..."` (seri Kisah Sahabat) pada `AsbabNuzulKisah`.
