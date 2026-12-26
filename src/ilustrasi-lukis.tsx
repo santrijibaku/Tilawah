@@ -328,10 +328,15 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
   const f = useCurrentFrame();
   // berdiri: tiang cahaya tinggi & ramping (setinggi orang dewasa di adegan); duduk: lebih rendah & lebar
   // tinggiP/lebarP: samakan dengan tinggi tokoh lain di adegan supaya terasa SOSOK bercahaya (bukan titik)
-  // masukan pemilik: cahaya diperbesar & DIPERPANJANG supaya jelas ini kehadiran Nabi ﷺ (tanpa kaligrafi, tanpa figur)
-  const tinggi = tinggiP ?? (duduk ? 420 : 700);
-  const lebar = lebarP ?? (duduk ? 290 : 230);
-  const intiP = true;
+  // masukan pemilik + izin ustadz (27 Des 2026): SILUET TUBUH BERCAHAYA (tanpa wajah/detail) di dalam cahaya memanjang
+  const tinggi = tinggiP ?? (duduk ? 440 : 640);
+  const lebar = lebarP ?? (duduk ? 330 : 260);
+  const intiP = false;
+  const hadapKiri = x > 540; // menghadap ke arah para sahabat (di sisi tengah layar)
+  const sil = duduk ? {l: MAJELIS, i: 0, t: 300} : {l: BISIK, i: 4, t: 440};
+  const dSil = sil.l.info[sil.i];
+  const sS = sil.t / (dSil.h - (dSil.tumit ?? 0));
+  const srcSil = staticFile(`latar-ai/${sil.l.folder}/${sil.i}.png`);
   const pusatY = tanah - tinggi * 0.55;
   const denyut = 0.92 + 0.08 * Math.sin(f / 17);
   const langkah = jejak ? Array.from({length: 8}).map((_, i) => {
@@ -375,6 +380,18 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
           filter: 'blur(14px)', opacity: Math.min(1, kuat * denyut),
         }} />
       ) : null}
+      {/* siluet tubuh bercahaya: bentuk dari pose (topeng alfa), diisi cahaya putih-keemasan, tepi lembut, tanpa detail wajah */}
+      <div style={{
+        position: 'absolute', left: x - (dSil.w * sS) / 2, top: tanah - (dSil.h - (dSil.tumit ?? 0)) * sS, width: dSil.w * sS, height: dSil.h * sS,
+        transform: hadapKiri ? 'scaleX(-1)' : undefined, opacity: Math.min(1, kuat * 1.05),
+        filter: 'blur(2.5px) drop-shadow(0 0 14px rgba(255,236,180,0.95)) drop-shadow(0 0 34px rgba(255,214,140,0.8))',
+      }}>
+        <div style={{
+          position: 'absolute', inset: 0,
+          background: `linear-gradient(180deg, rgba(255,255,250,1) 0%, rgba(255,248,226,1) ${50 + 4 * Math.sin(f / 19)}%, rgba(255,230,170,0.95) 100%)`,
+          WebkitMaskImage: `url(${srcSil})`, maskImage: `url(${srcSil})`, WebkitMaskSize: '100% 100%', maskSize: '100% 100%',
+        }} />
+      </div>
       <Butiran jumlah={14} warna="#FFF3D0" atas={tanah - tinggi - 80} bawah={tanah} naik ukuran={4} />
     </>
   );

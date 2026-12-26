@@ -19,3 +19,9 @@ Sumber: arahan guru/ustadz, disampaikan Agus JT pada 21 Des 2026. Pembaruan dari
 - Tokoh lain saat ini masih tanpa wajah (bayangan gelap). Wajah boleh ditambahkan nanti, dengan syarat: satu tokoh = satu wajah tetap di semua video (daftarkan di `src/data/sahabat.json`), wajah generik.
 - Tokoh perempuan: aturan lama (wajah tidak terlihat, pakaian sopan) tetap dipakai sampai ada arahan khusus.
 - Nama yang tidak disebut dalam riwayat diganti keterangan; Yahudi/Nasrani digambarkan terhormat tanpa simbol agama; tidak ada berhala.
+
+
+## Pembaruan 27 Des 2026 (izin ustadz, disampaikan pemilik)
+- Nabi ﷺ BOLEH ditampilkan sebagai **siluet tubuh bercahaya**: bentuk tubuh saja, diisi cahaya putih-keemasan,
+  tepi lembut, **tanpa wajah dan tanpa detail** (tidak ada mata, hidung, pakaian bertekstur). Komponen `HadirNabi`.
+- Malaikat/Jibril tetap tanpa figur (cahaya saja). Tokoh akhir zaman tetap tanpa figur.
