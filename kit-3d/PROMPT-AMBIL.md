@@ -24,7 +24,7 @@ Ambil kit 3D santri langit dari cabang `kit-3d` di repo ini, lalu pakai untuk vi
    Bentuk objek (koin, kambing, palem, masjid, dll.) dibuat untuk Riyadus. Boleh dipakai bila cocok, atau diganti sesuai kisah seri ini.
 6. Aturan tetap:
    - Teks lama tidak diubah.
-   - Rasulullah ﷺ hanya sosok cahaya tanpa wajah, dengan kaligrafi محمد di atas dan ﷺ di bawah, kecil di tengah tubuh cahaya.
+   - Rasulullah ﷺ: sosok cahaya BAKU (lihat bagian "Sosok Rasulullah ﷺ — BAKU" di skill kit-3d), harus sama persis di semua video.
    - Tokoh lain tanpa wajah. Malaikat dan surga tidak digambar.
    - Tidak mengarang kisah, dalil, atau hukum.
    - Musik hanya bila disetujui ustadz.

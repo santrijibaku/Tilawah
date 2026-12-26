@@ -8,12 +8,31 @@ description: Membuat atau memperbaiki video Riyadus Shalihin bergaya 3D (three.j
 ## Aturan tetap (dari pemilik dan ustadz)
 - Balas pemilik dalam bahasa Indonesia sederhana, singkat.
 - TEKS LAMA TIDAK DIUBAH: Arab, terjemah, caption, sumber, narasi. Yang diganti hanya visual.
-- Nabi ﷺ hanya sebagai cahaya (nur) atau kaligrafi; malaikat tidak digambar. Tokoh lain TANPA WAJAH. Surga tidak digambar. Tidak ada adegan membunuh atau hukuman had. Tema akhir zaman tanpa sosok.
+- Rasulullah ﷺ: sosok cahaya (bentuk jubah + sorban dari cahaya lembut, TANPA wajah, tanpa rincian) dengan kaligrafi محمد di atas dan ﷺ di bawah, kecil di tengah tubuh cahaya (`SosokNur3D`, `NamaNur3D`; baku, lihat bagian "Sosok Rasulullah ﷺ — BAKU"). Malaikat tidak digambar. Tokoh lain TANPA WAJAH. Surga tidak digambar. Tidak ada adegan membunuh atau hukuman had. Tema akhir zaman tanpa sosok.
 - Tidak mengarang kisah atau dalil. Yang belum diperiksa ustadz ditandai.
 - Gerak: tidak berkedip, tanpa zoom ekstrem, satu gerak kamera pelan per adegan, tanpa roll/whip pan. Transisi: sapuan garis cahaya emas tipis (`Sapu`), bukan balik halaman.
 - Gerak logis: barang dipegang tangan yang membawanya, kepala menoleh mendahului badan, langkah mengikuti jarak (tidak meluncur).
 - Setiap uji diarsipkan di `arsip-uji/` dan dicatat di `arsip-uji/RIWAYAT-UJI.md`.
 - Uji pendek dulu, kirim ke pemilik, tunggu izin sebelum render penuh.
+
+## Sosok Rasulullah ﷺ — BAKU, harus sama di semua video (disetujui pemilik 26 Des 2026: "oke asal konsisten")
+Pakai persis seperti ini, jangan diubah bentuk, warna, atau ukurannya:
+```tsx
+// x, z = posisi berdiri; rotY = arah hadap (0 = menghadap +z)
+<SosokNur3D p={[x, 0, z]} rotY={rotY} f={frame} kuat={1} />
+<NamaNur3D p={[x, 1.2, z]} lebar={0.3} />   // محمد di atas, ﷺ di bawah, tepat di tengah tubuh cahaya
+<Pendar p={[x, 2.0, z - 0.65]} s={9} opa={0.22} warna="#FFE7B0" />   // pendar lembut di belakang
+```
+- Tinggi sama dengan tokoh lain (±1,75 m), berdiri tegak, diam (hanya pendar bernapas pelan). Tanpa wajah, tanpa warna kulit, tanpa tangan atau rincian.
+- Kaligrafi: font Amiri tebal, emas bergradasi, dua baris (محمد besar di atas, ﷺ lebih kecil di bawah). Selalu di titik tengah tubuh (x dan z sama dengan sosok), tidak di depan atau samping.
+- `kuat` boleh naik pelan 0,85 → 1 saat adegan dimulai. Tidak berkedip, tidak bergerak berpindah tempat.
+- Tokoh lain di depannya menunduk (`tunduk` ±0,08) dan berdiri sekitar 1 m darinya.
+- Contoh dipakai: `contoh/Video3D40.tsx` → `Mengadu` (adegan sabda).
+
+## Konsep video 3D (disetujui pemilik, video 40)
+- Urutan: hook (adegan pembuka video kisah) → tokoh 3D pengantar sebentar (`pembuka-3d.mp4`) → cerita. Sambung dengan `scripts/gabung_hook.sh` (IN/OUT/P bisa diganti).
+- Latar 3D di bawah, teks/kartu/suara lama dari `HadistShorts` mode `tanpaLatar` (contoh `src/Video3D40.tsx` di cabang `riyadus-3d`, komposisi `Hadist3D40`). Satu kalimat ≈ satu bidikan, pergantian dengan sapuan cahaya.
+- Hasil acuan: `out/hadist-40-3d.mp4` di cabang `riyadus-3d`. Kit lengkap untuk seri lain: cabang `kit-3d` (lihat skill `kit-3d`).
 
 ## Teknik dari 5 video referensi (hanya TEKNIK, gambarnya tidak ditiru)
 Semua video berpola sama: adegan polos ("permintaan biasa") -> satu kata kunci ditambahkan per langkah pada adegan YANG SAMA -> "semua menyala" -> ajakan komentar. Penonton melihat detail bertambah bertahap. Transisi antarlangkah: garis cahaya vertikal yang menyapu layar (sama dengan `Sapu` kita).
@@ -55,7 +74,7 @@ Penerapan untuk Riyadus (saran, belum diuji):
 Urutan yang disarankan: (a) Poly Haven untuk tekstur + HDRI, (b) model .glb dari Hunyuan3D web bila perlu benda khusus, (c) gerak tetap dari kerangka kita sendiri.
 
 ## Cara di repo ini
-- Pustaka: `src/Dunia3D.tsx` (tokoh `Manusia`, masjid, rumah, palem) dan `src/Detail3D.tsx` (tekstur batu berelief, tenun, tangga, guci, debu, `Sapu`). Contoh koreografi: `src/Uji3D.tsx` (waktu global `tg`, fungsi `gerak`). Semua ada di cabang `skill-remotion`.
+- Pustaka: `src/Dunia3D.tsx` (tokoh `Manusia`, masjid, rumah, palem) dan `src/Detail3D.tsx` (tekstur batu berelief, tenun, tangga, guci, debu, `Sapu`). Contoh koreografi: `src/Uji3D.tsx` (waktu global `tg`, fungsi `gerak`). Versi terbaru (objek realis, Poly Haven, koin, sosok cahaya) ada di cabang `riyadus-3d` dan `kit-3d`.
 - Tekstur dibuat dengan canvas (bukan filter SVG feTurbulence layar penuh, itu bikin kedip).
 - `ThreeCanvas` frameloop "demand": objek async baru tampil di frame berikutnya; still tunggal bisa kosong, video benar.
 - Skill pendukung (MIT, cloudai-x/threejs-skills): `threejs-materials`, `threejs-textures`, `threejs-lighting`, `threejs-geometry`, `threejs-shaders`, `threejs-postprocessing`, `threejs-performance`, `threejs-react-three-fiber`.
