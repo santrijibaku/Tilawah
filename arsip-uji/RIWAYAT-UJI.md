@@ -175,3 +175,4 @@ Pemilik: "Bisa perbaiki bentuk 3D tokoh, lebih detail muka dll." Pilihan pemilik
 - Komposisi cek kepala dari dekat: `UjiKepala` (depan, 3/4, samping, belakang; prop `peci`). Hasilnya: arsip-uji/kepala-v8.png.
 - Render 389 frame tanpa kedip (lonjakan hanya di frame sapuan). Video: arsip-uji/uji-3d-v8.mp4.
 - Pemilik: "Suara koin hilangkan." Gemerincing koin dihapus. Yang tersisa hanya gemerisik kantong saat serah terima. File suara koin dan langkah yang tidak dipakai lagi dihapus dari public/sfx.
+- Pemilik: suara kantong juga dihilangkan. Sekarang tidak ada efek suara sama sekali, hanya narasi. `src/Suara3D.tsx` disimpan untuk keperluan nanti.

@@ -1,7 +1,6 @@
 import {Sapu, Tangga3D, TembokRendah3D, Kisi3D, Sebar, Debu, BerkasCahaya} from './Detail3D';
 import {AirMancur3D, Bangku3D, Guci3D, Kambing3D, Kantong3D, Keranjang3D, Lentera3D, Palem3D, Tenda3D} from './Objek3D';
 import {useHDRI, usePramuatPH} from './PolyHaven';
-import {Bunyi, Suara} from './Suara3D';
 import React, {useLayoutEffect, useMemo} from 'react';
 import {AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
@@ -376,13 +375,6 @@ export const jarakMan = (tg: number): number | null => {
   if (tg > 190 + gD.T - 3) return null;
   return tg < 190 ? gC.d : jM0.len + gD.d;
 };
-export const BUNYI_LUAR: Bunyi[] = [
-  // suara langkah dihapus (pemilik: mengganggu)
-  // Yazid menyerahkan kantong kepada laki-laki di masjid
-  {f: 64, file: 'sfx/kantong.wav', vol: 0.35},
-  // laki-laki itu menyerahkan kantong kepada Ma'n
-  {f: 162, file: 'sfx/kantong.wav', vol: 0.35},
-];
 
 export const Uji3D: React.FC = () => {
   const phSiap = usePramuatPH();
@@ -393,7 +385,6 @@ export const Uji3D: React.FC = () => {
     <AbsoluteFill style={{background: '#1a100a'}}>
       <AbsoluteFill style={{filter: 'saturate(1.06) contrast(1.05)'}}>
       <Audio src={staticFile('narasi/hadist-40-elevenlabs/narasi-lengkap.mp3')} trimBefore={460} trimAfter={460 + 389} />
-      <Suara bunyi={BUNYI_LUAR.filter((b) => b.f < 281)} />
       <Sequence from={281} durationInFrames={108} layout="none">
         <AbsoluteFill>
           <Interior />
