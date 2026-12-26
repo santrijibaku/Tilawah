@@ -7,6 +7,7 @@ import {UjiSinema} from './UjiSinema';
 import {UjiTenang} from './UjiTenang';
 import {UjiTenang2} from './UjiTenang2';
 import {UjiTenang3} from './UjiTenang3';
+import {Uji3D} from './Uji3D';
 import React from 'react';
 import {Composition} from 'remotion';
 import {HadistShorts, hadistDefaults, hitungDurasi} from './HadistShorts';
@@ -52,6 +53,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="UjiSinema" component={UjiSinema} durationInFrames={389} fps={30} width={1080} height={1920} />
       <Composition id="UjiTenang" component={UjiTenang} durationInFrames={389} fps={30} width={1080} height={1920} />
       <Composition id="UjiTenang2" component={UjiTenang2} durationInFrames={389} fps={30} width={1080} height={1920} />
+      <Composition id="Uji3D" component={Uji3D} durationInFrames={389} fps={30} width={1080} height={1920} />
       <Composition id="UjiTenang3" component={UjiTenang3} durationInFrames={389} fps={30} width={1080} height={1920} />
     </>
 );

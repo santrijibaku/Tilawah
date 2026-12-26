@@ -577,7 +577,7 @@ const Interior: React.FC = () => {
 
 // Transisi "balik halaman kitab": adegan lama menjadi halaman bergambar (berbingkai kertas) yang dibalik dari kanan ke kiri,
 // menyingkap adegan berikutnya. Menandakan bahwa kisah ini hidup dari lembaran kitab.
-const Halaman: React.FC<{a: number; b: number; children: React.ReactNode}> = ({a, b, children}) => {
+export const Halaman: React.FC<{a: number; b: number; children: React.ReactNode}> = ({a, b, children}) => {
   const f = useCurrentFrame();
   if (f >= b) return null;
   const t = ez(f, a, b, 0, 1, Easing.inOut(Easing.cubic));
@@ -604,7 +604,7 @@ const Halaman: React.FC<{a: number; b: number; children: React.ReactNode}> = ({a
   );
 };
 
-const KertasPNG: React.FC = () => (
+export const KertasPNG: React.FC = () => (
   <Img src={staticFile('brand/kertas.png')} style={{position: 'absolute', inset: 0, width: W, height: H, mixBlendMode: 'multiply', opacity: 0.8, pointerEvents: 'none'}} />
 );
 
