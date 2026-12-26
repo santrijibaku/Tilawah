@@ -57,3 +57,11 @@ panel 1 tokoh di pintu, panel 2 tokoh sudah di masjid. Jadi tidak perlu klip vid
 - Latar contoh: `public/latar-ai/uji-celair-kampung-gang.png` (edit dari lukisan lama, 433 kredit, keluar 16:9 -> lain kali minta 9:16).
 - Lembar jalan 8 pose: `public/latar-ai/celair-jalan/` (190 kredit; lembar asli `lembar-celair-jalan-asli.png`), dipakai lewat `CELAIR_JALAN` + `Pejalan` (`majuPerGambar` 16, `perGambar` 4).
 - Komposisi uji: `UjiGerakCelair` (8 dtk). Gerak lebih halus: satu klip video AI siklus jalan dibuat SEKALI lalu dipotong jadi lembar (cara `jalan-v2`, mirip skill sprite-gen).
+
+## Pelajaran dari video "Blender x Claude: 5 hal yang saya ubah" (26 Des 2026)
+- Gerak dari rekaman asli: tokoh jalan utama & keramaian memakai `jalan-v2` (42 gambar dari klip video asli), bukan rumus.
+  Mixamo tidak dipakai (perlu akun Adobe dan untuk tokoh 3D).
+- Kamera seperti lensa: sudah ada (parallax + fokus kabur dari peta kedalaman, `src/kamera.tsx`).
+- Bahan & cahaya asli: sudah ada (Poly Haven di kit-3d; lukisan AI di seri lukis).
+- Tidak saling tembus: `Keramaian` di mode halus diurutkan menurut kedalaman (y kaki) dan jarak minimal antarorang dinaikkan.
+- Suara: tidak dipakai (permintaan pemilik).

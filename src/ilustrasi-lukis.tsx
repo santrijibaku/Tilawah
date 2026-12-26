@@ -490,14 +490,16 @@ const Keramaian: React.FC<{lajur: Lajur[]; durasi: number; warna?: (string | und
   const pg = l.siklus?.perGambar ?? 4;
   const maju = l.siklus?.maju ?? 34 * (l.info[0].h / 712);
   const f = useCurrentFrame();
-  const orang: React.ReactNode[] = [];
+  const halusK = React.useContext(ModeHalus);
+  const orang: {y: number; el: React.ReactNode}[] = [];
   lajur.forEach((j, li) => {
     const v = (maju * j.skala) / pg;
     const lama = Math.abs(j.xKeluar - j.xMasuk) / v;
     const awal = -(j.geser ?? 0.5) * lama;
     for (let k = 0; awal + k * j.jarak < durasi; k++) {
       const r = random(`${kunci}-${li}-${k}`);
-      const mulai = Math.round(awal + k * j.jarak + (r - 0.5) * j.jarak * 0.8);
+      // mode halus: jarak antarorang di lajur yang sama minimal setengah 'jarak' supaya badan tidak saling tembus
+      const mulai = Math.round(awal + k * j.jarak + (r - 0.5) * j.jarak * (halusK ? 0.5 : 0.8));
       const dy = (random(`${kunci}-y-${li}-${k}`) - 0.5) * 2 * (j.acak ?? 5);
       const t = f - mulai;
       if (t < 0 || t > lama + 20) continue;
@@ -507,14 +509,16 @@ const Keramaian: React.FC<{lajur: Lajur[]; durasi: number; warna?: (string | und
       const op = lewat ? 0 : Math.min(1, d / tepi);
       if (op <= 0) continue;
       const sk = j.skala * (0.92 + 0.16 * r) * (1 + dy / 600);
-      orang.push(
+      orang.push({y: j.y + dy, el: (
         <div key={`${li}-${k}`} style={{position: 'absolute', inset: 0, opacity: op}}>
           <Pejalan l={l} x0={j.xMasuk} y={j.y + dy} skala={sk} mulai={mulai} arah={j.arah} fase={Math.floor(r * 40)} debu={false} warna={warna[k % warna.length]} perGambar={pg} majuPerGambar={maju} />
-        </div>,
-      );
+        </div>
+      )});
     }
   });
-  return <>{orang}</>;
+  // mode halus: yang kakinya lebih dekat ke kamera (y lebih besar) digambar paling depan -> tidak tampak saling tembus
+  if (halusK) orang.sort((a, b) => a.y - b.y);
+  return <>{orang.map((o) => o.el)}</>;
 };
 
 /* ---------- Cahaya ---------- */
