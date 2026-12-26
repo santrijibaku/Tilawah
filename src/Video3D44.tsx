@@ -76,14 +76,14 @@ const Pedang3D: React.FC<{x: number; z: number; rot: number; dx?: number}> = ({x
 };
 
 /* ---------- padang terbuka: senja, malam, atau pagi ---------- */
-type Waktu = 'senja' | 'malam' | 'pagi';
+export type Waktu = 'senja' | 'malam' | 'pagi';
 const LANGIT: Record<Waktu, {bg: string; kabut: [number, number]; atas: string; bawah: string; hemi: number; mat: string; matI: number; matP: V3}> = {
   senja: {bg: '#E7A974', kabut: [18, 70], atas: '#F2C196', bawah: '#7A4A2C', hemi: 1.15, mat: '#FFB577', matI: 2.6, matP: [-9, 5, -10]},
   malam: {bg: '#141B2C', kabut: [12, 55], atas: '#5A70A0', bawah: '#2A2219', hemi: 0.8, mat: '#A9BFE6', matI: 1.0, matP: [6, 9, -6]},
   pagi: {bg: '#F1DDB8', kabut: [24, 90], atas: '#D6E4F0', bawah: '#E0C395', hemi: 1.45, mat: '#FFE6B8', matI: 2.9, matP: [7, 10, 6]},
 };
 
-export const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; children?: React.ReactNode}> = ({f, waktu, udara, children}) => {
+export const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; kemah?: boolean; children?: React.ReactNode}> = ({f, waktu, udara, kemah = true, children}) => {
   const L = LANGIT[waktu];
   const kabut: [number, number] = udara ? [L.kabut[0] + 22, L.kabut[1] + 50] : L.kabut;
   return (
@@ -102,6 +102,7 @@ export const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; childre
       <Palem3D p={[7.5, 0, -8.5]} f={f} seed={2} s={1.25} />
       <Palem3D p={[-9, 0, 3]} f={f} seed={3} s={1.05} />
       {/* suasana perkemahan: kemah, unta, sumur, kambing, barang bawaan, jejak kaki */}
+      {kemah && <>
       <KemahBadui3D p={[-7.5, 0, -9]} rotY={0.3} f={f} />
       <KemahBadui3D p={[7.5, 0, -12.5]} rotY={-0.4} w={5} f={f} />
       <KemahBadui3D p={[12.5, 0, -3]} rotY={-1.25} w={3.6} f={f} />
@@ -120,15 +121,16 @@ export const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; childre
       <JejakKaki dari={[6.2, 4.0]} ke={[1.5, 0.4]} n={14} />
       <JejakKaki dari={[4.4, -5.4]} ke={[1.0, -2.2]} n={9} />
       {waktu === 'malam' && <ApiUnggun3D p={[-1.6, 0, -3.6]} f={f} />}
+      </>}
       <Sebar n={110} x={[-16, 16]} z={[-16, 9]} seed={11} jenis="batu" />
       <Sebar n={40} x={[-14, 14]} z={[-14, 8]} seed={12} jenis="rumput" />
       {waktu === 'malam' ? (
         <>
           <Pendar p={[9, 14, -30]} s={5} opa={0.9} warna="#E8EEFF" />
           <Pendar p={[9, 14, -30]} s={16} opa={0.18} warna="#9FB4E0" />
-          <Lentera3D p={[-2.3, 0, -1.6]} f={f} />
+          {kemah && <Lentera3D p={[-2.3, 0, -1.6]} f={f} />}
           <PasirTerbang f={f} pusat={[0, 0, 0]} sebar={[14, 0.5, 10]} n={90} warna="#8C8272" angin={0.03} />
-          <BaraApi f={f} p={[-1.6, tinggiGurun(-1.6, -3.6), -3.6]} />
+          {kemah && <BaraApi f={f} p={[-1.6, tinggiGurun(-1.6, -3.6), -3.6]} />}
         </>
       ) : (
         <>

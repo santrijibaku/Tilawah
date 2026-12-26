@@ -178,7 +178,7 @@ const Memberi: React.FC<{lama: number}> = ({lama}) => {
 /* ---------- 4. masjid: sabda Nabi ﷺ ---------- */
 const JX = [-3.4, -2.4, -0.6, 0.6, 2.4, 3.4];
 const WARNA = ['#D9CDB4', '#8FA6A0', '#C9B48A', '#EFE6D2', '#B7C5BE', '#A88F6E'];
-const Sabda: React.FC<{lama: number}> = ({lama}) => {
+export const Sabda: React.FC<{lama: number}> = ({lama}) => {
   const f = useCurrentFrame();
   const c = kamera({a: [-1.4, 1.5, -1.4], b: [-1.1, 1.4, -2.6], la: [0, 1.05, -9], lb: [0, 1.1, -9]}, f, lama);
   return (
