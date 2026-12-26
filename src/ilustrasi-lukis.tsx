@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Easing, Img, interpolate, Loop, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Easing, Img, interpolate, Loop, OffthreadVideo, random, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {FilterKedalaman, KameraKonteks} from './kamera';
 import {ModeHalus, SAPU, SAPU_AWAL} from './transisi';
 import infoMajelis from '../public/latar-ai/majelis/info.json';
@@ -11,6 +11,8 @@ import infoBerdebat from '../public/latar-ai/berdebat/info.json';
 import infoJalan from '../public/latar-ai/jalan-v2/info.json';
 import infoJalanTua from '../public/latar-ai/jalan-tua/info.json';
 import infoWarga from '../public/latar-ai/warga/info.json';
+import infoIhramTawaf from '../public/latar-ai/ihram-tawaf/info.json';
+import infoIhramSai from '../public/latar-ai/ihram-sai/info.json';
 import infoBerbisik from '../public/latar-ai/berbisik/info.json';
 import infoNajran from '../public/latar-ai/najran/info.json';
 import infoUmar from '../public/latar-ai/sahabat/umar/info.json';
@@ -72,6 +74,9 @@ const JALAN: Lembar = {folder: 'jalan-v2', info: infoJalan as Info[], siklus: {p
 const JALAN_TUA: Lembar = {folder: 'jalan-tua', info: infoJalanTua};
 // Warga pasar: 0 bicara (hadap kanan), 1 mendengar (hadap kiri), 2 pedagang kurma, 3 pembawa kendi (hadap kiri), 4 tua bertongkat
 const WARGA: Lembar = {folder: 'warga', info: infoWarga};
+// jamaah berihram (2 kain putih tanpa jahitan, kepala terbuka): thawaf = bahu kanan terbuka (idhthiba'), sa'i = kedua bahu tertutup
+const IHRAM_TAWAF: Lembar = {folder: 'ihram-tawaf', info: infoIhramTawaf};
+const IHRAM_SAI: Lembar = {folder: 'ihram-sai', info: infoIhramSai};
 // Berbisik: 0 berbisik (hadap kanan), 1 menutup mulut tertawa (hadap kiri), 2 tertawa tertahan (hadap kiri),
 // 3 bersedekap (hadap kanan), 4 berdiri (hadap kanan)
 const BISIK: Lembar = {folder: 'berbisik', info: infoBerbisik};
@@ -382,6 +387,7 @@ const Pejalan: React.FC<{
   opacity?: number; fase?: number; debu?: boolean; selesai?: number; warna?: string;
 }> = ({l, x0, y, skala, mulai = 0, arah = 1, warna, perGambar: pgBawaan = 4, majuPerGambar: majuBawaan = 34, opacity: opasitas = 1, fase: faseBawaan = 0, debu = true, selesai}) => {
   const fNyata = useCurrentFrame() - mulai;
+  const halus = React.useContext(ModeHalus);
   if (fNyata < 0) return null;
   const n = l.info.length;
   const video = !!l.siklus;
@@ -398,15 +404,28 @@ const Pejalan: React.FC<{
       if (berdiri.includes(modN(Math.floor(t / perGambar) + fase))) { henti = t; break; }
     }
   }
-  const diam = henti !== undefined && fNyata >= henti;
-  const f = diam ? (henti as number) : fNyata;
+  // mode halus (kit-3d): mulai melangkah dengan percepatan & berhenti dengan perlambatan; langkah kaki
+  // mengikuti jarak tempuh (g), jadi kaki tidak meluncur. Posisi berhenti tetap sama dengan versi lama.
+  const RAMP_A = halus ? 10 : 0, RAMP_B = halus ? 12 : 0;
+  const stopNyata = henti !== undefined ? henti + RAMP_A / 2 + RAMP_B / 2 : undefined;
+  const jarak = (t: number) => {
+    if (!halus) return t;
+    let g = t < RAMP_A ? (t * t) / (2 * RAMP_A) : t - RAMP_A / 2;
+    if (henti !== undefined) {
+      const t1 = henti + RAMP_A / 2 - RAMP_B / 2;
+      if (t > t1) { const u = Math.min(t - t1, RAMP_B); g = t1 - RAMP_A / 2 + u - (u * u) / (2 * RAMP_B); }
+    }
+    return g;
+  };
+  const diam = stopNyata !== undefined && fNyata >= stopNyata;
+  const f = diam ? (henti as number) : jarak(fNyata);
   const opacity = opasitas;
   const v = (majuPerGambar * skala) / perGambar;
   const langkahKe = Math.floor(f / perGambar) + fase;
   const idx = modN(langkahKe);
   const x = x0 + arah * v * f;
   const cermin = arah < 0;
-  const fDiam = diam ? fNyata - (henti as number) : 0;
+  const fDiam = diam ? fNyata - (stopNyata as number) : 0;
   // lembar 8 gambar: di 2 frame terakhir tiap gambar, gambar berikutnya memudar masuk (in-between lembut),
   // dan badan sedikit berayun mengikuti langkah. Lembar video sudah halus, tidak perlu.
   const dalam = f - Math.floor(f / perGambar) * perGambar;
@@ -447,6 +466,44 @@ const Pejalan: React.FC<{
       </div>
     </div>
   );
+};
+
+/* ---------- Keramaian: tokoh-tokoh kecil di kejauhan (mengisi latar kosong) ---------- */
+// Tiap lajur: orang berjalan berurutan dari xMasuk ke xKeluar, memudar di kedua ujung (masuk/keluar
+// dari balik bangunan/bukit). Ukuran mengikuti jarak (lajur jauh lebih kecil). Semua dihitung dari frame.
+type Lajur = {y: number; skala: number; arah: 1 | -1; xMasuk: number; xKeluar: number; jarak: number; geser?: number; acak?: number};
+const Keramaian: React.FC<{lajur: Lajur[]; durasi: number; warna?: (string | undefined)[]; kunci: string; tepi?: number; l?: Lembar}> = ({
+  lajur, durasi, warna = [PUTIH_SAHABAT], kunci, tepi = 70, l = JALAN,
+}) => {
+  // lembar 8 gambar: 4 frame per gambar, maju sebanding tinggi tokoh (lembar 'jalan' 712 px -> 34 px)
+  const pg = l.siklus?.perGambar ?? 4;
+  const maju = l.siklus?.maju ?? 34 * (l.info[0].h / 712);
+  const f = useCurrentFrame();
+  const orang: React.ReactNode[] = [];
+  lajur.forEach((j, li) => {
+    const v = (maju * j.skala) / pg;
+    const lama = Math.abs(j.xKeluar - j.xMasuk) / v;
+    const awal = -(j.geser ?? 0.5) * lama;
+    for (let k = 0; awal + k * j.jarak < durasi; k++) {
+      const r = random(`${kunci}-${li}-${k}`);
+      const mulai = Math.round(awal + k * j.jarak + (r - 0.5) * j.jarak * 0.8);
+      const dy = (random(`${kunci}-y-${li}-${k}`) - 0.5) * 2 * (j.acak ?? 5);
+      const t = f - mulai;
+      if (t < 0 || t > lama + 20) continue;
+      const x = j.xMasuk + j.arah * v * t;
+      const d = Math.min(Math.abs(x - j.xMasuk), Math.abs(j.xKeluar - x));
+      const lewat = j.arah * (x - j.xKeluar) > 0;
+      const op = lewat ? 0 : Math.min(1, d / tepi);
+      if (op <= 0) continue;
+      const sk = j.skala * (0.92 + 0.16 * r) * (1 + dy / 600);
+      orang.push(
+        <div key={`${li}-${k}`} style={{position: 'absolute', inset: 0, opacity: op}}>
+          <Pejalan l={l} x0={j.xMasuk} y={j.y + dy} skala={sk} mulai={mulai} arah={j.arah} fase={Math.floor(r * 40)} debu={false} warna={warna[k % warna.length]} perGambar={pg} majuPerGambar={maju} />
+        </div>,
+      );
+    }
+  });
+  return <>{orang}</>;
 };
 
 /* ---------- Cahaya ---------- */
@@ -1057,10 +1114,18 @@ const AdeganLorong: React.FC<{durasi: number; redup?: boolean; yahudi?: boolean}
 // Tanpa tokoh: Umar (sahabat yang disebut namanya) tidak digambarkan; Nabi ﷺ, Nabi Ibrahim & Ismail hanya cahaya.
 
 // Ka'bah siang menjelang sore, Maqam Ibrahim kecil di kiri depan berpendar
-const AdeganKabahSiang: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+// tawaf: orang berpakaian putih berjalan di depan Ka'bah (berlawanan arah jarum jam, sisi depan = kiri ke kanan)
+const LAJUR_TAWAF: Lajur[] = [
+  {y: 1000, skala: 0.189, arah: 1, xMasuk: 290, xKeluar: 930, jarak: 78, geser: 0.1, acak: 16},
+  {y: 1030, skala: 0.213, arah: 1, xMasuk: 255, xKeluar: 965, jarak: 92, geser: 0.55, acak: 18},
+  {y: 1064, skala: 0.236, arah: 1, xMasuk: 220, xKeluar: 1000, jarak: 104, geser: 0.9, acak: 20},
+];
+const AdeganKabahSiang: React.FC<{durasi: number; redup?: boolean; tawaf?: boolean}> = ({durasi, redup, tawaf}) => {
   const f = useCurrentFrame();
+  const halus = React.useContext(ModeHalus);
   return (
     <Panggung latar="kabah-siang" durasi={durasi} redup={redup} zoom={[1.0, 1.08]} titik="45% 48%" geser={[-10, 10]}>
+      {tawaf && halus ? <Keramaian lajur={LAJUR_TAWAF} durasi={durasi} kunci="tawaf" l={IHRAM_TAWAF} warna={[undefined, 'brightness(0.93)', 'sepia(0.15) brightness(0.97)']} /> : null}
       <Cahaya x={110} y={450} r={300} warna="#FFE2A8" kuat={0.55} />
       <Cahaya x={272} y={900} r={150} warna="#FFE9B8" kuat={0.45 + 0.1 * Math.sin(f / 18)} />
       <Burung y={330} dari={20} />
@@ -1180,8 +1245,17 @@ const AdeganLangitIbrahim: React.FC<{durasi: number; redup?: boolean}> = ({duras
 /* ---------- Latar kampung Madinah: empat sudut pandang baru ---------- */
 
 // Gang sempit di dalam kampung, cahaya pagi menyerong
+// dua warga bercakap jauh di ujung gang (mode halus)
+const WargaGang: React.FC = () =>
+  React.useContext(ModeHalus) ? (
+    <>
+      <TokohUrutan urutan={[{g: {l: WARGA, i: 2}, mulai: 0}]} x={742} y={1112} skala={0.15} jangkar="tengah" bicara warna={WARNA_PAKAIAN[1]} />
+      <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={806} y={1116} skala={0.155} jangkar="tengah" cermin tunda={23} goyang={0.6} />
+    </>
+  ) : null;
 const AdeganKampungGang: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
   <Panggung latar="kampung-gang" durasi={durasi} redup={redup} zoom={[1.0, 1.14]} titik="58% 48%">
+    <WargaGang />
     <Cahaya x={913} y={562} r={460} warna="#FFE2A8" kuat={0.45} />
     <Sinar x={913} y={420} r={700} warna="#FFF0C8" kuat={0.22} />
     <Butiran jumlah={18} atas={600} bawah={1400} />
@@ -1272,9 +1346,17 @@ const AdeganBisikGang: React.FC<{durasi: number; redup?: boolean; yahudi?: boole
 /* ---------- Adegan kisah QS Al-Baqarah 158 ---------- */
 
 // Bukit Shafa (kiri) & Marwah (kanan) dengan lembah di antaranya; redup = suasana "merasa berat"
+// sa'i: orang berjalan bolak-balik di lembah antara dua bukit (hanya bila tidak 'berat')
+const LAJUR_SAI: Lajur[] = [
+  {y: 962, skala: 0.201, arah: 1, xMasuk: 170, xKeluar: 900, jarak: 120, geser: 0.3},
+  {y: 1012, skala: 0.248, arah: -1, xMasuk: 960, xKeluar: 110, jarak: 140, geser: 0.7},
+  {y: 1088, skala: 0.319, arah: 1, xMasuk: 60, xKeluar: 1020, jarak: 170, geser: 0.45},
+];
 const AdeganShafaMarwah: React.FC<{durasi: number; redup?: boolean; berat?: boolean}> = ({durasi, redup, berat}) => {
+  const halus = React.useContext(ModeHalus);
   const isi = (
     <Panggung latar="shafa-marwah" durasi={durasi} redup={redup} zoom={berat ? [1.1, 1.04] : [1.0, 1.08]} titik="50% 50%" geser={berat ? [0, 0] : [-10, 10]}>
+      {halus && !berat ? <Keramaian lajur={LAJUR_SAI} durasi={durasi} kunci="sai" l={IHRAM_SAI} warna={[undefined, 'brightness(0.93)', 'sepia(0.15) brightness(0.97)']} /> : null}
       <Cahaya x={1060} y={560} r={420} warna="#FFD58A" kuat={berat ? 0.2 : 0.55} />
       <Butiran jumlah={berat ? 10 : 20} atas={650} bawah={1250} />
     </Panggung>
@@ -1449,6 +1531,7 @@ type Babak = {
 };
 const Peran: React.FC<{babak: Babak[]; pudar?: number; warna?: string}> = ({babak, pudar = 14, warna}) => {
   const f = useCurrentFrame();
+  const halus = React.useContext(ModeHalus);
   const ez = {...klem, easing: Easing.inOut(Easing.quad)};
   return (
     <>
@@ -1468,8 +1551,8 @@ const Peran: React.FC<{babak: Babak[]; pudar?: number; warna?: string}> = ({baba
         const s = b.ke ? b.s + (b.ke[2] - b.s) * p : b.s;
         const gerak = !!b.ke && f < akhir;
         const fasa = ((f - b.dari) * Math.PI) / 8;
-        const lompat = gerak && b.langkah ? -Math.abs(Math.sin(fasa)) * 10 * s : 0;
-        let miring = gerak && b.langkah ? 1.5 * Math.sin(fasa) : 0.4 * Math.sin((f + i * 17) / 37);
+        const lompat = gerak && b.langkah ? -Math.abs(Math.sin(fasa)) * (halus ? 4 : 10) * s : 0;
+        let miring = gerak && b.langkah ? (halus ? 0.7 : 1.5) * Math.sin(fasa) : 0.4 * Math.sin((f + i * 17) / 37);
         if (b.bicara) miring += 0.5 * Math.sin(f / 9) * (0.5 + 0.5 * Math.sin(f / 41));
         const napas = 1 + 0.009 * Math.sin((f + i * 11) / 13);
         return (
@@ -1900,6 +1983,8 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganKabahMalam durasi={durasi} redup={redup} />;
     case 'lukis_kabah_siang':
       return <AdeganKabahSiang durasi={durasi} redup={redup} />;
+    case 'lukis_kabah_tawaf':
+      return <AdeganKabahSiang durasi={durasi} redup={redup} tawaf />;
     case 'lukis_maqam':
       return <AdeganMaqam durasi={durasi} redup={redup} />;
     case 'lukis_kabah_dibangun':
