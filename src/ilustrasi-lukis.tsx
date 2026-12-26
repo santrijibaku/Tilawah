@@ -2062,8 +2062,8 @@ export const DidihDef: React.FC = () => (
     {[2, 9, 17].map((seed, k) => (
       <React.Fragment key={k}>
         <filter id={`didih${k}`} x="-5%" y="-5%" width="110%" height="110%">
-          <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves={2} seed={seed} />
-          <feDisplacementMap in="SourceGraphic" scale={2.4} />
+          <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves={1} seed={seed} />
+          <feDisplacementMap in="SourceGraphic" scale={1.3} />
         </filter>
         <filter id={`didihL${k}`}>
           <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves={1} seed={seed + 3} />
@@ -2090,12 +2090,12 @@ const BurungKartun: React.FC<{f: number; mulai: number; y: number; skala: number
 
 const DebuCahaya: React.FC<{f: number; redup?: boolean}> = ({f, redup}) => (
   <>
-    {Array.from({length: 18}, (_, k) => {
+    {Array.from({length: 7}, (_, k) => {
       const x0 = random(`dc-x${k}`) * 1080, y0 = 700 + random(`dc-y${k}`) * 1000;
       const x = x0 + Math.sin((f + k * 40) / 47) * 30 + f * 0.25;
       const y = y0 - f * (0.15 + random(`dc-v${k}`) * 0.25);
-      const a = (0.25 + 0.35 * Math.sin((f + k * 23) / 29) ** 2) * (redup ? 0.45 : 1);
-      const r = 2 + random(`dc-r${k}`) * 3;
+      const a = (0.15 + 0.22 * Math.sin((f + k * 23) / 29) ** 2) * (redup ? 0.45 : 1);
+      const r = 1.5 + random(`dc-r${k}`) * 2;
       return <div key={k} style={{position: 'absolute', left: x, top: y, width: r * 2, height: r * 2, borderRadius: '50%', background: '#fff3cf', opacity: a, filter: 'blur(1px)'}} />;
     })}
   </>
