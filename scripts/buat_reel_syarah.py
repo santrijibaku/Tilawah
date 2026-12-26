@@ -15,6 +15,19 @@ PILIH = {
         (0, 0, None), (3, 0, None), (9, 1, None), (11, 1, None), (14, 2, None), (15, 2, None), (19, 3, None), (22, 3, None),
         (25, 4, None), (27, 4, None), (31, 5, None), (32, 5, None), (37, 6, None), (43, 0, None)]},
 }
+# Seri bersambung: satu bab video panjang dipecah per bagian (~1 menit), penjabaran tidak diringkas.
+SERI = {"rukun-islam": {"kepala": "RUKUN ISLAM", "tutup": ("SERI BERIKUTNYA", "Enam Rukun Iman"), "bagian": [
+    ("Arti Islam", [(0, 0, None), (3, 0, None), (4, 0, None), (5, 0, None), (6, 0, None), (36, 0, None)]),
+    ("Syahadat", [(7, 1, None), (8, 1, None), (9, 1, None), (10, 1, None), (11, 1, None), (12, 1, None), (36, 0, None)]),
+    ("Shalat", [(13, 2, None), (14, 2, None), (15, 2, None), (16, 2, None), (17, 2, None), (18, 2, None), (19, 2, None), (36, 0, None)]),
+    # hadis kurma sedekah (adegan 26, 23 detik) hanya ada di video panjang, agar bagian ini tidak hampir 2 menit
+    ("Zakat", [(20, 3, None), (21, 3, None), (22, 3, None), (23, 3, None), (24, 3, None), (25, 3, None), (36, 0, None)]),
+    ("Puasa & Haji", [(27, 4, None), (28, 4, None), (29, 4, None), (30, 4, None), (32, 5, None), (33, 5, None), (34, 5, None), (36, 0, None)])]}}
+for bab, q in SERI.items():
+    J = [x[0] for x in q["bagian"]]
+    for n, (nama, adg) in enumerate(q["bagian"], 1):
+        PILIH[f"{bab}-{n}"] = {"sumber": bab, "episode": n, "adegan": adg, "judul": nama, "kepala": f"{q['kepala']} · BAGIAN {n}/{len(J)}",
+                               "bersambung": ["BERSAMBUNG KE BAGIAN " + str(n + 1), J[n]] if n < len(J) else list(q["tutup"]), "lanjut": ""}
 AWAL, AKHIR = 0.35, 0.6
 
 def daun(x):
@@ -26,8 +39,9 @@ def geser(x, d):
     return [geser(q, d) for q in x]
 
 for ID, P in PILIH.items():
-    D = json.loads((ROOT / f"src/syarah/{ID}.json").read_text("utf-8"))
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / f"public/narasi/syarah-{ID}/gabungan.mp3"), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+    B = P.get("sumber", ID)
+    D = json.loads((ROOT / f"src/syarah/{B}.json").read_text("utf-8"))
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / f"public/narasi/syarah-{B}/gabungan.mp3"), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
     X = np.frombuffer(raw, np.float32)
     t, keluar, suara, tepi = 0.0, [], [], []
     for no, rukun, kalimat in P["adegan"]:
@@ -37,19 +51,22 @@ for ID, P in PILIH.items():
         if kalimat:
             ujung = [i for i, k in enumerate(a["teks"]) if k[0][-1] in ".?!"][kalimat - 1] + 1
             isi["teks"] = a["teks"][:ujung]; batas = (a["teks"][ujung - 1][2] + a["teks"][ujung][1]) / 2
+        if a["jenis"] == "bagian":  # "Bagian dua. Syahadat." (tanpa waktu kata)
+            isi = {"kalimat": [["", a["mulai"] + 0.5, a["selesai"] - 1.2]]}
         w = sorted((k for q in isi.values() for k in daun(q)), key=lambda k: k[1])
         m = max(a["mulai"], w[0][1] - AWAL); z = min(batas, w[-1][2] + (3.6 if a["jenis"] == "penutup" else AKHIR))
-        if no != 0 and a["jenis"] == "hook": m = 0
+        if a["jenis"] == "hook": m = 0
         x = X[int(m * SR):int(z * SR)].copy()
         for q in (x[:400], x[-400:]): tepi.append(round(float(np.sqrt(np.mean(q ** 2))), 4))
         f = int(0.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
         lama = round(len(x) / SR * 30) / 30; n = round(lama * SR)
         x = x[:n] if len(x) >= n else np.pad(x, (0, n - len(x)))
         keluar.append({"jenis": a["jenis"], "mulai": round(t, 4), "selesai": round(t + lama, 4), "rukun": rukun, "hlm": a.get("hlm"), "kutip": a.get("kutip"),
+                       **{k: a[k] for k in ("label", "daftar", "gambar") if a.get(k) and P.get("sumber")},
                        **{k: geser(v, m - t) for k, v in isi.items()}})
         suara.append(x); t += lama
     y = np.concatenate(suara)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", str(SR), "-b:a", "192k",
                     str(ROOT / f"public/narasi/reel-syarah/{ID}.mp3")], input=y.tobytes(), check=True)
-    (ROOT / f"src/reel/{ID}.json").write_text(json.dumps({"id": ID, "judul": D["judul"], "episode": P["episode"], "lanjut": P["lanjut"], "durasi": round(t, 4), "adegan": keluar}, ensure_ascii=False, indent=0), "utf-8")
+    (ROOT / f"src/reel/{ID}.json").write_text(json.dumps({"id": ID, "judul": P.get("judul", D["judul"]), **{k: P[k] for k in ("sumber", "kepala", "bersambung") if k in P}, "episode": P["episode"], "lanjut": P["lanjut"], "durasi": round(t, 4), "adegan": keluar}, ensure_ascii=False, indent=0), "utf-8")
     print(ID, round(t, 2), "s", round(t * 30), "frame; tepi paling keras", max(tepi))

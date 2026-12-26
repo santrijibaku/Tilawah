@@ -74,12 +74,29 @@ def layar(teks):
         else: out.append(list(k))
     return out
 
-def buat(ID, nama):
-    D = json.loads((ROOT / f"src/reel/{ID}.json").read_text("utf-8")); T = D["durasi"]; A = D["adegan"]
+def saat(ws, kunci):
+    awal, _, ke = kunci.partition("@")
+    return ([w for w in ws if w[0].lower().startswith(awal)] or ws)[int(ke or 0)][1]
+
+def daftar(a):
+    d, ws = a.get("daftar"), a["teks"]
+    if d:
+        n0 = 1 if d.get("nomor") is True else d.get("nomor") or 0; m = [saat(ws, b[2]) for b in d["baris"]] + [a["selesai"]]
+        return f'<div class="dj">{E(d["judul"])}</div><div class="df{" dua" if len(d["baris"]) > 5 else ""}">' + "".join(f'<div class="br" data-a="{m[i]:.3f}" data-z="{m[i+1]:.3f}">' + (f"<em>{n0+i}</em>" if n0 else "") + f'<span>{E(b[0])}</span><small>{E(b[1])}</small></div>' for i, b in enumerate(d["baris"])) + "</div>"
+    if a.get("gambar") == "butuh":
+        o = '<div class="dj">KEBUTUHAN: 10</div><div class="df">'
+        for n, isi, k, ket in (("Fakir", 4, "empat", "kurang dari separuh"), ("Miskin", 5, "lima", "separuh"), ("Miskin", 9, "sembilan", "lebih, belum cukup")):
+            m = saat(ws, k); o += f'<div class="bt2" data-a="{m:.3f}"><div class="bk"><span>{n}: {isi}</span><small>{ket}</small></div><div class="sel">' + "".join(f'<i class="{"ya" if j < isi else ""}" style="--w:{"#B9643C" if n == "Fakir" else "#E2B04A"}"><b></b></i>' for j in range(10)) + "</div></div>"
+        return o + "</div>"
+    return ""
+penuh = lambda a: bool(a.get("daftar") or a.get("gambar") == "butuh")
+
+def buat(ID, nama=None):
+    D = json.loads((ROOT / f"src/reel/{ID}.json").read_text("utf-8")); ASLI = ID; ID = D.get("sumber", ID); seri = "sumber" in D; T = D["durasi"]; A = D["adegan"]
     acak = random.Random(7)
-    dir_ = ROOT / "hyperframes" / ID; aset = dir_ / "assets"; shutil.rmtree(aset, ignore_errors=True); (aset / "fonts").mkdir(parents=True)
+    dir_ = ROOT / "hyperframes" / ASLI; aset = dir_ / "assets"; shutil.rmtree(aset, ignore_errors=True); (aset / "fonts").mkdir(parents=True)
     for f in ("amiri-arabic-400-normal", "amiri-arabic-700-normal", "amiri-latin-400-normal", "amiri-latin-700-normal", "lora-latin-400-normal", "lora-latin-700-normal", "lora-latin-400-italic"): shutil.copy(ROOT / f"public/fonts/{f}.woff2", aset / "fonts")
-    shutil.copy(ROOT / "public/brand/logo-santri-langit-2.jpg", aset / "logo.jpg"); shutil.copy(ROOT / f"public/narasi/reel-syarah/{ID}.mp3", aset / "suara.mp3"); shutil.copy(GSAP, aset)
+    shutil.copy(ROOT / "public/brand/logo-santri-langit-2.jpg", aset / "logo.jpg"); shutil.copy(ROOT / f"public/narasi/reel-syarah/{ASLI}.mp3", aset / "suara.mp3"); shutil.copy(GSAP, aset)
     # langit
     bint = "".join(f'<circle class="bt" cx="{acak.randint(20, 1060)}" cy="{acak.randint(20, 1380)}" r="{acak.choice([1.6, 2, 2.4, 3.4])}" fill="#FFF3D0" opacity="{acak.uniform(.25, .8):.2f}"/>' for _ in range(90))
     debu = "".join(f'<circle class="db" cx="{acak.randint(40, 1040)}" cy="{acak.randint(900, 1650)}" r="{acak.choice([2.5, 3.5, 4.5])}" fill="#F2C46D" opacity="0"/>' for _ in range(22))
@@ -90,32 +107,39 @@ def buat(ID, nama):
     kilau = "".join(f'<rect class="kl" x="{850 + acak.randint(-90, 60)}" y="{1728 + i * 20}" width="{acak.randint(50, 130)}" height="4" rx="2" fill="#F4E6B8" opacity=".25"/>' for i in range(8))
     adegan = []; judul = []; lalu = -1
     for i, a in enumerate(A):
-        L = a["selesai"] - a["mulai"]; kls = f'id="a{i}" class="clip adegan" data-start="{a["mulai"]:.3f}" data-duration="{L:.3f}" data-track-index="1"'
+        L = a["selesai"] - a["mulai"]; kls = f'id="a{i}" class="clip adegan" data-start="{a["mulai"]:.3f}" data-duration="{L:.3f}" data-track-index="1"'; pn = penuh(a)
         if a["jenis"] == "hook":
             isi = '<div class="hook">' + "".join(f'<div class="baris-hook" data-a="{k[0][1]:.3f}">' + " ".join(f'<span class="topeng"><span class="h{" emas" if w[0] in TEKAN[ID] else ""}" data-a="{w[1]:.3f}">{E(w[0])}</span></span>' for w in k) + "</div>" for k in a["kalimat"]) + "</div>"
+        elif a["jenis"] == "bagian":
+            isi = f'<div class="hook buka"><div class="bk1">BAGIAN {D["episode"]}</div><div class="bk2">{E(D["judul"])}</div></div>'
         elif a["jenis"] == "penutup":
-            isi = '<div class="tutup"><div class="tt">' + "<br>".join(" ".join(f'<span class="topeng"><span class="h" data-a="{w[1]:.3f}">{E(w[0])}</span></span>' for w in k) for k in a["teks"]) + f'</div><div class="lanjut"><b>EPISODE BERIKUTNYA</b><span>{E(D["lanjut"])}</span></div><div class="sumber"><b>SUMBER</b>Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami<br>Kasyifatus Saja, Syekh Muhammad Nawawi al-Bantani</div></div>'
+            isi = '<div class="tutup"><div class="tt">' + "<br>".join(" ".join(f'<span class="topeng"><span class="h" data-a="{w[1]:.3f}">{E(w[0])}</span></span>' for w in k) for k in a["teks"]) + f'</div><div class="lanjut"><b>{E(D["bersambung"][0]) if seri else "EPISODE BERIKUTNYA"}</b><span>{E(D["bersambung"][1] if seri else D["lanjut"])}</span></div><div class="sumber"><b>SUMBER</b>Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami<br>Kasyifatus Saja, Syekh Muhammad Nawawi al-Bantani</div></div>'
         else:
             matan = a["jenis"] == "matan"
             if matan:
-                n = len(a["arab"]); fs = 78 if n > 8 else 86 if n > 4 else 112
-                dalam = f'<div class="label">MATAN SAFINATUN NAJAH</div><div class="arab" style="font-size:{fs}px">{kata(a["arab"], "ar")}</div><div class="arti">{kata(a["teks"], "id")}</div>'
+                n = len(a["arab"]); fs = 88 if a.get("pengantar") else 78 if n > 8 else 86 if n > 4 else 112
+                dalam = f'<div class="label">{E(a.get("label") or "MATAN SAFINATUN NAJAH")}</div>' + (f'<div class="antar">{kata(a["pengantar"], "id")}</div>' if a.get("pengantar") else "") + f'<div class="arab" style="font-size:{fs}px">{kata(a["arab"], "ar")}</div><div class="arti">{kata(a["teks"], "id")}</div>' + (f'<div class="antar rw">{kata(a["teks2"], "id")}</div>' if a.get("teks2") else "")
             else:
                 ly = layar(a["teks"]); besar = 46 if max(map(len, ly)) > 18 else 50
-                dalam = f'<div class="label">PENJELASAN SYEKH NAWAWI · HLM. {a["hlm"]}</div><div class="kutip" style="font-size:{40 if len(a["kutip"]) > 90 else 48}px">{E(a["kutip"])}</div><div class="tumpuk" style="font-size:{besar}px">' + "".join(f'<div class="ly" data-a="{l[0][1]:.3f}">{kata(l, "id")}</div>' for l in ly) + "</div>"
+                dalam = f'<div class="label">PENJELASAN SYEKH NAWAWI · HLM. {a["hlm"]}</div><div class="kutip" style="font-size:{40 if len(a["kutip"]) > 90 else 48}px">{E(a["kutip"])}</div><div class="tumpuk" style="font-size:{besar}px">' + "".join(f'<div class="ly" data-a="{l[0][1]:.3f}">{kata(l, "id")}</div>' for l in ly) + "</div>" + daftar(a)
             sudut = "".join(f'<svg class="sudut u{q}" width="64" height="64" viewBox="0 0 64 64"><path d="M 6 58 L 6 26 L 16 16 L 26 6 L 58 6" fill="none" stroke="#D9A63E" stroke-width="4" stroke-linecap="round"/><polygon points="{bintang8(15, 15, 7)}" fill="#D9A63E"/></svg>' for q in range(4))
-            isi = f'<div class="kartu">{sudut}{dalam}</div>'
+            isi = f'<div class="kartu{" penuh" if pn else ""}">{sudut}{dalam}</div>'
         adegan.append(f"<div {kls}>{isi}</div>")
         r = a["rukun"]
         if a["jenis"] in ("matan", "syarah") and r != lalu:
             z = next((b["mulai"] for b in A[i:] if b["rukun"] != r or b["jenis"] == "penutup"), T)
-            teks = f'<i>{r}</i>{E(NAMA[ID][r-1])}' if r else E(D["judul"])
+            teks = f'<i>{r}</i>{E(NAMA[ID][r-1])}' if r else E("Lima Rukun Islam" if seri else D["judul"])
             judul.append(f'<div id="j{r}" class="clip judul" data-start="{a["mulai"]:.3f}" data-duration="{z - a["mulai"]:.3f}" data-track-index="2"><div class="jt">{teks}</div></div>'); lalu = r
     bab = []
     for a in A:
         if a["rukun"] and (not bab or bab[-1][0] != a["rukun"]): bab.append([a["rukun"], a["mulai"]])
+    pj = []
+    for a in A:
+        if penuh(a):
+            if pj and abs(pj[-1][1] - a["mulai"]) < .01: pj[-1][1] = a["selesai"]
+            else: pj.append([a["mulai"], a["selesai"]])
     ikon = "".join(f'<svg class="ikon" id="i{n+1}" viewBox="0 0 300 300" width="250" height="250">{x}</svg>' for n, x in enumerate(IKON[ID]))
-    data = {"T": T, "jenis": ID, "bab": bab, "t1": A[1]["mulai"], "akhir": A[-1]["mulai"], "kini": [[a["mulai"], a["selesai"], a["jenis"]] for a in A]}
+    data = {"penuh": pj, "buka": A[0]["jenis"] == "bagian", "hadis": next((a["arab"][0][1] for a in A if a.get("pengantar")), 0), "T": T, "jenis": ID, "bab": bab, "t1": A[1]["mulai"], "akhir": A[-1]["mulai"], "kini": [[a["mulai"], a["selesai"], a["jenis"]] for a in A]}
     H = f'''<!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920"><title>{E(D["judul"])}</title>
 <script src="assets/gsap.min.js"></script><style>
@@ -136,9 +160,14 @@ def buat(ID, nama):
 .arti{{margin-top:18px;background:#F6E3B8;border-radius:20px;padding:20px 28px;font-size:46px;line-height:1.36}}.tumpuk{{display:grid;margin-top:12px;line-height:1.35;align-items:center}}.ly{{grid-area:1/1}}
 .k{{display:inline-block}}.ar{{color:#2F5D3A}}
 .hook{{position:absolute;left:70px;right:70px;top:1010px;height:360px;text-align:center;font-size:76px;line-height:1.25}}.baris-hook{{position:absolute;inset:0}}.topeng{{display:inline-block;overflow:hidden;padding:0 3px 10px;margin-bottom:-10px;vertical-align:top}}.h{{display:inline-block}}.emas{{color:#F6CF7F}}
+.buka .bk1{{font-size:38px;letter-spacing:10px;color:#F2C46D}}.buka .bk2{{font-size:136px;line-height:1.15}}
+.antar{{font-size:42px;line-height:1.36;margin-top:10px}}.rw{{font-size:36px;margin-top:16px;color:#7A5A3A}}
+.penuh{{top:565px;padding:30px 46px 34px}}.penuh .tumpuk{{min-height:180px;font-size:44px!important;margin-top:8px}}.dj{{font-size:26px;letter-spacing:3px;color:#7A5A3A;margin:14px 0 10px;text-align:left}}.df{{display:flex;flex-direction:column;gap:10px}}.df.dua{{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(3,auto)}}
+.br{{display:flex;align-items:center;gap:20px;background:#F8EBCB;border-radius:18px;padding:6px 22px;font-size:37px;text-align:left;box-shadow:inset 0 0 0 0 #D9A63E}}.br em{{font-style:normal;width:46px;height:46px;line-height:44px;border-radius:50%;background:#D9A63E;color:#fff;text-align:center;font-size:30px;flex-shrink:0}}.br span{{flex:1;white-space:nowrap}}.br small{{font-size:34px;color:#2F5D3A;text-align:right}}
+.bt2{{margin-bottom:12px}}.bk{{display:flex;justify-content:space-between;align-items:baseline;font-size:42px}}.bk small{{font-size:32px;color:#7A5A3A}}.sel{{display:flex;gap:8px;margin-top:8px}}.sel i{{flex:1;height:46px;border:3px solid #B79A72;border-radius:11px;overflow:hidden}}.sel i:nth-child(5){{margin-right:14px}}.sel b{{display:block;height:100%;background:var(--w);transform-origin:0 100%}}.sel i:not(.ya) b{{display:none}}
 .tutup{{position:absolute;left:70px;right:70px;top:870px;text-align:center}}.tt{{font-size:64px;line-height:1.3}}.lanjut{{display:inline-block;margin-top:38px;border:3px solid #F2C46D;border-radius:24px;padding:18px 44px 22px;background:#0b103088}}.lanjut b,.sumber b{{display:block;font-size:25px;letter-spacing:4px;color:#F2C46D}}.lanjut span{{font-size:48px}}.sumber{{margin-top:36px;font-weight:400;font-size:30px;line-height:1.5}}
 </style></head><body>
-<div id="root" data-composition-id="{ID}" data-start="0" data-width="1080" data-height="1920" data-fps="30" data-duration="{T:.3f}">
+<div id="root" data-composition-id="{ASLI}" data-start="0" data-width="1080" data-height="1920" data-fps="30" data-duration="{T:.3f}">
 <div id="dunia"><svg class="penuh" width="1080" height="1920" viewBox="0 0 1080 1920" style="overflow:visible"><defs>
 <radialGradient id="gSinar"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".85"/><stop offset=".45" stop-color="#F2C46D" stop-opacity=".3"/><stop offset="1" stop-color="#F2C46D" stop-opacity="0"/></radialGradient>
 <radialGradient id="gBulan"><stop offset="0" stop-color="#FFF6D8" stop-opacity=".5"/><stop offset="1" stop-color="#FFF6D8" stop-opacity="0"/></radialGradient>
@@ -152,7 +181,7 @@ def buat(ID, nama):
 {ombak("o1", 1700, 22, 360, "#22305F")}{kilau}
 <g id="kapal"><g id="goyang"><circle id="lampu" cx="70" cy="-40" r="90" fill="url(#gSinar)"/><path d="M 0 -6 L 0 -236" stroke="#C9B38A" stroke-width="6"/><path class="layar" d="M 6 -226 C 60 -170 104 -90 108 -22 L 6 -22 Z" fill="#FBF3E2"/><path class="layar" d="M -6 -200 C -50 -150 -86 -80 -90 -26 L -6 -26 Z" fill="#E6D8B8"/><path id="panji" d="M 0 -236 C 14 -250 26 -238 44 -248 L 44 -228 C 26 -218 14 -230 0 -216 Z" fill="#F2C46D"/><path d="M -124 0 L 126 0 C 116 30 98 46 84 48 L -88 48 C -104 40 -118 22 -124 0 Z" fill="#7A5A3A"/><path d="M -124 0 L 126 0 L 122 12 L -120 12 Z" fill="#A67F55"/><circle cx="70" cy="-34" r="9" fill="#FFE9B0"/><path d="M 70 -25 L 70 0" stroke="#C9B38A" stroke-width="4"/></g></g>
 {ombak("o2", 1758, 26, 300, "#172350")}{ombak("o3", 1822, 24, 420, "#0E1738")}{debu}</svg></div>
-<div id="kepala"><div class="pil">SAFINATUN NAJAH · EPISODE {D["episode"]}</div><div class="mrk"><img src="assets/logo.jpg" alt="">santri_langit.id</div></div>
+<div id="kepala"><div class="pil">{E(D["kepala"]) if seri else "SAFINATUN NAJAH · EPISODE " + str(D["episode"])}</div><div class="mrk"><img src="assets/logo.jpg" alt="">santri_langit.id</div></div>
 <div id="wadah">{bangunan() if ID == "rukun-islam" else rasi()}</div>
 <div id="medali"><svg class="cincin" viewBox="0 0 300 300"><circle cx="150" cy="150" r="146" fill="#131C44" fill-opacity=".85"/><circle id="lingkar" cx="150" cy="150" r="144" fill="none" stroke="#E2B04A" stroke-width="5" stroke-dasharray="905" transform="rotate(-90 150 150)"/></svg>{ikon}</div>
 {"".join(judul)}
@@ -160,9 +189,9 @@ def buat(ID, nama):
 <audio id="suara" src="assets/suara.mp3" data-start="0" data-duration="{T:.3f}" data-track-index="9" data-volume="1"></audio>
 </div><script>const D={json.dumps(data)};
 {GERAK}
-window.__timelines=window.__timelines||{{}};window.__timelines[{json.dumps(ID)}]=tl;</script></body></html>'''
-    (dir_ / "index.html").write_text(H, "utf-8"); (dir_ / "meta.json").write_text(json.dumps({"id": ID, "name": D["judul"]}))
-    print(ID, T)
+window.__timelines=window.__timelines||{{}};window.__timelines[{json.dumps(ASLI)}]=tl;</script></body></html>'''
+    (dir_ / "index.html").write_text(H, "utf-8"); (dir_ / "meta.json").write_text(json.dumps({"id": ASLI, "name": D["judul"]}))
+    print(ASLI, T)
 
 GERAK = r'''
 const T=D.T, tl=gsap.timeline({paused:true,defaults:{ease:"sine.inOut"}}), q=s=>gsap.utils.toArray(s), rnd=(()=>{let s=11;return()=>(s=(s*16807)%2147483647)/2147483647})();
@@ -189,12 +218,14 @@ if(iman){tl.fromTo("#atap",{scale:.7,opacity:1,svgOrigin:"450 372"},{scale:1,opa
 else{tl.fromTo(".alas",{y:26,opacity:1},{y:0,opacity:1,duration:.6,ease:"power3.out"},0);
  q(".tiang").forEach((t,i)=>tl.fromTo(t,{y:190,opacity:0},{y:0,opacity:1,duration:.85,ease:"back.out(1.25)"},.02+i*.24));
  tl.fromTo("#atap",{y:-36,opacity:1},{y:-28,opacity:1,duration:1.3,ease:"sine.out"},0).to("#atap",{y:0,duration:.55,ease:"bounce.out"},1.75)}
-tl.to("#wadah",{scale:1.03,duration:D.t1-2.6,transformOrigin:"50% 50%",ease:"sine.inOut"},2.4);
+if(!D.buka)tl.to("#wadah",{scale:1.03,duration:D.t1-2.6,transformOrigin:"50% 50%",ease:"sine.inOut"},2.4);
 // kecil ke atas
 tl.to("#wadah",{scale:.68,y:-66,duration:.95,ease:"power3.inOut"},D.t1-.25);
+if(D.buka){const r=D.bab[0][0],m=1.15;for(let i=0;i<N;i++)if(i!==r-1)tl.to(id(i),{opacity:i<r-1?.62:0,duration:.6},m);tl.to("#s"+r,{opacity:1,duration:.6},m);tl.to("#t"+r,{y:-22,duration:.3,ease:"power2.out"},m).to("#t"+r,{y:0,duration:.6,ease:"bounce.out"},m+.3);
+ tl.fromTo(".bk1",{opacity:0,y:30,letterSpacing:"26px"},{opacity:1,y:0,letterSpacing:"10px",duration:.8,ease:"power3.out"},.1);tl.fromTo(".bk2",{opacity:0,y:70,scale:.86},{opacity:1,y:0,scale:1,duration:.8,ease:"back.out(1.7)"},.95);tl.to(".buka",{y:-50,opacity:0,duration:.3,ease:"power2.in"},D.t1-.32)}
 const redup=(i,o,m)=>{tl.to(id(i),{opacity:o,duration:.6},m);if(iman)tl.to("#g"+(i+1),{opacity:Math.max(o,.05),duration:.6},m)};
-D.bab.forEach(([r,m],b)=>{
- if(!b){tl.to("#wadah",{scale:.6,x:-172,y:-76,duration:.9,ease:"power3.inOut"},m-.3);for(let i=0;i<N;i++)if(i!==r-1)redup(i,0,m-.2);
+D.bab.forEach(([r,m0],b)=>{const m=b||!D.buka?m0:D.t1;
+ if(!b){tl.to("#wadah",{scale:.6,x:-172,y:-76,duration:.9,ease:"power3.inOut"},m-.3);for(let i=0;i<N;i++)if(i!==r-1&&!D.buka)redup(i,0,m-.2);
   tl.fromTo("#medali",{opacity:0,scale:.3,rotation:-40},{opacity:1,scale:1,rotation:0,duration:.95,ease:"back.out(1.5)"},m-.05)}
  else{redup(r-2,.62,m-.2);redup(r-1,1,m);tl.to("#s"+(r-1),{opacity:0,duration:.5},m-.2);
   tl.to("#medali",{rotationY:90,duration:.24,ease:"power2.in"},m-.24).set("#medali",{rotationY:-90},m).to("#medali",{rotationY:0,duration:.6,ease:"back.out(1.6)"},m+.001);
@@ -206,13 +237,19 @@ D.bab.forEach(([r,m],b)=>{
  tl.fromTo("#i"+r,{scale:.8},{scale:1,duration:.8,ease:"back.out(2)",immediateRender:false},m);
 });
 hidup("#medali svg.cincin",{scale:1},{scale:1.025},2.2);
+// adegan daftar: panggung menyingkir, judul naik, kartu penuh
+D.penuh.forEach(([m,z])=>{tl.to("#wadah,#medali",{opacity:0,duration:.35,ease:"power2.in"},m-.3).to("#wadah,#medali",{opacity:1,duration:.5},z-.1);
+ q(".judul").forEach(j=>{const a=+j.dataset.start,b=a+ +j.dataset.duration;if(a<z&&b>m)tl.to(j,{y:-322,duration:.6,ease:"power3.inOut"},m-.3).to(j,{y:0,duration:.6,ease:"power3.inOut"},z-.35)})});
+q(".br").forEach(b=>{const a=+b.dataset.a,z=+b.dataset.z;tl.fromTo(b,{opacity:.25,x:-26,scale:.985},{opacity:1,x:0,scale:1,backgroundColor:"#F6DB98",boxShadow:"inset 0 0 0 4px #D9A63E",duration:.45,ease:"back.out(1.7)"},a-.12);tl.to(b,{backgroundColor:"#F8EBCB",boxShadow:"inset 0 0 0 0px #D9A63E",duration:.4},z-.15)});
+q(".bt2").forEach(b=>{const a=+b.dataset.a;tl.fromTo(b,{opacity:.4},{opacity:1,duration:.4},a-.1);tl.fromTo(b.querySelectorAll(".ya b"),{scaleY:0},{scaleY:1,duration:.4,ease:"back.out(1.6)",stagger:.07},a-.05)});
+if(!iman&&D.hadis){tl.to(".tiang",{y:120,opacity:0,duration:.35,stagger:.04,ease:"power2.in"},D.hadis-2.2).to(".tiang",{y:0,opacity:1,duration:.7,stagger:.36,ease:"back.out(1.3)"},D.hadis);tl.to("#atap",{y:-30,duration:.5},D.hadis-2.1).to("#atap",{y:0,duration:.5,ease:"bounce.out"},D.hadis+2.1)}
 // ikon bergerak
 q(".ray").forEach(r=>tl.fromTo(r,{rotation:0,svgOrigin:"150 150"},{rotation:T*7,svgOrigin:"150 150",duration:T,ease:"none"},0));q(".ray2").forEach(r=>tl.fromTo(r,{rotation:0,svgOrigin:"150 150"},{rotation:-T*10,svgOrigin:"150 150",duration:T,ease:"none"},0));
 hidup(".denyut",{scale:.95,transformOrigin:"50% 50%"},{scale:1.05},.95);hidup(".api",{scale:.93,opacity:.75,transformOrigin:"50% 60%"},{scale:1.08,opacity:1},.62);hidup(".ayun",{rotation:-7,svgOrigin:"150 70"},{rotation:7,svgOrigin:"150 70"},1.5);
 q(".koin").forEach((k,i)=>{const l=1.8;tl.fromTo(k,{y:-130},{y:52,duration:l,ease:"power1.in",repeat:Math.ceil(T/l)},i*.45);tl.fromTo(k,{opacity:0},{keyframes:[{opacity:1,duration:.3},{opacity:1,duration:1.5}],repeat:Math.ceil(T/l)},i*.45)});
 q(".kd").forEach((k,i)=>{const l=4.2,m=i*l/6;tl.fromTo(k,{x:-118,opacity:0},{x:118,duration:l,ease:"none",repeat:Math.ceil(T/l)},m);tl.fromTo(k,{y:-30,opacity:0},{keyframes:[{y:8,opacity:1,duration:l/2,ease:"sine.out"},{y:-30,opacity:0,duration:l/2,ease:"sine.in"}],repeat:Math.ceil(T/l)},m)});
 q(".kb").forEach((k,i)=>{const l=4.2,m=i*l/5;tl.fromTo(k,{x:118,opacity:0},{x:-118,duration:l,ease:"none",repeat:Math.ceil(T/l)},m);tl.fromTo(k,{opacity:0},{keyframes:[{opacity:.8,duration:l/2},{opacity:0,duration:l/2}],repeat:Math.ceil(T/l)},m)});
-const babDari=el=>{const n=+el.closest(".ikon").id.slice(1);return D.bab.find(b=>b[0]===n)[1]};
+const babDari=el=>{const n=+el.closest(".ikon").id.slice(1);return (D.bab.find(b=>b[0]===n)||[0,0])[1]};
 q(".baris").forEach((b,i)=>{const L=b.getTotalLength();tl.fromTo(b,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:.7,ease:"power1.out"},babDari(b)+.5+(i%6)*.28)});
 q(".tulis").forEach((b,i)=>{const m=babDari(b)+.6+i*1.25,L=+b.getAttribute("stroke-dasharray"),y=[116,156,196][i];tl.to(b,{strokeDashoffset:0,duration:1.05},m);tl.fromTo(".pena",{x:84,y},{x:84+L,y,duration:1.05,immediateRender:i===0},m);if(i<2)tl.to(".pena",{x:84,y:[156,196][i],duration:.2},m+1.05)});
 q(".jam").forEach(j=>{const m=babDari(j),z=(D.bab.find(b=>b[1]>m)||[0,D.akhir])[1];tl.fromTo(".pasiratas",{scaleY:1,svgOrigin:"150 146"},{scaleY:.2,svgOrigin:"150 146",duration:z-m,ease:"none"},m);tl.fromTo(".pasirbawah",{scaleY:.15,svgOrigin:"150 232"},{scaleY:1.15,svgOrigin:"150 232",duration:z-m,ease:"none"},m);hidup(".alir",{opacity:.6},{opacity:1},.2)});
@@ -237,4 +274,5 @@ for(let i=0;i<N;i++){redup(i,1,p+.3+i*.13);tl.to("#s"+(i+1),{opacity:.45,duratio
 tl.fromTo(".lanjut",{opacity:0,y:50,scale:.94},{opacity:1,y:0,scale:1,duration:.8,ease:"back.out(1.6)"},p+1.6);hidup(".lanjut",{boxShadow:"0 0 0px #F2C46D00"},{boxShadow:"0 0 34px #F2C46D88"},1.1);
 tl.fromTo(".sumber",{opacity:0,y:30},{opacity:1,y:0,duration:.8,ease:"power2.out"},p+2.1);
 '''
-for ID, nama in (("rukun-islam", "01-rukun-islam"), ("rukun-iman", "02-rukun-iman")): buat(ID, nama)
+for f in sorted((ROOT / "src/reel").glob("*.json")):
+    if len(sys.argv) < 3 or f.stem in sys.argv[2:]: buat(f.stem)
