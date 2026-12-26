@@ -83,3 +83,4 @@ panel 1 tokoh di pintu, panel 2 tokoh sudah di masjid. Jadi tidak perlu klip vid
   yang lebih dekat kamera tampak lebih tinggi (2:187 suami x1,3 di mode halus). Tangan yang bicara ikut bergerak per kalimat.
 - Tidur: kepala terkantuk (terkulai pelan, tersentak), `tidur: true` = napas dalam & lambat.
 - Timelapse (opsi): `TimelapseMalam` - lampu berkedip cepat & meredup, cahaya bulan bergeser. Untuk adegan menunggu lama.
+- Tokoh yang pergi (mis. istri 2:187) lebih baik MEMUDAR ke dalam rumah daripada digambar berjalan dengan pose seadanya (masukan pemilik).

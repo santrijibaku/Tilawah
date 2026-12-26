@@ -1786,6 +1786,7 @@ const AdeganPeriukKosong: React.FC<{durasi: number; redup?: boolean}> = ({durasi
   // suami lebih dekat ke kamera daripada istri (di tangga pintu) -> harus tampak lebih tinggi (masukan pemilik)
   const sR = ((PULANG.skala * 797) / 838) * (React.useContext(ModeHalus) ? 1.3 : 1);
   const xm = xPulang(183); // durasi adegan pulang (21,91-28,02 dtk)
+  const halusP = React.useContext(ModeHalus);
   return (
     <AbsoluteFill>
       <Sequence durationInFrames={a}>
@@ -1800,9 +1801,15 @@ const AdeganPeriukKosong: React.FC<{durasi: number; redup?: boolean}> = ({durasi
           <Cahaya x={360} y={560} r={420} warna="#FFB070" kuat={0.35} />
           <Peran
             babak={[
-              {g: {l: ISTRI, i: 0}, dari: 0, x: 735, y: 1072, s: 0.42, cermin: true, bicara: true, bagian: gerakIstriMenjawab},
-              {g: {l: ISTRI, i: 1}, dari: Math.round(d2 * 0.34), x: 715, y: 1080, s: 0.42, ke: [-170, 1160, 0.47], sampai: d2 + 20, langkah: true},
+              // mode halus: istri tidak digambar berjalan pergi (masukan pemilik: tidak pas) - cukup memudar masuk ke dalam rumah
+              ...(halusP
+                ? [{g: {l: ISTRI, i: 0}, dari: 0, x: 735, y: 1072, s: 0.42, cermin: true, bicara: true, bagian: gerakIstriMenjawab, hilang: Math.round(d2 * 0.4)}]
+                : [
+                    {g: {l: ISTRI, i: 0}, dari: 0, x: 735, y: 1072, s: 0.42, cermin: true, bicara: true, bagian: gerakIstriMenjawab},
+                    {g: {l: ISTRI, i: 1}, dari: Math.round(d2 * 0.34), x: 715, y: 1080, s: 0.42, ke: [-170, 1160, 0.47] as [number, number, number], sampai: d2 + 20, langkah: true},
+                  ]),
             ]}
+            pudar={halusP ? 22 : 14}
           />
           <Peran
             babak={[
