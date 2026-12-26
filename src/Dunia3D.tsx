@@ -1,3 +1,4 @@
+import {Batu, BayangKontak, getTenun} from './Detail3D';
 import React, {useEffect, useMemo} from 'react';
 import * as THREE from 'three';
 
@@ -173,7 +174,7 @@ export const Manusia: React.FC<{
         {/* manset */}
         <mesh position={[0, 0.0, 0]} castShadow>
           <cylinderGeometry args={[0.052, 0.062, 0.045, 18]} />
-          <meshStandardMaterial color={gamis} roughness={0.85} />
+          <meshStandardMaterial color={gamis} roughness={0.85} bumpMap={getTenun()} bumpScale={0.6} />
         </mesh>
         <mesh position={[0, -0.02, 0]}>
           <torusGeometry args={[0.058, 0.008, 8, 24]} />
@@ -209,6 +210,7 @@ export const Manusia: React.FC<{
   const kepalaY = 1.5;
   return (
     <group position={[x, tinggi, z]} rotation={[0, rotY, 0]} scale={skala}>
+      <BayangKontak r={0.55} />
       {/* kaki / sandal */}
       {[kk, kr].map((k, i) => (
         <group key={i} position={k.p} rotation={[k.ang, 0, 0]}>
@@ -226,7 +228,7 @@ export const Manusia: React.FC<{
       {/* badan atas bergerak (bob, puntir, condong) */}
       <group position={[0, bobY, 0]} rotation={[condong, puntir, 0]}>
         <mesh geometry={gJubah} castShadow receiveShadow>
-          <meshStandardMaterial color={gamis} roughness={0.88} side={THREE.DoubleSide} />
+          <meshStandardMaterial color={gamis} roughness={0.88} side={THREE.DoubleSide} bumpMap={getTenun()} bumpScale={0.8} />
         </mesh>
         <mesh geometry={gDepan}>
           <meshStandardMaterial color={dalam} roughness={0.85} side={THREE.DoubleSide} />
@@ -249,7 +251,7 @@ export const Manusia: React.FC<{
         {[-1, 1].map((s) => (
           <mesh key={s} position={[s * 0.205, 1.425, 0]} castShadow>
             <sphereGeometry args={[0.07, 16, 12]} />
-            <meshStandardMaterial color={gamis} roughness={0.88} />
+            <meshStandardMaterial color={gamis} roughness={0.88} bumpMap={getTenun()} bumpScale={0.8} />
           </mesh>
         ))}
         {lengannya(kanan, -1)}
@@ -472,7 +474,7 @@ export const Masjid3D: React.FC<{lebar?: number; tinggi?: number}> = ({lebar = 1
     <group key={key} position={[px, 0, 0.2]}>
       <mesh position={[0, 6.2, 0]} castShadow>
         <cylinderGeometry args={[0.55, 0.7, 12.4, 24]} />
-        <meshStandardMaterial color="#E6CF9E" roughness={0.88} />
+        <Batu warna="#E6CF9E" ulang={[6, 4]} blok={[6, 10]} seed={8} bump={1.2} />
       </mesh>
       {[4.5, 8.2].map((y) => (
         <mesh key={y} position={[0, y, 0]} castShadow>
@@ -497,7 +499,7 @@ export const Masjid3D: React.FC<{lebar?: number; tinggi?: number}> = ({lebar = 1
   return (
     <group>
       <mesh geometry={geo} position={[0, 0, 0]} castShadow receiveShadow>
-        <meshStandardMaterial color="#E3CA98" roughness={0.9} />
+        <Batu warna="#E3CA98" ulang={[0.9, 0.9]} blok={[4, 8]} seed={3} bump={1.4} />
       </mesh>
       <mesh position={[lebar / 2, 3.2, -1.4]} receiveShadow>
         <boxGeometry args={[lebar, tinggi, 2]} />
@@ -506,7 +508,7 @@ export const Masjid3D: React.FC<{lebar?: number; tinggi?: number}> = ({lebar = 1
       {tepi}
       <mesh position={[lebar / 2, tinggi + 0.7, 2.2]} castShadow>
         <cylinderGeometry args={[3.6, 3.9, 1.4, 40]} />
-        <meshStandardMaterial color="#E3CA98" roughness={0.88} />
+        <Batu warna="#E3CA98" ulang={[8, 1]} blok={[6, 4]} seed={9} bump={1.2} />
       </mesh>
       <mesh position={[lebar / 2, tinggi + 1.4, 2.2]} castShadow>
         <sphereGeometry args={[3.5, 48, 28, 0, Math.PI * 2, 0, Math.PI / 2]} />
@@ -560,19 +562,19 @@ export const Rumah3D: React.FC<{lebar?: number; dalam?: number; tinggi?: number}
   return (
     <group>
       <mesh geometry={depan} castShadow receiveShadow>
-        <meshStandardMaterial color={c} roughness={0.95} />
+        <Batu warna="#B8905F" ulang={[1, 1]} blok={[3, 7]} seed={14} bump={1.4} />
       </mesh>
       <mesh position={[lebar / 2, tinggi / 2, -dalam]} castShadow receiveShadow>
         <boxGeometry args={[lebar, tinggi, 0.35]} />
-        <meshStandardMaterial color={c} roughness={0.95} />
+        <Batu warna="#B8905F" ulang={[1, 1]} blok={[3, 7]} seed={14} bump={1.4} />
       </mesh>
       <mesh position={[0.17, tinggi / 2, -dalam / 2]} castShadow receiveShadow>
         <boxGeometry args={[0.35, tinggi, dalam]} />
-        <meshStandardMaterial color={c} roughness={0.95} />
+        <Batu warna="#B8905F" ulang={[1, 1]} blok={[3, 7]} seed={14} bump={1.4} />
       </mesh>
       <mesh position={[lebar - 0.17, tinggi / 2, -dalam / 2]} castShadow receiveShadow>
         <boxGeometry args={[0.35, tinggi, dalam]} />
-        <meshStandardMaterial color={c} roughness={0.95} />
+        <Batu warna="#B8905F" ulang={[1, 1]} blok={[3, 7]} seed={14} bump={1.4} />
       </mesh>
       <mesh position={[lebar / 2, tinggi + 0.12, -dalam / 2]} castShadow>
         <boxGeometry args={[lebar + 0.4, 0.24, dalam + 0.4]} />

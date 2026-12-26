@@ -109,3 +109,8 @@ Umpan balik F3: zoom ekstrem hilangkan; bentuk manusia tidak seperti manusia; ya
 ## 3i. Uji 3D v2 — gerak dihaluskan dan disesuaikan cerita
 - Perbaikan: langkah kaki mengikuti jarak dengan percepatan/perlambatan (tidak meluncur); kantong selalu dipegang tangan yang membawanya (Yazid → laki-laki di masjid → Ma'n → dibawa ke dada); kepala menoleh mendahului badan; sedikit menunduk saat menyerahkan/menerima; Ma'n datang dari luar layar; rumah didekatkan agar Ma'n sempat tiba sebelum adegan dalam rumah; kambing digeser dari jalur.
 - Video: arsip-uji/uji-3d-v2.mp4. Teks, narasi, kamera tidak diubah.
+
+## 3j. Uji 3D v3 — detail objek + transisi sapuan cahaya (belajar dari 2 video referensi)
+- Teknik dipelajari: (1) detail ditambah bertahap pada adegan yang sama (tanah datar → relief → batu → bangunan), (2) tekstur relief (normal/bump/roughness) membuat benda low-poly terlihat nyata, (3) transisi berupa garis cahaya tipis yang menyapu layar, cepat dan bersih, (4) kedalaman lewat debu/atmosfer. Ilustrasi/objek referensi TIDAK ditiru.
+- Diterapkan: `src/Detail3D.tsx` — tekstur batu + peta relief (masjid, rumah, menara), tenun kain pada gamis, bayangan lembut di kaki, tangga, tembok rendah, bangku, guci, keranjang kurma, tenda kain, kerikil/rumput kecil, debu melayang, berkas cahaya; transisi `Sapu` (garis emas 14 frame) menggantikan balik-halaman yang dinilai terlalu berlebihan.
+- Video: arsip-uji/uji-3d-v3.mp4. Lonjakan terang di frame 228 & 291–292 = sapuan cahaya/pembuka adegan, bukan kedip.

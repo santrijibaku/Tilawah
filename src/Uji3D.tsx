@@ -1,10 +1,10 @@
+import {Sapu, Tangga3D, Bangku3D, Guci3D, Keranjang3D, TembokRendah3D, Kisi3D, Tenda3D, Sebar, Debu, BerkasCahaya} from './Detail3D';
 import React, {useLayoutEffect} from 'react';
 import {AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
 import {Akun, Subtitle, clamp, ez} from './UjiKarakter';
-import {Halaman} from './UjiTenang3';
 import {AirMancur3D, Kambing3D, Kantong3D, Lantai, Lentera3D, Manusia, Masjid3D, Palem3D, Ruang3D, Rumah3D, V3, ease, mix, mixV, sm} from './Dunia3D';
 
 // UJI 3D — hadist 40 (teks dan suara lama). Tokoh 3D berkerangka, kamera sinematik yang tenang (tanpa zoom ekstrem), transisi balik halaman kitab.
@@ -42,6 +42,8 @@ const buatJalur = (pts: [number, number][]) => {
     },
   };
 };
+
+const SapuL: React.FC<{a: number; b: number; children: React.ReactNode}> = ({a, b, children}) => <Sapu a={a} b={b} f={useCurrentFrame()}>{children}</Sapu>;
 
 const STEP = 0.52;
 const PTUKAR: V3 = [-0.5, 1.12, 0.0];
@@ -217,6 +219,22 @@ const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number}> 
       <Kambing3D p={[-5.6 + Math.sin(f / 55) * 0.4, 0, 4.4]} rotY={0.9} f={f} />
       <Kambing3D p={[-3.9, 0, 5.2 + Math.sin(f / 61) * 0.3]} rotY={-0.4} f={f} />
       <Kambing3D p={[-6.9, 0, 3.6]} rotY={2.2} f={f} />
+      <Tangga3D p={[-6, 0, -12.1]} lebar={2.6} n={3} />
+      <TembokRendah3D p={[-3.2, 0, -9.6]} panjang={5} />
+      <TembokRendah3D p={[7.4, 0, -9.6]} panjang={4} />
+      <Bangku3D p={[-2.3, 0, -3.6]} rotY={0.2} />
+      <Bangku3D p={[4.2, 0, -2.4]} rotY={-0.5} />
+      <Guci3D p={[-1.2, 0, -4.2]} s={1.1} />
+      <Guci3D p={[-0.8, 0, -4.4]} s={0.8} warna="#8F5B38" />
+      <Guci3D p={[3.0, 0, -7.4]} s={1.2} warna="#B27A48" />
+      <Keranjang3D p={[-3.5, 0, -2.2]} />
+      <Keranjang3D p={[2.0, 0, -4.4]} />
+      <Tenda3D p={[-2.0, 2.5, -8.8]} w={4} d={2.4} f={f} />
+      <Sebar n={60} x={[-12, 10]} z={[-9, 6]} seed={5} jenis="batu" />
+      <Sebar n={45} x={[-12, 10]} z={[-9, 6]} seed={8} jenis="rumput" />
+      <Debu f={f} pusat={[-1, 0.2, -1]} sebar={[14, 4, 10]} />
+      <BerkasCahaya p={[3, 4, -2]} rot={[0.1, -0.5, 0.45]} w={3} h={9} opa={0.14} />
+      <BerkasCahaya p={[-2, 4, -4]} rot={[0.1, -0.5, 0.45]} w={2.2} h={9} opa={0.1} />
 
       <Manusia x={t1.x} z={t1.z} rotY={t1.rot} f={f} fase={(Math.PI * tg * 0.04) / STEP} jalan={1} gamis="#7B6A52" jenggot />
       <Manusia x={t2.x} z={t2.z} rotY={t2.rot} f={f} fase={(Math.PI * tg * 0.038) / STEP} jalan={1} gamis="#6C7F7A" sorban={false} />
@@ -291,6 +309,10 @@ const Interior: React.FC = () => {
       <hemisphereLight args={['#9A8268', '#4A3220', 1.3]} />
       <directionalLight position={[3, 5, 8]} intensity={0.9} color="#FFD9A0" />
       <Ruang3D f={g} />
+      <Debu f={g} pusat={[0, 0.1, 0]} sebar={[6, 3, 4]} n={70} />
+      <BerkasCahaya p={[2.2, 2.2, -1.5]} rot={[0, 0.3, 0.6]} w={1.6} h={5} opa={0.16} />
+      <Guci3D p={[-2.1, 0, -0.6]} s={1.3} />
+      <Keranjang3D p={[2.4, 0, -0.4]} isi={false} />
       <Manusia x={ayahX} z={ayahZ} rotY={ayahR} f={g} gamis="#7A5C42" jenggot tangan={{kanan: tA}} />
       <Manusia x={anakX} z={anakZ} rotY={anakR} f={g} gamis="#3F7C7C" kain="#D8CDB8" sorban={false} tangan={{kanan: dadaR, kiri: dadaK}} tunduk={0.05 + 0.18 * ez(g, 12, 40, 0, 1)} />
       <Kantong3D p={kantong} f={g} />
@@ -310,25 +332,25 @@ export const Uji3D: React.FC = () => {
         </AbsoluteFill>
       </Sequence>
       <Sequence from={218} durationInFrames={90} layout="none">
-        <Halaman a={66} b={88}>
+        <SapuL a={70} b={84}>
           <AbsoluteFill>
             <Burung offset={218} />
           </AbsoluteFill>
-        </Halaman>
+        </SapuL>
       </Sequence>
       <Sequence from={90} durationInFrames={160} layout="none">
-        <Halaman a={134} b={156}>
+        <SapuL a={136} b={150}>
           <AbsoluteFill>
             <Adegan2 offset={90} />
           </AbsoluteFill>
-        </Halaman>
+        </SapuL>
       </Sequence>
       <Sequence from={0} durationInFrames={112} layout="none">
-        <Halaman a={90} b={110}>
+        <SapuL a={94} b={108}>
           <AbsoluteFill>
             <Adegan1 />
           </AbsoluteFill>
-        </Halaman>
+        </SapuL>
       </Sequence>
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(20,8,0,0.4) 100%)'}} />
       <Akun />
