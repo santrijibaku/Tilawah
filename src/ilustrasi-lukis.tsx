@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, Loop, OffthreadVideo, random, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {FilterKedalaman, KameraKonteks} from './kamera';
 import {ModeHalus, SAPU, SAPU_AWAL} from './transisi';
+import {ARABIC_FONT, SERIF_FONT} from './fonts-kisah';
 import infoMajelis from '../public/latar-ai/majelis/info.json';
 import infoBerbalik from '../public/latar-ai/berbalik/info.json';
 import infoShalat1 from '../public/latar-ai/shalat-1/info.json';
@@ -328,8 +329,10 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
   const f = useCurrentFrame();
   // berdiri: tiang cahaya tinggi & ramping (setinggi orang dewasa di adegan); duduk: lebih rendah & lebar
   // tinggiP/lebarP: samakan dengan tinggi tokoh lain di adegan supaya terasa SOSOK bercahaya (bukan titik)
-  const tinggi = tinggiP ?? (duduk ? 250 : 440);
-  const lebar = lebarP ?? (duduk ? 220 : 150);
+  // masukan pemilik: cahaya diperbesar & diperpanjang + penanda nama, supaya jelas ini kehadiran Nabi ﷺ (tetap tanpa figur)
+  const tinggi = tinggiP ?? (duduk ? 380 : 600);
+  const lebar = lebarP ?? (duduk ? 300 : 230);
+  const intiP = true;
   const pusatY = tanah - tinggi * 0.55;
   const denyut = 0.92 + 0.08 * Math.sin(f / 17);
   const langkah = jejak ? Array.from({length: 8}).map((_, i) => {
@@ -365,7 +368,7 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
           : 'radial-gradient(ellipse 50% 50% at 50% 50%, rgba(255,252,236,0.98) 0%, rgba(255,242,206,0.8) 45%, rgba(255,226,160,0.25) 68%, rgba(255,214,140,0) 80%)',
         filter: 'blur(8px)', opacity: Math.min(1, 1.15 * kuat * denyut),
       }} />
-      {tinggiP ? (
+      {intiP ? (
         // inti cahaya yang lebih padat: terasa ada sosok yang hadir, tetap tanpa garis/bentuk tubuh & wajah
         <div style={{
           position: 'absolute', left: x - lebar * 0.32, top: tanah - tinggi * 0.92, width: lebar * 0.64, height: tinggi * 0.92, borderRadius: '50% 50% 40% 40%', mixBlendMode: 'screen',
@@ -374,6 +377,15 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
         }} />
       ) : null}
       <Butiran jumlah={14} warna="#FFF3D0" atas={tanah - tinggi - 80} bawah={tanah} naik ukuran={4} />
+      {/* penanda nama di atas cahaya */}
+      <div style={{
+        // di tengah tiang cahaya (selalu ikut terlihat bersama cahayanya, tidak terpotong tepi atas/kartu)
+        position: 'absolute', left: x - 160, top: tanah - tinggi * 0.66, width: 320, textAlign: 'center',
+        opacity: kuat < 0.7 ? 0 : Math.min(1, kuat), textShadow: '0 0 10px rgba(255,252,236,1), 0 0 22px rgba(255,236,190,0.9)',
+      }}>
+        <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 44, color: '#5A3608', direction: 'rtl', lineHeight: 1.35}}>مُحَمَّدٌ رَسُولُ ٱللَّهِ ﷺ</div>
+        <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 21, color: '#6B4310', letterSpacing: 0.3}}>Muhammad Rasulullah ﷺ</div>
+      </div>
     </>
   );
 };
@@ -704,7 +716,7 @@ const AdeganMajelis: React.FC<{durasi: number; redup?: boolean}> = ({durasi, red
   ];
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.06]} geser={[10, -10]}>
-      <HadirNabi x={880} tanah={1185} duduk />
+      <HadirNabi x={790} tanah={1185} duduk />
       {posisi.map(([i, x, y, sk], k) => (
         <TokohUrutan key={k} urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} goyang={0.7} tunda={k * 23} hormatKe={880} />
       ))}
@@ -867,7 +879,7 @@ const AdeganTanyaNabi: React.FC<{durasi: number; redup?: boolean; sahabat?: bool
   // bagian kedua: sudut pandang Nabi ﷺ — kamera dari tempat beliau, cahaya buram di tepi kiri depan
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={pov ? [1.42, 1.48] : [1.0, 1.06]} titik={pov ? '62% 64%' : '50% 62%'} geser={pov ? [0, 0] : [-10, 10]}>
-      <HadirNabi x={180} tanah={1215} jejak="kanan" kuat={pov ? 0.55 : 1} />
+      <HadirNabi x={320} tanah={1215} jejak="kanan" kuat={pov ? 0.55 : 1} />
       <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={600} y={1215} skala={0.47} jangkar="tengah" bicara warna={sahabat ? PUTIH_SAHABAT : undefined} />
       <TokohUrutan urutan={[{g: {l: DEBAT, i: 1}, mulai: 0}]} x={850} y={1205} skala={0.45} jangkar="tengah" />
       <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
@@ -881,7 +893,7 @@ const AdeganBerpalingCahaya: React.FC<{durasi: number; redup?: boolean}> = ({dur
   const balik = Math.round(Math.min(durasi * 0.4, 70));
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.04, 1.08]}>
-      <HadirNabi x={180} tanah={1215} jejak="kanan" />
+      <HadirNabi x={320} tanah={1215} jejak="kanan" />
       <TokohPergi x={700} y={1210} skala={0.48} balik={balik} />
       <Butiran jumlah={16} atas={600} bawah={1250} warna="#FFEBC0" />
     </Panggung>
@@ -896,7 +908,7 @@ const AdeganDatang: React.FC<{durasi: number; redup?: boolean; tua?: boolean; wa
   const geserMasuk = durasi < 150 ? 120 : 0; // adegan pendek: tokoh mulai lebih dekat
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.05]} geser={[8, -8]}>
-      <HadirNabi x={180} tanah={1215} jejak="kanan" />
+      <HadirNabi x={320} tanah={1215} jejak="kanan" />
       <Pejalan l={l} x0={1180 - geserMasuk} arah={-1} y={1190} skala={0.4} majuPerGambar={maju} fase={3} mulai={10} selesai={henti - 10} warna={warna} />
       <Pejalan l={l} x0={1160 - geserMasuk} arah={-1} y={1225} skala={0.48} majuPerGambar={maju} fase={0} selesai={henti} warna={warna} />
       <Butiran jumlah={18} atas={600} bawah={1250} warna="#FFEBC0" />
@@ -1219,7 +1231,7 @@ const AdeganKabahDibangun: React.FC<{durasi: number; redup?: boolean}> = ({duras
 // Hanya cahaya Nabi ﷺ; Umar tidak digambarkan, usulannya tampil di teks saja.
 const AdeganUsulMadinah: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
   <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} geser={[-10, 10]}>
-    <HadirNabi x={180} tanah={1215} jejak="kanan" />
+    <HadirNabi x={320} tanah={1215} jejak="kanan" />
     <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
   </Panggung>
 );
@@ -1230,10 +1242,10 @@ const AdeganUsulUmar: React.FC<{durasi: number; redup?: boolean}> = ({durasi, re
   const bicara = Math.round(durasi * 0.42);
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.07]} geser={[-10, 10]}>
-      <HadirNabi x={180} tanah={1215} jejak="kanan" />
+      <HadirNabi x={320} tanah={1215} jejak="kanan" />
       <TokohUrutan
         urutan={[{g: {l: UMAR, i: 2}, mulai: 0}, {g: {l: UMAR, i: 1}, mulai: bicara}]}
-        x={680} y={1215} skala={0.5} jangkar="tengah" bicara hormatKe={180}
+        x={680} y={1215} skala={0.5} jangkar="tengah" bicara hormatKe={320}
       />
       <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
     </Panggung>
@@ -1248,7 +1260,7 @@ const AdeganAjakanYahudi: React.FC<{durasi: number; redup?: boolean}> = ({durasi
   const pov = durasi > 120 && f >= Math.round(durasi * 0.55);
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={pov ? [1.4, 1.46] : [1.0, 1.07]} titik={pov ? '64% 64%' : '50% 62%'} geser={pov ? [0, 0] : [-10, 10]}>
-      <HadirNabi x={180} tanah={1215} jejak="kanan" kuat={pov ? 0.55 : 1} />
+      <HadirNabi x={320} tanah={1215} jejak="kanan" kuat={pov ? 0.55 : 1} />
       <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={680} y={1225} skala={0.5} jangkar="tengah" bicara />
       <Butiran jumlah={20} atas={600} bawah={1250} warna="#FFEBC0" />
       {pov ? <CahayaDepan sisi="kiri" /> : null}
@@ -1259,7 +1271,7 @@ const AdeganAjakanYahudi: React.FC<{durasi: number; redup?: boolean}> = ({durasi
 // Dari kalangan Nasrani ada yang berkata serupa (tanpa nama, wajah gelap, tanpa salib/simbol)
 const AdeganAjakanNasrani: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
   <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.07, 1.02]} geser={[10, -10]}>
-    <HadirNabi x={180} tanah={1215} jejak="kanan" />
+    <HadirNabi x={320} tanah={1215} jejak="kanan" />
     <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={930} y={1200} skala={0.44} jangkar="tengah" tunda={23} />
     <TokohUrutan urutan={[{g: {l: NAJRAN, i: 0}, mulai: 0}]} x={640} y={1230} skala={0.5} jangkar="tengah" bicara />
     <Butiran jumlah={20} atas={600} bawah={1250} warna="#FFEBC0" />
@@ -1444,9 +1456,9 @@ const AdeganMajelisTanya: React.FC<{durasi: number; redup?: boolean}> = ({durasi
   ];
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={pov ? [1.45, 1.5] : [1.06, 1.0]} titik={pov ? '30% 64%' : '50% 62%'} geser={pov ? [0, 0] : [-10, 10]}>
-      <HadirNabi x={880} tanah={1185} duduk kuat={pov ? 0.55 : 1} />
+      <HadirNabi x={790} tanah={1185} duduk kuat={pov ? 0.55 : 1} />
       {posisi.map(([i, x, y, sk, b], k) => (
-        <TokohUrutan key={k} urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} goyang={0.7} tunda={k * 23} bicara={b} hormatKe={b ? undefined : 880} />
+        <TokohUrutan key={k} urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} goyang={0.7} tunda={k * 23} bicara={b} hormatKe={b ? undefined : 790} />
       ))}
       <Butiran jumlah={24} atas={600} bawah={1250} warna="#FFEBC0" />
       {pov ? <CahayaDepan sisi="kanan" /> : null}
@@ -1535,7 +1547,7 @@ const kepalaMenunduk = (f: number): Bagian[] => {
 };
 const AdeganLaporNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
   <Panggung latar="masjid-luar" durasi={d} redup={redup} zoom={[1.04, 1.12]} titik="55% 60%" geser={[0, 0]}>
-    <HadirNabi x={830} tanah={1255} duduk kuat={1.15} tinggiP={380} lebarP={300} />
+    <HadirNabi x={760} tanah={1255} duduk kuat={1.15} />
     <TokohUrutan urutan={[{g: {l: MAJELIS, i: 3}, mulai: 0}]} x={150} y={1215} skala={0.42} goyang={0.6} tunda={30} hormatKe={830} />
     <Peran babak={[{g: {l: MAJELIS, i: 1}, dari: 0, x: 470, y: 1262, s: 0.55, bicara: true, bagian: kepalaMenunduk}]} />
     <Butiran jumlah={14} atas={600} bawah={1250} warna="#FFEBC0" />
