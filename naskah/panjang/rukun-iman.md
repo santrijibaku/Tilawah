@@ -2,7 +2,7 @@
 
 Sumber: Kasyifatus Saja syarah Safinatun Najah, Syekh Muhammad Nawawi al-Bantani, cetakan 1298 H / 1881 M, hlm. 10-16 (archive.org: AAlexandrina-066208)
 
-Persetujuan: belum diperiksa
+Persetujuan: di-ACC pemilik, 26 Desember 2026
 
 **Pembuka.** Kita beriman kepada Allah, malaikat, kitab, rasul, hari akhir, dan takdir. Tetapi, apa saja yang harus kita yakini dari setiap rukunnya? Mari kita baca penjelasan Syekh Nawawi al-Bantani dalam kitab Kasyifatus Saja, syarah Safinatun Najah.
 
