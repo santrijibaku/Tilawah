@@ -59,3 +59,6 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
   para sahabat**, tanpa wajah & detail (`ATURAN-TOKOH.md`).
 - Cahaya harus **masuk bingkai** (jangan di tepi layar) dan tidak tertutup kartu atau teks.
 - Sahabat yang berbicara kepada beliau duduk atau berdiri **menghadap cahaya**, sambil menunduk (adab).
+- **Duduk (majelis):** beliau di tengah belakang, siluet menghadap depan (lembar ulama/2), para sahabat duduk melingkar
+  di kiri-kanan menghadap beliau dan 1-2 sahabat di depan terlihat dari belakang. Jangan duduk sejajar dari samping
+  (jarak janggal, arah pandang tak terlihat). Ukuran siluet sedikit lebih besar dari sahabat, jangan berlebihan.
