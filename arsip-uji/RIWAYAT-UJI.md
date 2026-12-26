@@ -98,3 +98,10 @@ Umpan balik F3: zoom ekstrem hilangkan; bentuk manusia tidak seperti manusia; ya
 - `src/Uji3D.tsx`: koreografi berdasarkan waktu `tg`; kamera pelan: jarak 9 m, fov 32, gerak maks ±0,6 m; pandangan burung miring (±50°); transisi balik halaman kitab (Halaman). Tanpa tekstur kertas PNG (sering hilang saat render paralel).
 - Pelajaran: render 3D + CSS 3D Halaman harus `--concurrency=1`; render paralel membuat frame berpetak dan tekstur `<Img>` kadang hilang (kedip). Bercak hitam di wajah = rambut yang menembus kepala dan bayangan sorban; diatasi dengan menghapus rambut dan mematikan bayangan sorban.
 - Ide lanjutan: model siap pakai (Microsoft Rocketbox, MIT) berformat FBX + animasi; wajah harus dikosongkan (aturan ustadz).
+
+## 3h. Uji H — Rocketbox (Microsoft, MIT) hibrida
+- Cara: avatar Male_Adult_01 (kerangka Biped + animasi jalan/diam/gerak bicara) dimuat dengan FBXLoader; pakaian asli disembunyikan, gamis/sorban/peci dibuat sendiri dan ditempel ke tulang.
+- Hasil: gerak jalan dan napas lebih alami daripada kerangka prosedural, TETAPI kepala Rocketbox berwajah (hidung, mata, bibir) → melanggar aturan tokoh tanpa wajah; gamis tempelan belum pas (celah badan-rok, lengan); butuh banyak penyesuaian per tokoh.
+- Pelajaran teknis: `ThreeCanvas` memakai frameloop "demand" → objek yang dimuat async baru tampil di frame berikutnya (still tunggal kosong; video benar). Root FBX sudah berskala 0.01 → pakai scale 0.01 pada primitive. Tekstur TGA tidak terbaca FBXLoader.
+- Kesimpulan sementara: tetap pakai `Manusia` prosedural (Dunia3D) untuk video; Rocketbox hanya dipertimbangkan jika wajah bisa dihaluskan polos dan pakaian dirapikan.
+- Video: arsip-uji/uji-rocketbox.mp4
