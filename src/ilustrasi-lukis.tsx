@@ -196,6 +196,8 @@ const Sprite: React.FC<{g: Gambar; x: number; y: number; skala: number; jangkar?
   g, x, y, skala, jangkar = 'tumit', opacity = 1, cermin, kontak = true,
 }) => {
   const d = g.l.info[g.i];
+  const halusS = React.useContext(ModeHalus);
+  const fS = useCurrentFrame();
   const ax = titikJangkar(d, jangkar);
   const kiri = cermin ? x - (d.w - ax) * skala : x - ax * skala;
   const keLayar = (px: number) => (cermin ? kiri + (d.w - px) * skala : kiri + px * skala);
@@ -209,7 +211,8 @@ const Sprite: React.FC<{g: Gambar; x: number; y: number; skala: number; jangkar?
         style={{
           position: 'absolute', left: kiri, top: y - d.h * skala, width: d.w * skala, height: d.h * skala, opacity,
           transform: cermin ? 'scaleX(-1)' : undefined,
-          filter: 'drop-shadow(0 4px 4px rgba(0,0,0,0.28))',
+          // mode halus: garis tokoh "mendidih" halus (ganti tiap 2 frame) agar terasa digambar tangan
+          filter: `${halusS ? `url(#didih${Math.floor(fS / 2) % 3}) ` : ''}drop-shadow(0 4px 4px rgba(0,0,0,0.28))`,
         }}
       />
     </>
@@ -436,7 +439,12 @@ const Pejalan: React.FC<{
   const idxBerikut = modN(idx + 1);
   const fasaLangkah = ((f / perGambar + fase) / (n / 2)) * Math.PI * 2;
   const ayun = diam || video ? 0 : 0.7 * Math.sin(fasaLangkah) * arah;
-  const goyang = diam ? 0.5 * Math.sin(fDiam / 31) * Math.min(1, fDiam / 20) : ayun;
+  // mode halus: ancang-ancang (condong ke belakang) sebelum melangkah, condong maju lalu tegak saat berhenti
+  const condong = !halus ? 0
+    : arah * (interpolate(fNyata, [0, 6, 12], [-1.4, -0.4, 0.5], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})
+      * (stopNyata !== undefined && fNyata >= stopNyata ? 0 : 1)
+      + (stopNyata !== undefined ? interpolate(fNyata - stopNyata, [0, 6, 14, 24], [0.5, 1.3, -0.3, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) * (fNyata >= stopNyata ? 1 : 0) : 0));
+  const goyang = (diam ? 0.5 * Math.sin(fDiam / 31) * Math.min(1, fDiam / 20) : ayun) + condong;
   const napas = diam ? 1 + 0.008 * Math.sin(fDiam / 13) : 1;
   // posisi kaki depan (yang baru mendarat), di koordinat layar
   const kakiDepan = (i: number, xKepala: number) => {
@@ -2045,13 +2053,13 @@ export type {Lembar, Gambar, Info};
 // - garis "mendidih": 3 filter getar halus bergantian tiap 2 frame (12 fps), kuat di tokoh, sangat lemah di latar
 // - antisipasi -> gerak -> mantap: condong ke belakang sebelum melangkah, condong maju sedikit saat berhenti lalu tenang
 // - dunia hidup: burung melintas, debu cahaya melayang, napas saat diam (dari Pejalan)
-const DidihDef: React.FC = () => (
+export const DidihDef: React.FC = () => (
   <svg width={0} height={0} style={{position: 'absolute'}}>
     {[2, 9, 17].map((seed, k) => (
       <React.Fragment key={k}>
         <filter id={`didih${k}`} x="-5%" y="-5%" width="110%" height="110%">
           <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves={2} seed={seed} />
-          <feDisplacementMap in="SourceGraphic" scale={3.2} />
+          <feDisplacementMap in="SourceGraphic" scale={2.4} />
         </filter>
         <filter id={`didihL${k}`}>
           <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves={1} seed={seed + 3} />
@@ -2076,13 +2084,13 @@ const BurungKartun: React.FC<{f: number; mulai: number; y: number; skala: number
   );
 };
 
-const DebuCahaya: React.FC<{f: number}> = ({f}) => (
+const DebuCahaya: React.FC<{f: number; redup?: boolean}> = ({f, redup}) => (
   <>
     {Array.from({length: 18}, (_, k) => {
       const x0 = random(`dc-x${k}`) * 1080, y0 = 700 + random(`dc-y${k}`) * 1000;
       const x = x0 + Math.sin((f + k * 40) / 47) * 30 + f * 0.25;
       const y = y0 - f * (0.15 + random(`dc-v${k}`) * 0.25);
-      const a = 0.25 + 0.35 * Math.sin((f + k * 23) / 29) ** 2;
+      const a = (0.25 + 0.35 * Math.sin((f + k * 23) / 29) ** 2) * (redup ? 0.45 : 1);
       const r = 2 + random(`dc-r${k}`) * 3;
       return <div key={k} style={{position: 'absolute', left: x, top: y, width: r * 2, height: r * 2, borderRadius: '50%', background: '#fff3cf', opacity: a, filter: 'blur(1px)'}} />;
     })}
@@ -2110,12 +2118,32 @@ export const UjiGerakCelair: React.FC = () => {
           <BurungKartun f={f} mulai={20} y={330} skala={1} cepat={5.5} />
           <BurungKartun f={f} mulai={34} y={290} skala={0.8} cepat={5.1} />
           <BurungKartun f={f} mulai={120} y={420} skala={0.7} cepat={4.6} />
-          <AbsoluteFill style={{filter: `url(#didih${didih})`, transformOrigin: `${xKaki}px 1690px`, transform: `rotate(${condong}deg)`}}>
-            <Pejalan l={CELAIR_JALAN} x0={-60} y={1690} skala={1.55} mulai={12} majuPerGambar={16} perGambar={4} selesai={170} />
-          </AbsoluteFill>
+          <Pejalan l={CELAIR_JALAN} x0={-60} y={1690} skala={1.55} mulai={12} majuPerGambar={16} perGambar={4} selesai={170} />
           <DebuCahaya f={f} />
         </AbsoluteFill>
       </ModeHalus.Provider>
+    </AbsoluteFill>
+  );
+};
+
+
+// Dunia ikut hidup di gaya lukis lama (mode halus, 0 kredit): debu cahaya selalu; burung hanya di adegan luar siang/senja.
+const ADA_LANGIT = /kampung|kabah|gurun|shafa|marwah|jalan|bukit|halaman|kebun|kafilah|baqi|madinah|lembah|pasar|ladang|uhud|badar/;
+export const HidupLatar: React.FC<{latar?: string; redup?: boolean}> = ({latar, redup}) => {
+  const f = useCurrentFrame();
+  const id = latar ?? '';
+  const malam = /malam|redup|gelap|fajar|wahyu|hujrah|dalam|rumah|ruang|masjid_dalam/.test(id);
+  const burung = !malam && ADA_LANGIT.test(id);
+  const geser = Math.floor(random(`burung-${id}`) * 60);
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      {burung ? (
+        <>
+          <BurungKartun f={f} mulai={30 + geser} y={260 + geser * 2} skala={0.9} cepat={5.2} />
+          <BurungKartun f={f} mulai={42 + geser} y={225 + geser * 2} skala={0.7} cepat={4.9} />
+        </>
+      ) : null}
+      <DebuCahaya f={f} redup={redup || malam} />
     </AbsoluteFill>
   );
 };

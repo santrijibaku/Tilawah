@@ -7,7 +7,7 @@ import {
   AlasGelap, ApiUnggun, CelahBukit, Sandal, Sisir, Kendi, KainPutih, Jubah, Gelas, Pancuran, TiangJamrah, Sufrah, Batu, BukitArafah, JalanBercabang, KupuKupu, MutiaraNaik, Unta, Bunga, GelombangSuara, HatiTerbang, MasjidSederhana, TokohDuduk, Kios, Lilin, PiringKurma, SinarPagi, Cahaya, Jendela, Kolam, Partikel, PohonIman, H, HORIZON, Kambing, Kemah, Lentera, Langit, Matahari, PohonKurma, Rumah, Sumur, Suasana, Tanah, Tokoh, W,
 } from './ilustrasi';
 import {latarKiblat} from './ilustrasi-kiblat';
-import {GayaKonteks, latarLukis} from './ilustrasi-lukis';
+import {DidihDef, GayaKonteks, HidupLatar, latarLukis} from './ilustrasi-lukis';
 import {kemajuanSapu, ModeHalus, Sapu, SAPU, SAPU_AWAL} from './transisi';
 import {jadiPanel, LapisanKomik, TemaKomik} from './KomikBerjalan';
 import {adaSinematik, LapisanSinematik, pakaiSentuhan, SentuhanSinematik} from './AsbabSinematik';
@@ -864,7 +864,9 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
   }
   // Ilustrasi khusus kisah kiblat (Ka'bah, Madinah, Baitul Maqdis, wahyu, kompas)
   // Ilustrasi lukisan AI (latar diawali 'lukis_')
-  const lukis = latarLukis(latar, durasi, redup);
+  const lukisDasar = latarLukis(latar, durasi, redup);
+  // mode halus: dunia ikut hidup (burung, debu cahaya) di atas lukisan, ikut gerak kamera
+  const lukis = lukisDasar && halus ? <>{lukisDasar}<HidupLatar latar={latar} redup={redup} /></> : lukisDasar;
   if (lukis) return sentuhan ? <SentuhanSinematik latar={latar} durasi={durasi} halus={halus}>{lukis}</SentuhanSinematik> : <>{lukis}</>;
   const kiblat = latarKiblat(latar, durasi, redup);
   if (kiblat) return <>{kiblat}</>;
@@ -1265,6 +1267,7 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus:
     <ModeSinematik.Provider value={sinematik}>
     <ModeSentuhan.Provider value={!sinematik && pakaiSentuhan(kisah)}>
     <ModeHalus.Provider value={halus && !sinematik}>
+      {halus && !sinematik ? <DidihDef /> : null}
     <AbsoluteFill style={{background: '#140F0B'}}>
       {sinematik ? <LapisanSinematik kisah={kisah} part={part} durasi={p.durasi} /> : null}
       {halus
