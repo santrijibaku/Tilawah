@@ -40,6 +40,17 @@ Perbaikan di Uji D, potongan sama (hadist 40, 15,34–28,30 s, teks dan suara la
 - Lantai: garis ubin menyatu di cakrawala, baris ubin bergerak mengikuti kamera; kabut tipis di latar jauh; rumah: permadani berperspektif, tokoh depan besar, tiang buram di tepi.
 Temuan: bingkai awal Yazid terpotong saat kamera terlalu dekat → jarak kamera dikurangi. Keterbatasan: tokoh hanya punya pandangan depan dan belakang (belum samping/tiga perempat); belum ada close-up dan transisi bermakna selain pudar silang; jalan masih sederhana.
 
+
+## 3d. Uji E — UjiSinema (`src/UjiSinema.tsx`, `src/TokohYaw.tsx`, video `arsip-uji/uji-sinema.mp4`)
+Permintaan pemilik akun: tingkatkan sudut pandang tokoh, lalu close-up, transisi, dan gerak kamera (zoom, tilt naik/turun, kombinasi dengan pandangan burung). Potongan sama (hadist 40, 15,34–28,30 s), teks dan suara lama.
+- Karakter `TokohYaw`: sudut pandang kontinu 0°–180° (depan, tiga perempat, samping, belakang). Lebar badan, jubah dalaman, jenggot, hidung profil, ekor sorban, dan langkah kaki berubah mengikuti sudut. Tokoh bisa berputar melalui profil.
+- Close-up: zoom ke tangan saat serah-terima kantong (latar menjadi buram), dan zoom akhir ke Ma'n yang menunduk.
+- Gerak kamera: dolly maju, zoom, tilt naik (dari lantai ke tokoh), tilt turun (dari jendela/balok ke tokoh) dengan sedikit roll, crane naik hingga pandangan burung.
+- Pandangan burung: denah dari atas (masjid berkubah, rumah, palem, jalur emas bertitik), tokoh dilihat dari atas bergerak mengikuti jalur ke pintu rumah.
+- Transisi: whip pan (geser cepat dengan blur searah), crane/tilt (bidang gambar miring ke belakang lalu pudar ke denah), dive-zoom (menyelam ke pintu rumah lalu pudar ke interior).
+Temuan: ekor sorban di sudut tiga perempat sempat menutupi wajah (diperbaiki dengan posisi ekor menurut sudut); filter blur membuat render lebih lama (± 2 menit untuk 13 detik).
+Keterbatasan: gerak tangan masih kaku (dua ruas), profil wajah masih sederhana, tokoh belum berjalan dengan kaki terlihat jelas, tilt memakai transformasi 2D (bukan 3D sungguhan), denah dari atas masih sederhana.
+
 ## 4. Cara menjalankan ulang
 - `npm ci` lalu `npx remotion studio` (komposisi `UjiHidup`, `UjiGsap`), atau render: `npx remotion render src/index.ts UjiGsap out/uji-gsap.mp4`.
 - Di sandbox Claude: tambahkan `--browser-executable=/usr/bin/google-chrome` (unduhan Chrome Remotion diblokir). Render 10 detik ± 1 menit.

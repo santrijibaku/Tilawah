@@ -7,8 +7,8 @@ import {Akun, Debu, EMAS, H, Kantong, Kertas, Masjid, Pohon, Subtitle, Tokoh, W,
 // tokoh jauh kecil, tokoh bisa berjalan mendekat/menjauh kamera, ada tokoh dilihat dari belakang (over-the-shoulder).
 // Teks dan suara = yang sudah tayang. Semua gambar rancangan sendiri.
 
-const H0 = 1010; // garis cakrawala
-const proj = (x: number, z: number, cx: number, cz: number) => {
+export const H0 = 1010; // garis cakrawala
+export const proj = (x: number, z: number, cx: number, cz: number) => {
   const zz = Math.max(0.42, z - cz);
   const s = 1.9 / zz;
   return {X: 540 + (x - cx) * s, Y: H0 + 470 / zz, s, zz};
@@ -16,7 +16,7 @@ const proj = (x: number, z: number, cx: number, cz: number) => {
 
 /* ---------------------------------------------------------------- LATAR SIANG */
 
-const Langit: React.FC<{cx: number; f: number}> = ({cx, f}) => (
+export const Langit: React.FC<{cx: number; f: number}> = ({cx, f}) => (
   <g>
     <defs>
       <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
@@ -39,8 +39,8 @@ const Langit: React.FC<{cx: number; f: number}> = ({cx, f}) => (
       </linearGradient>
     </defs>
     <g transform={`translate(${-cx * 0.08} 0)`}>
-      <rect x={-300} y={-100} width={W + 600} height={H0 + 140} fill="url(#lg)" />
-      <rect x={-300} y={-100} width={W + 600} height={H0 + 140} fill="url(#mh)" />
+      <rect x={-300} y={-700} width={W + 600} height={H0 + 740} fill="url(#lg)" />
+      <rect x={-300} y={-700} width={W + 600} height={H0 + 740} fill="url(#mh)" />
       {[0, 1, 2].map((i) => (
         <ellipse key={i} cx={200 + i * 380 + Math.sin(f / 90 + i) * 14} cy={240 + (i % 2) * 90} rx={170} ry={36} fill="#FFFFFF" opacity={0.5} />
       ))}
@@ -58,7 +58,7 @@ const Langit: React.FC<{cx: number; f: number}> = ({cx, f}) => (
   </g>
 );
 
-const LantaiSiang: React.FC<{cx: number; cz: number}> = ({cx, cz}) => {
+export const LantaiSiang: React.FC<{cx: number; cz: number}> = ({cx, cz}) => {
   const baris: number[] = [];
   const geser = ((cz % 0.45) + 0.45) % 0.45;
   for (let k = 0; k < 30; k++) {
@@ -68,14 +68,14 @@ const LantaiSiang: React.FC<{cx: number; cz: number}> = ({cx, cz}) => {
   }
   return (
     <g>
-      <rect x={-600} y={H0 - 30} width={W + 1200} height={H - H0 + 150} fill="url(#tn)" />
+      <rect x={-600} y={H0 - 30} width={W + 1200} height={H - H0 + 800} fill="url(#tn)" />
       {baris.map((y, i) => (
         <path key={i} d={`M -600 ${y} H ${W + 600}`} stroke="rgba(110,70,30,0.2)" strokeWidth={2 + (y - H0) / 220} />
       ))}
       {Array.from({length: 29}, (_, i) => {
         const x = (i - 14) * 230;
-        const sAkhir = 3.68;
-        return <path key={i} d={`M 540 ${H0} L ${540 + (x - cx) * sAkhir} ${H + 40}`} stroke="rgba(110,70,30,0.17)" strokeWidth={3} />;
+        const sAkhir = 6.0;
+        return <path key={i} d={`M 540 ${H0} L ${540 + (x - cx) * sAkhir} ${H + 600}`} stroke="rgba(110,70,30,0.17)" strokeWidth={3} />;
       })}
       <rect x={-600} y={H0 - 30} width={W + 1200} height={90} fill="url(#kabut)" opacity={0.7} transform="scale(1 1)" />
     </g>
@@ -84,7 +84,7 @@ const LantaiSiang: React.FC<{cx: number; cz: number}> = ({cx, cz}) => {
 
 /* ---------------------------------------------------------------- LATAR RUMAH */
 
-const LatarRumah2: React.FC<{cx: number; cz: number; f: number}> = ({cx, cz, f}) => {
+export const LatarRumah2: React.FC<{cx: number; cz: number; f: number}> = ({cx, cz, f}) => {
   const sudut = (x: number, z: number) => {
     const p = proj(x, z, cx, cz);
     return `${p.X},${p.Y}`;
@@ -108,7 +108,7 @@ const LatarRumah2: React.FC<{cx: number; cz: number; f: number}> = ({cx, cz, f})
         </radialGradient>
       </defs>
       <g transform={`translate(${-cx * 0.3} 0)`}>
-        <rect x={-300} y={-100} width={W + 600} height={H0 + 130} fill="url(#dd)" />
+        <rect x={-300} y={-700} width={W + 600} height={H0 + 730} fill="url(#dd)" />
         <rect x={-300} y={300} width={W + 600} height={46} fill="#2A1B12" />
         <path d="M 650 760 V 520 Q 650 400 770 396 Q 890 400 890 520 V 760 Z" fill="#E9B66E" />
         <path d="M 650 760 V 520 Q 650 400 770 396 Q 890 400 890 520 V 760 Z" fill="none" stroke="#24160D" strokeWidth={18} />
@@ -118,7 +118,7 @@ const LatarRumah2: React.FC<{cx: number; cz: number; f: number}> = ({cx, cz, f})
         <rect x={140} y={590} width={60} height={80} rx={10} fill="#E0A94A" />
         <rect x={150} y={600} width={40} height={60} rx={6} fill="#FFE3A0" />
       </g>
-      <rect x={-300} y={H0 - 5} width={W + 600} height={H} fill="#2A1C13" />
+      <rect x={-300} y={H0 - 5} width={W + 600} height={H + 600} fill="#2A1C13" />
       <polygon points={karpet} fill="#7A2E38" />
       <polygon points={karpetDalam} fill="none" stroke="#D9B26A" strokeWidth={5} />
       {[-400, -200, 0, 200, 400].map((x, i) => (
@@ -138,7 +138,7 @@ const Dunia: React.FC<{f: number; lama: number; dari: number; ke: number; childr
   return <g transform={`translate(540 1000) scale(${s}) translate(-540 -1000)`}>{children}</g>;
 };
 
-const PalemSudut: React.FC<{cx: number; f: number}> = ({cx, f}) => (
+export const PalemSudut: React.FC<{cx: number; f: number}> = ({cx, f}) => (
   <g transform={`translate(${-cx * 1.4} 0)`}>
     <Pohon x={-60} y={1340} skala={1.25} arah={1} f={f} />
     <Pohon x={1140} y={1250} skala={1.1} arah={-1} f={f} />
