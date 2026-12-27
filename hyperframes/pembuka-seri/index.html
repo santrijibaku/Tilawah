@@ -6,7 +6,7 @@
 *{box-sizing:border-box;margin:0}body{background:#0B1029}
 #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:linear-gradient(#0B1130,#1C2350 58%,#3A3266 88%);font-family:Lora;font-weight:700;color:#FBF3E2}
 #dunia,.adegan{position:absolute;inset:0}#dunia svg.penuh{position:absolute;left:0;top:0}
-#kepala{position:absolute;top:312px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+#kepala{position:absolute;top:222px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:5}
 #kepala .pil{background:#5B2C3E;border-radius:99px;padding:9px 24px;font-size:25px;letter-spacing:2px}#kepala .mrk{display:flex;align-items:center;gap:10px;font:italic 400 28px Lora;color:#fff}#kepala img{width:46px;height:46px;border-radius:50%;border:2px solid #ffffffaa}
 #wadah{position:absolute;left:90px;top:470px;width:900px;height:470px;z-index:2}#panggung{font-family:Lora;font-weight:700}
 #medali{position:absolute;left:700px;top:480px;width:300px;height:300px;z-index:2;opacity:0}#medali .cincin{position:absolute;inset:0}.ikon{position:absolute;left:25px;top:25px;opacity:0}
@@ -55,7 +55,7 @@ const putar=(t,dari,ke,lama,mulai=0)=>tl.fromTo(t,dari,{...ke,duration:lama,ease
 hidup("#dunia",{scale:1.02,x:-6,y:0},{scale:1.07,x:8,y:-10,transformOrigin:"50% 60%"},17);
 q(".bt").forEach((b,i)=>{if(i%2)hidup(b,{opacity:.15},{opacity:.95},1.4+rnd()*2.4)});
 tl.fromTo("#mandala",{rotation:0,svgOrigin:"540 705"},{rotation:T*1.6,svgOrigin:"540 705",duration:T,ease:"none"},0);
-hidup("#bulan",{y:-92},{y:-78},9);hidup("#hb",{scale:.92,transformOrigin:"50% 50%"},{scale:1.12},3.6);
+hidup("#bulan",{y:-160},{y:-148},9);hidup("#hb",{scale:.92,transformOrigin:"50% 50%"},{scale:1.12},3.6);
 q(".awan").forEach((a,i)=>tl.fromTo(a,{x:i?120:-160},{x:i?-260:240,duration:T,ease:"none"},0));
 [["#o1",15],["#o2",9],["#o3",7]].forEach(([o,l],i)=>{const lam=+document.querySelector(o).dataset.lam;putar(o,{x:0},{x:-lam},l);hidup(o,{y:0},{y:i%2?12:-10},3.1+i*.7)});
 q(".kl").forEach(k=>hidup(k,{opacity:.05,scaleX:.5,transformOrigin:"50% 50%"},{opacity:.4,scaleX:1.15},1+rnd()*1.3));
