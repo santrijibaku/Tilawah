@@ -86,3 +86,5 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
   berkiswah). Pakai latar zamannya; para nabi tetap hanya cahaya, diletakkan tepat di tempat yang dikisahkan (di atas batu).
 - "Maka turunlah firman Allah" sesudah sahabat bertanya/mengusulkan: wahyu turun di tempat yang sama, sahabat menunduk.
 - Bila tokoh/cahaya harus menempel pada benda di latar, kunci kamera (zoom tetap) agar efek kedalaman tidak menggesernya.
+- Siluet bercahaya harus menapak tanah/benda yang benar (bukan di atas alas bangunan sehingga tampak melayang).
+- Benda yang dipegang/dibawa tokoh: ambil teksturnya dari lukisan latar itu sendiri (potongan batu asli), bukan kotak polos.

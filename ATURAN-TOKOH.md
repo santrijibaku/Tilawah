@@ -25,3 +25,6 @@ Sumber: arahan guru/ustadz, disampaikan Agus JT pada 21 Des 2026. Pembaruan dari
 - Nabi ﷺ BOLEH ditampilkan sebagai **siluet tubuh bercahaya**: bentuk tubuh saja, diisi cahaya putih-keemasan,
   tepi lembut, **tanpa wajah dan tanpa detail** (tidak ada mata, hidung, pakaian bertekstur). Komponen `HadirNabi`.
 - Malaikat/Jibril tetap tanpa figur (cahaya saja). Tokoh akhir zaman tetap tanpa figur.
+
+**Pembaruan 27 Des 2026 (pemilik):** Nabi Ibrahim dan Nabi Ismail ‘alaihimas salam boleh tampil sebagai siluet tubuh
+bercahaya seperti Nabi ﷺ (tanpa wajah/detail), mis. saat membangun Ka'bah.

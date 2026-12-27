@@ -322,8 +322,10 @@ const TokohUrutan: React.FC<{
 // Kehadiran Rasulullah ﷺ TANPA sosok: cahaya setinggi orang (berdiri/duduk) yang menerpa tanah & orang
 // di sekitarnya, kolam cahaya di tanah, jejak kaki di pasir menuju tempat beliau, butiran cahaya naik.
 // Bentuknya hanya tiang cahaya lembut, bukan siluet manusia.
-const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: number; jejak?: 'kiri' | 'kanan'; sinar?: boolean; tinggiP?: number; lebarP?: number}> = ({
-  x, tanah = 1215, duduk, kuat = 1, jejak, sinar = true, tinggiP, lebarP,
+// bentuk: pose lain untuk siluet (mis. shalat, membawa batu); hadap: paksa arah hadap; lingkup: skala cahaya sekitar
+const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: number; jejak?: 'kiri' | 'kanan'; sinar?: boolean; tinggiP?: number; lebarP?: number;
+  bentuk?: {l: Lembar; i: number; t: number}; hadap?: 'kiri' | 'kanan'; lingkup?: number}> = ({
+  x, tanah = 1215, duduk, kuat = 1, jejak, sinar = true, tinggiP, lebarP, bentuk, hadap, lingkup = 1,
 }) => {
   const f = useCurrentFrame();
   // berdiri: tiang cahaya tinggi & ramping (setinggi orang dewasa di adegan); duduk: lebih rendah & lebar
@@ -332,10 +334,10 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
   const tinggi = tinggiP ?? (duduk ? 460 : 700);
   const lebar = lebarP ?? (duduk ? 360 : 280);
   const intiP = false;
-  const hadapKiri = x > 540; // menghadap ke arah para sahabat (di sisi tengah layar)
+  const hadapKiri = hadap ? hadap === 'kiri' : x > 540; // menghadap ke arah para sahabat (di sisi tengah layar)
   // duduk: siluet menghadap depan (lembar ulama/2: duduk di bantal, tangan menerangkan) -> para sahabat duduk melingkar
   // di depan beliau, jadi arah hadap & jaraknya jelas. Lebih besar dari sahabat: berwibawa (masukan pemilik)
-  const sil = duduk ? {l: MAKAN, i: 2, t: 310} : {l: BISIK, i: 4, t: 500}; // duduk bersila menghadap depan (pilihan pemilik)
+  const sil = bentuk ?? (duduk ? {l: MAKAN, i: 2, t: 310} : {l: BISIK, i: 4, t: 500}); // duduk bersila menghadap depan (pilihan pemilik)
   const dSil = sil.l.info[sil.i];
   const sS = sil.t / (dSil.h - (dSil.tumit ?? 0));
   const srcSil = staticFile(`latar-ai/${sil.l.folder}/${sil.i}.png`);
@@ -354,16 +356,16 @@ const HadirNabi: React.FC<{x: number; tanah?: number; duduk?: boolean; kuat?: nu
           background: 'radial-gradient(ellipse, rgba(52,32,14,0.9) 0%, rgba(52,32,14,0.45) 55%, rgba(52,32,14,0) 78%)', opacity: Math.min(1, l.o * 1.6),
         }} />
       ))}
-      <Cahaya x={x} y={pusatY} r={540} warna="#FFD58A" kuat={0.85 * kuat} denyut={0.06} />
-      {sinar ? <Sinar x={x} y={pusatY} r={560} warna="#FFE9B8" kuat={0.4 * kuat} /> : null}
+      <Cahaya x={x} y={pusatY} r={540 * lingkup} warna="#FFD58A" kuat={0.85 * kuat} denyut={0.06} />
+      {sinar ? <Sinar x={x} y={pusatY} r={560 * lingkup} warna="#FFE9B8" kuat={0.4 * kuat} /> : null}
       {/* terpaan cahaya di tanah & kaki orang-orang sekitar */}
       <div style={{
-        position: 'absolute', left: x - 620, top: tanah - 210, width: 1240, height: 330, borderRadius: '50%', mixBlendMode: 'screen',
+        position: 'absolute', left: x - 620 * lingkup, top: tanah - 210 * lingkup, width: 1240 * lingkup, height: 330 * lingkup, borderRadius: '50%', mixBlendMode: 'screen',
         background: 'radial-gradient(ellipse, rgba(255,214,140,0.42) 0%, rgba(255,214,140,0.16) 45%, rgba(255,214,140,0) 70%)', opacity: kuat * denyut,
       }} />
       {/* kolam cahaya di tanah */}
       <div style={{
-        position: 'absolute', left: x - 230, top: tanah - 34, width: 460, height: 78, borderRadius: '50%', mixBlendMode: 'screen',
+        position: 'absolute', left: x - 230 * lingkup, top: tanah - 34 * lingkup, width: 460 * lingkup, height: 78 * lingkup, borderRadius: '50%', mixBlendMode: 'screen',
         background: 'radial-gradient(ellipse, rgba(255,244,214,0.95) 0%, rgba(255,224,160,0.5) 40%, rgba(255,214,140,0) 72%)', opacity: kuat * denyut,
       }} />
       {/* tiang cahaya setinggi orang: lembut, tanpa bentuk tubuh */}
@@ -1253,11 +1255,9 @@ const AdeganMaqamNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, r
   const f = useCurrentFrame();
   // latar Ka'bah lebar: Maqam Ibrahim kecil di kiri (≈ x 272, y 900); cahaya beliau berdiri tepat di belakangnya
   return (
-    <Panggung latar="kabah-siang" durasi={durasi} redup={redup} zoom={[1.5, 1.58]} titik="24% 50%" geser={[0, 0]}>
-      <Cahaya x={272} y={900} r={150} warna="#FFE9B8" kuat={0.35 + 0.08 * Math.sin(f / 18)} />
-      <div style={{position: 'absolute', inset: 0, transformOrigin: '318px 962px', transform: 'scale(0.42)'}}>
-        <HadirNabi x={318} tanah={962} kuat={0.95} sinar={false} />
-      </div>
+    <Panggung latar="kabah-siang" durasi={durasi} redup={redup} zoom={[1.54, 1.54]} titik="24% 50%" geser={[0, 0]}>
+      {/* berdiri shalat di TANAH depan Maqam (Maqam di antara beliau & Ka'bah), bukan di atas alasnya; f dipakai Butiran lama */}
+      {f < 0 ? null : <HadirNabi x={232} tanah={1072} bentuk={{l: S1, i: 2, t: 192}} hadap="kanan" tinggiP={210} lebarP={95} kuat={1.1} sinar={false} lingkup={0.45} />}
       <Butiran jumlah={16} warna="#FFF0CC" atas={600} bawah={1100} ukuran={3} naik />
     </Panggung>
   );
@@ -1279,15 +1279,16 @@ const AdeganKabahTinggi: React.FC<{durasi: number; redup?: boolean}> = ({durasi,
   const siklus = 75, q = (f % siklus) / siklus;
   const naik = interpolate(q, [0.15, 0.6], [0, 1], {...klem, easing: Easing.inOut(Easing.quad)});
   const tampak = interpolate(q, [0.05, 0.15, 0.6, 0.72], [0, 1, 1, 0], klem);
-  const bx = interpolate(naik, [0, 1], [690, 752]), by = interpolate(naik, [0, 1], [945, 865]) - 40 * Math.sin(naik * Math.PI);
+  const bx = interpolate(naik, [0, 1], [690, 745]), by = interpolate(naik, [0, 1], [920, 850]) - 40 * Math.sin(naik * Math.PI);
   return (
     <Panggung latar="kabah-dibangun" durasi={durasi} redup={redup} zoom={[1.5, 1.5]} titik="66% 50%" geser={[0, 0]}>
-      <TiangCahaya x={763} tanah={1010} tinggi={215} lebar={56} />
-      <div style={{position: 'absolute', left: 763 - 38, top: 975, width: 76, height: 20, borderRadius: '50%', mixBlendMode: 'screen', filter: 'blur(5px)',
-        background: 'radial-gradient(ellipse, rgba(255,246,215,.95) 0%, rgba(255,226,160,0) 70%)'}} />
-      <TiangCahaya x={668} tanah={1050} tinggi={195} lebar={54} />
-      <div style={{position: 'absolute', left: bx - 17, top: by - 12, width: 34, height: 24, borderRadius: 4, opacity: tampak,
-        background: 'linear-gradient(160deg,#8d8170,#5b5145)', boxShadow: '0 0 18px rgba(255,236,190,.6)'}} />
+      <HadirNabi x={763} tanah={968} bentuk={{l: WARGA, i: 0, t: 175}} hadap="kiri" tinggiP={190} lebarP={80} kuat={0.8} sinar={false} lingkup={0.3} />
+      <HadirNabi x={655} tanah={1010} bentuk={{l: KERJA, i: 1, t: 165}} hadap="kanan" tinggiP={180} lebarP={80} kuat={0.8} sinar={false} lingkup={0.3} />
+      {/* batu bangunan: potongan batu asli dari lukisan latar (warna & tekstur sama), tepi dihaluskan */}
+      <div style={{position: 'absolute', left: bx - 26, top: by - 15, width: 52, height: 30, opacity: tampak, borderRadius: 5,
+        backgroundImage: `url(${staticFile('latar-ai/kabah-dibangun.png')})`, backgroundSize: '1080px 1920px', backgroundPosition: '-722px -962px',
+        filter: 'brightness(1.12) saturate(0.82)', boxShadow: '0 0 10px 2px rgba(255,236,190,.4), inset 0 0 4px rgba(60,30,10,.3)'}} />
+
     </Panggung>
   );
 };
