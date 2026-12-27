@@ -110,7 +110,7 @@ for n, b in enumerate(D["bagian"], 1):
             if q.get("teks"): x["teks2"] = ucap(f, q["teks"], k[-1][2] + 0.6)
             tambah("matan", x.get("teks2", k)[-1][2] + 1.2, bagian=n, label=f"SABDA NABI ﷺ · DIKUTIP DI HLM. {q['hlm']}", arab=ar, pengantar=buka, teks=k, **x)
         else:
-            k = ganti(f, q.get("rekam"), q["teks"], t + 0.8)
+            k = ucap(q["rekam_baru"], q["teks"], t + 0.8) if q.get("rekam_baru") else ganti(f, q.get("rekam"), q["teks"], t + 0.8)
             tambah("syarah", k[-1][2] + 1.1, bagian=n, hlm=q["hlm"], kutip=q["kutip"], teks=k, gambar=q.get("gambar"), daftar=q.get("daftar"))
 a = ucap("ringkasan", D["ringkasan"]["buka"], t + 0.8); isi = []; s = a[-1][2] + 0.5
 for q in D["ringkasan"]["isi"]: isi.append(ucap("ringkasan", q, s)); s = isi[-1][-1][2] + 0.7

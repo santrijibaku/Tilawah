@@ -82,8 +82,20 @@
     },
     {
      "hlm": "18",
+     "kutip": "وفضائلها لا تحصى ... قال السحيمي أفضل الأشياء الإيمان وهو قلبي",
+     "teks": "Keutamaan kalimat ini tidak terhitung banyaknya. Syekh as-Suhaimi menjelaskan: yang paling utama dari segala sesuatu adalah iman, dan iman itu tempatnya di hati.",
+     "rekam_baru": "tambahan"
+    },
+    {
+     "hlm": "18",
      "kutip": "وأفضل الكلام بعده لا إله إلا الله فهي أفضل من الحمد على الصحيح لأنها تنفي الكفر",
      "teks": "Syekh as-Suhaimi berkata: ucapan yang paling utama adalah Al-Qur'an. Sesudahnya adalah Laa ilaaha illallah. Menurut pendapat yang sahih, kalimat ini lebih utama daripada ucapan alhamdulillah, karena ia meniadakan kekufuran."
+    },
+    {
+     "hlm": "18",
+     "kutip": "وأفضل الكلام كلام الله وأفضله القرآن وأفضل الكلام بعده لا إله إلا الله",
+     "teks": "Jadi, urutannya begini. Di hati, yang paling utama adalah iman. Dalam ucapan, yang paling utama adalah Al-Qur'an, lalu Laa ilaaha illallah.",
+     "rekam_baru": "tambahan2"
     }
    ]
   },
@@ -94,6 +106,43 @@
      "hlm": "18",
      "kutip": "إن كلمة لا إله إلا الله اثنا عشر حرفا فلا جرم أي فلا بد أنه وجب بها اثنتا عشرة فريضة",
      "teks": "Sebagian ulama berkata: kalimat Laa ilaaha illallah terdiri dari dua belas huruf. Maka, dengannya ada dua belas kewajiban. Enam kewajiban lahir, dan enam kewajiban batin."
+    },
+    {
+     "hlm": "18",
+     "kutip": "إن كلمة لا إله إلا الله اثنا عشر حرفا",
+     "teks": "Coba kita hitung huruf Arabnya. Laa, dua huruf. Ilaaha, tiga huruf. Illa, tiga huruf. Dan Allah, empat huruf. Jumlahnya dua belas.",
+     "rekam_baru": "tambahan",
+     "daftar": {
+      "judul": "HURUF ARABNYA",
+      "baris": [
+       [
+        "Laa",
+        "2 huruf",
+        "laa"
+       ],
+       [
+        "Ilaaha",
+        "3 huruf",
+        "ilaaha"
+       ],
+       [
+        "Illa",
+        "3 huruf",
+        "illa"
+       ],
+       [
+        "Allah",
+        "4 huruf",
+        "allah"
+       ]
+      ]
+     }
+    },
+    {
+     "hlm": "18",
+     "kutip": "ستة ظاهرة وستة باطنة",
+     "teks": "Yang lahir tampak dalam perbuatan. Yang batin ada di dalam hati.",
+     "rekam_baru": "tambahan"
     },
     {
      "hlm": "18",
@@ -226,6 +275,18 @@
     },
     {
      "hlm": "18",
+     "kutip": "إن أشد الخلق توكلا الطير وطمعا النمل",
+     "teks": "Sebagian ulama berkata: makhluk yang paling kuat tawakalnya adalah burung, dan yang paling kuat tamaknya adalah semut.",
+     "rekam_baru": "tambahan"
+    },
+    {
+     "hlm": "18",
+     "kutip": "وهو حبس النفس على المشاق وعن الجزع",
+     "teks": "Kemudian sabar. Syekh Nawawi menjelaskan: sabar adalah menahan diri ketika menghadapi kesulitan, dan menahan diri dari keluh kesah.",
+     "rekam_baru": "tambahan"
+    },
+    {
+     "hlm": "18",
      "kutip": "الصبر حبس النفس على كريه تتحمله وعن لذيذ تفارقه",
      "teks": "Tentang sabar, Syekh al-Alqami berkata: sabar adalah menahan diri. Menahan diri untuk menanggung yang tidak disukai, dan menahan diri untuk meninggalkan yang disukai."
     }
@@ -241,6 +302,12 @@
     },
     {
      "hlm": "18",
+     "kutip": "والسخط ذكر غير قضاء الله تعالى بأنه أولى به وأصلح له فيما لا يتيقن صلاحه وفساده",
+     "teks": "Lalu, apa yang dimaksud marah terhadap ketentuan Allah? Yaitu menyebut sesuatu selain ketentuan Allah sebagai lebih pantas dan lebih baik baginya, padahal ia tidak yakin mana yang baik dan mana yang buruk.",
+     "rekam_baru": "tambahan"
+    },
+    {
+     "hlm": "18",
      "kutip": "هو أن لا يكون ما في أيدي الناس أوثق مما عند الله",
      "teks": "Zuhud adalah tidak lebih percaya pada apa yang ada di tangan manusia, daripada apa yang ada di sisi Allah."
     },
@@ -248,6 +315,12 @@
      "hlm": "18",
      "kutip": "وليس الزهد هو ترك الحلال وإضاعة المال",
      "teks": "Jadi, zuhud bukan meninggalkan yang halal, dan bukan pula menyia-nyiakan harta."
+    },
+    {
+     "hlm": "18",
+     "kutip": "أن لا يكون ما في أيدي الناس أوثق مما عند الله",
+     "teks": "Ukurannya ada pada kepercayaan hati: lebih percaya pada apa yang ada di tangan manusia, atau pada apa yang ada di sisi Allah. Itulah zuhud yang dijelaskan Syekh Nawawi.",
+     "rekam_baru": "tambahan2"
     }
    ]
   },
@@ -287,8 +360,20 @@
     },
     {
      "hlm": "19",
+     "kutip": "أو تحصيل البراءة منه تفصيلا لا إجمالا",
+     "teks": "Kerelaan itu diminta secara rinci, bukan secara umum saja.",
+     "rekam_baru": "tambahan"
+    },
+    {
+     "hlm": "19",
      "kutip": "إلهي عبدك الآبق رجع إلى بابك عبدك العاصي رجع إلى الصلح عبدك المذنب أتاك بالعذر فاعف عني بجودك وتقبل مني بفضلك وانظر إلي برحمتك",
      "teks": "Imam al-Ghazali mengajarkan doa ini ketika bertobat: Tuhanku, hamba-Mu yang lari telah kembali ke pintu-Mu. Hamba-Mu yang bermaksiat telah kembali berdamai. Hamba-Mu yang berdosa datang meminta maaf kepada-Mu. Maafkanlah aku dengan kemurahan-Mu, terimalah aku dengan karunia-Mu, dan pandanglah aku dengan rahmat-Mu."
+    },
+    {
+     "hlm": "19",
+     "kutip": "اللهم اغفر لي ما سلف من الذنوب واعصمني فيما بقي من الأجل فإن الخير كله بيدك وأنت بنا رؤوف رحيم",
+     "teks": "Lalu doanya dilanjutkan: Ya Allah, ampunilah dosa-dosaku yang telah lalu, dan jagalah aku pada sisa umurku. Sesungguhnya semua kebaikan ada di tangan-Mu, dan Engkau Maha Penyantun lagi Maha Penyayang kepada kami.",
+     "rekam_baru": "tambahan"
     }
    ]
   }
@@ -308,8 +393,9 @@
   "Hadis burung dibacakan dengan lafal Sunan Ibnu Majah no. 4164; di kitab tanpa kata أنكم (لو توكلتم على الله). Riwayat at-Tirmidzi no. 2344 berbeda sedikit; beliau menilainya hasan sahih.",
   "Dilewati karena derajatnya perlu dinilai ustadz: 'siapa mengucapkannya tiga kali sehari menjadi kafarat' (pentahqiq kitab tidak menemukannya di kitab hadis yang masyhur), riwayat Ka'ab al-Ahbar, 'rezekiku di bawah bayang-bayang tombakku', hadis 'siapa ingin menjadi orang paling mulia', dan riwayat dua rakaat orang alim yang zuhud.",
   "Dilewati juga: pembahasan i'rab, tata cara tobat al-Ghazali yang lengkap (shalat empat rakaat dan seterusnya), doa Ibnu Abi, dan doa penghilang sedih (hlm. 20).",
-  "Kitab mensyaratkan kerelaan pemilik hak diminta secara rinci, tidak secara umum (تفصيلا لا إجمالا); rincian ini tidak disebut di video.",
-  "'Bukankah ada orang yang menyembah berhala...' dan 'Perhatikan, burung itu...' adalah kalimat penghubung susunan sendiri."
+  "'Bukankah ada orang yang menyembah berhala...' dan 'Perhatikan, burung itu...' adalah kalimat penghubung susunan sendiri.",
+  "Ditambah 27 Desember 2026 atas permintaan pemilik (agar tiap bagian seri lebih dari 60 detik): segmen dengan 'rekam_baru'. Rincian hitungan huruf (2+3+3+4) dihitung sendiri; kitab hanya menyebut jumlahnya dua belas. 'Jadi, urutannya begini', 'Yang lahir tampak dalam perbuatan...', dan 'Ukurannya ada pada kepercayaan hati...' adalah penjelas susunan sendiri dari kutipan di halaman yang sama.",
+  "Hadis qudsi 'siapa tidak ridha dengan ketetapan-Ku' (hlm. 18) dilewati karena derajatnya perlu dinilai ustadz."
  ],
  "hadis_arab": {
   "burung": "لَوْ أَنَّكُمْ تَوَكَّلْتُمْ عَلَى اللهِ حَقَّ تَوَكُّلِهِ لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ، تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا."

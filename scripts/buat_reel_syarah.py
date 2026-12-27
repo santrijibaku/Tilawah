@@ -28,13 +28,13 @@ SERI = {"rukun-islam": {"kepala": "RUKUN ISLAM", "tutup": ("SERI BERIKUTNYA", "E
         ("Arti Iman", 2, 7), ("Allah", 8, 12), ("Malaikat", 13, 17), ("Kitab-Kitab", 18, 23), ("Para Rasul", 24, 29), ("Hari Akhir", 30, 35), ("Takdir", 36, 41)])]},
  # "rukun" di sini = kewajiban batin yang menyala: 1 tawakal, 2 tafwidh, 3 sabar, 4 ridha, 5 zuhud, 6 tobat
  "kalimat-tauhid": {"kepala": "LAA ILAAHA ILLALLAH", "tutup": ("SERI BERIKUTNYA", "Tanda-Tanda Baligh"), "bagian": [
-    ("Arti Kalimatnya", [(i, 0, None) for i in (0, 3, 4, 5, 6, 33)]),
-    ("Nama & Keutamaan", [(i, 0, None) for i in (7, 8, 9, 10, 33)]),
-    ("Dua Belas Kewajiban", [(i, 0, None) for i in (11, 12, 13, 14, 15, 33)]),
-    ("Tawakal", [(i, 1, None) for i in (16, 17, 18, 19, 20)] + [(33, 0, None)]),
-    ("Tafwidh & Sabar", [(21, 2, None), (22, 2, None), (23, 2, None), (24, 3, None), (33, 0, None)]),
-    ("Ridha & Zuhud", [(25, 4, None), (26, 4, None), (27, 5, None), (28, 5, None), (33, 0, None)]),
-    ("Tobat", [(29, 6, None), (30, 6, None), (31, 6, None), (33, 0, None)])]}}
+    ("Arti Kalimatnya", [(i, 0, None) for i in (0, 3, 4, 5, 6, 43)]),
+    ("Nama & Keutamaan", [(i, 0, None) for i in (7, 8, 9, 10, 11, 12, 43)]),
+    ("Dua Belas Kewajiban", [(i, 0, None) for i in (13, 14, 15, 16, 17, 18, 19, 43)]),
+    ("Tawakal", [(i, 1, None) for i in (20, 21, 22, 23, 24)] + [(43, 0, None)]),
+    ("Tafwidh & Sabar", [(i, 2, None) for i in (25, 26, 27, 28)] + [(29, 3, None), (30, 3, None), (43, 0, None)]),
+    ("Ridha & Zuhud", [(i, 4, None) for i in (31, 32, 33)] + [(i, 5, None) for i in (34, 35, 36)] + [(43, 0, None)]),
+    ("Tobat", [(i, 6, None) for i in (37, 38, 39, 40, 41)] + [(43, 0, None)])]}}
 for bab, q in SERI.items():
     J = [x[0] for x in q["bagian"]]
     for n, (nama, adg) in enumerate(q["bagian"], 1):
