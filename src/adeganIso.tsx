@@ -275,13 +275,13 @@ type IsoProps = {
   sorot?: {x: number; y: number; mulai?: number};
   cahayaDoa?: Titik[]; // titik-titik cahaya kecil (orang bertaubat)
   // DIORAMA: panggung isometrik kecil (ruangan / pulau pasir) untuk adegan yang bukan soal kota/jarak
-  pulau?: {w: number; d: number; lantai: string; sisi?: string; dinding?: string; jendela?: boolean; pintuKiri?: boolean; tikar?: boolean};
+  pulau?: {w: number; d: number; lantai: string; sisi?: string; dinding?: string; jendela?: boolean; pintuKiri?: boolean; tikar?: boolean; gunung?: boolean};
   benda?: Kotak[];
   pohonD?: Titik[];
   tendaD?: {x: number; y: number; w: number; d: number; h: number; warna: string}[];
   lampu?: [number, number, number][];
   // gua (video 47): luar = bukit batu dengan mulut gua; batu besar menutup (geser 0..1 ke kanan, jatuh 0..1 dari atas)
-  gua?: {x: number; y: number; batu?: boolean; geser?: number; jatuh?: number};
+  gua?: {x: number; y: number; batu?: boolean; geser?: number; jatuh?: number; potong?: boolean; celah?: number};
   // dalam gua: dinding batu belakang dengan celah cahaya (0 tertutup .. 1 terbuka)
   celah?: number;
 };
@@ -584,23 +584,77 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
       objek.push({kunci: x + y, el: <g key={`j${r}${c}`} opacity={muncul}>{orang(x, y, `jj${r}${c}`, <TokohDuduk x={0} warna={['#5C4434', '#3F6A6A', '#6B5A3A', '#4E5B7A', '#7A4A4A', '#5C6B3A'][(r + c) % 6]} skala={1.2} menunduk />, true)}</g>});
     }
   }
+  // bukit batu bertingkat (kontur), dipakai untuk gua dan bukit-bukit di sekitarnya
+  const bukitBatu = (cx: number, cy: number, R0: number, TINGGI: number, biji: number, kunci: string) => {
+    const LAPIS = R0 > 150 ? 9 : 6;
+    return (
+      <g key={kunci}>
+        <ellipse cx={P(cx, cy)[0]} cy={P(cx, cy)[1] + R0 * 0.08} rx={R0 * 1.35} ry={R0 * 0.55} fill="#000" opacity={0.13} />
+        {Array.from({length: LAPIS}).map((_, l) => {
+          const u = l / LAPIS;
+          const r = R0 * (1 - u * 0.86) * (l === 0 ? 1.08 : 1);
+          const z = TINGGI * (1 - Math.pow(1 - u, 1.6));
+          const pts = Array.from({length: 40}).map((_, q) => {
+            const a = (q / 40) * Math.PI * 2;
+            const rr = r * (1 + 0.1 * Math.sin(a * 3 + l * 1.7 + biji) + 0.06 * Math.sin(a * 7 + l + biji * 2));
+            return P(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr * 0.95, z);
+          });
+          const w = terang(['#8A7560', '#958068', '#9E8A70', '#A89378'][(l + biji) % 4], malam ? 0.55 : 0.92 + u * 0.18);
+          return <polygon key={l} points={poli(pts)} fill={w} stroke={terang(w, 0.88)} strokeWidth={2} />;
+        })}
+        {[[0.2, 1.1, 0.3], [0.9, 0.6, 0.5], [1.7, 0.8, 0.25], [2.6, 0.5, 0.6], [4.2, 0.9, 0.35], [5.3, 0.7, 0.2]].map(([a, k, h], q) => {
+          const [bx, by] = P(cx + Math.cos(a + biji) * R0 * k * 0.8, cy + Math.sin(a + biji) * R0 * k * 0.8, TINGGI * h);
+          const sk2 = R0 / 250;
+          return <g key={`bt${q}`}><ellipse cx={bx} cy={by} rx={22 * sk2} ry={13 * sk2} fill={malam ? '#4A4036' : '#7A6A58'} /><ellipse cx={bx - 5 * sk2} cy={by - 4 * sk2} rx={11 * sk2} ry={6 * sk2} fill={malam ? '#5A4E42' : '#8E7E6A'} /></g>;
+        })}
+        {[[3.6, 0.75, 0.3], [0.5, 0.45, 0.7], [5.9, 0.85, 0.15]].map(([a, k, h], q) => {
+          const [bx, by] = P(cx + Math.cos(a + biji) * R0 * k, cy + Math.sin(a + biji) * R0 * k, TINGGI * h);
+          return <g key={`sm${q}`}><ellipse cx={bx - 10} cy={by - 8} rx={16} ry={12} fill={malam ? '#3E5040' : '#7E9A5A'} /><ellipse cx={bx + 8} cy={by - 11} rx={17} ry={13} fill={malam ? '#465A46' : '#8FAA66'} /></g>;
+        })}
+      </g>
+    );
+  };
+  // bongkah batu besar tak beraturan (bukan bulat): sisi gelap, muka terang, retakan
+  const bongkah = (rx: number, ry: number) => {
+    const tepi = Array.from({length: 16}).map((_, q) => {
+      const a = (q / 16) * Math.PI * 2;
+      const n = 1 + 0.13 * Math.sin(a * 3 + 0.6) + 0.07 * Math.sin(a * 5 + 2.1);
+      return [Math.cos(a) * rx * n, Math.sin(a) * ry * n * (Math.sin(a) > 0 ? 0.82 : 1)] as [number, number];
+    });
+    const muka = tepi.map(([x, y]) => [x * 0.62 - rx * 0.16, y * 0.58 - ry * 0.2] as [number, number]);
+    return (
+      <>
+        <ellipse cx={0} cy={ry * 0.78} rx={rx * 1.05} ry={ry * 0.22} fill="#000" opacity={0.2} />
+        <polygon points={poli(tepi)} fill={malam ? '#6E6252' : '#6E6253'} stroke={malam ? '#8A7C68' : '#5A5044'} strokeWidth={3} />
+        <polygon points={poli(muka)} fill={malam ? '#857764' : '#857865'} />
+        <path d={`M ${-rx * 0.4} ${ry * 0.3} L ${-rx * 0.1} ${ry * 0.12} L ${rx * 0.22} ${ry * 0.36} M ${rx * 0.3} ${-ry * 0.55} L ${rx * 0.46} ${-ry * 0.18} L ${rx * 0.66} ${-ry * 0.1}`} stroke="#4A4034" strokeWidth={4} fill="none" />
+      </>
+    );
+  };
+  const batuKecil = (x: number, y: number, n: number, kunci: string, besar = 1) => (
+    <g key={kunci}>
+      {Array.from({length: n}).map((_, q) => {
+        const [bx, by] = P(x + (acak(q * 7 + x) - 0.5) * 90 * besar, y + (acak(q * 13 + y) - 0.5) * 70 * besar);
+        const r = (8 + acak(q * 17 + x + y) * 16) * besar;
+        return <g key={q}><ellipse cx={bx} cy={by} rx={r} ry={r * 0.62} fill={malam ? '#4A4036' : '#857462'} /><ellipse cx={bx - r * 0.25} cy={by - r * 0.2} rx={r * 0.5} ry={r * 0.3} fill={malam ? '#5A4E42' : '#9C8B74'} /></g>;
+      })}
+    </g>
+  );
+  const semak = (x: number, y: number, kunci: string) => {
+    const [bx, by] = P(x, y);
+    return (
+      <g key={kunci}>
+        <ellipse cx={bx} cy={by} rx={30} ry={10} fill="#000" opacity={0.1} />
+        <ellipse cx={bx - 12} cy={by - 10} rx={18} ry={14} fill={malam ? '#3E5040' : '#7E8A4A'} />
+        <ellipse cx={bx + 10} cy={by - 13} rx={20} ry={15} fill={malam ? '#465A46' : '#8F9A58'} />
+      </g>
+    );
+  };
   // gua dari luar: bukit berbatu (lapisan kontur bertingkat), mulut gua di lereng depan, batu besar
   if (gua) {
     const [mx, my] = [gua.x, gua.y]; // titik mulut gua di tanah
     const R0 = 250, TINGGI = 360;
     const cx = mx - R0 * 0.72, cy = my - R0 * 0.72; // pusat bukit di belakang mulut
-    const LAPIS = 9;
-    const lapisan = Array.from({length: LAPIS}).map((_, l) => {
-      const u = l / LAPIS;
-      const r = R0 * (1 - u * 0.86) * (1 + (l === 0 ? 0.08 : 0));
-      const z = TINGGI * (1 - Math.pow(1 - u, 1.6));
-      const pts = Array.from({length: 40}).map((_, q) => {
-        const a = (q / 40) * Math.PI * 2;
-        const rr = r * (1 + 0.1 * Math.sin(a * 3 + l * 1.7) + 0.06 * Math.sin(a * 7 + l));
-        return P(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr * 0.95, z);
-      });
-      return {pts, warna: terang(['#8A7560', '#958068', '#9E8A70', '#A89378'][l % 4], malam ? 0.55 : 0.92 + u * 0.18)};
-    });
     const [sx0, sy0] = P(mx, my, 0);
     const busur = Array.from({length: 15}).map((_, q) => {
       const a = Math.PI * (q / 14);
@@ -608,30 +662,47 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
     });
     objek.push({kunci: cx + cy, el: (
       <g key="bukit">
-        <ellipse cx={P(cx, cy)[0]} cy={P(cx, cy)[1] + 20} rx={R0 * 1.35} ry={R0 * 0.55} fill="#000" opacity={0.14} />
-        {lapisan.map((L, l) => <polygon key={l} points={poli(L.pts)} fill={L.warna} stroke={terang(L.warna, 0.88)} strokeWidth={2} />)}
-        {[[0.2, 1.1, 0.3], [0.9, 0.6, 0.5], [1.7, 0.8, 0.25], [2.6, 0.5, 0.6], [4.2, 0.9, 0.35], [5.3, 0.7, 0.2]].map(([a, k, h], q) => {
-          const [bx, by] = P(cx + Math.cos(a) * R0 * k * 0.8, cy + Math.sin(a) * R0 * k * 0.8, TINGGI * h);
-          return <g key={`bt${q}`}><ellipse cx={bx} cy={by} rx={22} ry={13} fill={malam ? '#4A4036' : '#7A6A58'} /><ellipse cx={bx - 5} cy={by - 4} rx={11} ry={6} fill={malam ? '#5A4E42' : '#8E7E6A'} /></g>;
-        })}
-        {[[3.6, 0.75, 0.3], [0.5, 0.45, 0.7], [5.9, 0.85, 0.15]].map(([a, k, h], q) => {
-          const [bx, by] = P(cx + Math.cos(a) * R0 * k, cy + Math.sin(a) * R0 * k, TINGGI * h);
-          return <g key={`sm${q}`}><ellipse cx={bx - 10} cy={by - 8} rx={16} ry={12} fill={malam ? '#3E5040' : '#7E9A5A'} /><ellipse cx={bx + 8} cy={by - 11} rx={17} ry={13} fill={malam ? '#465A46' : '#8FAA66'} /></g>;
-        })}
-        <polygon points={poli([[sx0 + 66, sy0 - 26], ...busur, [sx0 - 66, sy0 - 26], [sx0 - 74, sy0 + 4], [sx0 + 74, sy0 + 4]])} fill={terang('#8A7560', malam ? 0.45 : 0.75)} />
-        <polygon points={poli([[sx0 + 58, sy0], ...busur.map(([x, y]) => [sx0 + (x - sx0) * 0.86, y + 10] as [number, number]), [sx0 - 58, sy0]])} fill="#140E09" />
+        {bukitBatu(cx, cy, R0, TINGGI, 0, 'bk0')}
+        {!gua.potong && <polygon points={poli([[sx0 + 66, sy0 - 26], ...busur, [sx0 - 66, sy0 - 26], [sx0 - 74, sy0 + 4], [sx0 + 74, sy0 + 4]])} fill={terang('#8A7560', malam ? 0.45 : 0.75)} />}
+        {!gua.potong && <polygon points={poli([[sx0 + 58, sy0], ...busur.map(([x, y]) => [sx0 + (x - sx0) * 0.86, y + 10] as [number, number]), [sx0 - 58, sy0]])} fill={gua.batu && malam && (gua.geser ?? 0) > 0 ? '#3A2410' : '#140E09'} />}
       </g>
     )});
+    // potongan depan bukit: rongga gua terlihat dari luar (tiga orang di dalamnya), batu besar di sisi kanan rongga
+    if (gua.potong) {
+      const c = klem01(gua.celah ?? 0);
+      const rim = Array.from({length: 36}).map((_, q) => {
+        const a = (q / 36) * Math.PI * 2;
+        const n = 1 + 0.06 * Math.sin(a * 5) + 0.04 * Math.sin(a * 9 + 1);
+        return [sx0 + Math.cos(a) * 250 * n, sy0 - 100 + Math.sin(a) * 165 * n] as [number, number];
+      });
+      const rongga = rim.map(([x, y]) => [sx0 + (x - sx0) * 0.86, sy0 - 100 + (y - sy0 + 100) * 0.84] as [number, number]);
+      const bx = sx0 + 178 + c * 60, by = sy0 - 70;
+      objek.push({kunci: cx + cy + 0.5, el: (
+        <g key="rongga">
+          <polygon points={poli(rim)} fill={terang('#7A6650', malam ? 0.6 : 0.85)} />
+          <polygon points={poli(rongga)} fill="#231A13" />
+          <ellipse cx={sx0} cy={sy0 + 6} rx={200} ry={52} fill="#3E3328" />
+          {[[-150, -190], [-60, -230], [70, -225], [150, -185]].map(([dx, dy], q) => (
+            <path key={q} d={`M ${sx0 + dx - 14} ${sy0 + dy} L ${sx0 + dx} ${sy0 + dy + 34 + (q % 2) * 14} L ${sx0 + dx + 14} ${sy0 + dy} Z`} fill="#3A2E24" />
+          ))}
+          {c > 0 && <polygon points={poli([[bx - 70, by - 70], [bx - 70 + 14 + c * 46, by - 80], [sx0 + 40, sy0 + 40], [sx0 - 90, sy0 + 30]])} fill="#FFE9B0" opacity={0.12 + c * 0.3} />}
+          {c > 0 && <polygon points={poli([[bx - 72, by - 80], [bx - 72 + 6 + c * 40, by - 86], [bx - 72 + 6 + c * 40, by + 60], [bx - 72, by + 64]])} fill="#FFF1C8" opacity={0.5 + c * 0.5} />}
+          <g transform={`translate(${bx} ${by}) rotate(${c * 12})`}>{bongkah(80, 96)}</g>
+        </g>
+      )});
+    }
+    // hiasan di sekitar mulut gua: bongkah batu, semak, sisa api unggun pelancong
+    [[mx + 170, my - 60], [mx - 40, my + 150], [mx + 260, my + 120]].forEach(([x, y], q) => objek.push({kunci: x + y, el: batuKecil(x, y, 3 + q, `gm${q}`)}));
+    [[mx + 120, my + 40], [mx - 150, my + 90], [mx + 300, my - 150]].forEach(([x, y], q) => objek.push({kunci: x + y, el: semak(x, y, `gsm${q}`)}));
     if (gua.batu) {
       const g = Easing.inOut(Easing.cubic)(klem01(gua.geser ?? 0));
       const j = gua.jatuh === undefined ? 1 : Easing.in(Easing.quad)(klem01(gua.jatuh));
       const [bx, by] = P(mx + 25 + g * 110, my + 25 - g * 110, 70 + (1 - j) * 320);
-      const putar = (1 - j) * -60 + g * 70;
+      const putar = (1 - j) * -50 + g * 18;
       objek.push({kunci: mx + my + 60, el: (
-        <g key="batuBesar" transform={`translate(${bx} ${by}) rotate(${putar})`}>
-          <ellipse cx={0} cy={0} rx={84} ry={78} fill={malam ? '#564C40' : '#6E6253'} />
-          <ellipse cx={-20} cy={-24} rx={46} ry={34} fill={malam ? '#665A4C' : '#837663'} />
-          <path d="M -36 28 Q -8 8 18 30 M 26 -44 Q 40 -18 56 -12" stroke="#4E4438" strokeWidth={4} fill="none" />
+        <g key="batuBesar">
+          {g > 0 && malam && <ellipse cx={sx0} cy={sy0 - 60} rx={60 * g + 20} ry={70} fill="#FFB860" opacity={0.25 * g} />}
+          <g transform={`translate(${bx} ${by}) rotate(${putar})`}>{bongkah(92, 84)}</g>
         </g>
       )});
     }
@@ -764,6 +835,14 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
         const samping = lxy > (w + d) / 2 + 380 && sxy < 700;
         if (!belakang && !samping) continue;
         const j = acak(n + 2900);
+        if (pulau.gunung) {
+          // pegunungan batu: bukit kecil, bongkah batu, semak, sesekali kurma
+          if (j < 0.16) isi.push({kunci: sxy, el: bukitBatu(x, y, 70 + acak(n + 77) * 70, 80 + acak(n + 88) * 110, n % 5, `gb${n}`)});
+          else if (j < 0.5) isi.push({kunci: sxy, el: batuKecil(x, y, 4, `gk${n}`, 1.4)});
+          else if (j < 0.7) isi.push({kunci: sxy, el: semak(x, y, `gs${n}`)});
+          else if (j < 0.78) isi.push({kunci: sxy, el: pohon(x, y, 200 + n)});
+          continue;
+        }
         if (j < 0.4) isi.push({kunci: sxy, el: pohon(x, y, 200 + n)});
         else if (j < 0.52) {
           [[0, 0], [70, 40], [-40, 80]].forEach(([ox, oy], q) => isi.push({kunci: sxy + ox + oy, el: pohon(x + ox, y + oy, 300 + n * 3 + q)}));
@@ -909,6 +988,29 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
               {pulau.dinding && Array.from({length: 7}).map((_, i) => (
                 <polyline key={i} points={poli([P(-w / 2, -d / 2 + (i + 1) * (d / 8)), P(w / 2, -d / 2 + (i + 1) * (d / 8))])} stroke="#000" strokeOpacity={0.06} strokeWidth={3} />
               ))}
+              {pulau.gunung && (
+                <>
+                  {[0.25, 0.5, 0.75].map((r) => (
+                    <g key={r}>
+                      <polyline points={poli([P(-w / 2, d / 2, -T * r), P(w / 2, d / 2, -T * r)])} stroke="#000" strokeOpacity={0.12} strokeWidth={3} />
+                      <polyline points={poli([P(w / 2, -d / 2, -T * r), P(w / 2, d / 2, -T * r)])} stroke="#000" strokeOpacity={0.12} strokeWidth={3} />
+                    </g>
+                  ))}
+                  {Array.from({length: 14}).map((_, q) => {
+                    const sisiDepan = q < 7;
+                    const u = ((q % 7) + 0.5) / 7;
+                    const [bx, by] = sisiDepan ? P(-w / 2 + u * w, d / 2, 0) : P(w / 2, -d / 2 + u * d, 0);
+                    const r = 18 + acak(q * 31) * 22;
+                    return <g key={`tp${q}`}><ellipse cx={bx} cy={by} rx={r * 1.3} ry={r * 0.7} fill={terang(sisi, malam ? 0.7 : 1.15)} /><ellipse cx={bx - r * 0.3} cy={by - r * 0.25} rx={r * 0.6} ry={r * 0.32} fill={terang(sisi, malam ? 0.8 : 1.3)} /></g>;
+                  })}
+                  {Array.from({length: 26}).map((_, q) => {
+                    const [bx, by] = P((acak(q * 11 + 5) - 0.5) * w * 0.9, (acak(q * 23 + 9) - 0.5) * d * 0.9);
+                    return q % 3 === 0
+                      ? <path key={`rp${q}`} d={`M ${bx - 8} ${by} l 3 -12 l 3 10 l 3 -14 l 3 12 l 3 -9 l 2 10`} stroke={malam ? '#5A6A4A' : '#9A8A4A'} strokeWidth={2} fill="none" />
+                      : <ellipse key={`kr${q}`} cx={bx} cy={by} rx={4 + (q % 4) * 2} ry={2.5 + (q % 3)} fill={malam ? '#4A4036' : '#A08A6E'} opacity={0.8} />;
+                  })}
+                </>
+              )}
               {pulau.tikar && <polygon points={poli([P(-w * 0.3, -d * 0.2), P(w * 0.3, -d * 0.2), P(w * 0.3, d * 0.3), P(-w * 0.3, d * 0.3)])} fill="#A8844F" opacity={0.85} stroke="#8A6A3A" strokeWidth={4} />}
             </g>
           );
@@ -1261,8 +1363,8 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
       const jenis = latar.slice(6);
       const masuk = jenis === 'berangkat', keluar = jenis === 'terbuka', tiga = jenis === 'tiga';
       const malam = jenis === 'gua_tertutup' || jenis === 'batu_jatuh';
-      const jalurMasuk: Titik[] = [[250, 260], [70, 70], [-60, -20], [-85, -45]];
-      const jalurKeluar: Titik[] = [[-85, -45], [-60, -20], [70, 70], [250, 260]];
+      const jalurMasuk: Titik[] = [[260, -230], [90, -130], [-40, -70], [-75, -55]];
+      const jalurKeluar: Titik[] = [[-75, -55], [-40, -70], [90, -130], [260, -230]];
       const L: LabelDunia[] = {
         gua_tertutup: [{x: -70, y: -40, z: 120, isi: 'TERKURUNG DI DALAM GUA', jenis: 'turun', mulai: 8, tinggi: 200}],
         batu_jatuh: [{x: -70, y: -40, z: 120, isi: 'BATU MENUTUP GUA', jenis: 'turun', mulai: fr(0.5), tinggi: 200}],
@@ -1270,7 +1372,7 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
         terbuka: [{x: -90, y: -60, z: 160, isi: 'BATU TERBUKA', jenis: 'naik', mulai: 8, tinggi: 230}],
         tiga: [{x: -150, y: 90, z: 40, isi: 'BERBAKTI', jenis: 'emas', mulai: 6, tinggi: 240}, {x: 0, y: 130, z: 40, isi: 'MENJAGA DIRI', jenis: 'emas', mulai: fr(0.3), tinggi: 130}, {x: 150, y: 80, z: 40, isi: 'AMANAH', jenis: 'emas', mulai: fr(0.6), tinggi: 150}],
       }[jenis] as LabelDunia[];
-      const jalan: [number, number] | undefined = masuk ? [0, 430] : keluar ? [150, 470] : undefined;
+      const jalan: [number, number] | undefined = masuk ? [0, 360] : keluar ? [130, 400] : undefined;
       return <Kota durasi={durasi} waktu={malam ? 'malam' : masuk ? 'merah' : 'fajar'} kam={[[0, -60, -40, tiga ? 2.7 : 2.3, 0.25], [1, -50, -20, tiga ? 3.1 : 2.7, 0.32]]}
         tanpaUtama={!jalan} pulau={PASIR_GUA} gua={{x: -90, y: -60, batu: !masuk, geser: keluar || tiga ? 1 : 0, jatuh: jenis === 'batu_jatuh' ? interpolate(useCurrentFrame(), [fr(0.3), fr(0.55)], [0, 1], klem) : undefined}}
         jalur={jalan ? (masuk ? jalurMasuk : jalurKeluar) : undefined} jalan={jalan} utama={jalan ? {...TIGA_47[0], tinggi: 360} : undefined}
@@ -1284,13 +1386,24 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
     case 'iso47_doa_terang': {
       const c = {iso47_doa: [0, 0], iso47_celah1: [0, 0.33], iso47_celah2: [0.33, 0.66], iso47_doa_terang: [1, 1]}[latar] as [number, number];
       const celahNow = interpolate(useCurrentFrame(), [fr(0.45), fr(0.85)], c, klem);
-      const L: LabelDunia[] = latar === 'iso47_doa' ? [{x: 10, y: 80, z: 60, isi: 'AMAL YANG IKHLAS', jenis: 'emas', mulai: 10, tinggi: 230}]
-        : latar === 'iso47_celah1' ? [{x: -30, y: -200, z: 0, isi: 'BERGESER SEDIKIT', jenis: 'naik', mulai: fr(0.55), tinggi: 60}]
-        : latar === 'iso47_celah2' ? [{x: -30, y: -200, z: 0, isi: 'BERGESER LAGI', jenis: 'naik', mulai: fr(0.55), tinggi: 60}]
-        : [{x: 10, y: 80, z: 60, isi: 'BERDOA DENGAN AMAL SALEH', jenis: 'emas', mulai: 10, tinggi: 230}];
-      return <Kota durasi={durasi} waktu="malam" kam={[[0, -40, -110, 2.5, 0.28], [1, -40, -100, 2.8, 0.34]]} tanpaUtama pulau={DALAM_GUA} celah={celahNow}
-        figur={[{...TIGA_47[0], x: -130, y: 60, pose: 'duduk', menunduk: true}, {...TIGA_47[1], x: 10, y: 120, pose: 'duduk', menunduk: true}, {...TIGA_47[2], x: 150, y: 50, pose: 'duduk', menunduk: true}]}
-        lampu={[[10, -30, 0]]} label={L} />;
+      const [mx, my] = [-90, -60];
+      const L: LabelDunia[] = latar === 'iso47_doa' ? [{x: mx, y: my, z: 0, isi: 'TIGA ORANG DI DALAM GUA', mulai: fr(0.45), tinggi: 330}]
+        : latar === 'iso47_celah1' ? [{x: mx + 120, y: my - 120, z: 0, isi: 'BERGESER SEDIKIT', jenis: 'naik', mulai: fr(0.55), tinggi: 140}]
+        : latar === 'iso47_celah2' ? [{x: mx + 120, y: my - 120, z: 0, isi: 'BERGESER LAGI', jenis: 'naik', mulai: fr(0.55), tinggi: 140}]
+        : [{x: mx, y: my, z: 0, isi: 'BERDOA DENGAN AMAL SALEH', jenis: 'emas', mulai: 10, tinggi: 170}];
+      // iso47_doa: mulai dekat di dalam rongga, lalu kamera mundur sampai seluruh bukit gua terlihat
+      const kam: Kam[] = latar === 'iso47_doa'
+        ? [[0, mx + 30, my + 30, 4.0, 0.3], [1, mx - 50, my - 50, 2.5, 0.3]]
+        : [[0, mx + 10, my - 10, 2.9, 0.3], [1, mx + 15, my - 5, 3.15, 0.32]];
+      if (latar === 'iso47_celah1' || latar === 'iso47_celah2') {
+        // dari luar: batu besar bergeser sedikit dari mulut gua, cahaya pelita dari dalam terlihat
+        return <Kota durasi={durasi} waktu="malam" kam={[[0, mx - 60, my - 60, 2.5, 0.28], [1, mx - 50, my - 55, 2.75, 0.3]]} tanpaUtama pulau={PASIR_GUA}
+          gua={{x: mx, y: my, batu: true, geser: celahNow * 0.75}} pohonD={[[260, -230], [-300, 180]]}
+          label={[{x: mx + 60, y: my - 20, z: 120, isi: latar === 'iso47_celah1' ? 'BERGESER SEDIKIT' : 'BERGESER LAGI', jenis: 'naik', mulai: fr(0.55), tinggi: 60}]} />;
+      }
+      return <Kota durasi={durasi} waktu="malam" kam={kam} tanpaUtama pulau={PASIR_GUA} gua={{x: mx, y: my, potong: true, celah: celahNow}}
+        figur={[{...TIGA_47[0], x: mx - 95, y: my + 65, pose: 'duduk', menunduk: true}, {...TIGA_47[1], x: mx - 20, y: my + 10, pose: 'duduk', menunduk: true}, {...TIGA_47[2], x: mx + 45, y: my - 35, pose: 'duduk', menunduk: true}]}
+        lampu={[[mx - 40, my - 50, 0]]} pohonD={[[260, -230], [-300, 180]]} label={L} />;
     }
     case 'iso47_susu':
     case 'iso47_tidur':
@@ -1630,8 +1743,8 @@ const TIGA_47: Figur[] = [
   {x: 0, y: 0, warna: '#6B5A3A', gaya: 'sorban', kain: '#C9B48A', jenggot: true}, // orang kedua: menjaga diri
   {x: 0, y: 0, warna: '#5A4A7A', gaya: 'sorban', kain: '#D8CDB8', jenggot: true}, // orang ketiga: amanah
 ];
-const PASIR_GUA = {w: 700, d: 600, lantai: '#D9C08F', sisi: '#A8844F'};
-const DALAM_GUA = {w: 560, d: 480, lantai: '#9A8A74', sisi: '#5A4C3C'};
+const PASIR_GUA = {w: 700, d: 600, lantai: '#C9B08A', sisi: '#8A7458', gunung: true};
+const DALAM_GUA = {w: 560, d: 480, lantai: '#9A8A74', sisi: '#6E5E4A', gunung: true};
 export const PETA_ISO_47: Record<string, string> = {
   gua_tertutup: 'iso47_gua_tertutup', gua_doa: 'iso47_doa', gua_berangkat: 'iso47_berangkat', gua_batu_jatuh: 'iso47_batu_jatuh',
   susu_orangtua: 'iso47_susu', orangtua_tidur: 'iso47_tidur', tunggu_fajar: 'iso47_fajar', gua_celah1: 'iso47_celah1',
