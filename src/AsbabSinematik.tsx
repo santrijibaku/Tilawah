@@ -138,7 +138,7 @@ export const pakaiSentuhan = (kisah: string) => SENTUHAN.has(kisah);
 
 const efekLatar = (latar = ''): ('debu' | 'kilau' | 'bintang' | 'api')[] => {
   // titik kuning (debu/kilau) dihapus atas permintaan pemilik (27 Des 2026); bintang malam tetap
-  if (/malam|bintang|kemah|itikaf|sahur/.test(latar)) return ['bintang'];
+  // lapisan bintang juga dihapus (27 Des 2026): diam di layar saat kamera bergerak = tidak logis; bintang cukup dari lukisan latar
   return [];
 };
 

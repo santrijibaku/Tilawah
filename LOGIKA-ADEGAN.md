@@ -78,3 +78,7 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
 - Teks layar menyala kata demi kata MENGIKUTI waktu ucapan narator (scripts/waktu_kata.py, jalankan sesudah
   susun_asbab.py). Jangan dibagi rata, karena kata akan mendahului suara saat ada jeda (mis. "Sebagian berkata:").
 - Sujud: telapak di samping kepala, telunjuk sejajar telinga, siku terangkat dari tanah (shalat-2/4, shalat-3/0).
+- Tidak ada lapisan bintang/partikel yang diam di layar: saat kamera bergerak atau orang lewat, ia tidak ikut bergerak
+  sehingga tidak logis. Bintang cukup dari lukisan latar (ikut bergerak bersama kamera).
+- Cek rekaman narator: ElevenLabs kadang menyelipkan potongan kata berikutnya di jeda antar kalimat ("Se-", "Pa-",
+  "Lalu," dobel). Periksa energi suara di setiap jeda (lihat waktu.json) dan bisukan potongan itu sebelum render.
