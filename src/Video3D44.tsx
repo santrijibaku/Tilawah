@@ -261,7 +261,7 @@ const nrm = (v: V3): V3 => {
   const n = Math.hypot(v[0], v[1], v[2]) || 1;
   return [v[0] / n, v[1] / n, v[2] / n];
 };
-const SIAGA = {t: [-0.1, 1.08, 0.34] as V3, d: [0.05, 0.8, 0.6] as V3};
+const SIAGA = {t: [-0.27, 1.12, 0.42] as V3, d: [0.05, 0.8, 0.6] as V3};
 const ANGKAT = {t: [-0.14, 1.66, 0.06] as V3, d: [0.25, 0.5, -0.83] as V3};
 // pose satu petarung: a = siaga→angkat (0..1), b = tebas/tangkis ke titik temu (0..1)
 const posePetarung = (x: number, rot: number, a: number, b: number, temu: V3, tinggiTangan: number) => {
@@ -278,10 +278,11 @@ const posePetarung = (x: number, rot: number, a: number, b: number, temu: V3, ti
   // kepalan di tangan; bilah dimulai dari kepalan
   return {tangan, d};
 };
-const DUEL_X = 0.78;
-const Duel: React.FC<{k: Kam; lama: number}> = ({k, lama}) => {
-  const f = useCurrentFrame();
-  const c = kamera(k, f, lama);
+const DUEL_X = 0.86;
+// bilah setengah tebal + jarak aman: bilah saling menempel di titik temu, tidak saling menembus
+const SENTUH = 0.006;
+const R_BILAH = 0.022;
+export const poseDuel = (f: number) => {
   // babak 1: A mengangkat dan menebas, B menangkis; babak 2: B menebas, A menangkis
   const aA = ease(sm(f, 22, 46)) * (1 - ease(sm(f, 52, 64)));
   const bA = ease(sm(f, 52, 64)) * (1 - ease(sm(f, 108, 132))) + ease(sm(f, 160, 174));
@@ -295,8 +296,34 @@ const Duel: React.FC<{k: Kam; lama: number}> = ({k, lama}) => {
   // langkah kecil: maju saat menebas, mundur saat lepas
   const xA = -DUEL_X + 0.08 * ease(sm(f, 50, 64)) * (1 - ease(sm(f, 110, 134))) + 0.03 * ease(sm(f, 158, 172));
   const xB = DUEL_X - 0.03 * ease(sm(f, 52, 66)) * (1 - ease(sm(f, 110, 134))) - 0.08 * ease(sm(f, 158, 172));
-  const A = posePetarung(xA, HADAP_KANAN, aA, bA, temu, f < 120 ? 1.38 : 1.22);
-  const B = posePetarung(xB, HADAP_KIRI, aB, bB, temu, f < 120 ? 1.22 : 1.38);
+  const hA = f < 120 ? 1.38 : 1.22;
+  const hB = f < 120 ? 1.22 : 1.38;
+  // putaran pertama: arah bilah kasar; lalu geser titik temu masing-masing ke sisi berlawanan (tegak lurus kedua bilah)
+  const A0 = posePetarung(xA, HADAP_KANAN, aA, bA, temu, hA);
+  const B0 = posePetarung(xB, HADAP_KIRI, aB, bB, temu, hB);
+  const n = new THREE.Vector3(...A0.d).cross(new THREE.Vector3(...B0.d));
+  if (n.lengthSq() < 1e-6) n.set(0, 0, 1);
+  n.normalize();
+  // tebal bilah ke arah n (penampang belah ketupat: lebar 0,021, tebal 0,18 x lebar) -> jarak sumbu = jumlah tebal + celah kecil
+  const tebal = (d: V3) => {
+    const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(...d).normalize());
+    const ax = new THREE.Vector3(1, 0, 0).applyQuaternion(q);
+    const az = new THREE.Vector3(0, 0, 1).applyQuaternion(q);
+    return Math.max(R_BILAH * Math.abs(ax.dot(n)), R_BILAH * 0.18 * Math.abs(az.dot(n)));
+  };
+  // selama ayunan datang, tiap bilah tetap di sisinya sendiri (baru merapat saat benar-benar beradu)
+  const jA = tebal(A0.d) + SENTUH + 0.08 * (1 - bA);
+  const jB = tebal(B0.d) + SENTUH + 0.08 * (1 - bB);
+  const tA: V3 = [temu[0] + n.x * jA, temu[1] + n.y * jA, temu[2] + n.z * jA];
+  const tB: V3 = [temu[0] - n.x * jB, temu[1] - n.y * jB, temu[2] - n.z * jB];
+  const A = posePetarung(xA, HADAP_KANAN, aA, bA, tA, hA);
+  const B = posePetarung(xB, HADAP_KIRI, aB, bB, tB, hB);
+  return {aA, bA, aB, bB, xA, xB, A, B, temu};
+};
+const Duel: React.FC<{k: Kam; lama: number}> = ({k, lama}) => {
+  const f = useCurrentFrame();
+  const c = kamera(k, f, lama);
+  const {aA, bA, aB, bB, xA, xB, A, B, temu} = poseDuel(f);
   // kilau kecil di titik temu saat bilah beradu, pudar pelan (tidak berkedip)
   const kilau = Math.max(0, 1 - Math.abs(f - 66) / 14) + Math.max(0, 1 - Math.abs(f - 175) / 14);
   return (
@@ -304,9 +331,9 @@ const Duel: React.FC<{k: Kam; lama: number}> = ({k, lama}) => {
       <Padang f={f + 376} waktu="malam" kemah={false}>
         <ApiUnggun3D p={[-3.2, 0, -3.4]} f={f} />
         <KemahBadui3D p={[-6.5, 0, -7.5]} rotY={0.5} f={f} />
-        <Bersenjata f={f + 376} t={{x: xA, z: 0, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, tegang: true, tutup: 'helm', hunus: true, kanan: A.tangan, gK: 0.9, rollK: 0, putar: 0.2 * aA + 0.12 * bA, tunduk: -0.08 * aA + 0.06 * bA}} />
+        <Bersenjata f={f + 376} t={{x: xA, z: 0, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, tegang: true, tutup: 'helm', hunus: true, kanan: A.tangan, gK: 0.9, rollK: 0, putar: 0.3 + 0.2 * aA + 0.1 * bA, tunduk: -0.08 * aA + 0.06 * bA}} />
         <PedangHunus p={A.tangan} d={A.d} />
-        <Bersenjata f={f + 436} t={{x: xB, z: 0, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, tutup: 'sorban', tegang: true, hunus: true, kanan: B.tangan, gK: 0.9, rollK: 0, putar: 0.2 * aB + 0.12 * bB, tunduk: -0.08 * aB + 0.06 * bB}} />
+        <Bersenjata f={f + 436} t={{x: xB, z: 0, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, tutup: 'sorban', tegang: true, hunus: true, kanan: B.tangan, gK: 0.9, rollK: 0, putar: 0.3 + 0.2 * aB + 0.1 * bB, tunduk: -0.08 * aB + 0.06 * bB}} />
         <PedangHunus p={B.tangan} d={B.d} />
         {kilau > 0 && <Pendar p={temu} s={0.35 * kilau} opa={0.6 * kilau} warna="#FFE2A0" />}
       </Padang>
