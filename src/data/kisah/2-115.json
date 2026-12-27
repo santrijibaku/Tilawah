@@ -93,55 +93,161 @@
      "mulai": 0.0,
      "selesai": 3.59,
      "isi": "Shalat menghadap arah yang *salah*, apakah sia-sia?",
-     "lama_ucap": 2.94
+     "lama_ucap": 2.94,
+     "kata": [
+      0.1,
+      0.42,
+      0.82,
+      1.04,
+      1.18,
+      2.0,
+      2.32
+     ]
     },
     {
      "mulai": 3.59,
      "selesai": 7.6,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 115*.",
-     "lama_ucap": 3.27
+     "lama_ucap": 3.27,
+     "kata": [
+      0.1,
+      0.33,
+      0.75,
+      1.15,
+      1.83,
+      2.23
+     ]
     },
     {
      "mulai": 7.6,
      "selesai": 13.4,
      "isi": "Suatu hari, Nabi ﷺ mengutus sebuah *pasukan kecil*.",
-     "lama_ucap": 5.13
+     "lama_ucap": 5.13,
+     "kata": [
+      0.1,
+      0.36,
+      1.12,
+      2.22,
+      3.32,
+      3.64,
+      4.0,
+      4.28
+     ]
     },
     {
      "mulai": 13.4,
      "selesai": 18.96,
      "isi": "Kisah ini diceritakan oleh *Jabir bin 'Abdillah*, yang ikut dalam pasukan itu.",
-     "lama_ucap": 4.95
+     "lama_ucap": 4.95,
+     "kata": [
+      0.1,
+      0.5,
+      0.78,
+      1.48,
+      1.72,
+      2.3,
+      2.48,
+      3.36,
+      3.6,
+      3.98,
+      4.2,
+      4.56
+     ]
     },
     {
      "mulai": 18.96,
      "selesai": 24.51,
      "isi": "Di perjalanan, malam begitu *gelap*. Mereka tidak tahu arah *kiblat*.",
-     "lama_ucap": 4.82
+     "lama_ucap": 4.82,
+     "kata": [
+      0.1,
+      0.26,
+      1.32,
+      1.64,
+      2.06,
+      2.92,
+      3.18,
+      3.44,
+      3.84,
+      4.1
+     ]
     },
     {
      "mulai": 24.51,
      "selesai": 31.74,
      "isi": "Sebagian berkata: \"Kiblat ke arah *utara*.\" Mereka shalat, lalu membuat *garis* di tanah.",
-     "lama_ucap": 6.49
+     "lama_ucap": 6.49,
+     "kata": [
+      0.1,
+      0.57,
+      1.49,
+      1.87,
+      1.97,
+      2.19,
+      3.11,
+      3.51,
+      4.15,
+      4.55,
+      4.89,
+      5.23,
+      5.37
+     ]
     },
     {
      "mulai": 31.74,
      "selesai": 38.73,
      "isi": "Sebagian lagi berkata: \"Kiblat ke arah *selatan*.\" Mereka pun shalat, dan membuat garis.",
-     "lama_ucap": 6.25
+     "lama_ucap": 6.25,
+     "kata": [
+      0.1,
+      0.56,
+      0.76,
+      1.68,
+      2.08,
+      2.2,
+      2.5,
+      3.4,
+      3.76,
+      3.92,
+      4.36,
+      4.74,
+      5.08
+     ]
     },
     {
      "mulai": 38.73,
      "selesai": 45.91,
      "isi": "Pagi harinya, matahari terbit. Ternyata garis-garis itu *tidak mengarah ke kiblat*.",
-     "lama_ucap": 6.44
+     "lama_ucap": 6.44,
+     "kata": [
+      0.1,
+      0.1,
+      0.81,
+      1.59,
+      2.51,
+      2.99,
+      3.91,
+      4.09,
+      4.31,
+      4.65,
+      4.83
+     ]
     },
     {
      "mulai": 45.91,
      "selesai": 50.77,
      "isi": "Lalu, bagaimana shalat mereka? Simak di *part 2*.",
-     "lama_ucap": 3.51
+     "lama_ucap": 3.51,
+     "kata": [
+      0.87,
+      0.87,
+      1.27,
+      1.57,
+      2.39,
+      2.87,
+      3.03,
+      3.19
+     ]
     }
    ]
   },
@@ -233,55 +339,143 @@
      "mulai": 0.0,
      "selesai": 6.81,
      "isi": "Sepulang dari perjalanan, mereka *bertanya* kepada Nabi ﷺ.",
-     "lama_ucap": 5.42
+     "lama_ucap": 5.42,
+     "kata": [
+      0.1,
+      0.42,
+      0.62,
+      1.74,
+      2.02,
+      2.56,
+      2.88,
+      3.18
+     ]
     },
     {
      "mulai": 6.81,
      "selesai": 11.176,
      "isi": "Beliau *diam*, lalu Allah menurunkan ayat ini.",
-     "lama_ucap": 3.48
+     "lama_ucap": 3.48,
+     "kata": [
+      0.1,
+      0.47,
+      1.55,
+      1.85,
+      2.35,
+      3.01,
+      3.29
+     ]
     },
     {
      "mulai": 11.51,
      "selesai": 14.79,
      "isi": "Allah berfirman, yang artinya:",
-     "lama_ucap": 2.2
+     "lama_ucap": 2.2,
+     "kata": [
+      0.1,
+      0.37,
+      1.63,
+      1.71
+     ]
     },
     {
      "mulai": 14.79,
      "selesai": 18.15,
      "isi": "Dan kepunyaan Allah-lah *timur dan barat*,",
-     "lama_ucap": 2.92
+     "lama_ucap": 2.92,
+     "kata": [
+      0.1,
+      0.25,
+      0.77,
+      1.39,
+      1.97,
+      2.15
+     ]
     },
     {
      "mulai": 18.15,
      "selesai": 22.7,
      "isi": "maka *kemanapun kamu menghadap* di situlah wajah Allah.",
-     "lama_ucap": 3.96
+     "lama_ucap": 3.96,
+     "kata": [
+      0.1,
+      0.29,
+      0.81,
+      1.03,
+      2.09,
+      2.21,
+      2.75,
+      3.07
+     ]
     },
     {
      "mulai": 22.7,
      "selesai": 28.48,
      "isi": "Sesungguhnya Allah *Maha Luas* (rahmat-Nya) lagi *Maha Mengetahui*.",
-     "lama_ucap": 5.08
+     "lama_ucap": 5.08,
+     "kata": [
+      0.1,
+      0.72,
+      1.38,
+      2.04,
+      2.7,
+      3.36,
+      3.78,
+      4.46
+     ]
     },
     {
      "mulai": 29.17,
      "selesai": 34.62,
      "isi": "Jabir berkata: maksudnya, *di mana pun kalian berada*.",
-     "lama_ucap": 3.97
+     "lama_ucap": 3.97,
+     "kata": [
+      0.1,
+      0.49,
+      1.37,
+      1.81,
+      2.25,
+      2.69,
+      3.13,
+      3.35
+     ]
     },
     {
      "mulai": 34.62,
      "selesai": 43.48,
      "isi": "Ayat ini menenangkan mereka: Allah *Maha Luas* rahmat-Nya, lagi *Maha Mengetahui* usaha hamba-Nya.",
-     "lama_ucap": 7.51
+     "lama_ucap": 7.51,
+     "kata": [
+      0.1,
+      0.38,
+      0.66,
+      1.32,
+      2.38,
+      3.015,
+      3.65,
+      4.285,
+      4.92,
+      5.18,
+      5.78,
+      6.4,
+      6.7
+     ]
     },
     {
      "mulai": 43.48,
      "selesai": 48.29,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
-     "lama_ucap": 3.46
+     "lama_ucap": 3.46,
+     "kata": [
+      0.1,
+      0.26,
+      0.86,
+      1.04,
+      2.04,
+      2.78,
+      2.94,
+      3.14
+     ]
     }
    ]
   },
@@ -324,49 +518,152 @@
      "mulai": 0.0,
      "selesai": 4.64,
      "isi": "Allah tidak menyia-nyiakan shalat hamba yang sudah *berusaha*.",
-     "lama_ucap": 3.58
+     "lama_ucap": 3.58,
+     "kata": [
+      0.1,
+      0.32,
+      0.83,
+      1.34,
+      1.74,
+      2.3,
+      2.48,
+      2.88
+     ]
     },
     {
      "mulai": 4.64,
      "selesai": 13.41,
      "isi": "Ingat kisahnya: di malam gelap, sebuah pasukan shalat ke arah berbeda, dan ternyata *bukan ke arah kiblat*.",
-     "lama_ucap": 7.61
+     "lama_ucap": 7.61,
+     "kata": [
+      0.1,
+      0.44,
+      1.5,
+      1.7,
+      1.94,
+      2.82,
+      3.12,
+      3.48,
+      4.06,
+      4.16,
+      4.38,
+      5.18,
+      5.44,
+      5.96,
+      6.62,
+      6.88,
+      7.14
+     ]
     },
     {
      "mulai": 13.41,
      "selesai": 19.93,
      "isi": "*Pertama*: saat ragu, *sungguh-sungguh* mencari arah kiblat, lalu shalatlah.",
-     "lama_ucap": 5.38
+     "lama_ucap": 5.38,
+     "kata": [
+      0.1,
+      1.21,
+      1.41,
+      2.39,
+      3.17,
+      3.47,
+      3.73,
+      4.51,
+      4.81
+     ]
     },
     {
      "mulai": 19.93,
      "selesai": 25.92,
      "isi": "*Kedua*: Allah *Maha Luas* rahmat-Nya, tidak memberatkan hamba-Nya.",
-     "lama_ucap": 4.84
+     "lama_ucap": 4.84,
+     "kata": [
+      0.1,
+      1.07,
+      1.67,
+      2.27,
+      2.87,
+      3.47,
+      3.75,
+      4.05
+     ]
     },
     {
      "mulai": 25.92,
      "selesai": 32.68,
      "isi": "*Ketiga*: Allah *Maha Mengetahui*. Di mana pun kita, Dia melihat kita.",
-     "lama_ucap": 5.61
+     "lama_ucap": 5.61,
+     "kata": [
+      0.1,
+      1.22,
+      1.62,
+      2.2,
+      2.61,
+      3.02,
+      3.43,
+      3.84,
+      4.6,
+      4.92,
+      5.32
+     ]
     },
     {
      "mulai": 32.68,
      "selesai": 39.87,
      "isi": "Kisah ini diriwayatkan dari *Jabir bin 'Abdillah*, dan disebut *Al-Wahidi* dalam *Asbabun Nuzul*.",
-     "lama_ucap": 6.04
+     "lama_ucap": 6.04,
+     "kata": [
+      0.1,
+      0.44,
+      0.66,
+      1.44,
+      1.7,
+      2.22,
+      2.38,
+      3.22,
+      3.5,
+      3.88,
+      4.54,
+      4.94,
+      5.7
+     ]
     },
     {
      "mulai": 39.87,
      "selesai": 47.05,
      "isi": "Semoga Allah *menerima* shalat kita, di mana pun kita berada. Tulis *aamiin* di kolom komentar.",
-     "lama_ucap": 6.16
+     "lama_ucap": 6.16,
+     "kata": [
+      0.1,
+      0.61,
+      0.95,
+      1.45,
+      1.79,
+      2.16,
+      2.53,
+      2.9,
+      3.27,
+      3.47,
+      4.49,
+      4.85,
+      5.21,
+      5.35,
+      5.57
+     ]
     },
     {
      "mulai": 47.05,
      "selesai": 52.44,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 3.04
+     "lama_ucap": 3.04,
+     "kata": [
+      0.1,
+      0.89,
+      1.25,
+      1.43,
+      2.05,
+      2.47
+     ]
     }
    ]
   }

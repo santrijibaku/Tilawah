@@ -50,7 +50,7 @@ type Adegan = {
   ceklis_mulai?: number[];
   tombol?: string;
 };
-type Teks = {mulai: number; selesai: number; isi: string; lama_ucap?: number};
+type Teks = {mulai: number; selesai: number; isi: string; lama_ucap?: number; kata?: number[]};
 type Bacaan = {mulai: number; selesai: number; kata: number[]; dari_kata: number; sampai_kata: number; adegan_mulai: number; terjemah?: number[][]};
 type Part = {nomor: number; durasi: number; rekaman: string; bacaan: Bacaan | null; adegan: Adegan[]; teks: Teks[]};
 
@@ -108,7 +108,7 @@ const alfa = (hex: string, a: number) => {
   return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a.toFixed(3)})`;
 };
 
-const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({isi, durasi, lamaUcap}) => {
+const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number; waktuKata?: number[]}> = ({isi, durasi, lamaUcap, waktuKata}) => {
   const f = useCurrentFrame();
   const kata = pecah(isi);
   // Ikuti kecepatan ucapan narator bila diketahui
@@ -130,7 +130,8 @@ const Kalimat: React.FC<{isi: string; durasi: number; lamaUcap?: number}> = ({is
       }}
     >
       {kata.map((k, i) => {
-        const t = (i / Math.max(1, kata.length)) * lamaMuncul;
+        // waktu ucapan asli tiap kata (scripts/waktu_kata.py) bila ada: nyala mengikuti suara, termasuk jeda di tengah kalimat
+        const t = waktuKata && waktuKata.length === kata.length ? s(waktuKata[i]) - 2 : (i / Math.max(1, kata.length)) * lamaMuncul;
         const nyala = interpolate(f, [t, t + 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
         return (
           <span
@@ -1334,7 +1335,7 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus:
         : null}
       {p.teks.map((t, i) => (
         <Sequence key={`t${i}`} from={s(t.mulai)} durationInFrames={s(t.selesai - t.mulai)}>
-          <Kalimat isi={t.isi} durasi={s(t.selesai - t.mulai)} lamaUcap={t.lama_ucap} />
+          <Kalimat isi={t.isi} durasi={s(t.selesai - t.mulai)} lamaUcap={t.lama_ucap} waktuKata={t.kata} />
         </Sequence>
       ))}
       {komik ? <LapisanKomik adegan={p.adegan} teks={p.teks} tema={komik} subjudul={subjudul} /> : null}

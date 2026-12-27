@@ -75,3 +75,6 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
 - Label adegan (badge kiri atas) berganti bersih: label lama hilang dulu, baru label baru muncul. Jangan dua tulisan bertumpuk.
 - Saat Nabi ﷺ diam/menerima wahyu/akan bersabda: sahabat berdiri bersedekap dan MENUNDUK (kepalaTundukHormat), bukan
   berpaling atau membelakangi beliau, dan bukan membungkuk dalam seperti rukuk.
+- Teks layar menyala kata demi kata MENGIKUTI waktu ucapan narator (scripts/waktu_kata.py, jalankan sesudah
+  susun_asbab.py). Jangan dibagi rata, karena kata akan mendahului suara saat ada jeda (mis. "Sebagian berkata:").
+- Sujud: telapak di samping kepala, telunjuk sejajar telinga, siku terangkat dari tanah (shalat-2/4, shalat-3/0).
