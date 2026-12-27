@@ -7,6 +7,7 @@ import {Hadist3D44, Latar3D44, DURASI_3D_44} from './Video3D44';
 import {Hadist3D45, Latar3D45, DURASI_3D_45} from './Video3D45';
 import {Hadist3D46, Latar3D46, DURASI_3D_46} from './Video3D46';
 import {Hadist3D47, Latar3D47, DURASI_3D_47} from './Video3D47';
+import {Hadist3D48, Latar3D48, DURASI_3D_48} from './Video3D48';
 import {UjiTokoh} from './UjiTokoh';
 import {UjiKepala} from './UjiKepala';
 import {UjiWajah} from './UjiWajah';
@@ -65,5 +66,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="Hadist3D46" component={Hadist3D46} durationInFrames={DURASI_3D_46} fps={30} width={1080} height={1920} />
       <Composition id="Latar3D47" component={Latar3D47} durationInFrames={DURASI_3D_47} fps={30} width={1080} height={1920} />
       <Composition id="Hadist3D47" component={Hadist3D47} durationInFrames={DURASI_3D_47} fps={30} width={1080} height={1920} />
+      <Composition id="Latar3D48" component={Latar3D48} durationInFrames={DURASI_3D_48} fps={30} width={1080} height={1920} />
+      <Composition id="Hadist3D48" component={Hadist3D48} durationInFrames={DURASI_3D_48} fps={30} width={1080} height={1920} />
     </>
 );

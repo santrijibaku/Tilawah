@@ -23,7 +23,7 @@ const ISO: V3 = [0.36, 0.82, -0.45];
 const iso = (la: V3, jauh: number): V3 => [la[0] + ISO[0] * jauh, la[1] + ISO[1] * jauh, la[2] + ISO[2] * jauh];
 // arah dari rumah ke masjid (penutup): sedikit lebih rendah supaya muka masjid terlihat
 const ISO_BALIK: V3 = [0.3, 0.62, 0.72];
-const kamIso = (la: V3, lb: V3, ja: number, jb: number, balik = false): Kam => {
+export const kamIso = (la: V3, lb: V3, ja: number, jb: number, balik = false): Kam => {
   const f = (l: V3, j: number): V3 => (balik ? [l[0] + ISO_BALIK[0] * j, l[1] + ISO_BALIK[1] * j, l[2] + ISO_BALIK[2] * j] : iso(l, j));
   return {a: f(la, ja), b: f(lb, jb), la, lb, fov: 18};
 };
@@ -306,7 +306,7 @@ export const kameraTurun = (g: number, f: number, lama: number) => {
   const bidik: V3 = [mix(0.9 + ox, p.x + ox, ikut), mix(0.3, 2.05, t), mix(6.4 + oz, p.z + oz, ikut)];
   return {pos: [bidik[0] + (d[0] / n) * jauh, bidik[1] + (d[1] / n) * jauh, bidik[2] + (d[2] / n) * jauh] as V3, look: bidik, fov: mix(18, 30, t)};
 };
-const Udara: React.FC<{k: Kam; lama: number; mulai: number; turun?: boolean}> = ({k, lama, mulai, turun}) => {
+export const Udara: React.FC<{k: Kam; lama: number; mulai: number; turun?: boolean; jejak?: boolean}> = ({k, lama, mulai, turun, jejak = true}) => {
   const f = useCurrentFrame();
   const g = f + mulai;
   const c = turun ? kameraTurun(g, f, lama) : kamera(k, f, lama);
@@ -314,7 +314,7 @@ const Udara: React.FC<{k: Kam; lama: number; mulai: number; turun?: boolean}> = 
     <Kanvas pos={c.pos} look={c.look} fov={c.fov} blur={1}>
       <Luar g={g} jamaah palem={false}>
         <Pejalan g={g} t0={0} />
-        <JejakEmas d={posisi(g, 0).d} semua />
+        {jejak && <JejakEmas d={posisi(g, 0).d} semua />}
       </Luar>
     </Kanvas>
   );
