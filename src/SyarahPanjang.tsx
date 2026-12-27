@@ -342,12 +342,26 @@ export const SyarahPanjang: React.FC<{d: DataSyarah}> = ({d}) => {
 
 const SAMPUL: Record<string, [string, string]> = {
   'rukun-islam': ['Apa maksud', 'Rukun Islam?'], 'rukun-iman': ['Apa yang wajib diyakini?', 'Rukun Iman'], 'kalimat-tauhid': ['Makna', 'Laa ilaaha illallah'],
+  'dua-qullah': ['Seberapa banyak', 'Dua Qullah?'],
 };
+// Sampul Dua Qullah: dua tempayan berisi air
+const Tempayan: React.FC<{lebar: number}> = ({lebar}) => (
+  <svg viewBox="0 0 900 400" style={{width: lebar}}>
+    {[250, 650].map((x) => (
+      <g key={x} transform={`translate(${x} 0)`}>
+        <path d="M -78 58 C -170 110 -178 270 -92 372 H 92 C 178 270 170 110 78 58 Z" fill="#B5714A" />
+        <path d="M 40 58 C 120 120 130 270 56 372 H 92 C 178 270 170 110 78 58 Z" fill="#9A5B39" />
+        <path d="M -142 180 Q 0 222 142 180 M -146 206 Q 0 248 146 206" fill="none" stroke="#F2C46D" strokeWidth={7} />
+        <ellipse cx={0} cy={50} rx={98} ry={26} fill="#C98458" /><ellipse cx={0} cy={48} rx={78} ry={17} fill="#8CCBDC" />
+      </g>
+    ))}
+  </svg>
+);
 export const SampulSyarah: React.FC<{id: string}> = ({id}) => (
   <AbsoluteFill style={{background: '#485D52'}}>
     <LatarSyarah total={0} />
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', color: KRIM, fontFamily: SERIF_FONT, fontWeight: 700, textAlign: 'center', paddingBottom: 90}}>
-      {id === 'rukun-islam' ? <Bangunan lebar={940} /> : id === 'rukun-iman' ? <Lingkar lebar={940} /> : <Tauhid lebar={1240} />}
+      {id === 'rukun-islam' ? <Bangunan lebar={940} /> : id === 'rukun-iman' ? <Lingkar lebar={940} /> : id === 'dua-qullah' ? <Tempayan lebar={960} /> : <Tauhid lebar={1240} />}
       <div style={{fontSize: 74, lineHeight: 1.2, marginTop: 26, textShadow: '0 6px 30px #000a'}}>{SAMPUL[id][0]}</div>
       <div style={{fontSize: id === 'kalimat-tauhid' ? 142 : 168, lineHeight: 1.1, color: '#F8D27E', textShadow: '0 6px 30px #000a', whiteSpace: 'nowrap'}}>{SAMPUL[id][1]}</div>
       <div style={{fontSize: 48, marginTop: 14}}>Penjelasan Syekh Nawawi al-Bantani</div>
