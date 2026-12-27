@@ -4,7 +4,8 @@ import data from './air-nawawi.json';
 import hadist from './hadist.json';
 import {ARABIC_FONT, SERIF_FONT} from './fonts';
 import {alfa} from './HadistShorts';
-import {Kartu, Latar, Lebur, Pil, Tengah, useMasuk} from './SafinahPanjang';
+import {Kartu, Lebur, Pil, Tengah, useMasuk} from './SafinahPanjang';
+import {LatarSyarah} from './LatarSyarah';
 
 // "Satu Qullah, Dua Qullah": pembahasan air menurut Kasyifatus Saja (Syekh Nawawi al-Bantani).
 // Isi & waktu: src/air-nawawi.json (disusun scripts/buat_air_nawawi.py). Kutipan syarah hanya tampil, tidak dibacakan.
@@ -360,8 +361,8 @@ export const AirNawawi: React.FC = () => {
   const a = adegan.find((x) => f < s(x.selesai)) ?? adegan[adegan.length - 1];
   const judul = adegan.find((x) => x.jenis === 'bagian' && x.bagian === a.bagian)?.judul;
   return (
-    <AbsoluteFill style={{background: '#0B1029'}}>
-      <Latar />
+    <AbsoluteFill style={{background: '#485D52'}}>
+      <LatarSyarah total={DURASI_AIR_NAWAWI} />
       {adegan.map((x, i) => {
         const lama = s(x.selesai) - s(x.mulai);
         return <Sequence key={i} from={s(x.mulai)} durationInFrames={lama}><Lebur lama={lama} pertama={i === 0}><Adeganku a={x} /></Lebur></Sequence>;

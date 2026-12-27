@@ -3,7 +3,7 @@
 Isi & waktu kata dari src/reel/<id>.json (scripts/buat_reel_syarah.py).
 Pakai: python3 scripts/buat_reel_hf.py [folder_gsap]  -> hyperframes/<id>/index.html + assets/
 Render: npx hyperframes@0.10.74 render hyperframes/<id> -o reel-serial/<nama>.mp4"""
-import html, json, math, random, re, shutil, sys
+import colorsys, html, json, math, random, re, shutil, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GSAP = Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "node_modules/gsap") / "dist/gsap.min.js"
@@ -133,6 +133,35 @@ def kolom(a):
     return '<div class="kol">' + "".join(f'<div class="kl2 w{i+1}" data-a="{m:.3f}"><small>{E(s)}</small><b>{E(u)}</b><span>{E(v)}</span></div>' for i, (m, s, u, v) in enumerate(a["kolom"])) + "</div>" if a.get("kolom") else ""
 penuh = lambda a: bool((a.get("pengantar") and len(a["arab"]) + len(a["teks"]) > 28) or a.get("daftar") or a.get("gambar") == "butuh")
 
+# ---------- Latar syarah: kitab di atas rehal, diterangi lentera (hijau sage; Safinah tetap biru) ----------
+def dunia(lebar, debu):
+    L, T, meja = (1920, 1080, 966) if lebar else (1080, 1920, 1752)
+    kx, ky, kk, lx, lk = (900, 902, .5, 1130, .56) if lebar else (390, 1622, .98, 806, 1.05)
+    pola = "".join(f'<rect x="{x-52}" y="{y-52}" width="104" height="104"/><rect x="{x-52}" y="{y-52}" width="104" height="104" transform="rotate(45 {x} {y})"/>' for b in range(T // 210 + 1) for k in range(L // 240 + 1) for x, y in [(k * 240 + 60 + b % 2 * 120, b * 210 + 60)])
+    baris = lambda s: "".join(f'<path d="M {s*196} {-62+i*22} C {s*140} {-78+i*22} {s*70} {-74+i*22} {s*22} {-52+i*22}"/>' for i in range(5))
+    hal = lambda s: f'<path d="M 0 -62 C {s*60} -104 {s*160} -108 {s*232} -84 L {s*232} 38 C {s*160} 16 {s*66} 22 0 60 Z" fill="#FFF3D6" stroke="#E3CE9E" stroke-width="2"/><g fill="none" stroke="#8A6A3A" stroke-width="5" stroke-linecap="round" opacity=".7">{baris(s)}</g>'
+    tumpuk = f'<g transform="translate({1240 if lebar else 910} {meja}) scale({.62 if lebar else 1})"><rect x="0" y="-40" width="190" height="42" rx="5" fill="#2F6B42"/><rect x="20" y="-82" width="170" height="42" rx="5" fill="#8E3B46"/><path d="M 0 -19 H 190 M 20 -61 H 190" stroke="#E2B04A" stroke-width="4"/></g>'
+    return f'''<div id="dunia"><svg class="penuh" width="{L}" height="{T}" viewBox="0 0 {L} {T}" style="overflow:visible"><defs>
+<radialGradient id="gSinar"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".85"/><stop offset=".45" stop-color="#F2C46D" stop-opacity=".3"/><stop offset="1" stop-color="#F2C46D" stop-opacity="0"/></radialGradient>
+<linearGradient id="gLangit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E6358"/><stop offset=".55" stop-color="#627969"/><stop offset="1" stop-color="#8A9E88"/></linearGradient></defs>
+<rect x="-60" y="-60" width="{L+120}" height="{T+120}" fill="url(#gLangit)"/><g id="pola" fill="none" stroke="#F3E3BD" stroke-width="3" opacity=".15">{pola}</g>
+<rect id="malam" x="-60" y="-60" width="{L+120}" height="{T+120}" fill="#1F2C25" opacity=".2"/><circle id="cahaya" cx="{lx}" cy="{meja-130*lk:.0f}" r="{520 if lebar else 640}" fill="url(#gSinar)" opacity=".75"/>
+<rect x="-60" y="{meja}" width="{L+120}" height="{T-meja+60}" fill="#8E7355"/><rect x="-60" y="{meja}" width="{L+120}" height="{10 if lebar else 18}" fill="#B79A74"/><path d="M -60 {meja+(44 if lebar else 70)} H {L+60} M -60 {meja+(84 if lebar else 128)} H {L+60}" stroke="#6E573F" stroke-width="4" opacity=".6"/>
+<g transform="translate({kx} {ky}) scale({kk})"><path d="M -190 150 L 60 30 L 96 46 L -150 168 Z" fill="#8E5A2B"/><path d="M 190 150 L -60 30 L -96 46 L 150 168 Z" fill="#A9703A"/><path d="M 0 60 C -70 22 -170 18 -244 40 L -244 58 C -170 38 -70 44 0 82 C 70 44 170 38 244 58 L 244 40 C 170 18 70 22 0 60 Z" fill="#7A2F42"/>{hal(-1)}{hal(1)}<g id="lembar" opacity="0">{hal(1)}</g><path d="M 0 -62 V 60" stroke="#D2B57E" stroke-width="5"/></g>
+<g transform="translate({lx} {meja+12*lk:.0f}) scale({lk})"><circle class="denyutapi" cx="0" cy="-70" r="190" fill="url(#gSinar)"/><path d="M -22 -150 A 22 26 0 0 1 22 -150" fill="none" stroke="#E2B04A" stroke-width="7"/><path d="M -34 -130 L -20 -152 H 20 L 34 -130 Z" fill="#C8922F"/><path d="M -44 -130 H 44 L 36 -10 H -36 Z" fill="#FFE9B0" stroke="#C8922F" stroke-width="7"/><g class="nyalaapi"><path d="M 0 -108 C 20 -78 20 -38 0 -30 C -20 -38 -20 -78 0 -108 Z" fill="#E8792B"/><path d="M 0 -78 C 9 -62 9 -42 0 -38 C -9 -42 -9 -62 0 -78 Z" fill="#FFF3D0"/></g><rect x="-50" y="-12" width="100" height="16" rx="6" fill="#C8922F"/></g>
+{tumpuk}{debu}</svg></div>'''
+
+ASLI_WARNA = {"#14151C", "#1F212B", "#30323F", "#CFE3EE"}  # Ka'bah dan kaca jam pasir
+def sage(H):
+    """Warna biru malam pada panggung, ikon, dan bingkai menjadi hijau sage (di luar skrip)."""
+    def u(m):
+        h = m[0]; r, g, b = (int(h[i:i+2], 16) / 255 for i in (1, 3, 5))
+        if h.upper() in ASLI_WARNA or not (b > r + .03 and b > g): return h
+        L = colorsys.rgb_to_hls(r, g, b)[1]
+        return "#" + "".join(f"{round(x*255):02X}" for x in colorsys.hls_to_rgb(140 / 360, .30 + L * .62, .16))
+    a, b = H.split("<script>const D=", 1)
+    return re.sub(r"#[0-9A-Fa-f]{6}(?![0-9A-Fa-f])", u, a).replace("#0b103088", "#2C3F3599") + "<script>const D=" + b
+
 def buat(ID, nama=None):
     D = json.loads((ROOT / f"src/reel/{ID}.json").read_text("utf-8")); ASLI = ID; ID = D.get("sumber", ID); seri = "sumber" in D; T = D["durasi"]; A = D["adegan"]
     acak = random.Random(7)
@@ -140,13 +169,7 @@ def buat(ID, nama=None):
     for f in ("amiri-arabic-400-normal", "amiri-arabic-700-normal", "amiri-latin-400-normal", "amiri-latin-700-normal", "lora-latin-400-normal", "lora-latin-700-normal", "lora-latin-400-italic"): shutil.copy(ROOT / f"public/fonts/{f}.woff2", aset / "fonts")
     shutil.copy(ROOT / "public/brand/logo-santri-langit-2.jpg", aset / "logo.jpg"); shutil.copy(ROOT / f"public/narasi/reel-syarah/{ASLI}.mp3", aset / "suara.mp3"); shutil.copy(GSAP, aset)
     # langit
-    bint = "".join(f'<circle class="bt" cx="{acak.randint(20, 1060)}" cy="{acak.randint(20, 1380)}" r="{acak.choice([1.6, 2, 2.4, 3.4])}" fill="#FFF3D0" opacity="{acak.uniform(.25, .8):.2f}"/>' for _ in range(90))
     debu = "".join(f'<circle class="db" cx="{acak.randint(40, 1040)}" cy="{acak.randint(900, 1650)}" r="{acak.choice([2.5, 3.5, 4.5])}" fill="#F2C46D" opacity="0"/>' for _ in range(22))
-    def ombak(id_, y, amp, lam, warna):
-        n = math.ceil((1080 + 80) / lam) + 3
-        d = f"M {-lam} {y}" + "".join(f" q {lam/4} {-amp} {lam/2} 0 q {lam/4} {amp} {lam/2} 0" for _ in range(n + 1)) + f" V 2300 H {-lam} Z"
-        return f'<path id="{id_}" class="ombak" data-lam="{lam}" d="{d}" fill="{warna}"/>'
-    kilau = "".join(f'<rect class="kl" x="{850 + acak.randint(-90, 60)}" y="{1728 + i * 20}" width="{acak.randint(50, 130)}" height="4" rx="2" fill="#F4E6B8" opacity=".25"/>' for i in range(8))
     adegan = []; judul = []; lalu = -1
     for i, a in enumerate(A):
         L = a["selesai"] - a["mulai"]; kls = f'id="a{i}" class="clip adegan" data-start="{a["mulai"]:.3f}" data-duration="{L:.3f}" data-track-index="1"'; pn = penuh(a)
@@ -189,7 +212,7 @@ def buat(ID, nama=None):
 @font-face{{font-family:Lora;src:url(assets/fonts/lora-latin-400-normal.woff2);font-weight:400}}@font-face{{font-family:Lora;src:url(assets/fonts/lora-latin-700-normal.woff2);font-weight:700}}@font-face{{font-family:Lora;src:url(assets/fonts/lora-latin-400-italic.woff2);font-weight:400;font-style:italic}}
 *{{box-sizing:border-box;margin:0}}body{{background:#0B1029}}
 #root{{position:relative;width:1080px;height:1920px;overflow:hidden;background:linear-gradient(#0B1130,#1C2350 58%,#3A3266 88%);font-family:Lora;font-weight:700;color:#FBF3E2}}
-#dunia,.adegan{{position:absolute;inset:0}}#dunia svg.penuh{{position:absolute;left:0;top:0}}
+#dunia,.adegan{{position:absolute;inset:0}}#dunia svg.penuh{{position:absolute;left:0;top:0;padding:0}}
 #kepala{{position:absolute;top:222px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:5}}
 #kepala .pil{{background:#5B2C3E;border-radius:99px;padding:9px 24px;font-size:25px;letter-spacing:2px}}#kepala .mrk{{display:flex;align-items:center;gap:10px;font:italic 400 28px Lora;color:#fff}}#kepala img{{width:46px;height:46px;border-radius:50%;border:2px solid #ffffffaa}}
 #wadah{{position:absolute;left:90px;top:470px;width:900px;height:470px;z-index:2}}#panggung{{font-family:Lora;font-weight:700}}
@@ -209,21 +232,10 @@ def buat(ID, nama=None):
 .bt2{{margin-bottom:12px}}.bk{{display:flex;justify-content:space-between;align-items:baseline;font-size:42px}}.bk small{{font-size:32px;color:#7A5A3A}}.sel{{display:flex;gap:8px;margin-top:8px}}.sel i{{flex:1;height:46px;border:3px solid #B79A72;border-radius:11px;overflow:hidden}}.sel i:nth-child(5){{margin-right:14px}}.sel b{{display:block;height:100%;background:var(--w);transform-origin:0 100%}}.sel i:not(.ya) b{{display:none}}
 .kol{{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}}.kl2{{border-radius:22px;padding:18px 14px 22px;color:#FFF3D6}}.w1{{background:#2F6B42}}.w2{{background:#7A2F42}}.kl2 small{{display:block;font-size:28px;color:#F2D48C}}.kl2 b{{display:block;font-size:52px;line-height:1.3}}.kl2 span{{display:block;font-size:31px;font-weight:400;line-height:1.3}}
 .tutup{{position:absolute;left:70px;right:70px;top:870px;text-align:center}}.tt{{font-size:64px;line-height:1.3}}.lanjut{{display:inline-block;margin-top:38px;border:3px solid #F2C46D;border-radius:24px;padding:18px 44px 22px;background:#0b103088}}.lanjut b,.sumber b{{display:block;font-size:25px;letter-spacing:4px;color:#F2C46D}}.lanjut span{{font-size:48px}}.sumber{{margin-top:26px;font-weight:400;font-size:30px;line-height:1.42}}
+.tutup,.hook,.judul,.mrk{{text-shadow:0 2px 14px #1F2C2566}}.kartu{{text-shadow:none}}
 </style></head><body>
 <div id="root" data-composition-id="{ASLI}" data-start="0" data-width="1080" data-height="1920" data-fps="30" data-duration="{T:.3f}">
-<div id="dunia"><svg class="penuh" width="1080" height="1920" viewBox="0 0 1080 1920" style="overflow:visible"><defs>
-<radialGradient id="gSinar"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".85"/><stop offset=".45" stop-color="#F2C46D" stop-opacity=".3"/><stop offset="1" stop-color="#F2C46D" stop-opacity="0"/></radialGradient>
-<radialGradient id="gBulan"><stop offset="0" stop-color="#FFF6D8" stop-opacity=".5"/><stop offset="1" stop-color="#FFF6D8" stop-opacity="0"/></radialGradient>
-<linearGradient id="gAwan" x1="0" x2="1"><stop offset="0" stop-color="#8B8FC4" stop-opacity="0"/><stop offset=".5" stop-color="#8B8FC4" stop-opacity=".22"/><stop offset="1" stop-color="#8B8FC4" stop-opacity="0"/></linearGradient>
-<linearGradient id="gJatuh" x1="0" x2="1"><stop offset="0" stop-color="#FFF6D8" stop-opacity="0"/><stop offset="1" stop-color="#FFF6D8"/></linearGradient></defs>
-<g id="bintang">{bint}</g>
-<g id="mandala" opacity=".13" fill="none" stroke="#F2C46D" stroke-width="2.5"><polygon points="{bintang8(540, 705, 470, .8)}"/><polygon points="{bintang8(540, 705, 380, .72)}"/><circle cx="540" cy="705" r="500"/></g>
-<g id="bulan"><circle cx="880" cy="230" r="170" fill="url(#gBulan)" id="hb"/><path d="M 893 170 A 62 62 0 1 0 938 256 A 50 50 0 1 1 893 170 Z" fill="#F8E9B9"/></g>
-<g class="awan"><ellipse cx="260" cy="300" rx="330" ry="26" fill="url(#gAwan)"/><ellipse cx="420" cy="330" rx="260" ry="18" fill="url(#gAwan)"/></g><g class="awan"><ellipse cx="820" cy="1390" rx="420" ry="30" fill="url(#gAwan)"/><ellipse cx="200" cy="1560" rx="380" ry="24" fill="url(#gAwan)"/></g>
-{"".join(f'<rect class="jatuh" x="0" y="0" width="190" height="4" rx="2" fill="url(#gJatuh)" opacity="0"/>' for _ in range(6))}
-{ombak("o1", 1700, 22, 360, "#22305F")}{kilau}
-<g id="kapal"><g id="goyang"><circle id="lampu" cx="70" cy="-40" r="90" fill="url(#gSinar)"/><path d="M 0 -6 L 0 -236" stroke="#C9B38A" stroke-width="6"/><path class="layar" d="M 6 -226 C 60 -170 104 -90 108 -22 L 6 -22 Z" fill="#FBF3E2"/><path class="layar" d="M -6 -200 C -50 -150 -86 -80 -90 -26 L -6 -26 Z" fill="#E6D8B8"/><path id="panji" d="M 0 -236 C 14 -250 26 -238 44 -248 L 44 -228 C 26 -218 14 -230 0 -216 Z" fill="#F2C46D"/><path d="M -124 0 L 126 0 C 116 30 98 46 84 48 L -88 48 C -104 40 -118 22 -124 0 Z" fill="#7A5A3A"/><path d="M -124 0 L 126 0 L 122 12 L -120 12 Z" fill="#A67F55"/><circle cx="70" cy="-34" r="9" fill="#FFE9B0"/><path d="M 70 -25 L 70 0" stroke="#C9B38A" stroke-width="4"/></g></g>
-{ombak("o2", 1758, 26, 300, "#172350")}{ombak("o3", 1822, 24, 420, "#0E1738")}{debu}</svg></div>
+{dunia(D.get("lebar"), debu)}
 <div id="kepala"><div class="pil">{E(D["kepala"]) if seri else "SAFINATUN NAJAH · EPISODE " + str(D["episode"])}</div><div class="mrk"><img src="assets/logo.jpg" alt="">santri_langit.id</div></div>
 <div id="wadah">{ {"rukun-islam": bangunan, "rukun-iman": rasi, "pembuka": kitab, "kalimat-tauhid": lentera}[ID]() }</div>
 <div id="medali"><svg class="cincin" viewBox="0 0 300 300"><circle cx="150" cy="150" r="146" fill="#131C44" fill-opacity=".85"/><circle id="lingkar" cx="150" cy="150" r="144" fill="none" stroke="#E2B04A" stroke-width="5" stroke-dasharray="905" transform="rotate(-90 150 150)"/></svg>{ikon}</div>
@@ -234,6 +246,7 @@ def buat(ID, nama=None):
 {GERAK}
 window.__timelines=window.__timelines||{{}};window.__timelines[{json.dumps(ASLI)}]=tl;</script></body></html>'''
     if D.get("lebar"): H = lebar(H, A)
+    H = sage(H)
     (dir_ / "index.html").write_text(H, "utf-8"); (dir_ / "meta.json").write_text(json.dumps({"id": ASLI, "name": D["judul"]}))
     print(ASLI, T)
 
@@ -244,20 +257,6 @@ def lebar(H, A):
         assert H.count(a) >= 1, a; H = H.replace(a, b)
     g("width=1080, height=1920", "width=1920, height=1080"); g('data-width="1080" data-height="1920"', 'data-width="1920" data-height="1080"')
     g("width:1080px;height:1920px;overflow:hidden", "width:1920px;height:1080px;overflow:hidden")
-    g('<svg class="penuh" width="1080" height="1920" viewBox="0 0 1080 1920"', '<svg class="penuh" width="1920" height="1080" viewBox="0 0 1920 1080"')
-    r = random.Random(5)
-    H = re.sub(r'<g id="bintang">.*?</g>', '<g id="bintang">' + "".join(f'<circle class="bt" cx="{r.randint(20, 1900)}" cy="{r.randint(16, 800)}" r="{r.choice([1.6, 2, 2.4, 3.2])}" fill="#FFF3D0" opacity="{r.uniform(.25, .8):.2f}"/>' for _ in range(110)) + "</g>", H, flags=re.S)
-    H = re.sub(r'<g id="mandala".*?</g>', f'<g id="mandala" opacity=".12" fill="none" stroke="#F2C46D" stroke-width="2.5"><polygon points="{bintang8(500, 450, 420, .8)}"/><polygon points="{bintang8(500, 450, 340, .72)}"/><circle cx="500" cy="450" r="446"/></g>', H, flags=re.S)
-    H = H.replace('"540 705"', '"500 450"')
-    g('hidup("#bulan",{y:-160},{y:-148},9)', 'hidup("#bulan",{x:40,y:-70},{x:40,y:-58},9)')
-    H = re.sub(r'<ellipse cx="820" cy="1390".*?/>', '<ellipse cx="1500" cy="560" rx="460" ry="28" fill="url(#gAwan)"/>', H); H = re.sub(r'<ellipse cx="200" cy="1560".*?/>', '<ellipse cx="300" cy="800" rx="420" ry="22" fill="url(#gAwan)"/>', H)
-    def ombak(m):
-        lam, y, amp = int(m[2]), int(m[3]), int(m[4]); n = math.ceil(2000 / lam) + 4
-        return f'{m[1]}data-lam="{lam}" d="M {-lam} {y - 790}' + "".join(f" q {lam/4} {-amp} {lam/2} 0 q {lam/4} {amp} {lam/2} 0" for _ in range(n)) + f" V 1500 H {-lam} Z\""
-    H = re.sub(r'(<path id="o\d" class="ombak" )data-lam="(\d+)" d="M -\d+ (\d+) q [\d.]+ -(\d+)[^"]*"', ombak, H)
-    H = re.sub(r'(<rect class="kl" x=")(\d+)(" y=")(\d+)', lambda m: m[1] + str(int(m[2]) + 800) + m[3] + str(int(m[4]) - 790), H)
-    H = re.sub(r'(<circle class="db" cx=")(\d+)(" cy=")(\d+)', lambda m: m[1] + str(int(m[2]) * 16 // 9) + m[3] + str(int(m[4]) - 700), H)
-    g('"#kapal",{x:170,y:1728},{x:850,', '"#kapal",{x:180,y:930,scale:.55,svgOrigin:"0 0"},{x:1700,scale:.55,svgOrigin:"0 0",')
     # panggung kiri
     g('tl.to("#wadah",{scale:.68,y:-66,duration:.95,ease:"power3.inOut"},D.t1-.25);', 'tl.to("#wadah",{scale:.94,duration:.95,ease:"power3.inOut"},D.t1-.25);')
     g('tl.to("#wadah",{x:0,y:-50,scale:.78,duration:1.1,ease:"power3.inOut"},p-.3);', 'tl.to("#wadah",{scale:1.03,duration:1.1,ease:"power3.inOut"},p-.3);')
@@ -278,19 +277,16 @@ GERAK = r'''
 const T=D.T, tl=gsap.timeline({paused:true,defaults:{ease:"sine.inOut"}}), q=s=>gsap.utils.toArray(s), rnd=(()=>{let s=11;return()=>(s=(s*16807)%2147483647)/2147483647})();
 const hidup=(t,dari,ke,lama,mulai=0,ease="sine.inOut")=>tl.fromTo(t,dari,{...ke,duration:lama,ease,repeat:Math.ceil((T-mulai)/lama),yoyo:true},mulai);
 const putar=(t,dari,ke,lama,mulai=0)=>tl.fromTo(t,dari,{...ke,duration:lama,ease:"none",repeat:Math.ceil((T-mulai)/lama)},mulai);
-// dunia: langit, laut, kapal
-hidup("#dunia",{scale:1.02,x:-6,y:0},{scale:1.07,x:8,y:-10,transformOrigin:"50% 60%"},17);
-q(".bt").forEach((b,i)=>{if(i%2)hidup(b,{opacity:.15},{opacity:.95},1.4+rnd()*2.4)});
-tl.fromTo("#mandala",{rotation:0,svgOrigin:"540 705"},{rotation:T*1.6,svgOrigin:"540 705",duration:T,ease:"none"},0);
-hidup("#bulan",{y:-160},{y:-148},9);hidup("#hb",{scale:.92,transformOrigin:"50% 50%"},{scale:1.12},3.6);
-q(".awan").forEach((a,i)=>tl.fromTo(a,{x:i?120:-160},{x:i?-260:240,duration:T,ease:"none"},0));
-[["#o1",15],["#o2",9],["#o3",7]].forEach(([o,l],i)=>{const lam=+document.querySelector(o).dataset.lam;putar(o,{x:0},{x:-lam},l);hidup(o,{y:0},{y:i%2?12:-10},3.1+i*.7)});
-q(".kl").forEach(k=>hidup(k,{opacity:.05,scaleX:.5,transformOrigin:"50% 50%"},{opacity:.4,scaleX:1.15},1+rnd()*1.3));
-tl.fromTo("#kapal",{x:170,y:1728},{x:850,duration:T,ease:"none"},0);
-hidup("#goyang",{rotation:-3.2,y:-5,svgOrigin:"0 20"},{rotation:3.4,y:7,svgOrigin:"0 20"},2.3);
-hidup(".layar",{scaleX:.93,svgOrigin:"0 0"},{scaleX:1.05,svgOrigin:"0 0"},1.9);hidup("#panji",{skewY:-9,scaleX:.88,svgOrigin:"0 -232"},{skewY:9,scaleX:1.1,svgOrigin:"0 -232"},.55);hidup("#lampu",{opacity:.55},{opacity:1},.8);
+// dunia: kitab di atas rehal, lentera; gelap di awal, cahayanya meluas sampai penutup
+hidup("#dunia",{scale:1.0},{scale:1.025,transformOrigin:"50% 60%"},17);
+hidup("#pola",{y:-14,x:-8},{y:14,x:8},13);
+tl.fromTo("#malam",{opacity:.2},{opacity:0,duration:T*.92,ease:"none"},0);
+tl.fromTo("#cahaya",{scale:.7,transformOrigin:"50% 50%"},{scale:1.35,duration:T,ease:"none"},0);
+hidup("#cahaya",{opacity:.62},{opacity:.82},1.7);hidup(".denyutapi",{scale:.9,opacity:.6,transformOrigin:"50% 50%"},{scale:1.1,opacity:1},.62);
+hidup(".nyalaapi",{scaleY:.88,scaleX:1.05,rotation:-3,svgOrigin:"0 -30"},{scaleY:1.1,scaleX:.92,rotation:3,svgOrigin:"0 -30"},.41);
+// lembar kitab dibuka dari kiri ke kanan (kitab Arab)
+for(let m=3.2;m<T-3;m+=7.4){tl.set("#lembar",{opacity:1,scaleX:-1,skewY:0,svgOrigin:"0 0"},m);tl.to("#lembar",{scaleX:0,skewY:-13,duration:.75,ease:"sine.in"},m).to("#lembar",{scaleX:1,skewY:0,duration:.75,ease:"sine.out"},m+.75).set("#lembar",{opacity:0},m+1.52)}
 q(".db").forEach(d=>{const l=6+rnd()*5,m=rnd()*6,n=Math.ceil((T-m)/l);tl.fromTo(d,{y:0},{y:-520-rnd()*300,duration:l,ease:"none",repeat:n},m);hidup(d,{x:-18},{x:22},1.7+rnd());tl.fromTo(d,{opacity:0},{keyframes:[{opacity:.75,duration:l*.3},{opacity:.4,duration:l*.4},{opacity:0,duration:l*.3}],repeat:n},m)});
-q(".jatuh").forEach((j,i)=>{const m=3+i*(T-6)/6+rnd()*3,x=80+rnd()*420,y=60+rnd()*220;tl.fromTo(j,{x,y,rotation:24,opacity:0},{x:x+520,y:y+232,duration:.95,ease:"power1.in"},m).to(j,{opacity:.95,duration:.25},m).to(j,{opacity:0,duration:.35},m+.6)});
 // panggung: pembuka
 const N=q(".tiang").length, iman=D.jenis==="rukun-iman", id=i=>"#n"+(i+1);
 if(iman){tl.fromTo("#atap",{scale:.7,opacity:1,svgOrigin:"450 372"},{scale:1,opacity:1,duration:.9,ease:"back.out(1.6)"},0);

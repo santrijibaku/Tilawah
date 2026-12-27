@@ -3,8 +3,9 @@ import {AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame} from 'r
 import hadist from './hadist.json';
 import {ARABIC_FONT, SERIF_FONT} from './fonts';
 import {alfa} from './HadistShorts';
-import {Kartu, Latar, Lebur, Pil, Tengah, useMasuk} from './SafinahPanjang';
+import {Kartu, Lebur, Pil, Tengah, useMasuk} from './SafinahPanjang';
 import {Bacaan, Kata, muncul, Ucap} from './AirNawawi';
+import {LatarSyarah} from './LatarSyarah';
 
 // Video panjang per bab: penjelasan Syekh Nawawi (Kasyifatus Saja).
 // Isi & waktu: src/syarah/<id>.json (disusun scripts/buat_syarah.py). Kutipan syarah hanya tampil, tidak dibacakan.
@@ -317,8 +318,8 @@ export const SyarahPanjang: React.FC<{d: DataSyarah}> = ({d}) => {
   const a = d.adegan.find((x) => f < s(x.selesai)) ?? d.adegan[d.adegan.length - 1];
   const judul = d.adegan.find((x) => x.jenis === 'bagian' && x.bagian === a.bagian)?.judul;
   return (
-    <AbsoluteFill style={{background: '#0B1029'}}>
-      <Latar />
+    <AbsoluteFill style={{background: '#485D52'}}>
+      <LatarSyarah total={s(d.durasi)} />
       {d.adegan.map((x, i) => {
         const lama = s(x.selesai) - s(x.mulai);
         return <Sequence key={i} from={s(x.mulai)} durationInFrames={lama}><Lebur lama={lama} pertama={i === 0}><Adeganku a={x} d={d} /></Lebur></Sequence>;
@@ -343,8 +344,8 @@ const SAMPUL: Record<string, [string, string]> = {
   'rukun-islam': ['Apa maksud', 'Rukun Islam?'], 'rukun-iman': ['Apa yang wajib diyakini?', 'Rukun Iman'], 'kalimat-tauhid': ['Makna', 'Laa ilaaha illallah'],
 };
 export const SampulSyarah: React.FC<{id: string}> = ({id}) => (
-  <AbsoluteFill style={{background: '#0B1029'}}>
-    <Latar />
+  <AbsoluteFill style={{background: '#485D52'}}>
+    <LatarSyarah total={0} />
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', color: KRIM, fontFamily: SERIF_FONT, fontWeight: 700, textAlign: 'center', paddingBottom: 90}}>
       {id === 'rukun-islam' ? <Bangunan lebar={940} /> : id === 'rukun-iman' ? <Lingkar lebar={940} /> : <Tauhid lebar={1240} />}
       <div style={{fontSize: 74, lineHeight: 1.2, marginTop: 26, textShadow: '0 6px 30px #000a'}}>{SAMPUL[id][0]}</div>
