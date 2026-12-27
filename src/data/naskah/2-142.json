@@ -85,13 +85,13 @@
         {
           "jenis": "ilustrasi",
           "dari": 5,
-          "latar": "lukis_shaf_rukuk",
+          "latar": "lukis_shaf_rukuk_kabar",
           "badge": "MASIH KE BAITUL MAQDIS"
         },
         {
           "jenis": "ilustrasi",
           "dari": 7,
-          "latar": "lukis_pindah_kiblat",
+          "latar": "lukis_pindah_kiblat_rukuk",
           "badge": "BERPUTAR DALAM SHALAT"
         },
         {
@@ -169,6 +169,12 @@
           "dari": 0,
           "latar": "lukis_kabah_siang",
           "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "lukis_pindah_kiblat_rukuk",
+          "badge": "INGAT KISAHNYA"
         },
         {
           "jenis": "pelajaran",

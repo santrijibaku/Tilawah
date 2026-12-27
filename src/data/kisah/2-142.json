@@ -74,14 +74,14 @@
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_shaf_rukuk",
+     "latar": "lukis_shaf_rukuk_kabar",
      "badge": "MASIH KE BAITUL MAQDIS",
      "mulai": 27.05,
      "selesai": 38.94
     },
     {
      "jenis": "ilustrasi",
-     "latar": "lukis_pindah_kiblat",
+     "latar": "lukis_pindah_kiblat_rukuk",
      "badge": "BERPUTAR DALAM SHALAT",
      "mulai": 38.94,
      "selesai": 43.6
@@ -320,6 +320,13 @@
      "latar": "lukis_kabah_siang",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
+     "selesai": 5.42
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_pindah_kiblat_rukuk",
+     "badge": "INGAT KISAHNYA",
+     "mulai": 5.42,
      "selesai": 14.41
     },
     {

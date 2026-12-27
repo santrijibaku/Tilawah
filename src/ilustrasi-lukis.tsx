@@ -665,7 +665,7 @@ const AdeganBaitulMaqdis: React.FC<{durasi: number; redup?: boolean}> = ({durasi
 );
 
 // Satu shaf yang berbalik dari arah Baitul Maqdis (kiri) ke arah Ka'bah (kanan)
-const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: boolean; rukuk?: boolean}> = ({durasi, redup, diam, rukuk}) => {
+const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: boolean; rukuk?: boolean; pembawa?: 'datang' | 'ada'}> = ({durasi, redup, diam, rukuk, pembawa}) => {
   const f = useCurrentFrame();
   // diam: shaf tetap menghadap kiri (Baitul Maqdis), belum berbalik
   const mulai = diam ? 1e6 : Math.round(Math.min(durasi * 0.2, 45));
@@ -674,13 +674,60 @@ const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: bool
   const akhir = mulai + 4 * langkah;
   const kiri = interpolate(f, [mulai, akhir], [1, 0.15], klem);
   const kanan = interpolate(f, [mulai, akhir + 10], [0.15, 1], klem);
-  const xs = [190, 420, 650, 880];
+  const xs = pembawa ? [450, 640, 830] : [190, 420, 650, 880];
+  // berputar sambil tetap rukuk: sosok rukuk menghadap kiri "memipih" lalu membuka menghadap kanan (Ka'bah)
+  const putar = (i: number) => {
+    if (!pembawa) {
+      const t0 = mulai + i * 5;
+      return {
+        lama: interpolate(f, [t0, t0 + 9], [1, 0], {...klem, easing: Easing.in(Easing.quad)}),
+        baru: interpolate(f, [t0 + 9, t0 + 19], [0, 1], {...klem, easing: Easing.out(Easing.quad)}),
+        opL: 1, opB: 1, naik: 0,
+      };
+    }
+    // alami: tiap orang mulai & berputar dengan tempo sendiri; badan menyempit (tampak dari depan), tidak memipih habis
+    const tunda = [3, 11, 0, 7][i % 4], lama = [16, 13, 18, 15][i % 4];
+    const t0 = mulai + tunda, tm = t0 + lama / 2, t1 = t0 + lama;
+    const lebar = interpolate(f, [t0, tm, t1], [1, 0.38, 1], {...klem, easing: Easing.inOut(Easing.sin)});
+    return {
+      lama: f < tm ? lebar : 0.38, baru: f >= tm ? lebar : 0.38,
+      opL: interpolate(f, [tm - 2, tm + 2], [1, 0], klem), opB: interpolate(f, [tm - 2, tm + 2], [0, 1], klem),
+      naik: 6 * Math.sin(Math.PI * interpolate(f, [t0, t1], [0, 1], klem)),
+    };
+  };
+  // pembawa: satu shaf berjajar bahu-membahu (dilihat dari samping, menjauh ke belakang), digambar dari yang terjauh
+  const jajar = [{x: 640, y: 1082, s: 0.33}, {x: 640, y: 1128, s: 0.36}, {x: 640, y: 1176, s: 0.395}, {x: 640, y: 1228, s: 0.43}];
+  const balut = (x: number, sx: number, isi: React.ReactNode, k: React.Key, y = 1212, op = 1, naik = 0) => (
+    <div key={k} style={{position: 'absolute', inset: 0, transformOrigin: `${x}px ${y}px`, transform: `translateY(${-naik}px) scaleX(${Math.max(0.001, sx)})`, opacity: sx <= 0.001 ? 0 : op}}>{isi}</div>
+  );
   return (
     <Panggung latar="masjid-dalam" durasi={durasi} redup={redup} zoom={[1.03, 1.08]}>
       <Cahaya x={-60} y={900} r={520} warna="#FFE7B0" kuat={0.75 * kiri} />
       <Cahaya x={1140} y={900} r={560} warna="#FFD98A" kuat={0.95 * kanan} />
-      {xs.map((x, i) =>
-        rukuk ? (
+      {pembawa ? (
+        // sahabat pembawa kabar: masuk dari kiri lalu berhenti di sisi shaf (lelaki yang sama dengan adegan sebelumnya)
+        <Pejalan l={JALAN} x0={-90} y={1215} skala={0.5} mulai={pembawa === 'datang' ? 12 : -600} selesai={58} fase={1} />
+      ) : null}
+      {pembawa
+        ? jajar.map((p, i) => {
+            const u = putar(3 - i);
+            const sosok = (cermin: boolean) => <TokohUrutan urutan={[{g: {l: S1, i: 4}, mulai: 0}]} x={p.x} y={p.y} skala={p.s} jangkar="tengah" cermin={cermin} goyang={0.15} />;
+            return diam ? (
+              <React.Fragment key={i}>{sosok(true)}</React.Fragment>
+            ) : (
+              <React.Fragment key={i}>
+                {balut(p.x, u.lama, sosok(true), 'a', p.y, u.opL, u.naik * p.s * 2)}
+                {balut(p.x, u.baru, sosok(false), 'b', p.y, u.opB, u.naik * p.s * 2)}
+              </React.Fragment>
+            );
+          })
+        : xs.map((x, i) =>
+        rukuk && !diam ? (
+          <React.Fragment key={i}>
+            {balut(x + 25, putar(i).lama, <TokohUrutan urutan={[{g: {l: S1, i: 4}, mulai: 0}]} x={x + 25} y={1212} skala={0.42} jangkar="tengah" cermin goyang={0.15} />, 'a')}
+            {balut(x + 25, putar(i).baru, <TokohUrutan urutan={[{g: {l: S1, i: 4}, mulai: 0}]} x={x + 25} y={1212} skala={0.42} jangkar="tengah" goyang={0.15} />, 'b')}
+          </React.Fragment>
+        ) : rukuk ? (
           // jamaah sedang rukuk menghadap kiri (Baitul Maqdis)
           <TokohUrutan key={i} urutan={[{g: {l: S1, i: 4}, mulai: 0}]} x={x + 25} y={1212} skala={0.42} jangkar="tengah" cermin goyang={0.15} />
         ) : (
@@ -2253,6 +2300,10 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganBaitulMaqdis durasi={durasi} redup={redup} />;
     case 'lukis_pindah_kiblat':
       return <AdeganPindahKiblat durasi={durasi} redup={redup} />;
+    case 'lukis_pindah_kiblat_rukuk':
+      return <AdeganPindahKiblat durasi={durasi} redup={redup} rukuk pembawa="ada" />;
+    case 'lukis_shaf_rukuk_kabar':
+      return <AdeganPindahKiblat durasi={durasi} redup={redup} diam rukuk pembawa="datang" />;
     case 'lukis_makam':
       return <AdeganMakam durasi={durasi} redup={redup} />;
     case 'lukis_makam_cahaya':
