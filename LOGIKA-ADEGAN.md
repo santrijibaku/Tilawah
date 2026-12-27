@@ -88,3 +88,4 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
 - Bila tokoh/cahaya harus menempel pada benda di latar, kunci kamera (zoom tetap) agar efek kedalaman tidak menggesernya.
 - Siluet bercahaya harus menapak tanah/benda yang benar (bukan di atas alas bangunan sehingga tampak melayang).
 - Benda tambahan yang dibawa tokoh (batu dsb.) tidak perlu digambar terpisah; cukup bentuk siluet/pose (keputusan pemilik).
+- Tokoh non-Muslim tidak memegang benda yang terbaca simbol kitab/agama (gulungan dsb.); pemuka Yahudi 2:135 memakai berdebat/5 (tangan terlipat).

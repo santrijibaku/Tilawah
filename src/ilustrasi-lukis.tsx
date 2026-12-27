@@ -1338,7 +1338,7 @@ const AdeganAjakanYahudi: React.FC<{durasi: number; redup?: boolean; wahyu?: boo
           background: 'linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(255,236,190,.45) 35%, rgba(255,250,232,.8) 50%, rgba(255,236,190,.45) 65%, rgba(0,0,0,0) 100%)'}} />
       ) : null}
       <HadirNabi x={320} tanah={1215} jejak={wahyu || jawab ? undefined : 'kanan'} kuat={pov ? 0.55 : 1} />
-      {wahyu ? null : <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={680} y={1225} skala={0.5} jangkar="tengah" bicara={!jawab} />}
+      {wahyu ? null : <TokohUrutan urutan={[{g: {l: DEBAT, i: 5}, mulai: 0}]} x={680} y={1225} skala={0.5} jangkar="tengah" bicara={!jawab} />}
       <Butiran jumlah={20} atas={600} bawah={1250} warna="#FFEBC0" />
       {pov ? <CahayaDepan sisi="kiri" /> : null}
     </Panggung>
