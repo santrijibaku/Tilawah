@@ -1,4 +1,5 @@
 import React from 'react';
+import * as THREE from 'three';
 import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
 import {BaraApi, BerkasCahaya, PasirTerbang, Pendar, Sebar} from './Detail3D';
 import {BukitPasir, TanahGurun, tinggiGurun} from './Terrain3D';
@@ -14,7 +15,8 @@ import {DuniaLuar, Kanvas, SapuL, STEP, buatJalur, gerak, lw} from './Uji3D';
 
 // VIDEO 44 VERSI 3D (Riyadus no. 9, "dua muslim bertemu dengan pedangnya").
 // Teks, kartu, dan suara diambil utuh dari HadistShorts (hadist.json, index 43). Yang diganti hanya latar.
-// Adab: tidak ada adegan berkelahi atau membunuh. Pedang tetap di sarungnya; ketegangan cukup dari sikap tubuh.
+// Adab: tidak ada yang terluka atau terbunuh. Atas permintaan pemilik, adegan "bertemu dengan pedangnya" digambarkan
+// sebagai dua orang beradu pedang (menebas dan menangkis, bilah saling bertemu) tanpa ada yang kena. Adegan lain: pedang di sarung.
 
 export const DURASI_3D_44 = 1535; // 51.17 detik
 
@@ -32,7 +34,7 @@ const MIRING = 1.02; // ujung sarung condong ke belakang
 // dx: pedang digeser keluar bila memakai zirah, supaya sarung tidak tenggelam di dalam baju perang
 const genggam = (dx: number): V3 => [PINGGANG[0] + dx, PINGGANG[1] + 0.075 * Math.cos(MIRING), PINGGANG[2] + 0.075 * Math.sin(MIRING)];
 
-const Pedang3D: React.FC<{x: number; z: number; rot: number; dx?: number}> = ({x, z, rot, dx = 0}) => {
+const Pedang3D: React.FC<{x: number; z: number; rot: number; dx?: number; kosong?: boolean}> = ({x, z, rot, dx = 0, kosong}) => {
   const kulit = <meshStandardMaterial color="#3A2416" roughness={0.62} />;
   const emas = <meshStandardMaterial color="#B98F45" metalness={0.85} roughness={0.32} />;
   const besi = <meshStandardMaterial color="#5B534C" metalness={0.8} roughness={0.4} />;
@@ -54,7 +56,8 @@ const Pedang3D: React.FC<{x: number; z: number; rot: number; dx?: number}> = ({x
               <boxGeometry args={[0.052, 0.04, 0.026]} />
               {emas}
             </mesh>
-            {/* pelindung tangan */}
+            {/* pelindung tangan (tidak ada bila pedang sudah dihunus) */}
+            {!kosong && <>
             <mesh position={[0, 0.0, 0]} castShadow>
               <boxGeometry args={[0.15, 0.018, 0.03]} />
               {besi}
@@ -68,6 +71,7 @@ const Pedang3D: React.FC<{x: number; z: number; rot: number; dx?: number}> = ({x
               <sphereGeometry args={[0.022, 12, 10]} />
               {emas}
             </mesh>
+            </>}
           </group>
         </group>
       </group>
@@ -144,7 +148,7 @@ export const Padang: React.FC<{f: number; waktu: Waktu; udara?: boolean; kemah?:
 };
 
 /* ---------- tokoh bersenjata (pedang di pinggang) ---------- */
-type Tokoh = {gK?: number; gKi?: number; rollK?: number; baju?: Baju; tegang?: boolean; tutup?: Tutup; x: number; z: number; rot: number; gamis: string; kain?: string; sorban?: boolean; jenggot?: boolean; pegang?: number; tunduk?: number; toleh?: number; fase?: number; jalan?: number; kanan?: V3 | null; kiri?: V3 | null};
+type Tokoh = {putar?: number; hunus?: boolean; gK?: number; gKi?: number; rollK?: number; baju?: Baju; tegang?: boolean; tutup?: Tutup; x: number; z: number; rot: number; gamis: string; kain?: string; sorban?: boolean; jenggot?: boolean; pegang?: number; tunduk?: number; toleh?: number; fase?: number; jalan?: number; kanan?: V3 | null; kiri?: V3 | null};
 const Bersenjata: React.FC<{t: Tokoh; f: number}> = ({t, f}) => {
   // pegang 0..1: tangan kanan berpindah dari sisi badan ke gagang pedang
   const sisi = lw(t.x, t.z, t.rot, [-0.17, 0.86, 0.07]);
@@ -160,8 +164,8 @@ const Bersenjata: React.FC<{t: Tokoh; f: number}> = ({t, f}) => {
   const rollK = t.kanan !== undefined ? t.rollK ?? 0 : ROLL_GAGANG * pg;
   return (
     <>
-      <Manusia x={t.x} z={t.z} rotY={t.rot} f={f} fase={t.fase} jalan={t.jalan} gamis={t.gamis} kain={t.kain} sorban={t.sorban} jenggot={t.jenggot} tunduk={t.tunduk} toleh={t.toleh} tangan={{kanan, kiri: t.kiri !== undefined ? t.kiri : kiriSarung}} genggam={gg} putar={0.38 * pg} putarTangan={{kanan: rollK, kiri: ROLL_SARUNG}} wajah baju={baju} tutup={t.tutup ?? 'syimagh'} varian={t.tegang ? TEGANG : undefined} />
-      <Pedang3D x={t.x} z={t.z} rot={t.rot} dx={dx} />
+      <Manusia x={t.x} z={t.z} rotY={t.rot} f={f} fase={t.fase} jalan={t.jalan} gamis={t.gamis} kain={t.kain} sorban={t.sorban} jenggot={t.jenggot} tunduk={t.tunduk} toleh={t.toleh} tangan={{kanan, kiri: t.kiri !== undefined ? t.kiri : kiriSarung}} genggam={gg} putar={t.putar ?? 0.38 * pg} putarTangan={{kanan: rollK, kiri: ROLL_SARUNG}} wajah baju={baju} tutup={t.tutup ?? 'syimagh'} varian={t.tegang ? TEGANG : undefined} />
+      <Pedang3D x={t.x} z={t.z} rot={t.rot} dx={dx} kosong={t.hunus} />
     </>
   );
 };
@@ -215,6 +219,96 @@ const DuaMalam: React.FC<{k: Kam; lama: number; mulai: number; fokus?: number}> 
       <Padang f={g} waktu="malam">
         <Bersenjata f={g} t={{x: -0.9, z: 0, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, pegang, tegang: true, tutup: 'helm'}} />
         <Bersenjata f={g + 60} t={{x: 0.9, z: 0, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, pegang, tutup: 'sorban', tegang: true}} />
+      </Padang>
+    </Kanvas>
+  );
+};
+
+
+/* ---------- 2b. "bertemu dengan pedangnya": beradu pedang (menebas, menangkis), tidak ada yang kena ---------- */
+// pedang terhunus di tangan kanan: kepalan di p, bilah searah d (dunia)
+const PedangHunus: React.FC<{p: V3; d: V3}> = ({p, d}) => {
+  const D = new THREE.Vector3(...d).normalize();
+  const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), D);
+  return (
+    <group position={p} quaternion={q}>
+      <mesh position={[0, 0.0, 0]} castShadow>
+        <cylinderGeometry args={[0.014, 0.016, 0.13, 10]} />
+        <meshStandardMaterial color="#3A2416" roughness={0.62} />
+      </mesh>
+      <mesh position={[0, -0.075, 0]} castShadow>
+        <sphereGeometry args={[0.022, 12, 10]} />
+        <meshStandardMaterial color="#B98F45" metalness={0.85} roughness={0.32} />
+      </mesh>
+      <mesh position={[0, 0.075, 0]} castShadow>
+        <boxGeometry args={[0.15, 0.018, 0.03]} />
+        <meshStandardMaterial color="#5B534C" metalness={0.8} roughness={0.4} />
+      </mesh>
+      {/* bilah lurus bermata dua, meruncing di ujung */}
+      <mesh position={[0, 0.075 + 0.37, 0]} scale={[1, 1, 0.18]} castShadow>
+        <cylinderGeometry args={[0.018, 0.024, 0.74, 4]} />
+        <meshStandardMaterial color="#C9CDD2" metalness={0.95} roughness={0.2} />
+      </mesh>
+      <mesh position={[0, 0.075 + 0.74 + 0.035, 0]} scale={[1, 1, 0.18]}>
+        <coneGeometry args={[0.018, 0.07, 4]} />
+        <meshStandardMaterial color="#C9CDD2" metalness={0.95} roughness={0.2} />
+      </mesh>
+    </group>
+  );
+};
+const arah = (rot: number, l: V3): V3 => lw(0, 0, rot, l);
+const nrm = (v: V3): V3 => {
+  const n = Math.hypot(v[0], v[1], v[2]) || 1;
+  return [v[0] / n, v[1] / n, v[2] / n];
+};
+const SIAGA = {t: [-0.1, 1.08, 0.34] as V3, d: [0.05, 0.8, 0.6] as V3};
+const ANGKAT = {t: [-0.14, 1.66, 0.06] as V3, d: [0.25, 0.5, -0.83] as V3};
+// pose satu petarung: a = siaga→angkat (0..1), b = tebas/tangkis ke titik temu (0..1)
+const posePetarung = (x: number, rot: number, a: number, b: number, temu: V3, tinggiTangan: number) => {
+  const tS = lw(x, 0, rot, SIAGA.t);
+  const tA = lw(x, 0, rot, ANGKAT.t);
+  const tB = lw(x, 0, rot, [-0.08, tinggiTangan, 0.4]);
+  const dS = arah(rot, SIAGA.d);
+  const dA = arah(rot, ANGKAT.d);
+  const t0 = mixV(tS, tA, a);
+  const d0 = nrm(mixV(dS, dA, a));
+  const tangan = mixV(t0, tB, b);
+  const dB = nrm([temu[0] - tangan[0], temu[1] - tangan[1], temu[2] - tangan[2]]);
+  const d = nrm(mixV(d0, dB, b));
+  // kepalan di tangan; bilah dimulai dari kepalan
+  return {tangan, d};
+};
+const DUEL_X = 0.78;
+const Duel: React.FC<{k: Kam; lama: number}> = ({k, lama}) => {
+  const f = useCurrentFrame();
+  const c = kamera(k, f, lama);
+  // babak 1: A mengangkat dan menebas, B menangkis; babak 2: B menebas, A menangkis
+  const aA = ease(sm(f, 22, 46)) * (1 - ease(sm(f, 52, 64)));
+  const bA = ease(sm(f, 52, 64)) * (1 - ease(sm(f, 108, 132))) + ease(sm(f, 160, 174));
+  const aB = ease(sm(f, 130, 154)) * (1 - ease(sm(f, 160, 174)));
+  const bB = ease(sm(f, 54, 66)) * (1 - ease(sm(f, 108, 132))) + ease(sm(f, 160, 174));
+  // titik temu bilah, sedikit bergeser saat saling menekan
+  const tekan = Math.sin(f / 7) * 0.012;
+  const temu1: V3 = [0.02 + tekan, 1.6, 0.0];
+  const temu2: V3 = [-0.02 - tekan, 1.52, 0.02];
+  const temu = f < 120 ? temu1 : temu2;
+  // langkah kecil: maju saat menebas, mundur saat lepas
+  const xA = -DUEL_X + 0.08 * ease(sm(f, 50, 64)) * (1 - ease(sm(f, 110, 134))) + 0.03 * ease(sm(f, 158, 172));
+  const xB = DUEL_X - 0.03 * ease(sm(f, 52, 66)) * (1 - ease(sm(f, 110, 134))) - 0.08 * ease(sm(f, 158, 172));
+  const A = posePetarung(xA, HADAP_KANAN, aA, bA, temu, f < 120 ? 1.38 : 1.22);
+  const B = posePetarung(xB, HADAP_KIRI, aB, bB, temu, f < 120 ? 1.22 : 1.38);
+  // kilau kecil di titik temu saat bilah beradu, pudar pelan (tidak berkedip)
+  const kilau = Math.max(0, 1 - Math.abs(f - 66) / 14) + Math.max(0, 1 - Math.abs(f - 175) / 14);
+  return (
+    <Kanvas pos={c.pos} look={c.look} fov={c.fov}>
+      <Padang f={f + 376} waktu="malam" kemah={false}>
+        <ApiUnggun3D p={[-3.2, 0, -3.4]} f={f} />
+        <KemahBadui3D p={[-6.5, 0, -7.5]} rotY={0.5} f={f} />
+        <Bersenjata f={f + 376} t={{x: xA, z: 0, rot: HADAP_KANAN, gamis: '#7A5C42', jenggot: true, tegang: true, tutup: 'helm', hunus: true, kanan: A.tangan, gK: 0.9, rollK: 0, putar: 0.2 * aA + 0.12 * bA, tunduk: -0.08 * aA + 0.06 * bA}} />
+        <PedangHunus p={A.tangan} d={A.d} />
+        <Bersenjata f={f + 436} t={{x: xB, z: 0, rot: HADAP_KIRI, gamis: '#3F6A7C', jenggot: true, tutup: 'sorban', tegang: true, hunus: true, kanan: B.tangan, gK: 0.9, rollK: 0, putar: 0.2 * aB + 0.12 * bB, tunduk: -0.08 * aB + 0.06 * bB}} />
+        <PedangHunus p={B.tangan} d={B.d} />
+        {kilau > 0 && <Pendar p={temu} s={0.35 * kilau} opa={0.6 * kilau} warna="#FFE2A0" />}
       </Padang>
     </Kanvas>
   );
@@ -299,7 +393,7 @@ const SHOT: Shot[] = [
   {dari: 100, sampai: 167, isi: (l) => <DuaKelompok lama={l} mulai={92} k={{udara: true, fov: 20, a: [-15, 15, 2.4], b: [-14.4, 14.2, 4.2], la: [0, 0.6, 0], lb: [0, 0.6, 0]}} />},
   // 5,58–25,2 dtk: sabda di malam hari (mundur, lalu dekat ke tangan di gagang)
   {dari: 167, sampai: 543, redup: true, isi: (l) => <DuaMalam lama={l} mulai={0} k={{a: [-2.2, 1.45, 4.4], b: [-2.9, 1.65, 5.8], la: [0, 1.75, 0], lb: [0, 1.7, 0]}} />},
-  {dari: 543, sampai: 756, redup: true, isi: (l) => <DuaMalam lama={l} mulai={376} k={{a: [2.4, 1.6, 0.62], b: [2.15, 1.56, 0.5], la: [-0.9, 1.75, 0], lb: [-0.9, 1.72, 0]}} />},
+  {dari: 543, sampai: 756, redup: true, isi: (l) => <Duel lama={l} k={{a: [2.9, 1.75, 3.9], b: [2.5, 1.7, 3.6], la: [0, 1.75, 0], lb: [0, 1.72, 0], fov: 40}} />},
   // 25,2–30,64 dtk: Abu Bakrah bertanya (dari samping)
   {dari: 756, sampai: 919, redup: true, isi: (l) => <Bertanya lama={l} k={{a: [5.6, 1.7, -7.5], b: [5.2, 1.7, -7.2], la: [1.9, 1.35, -10.9], lb: [1.9, 1.35, -10.9]}} />},
   // 30,64–36,08 dtk: niat tersembunyi (kamera maju pelan)
@@ -315,7 +409,7 @@ const SHOT: Shot[] = [
 const Redup: React.FC = () => <AbsoluteFill style={{background: '#1A140F', opacity: 0.35}} />;
 
 const AWAL = 8;
-const SAPU = 14;
+const SAPU = 9; // sapuan emas dipercepat (dulu 14)
 const Lapis: React.FC<{dari: number; sampai: number; akhir: boolean; children: React.ReactNode; redup?: boolean}> = ({dari, sampai, akhir, children, redup}) => {
   const mulai = Math.max(0, dari - AWAL);
   const g = 4;

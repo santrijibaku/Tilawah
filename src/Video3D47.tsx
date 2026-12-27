@@ -452,7 +452,7 @@ const SHOT: Shot[] = [
 ];
 
 const AWAL = 8;
-const SAPU = 14;
+const SAPU = 9; // sapuan emas dipercepat (dulu 14)
 const Lapis: React.FC<{dari: number; sampai: number; akhir: boolean; children: React.ReactNode}> = ({dari, sampai, akhir, children}) => {
   const mulai = Math.max(0, dari - AWAL);
   const g = 4;
