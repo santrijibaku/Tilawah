@@ -1,6 +1,6 @@
 {
  "sumber": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
- "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs). File terjemah: segmen pertama = 'Allah berfirman, yang artinya:', lalu satu segmen per potongan arti (terjemah Kemenag).",
+ "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs). File terjemah: segmen pertama = 'Allah berfirman, yang artinya:', lalu satu segmen per potongan arti (terjemah Kemenag). 27 Des 2026: beberapa kalimat dibuat ulang (pelafalan Maha Luas, shallallahu alaihi wa sallam, Simak, menyia-nyiakan) dan disambung.",
  "part-1.mp3": [
   [
    0.06,
@@ -41,24 +41,24 @@
  ],
  "part-2-narasi.mp3": [
   [
-   0.0,
-   4.799
+   0.06,
+   5.478
   ],
   [
-   6.279,
-   9.757
+   6.958,
+   10.436
   ],
   [
-   11.237,
-   15.209
+   11.916,
+   15.888
   ],
   [
-   16.689,
-   23.959
+   17.368,
+   24.873
   ],
   [
-   25.309,
-   28.567
+   26.223,
+   29.686
   ]
  ],
  "part-2-terjemah.mp3": [
@@ -76,41 +76,41 @@
   ],
   [
    11.269,
-   16.4
+   16.352
   ]
  ],
  "part-3.mp3": [
   [
    0.06,
-   3.78
+   3.645
   ],
   [
-   4.929,
-   12.543
+   4.794,
+   12.408
   ],
   [
-   13.692,
-   19.07
+   13.557,
+   18.935
   ],
   [
-   20.219,
-   25.059
+   20.084,
+   24.924
   ],
   [
-   26.208,
-   31.819
+   26.073,
+   31.684
   ],
   [
-   32.968,
-   39.008
+   32.833,
+   38.873
   ],
   [
-   40.157,
-   46.314
+   40.022,
+   46.179
   ],
   [
-   47.333,
-   50.419
+   47.198,
+   50.235
   ]
  ]
 }
