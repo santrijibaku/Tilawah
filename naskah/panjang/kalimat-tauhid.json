@@ -390,7 +390,7 @@
  "catatan": [
   "'Tiga puluh tujuh tempat di dalam Al-Qur'an' mengikuti kitab (hlm. 17); tidak dihitung ulang.",
   "Kitab menyebut perang untuk menegakkan agama sebagai jihad kecil dan melawan nafsu sebagai jihad besar (hlm. 18). Video hanya membawakan penjelasan jihad besar.",
-  "Hadis burung dibacakan dengan lafal Sunan Ibnu Majah no. 4164; di kitab tanpa kata أنكم (لو توكلتم على الله). Riwayat at-Tirmidzi no. 2344 berbeda sedikit; beliau menilainya hasan sahih.",
+  "Hadis burung dibacakan persis dengan lafal kitab (hlm. 18, tanpa أنكم), ketentuan pemilik 27 Desember 2026. Lafal Sunan Ibnu Majah no. 4164: لو أنكم توكلتم على الله. Riwayat at-Tirmidzi no. 2344 berbeda sedikit; beliau menilainya hasan sahih.",
   "Dilewati karena derajatnya perlu dinilai ustadz: 'siapa mengucapkannya tiga kali sehari menjadi kafarat' (pentahqiq kitab tidak menemukannya di kitab hadis yang masyhur), riwayat Ka'ab al-Ahbar, 'rezekiku di bawah bayang-bayang tombakku', hadis 'siapa ingin menjadi orang paling mulia', dan riwayat dua rakaat orang alim yang zuhud.",
   "Dilewati juga: pembahasan i'rab, tata cara tobat al-Ghazali yang lengkap (shalat empat rakaat dan seterusnya), doa Ibnu Abi, dan doa penghilang sedih (hlm. 20).",
   "'Bukankah ada orang yang menyembah berhala...' dan 'Perhatikan, burung itu...' adalah kalimat penghubung susunan sendiri.",
@@ -398,6 +398,6 @@
   "Hadis qudsi 'siapa tidak ridha dengan ketetapan-Ku' (hlm. 18) dilewati karena derajatnya perlu dinilai ustadz."
  ],
  "hadis_arab": {
-  "burung": "لَوْ أَنَّكُمْ تَوَكَّلْتُمْ عَلَى اللهِ حَقَّ تَوَكُّلِهِ لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ، تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا."
+  "burung": "لَوْ تَوَكَّلْتُمْ عَلَى اللهِ حَقَّ تَوَكُّلِهِ لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ، تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا."
  }
 }
