@@ -1275,19 +1275,10 @@ const TiangCahaya: React.FC<{x: number; tanah: number; tinggi: number; lebar: nu
   );
 };
 const AdeganKabahTinggi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
-  const f = useCurrentFrame();
-  const siklus = 75, q = (f % siklus) / siklus;
-  const naik = interpolate(q, [0.15, 0.6], [0, 1], {...klem, easing: Easing.inOut(Easing.quad)});
-  const tampak = interpolate(q, [0.05, 0.15, 0.6, 0.72], [0, 1, 1, 0], klem);
-  const bx = interpolate(naik, [0, 1], [690, 745]), by = interpolate(naik, [0, 1], [920, 850]) - 40 * Math.sin(naik * Math.PI);
   return (
     <Panggung latar="kabah-dibangun" durasi={durasi} redup={redup} zoom={[1.5, 1.5]} titik="66% 50%" geser={[0, 0]}>
       <HadirNabi x={763} tanah={968} bentuk={{l: WARGA, i: 0, t: 175}} hadap="kiri" tinggiP={190} lebarP={80} kuat={0.8} sinar={false} lingkup={0.3} />
       <HadirNabi x={655} tanah={1010} bentuk={{l: KERJA, i: 1, t: 165}} hadap="kanan" tinggiP={180} lebarP={80} kuat={0.8} sinar={false} lingkup={0.3} />
-      {/* batu bangunan: potongan batu asli dari lukisan latar (warna & tekstur sama), tepi dihaluskan */}
-      <div style={{position: 'absolute', left: bx - 26, top: by - 15, width: 52, height: 30, opacity: tampak, borderRadius: 5,
-        backgroundImage: `url(${staticFile('latar-ai/kabah-dibangun.png')})`, backgroundSize: '1080px 1920px', backgroundPosition: '-722px -962px',
-        filter: 'brightness(1.12) saturate(0.82)', boxShadow: '0 0 10px 2px rgba(255,236,190,.4), inset 0 0 4px rgba(60,30,10,.3)'}} />
 
     </Panggung>
   );
