@@ -151,7 +151,7 @@ const PROFIL: [number, number][] = [
   [0.085, 1.49],
 ];
 
-const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: number, jalan: number, f: number, tebal: number, prof: [number, number][] = PROFIL, ayun = 0, duduk = 0) => {
+const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: number, jalan: number, f: number, tebal: number, prof: [number, number][] = PROFIL, ayun = 0, duduk = 0, pg: [number, number, number] = [0, 0, 0]) => {
   const cur = new THREE.CatmullRomCurve3(prof.map(([r, y]) => new THREE.Vector3(r + inflate, y, 0)), false, 'centripetal');
   const pts = cur.getPoints(prof.length < 4 ? 2 : 44).map((q) => new THREE.Vector2(q.x, q.y));
   const g = new THREE.LatheGeometry(pts, phiLen < 6 ? 16 : 80, phiStart, phiLen);
@@ -197,6 +197,18 @@ const buatJubah = (phiStart: number, phiLen: number, inflate: number, fase: numb
       const sb = duduk * Math.pow(t, 0.8);
       x *= 1 + 0.55 * sb;
       z = z > 0 ? z * (1 + 1.3 * sb) + 0.1 * sb : z * (1 + 0.6 * sb);
+    }
+    // pinggul bergerak sendiri (relatif dada): putar, miring, geser ke kaki tumpuan; makin ke atas makin ikut dada
+    if (pg[0] !== 0 || pg[1] !== 0 || pg[2] !== 0) {
+      const wp = 1 - sm(y, 0.78, 1.18);
+      const ry = pg[0] * wp, rz = pg[1] * wp;
+      const cy = Math.cos(ry), sy = Math.sin(ry);
+      const x1 = x * cy + z * sy;
+      z = -x * sy + z * cy;
+      const dy = y - 1.0;
+      const cz = Math.cos(rz), sz = Math.sin(rz);
+      x = x1 * cz - dy * sz + pg[2] * wp;
+      y = 1.0 + x1 * sz + dy * cz;
     }
     pos.setXYZ(i, x, y, z * (1 + tebal));
   }
@@ -566,7 +578,11 @@ export const Manusia: React.FC<{
   const nafas = Math.sin(fo / 26);
   // berdiri: berat badan pindah pelan kiri-kanan, badan atas sedikit miring berlawanan (bukan patung)
   const geserBerat = (1 - jalan) * (Math.sin(fo / 53) * 0.7 + Math.sin(fo / 31) * 0.3);
-  const miring = -geserBerat * 0.018 + jalan * Math.sin(fase) * 0.015;
+  // jalan: pinggul miring dan bergeser ke kaki tumpuan; dada sedikit melawan (tidak kaku satu balok)
+  const tumpu = Math.sin(fase - 0.6);
+  const pinggulMiring = jalan * 0.05 * tumpu;
+  const pinggulGeser = jalan * 0.022 * tumpu;
+  const miring = -geserBerat * 0.018 - pinggulMiring * 0.45;
   // kepala: gerak kecil sendiri, menoleh-menunduk-memiring (3-6 derajat), sedikit terlambat dari badan
   const kepalaHidup = {
     toleh: (1 - jalan * 0.6) * (Math.sin(fo / 67) * 0.05 + Math.sin(fo / 29) * 0.015),
@@ -578,7 +594,11 @@ export const Manusia: React.FC<{
   const ud = uDiam(f);
   const diam = 1 - jalan;
   const bobY = (jalan * ambilS(KLIP.walk.pinggulY, uj) + diam * ambilS(KLIP.idle.pinggulY, ud) * 3) * 1.75 + nafas * 0.002;
-  const puntir = jalan * ambilS(KLIP.walk.putar, uj) * 0.8 + diam * ambilS(KLIP.idle.putar, ud) * 2 + putar;
+  // putaran rekaman = putaran pinggul; bahu berputar berlawanan (pinggul kiri maju -> bahu kanan maju)
+  const pinggulPutar = jalan * ambilS(KLIP.walk.putar, uj) * 0.8;
+  const bahuPutar = -0.45 * pinggulPutar;
+  const puntir = bahuPutar + diam * ambilS(KLIP.idle.putar, ud) * 2 + putar;
+  const pg: [number, number, number] = [pinggulPutar - bahuPutar, pinggulMiring - miring + (-geserBerat * 0.018), pinggulGeser];
   const condong = jalan * 0.045 + diam * ambilS(KLIP.idle.condong, ud) * 0.6 + Math.sin(fo / 91) * 0.008 + nafas * 0.004;
   const kepalaRek = {
     toleh: jalan * ambilS(KLIP.walk.toleh, uj) * 0.6 + diam * ambilS(KLIP.idle.toleh, ud) * 0.8,
@@ -644,21 +664,21 @@ export const Manusia: React.FC<{
   const kr = kaki(-1);
 
   const ayunKain = -(1 - jalan) * (Math.sin((fo - 14) / 53) * 0.7 + Math.sin((fo - 9) / 31) * 0.3) * 0.022 - jalan * Math.sin(fase - 0.6) * 0.012;
-  const gJubah = useMemo(() => buatJubah(0, Math.PI * 2, 0, fase, jalan, fo, 0, PROFIL, ayunKain, duduk), [fase, jalan, fo, ayunKain, duduk]);
-  const gDepan = useMemo(() => buatJubah(-0.2, 0.4, 0.006, fase, jalan, fo, 0, PROFIL, ayunKain, duduk), [fase, jalan, fo, ayunKain, duduk]);
+  const gJubah = useMemo(() => buatJubah(0, Math.PI * 2, 0, fase, jalan, fo, 0, PROFIL, ayunKain, duduk, pg), [fase, jalan, fo, ayunKain, duduk, pg[0], pg[1], pg[2]]);
+  const gDepan = useMemo(() => buatJubah(-0.2, 0.4, 0.006, fase, jalan, fo, 0, PROFIL, ayunKain, duduk, pg), [fase, jalan, fo, ayunKain, duduk, pg[0], pg[1], pg[2]]);
   // lis emas keliman: pita tipis yang ikut berubah bentuk bersama jubah (tidak melayang)
-  const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, fo, 0, [[0.3015, 0.045], [0.2995, 0.075]], ayunKain, duduk), [fase, jalan, fo, ayunKain, duduk]);
+  const gLis = useMemo(() => buatJubah(0, Math.PI * 2, 0.004, fase, jalan, fo, 0, [[0.3015, 0.045], [0.2995, 0.075]], ayunKain, duduk, pg), [fase, jalan, fo, ayunKain, duduk, pg[0], pg[1], pg[2]]);
   const gLapis = useMemo(() => {
     if (baju === 'bisht')
       return [
-        buatJubah(0.42, Math.PI * 2 - 0.84, 0.016, fase, jalan, fo, 0, PROFIL, ayunKain, duduk),
-        buatJubah(0.36, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain, duduk),
-        buatJubah(Math.PI * 2 - 0.43, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain, duduk),
+        buatJubah(0.42, Math.PI * 2 - 0.84, 0.016, fase, jalan, fo, 0, PROFIL, ayunKain, duduk, pg),
+        buatJubah(0.36, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain, duduk, pg),
+        buatJubah(Math.PI * 2 - 0.43, 0.07, 0.019, fase, jalan, fo, 0, PROFIL, ayunKain, duduk, pg),
       ];
-    if (baju === 'perang') return [buatJubah(0, Math.PI * 2, 0.012, fase, jalan, fo, 0, PROFIL_ZIRAH, ayunKain, duduk)];
-    if (baju === 'polos') return [buatJubah(-0.014, 0.028, 0.004, fase, jalan, fo, 0, PROFIL_PLAKET, ayunKain, duduk)];
+    if (baju === 'perang') return [buatJubah(0, Math.PI * 2, 0.012, fase, jalan, fo, 0, PROFIL_ZIRAH, ayunKain, duduk, pg)];
+    if (baju === 'polos') return [buatJubah(-0.014, 0.028, 0.004, fase, jalan, fo, 0, PROFIL_PLAKET, ayunKain, duduk, pg)];
     return [];
-  }, [baju, fase, jalan, fo, ayunKain, duduk]);
+  }, [baju, fase, jalan, fo, ayunKain, duduk, pg[0], pg[1], pg[2]]);
   useEffect(() => () => {
     gJubah.dispose();
     gDepan.dispose();
