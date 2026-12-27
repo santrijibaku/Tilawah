@@ -62,6 +62,13 @@
      "latar": "lukis_maqam",
      "badge": "MAQAM IBRAHIM",
      "mulai": 17.16,
+     "selesai": 24.91
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_kabah_tinggi",
+     "badge": "MAQAM IBRAHIM",
+     "mulai": 24.91,
      "selesai": 34.39
     },
     {
@@ -86,49 +93,155 @@
      "mulai": 0.0,
      "selesai": 5.04,
      "isi": "Usulan seorang sahabat, ternyata *sama* dengan wahyu yang turun.",
-     "lama_ucap": 3.88
+     "lama_ucap": 3.88,
+     "kata": [
+      0.1,
+      0.36,
+      0.7,
+      1.64,
+      2.08,
+      2.52,
+      2.86,
+      3.2,
+      3.36
+     ]
     },
     {
      "mulai": 5.04,
      "selesai": 10.48,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 125*.",
-     "lama_ucap": 4.13
+     "lama_ucap": 4.13,
+     "kata": [
+      0.1,
+      0.4,
+      0.84,
+      1.26,
+      2.02,
+      2.36
+     ]
     },
     {
      "mulai": 10.48,
      "selesai": 17.16,
      "isi": "Di Makkah ada *Ka'bah*, rumah Allah yang dibangun oleh Nabi *Ibrahim* dan Nabi *Ismail*.",
-     "lama_ucap": 5.37
+     "lama_ucap": 5.37,
+     "kata": [
+      0.68,
+      0.68,
+      0.68,
+      1.33,
+      1.98,
+      2.2,
+      2.64,
+      2.9,
+      3.36,
+      3.54,
+      3.84,
+      4.24,
+      4.64,
+      4.94
+     ]
     },
     {
      "mulai": 17.16,
      "selesai": 24.91,
      "isi": "Di dekatnya ada sebuah batu: *Maqam Ibrahim*, tempat Nabi Ibrahim berdiri saat membangun Ka'bah.",
-     "lama_ucap": 6.5
+     "lama_ucap": 6.5,
+     "kata": [
+      0.76,
+      0.76,
+      0.76,
+      1.04,
+      1.38,
+      2.03,
+      2.68,
+      3.74,
+      4.08,
+      4.32,
+      4.68,
+      5.18,
+      5.56,
+      5.86
+     ]
     },
     {
      "mulai": 24.91,
      "selesai": 34.39,
      "isi": "Saat dinding Ka'bah makin tinggi, Nabi Ibrahim berdiri di atas *batu itu*, sementara Nabi Ismail mengangkatkan batu-batu bangunan.",
-     "lama_ucap": 8.31
+     "lama_ucap": 8.31,
+     "kata": [
+      0.1,
+      0.53,
+      0.85,
+      1.17,
+      1.53,
+      2.57,
+      2.73,
+      3.15,
+      3.77,
+      3.95,
+      4.15,
+      4.45,
+      5.09,
+      5.57,
+      5.99,
+      6.41,
+      7.57,
+      7.75
+     ]
     },
     {
      "mulai": 34.39,
      "selesai": 40.51,
      "isi": "Suatu hari, *Umar bin Khattab* berkata kepada Nabi ﷺ:",
-     "lama_ucap": 4.8
+     "lama_ucap": 4.8,
+     "kata": [
+      0.1,
+      0.39,
+      1.13,
+      1.47,
+      1.77,
+      2.07,
+      2.57,
+      2.81,
+      3.11
+     ]
     },
     {
      "mulai": 40.51,
      "selesai": 46.66,
      "isi": "\"Wahai Rasulullah, bagaimana jika kita jadikan *Maqam Ibrahim* sebagai *tempat shalat*?\"",
-     "lama_ucap": 4.85
+     "lama_ucap": 4.85,
+     "kata": [
+      0.41,
+      0.41,
+      1.53,
+      1.99,
+      2.29,
+      2.47,
+      2.84,
+      3.21,
+      3.65,
+      4.03,
+      4.45
+     ]
     },
     {
      "mulai": 46.66,
      "selesai": 51.6,
      "isi": "Lalu, apa jawaban dari langit? Simak di *part 2*.",
-     "lama_ucap": 3.59
+     "lama_ucap": 3.59,
+     "kata": [
+      0.1,
+      0.5,
+      1.08,
+      1.44,
+      1.66,
+      2.46,
+      2.86,
+      3.04,
+      3.18
+     ]
     }
    ]
   },
@@ -192,7 +305,7 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_usul_umar_wahyu",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
      "selesai": 5.33
@@ -227,55 +340,158 @@
      "mulai": 0.0,
      "selesai": 5.33,
      "isi": "Maka, turunlah firman Allah tentang *Maqam Ibrahim*, dalam ayat ini.",
-     "lama_ucap": 4.61
+     "lama_ucap": 4.61,
+     "kata": [
+      0.1,
+      0.46,
+      1.32,
+      1.62,
+      2.02,
+      2.46,
+      2.9,
+      3.34,
+      4.06,
+      4.44
+     ]
     },
     {
      "mulai": 5.66,
      "selesai": 9.18,
      "isi": "Allah berfirman, yang artinya:",
-     "lama_ucap": 2.36
+     "lama_ucap": 2.36,
+     "kata": [
+      0.1,
+      0.4,
+      1.62,
+      1.84
+     ]
     },
     {
      "mulai": 9.18,
      "selesai": 17.82,
      "isi": "Dan (ingatlah), ketika Kami menjadikan rumah itu (Baitullah) *tempat berkumpul* bagi manusia dan *tempat yang aman*.",
-     "lama_ucap": 7.61
+     "lama_ucap": 7.61,
+     "kata": [
+      0.1,
+      0.14,
+      1.24,
+      1.52,
+      1.88,
+      2.36,
+      2.6,
+      3.56,
+      4.52,
+      4.82,
+      5.44,
+      5.74,
+      6.34,
+      6.62,
+      7.1,
+      7.26
+     ]
     },
     {
      "mulai": 17.82,
      "selesai": 22.3,
      "isi": "Dan jadikanlah sebahagian *maqam Ibrahim* tempat shalat.",
-     "lama_ucap": 3.32
+     "lama_ucap": 3.32,
+     "kata": [
+      0.1,
+      0.24,
+      0.86,
+      1.32,
+      1.78,
+      2.4,
+      2.88
+     ]
     },
     {
      "mulai": 22.3,
      "selesai": 26.3,
      "isi": "Dan telah Kami perintahkan kepada Ibrahim dan Ismail:",
-     "lama_ucap": 3.19
+     "lama_ucap": 3.19,
+     "kata": [
+      0.1,
+      0.16,
+      0.44,
+      0.66,
+      1.36,
+      1.6,
+      2.16,
+      2.48
+     ]
     },
     {
      "mulai": 26.3,
      "selesai": 33.48,
      "isi": "\"Bersihkanlah rumah-Ku untuk orang-orang yang *thawaf*, yang *i'tikaf*, yang *ruku'* dan yang *sujud*\".",
-     "lama_ucap": 6.48
+     "lama_ucap": 6.48,
+     "kata": [
+      0.1,
+      0.72,
+      1.34,
+      1.88,
+      2.16,
+      2.38,
+      3.44,
+      4.08,
+      4.72,
+      5.07,
+      5.42,
+      5.68,
+      5.86
+     ]
     },
     {
      "mulai": 33.67,
      "selesai": 40.39,
      "isi": "Umar berkata: \"Aku bersesuaian dengan Rabbku dalam *tiga hal*.\" Ini salah satunya.",
-     "lama_ucap": 5.76
+     "lama_ucap": 5.76,
+     "kata": [
+      0.1,
+      0.35,
+      1.47,
+      1.75,
+      2.43,
+      2.77,
+      3.11,
+      3.43,
+      3.75,
+      4.65,
+      4.91,
+      5.23
+     ]
     },
     {
      "mulai": 40.39,
      "selesai": 44.55,
      "isi": "Yang lain, di antaranya, ayat tentang *hijab*.",
-     "lama_ucap": 3.12
+     "lama_ucap": 3.12,
+     "kata": [
+      0.1,
+      0.27,
+      0.737,
+      1.203,
+      1.67,
+      2.41,
+      2.65
+     ]
     },
     {
      "mulai": 44.55,
      "selesai": 49.2,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
-     "lama_ucap": 3.3
+     "lama_ucap": 3.3,
+     "kata": [
+      0.1,
+      0.29,
+      0.83,
+      0.99,
+      1.66,
+      2.33,
+      2.49,
+      2.73
+     ]
     }
    ]
   },
@@ -343,49 +559,161 @@
      "mulai": 0.0,
      "selesai": 5.18,
      "isi": "Usulan yang baik, disampaikan dengan *adab*, bisa membawa kebaikan.",
-     "lama_ucap": 4.37
+     "lama_ucap": 4.37,
+     "kata": [
+      0.1,
+      0.34,
+      0.54,
+      1.42,
+      1.96,
+      2.2,
+      3.08,
+      3.38,
+      3.74
+     ]
     },
     {
      "mulai": 5.18,
      "selesai": 12.51,
      "isi": "Ingat kisahnya: Umar mengusulkan *Maqam Ibrahim* dijadikan tempat shalat, lalu turunlah ayat ini.",
-     "lama_ucap": 6.44
+     "lama_ucap": 6.44,
+     "kata": [
+      0.1,
+      0.4,
+      1.46,
+      1.82,
+      2.25,
+      2.68,
+      3.18,
+      3.68,
+      4.0,
+      4.82,
+      5.24,
+      5.94,
+      6.24
+     ]
     },
     {
      "mulai": 12.51,
      "selesai": 18.49,
      "isi": "*Pertama*: Ka'bah dijadikan Allah *tempat berkumpul*, dan *tempat yang aman*.",
-     "lama_ucap": 5.08
+     "lama_ucap": 5.08,
+     "kata": [
+      0.1,
+      0.855,
+      1.61,
+      2.11,
+      2.53,
+      2.99,
+      3.67,
+      4.11,
+      4.63,
+      4.77
+     ]
     },
     {
      "mulai": 18.49,
      "selesai": 27.66,
      "isi": "*Kedua*: setelah thawaf, Nabi ﷺ *membaca ayat ini*, lalu shalat *dua rakaat* di belakang Maqam Ibrahim.",
-     "lama_ucap": 8.27
+     "lama_ucap": 8.27,
+     "kata": [
+      0.1,
+      1.07,
+      1.68,
+      2.29,
+      3.11,
+      3.93,
+      4.39,
+      4.71,
+      5.41,
+      5.81,
+      6.13,
+      6.48,
+      6.83,
+      6.99,
+      7.33,
+      7.67
+     ]
     },
     {
      "mulai": 27.66,
      "selesai": 34.96,
      "isi": "*Ketiga*: menyampaikan usulan kepada yang lebih berilmu, dengan *sopan* dan penuh *hormat*.",
-     "lama_ucap": 6.4
+     "lama_ucap": 6.4,
+     "kata": [
+      0.1,
+      1.14,
+      1.72,
+      2.18,
+      2.48,
+      2.84,
+      3.16,
+      3.72,
+      4.2,
+      4.82,
+      5.18,
+      5.64
+     ]
     },
     {
      "mulai": 34.96,
      "selesai": 41.23,
      "isi": "Kisah ini diriwayatkan *Anas bin Malik* dari *Umar bin Khattab*, dalam *Shahih Bukhari*.",
-     "lama_ucap": 5.37
+     "lama_ucap": 5.37,
+     "kata": [
+      0.1,
+      0.4,
+      0.62,
+      1.38,
+      1.78,
+      1.94,
+      2.38,
+      2.66,
+      3.0,
+      3.34,
+      3.68,
+      3.98,
+      4.28
+     ]
     },
     {
      "mulai": 41.23,
      "selesai": 49.01,
      "isi": "Semoga Allah mengundang kita ke *Baitullah*, dan shalat di belakang Maqam Ibrahim. Tulis *aamiin* di kolom komentar.",
-     "lama_ucap": 7.0
+     "lama_ucap": 7.0,
+     "kata": [
+      0.1,
+      0.51,
+      0.95,
+      1.39,
+      1.743,
+      2.097,
+      2.45,
+      3.03,
+      3.57,
+      3.73,
+      4.09,
+      4.45,
+      5.39,
+      5.75,
+      6.11,
+      6.27,
+      6.45
+     ]
     },
     {
      "mulai": 49.01,
      "selesai": 54.21,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 2.86
+     "lama_ucap": 2.86,
+     "kata": [
+      0.1,
+      0.85,
+      1.23,
+      1.41,
+      1.99,
+      2.31
+     ]
     }
    ]
   }

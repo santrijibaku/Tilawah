@@ -82,3 +82,7 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
   sehingga tidak logis. Bintang cukup dari lukisan latar (ikut bergerak bersama kamera).
 - Cek rekaman narator: ElevenLabs kadang menyelipkan potongan kata berikutnya di jeda antar kalimat ("Se-", "Pa-",
   "Lalu," dobel). Periksa energi suara di setiap jeda (lihat waktu.json) dan bisukan potongan itu sebelum render.
+- Narasi masa lalu (mis. pembangunan Ka'bah oleh Nabi Ibrahim) jangan ditampilkan di atas latar masa kini (Ka'bah
+  berkiswah). Pakai latar zamannya; para nabi tetap hanya cahaya, diletakkan tepat di tempat yang dikisahkan (di atas batu).
+- "Maka turunlah firman Allah" sesudah sahabat bertanya/mengusulkan: wahyu turun di tempat yang sama, sahabat menunduk.
+- Bila tokoh/cahaya harus menempel pada benda di latar, kunci kamera (zoom tetap) agar efek kedalaman tidak menggesernya.

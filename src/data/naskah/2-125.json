@@ -76,6 +76,12 @@
         },
         {
           "jenis": "ilustrasi",
+          "dari": 4,
+          "latar": "lukis_kabah_tinggi",
+          "badge": "MAQAM IBRAHIM"
+        },
+        {
+          "jenis": "ilustrasi",
           "dari": 5,
           "latar": "lukis_usul_umar",
           "badge": "SEBUAH USULAN"
@@ -109,7 +115,7 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_usul_umar_wahyu",
           "badge": "ASBABUN NUZUL · PART 2"
         },
         {
