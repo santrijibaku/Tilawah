@@ -123,7 +123,7 @@ const NodaLenyap: React.FC<{d: number; x: number; z: number}> = ({d, x, z}) => (
 const Luar: React.FC<{g: number; jamaah?: boolean; palem?: boolean; children: React.ReactNode}> = ({g, jamaah = false, palem = true, children}) => (
   <DuniaLuar tg={g} kisah={false} jamaah={jamaah} lapang={false} palem={palem}>
     {/* pohon dan semak gurun di awal jalan (latar saat kamera melihat ke belakang tokoh) */}
-    <PohonGurun3D p={[3.8, 0, 9.4]} f={g} jenis="akasia" seed={1} />
+    <PohonGurun3D p={[4.6, 0, 13.6]} f={g} jenis="akasia" seed={1} />
     <PohonGurun3D p={[-4.9, 0, 9.6]} f={g} jenis="bidara" seed={2} rotY={1.2} />
     <PohonGurun3D p={[-2.7, 0, 5.4]} f={g} jenis="semak" seed={3} />
     {/* rumah tokoh di awal jalan, pintu menghadap masjid */}
@@ -286,18 +286,24 @@ const Masuk: React.FC<{lama: number}> = ({lama}) => {
 
 /* 5. Gambar udara: kampung dan masjid, jamaah berdatangan */
 // turun: kamera mengikuti tokoh sambil turun pelan dari sudut isometris tinggi ke sejajar tokoh (rumah di belakangnya)
-const DIR_RENDAH: V3 = [0.22, 0.2, -0.95];
-const kameraTurun = (g: number, f: number, lama: number) => {
+// awal tinggi dari samping kanan (jauh dari kubah masjid), akhir rendah di depan tokoh; jarak ke kubah dicek >= 2 m (scratchpad simkam.py)
+const DIR_TINGGI: V3 = [0.7, 0.65, -0.2];
+const DIR_RENDAH: V3 = [0.35, 0.2, -0.92];
+export const kameraTurun = (g: number, f: number, lama: number) => {
   const t = ease(sm(f, 20, lama - 10));
   const p = posisi(g, 0);
   // arah: dari ISO ke rendah (dinormalkan), jarak memendek, lensa sedikit melebar (bingkai tokoh tetap)
-  const d = mixV(ISO, DIR_RENDAH, t);
+  const d = mixV(DIR_TINGGI, DIR_RENDAH, t);
   const n = Math.hypot(d[0], d[1], d[2]);
   const jauh = mix(24, 8.5, t);
   // titik bidik: awal di depan pintu rumah, lalu menempel pada tokoh (dihaluskan)
   const ikut = ease(sm(f, 0, 60));
   // tokoh dijaga di bawah kartu teks (bagian tengah-bawah layar): bidik di atas/di depan tokoh
-  const bidik: V3 = [mix(0.9, p.x, ikut), mix(0.3, 2.05, t), mix(8.6, p.z + mix(2.6, 0.5, t), ikut)];
+  // geser bidik menjauhi kamera (arah datar) supaya tokoh turun ke bawah kartu
+  const h = Math.hypot(d[0], d[2]) || 1;
+  const geser = mix(2.6, 0.5, t);
+  const ox = (-d[0] / h) * geser, oz = (-d[2] / h) * geser;
+  const bidik: V3 = [mix(0.9 + ox, p.x + ox, ikut), mix(0.3, 2.05, t), mix(6.4 + oz, p.z + oz, ikut)];
   return {pos: [bidik[0] + (d[0] / n) * jauh, bidik[1] + (d[1] / n) * jauh, bidik[2] + (d[2] / n) * jauh] as V3, look: bidik, fov: mix(18, 30, t)};
 };
 const Udara: React.FC<{k: Kam; lama: number; mulai: number; turun?: boolean}> = ({k, lama, mulai, turun}) => {
@@ -326,7 +332,7 @@ const SHOT: Shot[] = [
   // 14–17,4: berwudhu dengan baik
   {dari: 419, sampai: 522, isi: (l) => <Wudhu lama={l} />},
   // 17,4–21,1: lalu ke masjid, hanya untuk shalat (dari belakang, masjid di depan)
-  {dari: 522, sampai: 633, isi: (l) => <Langkah lama={l} t0={-40} mulai={0} belakang />},
+  {dari: 522, sampai: 633, isi: (l) => <Langkah lama={l} t0={-125} mulai={0} belakang />},
   // 21,1–29,2: bacaan Arab — gambar udara
   {dari: 633, sampai: 876, isi: (l) => <Udara lama={l} mulai={0} turun k={kamIso([0.9, 0.3, 7.6], [0.6, 0.3, 0.6], 24, 25)} />},
   // 29,2–34,8: tiap langkah diangkat satu derajat
