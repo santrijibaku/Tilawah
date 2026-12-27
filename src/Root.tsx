@@ -10,6 +10,7 @@ import reelIman from './reel/rukun-iman.json';
 import {DataReel, ReelSyarah, SampulReel} from './ReelSyarah';
 import rukunIslam from './syarah/rukun-islam.json';
 import rukunIman from './syarah/rukun-iman.json';
+import kalimatTauhid from './syarah/kalimat-tauhid.json';
 import {HadistSederhana, hadistSchemaDefaults, TOTAL_FRAMES_SEDERHANA} from './HadistSederhana';
 
 export const RemotionRoot: React.FC = () => (
@@ -55,5 +56,6 @@ export const RemotionRoot: React.FC = () => (
     <Still id="SampulRukunIman" component={SampulReel} defaultProps={{d: reelIman as unknown as DataReel}} width={1080} height={1920} />
     <Composition id="SyarahRukunIslam" component={SyarahPanjang} defaultProps={{d: rukunIslam as unknown as DataSyarah}} durationInFrames={Math.round(rukunIslam.durasi * 30)} fps={30} width={1920} height={1080} />
     <Composition id="SyarahRukunIman" component={SyarahPanjang} defaultProps={{d: rukunIman as unknown as DataSyarah}} durationInFrames={Math.round(rukunIman.durasi * 30)} fps={30} width={1920} height={1080} />
+    <Composition id="SyarahKalimatTauhid" component={SyarahPanjang} defaultProps={{d: kalimatTauhid as unknown as DataSyarah}} durationInFrames={Math.round(kalimatTauhid.durasi * 30)} fps={30} width={1920} height={1080} />
   </>
 );

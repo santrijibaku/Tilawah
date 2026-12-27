@@ -90,6 +90,33 @@ export const Lingkar: React.FC<{lebar: number; aktif?: number; tumbuh?: boolean}
   );
 };
 
+const KEWAJIBAN = [['LAHIR', 'Bersuci', 'Shalat', 'Zakat', 'Puasa', 'Haji', 'Jihad'], ['BATIN', 'Tawakal', 'Tafwidh', 'Sabar', 'Ridha', 'Zuhud', 'Tobat']];
+// Kalimat tauhid dengan dua belas kewajiban di bawahnya; `aktif` = judul bagian (undefined: semuanya)
+export const Tauhid: React.FC<{lebar: number; aktif?: string; tumbuh?: boolean}> = ({lebar, aktif, tumbuh}) => {
+  const f = useCurrentFrame();
+  const o = tumbuh ? muncul(f / FPS, 0.1) : 1;
+  return (
+    <svg viewBox="0 0 1100 440" style={{width: lebar}}>
+      <g opacity={o} transform={`translate(0 ${(1 - o) * -30})`}>
+        <rect x={210} y={8} width={680} height={186} rx={36} fill={HIJAU} stroke="#D9A63E" strokeWidth={8} />
+        <rect x={228} y={26} width={644} height={150} rx={24} fill="none" stroke={alfa(EMAS, 0.6)} strokeWidth={3} />
+        <text x={550} y={132} textAnchor="middle" direction="rtl" fontFamily={ARABIC_FONT} fontWeight={700} fontSize={84} fill="#F8E3AE">لَا إِلٰهَ إِلَّا اللهُ</text>
+      </g>
+      {KEWAJIBAN.map(([baris, ...isi], b) => isi.map((r, i) => {
+        const p = tumbuh ? muncul(f / FPS, 0.9 + (b * 6 + i) * 0.16) : 1;
+        const nyala = !aktif || aktif.toLowerCase().includes(r.toLowerCase());
+        const x = 94 + i * 182, y = 262 + b * 98;
+        return (
+          <g key={baris + r} opacity={(nyala ? 1 : 0.35) * p} transform={`translate(0 ${(1 - p) * 40})`}>
+            <rect x={x - 84} y={y} width={168} height={72} rx={36} fill={nyala ? '#F4E3BC' : '#D9C79E'} stroke="#D9A63E" strokeWidth={nyala && aktif ? 8 : 4} />
+            <text x={x} y={y + 47} textAnchor="middle" fontFamily={SERIF_FONT} fontWeight={700} fontSize={33} fill={TINTA}>{r}</text>
+          </g>
+        );
+      }))}
+    </svg>
+  );
+};
+
 // Fakir & miskin: kebutuhan 10 kotak, garis tengah = separuh
 const Butuh: React.FC<{a: Adegan; t: number}> = ({a, t}) => {
   const k = a.teks as Kata[];
@@ -144,7 +171,7 @@ const Hook: React.FC<Isian> = ({a, t, d}) => {
   const n = Math.max(0, a.kalimat!.filter((k) => t >= k[0][1] - 0.15).length - 1);
   return (
     <Tengah atas={90}>
-      {d.id === 'rukun-iman' ? <Lingkar lebar={900} tumbuh /> : <Bangunan lebar={900} tumbuh />}
+      {d.id === 'kalimat-tauhid' ? <Tauhid lebar={1100} tumbuh /> : d.id === 'rukun-iman' ? <Lingkar lebar={900} tumbuh /> : <Bangunan lebar={900} tumbuh />}
       <div style={{fontWeight: 700, fontSize: 68, lineHeight: 1.3, marginTop: 44, height: 180, maxWidth: 1500}}><Ucap kata={a.kalimat![n]} t={t} warna={KRIM} redup={0.28} /></div>
     </Tengah>
   );
@@ -182,6 +209,7 @@ const Bagian: React.FC<Isian> = ({a, d}) => {
       <div style={{width: 260, height: 2, background: alfa(EMAS, 0.6), margin: '22px 0', ...m(4)}} />
       <div style={{fontWeight: 700, fontSize: 96, lineHeight: 1.2, ...m(7)}}>{a.judul}</div>
       {tiang >= 0 && <div style={{marginTop: 40, ...m(10)}}><Bangunan lebar={720} aktif={tiang} /></div>}
+      {d.id === 'kalimat-tauhid' && a.bagian! > 3 && <div style={{marginTop: 40, ...m(10)}}><Tauhid lebar={960} aktif={a.judul} /></div>}
       {iman >= 0 && <div style={{marginTop: 34, ...m(10)}}><Lingkar lebar={780} aktif={iman} /></div>}
     </Tengah>
   );
@@ -192,7 +220,7 @@ const Matan: React.FC<Isian> = ({a, t}) => {
   const teks = a.teks as Kata[];
   const buka = 0.3 + 0.7 * muncul(t, teks[0][1] - 0.3);
   const n = a.arab!.length;
-  const padat = n > 18; // hadis panjang
+  const padat = n > 13; // hadis panjang
   const besar = padat ? 38 : a.pengantar && teks.length > 16 ? 44 : 50;
   return (
     <Tengah>
