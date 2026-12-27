@@ -208,8 +208,46 @@ def buat(ID, nama=None):
 </div><script>const D={json.dumps(data)};
 {GERAK}
 window.__timelines=window.__timelines||{{}};window.__timelines[{json.dumps(ASLI)}]=tl;</script></body></html>'''
+    if D.get("lebar"): H = lebar(H, A)
     (dir_ / "index.html").write_text(H, "utf-8"); (dir_ / "meta.json").write_text(json.dumps({"id": ASLI, "name": D["judul"]}))
     print(ASLI, T)
+
+def lebar(H, A):
+    """Ubah tata letak 9:16 menjadi 16:9 (YouTube): panggung di kiri, kartu di kanan, laut di bawah."""
+    def g(a, b, n=1):
+        nonlocal H
+        assert H.count(a) >= 1, a; H = H.replace(a, b)
+    g("width=1080, height=1920", "width=1920, height=1080"); g('data-width="1080" data-height="1920"', 'data-width="1920" data-height="1080"')
+    g("width:1080px;height:1920px;overflow:hidden", "width:1920px;height:1080px;overflow:hidden")
+    g('<svg class="penuh" width="1080" height="1920" viewBox="0 0 1080 1920"', '<svg class="penuh" width="1920" height="1080" viewBox="0 0 1920 1080"')
+    r = random.Random(5)
+    H = re.sub(r'<g id="bintang">.*?</g>', '<g id="bintang">' + "".join(f'<circle class="bt" cx="{r.randint(20, 1900)}" cy="{r.randint(16, 800)}" r="{r.choice([1.6, 2, 2.4, 3.2])}" fill="#FFF3D0" opacity="{r.uniform(.25, .8):.2f}"/>' for _ in range(110)) + "</g>", H, flags=re.S)
+    H = re.sub(r'<g id="mandala".*?</g>', f'<g id="mandala" opacity=".12" fill="none" stroke="#F2C46D" stroke-width="2.5"><polygon points="{bintang8(500, 450, 420, .8)}"/><polygon points="{bintang8(500, 450, 340, .72)}"/><circle cx="500" cy="450" r="446"/></g>', H, flags=re.S)
+    H = H.replace('"540 705"', '"500 450"')
+    g('hidup("#bulan",{y:-160},{y:-148},9)', 'hidup("#bulan",{x:40,y:-70},{x:40,y:-58},9)')
+    H = re.sub(r'<ellipse cx="820" cy="1390".*?/>', '<ellipse cx="1500" cy="560" rx="460" ry="28" fill="url(#gAwan)"/>', H); H = re.sub(r'<ellipse cx="200" cy="1560".*?/>', '<ellipse cx="300" cy="800" rx="420" ry="22" fill="url(#gAwan)"/>', H)
+    def ombak(m):
+        lam, y, amp = int(m[2]), int(m[3]), int(m[4]); n = math.ceil(2000 / lam) + 4
+        return f'{m[1]}data-lam="{lam}" d="M {-lam} {y - 790}' + "".join(f" q {lam/4} {-amp} {lam/2} 0 q {lam/4} {amp} {lam/2} 0" for _ in range(n)) + f" V 1500 H {-lam} Z\""
+    H = re.sub(r'(<path id="o\d" class="ombak" )data-lam="(\d+)" d="M -\d+ (\d+) q [\d.]+ -(\d+)[^"]*"', ombak, H)
+    H = re.sub(r'(<rect class="kl" x=")(\d+)(" y=")(\d+)', lambda m: m[1] + str(int(m[2]) + 800) + m[3] + str(int(m[4]) - 790), H)
+    H = re.sub(r'(<circle class="db" cx=")(\d+)(" cy=")(\d+)', lambda m: m[1] + str(int(m[2]) * 16 // 9) + m[3] + str(int(m[4]) - 700), H)
+    g('"#kapal",{x:170,y:1728},{x:850,', '"#kapal",{x:180,y:956,scale:.5},{x:1700,scale:.5,')
+    # panggung kiri
+    g('tl.to("#wadah",{scale:.68,y:-66,duration:.95,ease:"power3.inOut"},D.t1-.25);', 'tl.to("#wadah",{scale:.94,duration:.95,ease:"power3.inOut"},D.t1-.25);')
+    g('tl.to("#wadah",{x:0,y:-50,scale:.78,duration:1.1,ease:"power3.inOut"},p-.3);', 'tl.to("#wadah",{scale:1.03,duration:1.1,ease:"power3.inOut"},p-.3);')
+    g("D.penuh.forEach(", "[].forEach(")
+    # judul per adegan, di bawah kitab
+    J = []
+    for a in A:
+        if a.get("judul") and J and J[-1][2] == a["judul"]: J[-1][1] = a["selesai"]
+        elif a.get("judul"): J.append([a["mulai"], a["selesai"], a["judul"]])
+    H = re.sub(r'<div id="j0" class="clip judul".*?</div></div>', "".join(f'<div id="j{i}" class="clip judul" data-start="{m:.3f}" data-duration="{z - m:.3f}" data-track-index="2"><div class="jt">{E(s)}</div></div>' for i, (m, z, s) in enumerate(J)), H, flags=re.S)
+    g("</style>", """#kepala{top:44px}#wadah{left:50px;top:200px}.judul{left:50px;right:auto;width:900px;top:712px;font-size:48px}
+.kartu,.penuh:not(svg){left:990px;right:70px;top:120px;bottom:200px;height:fit-content;margin:auto 0;padding:32px 46px 38px}.hook{left:990px;right:70px;top:290px;height:460px;font-size:74px;text-align:left}
+.tutup{left:990px;right:70px;top:200px}.tumpuk{font-size:42px!important}.penuh .tumpuk{min-height:120px}.df.dua{grid-template-rows:repeat(3,auto)}.df.dua:has(.br:nth-child(7)){grid-template-rows:repeat(4,auto)}.br{font-size:34px}.br small{font-size:28px;font-weight:400;color:#7A5A3A}
+.sumber{font-size:28px}</style>""")
+    return H
 
 GERAK = r'''
 const T=D.T, tl=gsap.timeline({paused:true,defaults:{ease:"sine.inOut"}}), q=s=>gsap.utils.toArray(s), rnd=(()=>{let s=11;return()=>(s=(s*16807)%2147483647)/2147483647})();
