@@ -1,6 +1,6 @@
 {
  "sumber": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
- "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs). File terjemah: segmen pertama = 'Allah berfirman, yang artinya:', lalu satu segmen per potongan arti (terjemah Kemenag).",
+ "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs). File terjemah: segmen pertama = 'Allah berfirman, yang artinya:', lalu satu segmen per potongan arti (terjemah Kemenag). 27 Des 2026: kalimat pembuka part 2 diganti ('Lalu, apa jawaban untuk mereka yang mengajak Nabi ﷺ? Allah menurunkan ayat ini.').",
  "part-1.mp3": [
   [
    0.0,
@@ -34,19 +34,19 @@
  "part-2-narasi.mp3": [
   [
    0.4,
-   2.88
+   6.752
   ],
   [
-   4.44,
-   11.04
+   8.312,
+   14.912
   ],
   [
-   12.0,
-   17.68
+   15.872,
+   21.552
   ],
   [
-   18.697,
-   21.88
+   22.569,
+   25.732
   ]
  ],
  "part-2-terjemah.mp3": [

@@ -72,89 +72,176 @@
      "mulai": 0.0,
      "selesai": 9.54,
      "isi": "\"Ikutlah agama kami, niscaya kamu *mendapat petunjuk*.\" Ajakan ini pernah disampaikan kepada Nabi ﷺ.",
-     "lama_ucap": 8.49
+     "lama_ucap": 8.49,
+     "kata": [
+      0.1,
+      0.44,
+      0.76,
+      1.69,
+      2.62,
+      2.84,
+      3.22,
+      4.32,
+      4.7,
+      4.96,
+      5.3,
+      5.96,
+      6.24,
+      6.54
+     ]
     },
     {
      "mulai": 9.54,
      "selesai": 14.18,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 135*.",
-     "lama_ucap": 3.44
+     "lama_ucap": 3.44,
+     "kata": [
+      0.1,
+      0.36,
+      0.74,
+      1.12,
+      1.86,
+      2.22
+     ]
     },
     {
      "mulai": 14.18,
      "selesai": 20.48,
      "isi": "Di Madinah, *seorang pemuka Yahudi* berkata kepada Nabi ﷺ:",
-     "lama_ucap": 5.1
+     "lama_ucap": 5.1,
+     "kata": [
+      0.1,
+      0.26,
+      1.16,
+      1.42,
+      1.8,
+      2.16,
+      2.72,
+      3.0,
+      3.3
+     ]
     },
     {
      "mulai": 20.48,
      "selesai": 29.47,
      "isi": "\"Petunjuk itu hanyalah apa yang *kami ikuti*. Maka ikutilah kami, wahai Muhammad, niscaya engkau mendapat petunjuk.\"",
-     "lama_ucap": 7.79
+     "lama_ucap": 7.79,
+     "kata": [
+      0.1,
+      0.48,
+      0.82,
+      1.3,
+      1.7,
+      1.88,
+      2.1,
+      3.08,
+      3.5,
+      4.2,
+      4.55,
+      4.9,
+      5.573,
+      6.247,
+      6.92,
+      7.26
+     ]
     },
     {
      "mulai": 29.47,
      "selesai": 33.8,
      "isi": "Dari kalangan *Nasrani*, ada pula yang berkata seperti itu.",
-     "lama_ucap": 3.2
+     "lama_ucap": 3.2,
+     "kata": [
+      0.1,
+      0.39,
+      0.65,
+      1.55,
+      1.79,
+      2.11,
+      2.27,
+      2.59,
+      2.81
+     ]
     },
     {
      "mulai": 33.8,
      "selesai": 41.66,
      "isi": "Masing-masing merasa agamanya *paling benar*, dan mengajak Nabi ﷺ untuk mengikutinya.",
-     "lama_ucap": 6.79
+     "lama_ucap": 6.79,
+     "kata": [
+      0.1,
+      0.88,
+      1.18,
+      1.74,
+      2.18,
+      2.94,
+      3.24,
+      3.66,
+      4.6,
+      5.54,
+      5.98
+     ]
     },
     {
      "mulai": 41.66,
      "selesai": 46.79,
      "isi": "Lalu, bagaimana Allah menjawabnya? Simak di *part 2*.",
-     "lama_ucap": 3.78
+     "lama_ucap": 3.78,
+     "kata": [
+      0.1,
+      0.86,
+      1.26,
+      1.48,
+      2.66,
+      3.1,
+      3.26,
+      3.42
+     ]
     }
    ]
   },
   {
    "nomor": 2,
-   "durasi": 47.28,
+   "durasi": 51.13,
    "rekaman": "narasi/asbab-2-135/part-2.mp3",
    "bacaan": {
-    "mulai": 7.64,
-    "selesai": 27.16,
+    "mulai": 11.51,
+    "selesai": 31.03,
     "kata": [
-     7.69,
-     9.01,
-     10.33,
-     11.65,
-     12.97,
-     14.29,
-     16.61,
-     17.81,
-     19.02,
-     20.22,
-     21.42,
-     23.49,
-     24.41,
-     25.33,
-     26.24
+     11.56,
+     12.88,
+     14.2,
+     15.52,
+     16.84,
+     18.16,
+     20.48,
+     21.69,
+     22.89,
+     24.09,
+     25.3,
+     27.36,
+     28.28,
+     29.2,
+     30.11
     ],
     "dari_kata": 0,
     "sampai_kata": 14,
-    "adegan_mulai": 3.66,
+    "adegan_mulai": 7.532,
     "terjemah": [
      [
-      4.09,
-      6.41
+      7.96,
+      10.28
      ],
      [
-      7.69,
-      15.61
+      11.56,
+      19.48
      ],
      [
-      16.61,
-      22.63
+      20.48,
+      26.5
      ],
      [
-      23.49,
-      27.16
+      27.36,
+      31.03
      ]
     ]
    },
@@ -164,29 +251,29 @@
      "latar": "lukis_ajakan_wahyu",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
-     "selesai": 3.66
+     "selesai": 7.532
     },
     {
      "jenis": "ayat",
      "latar": "lukis_jalan_lurus",
      "badge": "QS AL-BAQARAH : 135",
      "label_kartu": "QS AL-BAQARAH · AYAT 135",
-     "mulai": 3.66,
-     "selesai": 28.49
+     "mulai": 7.532,
+     "selesai": 32.36
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_ajakan_jawab",
      "badge": "JAWABAN",
-     "mulai": 28.49,
-     "selesai": 36.05
+     "mulai": 32.36,
+     "selesai": 39.92
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_jalan_lurus",
      "badge": "HANIF",
-     "mulai": 36.05,
-     "selesai": 42.75
+     "mulai": 39.92,
+     "selesai": 46.62
     },
     {
      "jenis": "bersambung",
@@ -194,58 +281,152 @@
      "badge": "ASBABUN NUZUL · PART 2",
      "judul": "PART 3",
      "isi": "Pelajaran untuk kita",
-     "mulai": 42.75,
-     "selesai": 47.28
+     "mulai": 46.62,
+     "selesai": 51.13
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 3.66,
-     "isi": "Maka, Allah menurunkan *ayat ini*.",
-     "lama_ucap": 2.48
+     "selesai": 7.532,
+     "isi": "Lalu, apa jawaban untuk mereka yang *mengajak* Nabi ﷺ? Allah menurunkan *ayat ini*.",
+     "lama_ucap": 6.35,
+     "kata": [
+      0.1,
+      1.02,
+      1.28,
+      1.7,
+      1.92,
+      2.14,
+      2.5,
+      2.86,
+      3.95,
+      5.04,
+      5.36,
+      6.12,
+      6.42
+     ]
     },
     {
-     "mulai": 3.99,
-     "selesai": 7.59,
+     "mulai": 7.86,
+     "selesai": 11.46,
      "isi": "Allah berfirman, yang artinya:",
-     "lama_ucap": 2.32
+     "lama_ucap": 2.32,
+     "kata": [
+      0.1,
+      0.4,
+      1.7,
+      1.78
+     ]
     },
     {
-     "mulai": 7.59,
-     "selesai": 16.51,
+     "mulai": 11.46,
+     "selesai": 20.38,
      "isi": "Dan mereka berkata: \"Hendaklah kamu menjadi penganut agama Yahudi atau Nasrani, niscaya kamu *mendapat petunjuk*\".",
-     "lama_ucap": 7.92
+     "lama_ucap": 7.92,
+     "kata": [
+      0.1,
+      0.16,
+      0.52,
+      1.36,
+      2.2,
+      2.54,
+      2.88,
+      3.38,
+      3.74,
+      4.26,
+      4.58,
+      5.44,
+      6.3,
+      6.82,
+      7.2
+     ]
     },
     {
-     "mulai": 16.51,
-     "selesai": 23.39,
+     "mulai": 20.38,
+     "selesai": 27.26,
      "isi": "Katakanlah: \"Tidak, melainkan (kami mengikuti) *agama Ibrahim* yang *lurus*.",
-     "lama_ucap": 6.02
+     "lama_ucap": 6.02,
+     "kata": [
+      0.1,
+      1.22,
+      2.03,
+      2.84,
+      3.34,
+      4.0,
+      4.68,
+      5.1,
+      5.4
+     ]
     },
     {
-     "mulai": 23.39,
-     "selesai": 27.76,
+     "mulai": 27.26,
+     "selesai": 31.63,
      "isi": "Dan bukanlah dia (Ibrahim) dari golongan *orang musyrik*\".",
-     "lama_ucap": 3.67
+     "lama_ucap": 3.67,
+     "kata": [
+      0.1,
+      0.16,
+      0.6,
+      1.34,
+      1.66,
+      2.38,
+      2.86,
+      3.16
+     ]
     },
     {
-     "mulai": 28.49,
-     "selesai": 36.05,
+     "mulai": 32.36,
+     "selesai": 39.92,
      "isi": "Allah memerintahkan Nabi ﷺ menjawab: kami mengikuti *agama Ibrahim* yang lurus.",
-     "lama_ucap": 6.6
+     "lama_ucap": 6.6,
+     "kata": [
+      0.1,
+      0.57,
+      1.04,
+      1.97,
+      2.9,
+      3.96,
+      4.3,
+      4.78,
+      5.18,
+      5.62,
+      6.02
+     ]
     },
     {
-     "mulai": 36.05,
-     "selesai": 42.75,
+     "mulai": 39.92,
+     "selesai": 46.62,
      "isi": "Lurus, atau *hanif*: condong kepada kebenaran, dan *tidak menyekutukan* Allah.",
-     "lama_ucap": 5.68
+     "lama_ucap": 5.68,
+     "kata": [
+      0.1,
+      0.68,
+      1.12,
+      2.2,
+      2.74,
+      3.02,
+      3.96,
+      4.16,
+      4.56,
+      5.2
+     ]
     },
     {
-     "mulai": 42.75,
-     "selesai": 47.28,
+     "mulai": 46.62,
+     "selesai": 51.13,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
-     "lama_ucap": 3.18
+     "lama_ucap": 3.16,
+     "kata": [
+      0.1,
+      0.44,
+      0.78,
+      0.94,
+      1.62,
+      2.3,
+      2.44,
+      2.68
+     ]
     }
    ]
   },
@@ -295,49 +476,154 @@
      "mulai": 0.0,
      "selesai": 4.85,
      "isi": "Agama Nabi Ibrahim: *lurus*, dan *bersih dari syirik*.",
-     "lama_ucap": 4.08
+     "lama_ucap": 4.08,
+     "kata": [
+      0.1,
+      0.42,
+      0.72,
+      1.62,
+      2.28,
+      2.66,
+      3.22,
+      3.44
+     ]
     },
     {
      "mulai": 4.85,
      "selesai": 15.89,
      "isi": "Ingat kisahnya: Nabi ﷺ diajak mengikuti agama mereka, dan Allah mengajarkan jawabannya: *agama Ibrahim yang lurus*.",
-     "lama_ucap": 10.06
+     "lama_ucap": 10.06,
+     "kata": [
+      0.1,
+      0.47,
+      1.51,
+      2.48,
+      3.45,
+      4.01,
+      4.43,
+      4.75,
+      5.11,
+      5.89,
+      6.31,
+      6.91,
+      8.07,
+      8.51,
+      9.01,
+      9.55
+     ]
     },
     {
      "mulai": 15.89,
      "selesai": 22.22,
      "isi": "*Pertama*: Islam melanjutkan agama Nabi Ibrahim, yaitu *mengesakan Allah*.",
-     "lama_ucap": 5.35
+     "lama_ucap": 5.35,
+     "kata": [
+      0.1,
+      1.17,
+      1.51,
+      2.13,
+      2.51,
+      2.77,
+      3.61,
+      4.23,
+      4.83
+     ]
     },
     {
      "mulai": 22.22,
      "selesai": 29.96,
      "isi": "*Kedua*: saat diajak meninggalkan keyakinan, jawablah dengan *tenang* dan *jelas*, seperti yang Allah ajarkan.",
-     "lama_ucap": 6.76
+     "lama_ucap": 6.76,
+     "kata": [
+      0.1,
+      1.4,
+      1.4,
+      1.82,
+      2.34,
+      3.4,
+      3.86,
+      4.08,
+      4.52,
+      4.68,
+      5.42,
+      5.66,
+      6.02,
+      6.22
+     ]
     },
     {
      "mulai": 29.96,
      "selesai": 36.57,
      "isi": "*Ketiga*: jauhi syirik, sebab Nabi Ibrahim *bukan* dari golongan orang musyrik.",
-     "lama_ucap": 5.63
+     "lama_ucap": 5.63,
+     "kata": [
+      0.1,
+      1.26,
+      1.72,
+      2.4,
+      2.92,
+      3.36,
+      3.7,
+      4.16,
+      4.48,
+      4.88,
+      5.18
+     ]
     },
     {
      "mulai": 36.57,
      "selesai": 43.67,
      "isi": "Kisah ini diriwayatkan dari *Ibnu Abbas*, dan disebutkan *Al-Wahidi* dalam kitab *Asbabun Nuzul*.",
-     "lama_ucap": 6.12
+     "lama_ucap": 6.12,
+     "kata": [
+      0.1,
+      0.45,
+      0.65,
+      1.41,
+      1.67,
+      1.93,
+      2.53,
+      2.95,
+      3.55,
+      4.21,
+      4.59,
+      5.07,
+      5.73
+     ]
     },
     {
      "mulai": 43.67,
      "selesai": 49.29,
      "isi": "Semoga Allah meneguhkan kita di atas *tauhid*. Tulis *aamiin* di kolom komentar.",
-     "lama_ucap": 4.77
+     "lama_ucap": 4.77,
+     "kata": [
+      0.1,
+      0.51,
+      0.98,
+      1.45,
+      1.83,
+      2.05,
+      2.59,
+      3.13,
+      3.5,
+      3.87,
+      4.03,
+      4.23
+     ]
     },
     {
      "mulai": 49.29,
      "selesai": 54.55,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 2.91
+     "lama_ucap": 2.91,
+     "kata": [
+      0.1,
+      0.43,
+      1.13,
+      1.33,
+      1.95,
+      2.33
+     ]
     }
    ]
   }

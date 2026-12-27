@@ -1338,7 +1338,9 @@ const AdeganAjakanYahudi: React.FC<{durasi: number; redup?: boolean; wahyu?: boo
           background: 'linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(255,236,190,.45) 35%, rgba(255,250,232,.8) 50%, rgba(255,236,190,.45) 65%, rgba(0,0,0,0) 100%)'}} />
       ) : null}
       <HadirNabi x={320} tanah={1215} jejak={wahyu || jawab ? undefined : 'kanan'} kuat={pov ? 0.55 : 1} />
-      {wahyu ? null : <TokohUrutan urutan={[{g: {l: DEBAT, i: 5}, mulai: 0}]} x={680} y={1225} skala={0.5} jangkar="tengah" bicara={!jawab} />}
+      <TokohUrutan
+        urutan={jawab ? [{g: {l: DEBAT, i: 5}, mulai: 0}] : wahyu ? [{g: {l: DEBAT, i: 6}, mulai: 0}, {g: {l: DEBAT, i: 5}, mulai: Math.round(durasi * 0.15)}] : [{g: {l: DEBAT, i: 6}, mulai: 0}]}
+        x={680} y={1225} skala={0.5} jangkar="tengah" bicara={!jawab && !wahyu} lembut pudar={26} />
       <Butiran jumlah={20} atas={600} bawah={1250} warna="#FFEBC0" />
       {pov ? <CahayaDepan sisi="kiri" /> : null}
     </Panggung>
@@ -1350,7 +1352,7 @@ const AdeganAjakanYahudi: React.FC<{durasi: number; redup?: boolean; wahyu?: boo
 const AdeganAjakanLebar: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
   <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.05]} titik="50% 60%" geser={[-8, 8]}>
     <HadirNabi x={330} tanah={1130} bentuk={{l: BISIK, i: 4, t: 290}} tinggiP={400} lebarP={175} lingkup={0.55} hadap="kanan" />
-    <TokohUrutan urutan={[{g: {l: DEBAT, i: 5}, mulai: 0}]} x={540} y={1130} skala={0.28} jangkar="tengah" bicara />
+    <TokohUrutan urutan={[{g: {l: DEBAT, i: 6}, mulai: 0}]} x={540} y={1130} skala={0.28} jangkar="tengah" bicara />
     <TokohUrutan urutan={[{g: {l: NAJRAN, i: 0}, mulai: 0}]} x={690} y={1128} skala={0.28} jangkar="tengah" tunda={15} />
     <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={815} y={1120} skala={0.26} jangkar="tengah" tunda={31} />
   </Panggung>
