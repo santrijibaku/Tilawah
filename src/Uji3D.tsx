@@ -106,7 +106,7 @@ const angDiff = (a: number, b: number) => ((((a - b + Math.PI) % (2 * Math.PI)) 
 const hd = (x: number, z: number, r: number, tx: number, tz: number) => Math.max(-1.1, Math.min(1.1, angDiff(Math.atan2(tx - x, tz - z), r)));
 export const eS = (tg: number, a: number, b: number) => ease(sm(tg, a, b));
 
-export const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number; kisah?: boolean; lapang?: boolean; children?: React.ReactNode}> = ({tg, jamaah = true, bayangLebar = 14, kisah = true, lapang = false, children}) => {
+export const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: number; kisah?: boolean; lapang?: boolean; palem?: boolean; children?: React.ReactNode}> = ({tg, jamaah = true, bayangLebar = 14, kisah = true, lapang = false, palem = true, children}) => {
   const f = tg;
   // ---- Yazid (ayah): datang, menyerahkan kantong, pulang
   const gA = gerak(tg, -12, jY1.len, 0.047);
@@ -240,11 +240,14 @@ export const DuniaLuar: React.FC<{tg: number; jamaah?: boolean; bayangLebar?: nu
       <group position={[-6.7, 0, -1]}>
         <Rumah3D />
       </group>
+      {/* palem bisa disembunyikan untuk gambar isometris dari atas (daunnya menutupi jalan) */}
+      {palem && <>
       <Palem3D p={[-3.8, 0, -4.5]} f={f} seed={1} s={1.05} />
       <Palem3D p={[5.2, 0, -3.5]} f={f} seed={2} s={1.2} />
       <Palem3D p={[4.5, 0, 4.5]} f={f} seed={3} s={1.1} />
       <Palem3D p={[-4.5, 0, 5.2]} f={f} seed={4} s={0.95} />
       <Palem3D p={[10, 0, -9]} f={f} seed={5} s={1.2} />
+      </>}
       <Lentera3D p={[-2.6, 0, -2.6]} f={f} />
       <Lentera3D p={[3.4, 0, -5.2]} f={f} />
       {!lapang && <AirMancur3D p={[2.4, 0, -6.4]} f={f} />}

@@ -5,7 +5,7 @@ import {Pendar} from './Detail3D';
 import {Rasul3D, SosokNur3D} from './Objek3D';
 import {usePramuatPH} from './PolyHaven';
 import {HadistShorts} from './HadistShorts';
-import {Manusia, V3, ease, mix, mixV, sm} from './Dunia3D';
+import {Manusia, Rumah3D, V3, ease, mix, mixV, sm} from './Dunia3D';
 import {DuniaLuar, Kanvas, SapuL, STEP, buatJalur, gerak, lw} from './Uji3D';
 import {CahayaMasjid, MasjidDalam3D, SHAF_Z} from './MasjidDalam3D';
 import {PohonGurun3D} from './Pohon3D';
@@ -18,6 +18,15 @@ import {PohonGurun3D} from './Pohon3D';
 export const DURASI_3D_45 = 1896; // 63.2 detik
 
 type Kam = {a: V3; b: V3; la: V3; lb: V3; fov?: number};
+// kamera isometris: sudut tetap (dari arah masjid, kanan-atas, 55 derajat ke bawah), pintu rumah terlihat, jalan tegak di layar
+const ISO: V3 = [0.36, 0.82, -0.45];
+const iso = (la: V3, jauh: number): V3 => [la[0] + ISO[0] * jauh, la[1] + ISO[1] * jauh, la[2] + ISO[2] * jauh];
+// arah dari rumah ke masjid (penutup): sedikit lebih rendah supaya muka masjid terlihat
+const ISO_BALIK: V3 = [0.3, 0.62, 0.72];
+const kamIso = (la: V3, lb: V3, ja: number, jb: number, balik = false): Kam => {
+  const f = (l: V3, j: number): V3 => (balik ? [l[0] + ISO_BALIK[0] * j, l[1] + ISO_BALIK[1] * j, l[2] + ISO_BALIK[2] * j] : iso(l, j));
+  return {a: f(la, ja), b: f(lb, jb), la, lb, fov: 18};
+};
 const kamera = (k: Kam, f: number, lama: number): {pos: V3; look: V3; fov: number} => {
   const t = ease(sm(f, 0, lama));
   return {pos: mixV(k.a, k.b, t), look: mixV(k.la, k.lb, t), fov: k.fov ?? 34};
@@ -38,10 +47,10 @@ const Pejalan: React.FC<{g: number; t0: number; tunduk?: number}> = ({g, t0, tun
 };
 
 // jejak langkah: tiap STEP satu telapak (kiri-kanan bergantian) di belakang tokoh
-const jejak = (d: number) => {
+const jejak = (d: number, semua = false) => {
   const out: {x: number; z: number; rot: number; k: number; umur: number}[] = [];
   const n = Math.floor(d / STEP);
-  for (let k = Math.max(0, n - 9); k <= n; k++) {
+  for (let k = semua ? 0 : Math.max(0, n - 9); k <= n; k++) {
     const dd = k * STEP;
     const p = JALAN.at(dd);
     const s = k % 2 ? 1 : -1;
@@ -51,10 +60,11 @@ const jejak = (d: number) => {
 };
 
 // telapak bercahaya emas di tanah, memudar pelan
-const JejakEmas: React.FC<{d: number}> = ({d}) => (
+// semua: seluruh jejak dari rumah tetap menyala redup (dipakai gambar isometris)
+const JejakEmas: React.FC<{d: number; semua?: boolean}> = ({d, semua}) => (
   <>
-    {jejak(d).map((j) => {
-      const a = Math.max(0, 1 - j.umur / 140) * sm(j.umur, 0, 6);
+    {jejak(d, semua).map((j) => {
+      const a = (semua ? Math.max(0.55, 1 - j.umur / 140) : Math.max(0, 1 - j.umur / 140)) * sm(j.umur, 0, 6);
       if (a <= 0) return null;
       return (
         <group key={j.k} position={[j.x, 0.012, j.z]} rotation={[0, j.rot, 0]}>
@@ -110,13 +120,17 @@ const NodaLenyap: React.FC<{d: number; x: number; z: number}> = ({d, x, z}) => (
   </>
 );
 
-const Luar: React.FC<{g: number; jamaah?: boolean; children: React.ReactNode}> = ({g, jamaah = false, children}) => (
-  <DuniaLuar tg={g} kisah={false} jamaah={jamaah} lapang={false}>
+const Luar: React.FC<{g: number; jamaah?: boolean; palem?: boolean; children: React.ReactNode}> = ({g, jamaah = false, palem = true, children}) => (
+  <DuniaLuar tg={g} kisah={false} jamaah={jamaah} lapang={false} palem={palem}>
     {/* pohon dan semak gurun di awal jalan (latar saat kamera melihat ke belakang tokoh) */}
     <PohonGurun3D p={[3.8, 0, 9.4]} f={g} jenis="akasia" seed={1} />
-    <PohonGurun3D p={[-1.9, 0, 10.2]} f={g} jenis="bidara" seed={2} rotY={1.2} />
-    <PohonGurun3D p={[-1.3, 0, 6.4]} f={g} jenis="semak" seed={3} />
-    <PohonGurun3D p={[2.1, 0, 2.6]} f={g} jenis="semak" seed={4} rotY={2} />
+    <PohonGurun3D p={[-4.9, 0, 9.6]} f={g} jenis="bidara" seed={2} rotY={1.2} />
+    <PohonGurun3D p={[-2.7, 0, 5.4]} f={g} jenis="semak" seed={3} />
+    {/* rumah tokoh di awal jalan, pintu menghadap masjid */}
+    <group position={[2.3, 0, 6.9]} rotation={[0, Math.PI, 0]}>
+      <Rumah3D />
+    </group>
+    <PohonGurun3D p={[-2.2, 0, 1.2]} f={g} jenis="semak" seed={4} rotY={2} />
     <PohonGurun3D p={[-0.8, 0, 13]} f={g} jenis="akasia" seed={5} s={1.2} />
     {children}
   </DuniaLuar>
@@ -277,8 +291,9 @@ const Udara: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, mulai}
   const c = kamera(k, f, lama);
   return (
     <Kanvas pos={c.pos} look={c.look} fov={c.fov} blur={1}>
-      <Luar g={g} jamaah>
-        <Pejalan g={g} t0={-200} />
+      <Luar g={g} jamaah palem={false}>
+        <Pejalan g={g} t0={0} />
+        <JejakEmas d={posisi(g, 0).d} semua />
       </Luar>
     </Kanvas>
   );
@@ -298,7 +313,7 @@ const SHOT: Shot[] = [
   // 17,4–21,1: lalu ke masjid, hanya untuk shalat (dari belakang, masjid di depan)
   {dari: 522, sampai: 633, isi: (l) => <Langkah lama={l} t0={-40} mulai={0} belakang />},
   // 21,1–29,2: bacaan Arab — gambar udara
-  {dari: 633, sampai: 876, isi: (l) => <Udara lama={l} mulai={0} k={{a: [14, 13, 8], b: [12.5, 12, 6.5], la: [-1, 0.6, -6], lb: [-1.5, 0.8, -7]}} />},
+  {dari: 633, sampai: 876, isi: (l) => <Udara lama={l} mulai={0} k={kamIso([0.9, 0.3, 7.6], [0.6, 0.3, 0.6], 24, 25)} />},
   // 29,2–34,8: tiap langkah diangkat satu derajat
   {dari: 876, sampai: 1043, isi: (l) => <Langkah lama={l} t0={-60} mulai={0} cincin />},
   // 34,8–37,8: dan dihapus satu kesalahan
@@ -314,7 +329,7 @@ const SHOT: Shot[] = [
   // 54,2–57,3: malaikat mendoakan yang menunggu
   {dari: 1627, sampai: 1719, isi: (l) => <Dalam lama={l} mulai={300} shaf={[1]} sendiri malaikat={1} k={{a: [3.0, 2.2, -1.2], b: [2.6, 2.0, -1.8], la: [0, 0.8, -7.8], lb: [0, 0.8, -7.8]}} />},
   // 57,3–63,2: penutup — gambar udara menjauh
-  {dari: 1719, sampai: DURASI_3D_45, isi: (l) => <Udara lama={l} mulai={250} k={{a: [9, 8, 4], b: [15, 14, 9], la: [-2, 1.2, -9], lb: [-2, 1.2, -9]}} />},
+  {dari: 1719, sampai: DURASI_3D_45, isi: (l) => <Udara lama={l} mulai={440} k={kamIso([0.8, 1.4, -9.5], [1.2, 1.9, -11.8], 30, 38, true)} />},
 ];
 
 const AWAL = 8;
