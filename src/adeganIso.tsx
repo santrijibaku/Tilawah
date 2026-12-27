@@ -1521,7 +1521,6 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
       return <Kota durasi={durasi} kam={[[0, 0, 0, 1.9, 0.25], [1, 0, 0, 2.2, 0.3]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520, lantai: '#D9C890'}}
         benda={[{x: -250, y: -230, w: 200, d: 160, h: 125, warna: '#C9A271', atapHijau: true, pintu: -150, jendela: true}]} pohonD={[[220, -190], [-270, 170], [250, 150]]}
         figur={[{x: -110, y: -10, warna: '#3F6A6A', tinggi: 370, gaya: 'sorban', gerak: 'tegur'}, {x: 120, y: 60, warna: '#3A3030', kain: '#5A4A40', balik: true, menunduk: true}]}
-        cahayaDoa={[[120, 60]]}
         label={[{x: -110, y: -10, z: 60, isi: 'ORANG ALIM', mulai: 6, tinggi: 180}, {x: -110, y: -10, z: 60, isi: '"ADA TAUBAT!"', jenis: 'naik', mulai: fr(0.4), tinggi: 280}]} />;
 
     /* ===== kitab 21: Ka'b bin Malik ===== */
@@ -1582,7 +1581,6 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
       return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.1, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}}
         benda={[{x: -250, y: -230, w: 210, d: 160, h: 120, warna: '#C9A271', pintu: -150, jendela: true}]} pohonD={[[220, -190], [-260, 170]]}
         figur={[{x: -80, y: 0, warna: '#3F6A6A', gaya: 'sorban', tinggi: 360, gerak: 'tegur'}, {x: 110, y: 70, warna: '#5A4A5A', gaya: 'kerudung', tinggi: 310, balik: true, menunduk: true}]}
-        cahayaDoa={[[110, 70]]}
         label={[{x: -80, y: 0, z: 60, isi: 'WALINYA', mulai: 6, tinggi: 170}, {x: 110, y: 70, z: 40, isi: 'PERLAKUKAN DENGAN BAIK', jenis: 'naik', mulai: fr(0.35), tinggi: 250}]} />;
     case 'iso_wanita_sunyi':
       return <Kota durasi={durasi} waktu="merah" kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 1.6, 0.3]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}}
