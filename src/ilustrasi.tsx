@@ -841,8 +841,8 @@ export const Lilin: React.FC<{x: number; y: number; padamMulai?: number}> = ({x,
 
 // Tokoh duduk bersila (tanpa wajah), bisa menunduk
 // Tokoh duduk bersila (lutut terbuka, betis menyilang, telapak kaki terlihat), tanpa wajah.
-export const TokohDuduk: React.FC<{x: number; y?: number; warna: string; kainKepala?: string; skala?: number; menunduk?: boolean; balik?: boolean; gaya?: GayaTokoh; jenggot?: boolean}> = ({
-  x, y = HORIZON + 170, warna, kainKepala = '#F2EEE6', skala = 1, menunduk, balik, gaya = 'peci', jenggot,
+export const TokohDuduk: React.FC<{x: number; y?: number; warna: string; kainKepala?: string; skala?: number; menunduk?: boolean; balik?: boolean; gaya?: GayaTokoh; jenggot?: boolean; warnaJenggot?: string}> = ({
+  x, y = HORIZON + 170, warna, kainKepala = '#F2EEE6', skala = 1, menunduk, balik, gaya = 'peci', jenggot, warnaJenggot = '#9A9A9A',
 }) => {
   const f = useCurrentFrame();
   const napas = Math.sin(f / 22 + x) * 2;
@@ -870,7 +870,7 @@ export const TokohDuduk: React.FC<{x: number; y?: number; warna: string; kainKep
         <circle cx={88} cy={-50} r={12} fill={TANGAN} />
         <rect x={-11} y={-212} width={22} height={20} fill={TANGAN} />
         <g transform={`translate(0 28) scale(0.9) rotate(${tunduk} 0 -262) translate(${tunduk * 0.6} 0)`}>
-          <KepalaRinci gaya={gaya} kain={kainKepala} jenggot={jenggot ? '#9A9A9A' : undefined} />
+          <KepalaRinci gaya={gaya} kain={kainKepala} jenggot={jenggot ? warnaJenggot : undefined} />
         </g>
       </g>
     </g>

@@ -8,10 +8,10 @@ import {
 } from './ilustrasi';
 import {Gerak2DCtx, gerak2D, latarNiat} from './adeganNiat';
 import {latarTaubat} from './adeganTaubat';
-import {latarIso, PETA_ISO_45} from './adeganIso';
+import {latarIso, petaIso} from './adeganIso';
 
 // mode uji isometrik: latar lama diganti adegan isometrik
-const IsoCtx = React.createContext(false);
+const IsoCtx = React.createContext<Record<string, string> | undefined>(undefined);
 
 loadFonts();
 
@@ -1092,7 +1092,7 @@ const Latar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({lat
 
 const LatarDasar: React.FC<{latar?: string; durasi: number; redup?: boolean}> = ({latar, durasi, redup}) => {
   const iso = React.useContext(IsoCtx);
-  const namaIso = latar?.startsWith('iso_') ? latar : iso && latar ? PETA_ISO_45[latar] : undefined;
+  const namaIso = latar?.startsWith('iso_') ? latar : iso && latar ? iso[latar] : undefined;
   if (namaIso) {
     const el = latarIso(namaIso, durasi);
     if (el) return <AbsoluteFill>{el}{redup && <AbsoluteFill style={{background: '#1A140F', opacity: 0.35}} />}</AbsoluteFill>;
@@ -1593,7 +1593,7 @@ const IsiAdegan: React.FC<{a: Adegan; h: Hadist}> = ({a, h}) => {
 /* ---------- Komposisi utama ---------- */
 
 export const HadistShorts: React.FC<HadistProps> = ({index, iso}) => (
-  <IsoCtx.Provider value={!!iso}>
+  <IsoCtx.Provider value={iso ? petaIso(index) : undefined}>
     <HadistShortsIsi index={index} />
   </IsoCtx.Provider>
 );
