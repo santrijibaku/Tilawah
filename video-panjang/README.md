@@ -21,3 +21,7 @@ Penjelasan Indonesia disusun sendiri dari kitab; terjemahan Abu Razin tidak dipa
 ## Ketentuan naskah (pemilik, 27 Des 2026)
 
 Naskah syarah boleh langsung direkam selama isinya sesuai kitab Kasyifatus Saja dan setiap bagian mencantumkan rujukan halamannya. Yang tidak ada di kitab atau diragukan tetap ditanyakan dulu.
+
+## Tema (pemilik, 27 Des 2026)
+
+Video syarah memakai hijau sage dengan kitab di atas rehal dan lentera (`src/LatarSyarah.tsx`, `dunia()` di `scripts/buat_reel_hf.py`). Video Safinatun Najah tetap biru dengan perahu.
