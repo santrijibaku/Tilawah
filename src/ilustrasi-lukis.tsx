@@ -1326,13 +1326,19 @@ const AdeganUsulUmar: React.FC<{durasi: number; redup?: boolean; wahyu?: boolean
 /* ---------- Adegan kisah QS Al-Baqarah 135 ---------- */
 
 // Seorang pemuka Yahudi (tanpa nama, wajah gelap, tanpa simbol agama) berbicara di hadapan Nabi ﷺ (cahaya)
-const AdeganAjakanYahudi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+// wahyu: di tempat yang sama, sinar turun kepada Nabi ﷺ (tanpa tokoh lain); jawab: Nabi ﷺ menjawab, pemuka itu diam mendengar
+const AdeganAjakanYahudi: React.FC<{durasi: number; redup?: boolean; wahyu?: boolean; jawab?: boolean}> = ({durasi, redup, wahyu, jawab}) => {
   const f = useCurrentFrame();
-  const pov = durasi > 120 && f >= Math.round(durasi * 0.55);
+  const pov = !wahyu && !jawab && durasi > 120 && f >= Math.round(durasi * 0.55);
+  const turun = wahyu ? interpolate(f, [Math.round(durasi * 0.15), Math.round(durasi * 0.15) + 40], [0, 1], {...klem, easing: Easing.out(Easing.cubic)}) : 0;
   return (
-    <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={pov ? [1.4, 1.46] : [1.0, 1.07]} titik={pov ? '64% 64%' : '50% 62%'} geser={pov ? [0, 0] : [-10, 10]}>
-      <HadirNabi x={320} tanah={1215} jejak="kanan" kuat={pov ? 0.55 : 1} />
-      <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={680} y={1225} skala={0.5} jangkar="tengah" bicara />
+    <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={pov ? [1.4, 1.46] : wahyu ? [1.04, 1.1] : [1.0, 1.07]} titik={pov ? '64% 64%' : '50% 62%'} geser={pov || wahyu ? [0, 0] : [-10, 10]}>
+      {wahyu ? (
+        <div style={{position: 'absolute', left: 320 - 90, top: -200, width: 180, height: (1215 + 200) * turun, mixBlendMode: 'screen', filter: 'blur(10px)',
+          background: 'linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(255,236,190,.45) 35%, rgba(255,250,232,.8) 50%, rgba(255,236,190,.45) 65%, rgba(0,0,0,0) 100%)'}} />
+      ) : null}
+      <HadirNabi x={320} tanah={1215} jejak={wahyu || jawab ? undefined : 'kanan'} kuat={pov ? 0.55 : 1} />
+      {wahyu ? null : <TokohUrutan urutan={[{g: {l: DEBAT, i: 0}, mulai: 0}]} x={680} y={1225} skala={0.5} jangkar="tengah" bicara={!jawab} />}
       <Butiran jumlah={20} atas={600} bawah={1250} warna="#FFEBC0" />
       {pov ? <CahayaDepan sisi="kiri" /> : null}
     </Panggung>
@@ -2324,6 +2330,10 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganAjakanYahudi durasi={durasi} redup={redup} />;
     case 'lukis_ajakan_nasrani':
       return <AdeganAjakanNasrani durasi={durasi} redup={redup} />;
+    case 'lukis_ajakan_wahyu':
+      return <AdeganAjakanYahudi durasi={durasi} redup={redup} wahyu />;
+    case 'lukis_ajakan_jawab':
+      return <AdeganAjakanYahudi durasi={durasi} redup={redup} jawab />;
     case 'lukis_jalan_lurus':
       return <AdeganJalanLurus durasi={durasi} redup={redup} />;
     case 'lukis_langit_ibrahim':
