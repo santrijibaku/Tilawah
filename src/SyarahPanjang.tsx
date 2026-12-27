@@ -336,3 +336,20 @@ export const SyarahPanjang: React.FC<{d: DataSyarah}> = ({d}) => {
     </AbsoluteFill>
   );
 };
+
+/* ---------- Sampul YouTube (1920x1080, dirender --scale=0.6667 = 1280x720) ---------- */
+
+const SAMPUL: Record<string, [string, string]> = {
+  'rukun-islam': ['Apa maksud', 'Rukun Islam?'], 'rukun-iman': ['Apa yang wajib diyakini?', 'Rukun Iman'], 'kalimat-tauhid': ['Makna', 'Laa ilaaha illallah'],
+};
+export const SampulSyarah: React.FC<{id: string}> = ({id}) => (
+  <AbsoluteFill style={{background: '#0B1029'}}>
+    <Latar />
+    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', color: KRIM, fontFamily: SERIF_FONT, fontWeight: 700, textAlign: 'center', paddingBottom: 90}}>
+      {id === 'rukun-islam' ? <Bangunan lebar={940} /> : id === 'rukun-iman' ? <Lingkar lebar={940} /> : <Tauhid lebar={1240} />}
+      <div style={{fontSize: 74, lineHeight: 1.2, marginTop: 26, textShadow: '0 6px 30px #000a'}}>{SAMPUL[id][0]}</div>
+      <div style={{fontSize: id === 'kalimat-tauhid' ? 142 : 168, lineHeight: 1.1, color: '#F8D27E', textShadow: '0 6px 30px #000a', whiteSpace: 'nowrap'}}>{SAMPUL[id][1]}</div>
+      <div style={{fontSize: 48, marginTop: 14}}>Penjelasan Syekh Nawawi al-Bantani</div>
+    </AbsoluteFill>
+  </AbsoluteFill>
+);

@@ -4,7 +4,7 @@ import {HadistShorts, hadistDefaults, hitungDurasi} from './HadistShorts';
 import {SafinahShorts, safinahDefaults, hitungDurasiSafinah} from './SafinahShorts';
 import {DURASI_SAFINAH_PANJANG, SafinahPanjang} from './SafinahPanjang';
 import {AirNawawi, DURASI_AIR_NAWAWI} from './AirNawawi';
-import {DataSyarah, SyarahPanjang} from './SyarahPanjang';
+import {DataSyarah, SampulSyarah, SyarahPanjang} from './SyarahPanjang';
 import reelIslam from './reel/rukun-islam.json';
 import reelIman from './reel/rukun-iman.json';
 import {DataReel, ReelSyarah, SampulReel} from './ReelSyarah';
@@ -57,5 +57,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SyarahRukunIslam" component={SyarahPanjang} defaultProps={{d: rukunIslam as unknown as DataSyarah}} durationInFrames={Math.round(rukunIslam.durasi * 30)} fps={30} width={1920} height={1080} />
     <Composition id="SyarahRukunIman" component={SyarahPanjang} defaultProps={{d: rukunIman as unknown as DataSyarah}} durationInFrames={Math.round(rukunIman.durasi * 30)} fps={30} width={1920} height={1080} />
     <Composition id="SyarahKalimatTauhid" component={SyarahPanjang} defaultProps={{d: kalimatTauhid as unknown as DataSyarah}} durationInFrames={Math.round(kalimatTauhid.durasi * 30)} fps={30} width={1920} height={1080} />
+    <Still id="SampulSyarah" component={SampulSyarah} defaultProps={{id: 'kalimat-tauhid'}} width={1920} height={1080} />
   </>
 );
