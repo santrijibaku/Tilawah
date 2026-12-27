@@ -285,10 +285,25 @@ const Masuk: React.FC<{lama: number}> = ({lama}) => {
 };
 
 /* 5. Gambar udara: kampung dan masjid, jamaah berdatangan */
-const Udara: React.FC<{k: Kam; lama: number; mulai: number}> = ({k, lama, mulai}) => {
+// turun: kamera mengikuti tokoh sambil turun pelan dari sudut isometris tinggi ke sejajar tokoh (rumah di belakangnya)
+const DIR_RENDAH: V3 = [0.22, 0.2, -0.95];
+const kameraTurun = (g: number, f: number, lama: number) => {
+  const t = ease(sm(f, 20, lama - 10));
+  const p = posisi(g, 0);
+  // arah: dari ISO ke rendah (dinormalkan), jarak memendek, lensa sedikit melebar (bingkai tokoh tetap)
+  const d = mixV(ISO, DIR_RENDAH, t);
+  const n = Math.hypot(d[0], d[1], d[2]);
+  const jauh = mix(24, 8.5, t);
+  // titik bidik: awal di depan pintu rumah, lalu menempel pada tokoh (dihaluskan)
+  const ikut = ease(sm(f, 0, 60));
+  // tokoh dijaga di bawah kartu teks (bagian tengah-bawah layar): bidik di atas/di depan tokoh
+  const bidik: V3 = [mix(0.9, p.x, ikut), mix(0.3, 2.05, t), mix(8.6, p.z + mix(2.6, 0.5, t), ikut)];
+  return {pos: [bidik[0] + (d[0] / n) * jauh, bidik[1] + (d[1] / n) * jauh, bidik[2] + (d[2] / n) * jauh] as V3, look: bidik, fov: mix(18, 30, t)};
+};
+const Udara: React.FC<{k: Kam; lama: number; mulai: number; turun?: boolean}> = ({k, lama, mulai, turun}) => {
   const f = useCurrentFrame();
   const g = f + mulai;
-  const c = kamera(k, f, lama);
+  const c = turun ? kameraTurun(g, f, lama) : kamera(k, f, lama);
   return (
     <Kanvas pos={c.pos} look={c.look} fov={c.fov} blur={1}>
       <Luar g={g} jamaah palem={false}>
@@ -313,7 +328,7 @@ const SHOT: Shot[] = [
   // 17,4–21,1: lalu ke masjid, hanya untuk shalat (dari belakang, masjid di depan)
   {dari: 522, sampai: 633, isi: (l) => <Langkah lama={l} t0={-40} mulai={0} belakang />},
   // 21,1–29,2: bacaan Arab — gambar udara
-  {dari: 633, sampai: 876, isi: (l) => <Udara lama={l} mulai={0} k={kamIso([0.9, 0.3, 7.6], [0.6, 0.3, 0.6], 24, 25)} />},
+  {dari: 633, sampai: 876, isi: (l) => <Udara lama={l} mulai={0} turun k={kamIso([0.9, 0.3, 7.6], [0.6, 0.3, 0.6], 24, 25)} />},
   // 29,2–34,8: tiap langkah diangkat satu derajat
   {dari: 876, sampai: 1043, isi: (l) => <Langkah lama={l} t0={-60} mulai={0} cincin />},
   // 34,8–37,8: dan dihapus satu kesalahan
