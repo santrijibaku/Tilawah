@@ -1346,6 +1346,15 @@ const AdeganAjakanYahudi: React.FC<{durasi: number; redup?: boolean; wahyu?: boo
 };
 
 // Dari kalangan Nasrani ada yang berkata serupa (tanpa nama, wajah gelap, tanpa salib/simbol)
+// Pembuka 2:135: masjid Madinah dari jauh, Nabi ﷺ (siluet) bersama orang-orang yang mengajak beliau
+const AdeganAjakanLebar: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.0, 1.05]} titik="50% 60%" geser={[-8, 8]}>
+    <HadirNabi x={330} tanah={1130} bentuk={{l: BISIK, i: 4, t: 290}} tinggiP={400} lebarP={175} lingkup={0.55} hadap="kanan" />
+    <TokohUrutan urutan={[{g: {l: DEBAT, i: 5}, mulai: 0}]} x={540} y={1130} skala={0.28} jangkar="tengah" bicara />
+    <TokohUrutan urutan={[{g: {l: NAJRAN, i: 0}, mulai: 0}]} x={690} y={1128} skala={0.28} jangkar="tengah" tunda={15} />
+    <TokohUrutan urutan={[{g: {l: NAJRAN, i: 1}, mulai: 0}]} x={815} y={1120} skala={0.26} jangkar="tengah" tunda={31} />
+  </Panggung>
+);
 const AdeganAjakanNasrani: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
   <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={[1.07, 1.02]} geser={[10, -10]}>
     <HadirNabi x={320} tanah={1215} jejak="kanan" />
@@ -2330,6 +2339,8 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganAjakanYahudi durasi={durasi} redup={redup} />;
     case 'lukis_ajakan_nasrani':
       return <AdeganAjakanNasrani durasi={durasi} redup={redup} />;
+    case 'lukis_ajakan_lebar':
+      return <AdeganAjakanLebar durasi={durasi} redup={redup} />;
     case 'lukis_ajakan_wahyu':
       return <AdeganAjakanYahudi durasi={durasi} redup={redup} wahyu />;
     case 'lukis_ajakan_jawab':

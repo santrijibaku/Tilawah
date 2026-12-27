@@ -51,7 +51,7 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_kampung_gang",
+          "latar": "lukis_ajakan_lebar",
           "badge": "ASBABUN NUZUL · PART 1"
         },
         {
@@ -147,6 +147,12 @@
           "dari": 0,
           "latar": "lukis_jalan_lurus",
           "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "lukis_ajakan_yahudi",
+          "badge": "INGAT KISAHNYA"
         },
         {
           "jenis": "pelajaran",
