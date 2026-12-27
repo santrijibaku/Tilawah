@@ -232,7 +232,7 @@ def lebar(H, A):
     H = re.sub(r'(<path id="o\d" class="ombak" )data-lam="(\d+)" d="M -\d+ (\d+) q [\d.]+ -(\d+)[^"]*"', ombak, H)
     H = re.sub(r'(<rect class="kl" x=")(\d+)(" y=")(\d+)', lambda m: m[1] + str(int(m[2]) + 800) + m[3] + str(int(m[4]) - 790), H)
     H = re.sub(r'(<circle class="db" cx=")(\d+)(" cy=")(\d+)', lambda m: m[1] + str(int(m[2]) * 16 // 9) + m[3] + str(int(m[4]) - 700), H)
-    g('"#kapal",{x:170,y:1728},{x:850,', '"#kapal",{x:180,y:956,scale:.5},{x:1700,scale:.5,')
+    g('"#kapal",{x:170,y:1728},{x:850,', '"#kapal",{x:180,y:930,scale:.55,svgOrigin:"0 0"},{x:1700,scale:.55,svgOrigin:"0 0",')
     # panggung kiri
     g('tl.to("#wadah",{scale:.68,y:-66,duration:.95,ease:"power3.inOut"},D.t1-.25);', 'tl.to("#wadah",{scale:.94,duration:.95,ease:"power3.inOut"},D.t1-.25);')
     g('tl.to("#wadah",{x:0,y:-50,scale:.78,duration:1.1,ease:"power3.inOut"},p-.3);', 'tl.to("#wadah",{scale:1.03,duration:1.1,ease:"power3.inOut"},p-.3);')
