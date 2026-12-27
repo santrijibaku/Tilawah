@@ -881,6 +881,50 @@ const AdeganRuangKitab: React.FC<{durasi: number; redup?: boolean}> = ({durasi, 
 /* ---------- Adegan kisah QS Al-Baqarah 97 ---------- */
 
 // Sekelompok ahli kitab datang bertanya kepada Nabi ﷺ (Nabi ﷺ hanya cahaya hangat di kiri)
+// 2:115: pasukan yang SAMA (pakaian krem, selendang cokelat) baru tiba dari perjalanan di pinggir Madinah,
+// lalu bertanya kepada Nabi ﷺ di depan masjid. Tanpa shot sudut pandang (siluet beliau selalu terlihat).
+const PASUKAN_TANYA = [
+  {g: {l: DEBAT, i: 3}, x: 600, y: 1215, s: 0.47},
+  {g: {l: DEBAT, i: 4}, x: 850, y: 1205, s: 0.45},
+];
+const AdeganPasukanTanya: React.FC<{durasi: number; redup?: boolean; diam?: boolean}> = ({durasi, redup, diam}) => {
+  const f = useCurrentFrame();
+  const tiba = diam ? 0 : Math.round(durasi * 0.38);
+  if (f < tiba) {
+    return (
+      <Panggung latar="pinggir-madinah" durasi={tiba} redup={redup} zoom={[1.0, 1.05]} titik="40% 65%" geser={[0, 0]}>
+        <Cahaya x={860} y={560} r={480} warna="#FFC978" kuat={0.35} />
+        <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={500} y={1190} skala={0.4} jangkar="tengah" cermin goyang={0.6} />
+        <TokohUrutan urutan={[{g: {l: DEBAT, i: 4}, mulai: 0}]} x={700} y={1215} skala={0.43} jangkar="tengah" cermin tunda={17} goyang={0.6} />
+        <TokohUrutan urutan={[{g: {l: BERBALIK, i: 1}, mulai: 0}]} x={885} y={1235} skala={0.45} jangkar="tengah" tunda={31} goyang={0.6} />
+        <Butiran jumlah={14} atas={650} bawah={1250} warna="#FFE0B0" />
+      </Panggung>
+    );
+  }
+  const g = f - tiba;
+  const d = durasi - tiba;
+  const turun = diam ? interpolate(g, [Math.round(d * 0.35), Math.round(d * 0.35) + 40], [0, 1], {...klem, easing: Easing.out(Easing.cubic)}) : 0;
+  return (
+    <Sequence from={tiba} layout="none">
+      <Panggung latar="masjid-luar" durasi={d} redup={redup} zoom={diam ? [1.06, 1.1] : [1.0, 1.06]} titik="45% 62%" geser={[0, 0]}>
+        {turun > 0 ? (
+          <div style={{
+            position: 'absolute', left: 320 - 130, top: -40, width: 260, height: (1215 + 40) * turun, mixBlendMode: 'screen',
+            background: 'linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(255,236,190,.45) 35%, rgba(255,250,232,.8) 50%, rgba(255,236,190,.45) 65%, rgba(0,0,0,0) 100%)',
+            filter: 'blur(12px)', opacity: 0.85,
+          }} />
+        ) : null}
+        <HadirNabi x={320} tanah={1215} jejak={diam ? undefined : 'kanan'} />
+        {PASUKAN_TANYA.map((t, k) => (
+          <TokohUrutan key={k} urutan={[{g: diam && k === 0 ? {l: BERBALIK, i: 0} : t.g, mulai: 0}]} x={t.x} y={t.y} skala={t.s} jangkar="tengah" cermin tunda={k * 19}
+            bicara={!diam && k === 0} hormatKe={diam ? 320 : undefined} />
+        ))}
+        <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
+      </Panggung>
+    </Sequence>
+  );
+};
+
 const AdeganTanyaNabi: React.FC<{durasi: number; redup?: boolean; sahabat?: boolean}> = ({durasi, redup, sahabat}) => {
   const f = useCurrentFrame();
   const potong = Math.round(durasi * 0.55);
@@ -975,8 +1019,8 @@ const AdeganPasukanMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi
     <ApiUnggun x={60} y={1100} />
     <Malam>
       <Pejalan l={JALAN} x0={-40} y={1225} skala={0.46} majuPerGambar={38} fase={0} />
-      <Pejalan l={JALAN} x0={-230} y={1205} skala={0.41} majuPerGambar={38} fase={3} warna={WARNA_PAKAIAN[1]} />
-      <Pejalan l={JALAN} x0={-400} y={1240} skala={0.48} majuPerGambar={38} fase={6} warna={WARNA_PAKAIAN[2]} />
+      <Pejalan l={JALAN} x0={-230} y={1205} skala={0.41} majuPerGambar={38} fase={3} />
+      <Pejalan l={JALAN} x0={-400} y={1240} skala={0.48} majuPerGambar={38} fase={6} />
     </Malam>
   </Panggung>
 );
@@ -986,9 +1030,10 @@ const AdeganGurunMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, 
   <Panggung latar="gurun-malam" durasi={durasi} redup={redup} zoom={[1.06, 1.0]}>
     <ApiUnggun x={60} y={1100} />
     <Malam kuat={0.45}>
-      <TokohUrutan urutan={[{g: {l: BISIK, i: 4}, mulai: 0}]} x={300} y={1215} skala={0.46} jangkar="tengah" goyang={0.8} />
-      <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={560} y={1200} skala={0.43} jangkar="tengah" tunda={19} goyang={0.8} />
-      <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={820} y={1220} skala={0.47} jangkar="tengah" cermin tunda={37} goyang={0.8} />
+      {/* pakaian SAMA dengan pasukan yang berjalan & shalat (konsistensi tokoh) */}
+      <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={300} y={1215} skala={0.46} jangkar="tengah" goyang={0.8} bicara />
+      <TokohUrutan urutan={[{g: {l: BERBALIK, i: 1}, mulai: 0}]} x={560} y={1200} skala={0.43} jangkar="tengah" tunda={19} goyang={0.8} />
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 3}, mulai: 0}]} x={820} y={1220} skala={0.47} jangkar="tengah" cermin tunda={37} goyang={0.8} />
     </Malam>
     <Butiran jumlah={10} atas={900} bawah={1300} warna="#8FA3C8" />
   </Panggung>
@@ -1031,24 +1076,12 @@ const AdeganShalatArah: React.FC<{durasi: number; redup?: boolean; arah: 1 | -1}
 
 // Pagi hari: garis-garis terlihat, ternyata bukan ke arah kiblat
 const AdeganGarisPagi: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
-  const f = useCurrentFrame();
-  const kiblat = interpolate(f, [durasi * 0.45, durasi * 0.45 + 40], [0, 1], klem);
   return (
     <Panggung latar="gurun-pagi" durasi={durasi} redup={redup} zoom={[1.08, 1.0]} titik="50% 70%">
       <GarisPasir x={520} y={1190} panjang={330} arah={-1} dari={0} lama={1} miring={0.01} terang />
       <GarisPasir x={560} y={1206} panjang={330} arah={1} dari={0} lama={1} miring={-0.01} terang />
-      {/* arah kiblat yang sebenarnya: jejak cahaya ke kejauhan */}
-      <svg width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0, opacity: kiblat}}>
-        <defs>
-          <linearGradient id="kiblat115" x1="0" y1="1" x2="0" y2="0">
-            <stop offset="0" stopColor="#FFF3CF" stopOpacity="0.55" />
-            <stop offset="1" stopColor="#FFE7A8" stopOpacity="0" />
-          </linearGradient>
-        </defs>
-        <path d="M 533 1198 L 547 1198 L 676 900 L 672 900 Z" fill="url(#kiblat115)" />
-      </svg>
-      <TokohUrutan urutan={[{g: {l: BISIK, i: 4}, mulai: 0}]} x={130} y={1235} skala={0.44} jangkar="tengah" />
-      <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={950} y={1235} skala={0.42} jangkar="tengah" tunda={23} />
+      <TokohUrutan urutan={[{g: {l: DEBAT, i: 4}, mulai: 0}]} x={215} y={1235} skala={0.44} jangkar="tengah" />
+      <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={865} y={1235} skala={0.42} jangkar="tengah" cermin tunda={23} />
       <Butiran jumlah={14} atas={700} bawah={1300} warna="#FFE0B0" />
     </Panggung>
   );
@@ -1518,7 +1551,7 @@ const AdeganPemandangan: React.FC<{
         <Cahaya key={i} x={x} y={y} r={r} warna={w} kuat={k + 0.06 * Math.sin(f / 17 + i)} />
       ))}
       {burung !== undefined ? <Burung y={burung} dari={10} /> : null}
-      {pejalan ? <Pejalan l={JALAN} x0={-140} y={1215} skala={0.36} fase={4} warna={WARNA_PAKAIAN[2]} /> : null}
+      {pejalan ? <Pejalan l={JALAN} x0={-140} y={1215} skala={0.36} fase={4} /> : null}
       {bintang ? <Butiran jumlah={34} warna="#FFFFFF" atas={40} bawah={800} ukuran={3} /> : <Butiran jumlah={18} atas={600} bawah={1250} />}
     </Panggung>
   );
@@ -1584,8 +1617,8 @@ const AdeganKemahMalam: React.FC<{durasi: number; redup?: boolean}> = ({durasi, 
     <Panggung latar="kemah-kafilah" durasi={durasi} redup={redup} zoom={[1.0, 1.08]} titik="50% 50%" geser={[0, 0]}>
       <Cahaya x={540} y={930} r={260} warna="#FFB060" kuat={0.55 + 0.12 * Math.sin(f / 4) + 0.06 * Math.sin(f / 1.9)} />
       <Malam kuat={0.5}>
-        <TokohUrutan urutan={[{g: {l: BISIK, i: 4}, mulai: 0}]} x={250} y={1225} skala={0.44} jangkar="tengah" goyang={0.8} />
-        <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={800} y={1230} skala={0.44} jangkar="tengah" cermin tunda={19} goyang={0.8} />
+        <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={250} y={1225} skala={0.44} jangkar="tengah" goyang={0.8} />
+        <TokohUrutan urutan={[{g: {l: DEBAT, i: 4}, mulai: 0}]} x={800} y={1230} skala={0.44} jangkar="tengah" cermin tunda={19} goyang={0.8} />
       </Malam>
       <Butiran jumlah={14} atas={850} bawah={1250} warna="#FFB070" naik />
     </Panggung>
@@ -2195,7 +2228,9 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
     case 'lukis_tanya_nabi':
       return <AdeganTanyaNabi durasi={durasi} redup={redup} />;
     case 'lukis_tanya_nabi_sahabat':
-      return <AdeganTanyaNabi durasi={durasi} redup={redup} sahabat />;
+      return <AdeganPasukanTanya durasi={durasi} redup={redup} />;
+    case 'lukis_nabi_diam':
+      return <AdeganPasukanTanya durasi={durasi} redup={redup} diam />;
     case 'lukis_berpaling_cahaya':
       return <AdeganBerpalingCahaya durasi={durasi} redup={redup} />;
     case 'lukis_shaf_kiri':

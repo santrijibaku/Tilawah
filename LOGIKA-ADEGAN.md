@@ -9,6 +9,11 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
   karena pakaiannya akan berganti seolah orang lain.
 - Posisi tokoh harus nyambung antar-adegan. Contoh: tertidur bersandar di tempayan, lalu saat istri datang ia masih
   di tempayan itu, bukan tiba-tiba berbaring di tempat lain.
+- Rombongan/pasukan: semua anggota memakai pakaian yang sama di SEMUA adegan & part (berjalan, berdiskusi, shalat,
+  pagi, bertanya kepada Nabi ﷺ). Contoh 2:115: jubah krem + selendang & sorban cokelat = lembar jalan-v2, shalat-1/2/3,
+  berbalik, warga/0, berdebat/3-4. Jangan diwarnai ulang (WARNA_PAKAIAN) dan jangan dicampur lembar berbisik/warga lain.
+- Pindah tempat harus dijembatani narasi & gambar: "sepulang dari perjalanan" -> tampilkan dulu mereka tiba (pinggir
+  Madinah), lalu di depan masjid. Nabi ﷺ ditanya lalu diam -> TEMPAT SAMA, wahyu turun di sana (bukan pindah ke hujrah).
 
 ## 2. Pose harus cocok dengan cerita
 - Pose tidak boleh bertentangan dengan riwayat. Contoh: tidak memanggul kurma kalau di rumah tidak ada makanan.
