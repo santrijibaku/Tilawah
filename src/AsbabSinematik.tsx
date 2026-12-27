@@ -87,11 +87,9 @@ const Partikel: React.FC<{jenis: 'debu' | 'kilau' | 'bintang' | 'api'; durasi: n
 // Kilatan cahaya hangat yang menyapu layar (light leak)
 const Bocor: React.FC<{durasi: number; kenangan?: boolean}> = ({durasi, kenangan}) => {
   const f = useCurrentFrame();
-  const x = interpolate(f, [0, durasi], [-300, 900]);
   return (
     <AbsoluteFill style={{mixBlendMode: 'screen', pointerEvents: 'none'}}>
-      <div style={{position: 'absolute', left: x, top: -200, width: 700, height: 2400, transform: 'rotate(18deg)',
-        background: 'radial-gradient(closest-side, rgba(255,190,110,0.22), rgba(255,160,80,0))'}} />
+      {/* berkas cahaya emas yang berjalan di layar DIHAPUS atas permintaan pemilik (27 Des 2026) */}
       {kenangan ? <div style={{position: 'absolute', inset: 0, background: `rgba(255,220,170,${0.05 + 0.04 * Math.sin(f * 1.7)})`}} /> : null}
     </AbsoluteFill>
   );

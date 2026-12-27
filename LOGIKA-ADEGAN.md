@@ -67,3 +67,7 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
 - **Duduk (majelis):** beliau di tengah belakang, siluet duduk bersila menghadap depan (lembar makan/2, pilihan pemilik), para sahabat duduk melingkar
   di kiri-kanan menghadap beliau dan 1-2 sahabat di depan terlihat dari belakang. Jangan duduk sejajar dari samping
   (jarak janggal, arah pandang tak terlihat). Ukuran siluet sedikit lebih besar dari sahabat, jangan berlebihan.
+
+## Efek cahaya
+- Tidak ada sapuan/berkas cahaya emas yang berjalan melintasi layar (efek `Bocor` dihapus 27 Des 2026), juga tidak ada
+  sapuan cahaya di pergantian adegan. Cahaya hanya yang masuk akal di dalam latar (matahari, lampu, cahaya Nabi ﷺ/wahyu).
