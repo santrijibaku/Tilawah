@@ -12,8 +12,8 @@ for d, nama in (("pembuka", "PEMBUKA SERI"), ("rukun-islam", "RUKUN ISLAM (5 bag
         kait = P[0]; tag = P[-1].split(); sumber = P[-2]; simpan = P[-3]; isi = "\n\n".join(P[1:-3]); lanjut = simpan.split("\n")[1]
         baris = isi.split("\n"); m = re.match(r"BAGIAN (\d)/(\d): (.+) \(", kepala)
         if m:
-            bab = "Rukun Islam" if d == "rukun-islam" else "Rukun Iman"; pos = f"{bab} bagian {m[1]} dari {m[2]}: {m[3]}"; judul = f"{m[3]} | {bab} Bagian {m[1]}/{m[2]} | Penjelasan Syekh Nawawi"
-        else: pos = "Pembuka seri penjelasan Safinatun Najah"; judul = "Apa Itu Kasyifatus Saja? | Pembuka Seri Penjelasan Safinatun Najah"
+            bab = "Rukun Islam" if d == "rukun-islam" else "Rukun Iman"; pos = f"{bab} bagian {m[1]} dari {m[2]}: {m[3]}"
+        else: pos = "Pembuka seri penjelasan Safinatun Najah"
         poin = [x for x in baris if re.match(r"•|\d\.", x)]; polos = kait.replace(" 📖", "")
         sp = "Sumber: Kasyifatus Saja, Syekh Nawawi al-Bantani, " + re.search(r"(mukadimah )?hlm\. [\d\-, ]+(?:dan hlm\. [\d\-]+)?", sumber)[0].rstrip(", ") + "."
         th = f"{kait}\n\n"
@@ -23,10 +23,12 @@ for d, nama in (("pembuka", "PEMBUKA SERI"), ("rukun-islam", "RUKUN ISLAM (5 bag
         th += f"\n{lanjut}\n\n{sp} Suara: AI."
         x_ = f"{polos}\n\n{pos}.\n\n{lanjut}\n\n{tag[0]} {tag[2]}"
         if len(x_) > 270: x_ = f"{polos}\n\n{lanjut}\n\n{tag[0]} {tag[2]}"
-        yt = f"{polos}\n\n{isi}\n\n{lanjut}\n\n{sumber}\n\n" + " ".join(tag[:3]) + " #shorts"
         tt = f"{kait}\n\n{pos}. {lanjut}\n\n{sp} Suara: AI.\n\n" + " ".join(t for t in tag if t != "#santrilangit") + ("" if "#kitabkuning" in tag else " #kitabkuning")
         wa = f"*{polos}*\n\n{pos}. {lanjut}\n\nSemoga bermanfaat 🤍"
-        assert len(judul) <= 100 and len(th) <= 500 and len(x_) <= 280 and len(ig) <= 2200 and len(tag) <= 5, (kepala, len(judul), len(th), len(x_), len(tag))
-        out.append("#" * 44 + f"\n{kepala}\nVideo: {video[1]} | Sampul: {video[2]}\n" + "#" * 44 + f"\n\n===== INSTAGRAM =====\n{ig}\n\n===== FACEBOOK =====\n{chr(10).join(ig.split(chr(10))[:-1]).strip()}\n\n{' '.join(tag[:3])}\n\n===== TIKTOK =====\n{tt}\n\n===== YOUTUBE SHORTS =====\nJudul:\n{judul}\n\nDeskripsi:\n{yt}\n\n===== THREADS =====\n{th}\n\n===== X (TWITTER) =====\n{x_}\n\n===== STATUS WHATSAPP =====\n{wa}")
-        print(kepala, "| judul", len(judul), "threads", len(th), "x", len(x_))
+        assert len(th) <= 500 and len(x_) <= 280 and len(ig) <= 2200 and len(tag) <= 5, (kepala, len(th), len(x_), len(tag))
+        out.append("#" * 44 + f"\n{kepala}\nVideo: {video[1]} | Sampul: {video[2]}\n" + "#" * 44 + f"\n\n===== INSTAGRAM =====\n{ig}\n\n===== FACEBOOK =====\n{chr(10).join(ig.split(chr(10))[:-1]).strip()}\n\n{' '.join(tag[:3])}\n\n===== TIKTOK =====\n{tt}\n\n===== THREADS =====\n{th}\n\n===== X (TWITTER) =====\n{x_}\n\n===== STATUS WHATSAPP =====\n{wa}")
+        print(kepala, "threads", len(th), "x", len(x_))
+    # YouTube memakai video panjang 16:9 (satu video per bab), bukan reel
+    y = R.parent / "video-panjang" / {"pembuka": "00-pembuka.txt", "rukun-islam": "01-rukun-islam.txt", "rukun-iman": "02-rukun-iman.txt"}[d]
+    out.insert(1, "#" * 44 + "\nYOUTUBE (video panjang)\n" + "#" * 44 + "\n\n" + (f"Video: {y.stem}.mp4\n\n" + y.read_text("utf-8").strip() if y.exists() else "Menyusul: versi YouTube sedang disiapkan."))
     (R / d / f"CAPTION-{d}-semua-medsos.txt").write_text("\n\n\n".join(out) + "\n", "utf-8")

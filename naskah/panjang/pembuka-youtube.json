@@ -1,0 +1,132 @@
+{
+ "id": "pembuka-youtube",
+ "judul": "Mengenal Kasyifatus Saja, Penjelasan Safinatun Najah",
+ "ukuran": "16:9",
+ "status": "DRAF, bagian BARU menunggu ACC",
+ "sumber": "Kasyifatus Saja, cetakan 1298 H, fihris dan hlm. 2-3, 153",
+ "adegan": [
+  {
+   "jenis": "hook",
+   "teks": "Setelah penayangan Safinatun Najah, banyak yang meminta penjelasannya. Maka, kita buatkan serinya, berdasarkan kitab Kasyifatus Saja. Apa itu, dan siapa penulisnya?",
+   "dasar": "kalimat pemilik",
+   "rekaman": "sudah ada"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Kasyifatus Saja adalah kitab penjelasan atas Safinatun Najah. Penulisnya Syekh Nawawi al-Bantani, ulama dari Tanara, Banten.",
+   "arab": "وسميتها كاشفة السجا في شرح سفينة النجا",
+   "dasar": "hlm. 2",
+   "rekaman": "sudah ada"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Safinatun Najah sendiri artinya perahu keselamatan. Penulisnya Syekh Salim bin Sumair al-Hadhrami. Beliau berasal dari Hadhramaut, dan wafat di Batavia.",
+   "arab": "للشيخ العالم الفاضل سالم بن سمير الحضرمي إقليما والبتاوي وفاة",
+   "dasar": "hlm. 2; pengantar-1",
+   "rekaman": "sudah ada"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Syekh Nawawi menulisnya di Makkah. Beliau memulainya pada bulan Dzulqa'dah, tahun 1276 Hijriah, dan menyelesaikannya pada akhir bulan Safar, tahun 1277.",
+   "arab": "وقت المجاورة بمكة المشرفة في زقاق الطبري",
+   "dasar": "hlm. 153: ابتدئ بتأليف هذا الكتاب في يوم الأربعاء سادس عشر من شهر ذي القعدة سنة غرعو ... ليلة الإثنين سلخ ذلك الشهر سنة غرعز وهو ألف ومائتان وسبعون وسبع",
+   "rekaman": "BARU, menunggu ACC"
+  },
+  {
+   "jenis": "banding",
+   "teks": "Apa bedanya? Safinatun Najah adalah matan: kitab aslinya, yang ringkas. Kasyifatus Saja adalah syarah: yang menjelaskan matan itu.",
+   "tabel": [
+    [
+     "Safinatun Najah",
+     "Kasyifatus Saja"
+    ],
+    [
+     "Syekh Salim bin Sumair",
+     "Syekh Nawawi al-Bantani"
+    ],
+    [
+     "Matan, ringkas",
+     "Syarah, penjelasan"
+    ]
+   ],
+   "dasar": "hlm. 2 (المختصر الملقب بسفينة النجا; كهيئة المتن مع الشرح)",
+   "rekaman": "sudah ada"
+  },
+  {
+   "jenis": "banding",
+   "teks": "Contohnya rukun Islam. Di Safinatun Najah, kelimanya hanya disebutkan. Di Kasyifatus Saja, setiap rukun dijelaskan maksudnya.",
+   "dasar": "matan 01; hlm. 6-10",
+   "rekaman": "sudah ada"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Lalu, apa saja isinya? Pertama, dasar agama: rukun Islam, rukun iman, dan makna Laa ilaaha illallah.",
+   "dasar": "fihris: hlm. 6, 10, 17",
+   "rekaman": "BARU, menunggu ACC"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Kedua, bersuci: istinja, wudhu, mandi, tayamum, najis, dan haid.",
+   "dasar": "fihris: hlm. 21-57",
+   "rekaman": "BARU, menunggu ACC"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Ketiga, shalat: syaratnya, rukunnya, waktunya, dan yang membatalkannya. Juga shalat berjamaah, jamak, qashar, dan shalat Jumat.",
+   "dasar": "fihris: hlm. 60-120",
+   "rekaman": "BARU, menunggu ACC"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Keempat, jenazah: memandikan, mengafani, menshalatkan, dan menguburkannya. Kelima, zakat.",
+   "dasar": "fihris: hlm. 123-141",
+   "rekaman": "BARU, menunggu ACC"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Dan keenam, puasa. Fasal puasa ini beliau tambahkan sendiri, supaya manfaatnya bertambah bagi orang awam.",
+   "arab": "وأقحمت فيه فصل الصيام إن شاء الله تعالى ليزيد النفع على العوام",
+   "dasar": "hlm. 2; fihris: hlm. 142-151",
+   "rekaman": "BARU, menunggu ACC"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Beliau menulis: catatan ini melengkapi masalah-masalahnya, mengurai yang sulit, dan merinci yang masih umum.",
+   "arab": "تتمم مسائله وتفك مشكله وتفصل مجمله",
+   "dasar": "hlm. 2",
+   "rekaman": "sudah ada"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Untuk siapa? “Sebagai pengingat bagi diriku, dan bagi orang-orang yang masih kurang seperti aku.”",
+   "arab": "وضعتها لتكون تذكرة لنفسي وللقاصرين مثلي من أبناء جنسي",
+   "dasar": "hlm. 2",
+   "rekaman": "sudah ada"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Apa yang beliau harapkan? Hanya doa seorang yang saleh, yang mengambil manfaat dari satu masalah di dalamnya, lalu manfaat itu kembali kepada beliau di dalam kubur.",
+   "arab": "وما حملني على جمعها إلا رجاء دعوة رجل صالح ينتفع منها بمسئلة فيعود نفعها علي في قبري",
+   "dasar": "hlm. 2",
+   "rekaman": "sudah ada"
+  },
+  {
+   "jenis": "syarah",
+   "teks": "Beliau juga berpesan: siapa yang menemukan kekeliruan di dalamnya, hendaknya memperbaikinya, setelah merenungkannya baik-baik.",
+   "arab": "وينبغي لمن وقف على هفوة أن يصلحها بعد التأمل",
+   "dasar": "hlm. 3",
+   "rekaman": "BARU, menunggu ACC"
+  },
+  {
+   "jenis": "ajakan",
+   "teks": "Di seri ini, kita pelajari penjelasan beliau, satu bab demi satu bab. Kita mulai dari rukun Islam.",
+   "rekaman": "sudah ada"
+  },
+  {
+   "jenis": "tutup",
+   "teks": "Simpan video ini, dan bagikan ke orang yang kamu sayang.",
+   "bersambung": "Rukun Islam · Bagian 1: Arti Islam",
+   "rekaman": "sudah ada"
+  }
+ ]
+}
