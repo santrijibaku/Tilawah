@@ -9,7 +9,7 @@ Penjelasan Indonesia disusun sendiri dari kitab; terjemahan Abu Razin tidak dipa
 | 00-pembuka.mp4 | naskah dan suara di-ACC pemilik, 27 Des 2026 | tidak ada bacaan Arab |
 | 01-rukun-islam.mp4 | di-ACC pemilik, 24 Des 2026 | belum didengar ustadz |
 | 02-rukun-iman.mp4 | di-ACC pemilik, 26 Des 2026 | belum didengar ustadz |
-| 03-laa-ilaaha-illallah.mp4 | sesuai kitab dengan rujukan halaman, ketentuan pemilik 27 Des 2026 | belum didengar ustadz |
+| 03-laa-ilaaha-illallah.mp4 | di-ACC pemilik, 27 Des 2026 | belum didengar ustadz |
 | 08-dua-qullah.mp4 | di-ACC pemilik 22 Des 2026; tambahan ukuran cm & contoh hewan 24 Des 2026 | belum didengar ustadz |
 
 ## Alur kerja (ketentuan pemilik, 27 Des 2026)

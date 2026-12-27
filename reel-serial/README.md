@@ -9,6 +9,7 @@ Cara membuat: `scripts/buat_reel_syarah.py` (isi & suara) -> `scripts/buat_reel_
 - `rukun-islam/`: seri 5 bagian, penjabaran lengkap video panjang (kecuali hadis kurma sedekah di bagian Zakat).
 - `ringkas/`: versi satu video per bab.
 - `rukun-iman/`: seri 7 bagian, penjabaran lengkap video panjang.
+- `kalimat-tauhid/`: seri *Laa ilaaha illallah* 7 bagian, dari video panjang 03 yang sudah di-ACC pemilik (27 Des 2026).
 - `pembuka/`: video pembuka seri (apa itu Kasyifatus Saja, penulisnya, bedanya dengan Safinatun Najah).
 
 ## Alur kerja (ketentuan pemilik, 27 Des 2026)

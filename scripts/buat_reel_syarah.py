@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reel serial (9:16) dari video panjang syarah: memilih adegan yang teksnya sudah di-ACC, memakai ulang rekamannya.
-Pakai: python3 scripts/buat_reel_syarah.py   -> src/reel/<id>.json + public/narasi/reel-syarah/<id>.mp3"""
-import json, subprocess
+Pakai: python3 scripts/buat_reel_syarah.py [awal id ...]   -> src/reel/<id>.json + public/narasi/reel-syarah/<id>.mp3"""
+import json, subprocess, sys
 from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,7 +25,16 @@ SERI = {"rukun-islam": {"kepala": "RUKUN ISLAM", "tutup": ("SERI BERIKUTNYA", "E
     ("Puasa & Haji", [(27, 4, None), (28, 4, None), (29, 4, None), (30, 4, None), (32, 5, None), (33, 5, None), (34, 5, None), (36, 0, None)])]},
  "rukun-iman": {"kepala": "RUKUN IMAN", "awalan": "Iman kepada ", "tutup": ("SERI BERIKUTNYA", "Makna Laa Ilaaha Illallah"), "bagian": [
     (nama, [(i, r, None) for i in range(a, z + 1)] + [(43, 0, None)]) for r, (nama, a, z) in enumerate([
-        ("Arti Iman", 2, 7), ("Allah", 8, 12), ("Malaikat", 13, 17), ("Kitab-Kitab", 18, 23), ("Para Rasul", 24, 29), ("Hari Akhir", 30, 35), ("Takdir", 36, 41)])]}}
+        ("Arti Iman", 2, 7), ("Allah", 8, 12), ("Malaikat", 13, 17), ("Kitab-Kitab", 18, 23), ("Para Rasul", 24, 29), ("Hari Akhir", 30, 35), ("Takdir", 36, 41)])]},
+ # "rukun" di sini = kewajiban batin yang menyala: 1 tawakal, 2 tafwidh, 3 sabar, 4 ridha, 5 zuhud, 6 tobat
+ "kalimat-tauhid": {"kepala": "LAA ILAAHA ILLALLAH", "tutup": ("SERI BERIKUTNYA", "Tanda-Tanda Baligh"), "bagian": [
+    ("Arti Kalimatnya", [(i, 0, None) for i in (0, 3, 4, 5, 6, 33)]),
+    ("Nama & Keutamaan", [(i, 0, None) for i in (7, 8, 9, 10, 33)]),
+    ("Dua Belas Kewajiban", [(i, 0, None) for i in (11, 12, 13, 14, 15, 33)]),
+    ("Tawakal", [(i, 1, None) for i in (16, 17, 18, 19, 20)] + [(33, 0, None)]),
+    ("Tafwidh & Sabar", [(21, 2, None), (22, 2, None), (23, 2, None), (24, 3, None), (33, 0, None)]),
+    ("Ridha & Zuhud", [(25, 4, None), (26, 4, None), (27, 5, None), (28, 5, None), (33, 0, None)]),
+    ("Tobat", [(29, 6, None), (30, 6, None), (31, 6, None), (33, 0, None)])]}}
 for bab, q in SERI.items():
     J = [x[0] for x in q["bagian"]]
     for n, (nama, adg) in enumerate(q["bagian"], 1):
@@ -42,6 +51,7 @@ def geser(x, d):
     return [geser(q, d) for q in x]
 
 for ID, P in PILIH.items():
+    if len(sys.argv) > 1 and not any(ID.startswith(q) for q in sys.argv[1:]): continue
     B = P.get("sumber", ID)
     D = json.loads((ROOT / f"src/syarah/{B}.json").read_text("utf-8"))
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / f"public/narasi/syarah-{B}/gabungan.mp3"), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
