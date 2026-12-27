@@ -1076,6 +1076,29 @@ const Badge: React.FC<{isi: string}> = ({isi}) => {
   );
 };
 
+const BadgeGanti: React.FC<{isi: string; masuk: boolean; keluar: boolean; lama: number}> = ({isi, masuk, keluar, lama}) => {
+  const f = useCurrentFrame();
+  const o = Math.min(masuk ? interpolate(f, [2, 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1,
+    keluar ? interpolate(f, [lama - 6, lama - 1], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1);
+  return <div style={{position: 'absolute', inset: 0, opacity: o}}><BadgeDiam isi={isi} /></div>;
+};
+
+const BadgeDiam: React.FC<{isi: string}> = ({isi}) => {
+  const besar = isi === isi.toUpperCase();
+  return (
+    <div
+      style={{
+        position: 'absolute', top: ATAS_BADGE + 14, left: 60,
+        background: besar ? '#1F4D3A' : '#1C1A22', color: KRIM,
+        borderRadius: 999, padding: '10px 26px', fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 26,
+        letterSpacing: besar ? 2 : 0.5,
+      }}
+    >
+      {isi}
+    </div>
+  );
+};
+
 const Merek: React.FC = () => (
   <div
     style={{
@@ -1279,7 +1302,7 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus:
             const isi = komik && jadiPanel(a) ? null : (
               <>
                 <IsiAdegan a={a} p={p} data={data} />
-                {a.badge && <Badge isi={a.badge} />}
+                {komik && a.badge ? <Badge isi={a.badge} /> : null}
               </>
             );
             return (
@@ -1296,6 +1319,19 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus:
           </Masuk>
         </Sequence>
       ))}
+      {halus && !komik
+        ? p.adegan.map((a, i) => {
+            if (!a.badge) return null;
+            const sebelum = i > 0 ? p.adegan[i - 1].badge : undefined;
+            const sesudah = i < p.adegan.length - 1 ? p.adegan[i + 1].badge : undefined;
+            // label lama hilang dulu (6 frame terakhir), label baru muncul sesudahnya: tidak ada dua tulisan bertumpuk
+            return (
+              <Sequence key={`b${i}`} from={s(a.mulai)} durationInFrames={s(a.selesai - a.mulai)}>
+                <BadgeGanti isi={a.badge} masuk={sebelum !== a.badge} keluar={sesudah !== a.badge} lama={s(a.selesai - a.mulai)} />
+              </Sequence>
+            );
+          })
+        : null}
       {p.teks.map((t, i) => (
         <Sequence key={`t${i}`} from={s(t.mulai)} durationInFrames={s(t.selesai - t.mulai)}>
           <Kalimat isi={t.isi} durasi={s(t.selesai - t.mulai)} lamaUcap={t.lama_ucap} />

@@ -137,10 +137,9 @@ const SENTUHAN = new Set<string>(['2-104', '2-113', '2-115', '2-125', '2-135', '
 export const pakaiSentuhan = (kisah: string) => SENTUHAN.has(kisah);
 
 const efekLatar = (latar = ''): ('debu' | 'kilau' | 'bintang' | 'api')[] => {
-  if (latar.startsWith('lukis3d:')) return /malam|bintang|itikaf|sahur/.test(latar) ? ['kilau', 'bintang'] : ['kilau', 'debu'];
-  if (/malam|bintang|kemah/.test(latar)) return ['bintang', 'debu'];
-  if (/wahyu|cahaya|nabi/.test(latar)) return ['kilau', 'debu'];
-  return ['debu'];
+  // titik kuning (debu/kilau) dihapus atas permintaan pemilik (27 Des 2026); bintang malam tetap
+  if (/malam|bintang|kemah|itikaf|sahur/.test(latar)) return ['bintang'];
+  return [];
 };
 
 // asap emas berpusar pelan (gaya video rujukan): pita cahaya kabur, campur 'screen'

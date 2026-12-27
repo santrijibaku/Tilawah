@@ -71,3 +71,7 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
 ## Efek cahaya
 - Tidak ada sapuan/berkas cahaya emas yang berjalan melintasi layar (efek `Bocor` dihapus 27 Des 2026), juga tidak ada
   sapuan cahaya di pergantian adegan. Cahaya hanya yang masuk akal di dalam latar (matahari, lampu, cahaya Nabi ﷺ/wahyu).
+- Tidak ada gemerlap titik kuning (Butiran, DebuCahaya, partikel debu/kilau) di adegan mana pun. Bintang malam boleh.
+- Label adegan (badge kiri atas) berganti bersih: label lama hilang dulu, baru label baru muncul. Jangan dua tulisan bertumpuk.
+- Saat Nabi ﷺ diam/menerima wahyu/akan bersabda: sahabat berdiri bersedekap dan MENUNDUK (kepalaTundukHormat), bukan
+  berpaling atau membelakangi beliau, dan bukan membungkuk dalam seperti rukuk.

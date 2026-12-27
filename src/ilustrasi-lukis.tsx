@@ -606,6 +606,8 @@ const Sinar: React.FC<{x: number; y: number; r: number; warna: string; kuat?: nu
 const Butiran: React.FC<{jumlah?: number; warna?: string; atas?: number; bawah?: number; naik?: boolean; ukuran?: number}> = ({
   jumlah = 26, warna = '#FFE2A8', atas = 300, bawah = 1250, naik = false, ukuran = 5,
 }) => {
+  return null; // gemerlap titik dihapus atas permintaan pemilik (27 Des 2026)
+
   const f = useCurrentFrame();
   return (
     <>
@@ -915,9 +917,11 @@ const AdeganPasukanTanya: React.FC<{durasi: number; redup?: boolean; diam?: bool
           }} />
         ) : null}
         <HadirNabi x={320} tanah={1215} jejak={diam ? undefined : 'kanan'} />
-        {PASUKAN_TANYA.map((t, k) => (
-          <TokohUrutan key={k} urutan={[{g: diam && k === 0 ? {l: BERBALIK, i: 0} : t.g, mulai: 0}]} x={t.x} y={t.y} skala={t.s} jangkar="tengah" cermin tunda={k * 19}
-            bicara={!diam && k === 0} hormatKe={diam ? 320 : undefined} />
+        {diam ? PASUKAN_TANYA.map((t, k) => (
+          <Peran key={k} babak={[{g: {l: S1, i: 2}, dari: 0, x: t.x, y: t.y, s: t.s, cermin: true, bagian: (q: number) => kepalaTundukHormat(q - k * 9)}]} />
+        )) : PASUKAN_TANYA.map((t, k) => (
+          <TokohUrutan key={k} urutan={[{g: t.g, mulai: 0}]} x={t.x} y={t.y} skala={t.s} jangkar="tengah" cermin tunda={k * 19}
+            bicara={!diam && k === 0} />
         ))}
         <Butiran jumlah={22} atas={600} bawah={1250} warna="#FFEBC0" />
       </Panggung>
@@ -1581,6 +1585,10 @@ const AdeganMenujuMasjid: React.FC<{durasi: number; redup?: boolean}> = ({durasi
 
 // 2:187: kejadian disampaikan kepada Nabi ﷺ. Seorang sahabat duduk berbicara sambil menunduk di hadapan beliau;
 // Nabi ﷺ = sosok cahaya setinggi orang duduk (tanpa bentuk tubuh/wajah), beberapa sahabat lain duduk mendengar.
+// berdiri bersedekap (shalat-1/2), kepala pelan menunduk hormat lalu diam menunggu
+const kepalaTundukHormat = (f: number): Bagian[] => [
+  {cx: 112, cy: 72, rx: 118, ry: 125, px: 118, py: 165, sudut: 14 * interpolate(f, [10, 40], [0, 1], {...klem, easing: Easing.inOut(Easing.quad)}) + 0.6 * Math.sin(f / 23)},
+];
 const kepalaMenunduk = (f: number): Bagian[] => {
   const kalimat = 0.5 + 0.5 * Math.sin(f / 23);
   const aktif = interpolate(kalimat, [0.2, 0.5], [0, 1], klem);
@@ -2372,6 +2380,10 @@ const BurungKartun: React.FC<{f: number; mulai: number; y: number; skala: number
 };
 
 const DebuCahaya: React.FC<{f: number; redup?: boolean}> = ({f, redup}) => (
+  // titik debu cahaya dihapus (27 Des 2026)
+  <>{null}</>
+);
+const _DebuLama: React.FC<{f: number; redup?: boolean}> = ({f, redup}) => (
   <>
     {Array.from({length: 7}, (_, k) => {
       const x0 = random(`dc-x${k}`) * 1080, y0 = 700 + random(`dc-y${k}`) * 1000;
