@@ -739,6 +739,36 @@ const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: bool
   );
 };
 
+// 2:142: satu shaf lurus berjajar bahu-membahu, dilihat dari belakang (menghadap Baitul Maqdis, ke dalam layar).
+// putar: tiap jamaah berbalik sambil tetap rukuk: belakang -> samping -> depan (menghadap Ka'bah), tempo sendiri-sendiri.
+const WARNA_JAMAAH = [undefined, 'sepia(0.25) brightness(0.9)', 'saturate(0.7) brightness(1.04)', 'sepia(0.4) brightness(0.84)', 'sepia(0.15) saturate(1.2) brightness(0.97)'];
+const AdeganShafPutar: React.FC<{durasi: number; redup?: boolean; putar?: boolean; pembawa?: 'datang' | 'ada'}> = ({durasi, redup, putar, pembawa}) => {
+  const f = useCurrentFrame();
+  const mulai = Math.round(Math.min(durasi * 0.2, 45));
+  const xs = [380, 505, 630, 755, 880];
+  const tunda = [4, 12, 0, 9, 6], lama = [14, 11, 16, 13, 12], samping = [7, 4, 7, 4, 4], skala = [0.41, 0.4, 0.42, 0.4, 0.41];
+  const selesai = mulai + 30;
+  const jauh = putar ? interpolate(f, [mulai, selesai], [1, 0.2], klem) : 1;
+  const dekat = putar ? interpolate(f, [mulai, selesai + 10], [0.15, 1], klem) : 0.15;
+  return (
+    <Panggung latar="masjid-dalam" durasi={durasi} redup={redup} zoom={[1.06, 1.06]} titik="50% 58%" geser={[0, 0]}>
+      <Cahaya x={540} y={760} r={520} warna="#FFE7B0" kuat={0.7 * jauh} />
+      <Cahaya x={540} y={1500} r={620} warna="#FFD98A" kuat={0.8 * dekat} />
+      {pembawa ? (
+        <Pejalan l={JALAN} x0={-90} y={1225} skala={0.5} mulai={pembawa === 'datang' ? 12 : -600} selesai={38} fase={1} />
+      ) : null}
+      {xs.map((x, i) => {
+        const t0 = mulai + tunda[i], t1 = t0 + lama[i];
+        const urutan = putar
+          ? [{g: {l: S1, i: 5}, mulai: 0}, {g: {l: S1, i: samping[i]}, mulai: t0}, {g: {l: S1, i: 6}, mulai: t1}]
+          : [{g: {l: S1, i: 5}, mulai: 0}];
+        return <TokohUrutan key={i} urutan={urutan} x={x} y={1190 + (i % 2) * 6} skala={skala[i]} jangkar="tengah" goyang={0.12} pudar={Math.round(lama[i] * 0.6)} warna={WARNA_JAMAAH[i]} />;
+      })}
+      <Butiran jumlah={20} atas={250} bawah={1150} />
+    </Panggung>
+  );
+};
+
 // Pemakaman Baqi' saat senja; seorang lelaki duduk mendoakan (bukan sahabat yang disebut)
 const AdeganMakam: React.FC<{durasi: number; redup?: boolean; cahaya?: boolean}> = ({durasi, redup, cahaya}) => {
   const f = useCurrentFrame();
@@ -2300,10 +2330,10 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganBaitulMaqdis durasi={durasi} redup={redup} />;
     case 'lukis_pindah_kiblat':
       return <AdeganPindahKiblat durasi={durasi} redup={redup} />;
-    case 'lukis_pindah_kiblat_rukuk':
-      return <AdeganPindahKiblat durasi={durasi} redup={redup} rukuk pembawa="ada" />;
-    case 'lukis_shaf_rukuk_kabar':
-      return <AdeganPindahKiblat durasi={durasi} redup={redup} diam rukuk pembawa="datang" />;
+    case 'lukis_k_pindah_kiblat_rukuk':
+      return <AdeganShafPutar durasi={durasi} redup={redup} putar pembawa="ada" />;
+    case 'lukis_k_shaf_rukuk_kabar':
+      return <AdeganShafPutar durasi={durasi} redup={redup} pembawa="datang" />;
     case 'lukis_makam':
       return <AdeganMakam durasi={durasi} redup={redup} />;
     case 'lukis_makam_cahaya':
