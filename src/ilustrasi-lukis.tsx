@@ -667,9 +667,9 @@ const AdeganBaitulMaqdis: React.FC<{durasi: number; redup?: boolean}> = ({durasi
 // 2:142: Nabi ﷺ (siluet cahaya) mengimami shalat di masjid Madinah menghadap Baitul Maqdis; makmum dilihat dari belakang
 const AdeganImamBaitul: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
   <Panggung latar="masjid-dalam" durasi={durasi} redup={redup} zoom={[1.0, 1.06]} titik="50% 58%" geser={[0, 0]}>
-    <HadirNabi x={540} tanah={1185} bentuk={{l: BERBALIK, i: 2, t: 350}} tinggiP={360} lebarP={135} kuat={0.95} sinar={false} lingkup={0.4} />
+    <HadirNabi x={540} tanah={1165} bentuk={{l: BERBALIK, i: 2, t: 318}} tinggiP={330} lebarP={122} kuat={0.95} sinar={false} lingkup={0.4} />
     {[300, 420, 540, 660, 780].map((x, i) => (
-      <TokohUrutan key={i} urutan={[{g: {l: BERBALIK, i: 2}, mulai: 0}]} x={x} y={1262 + (i % 2) * 4} skala={0.38} jangkar="tengah" goyang={0.12} warna={WARNA_JAMAAH[i]} />
+      <TokohUrutan key={i} urutan={[{g: {l: BERBALIK, i: 2}, mulai: 0}]} x={x} y={1262 + (i % 2) * 4} skala={[0.385, 0.37, 0.36, 0.39, 0.375][i]} cermin={i % 2 === 1} jangkar="tengah" goyang={0.12} warna={WARNA_JAMAAH[i]} />
     ))}
     <Butiran jumlah={18} atas={250} bawah={1150} />
   </Panggung>
@@ -752,7 +752,7 @@ const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: bool
 
 // 2:142: satu shaf lurus berjajar bahu-membahu, dilihat dari belakang (menghadap Baitul Maqdis, ke dalam layar).
 // putar: tiap jamaah berbalik sambil tetap rukuk: belakang -> samping -> depan (menghadap Ka'bah), tempo sendiri-sendiri.
-const WARNA_JAMAAH = [undefined, 'sepia(0.25) brightness(0.9)', 'saturate(0.7) brightness(1.04)', 'sepia(0.4) brightness(0.84)', 'sepia(0.15) saturate(1.2) brightness(0.97)'];
+const WARNA_JAMAAH = [undefined, 'grayscale(0.75) brightness(0.97)', 'sepia(0.55) saturate(1.3) brightness(0.78)', 'sepia(0.5) hue-rotate(30deg) saturate(0.7) brightness(0.86)', 'sepia(0.2) saturate(0.8) brightness(1.06)'];
 const AdeganShafPutar: React.FC<{durasi: number; redup?: boolean; putar?: boolean; pembawa?: 'datang' | 'ada'}> = ({durasi, redup, putar, pembawa}) => {
   const f = useCurrentFrame();
   const mulai = Math.round(Math.min(durasi * 0.2, 45));
@@ -773,7 +773,7 @@ const AdeganShafPutar: React.FC<{durasi: number; redup?: boolean; putar?: boolea
         const urutan = putar
           ? [{g: {l: S1, i: 5}, mulai: 0}, {g: {l: S1, i: samping[i]}, mulai: t0}, {g: {l: S1, i: 6}, mulai: t1}]
           : [{g: {l: S1, i: 5}, mulai: 0}];
-        return <TokohUrutan key={i} urutan={urutan} x={x} y={1190 + (i % 2) * 6} skala={skala[i]} jangkar="tengah" goyang={0.12} pudar={Math.round(lama[i] * 0.6)} warna={WARNA_JAMAAH[i]} />;
+        return <TokohUrutan key={i} urutan={urutan} x={x} y={1190 + (i % 2) * 6} skala={skala[i]} jangkar="tengah" goyang={0.12} pudar={Math.round(lama[i] * 0.6)} warna={WARNA_JAMAAH[(i + 2) % 5]} />;
       })}
       <Butiran jumlah={20} atas={250} bawah={1150} />
     </Panggung>
