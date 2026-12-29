@@ -667,9 +667,9 @@ const AdeganBaitulMaqdis: React.FC<{durasi: number; redup?: boolean}> = ({durasi
 // 2:142: Nabi ﷺ (siluet cahaya) mengimami shalat di masjid Madinah menghadap Baitul Maqdis; makmum dilihat dari belakang
 const AdeganImamBaitul: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
   <Panggung latar="masjid-dalam" durasi={durasi} redup={redup} zoom={[1.0, 1.06]} titik="50% 58%" geser={[0, 0]}>
-    <HadirNabi x={540} tanah={1120} tinggiP={215} lebarP={92} kuat={0.95} sinar={false} lingkup={0.4} />
-    {[300, 420, 540, 660, 780].map((x, i) => (
-      <TokohUrutan key={i} urutan={[{g: {l: BERBALIK, i: 2}, mulai: 0}]} x={x} y={1225 + (i % 2) * 5} skala={0.4} jangkar="tengah" goyang={0.12} warna={WARNA_JAMAAH[i]} />
+    <HadirNabi x={540} tanah={1150} bentuk={{l: BERBALIK, i: 2, t: 335}} tinggiP={350} lebarP={130} kuat={0.95} sinar={false} lingkup={0.4} />
+    {[250, 380, 700, 830].map((x, i) => (
+      <TokohUrutan key={i} urutan={[{g: {l: BERBALIK, i: 2}, mulai: 0}]} x={x} y={1228 + (i % 2) * 5} skala={0.4} jangkar="tengah" goyang={0.12} warna={WARNA_JAMAAH[i]} />
     ))}
     <Butiran jumlah={18} atas={250} bawah={1150} />
   </Panggung>
