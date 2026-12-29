@@ -664,6 +664,17 @@ const AdeganBaitulMaqdis: React.FC<{durasi: number; redup?: boolean}> = ({durasi
   </Panggung>
 );
 
+// 2:142: Nabi ﷺ (siluet cahaya) mengimami shalat di masjid Madinah menghadap Baitul Maqdis; makmum dilihat dari belakang
+const AdeganImamBaitul: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
+  <Panggung latar="masjid-dalam" durasi={durasi} redup={redup} zoom={[1.0, 1.06]} titik="50% 58%" geser={[0, 0]}>
+    <HadirNabi x={540} tanah={1120} tinggiP={215} lebarP={92} kuat={0.95} sinar={false} lingkup={0.4} />
+    {[300, 420, 540, 660, 780].map((x, i) => (
+      <TokohUrutan key={i} urutan={[{g: {l: BERBALIK, i: 2}, mulai: 0}]} x={x} y={1225 + (i % 2) * 5} skala={0.4} jangkar="tengah" goyang={0.12} warna={WARNA_JAMAAH[i]} />
+    ))}
+    <Butiran jumlah={18} atas={250} bawah={1150} />
+  </Panggung>
+);
+
 // Satu shaf yang berbalik dari arah Baitul Maqdis (kiri) ke arah Ka'bah (kanan)
 const AdeganPindahKiblat: React.FC<{durasi: number; redup?: boolean; diam?: boolean; rukuk?: boolean; pembawa?: 'datang' | 'ada'}> = ({durasi, redup, diam, rukuk, pembawa}) => {
   const f = useCurrentFrame();
@@ -2326,6 +2337,10 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
   if (latar?.startsWith('lukis_seri:')) return <Seri daftar={latar.slice(11).split(',')} durasi={durasi} redup={redup} />;
   if (latar?.startsWith('lukis3d:')) return <Lukis3D daftar={latar.slice(8).split(',')} durasi={durasi} redup={redup} />;
   switch (latar) {
+    case 'lukis_imam_baitul':
+      return <AdeganImamBaitul durasi={durasi} redup={redup} />;
+    case 'lukis_wahyu_siang':
+      return <AdeganWahyuDi durasi={durasi} redup={redup} latar="masjid-luar" x={540} tanah={1215} nabi berdiri zoom={[1.0, 1.05]} titik="50% 55%" />;
     case 'lukis_baitul_maqdis':
       return <AdeganBaitulMaqdis durasi={durasi} redup={redup} />;
     case 'lukis_pindah_kiblat':
