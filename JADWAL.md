@@ -2,6 +2,8 @@
 
 Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, fokus, shot ±5 detik; 0 kredit), kartu akhir tanpa tulisan platform. Kisah 2:187: gaya lukis lama dengan tokoh baru sesuai cerita (petani Anshar, istri berkhimar, penolong; semua tanpa wajah) + kamera cerita (zoom ke pintu, periuk, mangkuk). Video yang sudah tayang **tidak diubah lagi**.
 
+31 Des 2026: 2:125, 2:135 dan 2:142 sudah final dan siap diunggah sesuai jadwal (file di `out/asbab-<kisah>-part-N.mp4`).
+
 | Kisah | Part 1 | Part 2 | Part 3 |
 |---|---|---|---|
 | Pengantar (penulis & kitab) | ? | ? | – |
@@ -10,9 +12,9 @@ Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, 
 | 2:104 | belum | belum | belum |
 | 2:113 | belum | belum | belum |
 | 2:115 | belum | belum | belum |
-| 2:125 | belum | belum | belum |
-| 2:135 | belum | belum | belum |
-| 2:142 | belum | belum | belum |
+| 2:125 | siap (final 27 Des) | siap | siap |
+| 2:135 | siap (final 27 Des) | siap | siap |
+| 2:142 | siap (final 31 Des) | siap | siap |
 | 2:143 | tayang | tayang | tayang |
 | 2:144 | tayang | tayang | tayang |
 | 2:158 | belum | belum | belum |
