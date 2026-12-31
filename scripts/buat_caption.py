@@ -69,6 +69,11 @@ TOPIK = {
     60: ("Bersuci itu separuh iman. Ini lanjutannya ✨", ["wudhu", "dzikir", "shalat", "amalanringan"]),
     61: ("Pemberian terbaik bukan harta, tapi ini 🎁", ["sabar", "qanaah", "iffah", "pemberianterbaik"]),
     62: ("Semua urusan orang beriman itu baik. Kok bisa? 🌤️", ["sabar", "syukur", "mukmin", "husnuzan"]),
+    63: ("Fathimah menangis melihat ayahnya sakit. Apa jawaban Nabi ﷺ? 🤍", ["sabar", "wafatnabi", "fathimah", "kehilangan"]),
+    64: ("Air mata Nabi ﷺ menetes. Sa'd bertanya: apa ini? 💧", ["sabar", "rahmat", "kasihsayang", "kehilangan"]),
+    65: ("Disuruh belajar sihir, ia justru memilih iman (1/3) ✨", ["kisahhadist", "pemudadanraja", "tauhid", "sabar"]),
+    66: ("Gunung berguncang, perahu terbalik, ia tetap selamat (2/3) 🌊", ["kisahhadist", "pemudadanraja", "tawakal", "sabar"]),
+    67: ("Wafatnya membuat seluruh rakyat beriman (3/3) 🔥", ["kisahhadist", "pemudadanraja", "istiqomah", "sabar"]),
 }
 UMUM = ["hadist", "hadits", "hadistnabi", "riyadusshalihin", "adabislami", "sunnahnabi",
         "kajianislam", "nasihatislam", "dakwahislam", "muslimindonesia", "reelsislami", "santrilangit"]

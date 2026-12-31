@@ -1182,6 +1182,15 @@ const KAAB = '#2F5A7A';
 const KAMAR = {w: 520, d: 460, lantai: '#C9A87A', sisi: '#7A5634', dinding: '#D9BC8C', jendela: true, pintuKiri: true};
 const PASIR = {w: 520, d: 460, lantai: '#E2C892', sisi: '#B08850'};
 const MUSAFIR_50: Partial<Figur> = {warna: '#6B5A3A', kain: '#E8DCC2', gaya: 'sorban'};
+// tokoh tetap video 63-67 (warna & gaya sama di semua adegan)
+const FATHIMAH: Partial<Figur> = {warna: '#5A4A5A', gaya: 'kerudung', tinggi: 310};
+const PUTRI_64: Partial<Figur> = {warna: '#4E5B7A', gaya: 'kerudung', tinggi: 310};
+const SAAD_64: Figur = {x: -200, y: 60, pose: 'duduk', warna: '#6B5A3A', gaya: 'sorban'};
+const RAJA_65: Partial<Figur> = {warna: '#6A2A4A', kain: '#D9A520', gaya: 'sorban', tinggi: 370};
+const SIHIR_65: Partial<Figur> = {warna: '#2A2A30', kain: '#4A2A5A', uban: true, tinggi: 350};
+const RAHIB_65: Partial<Figur> = {warna: '#5C4434', kain: '#5C4434', uban: true, tinggi: 350};
+const PEMUDA_65: Partial<Figur> = {warna: '#3F6A6A', gaya: 'peci', tinggi: 310};
+const TEMAN_65: Partial<Figur> = {warna: '#7A4A4A', kain: '#C9A271', tinggi: 340};
 const PERABOT: Kotak[] = [
   {x: -240, y: -210, w: 120, d: 40, h: 70, warna: '#7A5634'}, // rak
   {x: -232, y: -206, w: 30, d: 30, h: 22, z0: 70, warna: '#8A3A32'}, // kitab
@@ -1360,6 +1369,148 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
         ]}
         label={[{x: NB.x, y: NB.y, z: 80, isi: 'NEGERI BURUK', mulai: 4, tinggi: 120}, {x: NG.x, y: NG.y, z: 80, isi: 'NEGERI ORANG SALEH', mulai: 4, tinggi: 120}]}
         sorot={hasil ? {x: TW[0], y: TW[1], mulai: fr(0.55)} : undefined} />;
+    }
+
+    /* ===== video 63-67: Fathimah, cucu Nabi ﷺ, kisah pemuda dan raja (3 bagian) ===== */
+    case 'iso_v63_kamar':
+    case 'iso_v63_fathimah':
+    case 'iso_v63_tenang':
+    case 'iso_v63_sunyi':
+    case 'iso_v63_firdaus': {
+      // Nabi ﷺ hanya cahaya nur; setelah wafat ruangan sunyi tanpa cahaya beliau
+      const j = latar.slice(8);
+      const adaNur = j === 'kamar' || j === 'fathimah' || j === 'tenang';
+      const L: LabelDunia[] = {
+        kamar: [{x: -60, y: -80, z: 60, isi: 'SAKIT BELIAU ﷺ SEMAKIN BERAT', jenis: 'turun', mulai: 10, tinggi: 250}],
+        fathimah: [{x: 110, y: 90, z: 40, isi: '"ADUHAI, BERATNYA PENDERITAAN AYAHKU"', jenis: 'turun', mulai: 8, tinggi: 230}],
+        tenang: [{x: -60, y: -80, z: 60, isi: '"TIDAK ADA LAGI PENDERITAAN"', jenis: 'emas', mulai: 8, tinggi: 250}],
+        sunyi: [{x: 110, y: 90, z: 40, isi: 'MEMENUHI PANGGILAN RABBNYA', jenis: 'emas', mulai: 10, tinggi: 230}],
+        firdaus: [{x: -60, y: -80, z: 40, isi: 'SURGA FIRDAUS', jenis: 'emas', mulai: fr(0.2), tinggi: 260}],
+      }[j] as LabelDunia[];
+      return <Kota durasi={durasi} waktu={j === 'sunyi' ? 'merah' : j === 'kamar' || j === 'fathimah' ? 'malam' : 'fajar'} kam={[[0, 0, 0, 1.8, 0.25], [1, 10, 10, 2.1, 0.33]]} tanpaUtama
+        pulau={{...KAMAR, w: 560, d: 500, dinding: '#E0C9A0'}} benda={[{x: -170, y: -150, w: 210, d: 110, h: 22, warna: '#7A5634'}, {x: -166, y: -146, w: 202, d: 102, h: 10, z0: 22, warna: '#F2EBDD'}]}
+        nur={adaNur ? [-60, -80] : undefined} lampu={[[200, -170, 0]]}
+        figur={[{...FATHIMAH, x: 110, y: 90, pose: 'duduk', menunduk: j !== 'tenang'}]}
+        sorot={j === 'firdaus' || j === 'tenang' ? {x: -60, y: -80, mulai: 6} : undefined} label={L} />;
+    }
+    case 'iso_v63_makam':
+      return <Kota durasi={durasi} waktu="merah" kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.1, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}}
+        benda={[{x: -120, y: -110, w: 170, d: 80, h: 26, warna: '#8A6A44'}]} pohonD={[[230, -200], [-260, 170]]}
+        figur={[{...FATHIMAH, x: 120, y: 70, menunduk: true, balik: true}, {x: -200, y: 80, warna: '#6B5A3A', menunduk: true}, {x: -60, y: 140, warna: '#4E5B7A', menunduk: true}, {x: 220, y: -60, warna: '#5C6B3A', menunduk: true, balik: true}]}
+        label={[{x: 120, y: 70, z: 40, isi: '"RELAKAH HATI KALIAN?"', jenis: 'turun', mulai: 10, tinggi: 240}]} />;
+    case 'iso_v64_utusan':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.1, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}}
+        benda={[{x: -250, y: -230, w: 210, d: 160, h: 120, warna: '#C9A271', pintu: -150, jendela: true}]} pohonD={[[220, -190], [-260, 170]]}
+        figur={[{...PUTRI_64, x: -90, y: 0}, {x: 130, y: 70, warna: '#5C6B3A', balik: true, gerak: 'tegur'}]}
+        label={[{x: -90, y: 0, z: 40, isi: '"PUTRAKU MENJELANG WAFAT"', jenis: 'turun', mulai: 8, tinggi: 230}, {x: 130, y: 70, z: 40, isi: 'SABAR & MENGHARAP PAHALA', jenis: 'naik', mulai: fr(0.5), tinggi: 230}]} />;
+    case 'iso_v64_berangkat':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.6, 0.25], [1, 20, 20, 1.9, 0.32]]} tanpaUtama pulau={{...PASIR, w: 640, d: 560}} pohonD={[[260, -220], [-280, 190]]}
+        nur={[-160, -120]} figur={[{...SAAD_64, x: -60, y: -50, pose: 'berdiri'}, {x: 20, y: 10, warna: '#4E5B7A'}, {x: 100, y: 70, warna: '#5C6B3A'}, {x: 180, y: 130, warna: '#7A4A4A'}]}
+        label={[{x: -160, y: -120, z: 60, isi: 'BERANGKAT BERSAMA PARA SAHABAT', jenis: 'emas', mulai: 8, tinggi: 250}]} />;
+    case 'iso_v64_pangku':
+    case 'iso_v64_saad':
+    case 'iso_v64_rahmat': {
+      const j = latar.slice(8);
+      const L: LabelDunia[] = j === 'pangku' ? [{x: -70, y: -90, z: 60, isi: 'MATA BELIAU ﷺ BERLINANG', jenis: 'emas', mulai: 10, tinggi: 250}]
+        : j === 'saad' ? [{x: SAAD_64.x, y: SAAD_64.y, z: 40, isi: '"APA INI, WAHAI RASULULLAH?"', mulai: 8, tinggi: 220}]
+        : [{x: -70, y: -90, z: 60, isi: 'RAHMAT DI HATI HAMBA-NYA', jenis: 'emas', mulai: 8, tinggi: 250}];
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.1, 0.33]]} tanpaUtama pulau={{...KAMAR, w: 600, d: 520, dinding: '#E0C9A0', tikar: true}}
+        nur={[-70, -90]} lampu={[[-200, -170, 0]]}
+        figur={[{x: -10, y: -30, pose: 'baring', warna: '#E8DCC2', kain: '#E8DCC2', tinggi: 180, z: 10}, {...PUTRI_64, x: 150, y: 90, pose: 'duduk', menunduk: true, balik: true},
+          {...SAAD_64, gerak: j === 'saad' ? 'tegur' : 'diam'}, {x: 120, y: -90, pose: 'duduk', warna: '#4E5B7A', balik: true}]}
+        cahayaDoa={j === 'rahmat' ? [[-70, -90], [150, 90]] : []} label={L} />;
+    }
+    case 'iso_v65_istana':
+    case 'iso_v66_tanya':
+    case 'iso_v66_kembali':
+    case 'iso_v67_istana': {
+      const k = latar;
+      const L: LabelDunia[] = {
+        iso_v65_istana: [{x: -140, y: -20, z: 60, isi: 'RAJA & TUKANG SIHIR', mulai: 8, tinggi: 250}, {x: 150, y: 90, z: 40, isi: 'DIAJARI SIHIR', jenis: 'turun', mulai: fr(0.5), tinggi: 200}],
+        iso_v66_tanya: [{x: 150, y: 90, z: 40, isi: '"RABBKU DAN RABBMU ADALAH ALLAH"', jenis: 'emas', mulai: fr(0.3), tinggi: 230}],
+        iso_v66_kembali: [{x: 150, y: 90, z: 40, isi: '"ALLAH TELAH MELINDUNGIKU"', jenis: 'emas', mulai: 10, tinggi: 220}],
+        iso_v67_istana: [{x: 150, y: 90, z: 40, isi: '"BISMILLAH, RABB PEMUDA INI"', jenis: 'emas', mulai: fr(0.3), tinggi: 220}],
+      }[k] as LabelDunia[];
+      const lawan: Figur = k === 'iso_v65_istana' ? {...SIHIR_65, x: 150, y: 90, balik: true} : k === 'iso_v66_tanya' ? {...TEMAN_65, x: 150, y: 90, balik: true}
+        : {...PEMUDA_65, x: 150, y: 90, balik: true, gerak: 'tegur'};
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.75, 0.25], [1, 0, 0, 2.05, 0.33]]} tanpaUtama pulau={{...KAMAR, w: 620, d: 540, lantai: '#CDB48A', dinding: '#E8D8B8', tikar: true}}
+        benda={[{x: -250, y: -150, w: 120, d: 100, h: 30, warna: '#8A3A32'}, {x: 200, y: -250, w: 16, d: 16, h: 260, warna: '#C9A271'}, {x: -290, y: 160, w: 16, d: 16, h: 260, warna: '#C9A271'}]}
+        lampu={[[-280, -230, 0], [230, 180, 0]]}
+        figur={[{...RAJA_65, x: -190, y: -100, z: 30}, lawan, ...(k === 'iso_v65_istana' ? [{...PEMUDA_65, x: 40, y: 150, balik: true, muncul: fr(0.4)}] : [])]} label={L} />;
+    }
+    case 'iso_v65_rahib':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.9, 0.25], [1, 0, 0, 2.2, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}}
+        benda={[{x: -260, y: -230, w: 170, d: 140, h: 100, warna: '#A89070', pintu: -190, jendela: true}]} pohonD={[[220, -190], [-270, 170], [240, 150]]}
+        figur={[{...RAHIB_65, x: -90, y: -10, pose: 'duduk', gerak: 'tegur'}, {...PEMUDA_65, x: 70, y: 60, pose: 'duduk', balik: true}]}
+        label={[{x: -90, y: -10, z: 40, isi: 'SEORANG RAHIB', mulai: 8, tinggi: 200}, {x: 70, y: 60, z: 40, isi: 'PEMUDA ITU KAGUM', jenis: 'naik', mulai: fr(0.45), tinggi: 190}]} />;
+    case 'iso_v65_hadang':
+    case 'iso_v65_lempar': {
+      const lempar = latar === 'iso_v65_lempar';
+      const orang: Figur[] = [{x: 190, y: 120, warna: '#6B5A3A', balik: true}, {x: 250, y: 30, warna: '#4E5B7A', balik: true}, {x: 120, y: 190, warna: '#7A4A4A', balik: true}];
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.75, 0.25], [1, 0, 0, 2.05, 0.32]]} tanpaUtama pulau={{...PASIR, w: 640, d: 560}} pohonD={[[260, -230], [-290, 190]]}
+        benda={[{x: -300, y: -40, w: 600, d: 80, h: 3, warna: '#CDB07A'}]}
+        figur={[{x: -60, y: -10, pose: 'sapi', warna: '#3A2A20', hilang: lempar ? fr(0.55) : undefined}, ...orang, ...(lempar ? [{...PEMUDA_65, x: 80, y: 80, balik: true, gerak: 'angkat' as const}] : [])]}
+        label={lempar ? [{x: 80, y: 80, z: 40, isi: '"YA ALLAH..."', jenis: 'emas', mulai: 8, tinggi: 220}, {x: -60, y: -10, z: 20, isi: 'JALAN TERBUKA', jenis: 'naik', mulai: fr(0.6), tinggi: 170}]
+          : [{x: -60, y: -10, z: 20, isi: 'BINATANG BESAR MENGHALANGI', jenis: 'turun', mulai: 8, tinggi: 200}]} />;
+    }
+    case 'iso_v65_obati':
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.1, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}} pohonD={[[230, -200], [-260, 170]]}
+        figur={[{...PEMUDA_65, x: -40, y: -30}, {x: 120, y: 40, warna: '#6B5A3A', pose: 'duduk', balik: true, menunduk: true}, {x: -170, y: 110, warna: '#4E5B7A', menunduk: true}, {x: 60, y: 160, warna: '#5C6B3A', pose: 'duduk', balik: true}]}
+        cahayaDoa={[[120, 40], [-170, 110], [60, 160]]}
+        label={[{x: -40, y: -30, z: 40, isi: 'BERDOA KEPADA ALLAH', jenis: 'emas', mulai: 8, tinggi: 230}]} />;
+    case 'iso_v65_hadiah':
+    case 'iso_v65_sembuh': {
+      const sembuh = latar === 'iso_v65_sembuh';
+      return <Kota durasi={durasi} waktu={sembuh ? 'fajar' : 'siang'} kam={[[0, 0, 0, 1.9, 0.25], [1, 0, 0, 2.2, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}} pohonD={[[230, -200], [-260, 170]]}
+        benda={[{x: 30, y: 10, w: 50, d: 40, h: 30, warna: '#D9A520'}, {x: 90, y: -20, w: 40, d: 36, h: 24, warna: '#B5473A'}, {x: 40, y: -40, w: 34, d: 30, h: 22, warna: '#E8B830'}]}
+        figur={[{...PEMUDA_65, x: -110, y: -30, gerak: sembuh ? 'angkat' : 'tegur'}, {...TEMAN_65, x: 130, y: 70, balik: true, menunduk: !sembuh}]}
+        cahayaDoa={sembuh ? [[130, 70]] : []} sorot={sembuh ? {x: 130, y: 70, mulai: fr(0.3)} : undefined}
+        label={sembuh ? [{x: 130, y: 70, z: 40, isi: 'IA BERIMAN, ALLAH MENYEMBUHKANNYA', jenis: 'naik', mulai: fr(0.35), tinggi: 230}]
+          : [{x: 130, y: 70, z: 40, isi: 'TEMAN RAJA YANG BUTA', mulai: 8, tinggi: 220}, {x: 60, y: -10, z: 30, isi: 'BANYAK HADIAH', jenis: 'emas', mulai: fr(0.45), tinggi: 140}]} />;
+    }
+    case 'iso_v66_teguh':
+      return <Kota durasi={durasi} waktu="merah" kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 1.6, 0.3]]} tanpaUtama pulau={{...KAMAR, w: 620, d: 540, lantai: '#CDB48A', dinding: '#E8D8B8'}}
+        benda={[{x: 200, y: -250, w: 16, d: 16, h: 260, warna: '#C9A271'}, {x: -290, y: 160, w: 16, d: 16, h: 260, warna: '#C9A271'}]} lampu={[[-100, -80, 0]]}
+        cahayaDoa={[[-150, 40], [0, 90], [150, 40]]}
+        label={[{x: 0, y: 0, z: 0, isi: 'MENOLAK MENINGGALKAN AGAMANYA', jenis: 'emas', mulai: 10, tinggi: 260}]} />;
+    case 'iso_v66_gunung':
+    case 'iso_v66_guncang': {
+      const guncang = latar === 'iso_v66_guncang';
+      const fNow = useCurrentFrame();
+      const g = guncang ? interpolate(fNow, [fr(0.25), fr(0.35), fr(0.6), fr(0.7)], [0, 1, 1, 0], klem) * Math.sin(fNow * 0.8) * 6 : 0;
+      const pasukan: Figur[] = [{x: -40, y: -10, warna: '#5A4A40'}, {x: 60, y: 30, warna: '#5A4A40', balik: true}, {x: -10, y: 70, warna: '#5A4A40'}].map((p) => ({...p, z: 210, kain: '#8A3A32', tinggi: 300, hilang: guncang ? fr(0.45) : undefined}));
+      return <Kota durasi={durasi} waktu={guncang ? 'merah' : 'siang'} kam={[[0, -20 + g, -20 - g, 1.6, 0.25], [1, -10 + g, -10 - g, 1.9, 0.32]]} tanpaUtama pulau={{...PASIR_GUA, w: 660, d: 580}}
+        benda={[{x: -200, y: -190, w: 380, d: 340, h: 90, warna: '#9C7A55'}, {x: -150, y: -140, w: 280, d: 250, h: 70, z0: 90, warna: '#A8875F'}, {x: -100, y: -90, w: 190, d: 170, h: 50, z0: 160, warna: '#B4946A'}]}
+        figur={[{...PEMUDA_65, x: 10, y: 0, z: 210, gerak: guncang ? 'angkat' : 'diam'}, ...pasukan]}
+        label={guncang ? [{x: 10, y: 0, z: 240, isi: 'GUNUNG BERGUNCANG', jenis: 'turun', mulai: fr(0.3), tinggi: 220}] : [{x: 10, y: 0, z: 240, isi: 'DIBAWA KE PUNCAK GUNUNG', mulai: 8, tinggi: 220}]} />;
+    }
+    case 'iso_v66_perahu': {
+      const pasukan: Figur[] = [{x: -60, y: -20}, {x: 60, y: 20}].map((p, i) => ({...p, z: 40, warna: '#5A4A40', kain: '#8A3A32', tinggi: 290, balik: i > 0, hilang: fr(0.5)}));
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.1, 0.32]]} tanpaUtama pulau={{w: 680, d: 600, lantai: '#4F86A8', sisi: '#2E5A78'}}
+        benda={[{x: -150, y: -60, w: 300, d: 110, h: 40, warna: '#7A5634'}]}
+        figur={[{...PEMUDA_65, x: 0, y: 0, z: 40}, ...pasukan]}
+        label={[{x: 0, y: 0, z: 60, isi: 'DIBAWA KE TENGAH LAUT', mulai: 8, tinggi: 220}, {x: 0, y: 0, z: 60, isi: 'PERAHU MEREKA TERBALIK', jenis: 'turun', mulai: fr(0.5), tinggi: 330}]} />;
+    }
+    case 'iso_v67_lapangan':
+    case 'iso_v67_beriman': {
+      const beriman = latar === 'iso_v67_beriman';
+      const kerumunan: Figur[] = Array.from({length: 12}).map((_, i): Figur => ({x: -200 + (i % 4) * 120, y: 40 + Math.floor(i / 4) * 90, warna: ['#6B5A3A', '#4E5B7A', '#5C6B3A', '#7A4A4A', '#5C4434', '#3F6A6A'][i % 6], tinggi: 290, balik: true, gerak: beriman && i % 3 === 0 ? 'angkat' : 'diam'}));
+      return <Kota durasi={durasi} waktu={beriman ? 'fajar' : 'siang'} kam={[[0, 0, 0, 1.6, 0.25], [1, 0, 0, 1.9, 0.32]]} tanpaUtama pulau={{...PASIR, w: 680, d: 600}}
+        pohonD={[[-40, -200], [280, -230]]} figur={[{...RAJA_65, x: 200, y: -120, balik: true}, ...kerumunan]}
+        cahayaDoa={beriman ? kerumunan.filter((_, i) => i % 2 === 0).map((k): Titik => [k.x, k.y]) : []}
+        label={beriman ? [{x: -20, y: 130, z: 40, isi: '"KAMI BERIMAN KEPADA RABB PEMUDA INI"', jenis: 'naik', mulai: 10, tinggi: 300}]
+          : [{x: -20, y: 130, z: 40, isi: 'ORANG-ORANG DIKUMPULKAN', mulai: 8, tinggi: 300}]} />;
+    }
+    case 'iso_v67_parit':
+    case 'iso_v67_ibu': {
+      const ibu = latar === 'iso_v67_ibu';
+      const api: [number, number, number][] = [-240, -160, -80, 0, 80, 160, 240].map((x): [number, number, number] => [x, -120, 0]);
+      return <Kota durasi={durasi} waktu="merah" kam={[[0, 0, 0, 1.7, 0.25], [1, 0, 0, 2.0, 0.32]]} tanpaUtama pulau={{...PASIR, w: 680, d: 580, lantai: '#C9A87A'}}
+        benda={[{x: -300, y: -160, w: 600, d: 80, h: 6, warna: '#3A2418'}]} lampu={api}
+        figur={ibu ? [{x: 40, y: 90, warna: '#5A4A5A', gaya: 'kerudung', tinggi: 310, menunduk: true}, {x: 85, y: 110, warna: '#E8DCC2', kain: '#E8DCC2', tinggi: 150, pose: 'duduk'}]
+          : [{...RAJA_65, x: 220, y: 180, balik: true}]}
+        label={ibu ? [{x: 40, y: 90, z: 40, isi: 'SEORANG IBU & BAYINYA', mulai: 8, tinggi: 230}, {x: 40, y: 90, z: 40, isi: '"BERSABARLAH, IBU"', jenis: 'emas', mulai: fr(0.5), tinggi: 330}]
+          : [{x: 0, y: -120, z: 20, isi: 'PARIT API', jenis: 'turun', mulai: 10, tinggi: 200}]} />;
     }
 
     /* ===== video 48-50: istighfar, taubat 100 kali, unta yang hilang ===== */

@@ -1,0 +1,89 @@
+{
+  "nomor": 68,
+  "bab_file": 0,
+  "bab_singkat": "Bab Sabar",
+  "id_dataset": 31,
+  "perawi": "Anas bin Malik radhiyallahu 'anhu",
+  "sumber": "Muttafaq 'alaih",
+  "terjemah_id_perlu_diperiksa": true,
+  "terjemah_id": "Dari Anas radhiyallahu 'anhu, ia berkata: Nabi ﷺ melewati seorang wanita yang sedang menangis di sisi sebuah kubur. Beliau bersabda: \"Bertakwalah kepada Allah dan bersabarlah.\" Wanita itu berkata: \"Menjauhlah dariku, karena engkau tidak tertimpa musibah seperti musibahku.\" Ia tidak mengenali beliau. Lalu dikatakan kepadanya: \"Sesungguhnya beliau adalah Nabi ﷺ.\" Maka ia mendatangi pintu Nabi ﷺ, dan ia tidak mendapati penjaga pintu di sana. Ia berkata: \"Aku tidak mengenalimu.\" Beliau bersabda: \"Sesungguhnya sabar itu pada benturan pertama.\" (Muttafaq 'alaih)",
+  "makna": "Sabar yang sebenarnya adalah sabar di saat pertama musibah datang.",
+  "sabda_arab": "إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى",
+  "sabda_arti": "\"Sesungguhnya sabar itu pada benturan pertama.\"",
+  "sabda_penutup": "الصَّدْمَةِ الْأُولَى",
+  "pelajaran": [
+    "Sabar diuji di saat pertama musibah",
+    "Saat sedih, tetap bertakwa",
+    "Nabi ﷺ rendah hati, tanpa penjaga pintu"
+  ],
+  "kisah": {
+    "ada": true,
+    "catatan": "Seluruh kisah dari teks hadist. Rasulullah ﷺ hanya cahaya nur. Wanita berkerudung, tampak dari belakang/samping. Kubur sederhana tanpa jenazah."
+  },
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_v66_kubur",
+      "latar_per_kalimat": [
+        "iso_v66_kubur@dekat",
+        "iso_v66_pintu@samping"
+      ],
+      "kalimat": [
+        "Ia menolak nasihat Nabi ﷺ, karena *tak mengenali* beliau.",
+        "Lalu apa kata *Nabi ﷺ?*"
+      ],
+      "badge": "KISAH DALAM HADIST"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_v66_kubur",
+      "latar_per_kalimat": [
+        "iso_v66_kubur@samping",
+        "iso_v66_nasihat@dekat",
+        "iso_v66_tolak@geser",
+        "iso_v66_diberitahu@samping",
+        "iso_v66_pintu@dolly",
+        "iso_v66_pintu@dekat"
+      ],
+      "kalimat": [
+        "Anas meriwayatkan, Nabi ﷺ melewati seorang wanita yang *menangis* di sisi kubur.",
+        "Beliau bersabda: *bertakwalah* kepada Allah dan bersabarlah.",
+        "Wanita itu berkata: menjauhlah dariku, engkau *tidak tertimpa* musibah seperti musibahku.",
+        "Lalu ada yang memberitahunya: itu adalah *Nabi ﷺ.*",
+        "Ia pun datang ke pintu Nabi ﷺ, dan tidak mendapati *penjaga pintu.*",
+        "Ia berkata: aku *tidak mengenalimu.*"
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_v66_pintu",
+      "latar_per_kalimat": [
+        "iso_v66_pintu@samping",
+        "iso_v66_sabar@dolly"
+      ],
+      "kalimat": [
+        "Beliau ﷺ *bersabda:*",
+        "\"Sesungguhnya sabar itu pada *benturan pertama.*\""
+      ],
+      "badge": "Muttafaq 'alaih",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 1
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_v66_sabar",
+      "latar_per_kalimat": [
+        "iso_v66_sabar@samping",
+        "iso_v66_kubur@dolly",
+        "iso_v66_pintu@geser"
+      ],
+      "kalimat": [
+        "Sabar diuji di *saat pertama* musibah.",
+        "Saat sedih, tetap *bertakwa* kepada Allah.",
+        "Nabi ﷺ rendah hati, *tanpa penjaga* pintu."
+      ],
+      "badge": "Riyadus Shalihin No. 31",
+      "label_kartu": "DARI SATU KISAH"
+    }
+  ]
+}

@@ -11828,6 +11828,1035 @@
       },
       "naskah_perlu_diperiksa": false,
       "bab_singkat": "Bab Sabar"
+    },
+    {
+      "nomor": 63,
+      "id_dataset": 28,
+      "nomor_kitab": 28,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Anas bin Malik radhiyallahu 'anhu",
+      "perawi_en": "Anas (May Allah be pleased with him) reported:",
+      "sumber": "HR. Bukhari",
+      "arab": "وعن أنس رضي الله عنه قال‏:‏ لما ثقل النبي صلى الله عليه وسلم جعل يتغشاه الكرب فقالت فاطمة رضي الله عنها‏:‏ واكرب أبتاه‏.‏ فقال ‏:‏ ‏\n\"‏ليس على أبيك كرب بعد اليوم‏\"‏ فلما مات قالت ‏:‏ يا أبتاه أجاب رباً دعاه، يا أبتاه جنة الفردوس مأواه، يا أبتاه إلى جبريل ننعاه، فلما دفن قالت ‏:‏ فاطمة رضي الله عنها‏:‏ أطابت أنفسكم أن تحثوا على رسول الله صلى الله عليه وسلم التراب‏؟‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+      "terjemah_en": "When the last illness of Messenger of Allah (ﷺ) made him unconscious, Fatimah (May Allah be pleased with her) exclaimed: \"Ah, the distress of my dear father.\" He (ﷺ) said, \"There will be no distress for your father after today\". When he died she said: \"My father, Allah has called you back and you have responded to His Call. O father! Garden of Firdaus is your abode. O father! We announce to Jibril your death.\" When he was buried, she said: \"Are you satisfied now that you put earth over (the grave of) Messenger of Allah (ﷺ)?\"",
+      "terjemah_id": "Dari Anas radhiyallahu 'anhu, ia berkata: Ketika sakit Nabi ﷺ semakin berat, beliau mulai diliputi kepayahan. Maka Fathimah radhiyallahu 'anha berkata: \"Aduhai, beratnya penderitaan ayahku.\" Beliau bersabda: \"Tidak ada lagi penderitaan atas ayahmu setelah hari ini.\" Ketika beliau wafat, Fathimah berkata: \"Wahai ayahku, engkau telah memenuhi panggilan Rabb yang memanggilmu. Wahai ayahku, surga Firdaus tempat kembalimu. Wahai ayahku, kepada Jibril kami sampaikan kabar wafatmu.\" Ketika beliau telah dimakamkan, Fathimah radhiyallahu 'anha berkata: \"Relakah hati kalian menaburkan tanah ke atas Rasulullah ﷺ?\" (HR. Bukhari)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Nabi ﷺ pun merasakan beratnya sakit menjelang wafat. Sedih karena kehilangan itu wajar, dan bagi beliau tidak ada lagi penderitaan setelah itu.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh kisah dari teks hadist. Rasulullah ﷺ hanya cahaya nur (redup saat sakit). Wafat dan pemakaman tidak digambarkan, hanya label dan suasana. Fathimah tampak dari belakang, berkerudung."
+      },
+      "sabda_arab": "لَيْسَ عَلَى أَبِيكِ كَرْبٌ بَعْدَ الْيَوْمِ",
+      "sabda_arti": "\"Tidak ada lagi penderitaan atas ayahmu setelah hari ini.\"",
+      "sabda_sumber": "HR. Bukhari",
+      "sabda_penutup": "بَعْدَ الْيَوْمِ",
+      "pelajaran": [
+        "Nabi ﷺ pun merasakan beratnya sakit",
+        "Sedih saat kehilangan itu wajar",
+        "Kematian adalah kembali kepada Allah"
+      ],
+      "video": {
+        "durasi": 75.99,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 7.66,
+            "latar": "iso_v63_kamar",
+            "latar_per_kalimat": [
+              "iso_v63_kamar@dekat",
+              "iso_v63_fathimah@samping"
+            ],
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 7.66,
+            "selesai": 21.42,
+            "latar": "iso_v63_kamar",
+            "latar_per_kalimat": [
+              "iso_v63_kamar@samping",
+              "iso_v63_fathimah@dekat"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 21.42,
+            "selesai": 33.61,
+            "latar": "iso_v63_kamar",
+            "latar_per_kalimat": [
+              "iso_v63_kamar@dekat",
+              "iso_v63_tenang@dolly"
+            ],
+            "badge": "HR. Bukhari",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 33.61,
+            "selesai": 58.57,
+            "latar": "iso_v63_sunyi",
+            "latar_per_kalimat": [
+              "iso_v63_sunyi@samping",
+              "iso_v63_firdaus@dolly",
+              "iso_v63_sunyi@geser",
+              "iso_v63_makam@samping"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 58.57,
+            "selesai": 70.09,
+            "latar": "iso_v63_tenang",
+            "latar_per_kalimat": [
+              "iso_v63_tenang@samping",
+              "iso_v63_sunyi@dolly",
+              "iso_v63_firdaus@geser"
+            ],
+            "badge": "Riyadus Shalihin No. 28",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 70.09,
+            "selesai": 75.99,
+            "latar": "iso_v63_tenang",
+            "follow_mulai": 71.69
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.02,
+            "isi": "Fathimah sedih melihat ayahnya *kesakitan.*",
+            "lama_ucap": 2.52
+          },
+          {
+            "mulai": 4.02,
+            "selesai": 7.66,
+            "isi": "Apa jawaban *Nabi ﷺ?*",
+            "lama_ucap": 2.16
+          },
+          {
+            "mulai": 7.66,
+            "selesai": 15.78,
+            "isi": "Anas meriwayatkan, ketika sakit Nabi ﷺ semakin *berat*, beliau merasakan kepayahan.",
+            "lama_ucap": 7.08
+          },
+          {
+            "mulai": 15.78,
+            "selesai": 21.42,
+            "isi": "Fathimah berkata: *aduhai, beratnya* penderitaan ayahku.",
+            "lama_ucap": 4.67
+          },
+          {
+            "mulai": 21.42,
+            "selesai": 24.78,
+            "isi": "Beliau ﷺ *bersabda:*",
+            "lama_ucap": 2.5
+          },
+          {
+            "mulai": 24.78,
+            "selesai": 29.13,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 29.13,
+            "selesai": 33.61,
+            "isi": "\"Tidak ada lagi *penderitaan* atas ayahmu setelah hari ini.\"",
+            "lama_ucap": 3.4
+          },
+          {
+            "mulai": 33.61,
+            "selesai": 41.53,
+            "isi": "Ketika beliau wafat, Fathimah berkata: wahai ayahku, engkau telah *memenuhi panggilan* Rabbmu.",
+            "lama_ucap": 6.76
+          },
+          {
+            "mulai": 41.53,
+            "selesai": 49.29,
+            "isi": "Wahai ayahku, *surga Firdaus* tempat kembalimu. Kepada *Jibril* kami sampaikan kabar wafatmu.",
+            "lama_ucap": 6.6
+          },
+          {
+            "mulai": 49.29,
+            "selesai": 52.93,
+            "isi": "Setelah beliau dimakamkan, Fathimah berkata:",
+            "lama_ucap": 2.83
+          },
+          {
+            "mulai": 52.93,
+            "selesai": 58.57,
+            "isi": "*Relakah* hati kalian menaburkan tanah ke atas Rasulullah ﷺ?",
+            "lama_ucap": 4.4
+          },
+          {
+            "mulai": 58.57,
+            "selesai": 63.05,
+            "isi": "Nabi ﷺ pun merasakan *beratnya* sakit.",
+            "lama_ucap": 4.34
+          },
+          {
+            "mulai": 63.05,
+            "selesai": 66.49,
+            "isi": "Sedih saat kehilangan itu *wajar.*",
+            "lama_ucap": 2.92
+          },
+          {
+            "mulai": 66.49,
+            "selesai": 70.09,
+            "isi": "Kematian adalah *kembali* kepada Allah.",
+            "lama_ucap": 3.0
+          },
+          {
+            "mulai": 70.09,
+            "selesai": 71.69,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.53
+          },
+          {
+            "mulai": 71.69,
+            "selesai": 75.99,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.4
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-63-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 25.18,
+          "selesai": 28.54,
+          "kata": [
+            25.42,
+            25.82,
+            26.3,
+            26.86,
+            27.5,
+            27.82
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Sabar"
+    },
+    {
+      "nomor": 64,
+      "id_dataset": 29,
+      "nomor_kitab": 29,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Usamah bin Zaid radhiyallahu 'anhuma",
+      "perawi_en": "Usamah bin Zaid (May Allah be pleased with them) narrated:",
+      "sumber": "Muttafaq 'alaih",
+      "arab": "وعن أبي زيد أسامة بن زيد بن حارثة مولى رسول الله صلى الله عليه وسلم وحبه وابن حبه، رضي الله عنهما، قال‏:‏ أرسلت بنت النبي صلى الله عليه وسلم ‏:‏ إن ابني قد احتضر فاشهدنا، فأرسل يقرئ السلام ويقول‏:‏ ‏\"‏إن لله ما أخذ، وله ما أعطى، وكل شيء عنده بأجل مسمى، فلتصبر ولتحتسب‏\"‏ فأرسلت إليه تقسم عليه ليأتينها‏.‏ فقام ومعه سعد بن عبادة، ومعاذ بن جبل، وأبي بن كعب، وزيد بن ثابت، ورجال رضي الله عنهم، فرفع إلى رسول الله صلى الله عليه وسلم الصبي فأقعده في حجره ونفسه تقعقع، ففاضت عيناه، فقال سعد‏:‏ يا رسول الله ماهذا‏؟‏ فقال‏:‏ ‏\"‏هذه رحمة جعلها الله تعالى في قلوب عباده‏\"‏ وفى رواية ‏:‏ ‏\"‏في قلوب من شاء من عباده وإنما يرحم الله من عباده الرحماء‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+      "terjemah_en": "The daughter of the Prophet (ﷺ) sent for him as her child was dying, but the Prophet (ﷺ) returned the messenger and sent her good wishes saying, \"Whatever Allah takes away or gives, belongs to Him, and everything with Him has a limited fixed term (in this world), and so she should be patient and anticipate Allah's reward.\" She again sent for him adjuring him for the sake of Allah to come. The Messenger of Allah, accompanied with Sa'd bin 'Ubadah, Mu'adh bin Jabal, Ubayy bin Ka'b, Zaid bin Thabit and some other men went to see her. The child was lifted up to the Messenger of Allah while his breath was disturbed in his chest. On seeing that, the eyes of the Prophet (ﷺ) streamed with tears. Sa'd said, \"O Messenger of Allah! What is this?\" He replied, \"It is compassion which Allah has placed in the hearts of His slaves, Allah is Compassionate only to those among His slaves who are compassionate (to others)\".Another version says: Messenger of Allah (ﷺ) said, \"Allah shows compassion only to those among His slaves who are compassionate\"..",
+      "terjemah_id": "Dari Abu Zaid Usamah bin Zaid bin Haritsah, maula Rasulullah ﷺ, kesayangan beliau dan putra kesayangan beliau, radhiyallahu 'anhuma, ia berkata: Putri Nabi ﷺ mengutus seseorang kepada beliau: \"Sesungguhnya putraku menjelang wafat, maka datanglah kepada kami.\" Beliau mengutus kembali, menyampaikan salam, dan bersabda: \"Sesungguhnya milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia beri. Segala sesuatu di sisi-Nya ada ajal yang telah ditentukan. Maka hendaklah ia bersabar dan mengharap pahala.\" Lalu putri beliau mengutus lagi, bersumpah agar beliau benar-benar datang. Maka beliau berangkat bersama Sa'd bin 'Ubadah, Mu'adz bin Jabal, Ubay bin Ka'b, Zaid bin Tsabit, dan beberapa orang lainnya radhiyallahu 'anhum. Anak itu diangkat kepada Rasulullah ﷺ, lalu beliau mendudukkannya di pangkuan beliau, sementara napasnya tersengal-sengal. Maka berlinanglah kedua mata beliau. Sa'd berkata: \"Wahai Rasulullah, apa ini?\" Beliau bersabda: \"Ini adalah rahmat yang Allah Ta'ala jadikan di hati hamba-hamba-Nya.\" Dalam riwayat lain: \"di hati hamba-hamba yang Dia kehendaki. Dan sesungguhnya Allah hanya menyayangi hamba-hamba-Nya yang penyayang.\" (Muttafaq 'alaih)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Semua milik Allah dan ada ajalnya, maka bersabar dan mengharap pahala. Air mata karena kasih sayang adalah rahmat, bukan tanda tidak sabar.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh kisah dari teks hadist. Rasulullah ﷺ hanya cahaya nur; air mata ditunjukkan dengan label, bukan wajah. Anak tidak digambarkan wafat. Para sahabat tanpa nama di layar kecuali label."
+      },
+      "sabda_arab": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+      "sabda_arti": "\"Milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia beri. Segala sesuatu di sisi-Nya ada ajalnya. Hendaklah ia bersabar dan mengharap pahala.\"",
+      "sabda_sumber": "Muttafaq 'alaih",
+      "sabda_penutup": "فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+      "pelajaran": [
+        "Semua milik Allah, kembali kepada-Nya",
+        "Air mata kasih sayang adalah rahmat",
+        "Sayangilah sesama, agar disayang Allah"
+      ],
+      "video": {
+        "durasi": 92.35,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.01,
+            "latar": "iso_v64_pangku",
+            "latar_per_kalimat": [
+              "iso_v64_pangku@dekat",
+              "iso_v64_saad@samping"
+            ],
+            "badge": "KISAH DALAM HADIST"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 9.01,
+            "selesai": 18.35,
+            "latar": "iso_v64_utusan",
+            "latar_per_kalimat": [
+              "iso_v64_utusan@samping"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 18.35,
+            "selesai": 43.9,
+            "latar": "iso_majelis_nur",
+            "latar_per_kalimat": [
+              "iso_majelis_nur@dekat",
+              "iso_v64_utusan@dolly",
+              "iso_v64_utusan@geser"
+            ],
+            "badge": "Muttafaq 'alaih",
+            "label_kartu": "SABDA RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 43.9,
+            "selesai": 75.04,
+            "latar": "iso_v64_berangkat",
+            "latar_per_kalimat": [
+              "iso_v64_utusan@rendah",
+              "iso_v64_berangkat@putar",
+              "iso_v64_pangku@dekat",
+              "iso_v64_saad@samping",
+              "iso_v64_pangku@dolly",
+              "iso_v64_rahmat@geser"
+            ]
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 75.04,
+            "selesai": 86.02,
+            "latar": "iso_v64_rahmat",
+            "latar_per_kalimat": [
+              "iso_v64_rahmat@samping",
+              "iso_v64_pangku@dolly",
+              "iso_v64_rahmat@geser"
+            ],
+            "badge": "Riyadus Shalihin No. 29",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 86.02,
+            "selesai": 92.35,
+            "latar": "iso_v64_rahmat",
+            "follow_mulai": 88.05
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.5,
+            "isi": "Air mata Nabi ﷺ *berlinang.*",
+            "lama_ucap": 3.12
+          },
+          {
+            "mulai": 4.5,
+            "selesai": 9.01,
+            "isi": "Sa'd bertanya: *apa ini*, wahai Rasulullah?",
+            "lama_ucap": 3.0
+          },
+          {
+            "mulai": 9.01,
+            "selesai": 18.35,
+            "isi": "Usamah bin Zaid meriwayatkan, putri Nabi ﷺ mengirim kabar: putraku *menjelang wafat*, datanglah.",
+            "lama_ucap": 8.16
+          },
+          {
+            "mulai": 18.35,
+            "selesai": 21.12,
+            "isi": "Beliau mengirim salam dan *pesan:*",
+            "lama_ucap": 1.88
+          },
+          {
+            "mulai": 21.12,
+            "selesai": 32.75,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 32.75,
+            "selesai": 38.25,
+            "isi": "\"Milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia *beri.*\"",
+            "lama_ucap": 4.52
+          },
+          {
+            "mulai": 38.25,
+            "selesai": 43.9,
+            "isi": "\"Semua ada *ajalnya.* Hendaklah ia bersabar dan mengharap pahala.\"",
+            "lama_ucap": 4.51
+          },
+          {
+            "mulai": 43.9,
+            "selesai": 48.3,
+            "isi": "Putrinya mengutus lagi, *bersumpah* agar beliau datang.",
+            "lama_ucap": 3.33
+          },
+          {
+            "mulai": 48.3,
+            "selesai": 54.45,
+            "isi": "Beliau berangkat bersama Sa'd bin 'Ubadah, Mu'adz bin Jabal, dan para sahabat *lainnya.*",
+            "lama_ucap": 5.03
+          },
+          {
+            "mulai": 54.45,
+            "selesai": 60.55,
+            "isi": "Anak itu dipangku beliau, napasnya *tersengal.* Mata beliau pun berlinang.",
+            "lama_ucap": 5.06
+          },
+          {
+            "mulai": 60.55,
+            "selesai": 64.74,
+            "isi": "Sa'd bertanya: wahai Rasulullah, *apa ini?*",
+            "lama_ucap": 3.11
+          },
+          {
+            "mulai": 64.74,
+            "selesai": 70.94,
+            "isi": "Beliau bersabda: ini adalah *rahmat* yang Allah jadikan di hati hamba-hamba-Nya.",
+            "lama_ucap": 5.17
+          },
+          {
+            "mulai": 70.94,
+            "selesai": 75.04,
+            "isi": "Dan Allah hanya menyayangi hamba-Nya yang *penyayang.*",
+            "lama_ucap": 3.04
+          },
+          {
+            "mulai": 75.04,
+            "selesai": 78.95,
+            "isi": "Semua milik Allah, *kembali* kepada-Nya.",
+            "lama_ucap": 2.86
+          },
+          {
+            "mulai": 78.95,
+            "selesai": 82.26,
+            "isi": "Air mata kasih sayang adalah *rahmat.*",
+            "lama_ucap": 2.29
+          },
+          {
+            "mulai": 82.26,
+            "selesai": 86.02,
+            "isi": "*Sayangilah* sesama, agar disayang Allah.",
+            "lama_ucap": 2.74
+          },
+          {
+            "mulai": 86.02,
+            "selesai": 88.05,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.1
+          },
+          {
+            "mulai": 88.05,
+            "selesai": 92.35,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.4
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-64-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 21.52,
+          "selesai": 32.24,
+          "kata": [
+            21.6,
+            21.92,
+            22.72,
+            23.04,
+            24.0,
+            24.56,
+            24.88,
+            26.0,
+            26.56,
+            27.12,
+            27.96,
+            28.72,
+            30.24,
+            31.12
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Sabar"
+    },
+    {
+      "nomor": 65,
+      "id_dataset": 30,
+      "nomor_kitab": 30,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Shuhaib bin Sinan radhiyallahu 'anhu",
+      "perawi_en": "Suhaib (May Allah be pleased with him) reported that the Messenger of Allah (ﷺ) said, \"There lived a king before you and he had a court magician. As he (the magician) grew old, he said to the king:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن صهيب رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\n\"‏ كان ملك فيمن كان قبلكم، وكان له ساحرٌ، فلما كبر قال للملك ‏:‏  إني قد كبرت فابعث إلى غلاماً أعلمه السحر؛ فبعث إليه غلاماً يعلمه،  وكان في  طريقه إذا سلك راهبٌ، فقعد إليه وسمع كلامه فأعجبه، وكان إذا أتى الساحر مر بالراهب وقعد إليه، فإذا أتى الساحر ضربه، فشكا ذلك إلى الراهب فقال‏:‏ إذا خشيت الساحر فقال‏:‏ حبسني أهلي، وإذا خشيت أهلك فقل‏:‏ حبسني الساحر‏.‏ \nفبينما هو على ذلك إذ أتى على دابةٍ عظيمةٍ قد حبست الناس فقال‏:‏ اليوم أعلم آلساحر أفضل أم الراهب أفضل‏؟‏ فآخذ حجراً فقال‏:‏ اللهم إن كان أمر الراهب أحب إليك من أمر الساحر فاقتل هذه الدابة حتى يمضي الناس، فرماها فقتلها ومضى الناس، فأتى الراهب فأخبره‏.‏ فقال له الراهب‏:‏ أي بني أنت اليوم أفضل مني، قد بلغ أمرك ما أرى، وإنك ستبتلى، فإن ابتليت فلا تدل علي؛ وكان الغلام يبرئ الأكمه والأبرص، ويداوي الناس من سائر الأدواء‏.‏ فسمع جليس للملك كان قد عمي، فأتاه بهدايا كثيرةٍ فقال‏:‏ ما هاهُنا لك أجمع إن أنت شفيتنى، فقال‏:‏ إني لا أشفي أحداً إنما يشفى الله تعالى، فإن آمنت بالله دعوت الله فشفاك، فآمن بالله تعالى فشفاه الله تعالى، فأتى الملك فجلس إليه كما كان يجلس فقال له الملك‏:‏ من ردّ عليك بصرك‏؟‏ فقال‏:‏ ربي قال‏:‏ ولك رب غيري ‏؟‏‏(‏ قال‏:‏ ربي وربك الله، فأخذه فلم يزل يعذبه حتى دل على الغلام، فجئ بالغلام فقال له الملك‏:‏ أى بني قد بلغ من سحرك ما تبرئ الأكمه والأبرص وتفعل وتفعل فقال‏:‏ إني لا أشفي أحداً، إنما يشفي الله تعالى، فأخذه فلم يزل يعذبه حتى دل على الراهب؛ فجيء بالراهب فقيل له‏:‏ ارجع عن دينك، فأبى ، فدعا بالمنشار فوضع المنشار في مفرق رأسه، فشقه حتى وقع شقاه، ثم جيء بجليس الملك فقيل له‏:‏ ارجع عن دينك فأبى، فوضع المنشار في مفرق رأسه، فشقه به حتى وقع شقاه، ثم جيء بالغلام فقيل له ارجع عن دينك فأبى، فدفعه إلى نفر من أصحابه فقال‏:‏ اذهبوا به إلى جبل كذا وكذا فاصعدوا به الجبل فقال‏:‏ اللهم اكفنيهم بما شئت، فرجف بهم الجبل فسقطوا، وجاء يمشي إلى الملك، فقال له الملك‏:‏ ما فعل أصحابك‏؟‏ فقال‏:‏ كفانيهم الله تعالى، فدفعه إلى نفر من أصحابه فقال ‏:‏ اذهبوا به فاحملوه في قرقور وتوسطوا به البحر، فإن رجع عن دينه وإلا فاقذفوه، فذهبوا به فقال‏:‏ اللهم اكفنيهم بما شئت، فانكفأت بهم السفينة فغرقوا، وجاء يمشي إلى الملك‏.‏ فقال له الملك ‏:‏ ما فعل أصحابك‏؟‏ فقال‏:‏ كفانيهم الله تعالى‏.‏ فقال الملك إنك لست بقاتلي حتى تفعل ما آمرك به‏.‏ قال ‏:‏ ما هو‏؟‏ قال ‏:‏ تجمع الناس في صعيد واحد، وتصلبني على جذع ، ثم خذ سهماً من كنانتي، ثم ضع السهم في كبد القوس ثم قل‏:‏ بسم الله رب الغلام ثم ارمني، فإنك إن فعلت ذلك قتلتني ‏.‏ فجمع الناس في صعيد واحد، وصلبه على جذع، ثم أخذ سهما من كنانته، ثم وضع السهم في كبد القوس، ثم قال‏:‏ بسم الله رب الغلام، ثم رماه فوقع السهم في صدغه، فوضع يده في صدغه فمات‏.‏ فقال الناس آمنا برب الغلام، فأتى الملك فقيل له‏:‏ أرأيت ما كنت تحذر قد والله نزل بك حذرك‏.‏ قد آمن الناس‏.‏ فأمر بالأخدود بأفواه السكك فخدت وأضرم فيها النيران وقال‏:‏ من لم يرجع عن دينه فأقحموه فيها أو قيل له ‏:‏ اقتحم ، ففعلوا حتى جاءت امرأة ومعها صبى لها، فتقاعست ان تقع فيها، فقال لها الغلام‏:‏ يا أماه اصبري فإنك على الحق‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "'I have grown old, so send me a young boy in order to teach him magic.' The king sent him a young boy to serve the purpose. And on his way (to the magician) the young boy met a monk to whom he listened to and liked it. It became his habit that on his way to the magician, he would meet the monk and sit there and would come to the magician (late). The magician used to beat him because of this delay. He complained about this to the monk who said to him: 'When you feel afraid of the magician, say: Members of my family detained me. And when you fear your family, say: The magician detained me.' It so happened that there came a huge beast and it blocked the way of the people, and the young boy said: 'I will know today whether the magician or the monk is better.' He picked up a stone and said: 'O Allah, if the way of the monk is dearer to You than the way of the magician, bring about death to the animal so that the people be able to move about freely.' He threw that stone at it and killed it and the people began to move about freely. He then came to the monk and told him the story. The monk said: 'Son, today you are superior to me. You have come to a stage where I feel that you would be soon put to a trial, and in case you are put to a trial, do not reveal me.' That young boy began to heal those born blind and the lepers and he, in fact, began to cure people from all kinds of illnesses. When a courtier of the king who had gone blind heard about him, he came to him with numerous gifts and said, 'If you cure me, all these things will be yours.' He said, 'I myself do not cure anyone. It is Allah, the Exalted, Alone Who cures; and if you affirm faith in Allah, I shall also supplicate to Allah to cure you.' This courtier affirmed his faith in Allah and Allah cured him. He came to the king and sat by his side as he used to sit before. The king said to him, 'Who restored your eyesight?' He said, 'My Rubb.' Thereupon he said, 'Do you have another lord besides me?' He said, 'My Rubb and your Rubb is Allah.' So the king kept torturing him untill he revealed the young boy. The young boy was thus summoned and the king said to him, 'O boy, it has been conveyed to me that you have become so much proficient in your magic that you cure the blind and the lepers and you do such and such.' Thereupon he said, 'I do not cure anyone; it is Allah Alone Who cures,' and the king took hold of him and began to torture him until he revealed of the monk. The monk was summoned and it was said to him: 'You should turn back from your religion.' But he refused. The king sent for a saw, placed it in the middle of his head and cut him into two parts that fell down. Then the courtier of the king was brought forward and it was said to him: 'Turn back from your religion.' He, too, refused, and the saw was placed in the midst of his head and he was torn into two parts. Then the boy was sent for and it was said to him: 'Turn back from your religion.' He refused. The king then handed him over to a group of his courtiers, and said to them: 'Take him to such and such mountain; make him climb up that mountain and when you reach its peak ask him to renounce his Faith. If he refuses to do so, push him to his death.' So they took him and made him climb up the mountain and he said: 'O Allah, save me from them in any way you like,' and the mountain began to shake and they all fell down (dead) and that young boy came walking to the king. The king said to him, 'What happened to your companions?' He said, 'Allah has saved me from them.' He again handed him to some of his courtiers and said: 'Take him and carry him in a boat and when you reach the middle of the sea, ask him to renounce his religion. If he does not renounce his religion throw him (into the water).' So they took him and he said: 'O Allah, save me from them.' The boat turned upside down and they all drowned except the young boy who came walking to the king. The king said to him, 'What happened to your companions?' He said, 'Allah has saved me from them,' and he said to the king: 'You cannot kill me until you do what I command you to do.' The king asked, 'What is that?' He said, 'Gather all people in one place and tie me up to the trunk of a tree, then take an arrow from my quiver and say: With the Name of Allah, the Rubb of the boy; then shoot me. If you do that you will be able to kill me.' 'The king called the people in an open field and tied the young boy to the trunk of a tree. He took out an arrow from his quiver, fixed in the bow and said, 'With the Name of Allah, the Rubb of the young boy,' he then shot the arrow and it hit the boy's temple. The young boy placed his hand upon the temple where the arrow had hit him and died. The people then said: 'We believe in the Rubb of this young boy.' The king was told: 'Do you see what you were afraid of, by Allah it has taken place; all people have believed.' The king then commanded that trenches be dug and fire lit in them, and said: 'He who would not turn back from his (the young boy's) religion, throw him in the fire' or 'he would be ordered to jump into it.' They did so till a woman came with her child. She felt hesitant in jumping into the fire. The child said to her: 'O mother! Endure (this ordeal) for you are on the Right Path\"..",
+      "terjemah_id": "Dari Shuhaib radhiyallahu 'anhu, bahwa Rasulullah ﷺ bersabda: \"Dahulu ada seorang raja pada umat sebelum kalian. Ia memiliki seorang tukang sihir. Ketika tukang sihir itu sudah tua, ia berkata kepada raja: 'Aku sudah tua, kirimkan kepadaku seorang pemuda untuk kuajari sihir.' Maka raja mengirimkan seorang pemuda. Di jalan yang dilalui pemuda itu ada seorang rahib. Ia duduk dan mendengarkan ucapannya, dan ia kagum. Setiap kali hendak ke tukang sihir, ia mampir ke rahib dan duduk bersamanya; lalu bila sampai ke tukang sihir, ia dipukul. Ia mengadukan hal itu kepada rahib. Rahib berkata: 'Jika engkau takut kepada tukang sihir, katakan: keluargaku menahanku. Jika engkau takut kepada keluargamu, katakan: tukang sihir menahanku.' Suatu ketika datang seekor binatang besar yang menghalangi jalan orang-orang. Pemuda itu berkata: 'Hari ini aku akan tahu, tukang sihir yang lebih utama atau rahib.' Ia mengambil batu dan berkata: 'Ya Allah, jika urusan rahib lebih Engkau cintai daripada urusan tukang sihir, matikanlah binatang ini agar orang-orang bisa lewat.' Ia melemparnya hingga binatang itu mati dan orang-orang pun lewat. Ia mendatangi rahib dan mengabarkannya. Rahib berkata: 'Wahai anakku, hari ini engkau lebih utama dariku. Urusanmu telah sampai pada apa yang kulihat. Engkau akan diuji; jika engkau diuji, jangan tunjukkan aku.' Pemuda itu dapat menyembuhkan orang buta sejak lahir dan penyakit belang, serta mengobati orang dari berbagai penyakit. Seorang teman duduk raja yang buta mendengarnya. Ia datang dengan banyak hadiah dan berkata: 'Semua ini untukmu jika engkau menyembuhkanku.' Pemuda itu berkata: 'Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala. Jika engkau beriman kepada Allah, aku akan berdoa kepada Allah agar Dia menyembuhkanmu.' Ia pun beriman kepada Allah, lalu Allah menyembuhkannya. Ia mendatangi raja dan duduk seperti biasanya. Raja bertanya: 'Siapa yang mengembalikan penglihatanmu?' Ia menjawab: 'Rabbku.' Raja berkata: 'Engkau punya rabb selain aku?' Ia menjawab: 'Rabbku dan Rabbmu adalah Allah.' Raja pun menangkapnya dan terus menyiksanya hingga ia menunjukkan pemuda itu. Pemuda itu didatangkan, dan raja berkata: 'Wahai anakku, sihirmu telah sampai pada tingkat dapat menyembuhkan orang buta dan belang, dan engkau melakukan ini dan itu.' Ia menjawab: 'Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala.' Raja menangkapnya dan terus menyiksanya hingga ia menunjukkan rahib. Rahib didatangkan dan dikatakan kepadanya: 'Tinggalkan agamamu!' Ia menolak. Raja meminta gergaji, lalu meletakkannya di tengah kepalanya dan membelahnya hingga terbelah dua. Kemudian teman duduk raja didatangkan dan dikatakan kepadanya: 'Tinggalkan agamamu!' Ia menolak, lalu diperlakukan sama. Kemudian pemuda itu didatangkan dan dikatakan kepadanya: 'Tinggalkan agamamu!' Ia menolak. Raja menyerahkannya kepada sekelompok pengikutnya dan berkata: 'Bawa ia ke gunung ini, naiklah bersamanya. Jika ia meninggalkan agamanya (biarkan); jika tidak, lemparkan ia.' Mereka membawanya naik gunung. Ia berdoa: 'Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki.' Gunung itu berguncang dan mereka berjatuhan. Ia datang berjalan menemui raja. Raja bertanya: 'Apa yang terjadi pada teman-temanmu?' Ia menjawab: 'Allah Ta'ala telah melindungiku dari mereka.' Raja menyerahkannya kepada kelompok lain dan berkata: 'Bawa ia dengan perahu ke tengah laut. Jika ia meninggalkan agamanya (biarkan); jika tidak, lemparkan ia.' Mereka membawanya. Ia berdoa: 'Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki.' Perahu itu terbalik dan mereka tenggelam. Ia datang berjalan menemui raja. Raja bertanya: 'Apa yang terjadi pada teman-temanmu?' Ia menjawab: 'Allah Ta'ala telah melindungiku dari mereka.' Lalu ia berkata kepada raja: 'Engkau tidak akan bisa membunuhku sampai engkau melakukan apa yang kuperintahkan.' Raja bertanya: 'Apa itu?' Ia berkata: 'Kumpulkan orang-orang di satu tanah lapang, saliblah aku di batang pohon, ambil satu anak panah dari tempat panahku, letakkan di busur, lalu ucapkan: Bismillah, Rabb pemuda ini. Kemudian panahlah aku. Jika engkau melakukannya, engkau dapat membunuhku.' Raja mengumpulkan orang-orang di satu tanah lapang, menyalibnya di batang pohon, mengambil satu anak panah dari tempat panahnya, meletakkannya di busur, lalu mengucapkan: 'Bismillah, Rabb pemuda ini.' Kemudian ia memanahnya, dan panah itu mengenai pelipisnya. Pemuda itu meletakkan tangannya di pelipisnya, lalu wafat. Orang-orang berkata: 'Kami beriman kepada Rabb pemuda ini.' Raja didatangi dan dikatakan kepadanya: 'Tahukah engkau, apa yang engkau khawatirkan, demi Allah, telah menimpamu. Orang-orang telah beriman.' Maka raja memerintahkan agar digali parit-parit di mulut jalan-jalan, lalu dinyalakan api di dalamnya. Ia berkata: 'Siapa yang tidak meninggalkan agamanya, ceburkan ia ke dalamnya,' atau dikatakan kepadanya: 'Masuklah!' Mereka pun melakukannya, hingga datang seorang wanita bersama bayinya. Ia ragu untuk masuk ke dalamnya. Maka bayinya berkata: 'Wahai ibu, bersabarlah, sesungguhnya engkau di atas kebenaran.'\" (HR. Muslim)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh isi dari teks hadist (diringkas, tanpa tambahan). Rasulullah ﷺ hanya cahaya nur. Penyiksaan, pembunuhan, jatuh, tenggelam, panah, dan parit api TIDAK digambarkan: hanya label dan suasana (tempat kosong, cahaya api dari jauh). Raja, tukang sihir, rahib, pemuda: tokoh biasa. Ibu berkerudung tampak dari belakang."
+      },
+      "sabda_arab": "إِنِّي لَا أَشْفِي أَحَدًا، إِنَّمَا يَشْفِي اللَّهُ تَعَالَى",
+      "sabda_arti": "\"Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "يَشْفِي اللَّهُ تَعَالَى",
+      "pelajaran": [
+        "Kesembuhan hanya dari Allah",
+        "Pilih jalan yang Allah cintai"
+      ],
+      "video": {
+        "durasi": 82.31,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 8.9,
+            "latar": "iso_v65_rahib",
+            "latar_per_kalimat": [
+              "iso_v65_rahib@dekat",
+              "iso_v65_obati@samping"
+            ],
+            "badge": "KISAH DALAM HADIST (1/3)"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 8.9,
+            "selesai": 53.91,
+            "latar": "iso_v65_istana",
+            "latar_per_kalimat": [
+              "iso_v65_istana@samping",
+              "iso_v65_rahib@geser",
+              "iso_v65_hadang@dolly",
+              "iso_v65_lempar@dekat",
+              "iso_v65_obati@samping",
+              "iso_v65_hadiah@rendah"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 53.91,
+            "selesai": 71.02,
+            "latar": "iso_v65_hadiah",
+            "latar_per_kalimat": [
+              "iso_v65_hadiah@dekat",
+              "iso_v65_sembuh@dolly",
+              "iso_v65_sembuh@samping"
+            ],
+            "badge": "HR. Muslim",
+            "label_kartu": "KISAH DARI RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 71.02,
+            "selesai": 76.4,
+            "latar": "iso_v65_sembuh",
+            "latar_per_kalimat": [
+              "iso_v65_sembuh@samping",
+              "iso_v65_rahib@dolly"
+            ],
+            "badge": "Riyadus Shalihin No. 30",
+            "label_kartu": "BERSAMBUNG KE BAGIAN 2"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 76.4,
+            "selesai": 82.31,
+            "latar": "iso_v65_sembuh",
+            "follow_mulai": 78.11
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 4.82,
+            "isi": "Disuruh belajar sihir, ia justru memilih *iman.*",
+            "lama_ucap": 3.49
+          },
+          {
+            "mulai": 4.82,
+            "selesai": 8.9,
+            "isi": "Kisah pemuda dan raja, *bagian 1.*",
+            "lama_ucap": 2.71
+          },
+          {
+            "mulai": 8.9,
+            "selesai": 20.35,
+            "isi": "Rasulullah ﷺ bercerita: dahulu ada seorang *raja* dengan tukang sihirnya. Tukang sihir itu meminta seorang pemuda untuk diajari sihir.",
+            "lama_ucap": 10.6
+          },
+          {
+            "mulai": 20.35,
+            "selesai": 27.18,
+            "isi": "Di jalan, pemuda itu bertemu seorang *rahib.* Ia duduk mendengarnya, dan ia kagum.",
+            "lama_ucap": 5.81
+          },
+          {
+            "mulai": 27.18,
+            "selesai": 31.47,
+            "isi": "Suatu hari, seekor binatang besar *menghalangi* jalan orang-orang.",
+            "lama_ucap": 3.62
+          },
+          {
+            "mulai": 31.47,
+            "selesai": 42.08,
+            "isi": "Ia melempar batu sambil berdoa: Ya Allah, jika urusan rahib lebih Engkau cintai, *matikanlah* binatang ini. Binatang itu mati.",
+            "lama_ucap": 9.59
+          },
+          {
+            "mulai": 42.08,
+            "selesai": 49.41,
+            "isi": "Rahib berkata: engkau akan *diuji.* Pemuda itu pun mengobati orang buta dan berbagai penyakit.",
+            "lama_ucap": 6.6
+          },
+          {
+            "mulai": 49.41,
+            "selesai": 53.91,
+            "isi": "Seorang teman duduk raja yang buta datang membawa *banyak hadiah.*",
+            "lama_ucap": 3.85
+          },
+          {
+            "mulai": 53.91,
+            "selesai": 55.55,
+            "isi": "Pemuda itu *menjawab:*",
+            "lama_ucap": 0.96
+          },
+          {
+            "mulai": 55.55,
+            "selesai": 62.3,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 62.3,
+            "selesai": 67.38,
+            "isi": "\"Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah *Allah.*\"",
+            "lama_ucap": 4.27
+          },
+          {
+            "mulai": 67.38,
+            "selesai": 71.02,
+            "isi": "Ia pun beriman, dan Allah *menyembuhkannya.*",
+            "lama_ucap": 2.9
+          },
+          {
+            "mulai": 71.02,
+            "selesai": 73.71,
+            "isi": "Kesembuhan hanya dari *Allah.*",
+            "lama_ucap": 2.03
+          },
+          {
+            "mulai": 73.71,
+            "selesai": 76.4,
+            "isi": "Pilih jalan yang *Allah cintai.*",
+            "lama_ucap": 1.93
+          },
+          {
+            "mulai": 76.4,
+            "selesai": 78.11,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.18
+          },
+          {
+            "mulai": 78.11,
+            "selesai": 82.31,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.3
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-65-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 55.95,
+          "selesai": 61.79,
+          "kata": [
+            56.11,
+            56.83,
+            57.23,
+            57.87,
+            59.15,
+            59.87,
+            60.35,
+            60.83
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Sabar"
+    },
+    {
+      "nomor": 66,
+      "id_dataset": 30,
+      "nomor_kitab": 30,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Shuhaib bin Sinan radhiyallahu 'anhu",
+      "perawi_en": "Suhaib (May Allah be pleased with him) reported that the Messenger of Allah (ﷺ) said, \"There lived a king before you and he had a court magician. As he (the magician) grew old, he said to the king:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن صهيب رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\n\"‏ كان ملك فيمن كان قبلكم، وكان له ساحرٌ، فلما كبر قال للملك ‏:‏  إني قد كبرت فابعث إلى غلاماً أعلمه السحر؛ فبعث إليه غلاماً يعلمه،  وكان في  طريقه إذا سلك راهبٌ، فقعد إليه وسمع كلامه فأعجبه، وكان إذا أتى الساحر مر بالراهب وقعد إليه، فإذا أتى الساحر ضربه، فشكا ذلك إلى الراهب فقال‏:‏ إذا خشيت الساحر فقال‏:‏ حبسني أهلي، وإذا خشيت أهلك فقل‏:‏ حبسني الساحر‏.‏ \nفبينما هو على ذلك إذ أتى على دابةٍ عظيمةٍ قد حبست الناس فقال‏:‏ اليوم أعلم آلساحر أفضل أم الراهب أفضل‏؟‏ فآخذ حجراً فقال‏:‏ اللهم إن كان أمر الراهب أحب إليك من أمر الساحر فاقتل هذه الدابة حتى يمضي الناس، فرماها فقتلها ومضى الناس، فأتى الراهب فأخبره‏.‏ فقال له الراهب‏:‏ أي بني أنت اليوم أفضل مني، قد بلغ أمرك ما أرى، وإنك ستبتلى، فإن ابتليت فلا تدل علي؛ وكان الغلام يبرئ الأكمه والأبرص، ويداوي الناس من سائر الأدواء‏.‏ فسمع جليس للملك كان قد عمي، فأتاه بهدايا كثيرةٍ فقال‏:‏ ما هاهُنا لك أجمع إن أنت شفيتنى، فقال‏:‏ إني لا أشفي أحداً إنما يشفى الله تعالى، فإن آمنت بالله دعوت الله فشفاك، فآمن بالله تعالى فشفاه الله تعالى، فأتى الملك فجلس إليه كما كان يجلس فقال له الملك‏:‏ من ردّ عليك بصرك‏؟‏ فقال‏:‏ ربي قال‏:‏ ولك رب غيري ‏؟‏‏(‏ قال‏:‏ ربي وربك الله، فأخذه فلم يزل يعذبه حتى دل على الغلام، فجئ بالغلام فقال له الملك‏:‏ أى بني قد بلغ من سحرك ما تبرئ الأكمه والأبرص وتفعل وتفعل فقال‏:‏ إني لا أشفي أحداً، إنما يشفي الله تعالى، فأخذه فلم يزل يعذبه حتى دل على الراهب؛ فجيء بالراهب فقيل له‏:‏ ارجع عن دينك، فأبى ، فدعا بالمنشار فوضع المنشار في مفرق رأسه، فشقه حتى وقع شقاه، ثم جيء بجليس الملك فقيل له‏:‏ ارجع عن دينك فأبى، فوضع المنشار في مفرق رأسه، فشقه به حتى وقع شقاه، ثم جيء بالغلام فقيل له ارجع عن دينك فأبى، فدفعه إلى نفر من أصحابه فقال‏:‏ اذهبوا به إلى جبل كذا وكذا فاصعدوا به الجبل فقال‏:‏ اللهم اكفنيهم بما شئت، فرجف بهم الجبل فسقطوا، وجاء يمشي إلى الملك، فقال له الملك‏:‏ ما فعل أصحابك‏؟‏ فقال‏:‏ كفانيهم الله تعالى، فدفعه إلى نفر من أصحابه فقال ‏:‏ اذهبوا به فاحملوه في قرقور وتوسطوا به البحر، فإن رجع عن دينه وإلا فاقذفوه، فذهبوا به فقال‏:‏ اللهم اكفنيهم بما شئت، فانكفأت بهم السفينة فغرقوا، وجاء يمشي إلى الملك‏.‏ فقال له الملك ‏:‏ ما فعل أصحابك‏؟‏ فقال‏:‏ كفانيهم الله تعالى‏.‏ فقال الملك إنك لست بقاتلي حتى تفعل ما آمرك به‏.‏ قال ‏:‏ ما هو‏؟‏ قال ‏:‏ تجمع الناس في صعيد واحد، وتصلبني على جذع ، ثم خذ سهماً من كنانتي، ثم ضع السهم في كبد القوس ثم قل‏:‏ بسم الله رب الغلام ثم ارمني، فإنك إن فعلت ذلك قتلتني ‏.‏ فجمع الناس في صعيد واحد، وصلبه على جذع، ثم أخذ سهما من كنانته، ثم وضع السهم في كبد القوس، ثم قال‏:‏ بسم الله رب الغلام، ثم رماه فوقع السهم في صدغه، فوضع يده في صدغه فمات‏.‏ فقال الناس آمنا برب الغلام، فأتى الملك فقيل له‏:‏ أرأيت ما كنت تحذر قد والله نزل بك حذرك‏.‏ قد آمن الناس‏.‏ فأمر بالأخدود بأفواه السكك فخدت وأضرم فيها النيران وقال‏:‏ من لم يرجع عن دينه فأقحموه فيها أو قيل له ‏:‏ اقتحم ، ففعلوا حتى جاءت امرأة ومعها صبى لها، فتقاعست ان تقع فيها، فقال لها الغلام‏:‏ يا أماه اصبري فإنك على الحق‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "'I have grown old, so send me a young boy in order to teach him magic.' The king sent him a young boy to serve the purpose. And on his way (to the magician) the young boy met a monk to whom he listened to and liked it. It became his habit that on his way to the magician, he would meet the monk and sit there and would come to the magician (late). The magician used to beat him because of this delay. He complained about this to the monk who said to him: 'When you feel afraid of the magician, say: Members of my family detained me. And when you fear your family, say: The magician detained me.' It so happened that there came a huge beast and it blocked the way of the people, and the young boy said: 'I will know today whether the magician or the monk is better.' He picked up a stone and said: 'O Allah, if the way of the monk is dearer to You than the way of the magician, bring about death to the animal so that the people be able to move about freely.' He threw that stone at it and killed it and the people began to move about freely. He then came to the monk and told him the story. The monk said: 'Son, today you are superior to me. You have come to a stage where I feel that you would be soon put to a trial, and in case you are put to a trial, do not reveal me.' That young boy began to heal those born blind and the lepers and he, in fact, began to cure people from all kinds of illnesses. When a courtier of the king who had gone blind heard about him, he came to him with numerous gifts and said, 'If you cure me, all these things will be yours.' He said, 'I myself do not cure anyone. It is Allah, the Exalted, Alone Who cures; and if you affirm faith in Allah, I shall also supplicate to Allah to cure you.' This courtier affirmed his faith in Allah and Allah cured him. He came to the king and sat by his side as he used to sit before. The king said to him, 'Who restored your eyesight?' He said, 'My Rubb.' Thereupon he said, 'Do you have another lord besides me?' He said, 'My Rubb and your Rubb is Allah.' So the king kept torturing him untill he revealed the young boy. The young boy was thus summoned and the king said to him, 'O boy, it has been conveyed to me that you have become so much proficient in your magic that you cure the blind and the lepers and you do such and such.' Thereupon he said, 'I do not cure anyone; it is Allah Alone Who cures,' and the king took hold of him and began to torture him until he revealed of the monk. The monk was summoned and it was said to him: 'You should turn back from your religion.' But he refused. The king sent for a saw, placed it in the middle of his head and cut him into two parts that fell down. Then the courtier of the king was brought forward and it was said to him: 'Turn back from your religion.' He, too, refused, and the saw was placed in the midst of his head and he was torn into two parts. Then the boy was sent for and it was said to him: 'Turn back from your religion.' He refused. The king then handed him over to a group of his courtiers, and said to them: 'Take him to such and such mountain; make him climb up that mountain and when you reach its peak ask him to renounce his Faith. If he refuses to do so, push him to his death.' So they took him and made him climb up the mountain and he said: 'O Allah, save me from them in any way you like,' and the mountain began to shake and they all fell down (dead) and that young boy came walking to the king. The king said to him, 'What happened to your companions?' He said, 'Allah has saved me from them.' He again handed him to some of his courtiers and said: 'Take him and carry him in a boat and when you reach the middle of the sea, ask him to renounce his religion. If he does not renounce his religion throw him (into the water).' So they took him and he said: 'O Allah, save me from them.' The boat turned upside down and they all drowned except the young boy who came walking to the king. The king said to him, 'What happened to your companions?' He said, 'Allah has saved me from them,' and he said to the king: 'You cannot kill me until you do what I command you to do.' The king asked, 'What is that?' He said, 'Gather all people in one place and tie me up to the trunk of a tree, then take an arrow from my quiver and say: With the Name of Allah, the Rubb of the boy; then shoot me. If you do that you will be able to kill me.' 'The king called the people in an open field and tied the young boy to the trunk of a tree. He took out an arrow from his quiver, fixed in the bow and said, 'With the Name of Allah, the Rubb of the young boy,' he then shot the arrow and it hit the boy's temple. The young boy placed his hand upon the temple where the arrow had hit him and died. The people then said: 'We believe in the Rubb of this young boy.' The king was told: 'Do you see what you were afraid of, by Allah it has taken place; all people have believed.' The king then commanded that trenches be dug and fire lit in them, and said: 'He who would not turn back from his (the young boy's) religion, throw him in the fire' or 'he would be ordered to jump into it.' They did so till a woman came with her child. She felt hesitant in jumping into the fire. The child said to her: 'O mother! Endure (this ordeal) for you are on the Right Path\"..",
+      "terjemah_id": "Dari Shuhaib radhiyallahu 'anhu, bahwa Rasulullah ﷺ bersabda: \"Dahulu ada seorang raja pada umat sebelum kalian. Ia memiliki seorang tukang sihir. Ketika tukang sihir itu sudah tua, ia berkata kepada raja: 'Aku sudah tua, kirimkan kepadaku seorang pemuda untuk kuajari sihir.' Maka raja mengirimkan seorang pemuda. Di jalan yang dilalui pemuda itu ada seorang rahib. Ia duduk dan mendengarkan ucapannya, dan ia kagum. Setiap kali hendak ke tukang sihir, ia mampir ke rahib dan duduk bersamanya; lalu bila sampai ke tukang sihir, ia dipukul. Ia mengadukan hal itu kepada rahib. Rahib berkata: 'Jika engkau takut kepada tukang sihir, katakan: keluargaku menahanku. Jika engkau takut kepada keluargamu, katakan: tukang sihir menahanku.' Suatu ketika datang seekor binatang besar yang menghalangi jalan orang-orang. Pemuda itu berkata: 'Hari ini aku akan tahu, tukang sihir yang lebih utama atau rahib.' Ia mengambil batu dan berkata: 'Ya Allah, jika urusan rahib lebih Engkau cintai daripada urusan tukang sihir, matikanlah binatang ini agar orang-orang bisa lewat.' Ia melemparnya hingga binatang itu mati dan orang-orang pun lewat. Ia mendatangi rahib dan mengabarkannya. Rahib berkata: 'Wahai anakku, hari ini engkau lebih utama dariku. Urusanmu telah sampai pada apa yang kulihat. Engkau akan diuji; jika engkau diuji, jangan tunjukkan aku.' Pemuda itu dapat menyembuhkan orang buta sejak lahir dan penyakit belang, serta mengobati orang dari berbagai penyakit. Seorang teman duduk raja yang buta mendengarnya. Ia datang dengan banyak hadiah dan berkata: 'Semua ini untukmu jika engkau menyembuhkanku.' Pemuda itu berkata: 'Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala. Jika engkau beriman kepada Allah, aku akan berdoa kepada Allah agar Dia menyembuhkanmu.' Ia pun beriman kepada Allah, lalu Allah menyembuhkannya. Ia mendatangi raja dan duduk seperti biasanya. Raja bertanya: 'Siapa yang mengembalikan penglihatanmu?' Ia menjawab: 'Rabbku.' Raja berkata: 'Engkau punya rabb selain aku?' Ia menjawab: 'Rabbku dan Rabbmu adalah Allah.' Raja pun menangkapnya dan terus menyiksanya hingga ia menunjukkan pemuda itu. Pemuda itu didatangkan, dan raja berkata: 'Wahai anakku, sihirmu telah sampai pada tingkat dapat menyembuhkan orang buta dan belang, dan engkau melakukan ini dan itu.' Ia menjawab: 'Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala.' Raja menangkapnya dan terus menyiksanya hingga ia menunjukkan rahib. Rahib didatangkan dan dikatakan kepadanya: 'Tinggalkan agamamu!' Ia menolak. Raja meminta gergaji, lalu meletakkannya di tengah kepalanya dan membelahnya hingga terbelah dua. Kemudian teman duduk raja didatangkan dan dikatakan kepadanya: 'Tinggalkan agamamu!' Ia menolak, lalu diperlakukan sama. Kemudian pemuda itu didatangkan dan dikatakan kepadanya: 'Tinggalkan agamamu!' Ia menolak. Raja menyerahkannya kepada sekelompok pengikutnya dan berkata: 'Bawa ia ke gunung ini, naiklah bersamanya. Jika ia meninggalkan agamanya (biarkan); jika tidak, lemparkan ia.' Mereka membawanya naik gunung. Ia berdoa: 'Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki.' Gunung itu berguncang dan mereka berjatuhan. Ia datang berjalan menemui raja. Raja bertanya: 'Apa yang terjadi pada teman-temanmu?' Ia menjawab: 'Allah Ta'ala telah melindungiku dari mereka.' Raja menyerahkannya kepada kelompok lain dan berkata: 'Bawa ia dengan perahu ke tengah laut. Jika ia meninggalkan agamanya (biarkan); jika tidak, lemparkan ia.' Mereka membawanya. Ia berdoa: 'Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki.' Perahu itu terbalik dan mereka tenggelam. Ia datang berjalan menemui raja. Raja bertanya: 'Apa yang terjadi pada teman-temanmu?' Ia menjawab: 'Allah Ta'ala telah melindungiku dari mereka.' Lalu ia berkata kepada raja: 'Engkau tidak akan bisa membunuhku sampai engkau melakukan apa yang kuperintahkan.' Raja bertanya: 'Apa itu?' Ia berkata: 'Kumpulkan orang-orang di satu tanah lapang, saliblah aku di batang pohon, ambil satu anak panah dari tempat panahku, letakkan di busur, lalu ucapkan: Bismillah, Rabb pemuda ini. Kemudian panahlah aku. Jika engkau melakukannya, engkau dapat membunuhku.' Raja mengumpulkan orang-orang di satu tanah lapang, menyalibnya di batang pohon, mengambil satu anak panah dari tempat panahnya, meletakkannya di busur, lalu mengucapkan: 'Bismillah, Rabb pemuda ini.' Kemudian ia memanahnya, dan panah itu mengenai pelipisnya. Pemuda itu meletakkan tangannya di pelipisnya, lalu wafat. Orang-orang berkata: 'Kami beriman kepada Rabb pemuda ini.' Raja didatangi dan dikatakan kepadanya: 'Tahukah engkau, apa yang engkau khawatirkan, demi Allah, telah menimpamu. Orang-orang telah beriman.' Maka raja memerintahkan agar digali parit-parit di mulut jalan-jalan, lalu dinyalakan api di dalamnya. Ia berkata: 'Siapa yang tidak meninggalkan agamanya, ceburkan ia ke dalamnya,' atau dikatakan kepadanya: 'Masuklah!' Mereka pun melakukannya, hingga datang seorang wanita bersama bayinya. Ia ragu untuk masuk ke dalamnya. Maka bayinya berkata: 'Wahai ibu, bersabarlah, sesungguhnya engkau di atas kebenaran.'\" (HR. Muslim)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh isi dari teks hadist (diringkas, tanpa tambahan). Rasulullah ﷺ hanya cahaya nur. Penyiksaan, pembunuhan, jatuh, tenggelam, panah, dan parit api TIDAK digambarkan: hanya label dan suasana (tempat kosong, cahaya api dari jauh). Raja, tukang sihir, rahib, pemuda: tokoh biasa. Ibu berkerudung tampak dari belakang."
+      },
+      "sabda_arab": "اللَّهُمَّ اكْفِنِيهِمْ بِمَا شِئْتَ",
+      "sabda_arti": "\"Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "بِمَا شِئْتَ",
+      "pelajaran": [
+        "Tetap teguh di atas iman",
+        "Minta perlindungan hanya kepada Allah"
+      ],
+      "video": {
+        "durasi": 75.26,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.0,
+            "selesai": 9.26,
+            "latar": "iso_v66_gunung",
+            "latar_per_kalimat": [
+              "iso_v66_gunung@dekat",
+              "iso_v66_perahu@samping"
+            ],
+            "badge": "KISAH DALAM HADIST (2/3)"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 9.26,
+            "selesai": 39.58,
+            "latar": "iso_v66_tanya",
+            "latar_per_kalimat": [
+              "iso_v66_tanya@samping",
+              "iso_v66_tanya@dekat",
+              "iso_v66_teguh@dolly",
+              "iso_v66_gunung@samping"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 39.58,
+            "selesai": 63.4,
+            "latar": "iso_v66_gunung",
+            "latar_per_kalimat": [
+              "iso_v66_gunung@dekat",
+              "iso_v66_guncang@samping",
+              "iso_v66_perahu@dolly",
+              "iso_v66_kembali@samping"
+            ],
+            "badge": "HR. Muslim",
+            "label_kartu": "KISAH DARI RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 63.4,
+            "selesai": 69.2,
+            "latar": "iso_v66_kembali",
+            "latar_per_kalimat": [
+              "iso_v66_kembali@samping",
+              "iso_v66_teguh@dolly"
+            ],
+            "badge": "Riyadus Shalihin No. 30",
+            "label_kartu": "BERSAMBUNG KE BAGIAN 3"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 69.2,
+            "selesai": 75.26,
+            "latar": "iso_v66_kembali",
+            "follow_mulai": 71.04
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.0,
+            "selesai": 5.18,
+            "isi": "Gunung berguncang, perahu terbalik, ia tetap *selamat.*",
+            "lama_ucap": 4.0
+          },
+          {
+            "mulai": 5.18,
+            "selesai": 9.26,
+            "isi": "Kisah pemuda dan raja, *bagian 2.*",
+            "lama_ucap": 2.72
+          },
+          {
+            "mulai": 9.26,
+            "selesai": 19.26,
+            "isi": "Raja bertanya kepada temannya yang sembuh: siapa yang mengembalikan penglihatanmu? Ia menjawab: Rabbku dan Rabbmu adalah *Allah.*",
+            "lama_ucap": 8.8
+          },
+          {
+            "mulai": 19.26,
+            "selesai": 27.34,
+            "isi": "Raja menyiksanya, hingga ia menunjukkan pemuda itu. Pemuda itu disiksa, hingga ia menunjukkan *rahib.*",
+            "lama_ucap": 6.96
+          },
+          {
+            "mulai": 27.34,
+            "selesai": 35.66,
+            "isi": "Rahib dan teman raja disuruh meninggalkan agamanya. Keduanya *menolak*, lalu dibunuh. Pemuda itu pun menolak.",
+            "lama_ucap": 7.26
+          },
+          {
+            "mulai": 35.66,
+            "selesai": 39.58,
+            "isi": "Raja menyuruh pasukannya membawanya ke puncak *gunung.*",
+            "lama_ucap": 2.88
+          },
+          {
+            "mulai": 39.58,
+            "selesai": 41.73,
+            "isi": "Pemuda itu *berdoa:*",
+            "lama_ucap": 1.2
+          },
+          {
+            "mulai": 41.74,
+            "selesai": 46.24,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 46.24,
+            "selesai": 51.84,
+            "isi": "\"Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau *kehendaki.*\"",
+            "lama_ucap": 4.59
+          },
+          {
+            "mulai": 51.84,
+            "selesai": 58.16,
+            "isi": "Gunung itu *berguncang.* Lalu ia dibawa ke tengah laut, dan perahu mereka terbalik.",
+            "lama_ucap": 5.28
+          },
+          {
+            "mulai": 58.16,
+            "selesai": 63.4,
+            "isi": "Pemuda itu kembali menemui raja: Allah telah *melindungiku.*",
+            "lama_ucap": 4.19
+          },
+          {
+            "mulai": 63.4,
+            "selesai": 65.75,
+            "isi": "Tetap teguh di atas *iman.*",
+            "lama_ucap": 1.64
+          },
+          {
+            "mulai": 65.75,
+            "selesai": 69.2,
+            "isi": "Minta perlindungan hanya kepada *Allah.*",
+            "lama_ucap": 2.36
+          },
+          {
+            "mulai": 69.2,
+            "selesai": 71.04,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 1.2
+          },
+          {
+            "mulai": 71.04,
+            "selesai": 75.26,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.32
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-66-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 42.09,
+          "selesai": 45.45,
+          "kata": [
+            42.17,
+            43.25,
+            44.25,
+            44.73
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Sabar"
+    },
+    {
+      "nomor": 67,
+      "id_dataset": 30,
+      "nomor_kitab": 30,
+      "bab": "The Book of Miscellany (كتاب المقدمات)",
+      "perawi": "Shuhaib bin Sinan radhiyallahu 'anhu",
+      "perawi_en": "Suhaib (May Allah be pleased with him) reported that the Messenger of Allah (ﷺ) said, \"There lived a king before you and he had a court magician. As he (the magician) grew old, he said to the king:",
+      "sumber": "HR. Muslim",
+      "arab": "وعن صهيب رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\n\"‏ كان ملك فيمن كان قبلكم، وكان له ساحرٌ، فلما كبر قال للملك ‏:‏  إني قد كبرت فابعث إلى غلاماً أعلمه السحر؛ فبعث إليه غلاماً يعلمه،  وكان في  طريقه إذا سلك راهبٌ، فقعد إليه وسمع كلامه فأعجبه، وكان إذا أتى الساحر مر بالراهب وقعد إليه، فإذا أتى الساحر ضربه، فشكا ذلك إلى الراهب فقال‏:‏ إذا خشيت الساحر فقال‏:‏ حبسني أهلي، وإذا خشيت أهلك فقل‏:‏ حبسني الساحر‏.‏ \nفبينما هو على ذلك إذ أتى على دابةٍ عظيمةٍ قد حبست الناس فقال‏:‏ اليوم أعلم آلساحر أفضل أم الراهب أفضل‏؟‏ فآخذ حجراً فقال‏:‏ اللهم إن كان أمر الراهب أحب إليك من أمر الساحر فاقتل هذه الدابة حتى يمضي الناس، فرماها فقتلها ومضى الناس، فأتى الراهب فأخبره‏.‏ فقال له الراهب‏:‏ أي بني أنت اليوم أفضل مني، قد بلغ أمرك ما أرى، وإنك ستبتلى، فإن ابتليت فلا تدل علي؛ وكان الغلام يبرئ الأكمه والأبرص، ويداوي الناس من سائر الأدواء‏.‏ فسمع جليس للملك كان قد عمي، فأتاه بهدايا كثيرةٍ فقال‏:‏ ما هاهُنا لك أجمع إن أنت شفيتنى، فقال‏:‏ إني لا أشفي أحداً إنما يشفى الله تعالى، فإن آمنت بالله دعوت الله فشفاك، فآمن بالله تعالى فشفاه الله تعالى، فأتى الملك فجلس إليه كما كان يجلس فقال له الملك‏:‏ من ردّ عليك بصرك‏؟‏ فقال‏:‏ ربي قال‏:‏ ولك رب غيري ‏؟‏‏(‏ قال‏:‏ ربي وربك الله، فأخذه فلم يزل يعذبه حتى دل على الغلام، فجئ بالغلام فقال له الملك‏:‏ أى بني قد بلغ من سحرك ما تبرئ الأكمه والأبرص وتفعل وتفعل فقال‏:‏ إني لا أشفي أحداً، إنما يشفي الله تعالى، فأخذه فلم يزل يعذبه حتى دل على الراهب؛ فجيء بالراهب فقيل له‏:‏ ارجع عن دينك، فأبى ، فدعا بالمنشار فوضع المنشار في مفرق رأسه، فشقه حتى وقع شقاه، ثم جيء بجليس الملك فقيل له‏:‏ ارجع عن دينك فأبى، فوضع المنشار في مفرق رأسه، فشقه به حتى وقع شقاه، ثم جيء بالغلام فقيل له ارجع عن دينك فأبى، فدفعه إلى نفر من أصحابه فقال‏:‏ اذهبوا به إلى جبل كذا وكذا فاصعدوا به الجبل فقال‏:‏ اللهم اكفنيهم بما شئت، فرجف بهم الجبل فسقطوا، وجاء يمشي إلى الملك، فقال له الملك‏:‏ ما فعل أصحابك‏؟‏ فقال‏:‏ كفانيهم الله تعالى، فدفعه إلى نفر من أصحابه فقال ‏:‏ اذهبوا به فاحملوه في قرقور وتوسطوا به البحر، فإن رجع عن دينه وإلا فاقذفوه، فذهبوا به فقال‏:‏ اللهم اكفنيهم بما شئت، فانكفأت بهم السفينة فغرقوا، وجاء يمشي إلى الملك‏.‏ فقال له الملك ‏:‏ ما فعل أصحابك‏؟‏ فقال‏:‏ كفانيهم الله تعالى‏.‏ فقال الملك إنك لست بقاتلي حتى تفعل ما آمرك به‏.‏ قال ‏:‏ ما هو‏؟‏ قال ‏:‏ تجمع الناس في صعيد واحد، وتصلبني على جذع ، ثم خذ سهماً من كنانتي، ثم ضع السهم في كبد القوس ثم قل‏:‏ بسم الله رب الغلام ثم ارمني، فإنك إن فعلت ذلك قتلتني ‏.‏ فجمع الناس في صعيد واحد، وصلبه على جذع، ثم أخذ سهما من كنانته، ثم وضع السهم في كبد القوس، ثم قال‏:‏ بسم الله رب الغلام، ثم رماه فوقع السهم في صدغه، فوضع يده في صدغه فمات‏.‏ فقال الناس آمنا برب الغلام، فأتى الملك فقيل له‏:‏ أرأيت ما كنت تحذر قد والله نزل بك حذرك‏.‏ قد آمن الناس‏.‏ فأمر بالأخدود بأفواه السكك فخدت وأضرم فيها النيران وقال‏:‏ من لم يرجع عن دينه فأقحموه فيها أو قيل له ‏:‏ اقتحم ، ففعلوا حتى جاءت امرأة ومعها صبى لها، فتقاعست ان تقع فيها، فقال لها الغلام‏:‏ يا أماه اصبري فإنك على الحق‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+      "terjemah_en": "'I have grown old, so send me a young boy in order to teach him magic.' The king sent him a young boy to serve the purpose. And on his way (to the magician) the young boy met a monk to whom he listened to and liked it. It became his habit that on his way to the magician, he would meet the monk and sit there and would come to the magician (late). The magician used to beat him because of this delay. He complained about this to the monk who said to him: 'When you feel afraid of the magician, say: Members of my family detained me. And when you fear your family, say: The magician detained me.' It so happened that there came a huge beast and it blocked the way of the people, and the young boy said: 'I will know today whether the magician or the monk is better.' He picked up a stone and said: 'O Allah, if the way of the monk is dearer to You than the way of the magician, bring about death to the animal so that the people be able to move about freely.' He threw that stone at it and killed it and the people began to move about freely. He then came to the monk and told him the story. The monk said: 'Son, today you are superior to me. You have come to a stage where I feel that you would be soon put to a trial, and in case you are put to a trial, do not reveal me.' That young boy began to heal those born blind and the lepers and he, in fact, began to cure people from all kinds of illnesses. When a courtier of the king who had gone blind heard about him, he came to him with numerous gifts and said, 'If you cure me, all these things will be yours.' He said, 'I myself do not cure anyone. It is Allah, the Exalted, Alone Who cures; and if you affirm faith in Allah, I shall also supplicate to Allah to cure you.' This courtier affirmed his faith in Allah and Allah cured him. He came to the king and sat by his side as he used to sit before. The king said to him, 'Who restored your eyesight?' He said, 'My Rubb.' Thereupon he said, 'Do you have another lord besides me?' He said, 'My Rubb and your Rubb is Allah.' So the king kept torturing him untill he revealed the young boy. The young boy was thus summoned and the king said to him, 'O boy, it has been conveyed to me that you have become so much proficient in your magic that you cure the blind and the lepers and you do such and such.' Thereupon he said, 'I do not cure anyone; it is Allah Alone Who cures,' and the king took hold of him and began to torture him until he revealed of the monk. The monk was summoned and it was said to him: 'You should turn back from your religion.' But he refused. The king sent for a saw, placed it in the middle of his head and cut him into two parts that fell down. Then the courtier of the king was brought forward and it was said to him: 'Turn back from your religion.' He, too, refused, and the saw was placed in the midst of his head and he was torn into two parts. Then the boy was sent for and it was said to him: 'Turn back from your religion.' He refused. The king then handed him over to a group of his courtiers, and said to them: 'Take him to such and such mountain; make him climb up that mountain and when you reach its peak ask him to renounce his Faith. If he refuses to do so, push him to his death.' So they took him and made him climb up the mountain and he said: 'O Allah, save me from them in any way you like,' and the mountain began to shake and they all fell down (dead) and that young boy came walking to the king. The king said to him, 'What happened to your companions?' He said, 'Allah has saved me from them.' He again handed him to some of his courtiers and said: 'Take him and carry him in a boat and when you reach the middle of the sea, ask him to renounce his religion. If he does not renounce his religion throw him (into the water).' So they took him and he said: 'O Allah, save me from them.' The boat turned upside down and they all drowned except the young boy who came walking to the king. The king said to him, 'What happened to your companions?' He said, 'Allah has saved me from them,' and he said to the king: 'You cannot kill me until you do what I command you to do.' The king asked, 'What is that?' He said, 'Gather all people in one place and tie me up to the trunk of a tree, then take an arrow from my quiver and say: With the Name of Allah, the Rubb of the boy; then shoot me. If you do that you will be able to kill me.' 'The king called the people in an open field and tied the young boy to the trunk of a tree. He took out an arrow from his quiver, fixed in the bow and said, 'With the Name of Allah, the Rubb of the young boy,' he then shot the arrow and it hit the boy's temple. The young boy placed his hand upon the temple where the arrow had hit him and died. The people then said: 'We believe in the Rubb of this young boy.' The king was told: 'Do you see what you were afraid of, by Allah it has taken place; all people have believed.' The king then commanded that trenches be dug and fire lit in them, and said: 'He who would not turn back from his (the young boy's) religion, throw him in the fire' or 'he would be ordered to jump into it.' They did so till a woman came with her child. She felt hesitant in jumping into the fire. The child said to her: 'O mother! Endure (this ordeal) for you are on the Right Path\"..",
+      "terjemah_id": "Dari Shuhaib radhiyallahu 'anhu, bahwa Rasulullah ﷺ bersabda: \"Dahulu ada seorang raja pada umat sebelum kalian. Ia memiliki seorang tukang sihir. Ketika tukang sihir itu sudah tua, ia berkata kepada raja: 'Aku sudah tua, kirimkan kepadaku seorang pemuda untuk kuajari sihir.' Maka raja mengirimkan seorang pemuda. Di jalan yang dilalui pemuda itu ada seorang rahib. Ia duduk dan mendengarkan ucapannya, dan ia kagum. Setiap kali hendak ke tukang sihir, ia mampir ke rahib dan duduk bersamanya; lalu bila sampai ke tukang sihir, ia dipukul. Ia mengadukan hal itu kepada rahib. Rahib berkata: 'Jika engkau takut kepada tukang sihir, katakan: keluargaku menahanku. Jika engkau takut kepada keluargamu, katakan: tukang sihir menahanku.' Suatu ketika datang seekor binatang besar yang menghalangi jalan orang-orang. Pemuda itu berkata: 'Hari ini aku akan tahu, tukang sihir yang lebih utama atau rahib.' Ia mengambil batu dan berkata: 'Ya Allah, jika urusan rahib lebih Engkau cintai daripada urusan tukang sihir, matikanlah binatang ini agar orang-orang bisa lewat.' Ia melemparnya hingga binatang itu mati dan orang-orang pun lewat. Ia mendatangi rahib dan mengabarkannya. Rahib berkata: 'Wahai anakku, hari ini engkau lebih utama dariku. Urusanmu telah sampai pada apa yang kulihat. Engkau akan diuji; jika engkau diuji, jangan tunjukkan aku.' Pemuda itu dapat menyembuhkan orang buta sejak lahir dan penyakit belang, serta mengobati orang dari berbagai penyakit. Seorang teman duduk raja yang buta mendengarnya. Ia datang dengan banyak hadiah dan berkata: 'Semua ini untukmu jika engkau menyembuhkanku.' Pemuda itu berkata: 'Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala. Jika engkau beriman kepada Allah, aku akan berdoa kepada Allah agar Dia menyembuhkanmu.' Ia pun beriman kepada Allah, lalu Allah menyembuhkannya. Ia mendatangi raja dan duduk seperti biasanya. Raja bertanya: 'Siapa yang mengembalikan penglihatanmu?' Ia menjawab: 'Rabbku.' Raja berkata: 'Engkau punya rabb selain aku?' Ia menjawab: 'Rabbku dan Rabbmu adalah Allah.' Raja pun menangkapnya dan terus menyiksanya hingga ia menunjukkan pemuda itu. Pemuda itu didatangkan, dan raja berkata: 'Wahai anakku, sihirmu telah sampai pada tingkat dapat menyembuhkan orang buta dan belang, dan engkau melakukan ini dan itu.' Ia menjawab: 'Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala.' Raja menangkapnya dan terus menyiksanya hingga ia menunjukkan rahib. Rahib didatangkan dan dikatakan kepadanya: 'Tinggalkan agamamu!' Ia menolak. Raja meminta gergaji, lalu meletakkannya di tengah kepalanya dan membelahnya hingga terbelah dua. Kemudian teman duduk raja didatangkan dan dikatakan kepadanya: 'Tinggalkan agamamu!' Ia menolak, lalu diperlakukan sama. Kemudian pemuda itu didatangkan dan dikatakan kepadanya: 'Tinggalkan agamamu!' Ia menolak. Raja menyerahkannya kepada sekelompok pengikutnya dan berkata: 'Bawa ia ke gunung ini, naiklah bersamanya. Jika ia meninggalkan agamanya (biarkan); jika tidak, lemparkan ia.' Mereka membawanya naik gunung. Ia berdoa: 'Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki.' Gunung itu berguncang dan mereka berjatuhan. Ia datang berjalan menemui raja. Raja bertanya: 'Apa yang terjadi pada teman-temanmu?' Ia menjawab: 'Allah Ta'ala telah melindungiku dari mereka.' Raja menyerahkannya kepada kelompok lain dan berkata: 'Bawa ia dengan perahu ke tengah laut. Jika ia meninggalkan agamanya (biarkan); jika tidak, lemparkan ia.' Mereka membawanya. Ia berdoa: 'Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki.' Perahu itu terbalik dan mereka tenggelam. Ia datang berjalan menemui raja. Raja bertanya: 'Apa yang terjadi pada teman-temanmu?' Ia menjawab: 'Allah Ta'ala telah melindungiku dari mereka.' Lalu ia berkata kepada raja: 'Engkau tidak akan bisa membunuhku sampai engkau melakukan apa yang kuperintahkan.' Raja bertanya: 'Apa itu?' Ia berkata: 'Kumpulkan orang-orang di satu tanah lapang, saliblah aku di batang pohon, ambil satu anak panah dari tempat panahku, letakkan di busur, lalu ucapkan: Bismillah, Rabb pemuda ini. Kemudian panahlah aku. Jika engkau melakukannya, engkau dapat membunuhku.' Raja mengumpulkan orang-orang di satu tanah lapang, menyalibnya di batang pohon, mengambil satu anak panah dari tempat panahnya, meletakkannya di busur, lalu mengucapkan: 'Bismillah, Rabb pemuda ini.' Kemudian ia memanahnya, dan panah itu mengenai pelipisnya. Pemuda itu meletakkan tangannya di pelipisnya, lalu wafat. Orang-orang berkata: 'Kami beriman kepada Rabb pemuda ini.' Raja didatangi dan dikatakan kepadanya: 'Tahukah engkau, apa yang engkau khawatirkan, demi Allah, telah menimpamu. Orang-orang telah beriman.' Maka raja memerintahkan agar digali parit-parit di mulut jalan-jalan, lalu dinyalakan api di dalamnya. Ia berkata: 'Siapa yang tidak meninggalkan agamanya, ceburkan ia ke dalamnya,' atau dikatakan kepadanya: 'Masuklah!' Mereka pun melakukannya, hingga datang seorang wanita bersama bayinya. Ia ragu untuk masuk ke dalamnya. Maka bayinya berkata: 'Wahai ibu, bersabarlah, sesungguhnya engkau di atas kebenaran.'\" (HR. Muslim)",
+      "terjemah_id_perlu_diperiksa": true,
+      "makna": "Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.",
+      "kisah": {
+        "ada": true,
+        "catatan": "Seluruh isi dari teks hadist (diringkas, tanpa tambahan). Rasulullah ﷺ hanya cahaya nur. Penyiksaan, pembunuhan, jatuh, tenggelam, panah, dan parit api TIDAK digambarkan: hanya label dan suasana (tempat kosong, cahaya api dari jauh). Raja, tukang sihir, rahib, pemuda: tokoh biasa. Ibu berkerudung tampak dari belakang."
+      },
+      "sabda_arab": "يَا أُمَّاهُ اصْبِرِي فَإِنَّكِ عَلَى الْحَقِّ",
+      "sabda_arti": "\"Wahai ibu, bersabarlah, sesungguhnya engkau di atas kebenaran.\"",
+      "sabda_sumber": "HR. Muslim",
+      "sabda_penutup": "عَلَى الْحَقِّ",
+      "pelajaran": [
+        "Kebenaran tidak bisa dipadamkan",
+        "Sabar di atas iman, walau berat"
+      ],
+      "video": {
+        "durasi": 65.35,
+        "adegan": [
+          {
+            "jenis": "pembuka",
+            "mulai": 0.09,
+            "selesai": 8.86,
+            "latar": "iso_v67_lapangan",
+            "latar_per_kalimat": [
+              "iso_v67_lapangan@dekat",
+              "iso_v67_ibu@samping"
+            ],
+            "badge": "KISAH DALAM HADIST (3/3)"
+          },
+          {
+            "jenis": "ilustrasi",
+            "mulai": 8.86,
+            "selesai": 39.02,
+            "latar": "iso_v67_istana",
+            "latar_per_kalimat": [
+              "iso_v67_istana@samping",
+              "iso_v67_lapangan@dolly",
+              "iso_v67_beriman@samping",
+              "iso_v67_parit@geser",
+              "iso_v67_ibu@dekat"
+            ]
+          },
+          {
+            "jenis": "sabda",
+            "mulai": 39.02,
+            "selesai": 52.32,
+            "latar": "iso_v67_ibu",
+            "latar_per_kalimat": [
+              "iso_v67_ibu@samping",
+              "iso_v67_ibu@dolly"
+            ],
+            "badge": "HR. Muslim",
+            "label_kartu": "KISAH DARI RASULULLAH ﷺ"
+          },
+          {
+            "jenis": "pelajaran",
+            "mulai": 52.32,
+            "selesai": 59.34,
+            "latar": "iso_v67_beriman",
+            "latar_per_kalimat": [
+              "iso_v67_beriman@samping",
+              "iso_v67_ibu@dolly"
+            ],
+            "badge": "Riyadus Shalihin No. 30",
+            "label_kartu": "DARI SATU KISAH"
+          },
+          {
+            "jenis": "penutup",
+            "mulai": 59.34,
+            "selesai": 65.35,
+            "latar": "iso_v67_beriman",
+            "follow_mulai": 61.35
+          }
+        ],
+        "teks": [
+          {
+            "mulai": 0.09,
+            "selesai": 4.3,
+            "isi": "Wafatnya membuat seluruh rakyat *beriman.*",
+            "lama_ucap": 2.85
+          },
+          {
+            "mulai": 4.3,
+            "selesai": 8.86,
+            "isi": "Kisah pemuda dan raja, *bagian 3.*",
+            "lama_ucap": 2.96
+          },
+          {
+            "mulai": 8.86,
+            "selesai": 18.3,
+            "isi": "Pemuda itu berkata kepada raja: kumpulkan orang-orang, lalu panahlah aku sambil mengucap: *Bismillah, Rabb pemuda ini.*",
+            "lama_ucap": 8.08
+          },
+          {
+            "mulai": 18.3,
+            "selesai": 22.62,
+            "isi": "Raja melakukannya, dan pemuda itu pun *wafat.*",
+            "lama_ucap": 3.36
+          },
+          {
+            "mulai": 22.62,
+            "selesai": 27.26,
+            "isi": "Orang-orang berkata: kami *beriman* kepada Rabb pemuda ini!",
+            "lama_ucap": 3.6
+          },
+          {
+            "mulai": 27.26,
+            "selesai": 33.58,
+            "isi": "Raja marah. Ia menyuruh menggali *parit api* bagi yang tidak meninggalkan agamanya.",
+            "lama_ucap": 5.2
+          },
+          {
+            "mulai": 33.58,
+            "selesai": 39.02,
+            "isi": "Lalu datang seorang ibu membawa bayinya. Ia *ragu* untuk maju.",
+            "lama_ucap": 4.56
+          },
+          {
+            "mulai": 39.02,
+            "selesai": 41.01,
+            "isi": "Bayinya *berkata:*",
+            "lama_ucap": 0.96
+          },
+          {
+            "mulai": 41.01,
+            "selesai": 46.4,
+            "isi": "",
+            "bacaan_arab": true
+          },
+          {
+            "mulai": 46.4,
+            "selesai": 52.32,
+            "isi": "\"Wahai ibu, bersabarlah. Sesungguhnya engkau di atas *kebenaran.*\"",
+            "lama_ucap": 4.89
+          },
+          {
+            "mulai": 52.32,
+            "selesai": 55.61,
+            "isi": "Kebenaran tidak bisa *dipadamkan.*",
+            "lama_ucap": 2.25
+          },
+          {
+            "mulai": 55.61,
+            "selesai": 59.34,
+            "isi": "Sabar di atas iman, walau *berat.*",
+            "lama_ucap": 2.56
+          },
+          {
+            "mulai": 59.34,
+            "selesai": 61.35,
+            "isi": "*Simpan* video ini,",
+            "lama_ucap": 0.99
+          },
+          {
+            "mulai": 61.35,
+            "selesai": 65.35,
+            "isi": "dan *bagikan* ke orang yang kamu sayang.",
+            "lama_ucap": 2.1
+          }
+        ],
+        "label": [],
+        "rekaman": "narasi/hadist-67-elevenlabs/narasi-lengkap.mp3",
+        "arab": {
+          "mulai": 41.39,
+          "selesai": 45.79,
+          "kata": [
+            41.55,
+            41.79,
+            43.07,
+            43.79,
+            44.71,
+            44.91
+          ]
+        }
+      },
+      "naskah_perlu_diperiksa": true,
+      "bab_singkat": "Bab Sabar"
     }
   ],
   "brand": {

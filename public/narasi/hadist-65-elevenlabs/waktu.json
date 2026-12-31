@@ -1,0 +1,66 @@
+{
+  "sumber": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
+  "keterangan": "Detik mulai & selesai ucapan tiap kalimat (jeda hening + panjang kalimat), urut sama dengan video.teks",
+  "kalimat": [
+    [
+      0.0,
+      3.49
+    ],
+    [
+      4.92,
+      7.63
+    ],
+    [
+      9.0,
+      19.6
+    ],
+    [
+      20.45,
+      26.26
+    ],
+    [
+      27.28,
+      30.9
+    ],
+    [
+      31.57,
+      41.16
+    ],
+    [
+      42.18,
+      48.78
+    ],
+    [
+      49.51,
+      53.36
+    ],
+    [
+      54.01,
+      54.97
+    ],
+    [
+      55.65,
+      59.92
+    ],
+    [
+      60.73,
+      63.63
+    ],
+    [
+      64.37,
+      66.4
+    ],
+    [
+      67.06,
+      68.99
+    ],
+    [
+      69.75,
+      70.93
+    ],
+    [
+      71.46,
+      73.76
+    ]
+  ]
+}

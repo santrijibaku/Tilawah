@@ -6565,3 +6565,519 @@ Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreks
 
 #sabar
 ```
+
+## Video 63: Fathimah menangis melihat ayahnya sakit. Apa jawaban Nabi ﷺ? 🤍
+
+### Instagram
+```
+Fathimah menangis melihat ayahnya sakit. Apa jawaban Nabi ﷺ? 🤍
+
+لَيْسَ عَلَى أَبِيكِ كَرْبٌ بَعْدَ الْيَوْمِ
+
+"Tidak ada lagi penderitaan atas ayahmu setelah hari ini."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+
+Nabi ﷺ pun merasakan beratnya sakit menjelang wafat. Sedih karena kehilangan itu wajar, dan bagi beliau tidak ada lagi penderitaan setelah itu.
+
+Pelajaran:
+✅ Nabi ﷺ pun merasakan beratnya sakit
+✅ Sedih saat kehilangan itu wajar
+✅ Kematian adalah kembali kepada Allah
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 28
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #wafatnabi #fathimah #kehilangan #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Fathimah menangis melihat ayahnya sakit. Apa jawaban Nabi ﷺ? 🤍
+
+"Tidak ada lagi penderitaan atas ayahmu setelah hari ini."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+
+Nabi ﷺ pun merasakan beratnya sakit menjelang wafat. Sedih karena kehilangan itu wajar, dan bagi beliau tidak ada lagi penderitaan setelah itu.
+
+Pelajaran:
+✅ Nabi ﷺ pun merasakan beratnya sakit
+✅ Sedih saat kehilangan itu wajar
+✅ Kematian adalah kembali kepada Allah
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 28
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #wafatnabi #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Fathimah menangis melihat ayahnya sakit. Apa jawaban Nabi ﷺ? 🤍
+"Tidak ada lagi penderitaan atas ayahmu setelah hari ini."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+📖 Riyadus Shalihin no. 28
+
+✅ Nabi ﷺ pun merasakan beratnya sakit
+✅ Sedih saat kehilangan itu wajar
+✅ Kematian adalah kembali kepada Allah
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #wafatnabi #fathimah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Fathimah menangis melihat ayahnya sakit. Apa jawaban Nabi ﷺ? 🤍 #Shorts
+```
+Deskripsi:
+```
+"Tidak ada lagi penderitaan atas ayahmu setelah hari ini."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari)
+📖 Riyadus Shalihin no. 28
+
+Nabi ﷺ pun merasakan beratnya sakit menjelang wafat. Sedih karena kehilangan itu wajar, dan bagi beliau tidak ada lagi penderitaan setelah itu.
+
+Pelajaran:
+✅ Nabi ﷺ pun merasakan beratnya sakit
+✅ Sedih saat kehilangan itu wajar
+✅ Kematian adalah kembali kepada Allah
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #sabar #wafatnabi #fathimah #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Fathimah menangis melihat ayahnya sakit. Apa jawaban Nabi ﷺ? 🤍
+
+"Tidak ada lagi penderitaan atas ayahmu setelah hari ini."
+(Anas bin Malik radhiyallahu 'anhu · HR. Bukhari) · Riyadus Shalihin no. 28
+
+✅ Nabi ﷺ pun merasakan beratnya sakit
+✅ Sedih saat kehilangan itu wajar
+✅ Kematian adalah kembali kepada Allah
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar
+```
+
+## Video 64: Air mata Nabi ﷺ menetes. Sa'd bertanya: apa ini? 💧
+
+### Instagram
+```
+Air mata Nabi ﷺ menetes. Sa'd bertanya: apa ini? 💧
+
+إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ
+
+"Milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia beri. Segala sesuatu di sisi-Nya ada ajalnya. Hendaklah ia bersabar dan mengharap pahala."
+(Usamah bin Zaid radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Semua milik Allah dan ada ajalnya, maka bersabar dan mengharap pahala. Air mata karena kasih sayang adalah rahmat, bukan tanda tidak sabar.
+
+Pelajaran:
+✅ Semua milik Allah, kembali kepada-Nya
+✅ Air mata kasih sayang adalah rahmat
+✅ Sayangilah sesama, agar disayang Allah
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 29
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #rahmat #kasihsayang #kehilangan #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Air mata Nabi ﷺ menetes. Sa'd bertanya: apa ini? 💧
+
+"Milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia beri. Segala sesuatu di sisi-Nya ada ajalnya. Hendaklah ia bersabar dan mengharap pahala."
+(Usamah bin Zaid radhiyallahu 'anhuma · Muttafaq 'alaih)
+
+Semua milik Allah dan ada ajalnya, maka bersabar dan mengharap pahala. Air mata karena kasih sayang adalah rahmat, bukan tanda tidak sabar.
+
+Pelajaran:
+✅ Semua milik Allah, kembali kepada-Nya
+✅ Air mata kasih sayang adalah rahmat
+✅ Sayangilah sesama, agar disayang Allah
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 29
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #rahmat #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Air mata Nabi ﷺ menetes. Sa'd bertanya: apa ini? 💧
+"Milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia beri. Segala sesuatu di sisi-Nya ada ajalnya. Hendaklah ia bersabar dan mengharap pahala."
+(Usamah bin Zaid radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 29
+
+✅ Semua milik Allah, kembali kepada-Nya
+✅ Air mata kasih sayang adalah rahmat
+✅ Sayangilah sesama, agar disayang Allah
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar #rahmat #kasihsayang #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Air mata Nabi ﷺ menetes. Sa'd bertanya: apa ini? 💧 #Shorts
+```
+Deskripsi:
+```
+"Milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia beri. Segala sesuatu di sisi-Nya ada ajalnya. Hendaklah ia bersabar dan mengharap pahala."
+(Usamah bin Zaid radhiyallahu 'anhuma · Muttafaq 'alaih)
+📖 Riyadus Shalihin no. 29
+
+Semua milik Allah dan ada ajalnya, maka bersabar dan mengharap pahala. Air mata karena kasih sayang adalah rahmat, bukan tanda tidak sabar.
+
+Pelajaran:
+✅ Semua milik Allah, kembali kepada-Nya
+✅ Air mata kasih sayang adalah rahmat
+✅ Sayangilah sesama, agar disayang Allah
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #sabar #rahmat #kasihsayang #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Air mata Nabi ﷺ menetes. Sa'd bertanya: apa ini? 💧
+
+"Milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia beri. Segala sesuatu di sisi-Nya ada ajalnya. Hendaklah ia bersabar dan mengharap pahala."
+(Usamah bin Zaid radhiyallahu 'anhuma · Muttafaq 'alaih) · Riyadus Shalihin no. 29
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#sabar
+```
+
+## Video 65: Disuruh belajar sihir, ia justru memilih iman (1/3) ✨
+
+### Instagram
+```
+Disuruh belajar sihir, ia justru memilih iman (1/3) ✨
+
+إِنِّي لَا أَشْفِي أَحَدًا، إِنَّمَا يَشْفِي اللَّهُ تَعَالَى
+
+"Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+
+Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.
+
+Pelajaran:
+✅ Kesembuhan hanya dari Allah
+✅ Pilih jalan yang Allah cintai
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 30
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist #pemudadanraja #tauhid #sabar #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Disuruh belajar sihir, ia justru memilih iman (1/3) ✨
+
+"Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+
+Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.
+
+Pelajaran:
+✅ Kesembuhan hanya dari Allah
+✅ Pilih jalan yang Allah cintai
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 30
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist #pemudadanraja #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Disuruh belajar sihir, ia justru memilih iman (1/3) ✨
+"Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 30
+
+✅ Kesembuhan hanya dari Allah
+✅ Pilih jalan yang Allah cintai
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist #pemudadanraja #tauhid #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Disuruh belajar sihir, ia justru memilih iman (1/3) ✨ #Shorts
+```
+Deskripsi:
+```
+"Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 30
+
+Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.
+
+Pelajaran:
+✅ Kesembuhan hanya dari Allah
+✅ Pilih jalan yang Allah cintai
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #kisahhadist #pemudadanraja #tauhid #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Disuruh belajar sihir, ia justru memilih iman (1/3) ✨
+
+"Aku tidak menyembuhkan siapa pun. Yang menyembuhkan hanyalah Allah Ta'ala."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 30
+
+✅ Kesembuhan hanya dari Allah
+✅ Pilih jalan yang Allah cintai
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist
+```
+
+## Video 66: Gunung berguncang, perahu terbalik, ia tetap selamat (2/3) 🌊
+
+### Instagram
+```
+Gunung berguncang, perahu terbalik, ia tetap selamat (2/3) 🌊
+
+اللَّهُمَّ اكْفِنِيهِمْ بِمَا شِئْتَ
+
+"Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+
+Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.
+
+Pelajaran:
+✅ Tetap teguh di atas iman
+✅ Minta perlindungan hanya kepada Allah
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 30
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist #pemudadanraja #tawakal #sabar #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Gunung berguncang, perahu terbalik, ia tetap selamat (2/3) 🌊
+
+"Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+
+Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.
+
+Pelajaran:
+✅ Tetap teguh di atas iman
+✅ Minta perlindungan hanya kepada Allah
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 30
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist #pemudadanraja #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Gunung berguncang, perahu terbalik, ia tetap selamat (2/3) 🌊
+"Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 30
+
+✅ Tetap teguh di atas iman
+✅ Minta perlindungan hanya kepada Allah
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist #pemudadanraja #tawakal #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Gunung berguncang, perahu terbalik, ia tetap selamat (2/3) 🌊 #Shorts
+```
+Deskripsi:
+```
+"Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 30
+
+Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.
+
+Pelajaran:
+✅ Tetap teguh di atas iman
+✅ Minta perlindungan hanya kepada Allah
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #kisahhadist #pemudadanraja #tawakal #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Gunung berguncang, perahu terbalik, ia tetap selamat (2/3) 🌊
+
+"Ya Allah, lindungilah aku dari mereka dengan apa yang Engkau kehendaki."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 30
+
+✅ Tetap teguh di atas iman
+✅ Minta perlindungan hanya kepada Allah
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist
+```
+
+## Video 67: Wafatnya membuat seluruh rakyat beriman (3/3) 🔥
+
+### Instagram
+```
+Wafatnya membuat seluruh rakyat beriman (3/3) 🔥
+
+يَا أُمَّاهُ اصْبِرِي فَإِنَّكِ عَلَى الْحَقِّ
+
+"Wahai ibu, bersabarlah, sesungguhnya engkau di atas kebenaran."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+
+Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.
+
+Pelajaran:
+✅ Kebenaran tidak bisa dipadamkan
+✅ Sabar di atas iman, walau berat
+
+Simpan video ini & bagikan ke orang yang kamu sayang 🤍
+📖 Riyadus Shalihin no. 30
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist #pemudadanraja #istiqomah #sabar #hadist #hadits #hadistnabi #riyadusshalihin #adabislami #sunnahnabi #kajianislam #nasihatislam #dakwahislam #muslimindonesia #reelsislami #santrilangit
+```
+
+### Facebook
+```
+Wafatnya membuat seluruh rakyat beriman (3/3) 🔥
+
+"Wahai ibu, bersabarlah, sesungguhnya engkau di atas kebenaran."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+
+Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.
+
+Pelajaran:
+✅ Kebenaran tidak bisa dipadamkan
+✅ Sabar di atas iman, walau berat
+
+Bagikan, semoga jadi amal jariyah 🤍
+📖 Riyadus Shalihin no. 30
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist #pemudadanraja #hadist #riyadusshalihin #santrilangit
+```
+
+### TikTok
+```
+Wafatnya membuat seluruh rakyat beriman (3/3) 🔥
+"Wahai ibu, bersabarlah, sesungguhnya engkau di atas kebenaran."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 30
+
+✅ Kebenaran tidak bisa dipadamkan
+✅ Sabar di atas iman, walau berat
+
+Simpan & bagikan 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist #pemudadanraja #istiqomah #hadist #hadistnabi #islam #fyp #dakwahislam
+```
+
+### YouTube Shorts
+Judul:
+```
+Wafatnya membuat seluruh rakyat beriman (3/3) 🔥 #Shorts
+```
+Deskripsi:
+```
+"Wahai ibu, bersabarlah, sesungguhnya engkau di atas kebenaran."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim)
+📖 Riyadus Shalihin no. 30
+
+Kisah pemuda yang teguh di atas tauhid: kesembuhan hanya dari Allah, Allah melindungi hamba-Nya, dan kesabaran di atas kebenaran membuat banyak orang beriman.
+
+Pelajaran:
+✅ Kebenaran tidak bisa dipadamkan
+✅ Sabar di atas iman, walau berat
+
+Subscribe & bagikan, semoga jadi amal jariyah 🤍
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#Shorts #kisahhadist #pemudadanraja #istiqomah #hadist #riyadusshalihin #santrilangit
+```
+
+### Threads (maks. 500 huruf, 1 tagar)
+```
+Wafatnya membuat seluruh rakyat beriman (3/3) 🔥
+
+"Wahai ibu, bersabarlah, sesungguhnya engkau di atas kebenaran."
+(Shuhaib bin Sinan radhiyallahu 'anhu · HR. Muslim) · Riyadus Shalihin no. 30
+
+✅ Kebenaran tidak bisa dipadamkan
+✅ Sabar di atas iman, walau berat
+
+Ringkasan pengajaran dari kitab Riyadhus Shalihin (Imam an-Nawawi). Mohon koreksi dengan santun kalau ada yang kurang tepat 🙏
+
+#kisahhadist
+```
