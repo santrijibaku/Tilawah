@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, CalculateMetadataFunction, Img, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import data from './safinah.json';
 import hadist from './hadist.json';
+import kalimatSampul from './safinah-sampul.json';
 import {ARABIC_FONT, loadFonts, SERIF_FONT} from './fonts';
 import {alfa, Kalimat, Kartu, Masuk} from './HadistShorts';
 import {Langit, Partikel, W} from './ilustrasi';
@@ -60,8 +61,11 @@ export const safinahDefaults: SafinahProps = {id: '01'};
 const daftarVideo = (data as unknown as {video: Video[]}).video;
 const ambil = (id: string): Video => daftarVideo.find((v) => v.id === id) ?? daftarVideo[0];
 
+// Gambar sampul (thumbnail) tampil diam di 0,5 detik pertama; isi video bergeser 0,5 detik.
+const SAMPUL = 15;
+
 export const hitungDurasiSafinah: CalculateMetadataFunction<SafinahProps> = ({props}) => ({
-  durationInFrames: s(ambil(props.id).durasi),
+  durationInFrames: SAMPUL + s(ambil(props.id).durasi),
 });
 
 const angkaArab = (n: number) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)]);
@@ -352,6 +356,60 @@ const Penutup: React.FC<{v: Video; mulaiAdegan: number}> = ({v, mulaiAdegan}) =>
   );
 };
 
+/* ---------- Sampul (thumbnail): 0,5 detik pertama, juga dipakai sebagai sampul postingan ---------- */
+
+const Sampul: React.FC<{v: Video}> = ({v}) => {
+  const kail = (kalimatSampul as Record<string, string>)[v.id] ?? '';
+  const n0 = v.nomor_poin_awal ?? 1;
+  const n1 = n0 + v.terjemah.poin.length - 1;
+  const poin = v.bagian && !v.tanpa_nomor ? (n0 === n1 ? `Poin ${n0}` : `Poin ${n0}–${n1}`) : '';
+  const label = v.pengantar
+    ? `PENGANTAR ${v.pengantar.ke}/${v.pengantar.dari}`
+    : `NO. ${v.nomor}${v.bagian ? ` · BAGIAN ${v.bagian}/${v.jumlah_bagian}` : ''}`;
+  const ukuranJudul = v.judul.length > 44 ? 66 : v.judul.length > 28 ? 78 : v.judul.length > 16 ? 92 : 108;
+  return (
+    <AbsoluteFill>
+      {/* nama kitab & nomor */}
+      <div style={{position: 'absolute', top: 420, left: 0, right: 0, textAlign: 'center'}}>
+        <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 96, color: EMAS, direction: 'rtl', lineHeight: 1.25, textShadow: '0 4px 18px #00000099'}}>
+          سَفِينَةُ النَّجَاةِ
+        </div>
+        <div style={{display: 'inline-block', marginTop: 34, background: '#5B2C3E', color: KRIM, borderRadius: 999, padding: '10px 30px',
+          fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 30, letterSpacing: 3, border: `2px solid ${alfa(EMAS, 0.7)}`}}>
+          SAFINATUN NAJAH · {label}
+        </div>
+      </div>
+      <div style={{position: 'absolute', top: 720, left: 70, right: 70}}>
+      {/* kartu isi pembahasan */}
+      <div style={{background: '#F6EEDD', borderRadius: 34, padding: '40px 46px 46px',
+        textAlign: 'center', boxShadow: '0 30px 70px #00000070', border: `3px solid ${alfa(EMAS, 0.85)}`}}>
+        <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 28, letterSpacing: 4, color: COKLAT}}>
+          {v.pengantar ? 'PENGANTAR SERI' : `BAB ${v.bab} · ${v.nama_bab.toUpperCase()}`}
+        </div>
+        <div style={{width: 140, height: 3, background: alfa(SOROT, 0.6), margin: '20px auto 22px'}} />
+        <div style={{fontFamily: SERIF_FONT, fontWeight: 700, fontSize: ukuranJudul, lineHeight: 1.1, color: '#2B1E12'}}>{v.judul}</div>
+        <div style={{fontFamily: ARABIC_FONT, fontWeight: 700, fontSize: 70, color: HIJAU, direction: 'rtl', lineHeight: 1.4, marginTop: 14}}>{v.judul_arab}</div>
+        {kail && (
+          <div style={{fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 40, lineHeight: 1.3, color: COKLAT, marginTop: 22}}>{kail}</div>
+        )}
+        {poin && (
+          <div style={{display: 'inline-block', marginTop: 24, background: HIJAU, color: KRIM, borderRadius: 999, padding: '8px 28px',
+            fontFamily: SERIF_FONT, fontWeight: 700, fontSize: 30}}>
+            {poin}
+          </div>
+        )}
+      </div>
+      {/* merek */}
+      <div style={{marginTop: 40, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 14,
+        fontFamily: SERIF_FONT, fontStyle: 'italic', fontSize: 34, color: '#FFFFFF', textShadow: '0 2px 8px #000000CC'}}>
+        <Img src={staticFile(brand.logo)} style={{width: 58, height: 58, borderRadius: 29, objectFit: 'cover', border: '2px solid #FFFFFFAA'}} />
+        {brand.nama} · teks matan & terjemah
+      </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 /* ---------- Komposisi utama ---------- */
 
 export const SafinahShorts: React.FC<SafinahProps> = ({id}) => {
@@ -367,6 +425,10 @@ export const SafinahShorts: React.FC<SafinahProps> = ({id}) => {
   return (
     <AbsoluteFill style={{background: '#0B1029'}}>
       <Latar />
+      <Sequence durationInFrames={SAMPUL}>
+        <Sampul v={v} />
+      </Sequence>
+      <Sequence from={SAMPUL}>
       {adegan('judul', () => <Judul v={v} />)}
       {adegan('matan', (m) => <Matan v={v} mulaiAdegan={m} />)}
       {adegan('daftar', (m) => <Daftar v={v} mulaiAdegan={m} />)}
@@ -379,6 +441,7 @@ export const SafinahShorts: React.FC<SafinahProps> = ({id}) => {
       <Kepala v={v} />
       <ProgressBar durasi={v.durasi} />
       <Audio src={staticFile(v.rekaman)} />
+      </Sequence>
     </AbsoluteFill>
   );
 };

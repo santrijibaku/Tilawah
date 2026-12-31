@@ -38,7 +38,7 @@ def main():
             "bab": f"{v['bab']} {v['nama_bab']}",
             "tanggal": str(tgl),
             "waktu_tayang": {p: f"{tgl}T{j}:00+07:00" for p, j in JAM.items()},
-            "durasi_detik": v["durasi"],
+            "durasi_detik": round(v["durasi"] + 0.5, 2),  # + sampul 0,5 dtk
             "video": f"out/safinah-{v['id']}.mp4",
             "sampul": f"caption/safinah/safinah-{v['id']}-sampul.jpg",
             "file_caption": f"caption/safinah/safinah-{v['id']}.txt",

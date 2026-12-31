@@ -220,6 +220,14 @@ for v in data:
                 f"===== INSTAGRAM =====\n{ig}\n\n===== FACEBOOK =====\n{fb}\n\n"
                 f"===== TIKTOK =====\n{tt}\n\n===== THREADS =====\n{th}\n\n===== YOUTUBE SHORTS =====\n{yt}\n")
 
+# kalimat pembuka (tanpa emoji) untuk gambar sampul di 0,5 detik pertama video (src/SafinahShorts.tsx)
+
+_emoji = re.compile("[\U0001F000-\U0001FFFF\u2600-\u27BF\uFE0F\u200D]")
+sampul = {v["id"]: _emoji.sub("", TOPIK[v["id"]][0]).strip() for v in data if v["id"] in TOPIK}
+with open(f"{ROOT}/src/safinah-sampul.json", "w", encoding="utf-8") as f:
+    json.dump(sampul, f, ensure_ascii=False, indent=1)
+    f.write("\n")
+
 with open(f"{OUT}/SEMUA-CAPTION.md", "w", encoding="utf-8") as f:
     f.write("\n".join(semua))
 print(f"{len(semua) - 5} video selesai")

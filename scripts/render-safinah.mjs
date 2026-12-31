@@ -13,5 +13,5 @@ for (const v of daftar) {
   const props = JSON.stringify({id: v.id});
   execSync(`npx remotion render SafinahShorts out/safinah-${v.id}.mp4 --props='${props}'${browser}`, {stdio: 'inherit'});
   // sampul untuk medsos: adegan judul (detik ke-2,5) -> caption/safinah/safinah-<id>-sampul.jpg
-  execSync(`npx remotion still SafinahShorts caption/safinah/safinah-${v.id}-sampul.jpg --frame=75 --image-format=jpeg --jpeg-quality=92 --props='${props}'${browser}`, {stdio: 'inherit'});
+  execSync(`npx remotion still SafinahShorts caption/safinah/safinah-${v.id}-sampul.jpg --frame=5 --image-format=jpeg --jpeg-quality=92 --props='${props}'${browser}`, {stdio: 'inherit'});
 }
