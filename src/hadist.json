@@ -8731,10 +8731,10 @@
             "jenis": "pembuka",
             "mulai": 0.0,
             "selesai": 7.26,
-            "latar": "istighfar_tasbih",
+            "latar": "iso_v48_nur_istighfar",
             "latar_per_kalimat": [
-              "istighfar_tasbih@dekat",
-              "f_jam@samping"
+              "iso_v48_nur_istighfar@dekat",
+              "iso_v48_hari@samping"
             ],
             "badge": "HADIST HARI INI"
           },
@@ -8742,16 +8742,16 @@
             "jenis": "ilustrasi",
             "mulai": 7.26,
             "selesai": 13.74,
-            "latar": "ruang_cahaya@dolly"
+            "latar": "iso_majelis_nur@dolly"
           },
           {
             "jenis": "sabda",
             "mulai": 13.74,
             "selesai": 30.64,
-            "latar": "ruang_cahaya",
+            "latar": "iso_majelis_nur",
             "latar_per_kalimat": [
-              "ruang_cahaya@geser",
-              "hitung_70@rendah"
+              "iso_majelis_nur@geser",
+              "iso_v48_hitung70@rendah"
             ],
             "badge": "HR. Bukhari",
             "label_kartu": "SABDA RASULULLAH ﷺ"
@@ -8760,21 +8760,21 @@
             "jenis": "ilustrasi",
             "mulai": 30.64,
             "selesai": 40.72,
-            "latar": "fajar",
+            "latar": "iso_v48_takwa",
             "latar_per_kalimat": [
-              "ruang_cahaya@orbit",
-              "malam_renung@mundur"
+              "iso_v48_takwa@orbit",
+              "iso_v48_kita@geser"
             ]
           },
           {
             "jenis": "pelajaran",
             "mulai": 40.72,
             "selesai": 52.4,
-            "latar": "istighfar_tasbih",
+            "latar": "iso_v48_istighfar_kita",
             "latar_per_kalimat": [
-              "istighfar_tasbih@dekat",
-              "f_pintu@samping",
-              "hitung_70@dolly"
+              "iso_v48_istighfar_kita@dekat",
+              "iso_pintu_d@samping",
+              "iso_v48_hitung70@dolly"
             ],
             "badge": "Riyadus Shalihin No. 13",
             "label_kartu": "DARI SATU HADIST"
@@ -8783,7 +8783,7 @@
             "jenis": "penutup",
             "mulai": 52.4,
             "selesai": 58.06,
-            "latar": "istighfar_tasbih",
+            "latar": "iso_v48_istighfar_kita",
             "follow_mulai": 54.08
           }
         ],
@@ -8924,10 +8924,10 @@
             "jenis": "pembuka",
             "mulai": 0.14,
             "selesai": 10.62,
-            "latar": "seru_manusia",
+            "latar": "iso_v49_seru",
             "latar_per_kalimat": [
-              "seru_manusia@samping",
-              "hitung_100@dolly"
+              "iso_v49_seru@samping",
+              "iso_v49_hitung100@dolly"
             ],
             "badge": "HADIST HARI INI"
           },
@@ -8935,16 +8935,16 @@
             "jenis": "ilustrasi",
             "mulai": 10.62,
             "selesai": 17.62,
-            "latar": "masjid@geser"
+            "latar": "iso_nur@geser"
           },
           {
             "jenis": "sabda",
             "mulai": 17.62,
             "selesai": 37.05,
-            "latar": "seru_manusia",
+            "latar": "iso_v49_seru",
             "latar_per_kalimat": [
-              "seru_manusia@rendah",
-              "hitung_100@orbit"
+              "iso_v49_seru@rendah",
+              "iso_v49_hitung100@orbit"
             ],
             "badge": "HR. Muslim",
             "label_kartu": "SABDA RASULULLAH ﷺ"
@@ -8953,21 +8953,21 @@
             "jenis": "ilustrasi",
             "mulai": 37.05,
             "selesai": 42.72,
-            "latar": "f_pintu",
+            "latar": "iso_pintu_d",
             "latar_per_kalimat": [
-              "f_pintu@mundur",
-              "fajar@dekat"
+              "iso_pintu_d@mundur",
+              "iso_kamar_fajar@dekat"
             ]
           },
           {
             "jenis": "pelajaran",
             "mulai": 42.72,
             "selesai": 53.1,
-            "latar": "seru_manusia",
+            "latar": "iso_malam_taubat",
             "latar_per_kalimat": [
-              "seru_manusia@samping",
-              "istighfar_tasbih@dolly",
-              "hitung_100@geser"
+              "iso_malam_taubat@samping",
+              "iso_v48_istighfar_kita@dolly",
+              "iso_v49_hitung100@geser"
             ],
             "badge": "Riyadus Shalihin No. 14",
             "label_kartu": "DARI SATU HADIST"
@@ -8976,7 +8976,7 @@
             "jenis": "penutup",
             "mulai": 53.1,
             "selesai": 58.79,
-            "latar": "seru_manusia",
+            "latar": "iso_v49_seru",
             "follow_mulai": 54.63
           }
         ],
@@ -9118,10 +9118,10 @@
             "jenis": "pembuka",
             "mulai": 0.0,
             "selesai": 7.9,
-            "latar": "unta_lepas",
+            "latar": "iso_v50_hilang",
             "latar_per_kalimat": [
-              "unta_lepas@dolly",
-              "gurun_sendiri@geser"
+              "iso_v50_hilang@dolly",
+              "iso_v50_sendiri@geser"
             ],
             "badge": "KISAH DALAM HADIST"
           },
@@ -9129,27 +9129,27 @@
             "jenis": "ilustrasi",
             "mulai": 7.9,
             "selesai": 24.62,
-            "latar": "ruang_cahaya",
+            "latar": "iso_majelis_nur",
             "latar_per_kalimat": [
-              "ruang_cahaya@rendah",
-              "putus_asa_pohon@orbit",
-              "unta_kembali@mundur"
+              "iso_majelis_nur@rendah",
+              "iso_v50_pohon@orbit",
+              "iso_v50_kembali@rendah"
             ]
           },
           {
             "jenis": "ilustrasi",
             "mulai": 24.62,
             "selesai": 29.93,
-            "latar": "unta_gembira@dekat"
+            "latar": "iso_v50_gembira@dekat"
           },
           {
             "jenis": "sabda",
             "mulai": 29.93,
             "selesai": 49.28,
-            "latar": "unta_gembira",
+            "latar": "iso_pintu_d",
             "latar_per_kalimat": [
-              "unta_gembira@samping",
-              "f_pintu@dolly"
+              "iso_pintu_d@samping",
+              "iso_v50_gembira@dolly"
             ],
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
@@ -9158,11 +9158,11 @@
             "jenis": "pelajaran",
             "mulai": 49.28,
             "selesai": 57.4,
-            "latar": "fajar",
+            "latar": "iso_kamar_siang",
             "latar_per_kalimat": [
-              "unta_gembira@geser",
-              "fajar@rendah",
-              "f_pintu@orbit"
+              "iso_kamar_siang@geser",
+              "iso_kamar_fajar@rendah",
+              "iso_pintu_d@orbit"
             ],
             "badge": "Riyadus Shalihin No. 15",
             "label_kartu": "DARI SATU KISAH"
@@ -9171,7 +9171,7 @@
             "jenis": "penutup",
             "mulai": 57.4,
             "selesai": 63.1,
-            "latar": "fajar",
+            "latar": "iso_kamar_fajar",
             "follow_mulai": 59.04
           }
         ],

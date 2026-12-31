@@ -275,7 +275,7 @@ type IsoProps = {
   sorot?: {x: number; y: number; mulai?: number};
   cahayaDoa?: Titik[]; // titik-titik cahaya kecil (orang bertaubat)
   // DIORAMA: panggung isometrik kecil (ruangan / pulau pasir) untuk adegan yang bukan soal kota/jarak
-  pulau?: {w: number; d: number; lantai: string; sisi?: string; dinding?: string; jendela?: boolean; pintuKiri?: boolean; tikar?: boolean; gunung?: boolean};
+  pulau?: {w: number; d: number; lantai: string; sisi?: string; dinding?: string; jendela?: boolean; pintuKiri?: boolean; tikar?: boolean; gunung?: boolean; gurun?: boolean};
   benda?: Kotak[];
   pohonD?: Titik[];
   tendaD?: {x: number; y: number; w: number; d: number; h: number; warna: string}[];
@@ -843,6 +843,13 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
           else if (j < 0.78) isi.push({kunci: sxy, el: pohon(x, y, 200 + n)});
           continue;
         }
+        if (pulau.gurun) {
+          // padang pasir terbuka: hanya batu, semak kering, dan sedikit kurma
+          if (j < 0.12) isi.push({kunci: sxy, el: pohon(x, y, 200 + n)});
+          else if (j < 0.4) isi.push({kunci: sxy, el: batuKecil(x, y, 3, `gk${n}`, 1.1)});
+          else if (j < 0.55) isi.push({kunci: sxy, el: semak(x, y, `gs${n}`)});
+          continue;
+        }
         if (j < 0.4) isi.push({kunci: sxy, el: pohon(x, y, 200 + n)});
         else if (j < 0.52) {
           [[0, 0], [70, 40], [-40, 80]].forEach(([ox, oy], q) => isi.push({kunci: sxy + ox + oy, el: pohon(x + ox, y + oy, 300 + n * 3 + q)}));
@@ -1174,6 +1181,7 @@ const TW = titikJalur(JALUR_DN, 600);
 const KAAB = '#2F5A7A';
 const KAMAR = {w: 520, d: 460, lantai: '#C9A87A', sisi: '#7A5634', dinding: '#D9BC8C', jendela: true, pintuKiri: true};
 const PASIR = {w: 520, d: 460, lantai: '#E2C892', sisi: '#B08850'};
+const MUSAFIR_50: Partial<Figur> = {warna: '#6B5A3A', kain: '#E8DCC2', gaya: 'sorban'};
 const PERABOT: Kotak[] = [
   {x: -240, y: -210, w: 120, d: 40, h: 70, warna: '#7A5634'}, // rak
   {x: -232, y: -206, w: 30, d: 30, h: 22, z0: 70, warna: '#8A3A32'}, // kitab
@@ -1352,6 +1360,65 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
         ]}
         label={[{x: NB.x, y: NB.y, z: 80, isi: 'NEGERI BURUK', mulai: 4, tinggi: 120}, {x: NG.x, y: NG.y, z: 80, isi: 'NEGERI ORANG SALEH', mulai: 4, tinggi: 120}]}
         sorot={hasil ? {x: TW[0], y: TW[1], mulai: fr(0.55)} : undefined} />;
+    }
+
+    /* ===== video 48-50: istighfar, taubat 100 kali, unta yang hilang ===== */
+    case 'iso_v48_nur_istighfar':
+    case 'iso_v48_hitung70':
+    case 'iso_v49_hitung100':
+    case 'iso_v48_takwa': {
+      // Nabi ﷺ hanya sebagai cahaya nur di ruangan; angka istighfar naik pelan
+      const target = latar === 'iso_v49_hitung100' ? 100 : latar === 'iso_v48_takwa' ? 0 : 70;
+      const n = Math.round(interpolate(useCurrentFrame(), [fr(0.1), fr(0.8)], [0, target], klem));
+      const L: LabelDunia[] = latar === 'iso_v48_takwa' ? [{x: -40, y: -60, z: 60, isi: 'MANUSIA PALING BERTAKWA', jenis: 'emas', mulai: 10, tinggi: 260}]
+        : latar === 'iso_v48_nur_istighfar' ? [{x: -40, y: -60, z: 60, isi: 'BERISTIGHFAR SETIAP HARI', jenis: 'emas', mulai: 10, tinggi: 260}]
+        : [{x: -40, y: -60, z: 60, isi: `ISTIGHFAR ${n}${n >= target ? (target === 70 ? '+' : '') : ''} KALI`, jenis: 'emas', mulai: 6, tinggi: 260},
+          {x: -40, y: -60, z: 60, isi: target === 70 ? 'LEBIH DARI 70 KALI SEHARI' : 'SERATUS KALI SEHARI', jenis: 'naik', mulai: fr(0.8), tinggi: 150}];
+      return <Kota durasi={durasi} waktu="fajar" kam={[[0, -20, -20, 1.9, 0.25], [1, -20, -20, 2.25, 0.33]]} tanpaUtama pulau={{...KAMAR, w: 560, d: 500, dinding: '#E0C9A0', tikar: true}}
+        benda={[{x: 200, y: -230, w: 14, d: 14, h: 250, warna: '#7A5634'}, {x: -260, y: 150, w: 14, d: 14, h: 250, warna: '#7A5634'}]}
+        nur={[-40, -60]} lampu={[[-190, -170, 0]]} label={L} />;
+    }
+    case 'iso_v48_hari':
+      return <Kota durasi={durasi} matahari="lintas" kam={[[0, 0, 0, 0.9, 0.3], [1, 0, 0, 0.75, 0.42]]} tanpaUtama
+        label={[{x: 350, y: -300, z: 80, isi: 'BERAPA KALI SEHARI?', jenis: 'emas', mulai: 10, tinggi: 220}]} />;
+    case 'iso_v48_kita':
+    case 'iso_v48_istighfar_kita': {
+      const kita = latar === 'iso_v48_kita';
+      return <Kota durasi={durasi} waktu={kita ? 'malam' : 'fajar'} kam={[[0, 20, 20, 2.7, 0.25], [1, 30, 30, 3.0, 0.33]]} tanpaUtama pulau={KAMAR} benda={PERABOT}
+        figur={[{x: 40, y: 40, pose: 'duduk', menunduk: true}]} lampu={[[-170, -140, 0]]} cahayaDoa={kita ? [] : [[40, 40]]}
+        label={[kita ? {x: 40, y: 40, z: 60, isi: 'DOSA KITA TAK TERHITUNG', jenis: 'turun', mulai: 12, tinggi: 200}
+          : {x: 40, y: 40, z: 60, isi: 'ISTIGHFAR SETIAP HARI', jenis: 'naik', mulai: 12, tinggi: 200}]} />;
+    }
+    case 'iso_v49_seru':
+      return <Kota durasi={durasi} kam={[[0, 360, -520, 1.3, 0.35], [1, 360, -560, 1.7, 0.45]]} tanpaUtama nur={[MJ.x + 180, MJ.y + 95]}
+        jamaahDi={{x: MJ.x + 55, y: MJ.y + 200, baris: 3, kol: 6}}
+        label={[{x: MJ.x + 180, y: MJ.y + 95, z: 60, isi: '"WAHAI MANUSIA, BERTAUBATLAH"', jenis: 'emas', mulai: 10, tinggi: 200}]} />;
+    case 'iso_v50_hilang':
+    case 'iso_v50_sendiri':
+    case 'iso_v50_pohon':
+    case 'iso_v50_kembali':
+    case 'iso_v50_gembira': {
+      const j = latar.slice(8);
+      const GURUN = {...PASIR, w: 640, d: 560, lantai: '#E6CC94', sisi: '#B08850', gurun: true};
+      const pohon: Titik[] = [[-120, -120]];
+      const L: LabelDunia[] = {
+        hilang: [{x: 0, y: 0, isi: 'UNTANYA LEPAS', ikutJalan: true, mulai: 10, tinggi: 170}],
+        sendiri: [{x: 60, y: 60, z: 40, isi: 'BEKAL IKUT HILANG', jenis: 'turun', mulai: 10, tinggi: 220}],
+        pohon: [{x: -60, y: -40, z: 20, isi: 'PUTUS ASA', jenis: 'turun', mulai: 10, tinggi: 170}],
+        kembali: [{x: 40, y: -70, z: 60, isi: 'UNTANYA KEMBALI', jenis: 'naik', mulai: fr(0.35), tinggi: 230}],
+        gembira: [{x: 0, y: 0, z: 60, isi: 'SANGAT GEMBIRA', jenis: 'emas', mulai: 10, tinggi: 260}],
+      }[j] as LabelDunia[];
+      const unta: Figur = {x: 110, y: -40, pose: 'unta', tanpaPenunggang: true, balik: true};
+      const fig: Figur[] = j === 'hilang' ? [{...MUSAFIR_50, x: -90, y: 60, gerak: 'angkat'}]
+        : j === 'sendiri' ? [{...MUSAFIR_50, x: 60, y: 60, menunduk: true}]
+        : j === 'pohon' ? [{...MUSAFIR_50, x: -60, y: -40, pose: 'baring'}]
+        : j === 'kembali' ? [{...MUSAFIR_50, x: -50, y: 10, pose: 'baring'}, {...unta, x: 40, y: -70, muncul: fr(0.25)}]
+        : [{...MUSAFIR_50, x: -10, y: -10, gerak: 'angkat', balik: true}, {...unta, x: 100, y: -20}];
+      return <Kota durasi={durasi} waktu={j === 'pohon' ? 'merah' : 'siang'} kam={[[0, -10, -20, j === 'hilang' ? 2.4 : j === 'kembali' ? 1.8 : 2.8, 0.25], [1, 0, -20, j === 'hilang' ? 2.1 : j === 'kembali' ? 2.0 : 3.1, 0.33]]}
+        tanpaUtama={j !== 'hilang'} pulau={GURUN} pohonD={j === 'sendiri' || j === 'hilang' ? [[-260, 200], [240, -220]] : pohon}
+        jalur={j === 'hilang' ? [[-20, 20], [150, -120], [300, -250]] : undefined} jalan={j === 'hilang' ? [10, 260] : undefined}
+        utama={j === 'hilang' ? {pose: 'unta', tanpaPenunggang: true} : undefined}
+        figur={fig} label={L} />;
     }
 
     /* ===== video 47: tiga orang di gua (tokoh tetap, lihat TIGA_47) ===== */
