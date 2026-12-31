@@ -66,6 +66,8 @@ type Kisah = {
   pelajaran: string[];
   arab_penutup: string;
   part: Part[];
+  // sampul 0,5 detik di depan video (juga dipakai sebagai thumbnail)
+  sampul?: {judul: string; latar: string; frame?: number; sub?: string[]};
 };
 
 // kisah = "<surah>-<ayat>", misalnya "2-144"; part = 1, 2, 3
@@ -78,8 +80,9 @@ const ambil = (kisah: string, nomor: number): Part => {
   return k.part.find((p) => p.nomor === nomor) ?? k.part[0];
 };
 
+export const SAMPUL = 15; // 0,5 detik
 export const hitungDurasiAsbab: CalculateMetadataFunction<AsbabKisahProps> = ({props}) => ({
-  durationInFrames: s(ambil(props.kisah, props.part).durasi),
+  durationInFrames: s(ambil(props.kisah, props.part).durasi) + (ambilKisah(props.kisah).sampul ? SAMPUL : 0),
 });
 
 /* ---------- Teks kata per kata ---------- */
@@ -1281,7 +1284,52 @@ const AdeganHalus: React.FC<{awal: number; lama: number; akhir: boolean; childre
 
 /* ---------- Komposisi utama ---------- */
 
-export const AsbabKisah: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus: halusProp, komik, subjudul}) => {
+const SUB_PART = ['Kisahnya', 'Jawaban dari Allah', 'Pelajaran untuk kita'];
+const Sampul: React.FC<{data: Kisah; part: number}> = ({data, part}) => {
+  const sp = data.sampul!;
+  const emas = '#F6C35C';
+  const bayang = '0 3px 10px #000000CC, 0 0 30px #00000088';
+  return (
+    <AbsoluteFill style={{background: '#140F0B'}}>
+      <Freeze frame={sp.frame ?? 60}>
+        <AbsoluteFill>{latarLukis(sp.latar, 300)}</AbsoluteFill>
+      </Freeze>
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, #0B0806EE 0%, #0B080699 24%, #0B080600 42%, #0B080600 58%, #0B0806AA 74%, #0B0806F2 100%)'}} />
+      <AbsoluteFill style={{alignItems: 'center', fontFamily: SERIF_FONT, color: '#FFFFFF', textAlign: 'center'}}>
+        <div style={{position: 'absolute', top: 330, display: 'flex', alignItems: 'center', gap: 22, color: emas, fontSize: 40, fontWeight: 700, letterSpacing: 10, textShadow: bayang}}>
+          <div style={{width: 70, height: 3, background: emas}} />ASBABUN NUZUL<div style={{width: 70, height: 3, background: emas}} />
+        </div>
+        <div style={{position: 'absolute', top: 410, width: 940, fontSize: 104, lineHeight: 1.08, fontWeight: 700, textShadow: bayang}}>{sp.judul}</div>
+        <div style={{position: 'absolute', top: 1290, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22}}>
+          <div style={{background: '#1E5B45', border: `3px solid ${emas}`, borderRadius: 60, padding: '14px 44px', fontSize: 44, fontWeight: 700, letterSpacing: 3, boxShadow: '0 6px 24px #00000099'}}>
+            QS {data.nama_surah.toUpperCase()} : {data.ayat}
+          </div>
+          <div style={{fontSize: 130, fontWeight: 700, color: emas, lineHeight: 1, textShadow: bayang}}>PART {part}</div>
+          <div style={{fontSize: 46, fontStyle: 'italic', textShadow: bayang}}>{(sp.sub ?? SUB_PART)[part - 1]}</div>
+          <div style={{display: 'flex', gap: 18, marginTop: 6}}>
+            {[1, 2, 3].map((n) => (
+              <div key={n} style={{width: n === part ? 60 : 22, height: 22, borderRadius: 11, background: n === part ? emas : '#FFFFFF88'}} />
+            ))}
+          </div>
+        </div>
+      </AbsoluteFill>
+      <Merek />
+    </AbsoluteFill>
+  );
+};
+
+export const AsbabKisah: React.FC<AsbabKisahProps> = (props) => {
+  const data = ambilKisah(props.kisah);
+  if (!data.sampul) return <AsbabKisahIsi {...props} />;
+  return (
+    <AbsoluteFill style={{background: '#140F0B'}}>
+      <Sequence durationInFrames={SAMPUL}><Sampul data={data} part={props.part} /></Sequence>
+      <Sequence from={SAMPUL}><AsbabKisahIsi {...props} /></Sequence>
+    </AbsoluteFill>
+  );
+};
+
+const AsbabKisahIsi: React.FC<AsbabKisahProps> = ({kisah, part, gaya, halus: halusProp, komik, subjudul}) => {
   const data = ambilKisah(kisah);
   const halus = (halusProp ?? false) || !!komik;
   const p = ambil(kisah, part);

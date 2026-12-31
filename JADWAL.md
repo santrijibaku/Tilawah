@@ -19,6 +19,7 @@ Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, 
 | 2:144 | tayang | tayang | tayang |
 | 2:158 | siap (final 31 Des) | siap | siap |
 | 2:187 | siap (final 31 Des) | siap | siap |
+| 2:189 | siap (final 31 Des, dengan sampul) | siap | siap |
 
 ## Jadwal tayang per tanggal
 
@@ -34,8 +35,9 @@ Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, 
 | 7–9 Jan | 2:142 Part 1–3 |
 | 10–12 Jan | 2:158 Part 1–3 |
 | 13–15 Jan | 2:187 Part 1–3 |
+| 16–18 Jan | 2:189 Part 1–3 |
 
-Satu part per hari. Setelah 15 Jan: kisah baru (2:189, 2:195, …).
+Satu part per hari. Setelah 18 Jan: kisah baru (2:195, …).
 
 ## Urutan tayang yang disepakati (sesuai urutan kitab)
 
@@ -52,6 +54,7 @@ Urutan kitab = urut nomor ayat Al-Baqarah (Al-Wahidi & *Shahih Asbab an-Nuzul*).
 8. 2:142 (caption part 3 sudah diberi ajakan: "lanjutan kisah kiblat 143 & 144 sudah tayang")
 9. 2:158
 10. 2:187
-11. Kisah baru berikutnya: 2:189, 2:195, … (lanjut urutan kitab)
+11. 2:189
+12. Kisah baru berikutnya: 2:195, … (lanjut urutan kitab)
 
 Tiap kisah diunggah berurutan: Part 1, lalu Part 2, lalu Part 3.

@@ -211,5 +211,10 @@
         }
       ]
     }
-  ]
+  ],
+  "sampul": {
+    "judul": "Masuk Rumah dari Belakang",
+    "latar": "lukis_k_masuk_pintu",
+    "frame": 40
+  }
 }

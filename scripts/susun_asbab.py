@@ -134,7 +134,8 @@ def susun(nama):
             }
 
         dur = round(seg[-1][1] + p["ekor"], 2)
-        assert dur <= MAKS, f"{nama} part {p['nomor']}: {dur} detik, lebih dari {MAKS}"
+        maks = MAKS - (0.5 if "sampul" in n else 0)  # sampul 0,5 detik di depan
+        assert dur <= maks, f"{nama} part {p['nomor']}: {dur} detik (+ sampul), lebih dari {MAKS}"
 
         # Waktu kalimat narator
         mulai = [0.0] + [round(s[0] - 0.15, 2) for s in seg[1:]]

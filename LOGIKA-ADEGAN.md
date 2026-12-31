@@ -89,3 +89,10 @@ Dokumen ini berlaku bersama `ATURAN-TOKOH.md`. Diambil dari masukan pemilik (26 
 - Siluet bercahaya harus menapak tanah/benda yang benar (bukan di atas alas bangunan sehingga tampak melayang).
 - Benda tambahan yang dibawa tokoh (batu dsb.) tidak perlu digambar terpisah; cukup bentuk siluet/pose (keputusan pemilik).
 - Tokoh non-Muslim tidak memegang benda yang terbaca simbol kitab/agama (gulungan dsb.); pemuka Yahudi 2:135 memakai berdebat/5 (tangan terlipat).
+
+## Sampul (mulai 2:189, untuk semua kisah baru)
+- Setiap naskah wajib punya `sampul`: `{"judul": "...", "latar": "<adegan tokoh utama>", "frame": N}`.
+- Sampul tampil 0,5 detik di depan video (juga jadi thumbnail): ASBABUN NUZUL, judul kisah, QS <surah> : <ayat>, PART n + sub (Kisahnya / Jawaban dari Allah / Pelajaran untuk kita), titik penanda part.
+- Latar sampul = adegan yang menampilkan tokoh utama cerita; tokoh tetap sesuai ATURAN-TOKOH.
+- Durasi narasi maksimal 54,5 detik (55 − 0,5 sampul); susun_asbab memeriksanya.
+- File gambar sampul: `out/sampul/asbab-<kisah>-part-N.png` (frame 0).

@@ -39,6 +39,11 @@
   "Bulan sabit tanda waktu"
  ],
  "arab_penutup": "وَلَٰكِنَّ ٱلْبِرَّ مَنِ ٱتَّقَىٰ",
+ "sampul": {
+  "judul": "Masuk Rumah dari Belakang",
+  "latar": "lukis_k_masuk_pintu",
+  "frame": 40
+ },
  "mode_bacaan": "terjemah",
  "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
  "part": [
@@ -119,170 +124,61 @@
      "mulai": 0.0,
      "selesai": 4.93,
      "isi": "Dulu, ada yang pulang haji tapi *tidak masuk* lewat pintu rumahnya.",
-     "lama_ucap": 3.91,
-     "kata": [
-      0.1,
-      0.82,
-      1.1,
-      1.26,
-      1.52,
-      2.12,
-      2.36,
-      2.58,
-      2.98,
-      3.26,
-      3.52
-     ]
+     "lama_ucap": 3.91
     },
     {
      "mulai": 4.93,
      "selesai": 9.53,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 189*.",
-     "lama_ucap": 3.52,
-     "kata": [
-      0.1,
-      0.33,
-      0.67,
-      1.09,
-      1.79,
-      2.15
-     ]
+     "lama_ucap": 3.52
     },
     {
      "mulai": 9.53,
      "selesai": 15.76,
      "isi": "Sahabat *Al-Bara' bin 'Azib* berkata: \"Ayat ini turun tentang kami, kaum *Anshar*.\"",
-     "lama_ucap": 5.15,
-     "kata": [
-      0.1,
-      0.55,
-      1.05,
-      1.21,
-      1.59,
-      2.77,
-      2.99,
-      3.21,
-      3.57,
-      3.77,
-      4.59,
-      4.89
-     ]
+     "lama_ucap": 5.15
     },
     {
      "mulai": 15.76,
      "selesai": 22.13,
      "isi": "Dahulu, bila kaum Anshar *pulang dari haji*, mereka tidak masuk rumah dari *pintunya*.",
-     "lama_ucap": 5.29,
-     "kata": [
-      0.1,
-      0.96,
-      1.16,
-      1.44,
-      1.72,
-      2.12,
-      2.3,
-      3.14,
-      3.36,
-      3.64,
-      3.94,
-      4.32,
-      4.56
-     ]
+     "lama_ucap": 5.29
     },
     {
      "mulai": 22.13,
      "selesai": 25.32,
      "isi": "Mereka masuk dari arah *belakang* rumah.",
-     "lama_ucap": 2.07,
-     "kata": [
-      0.1,
-      0.55,
-      0.91,
-      1.19,
-      1.49,
-      1.83
-     ]
+     "lama_ucap": 2.07
     },
     {
      "mulai": 25.32,
      "selesai": 31.34,
      "isi": "Kebiasaan ini sudah ada sejak *zaman jahiliyah*, ketika mereka sedang *berihram*.",
-     "lama_ucap": 4.9,
-     "kata": [
-      0.1,
-      0.6,
-      0.92,
-      1.24,
-      1.66,
-      2.0,
-      2.47,
-      2.94,
-      3.64,
-      3.96,
-      4.26
-     ]
+     "lama_ucap": 4.9
     },
     {
      "mulai": 31.34,
      "selesai": 35.18,
      "isi": "Mereka menganggap cara itu sebagai *kebajikan*.",
-     "lama_ucap": 2.76,
-     "kata": [
-      0.1,
-      0.44,
-      0.96,
-      1.22,
-      1.62,
-      1.98
-     ]
+     "lama_ucap": 2.76
     },
     {
      "mulai": 35.18,
      "selesai": 40.29,
      "isi": "Lalu, seorang lelaki Anshar pulang, dan masuk dari *pintu rumahnya*.",
-     "lama_ucap": 4.03,
-     "kata": [
-      0.1,
-      0.76,
-      1.127,
-      1.493,
-      1.86,
-      2.3,
-      2.76,
-      3.16,
-      3.42,
-      3.7
-     ]
+     "lama_ucap": 4.03
     },
     {
      "mulai": 40.29,
      "selesai": 43.85,
      "isi": "Orang-orang pun seakan *mencelanya* karena hal itu.",
-     "lama_ucap": 2.48,
-     "kata": [
-      0.33,
-      0.49,
-      0.75,
-      1.19,
-      1.73,
-      2.03,
-      2.27
-     ]
+     "lama_ucap": 2.48
     },
     {
      "mulai": 43.85,
      "selesai": 48.03,
      "isi": "Bagaimana Allah menjawabnya? Simak di *part 2*.",
-     "lama_ucap": 2.84,
-     "kata": [
-      0.1,
-      0.57,
-      0.79,
-      1.83,
-      2.27,
-      2.45,
-      2.59
-     ]
+     "lama_ucap": 2.84
     }
    ]
   },
@@ -394,165 +290,61 @@
      "mulai": 0.0,
      "selesai": 6.161,
      "isi": "Seorang Anshar *dicela* karena masuk rumah lewat pintunya. Lalu turunlah *ayat ini*.",
-     "lama_ucap": 5.66,
-     "kata": [
-      0.1,
-      0.58,
-      1.06,
-      1.54,
-      1.92,
-      2.24,
-      2.62,
-      2.92,
-      3.82,
-      4.5,
-      5.16,
-      5.48
-     ]
+     "lama_ucap": 5.66
     },
     {
      "mulai": 6.5,
      "selesai": 9.76,
      "isi": "Allah berfirman, yang artinya:",
-     "lama_ucap": 2.63,
-     "kata": [
-      0.1,
-      0.34,
-      1.68,
-      1.78
-     ]
+     "lama_ucap": 2.63
     },
     {
      "mulai": 9.76,
      "selesai": 13.11,
      "isi": "Mereka bertanya kepadamu tentang *bulan sabit*.",
-     "lama_ucap": 2.72,
-     "kata": [
-      0.12,
-      0.48,
-      1.0,
-      1.64,
-      1.96,
-      2.32
-     ]
+     "lama_ucap": 2.72
     },
     {
      "mulai": 13.11,
      "selesai": 20.61,
      "isi": "Katakanlah: \"Bulan sabit itu adalah *tanda-tanda waktu* bagi manusia dan (bagi ibadat) haji;",
-     "lama_ucap": 6.87,
-     "kata": [
-      0.1,
-      1.25,
-      1.65,
-      1.97,
-      2.31,
-      2.65,
-      3.39,
-      3.81,
-      4.15,
-      4.67,
-      5.11,
-      5.53,
-      5.91
-     ]
+     "lama_ucap": 6.87
     },
     {
      "mulai": 20.61,
      "selesai": 24.78,
      "isi": "Dan *bukanlah kebajikan* memasuki rumah-rumah dari belakangnya,",
-     "lama_ucap": 3.54,
-     "kata": [
-      0.1,
-      0.19,
-      0.61,
-      1.15,
-      1.89,
-      2.29,
-      2.51
-     ]
+     "lama_ucap": 3.54
     },
     {
      "mulai": 24.78,
      "selesai": 29.79,
      "isi": "akan tetapi kebajikan itu ialah kebajikan *orang yang bertakwa*.",
-     "lama_ucap": 4.38,
-     "kata": [
-      0.1,
-      0.26,
-      1.14,
-      1.6,
-      2.0,
-      2.36,
-      2.94,
-      3.3,
-      3.52
-     ]
+     "lama_ucap": 4.38
     },
     {
      "mulai": 29.79,
      "selesai": 33.69,
      "isi": "Dan masuklah ke rumah-rumah itu *dari pintu-pintunya*;",
-     "lama_ucap": 3.27,
-     "kata": [
-      0.1,
-      0.45,
-      0.93,
-      1.05,
-      1.55,
-      1.83,
-      2.09
-     ]
+     "lama_ucap": 3.27
     },
     {
      "mulai": 33.69,
      "selesai": 37.43,
      "isi": "dan *bertakwalah kepada Allah* agar kamu beruntung.",
-     "lama_ucap": 3.04,
-     "kata": [
-      0.1,
-      0.17,
-      0.83,
-      1.07,
-      1.55,
-      2.13,
-      2.47
-     ]
+     "lama_ucap": 3.04
     },
     {
      "mulai": 37.99,
      "selesai": 43.75,
      "isi": "Kebajikan itu bukan soal arah masuk rumah, tetapi *takwa* kepada Allah.",
-     "lama_ucap": 4.93,
-     "kata": [
-      0.1,
-      0.53,
-      0.87,
-      1.17,
-      1.59,
-      2.03,
-      2.21,
-      3.09,
-      3.61,
-      4.23,
-      4.43
-     ]
+     "lama_ucap": 4.93
     },
     {
      "mulai": 43.75,
      "selesai": 48.28,
      "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
-     "lama_ucap": 3.18,
-     "kata": [
-      0.1,
-      0.29,
-      0.87,
-      1.05,
-      1.89,
-      2.39,
-      2.63,
-      2.81
-     ]
+     "lama_ucap": 3.18
     }
    ]
   },
@@ -602,126 +394,43 @@
      "mulai": 0.0,
      "selesai": 4.09,
      "isi": "Apa pelajaran dari *ayat 189*?",
-     "lama_ucap": 3.07,
-     "kata": [
-      0.1,
-      0.28,
-      0.74,
-      0.98,
-      1.28
-     ]
+     "lama_ucap": 3.07
     },
     {
      "mulai": 4.09,
      "selesai": 10.67,
      "isi": "Ingat kisahnya: kaum Anshar masuk rumah *dari belakang*, lalu Allah *meluruskannya*.",
-     "lama_ucap": 5.5,
-     "kata": [
-      0.1,
-      0.35,
-      1.27,
-      1.71,
-      2.15,
-      2.47,
-      2.83,
-      3.09,
-      3.87,
-      4.29,
-      4.79
-     ]
+     "lama_ucap": 5.5
     },
     {
      "mulai": 10.67,
      "selesai": 19.12,
      "isi": "*Pertama*: kebajikan sejati adalah *takwa*, bukan sekadar kebiasaan turun-temurun yang tidak diajarkan oleh ulama.",
-     "lama_ucap": 7.33,
-     "kata": [
-      0.1,
-      1.15,
-      1.57,
-      2.07,
-      2.45,
-      3.43,
-      3.76,
-      4.09,
-      4.67,
-      5.41,
-      5.71,
-      6.07,
-      6.65,
-      6.91
-     ]
+     "lama_ucap": 7.33
     },
     {
      "mulai": 19.12,
      "selesai": 26.3,
      "isi": "*Kedua*: ibadah mengikuti *tuntunan Allah dan Rasul-Nya*, sebagaimana dijelaskan para ulama.",
-     "lama_ucap": 6.1,
-     "kata": [
-      0.1,
-      1.14,
-      1.64,
-      2.12,
-      2.62,
-      2.96,
-      3.607,
-      4.253,
-      4.9,
-      5.54,
-      5.74
-     ]
+     "lama_ucap": 6.1
     },
     {
      "mulai": 26.3,
      "selesai": 32.44,
      "isi": "*Ketiga*: bulan sabit adalah *tanda waktu*, bagi manusia dan ibadah haji.",
-     "lama_ucap": 5.06,
-     "kata": [
-      1.0,
-      1.0,
-      1.34,
-      1.74,
-      1.98,
-      2.34,
-      3.2,
-      3.48,
-      4.0,
-      4.42,
-      4.86
-     ]
+     "lama_ucap": 5.06
     },
     {
      "mulai": 32.44,
      "selesai": 37.78,
      "isi": "Kisah ini diriwayatkan *Al-Bara' bin 'Azib* dalam *Shahih Bukhari* dan *Muslim*.",
-     "lama_ucap": 4.26,
-     "kata": [
-      0.1,
-      0.42,
-      0.58,
-      1.32,
-      1.94,
-      2.08,
-      2.5,
-      2.873,
-      3.247,
-      3.62,
-      3.92
-     ]
+     "lama_ucap": 4.26
     },
     {
      "mulai": 37.78,
      "selesai": 42.97,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 2.85,
-     "kata": [
-      0.1,
-      0.86,
-      1.18,
-      1.4,
-      1.98,
-      2.4
-     ]
+     "lama_ucap": 2.85
     }
    ]
   }
