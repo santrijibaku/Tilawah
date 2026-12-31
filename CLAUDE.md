@@ -71,6 +71,10 @@ Jangan pernah mengulang panggilan generate untuk "mencoba lagi" (kena biaya lagi
   (logo `public/brand/logo-santri-langit-2.jpg`, @santri_langit.id, tombol follow).
   **Tanpa** baris "Tersedia di Instagram · Threads · TikTok".
 - Pakai ulang komponen yang ada; jangan menulis ulang dari nol.
+- **Sampul** (`Sampul` di `SafinahShorts.tsx`): gambar diam 0,5 detik pertama (`SAMPUL` = 15 frame), isi video bergeser 0,5 dtk.
+  Isi: سفينة النجاة, label nomor/bagian, kartu (bab, judul, judul Arab, kalimat pembuka caption, "Poin x–y").
+  Kalimat pembuka diambil dari `TOPIK` di `buat_caption_safinah.py` → `src/safinah-sampul.json`.
+  Render menyimpannya (frame 5) ke `caption/safinah/safinah-<id>-sampul.jpg`, dipakai sebagai sampul semua postingan.
 
 ## Caption media sosial
 
