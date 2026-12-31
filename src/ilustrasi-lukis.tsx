@@ -2062,16 +2062,20 @@ const AdeganMasukPintu: React.FC<{durasi: number; redup?: boolean}> = ({durasi: 
   );
 };
 // Masuk dari arah belakang: berjalan di lorong belakang rumah-rumah, lalu masuk lewat celah di sisi kanan (memudar)
-const AdeganLorongBelakang: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+const AdeganLorongBelakang: React.FC<{durasi: number; redup?: boolean; warga?: boolean}> = ({durasi: d, redup, warga}) => {
   const f = useCurrentFrame();
+  const x0 = warga ? 480 : 260;
   let selesai = 10;
-  while (selesai < 400 && xHentiPejalan(JALAN, 260, 0.55, selesai) < 780) selesai++;
+  while (selesai < 400 && xHentiPejalan(JALAN, x0, 0.55, selesai) < 800) selesai++;
   return (
     <Panggung latar="lorong" durasi={d} redup={redup} zoom={[1.03, 1.08]} titik="60% 60%" geser={[0, 0]}>
       <Cahaya x={760} y={180} r={380} warna="#FFD89A" kuat={0.4} />
       <div style={{position: 'absolute', inset: 0, opacity: interpolate(f, [selesai + 14, selesai + 30], [1, 0], klem)}}>
-        <Pejalan l={JALAN} x0={260} y={1240} skala={0.55} mulai={0} selesai={selesai} warna={WARNA_PAKAIAN[1]} />
+        <Pejalan l={JALAN} x0={x0} y={1240} skala={0.55} mulai={0} selesai={selesai} warna={WARNA_PAKAIAN[1]} />
       </div>
+      {/* warga melihat dan mengangguk: menganggap cara itu kebajikan */}
+      {warga ? <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={110} y={1225} skala={0.47} jangkar="tengah" goyang={0.9} /> : null}
+      {warga ? <TokohUrutan urutan={[{g: {l: BISIK, i: 0}, mulai: 0}]} x={260} y={1235} skala={0.48} jangkar="tengah" goyang={0.9} tunda={25} /> : null}
       <Butiran jumlah={14} atas={600} bawah={1250} ukuran={4} />
     </Panggung>
   );
@@ -2359,6 +2363,15 @@ const RAGAM: Record<string, (d: number, r?: boolean) => React.ReactNode> = {
   lukis_k_masuk_pintu: (d, r) => <AdeganMasukPintu durasi={d} redup={r} />,
   lukis_k_dicela: (d, r) => <AdeganDicela durasi={d} redup={r} />,
   lukis_k_lorong_belakang: (d, r) => <AdeganLorongBelakang durasi={d} redup={r} />,
+  lukis_k_lorong_warga: (d, r) => <AdeganLorongBelakang durasi={d} redup={r} warga />,
+  lukis_k_rombongan_ihram: (d, r) => (
+    <Panggung latar="jalan-kafilah" durasi={d} redup={r} zoom={[1.0, 1.06]} titik="50% 60%" geser={[0, 0]}>
+      <Cahaya x={1000} y={130} r={460} warna="#FFE2A0" kuat={0.5} />
+      <Pejalan l={IHRAM_SAI} x0={60} y={1120} skala={0.72} mulai={0} fase={0} />
+      <Pejalan l={IHRAM_SAI} x0={-140} y={1150} skala={0.78} mulai={6} fase={3} />
+      <Pejalan l={IHRAM_SAI} x0={-340} y={1180} skala={0.84} mulai={12} fase={5} />
+    </Panggung>
+  ),
   lukis_k_sahur: (d, r) => <AdeganSahur durasi={d} redup={r} />,
   lukis_k_gembira: (d, r) => <AdeganGembira durasi={d} redup={r} />,
   lukis_wahyu_gurun: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="gurun-malam" x={620} tanah={1080} malam titik="50% 55%" />,

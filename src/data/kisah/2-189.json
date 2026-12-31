@@ -1,5 +1,5 @@
 {
- "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Al-Bara' bin 'Azib (HR Bukhari no. 1803 & 4512; Muslim no. 3026; Al-Wahidi, Asbab al-Nuzul): 'Ayat ini turun tentang kami. Dahulu kaum Anshar, apabila berhaji lalu pulang, tidak masuk rumah dari arah pintunya, tetapi dari arah belakangnya. Lalu datang seorang lelaki Anshar dan masuk dari arah pintunya, maka seakan-akan ia dicela karenanya. Lalu turunlah: Wa laisal birru...' Riwayat ini sahih untuk potongan 'bukanlah kebajikan memasuki rumah dari belakangnya'. Riwayat tentang pertanyaan bulan sabit (Mu'adz & Tsa'labah) lemah, maka tidak dikisahkan; bagian itu hanya dibacakan terjemahnya. Nama lelaki Anshar tidak disebut di riwayat Bukhari, maka narasi: 'seorang lelaki Anshar'. Adab: Nabi ﷺ hanya cahaya; tokoh tanpa wajah.",
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Al-Bara' bin 'Azib (HR Bukhari no. 1803 & 4512; Muslim no. 3026; Al-Wahidi, Asbab al-Nuzul): 'Ayat ini turun tentang kami. Dahulu kaum Anshar, apabila berhaji lalu pulang, tidak masuk rumah dari arah pintunya, tetapi dari arah belakangnya. Lalu datang seorang lelaki Anshar dan masuk dari arah pintunya, maka seakan-akan ia dicela karenanya. Lalu turunlah: Wa laisal birru...' Riwayat ini sahih untuk potongan 'bukanlah kebajikan memasuki rumah dari belakangnya'. Riwayat tentang pertanyaan bulan sabit (Mu'adz & Tsa'labah) lemah, maka tidak dikisahkan; bagian itu hanya dibacakan terjemahnya. Nama lelaki Anshar tidak disebut di riwayat Bukhari, maka narasi: 'seorang lelaki Anshar'. Adab: Nabi ﷺ hanya cahaya; tokoh tanpa wajah. Tambahan Part 1: 'sejak zaman jahiliyah, ketika berihram' dari HR Bukhari 4512 (kānū idzā aḥramū fil-jāhiliyyah atawul-bayta min ẓahrihi); 'menganggapnya kebajikan' disimpulkan dari bunyi ayat 'wa laisal birru...'.",
  "perlu_diperiksa": true,
  "surah": 2,
  "ayat": 189,
@@ -44,7 +44,7 @@
  "part": [
   {
    "nomor": 1,
-   "durasi": 38.13,
+   "durasi": 48.03,
    "rekaman": "narasi/asbab-2-189/part-1.mp3",
    "bacaan": null,
    "adegan": [
@@ -74,21 +74,35 @@
      "latar": "lukis_k_lorong_belakang",
      "badge": "DARI BELAKANG",
      "mulai": 22.13,
-     "selesai": 25.28
+     "selesai": 25.32
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_k_rombongan_ihram",
+     "badge": "SAAT BERIHRAM",
+     "mulai": 25.32,
+     "selesai": 31.34
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_k_lorong_warga",
+     "badge": "DIANGGAP KEBAJIKAN",
+     "mulai": 31.34,
+     "selesai": 35.18
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_k_masuk_pintu",
      "badge": "LEWAT PINTU",
-     "mulai": 25.28,
-     "selesai": 30.39
+     "mulai": 35.18,
+     "selesai": 40.29
     },
     {
      "jenis": "ilustrasi",
      "latar": "lukis_k_dicela",
      "badge": "DICELA",
-     "mulai": 30.39,
-     "selesai": 33.95
+     "mulai": 40.29,
+     "selesai": 43.85
     },
     {
      "jenis": "bersambung",
@@ -96,8 +110,8 @@
      "badge": "ASBABUN NUZUL · PART 1",
      "judul": "PART 2",
      "isi": "Jawaban dari Allah",
-     "mulai": 33.95,
-     "selesai": 38.13
+     "mulai": 43.85,
+     "selesai": 48.03
     }
    ],
    "teks": [
@@ -111,11 +125,11 @@
       0.82,
       1.1,
       1.26,
-      1.5,
+      1.52,
       2.12,
       2.36,
       2.58,
-      2.96,
+      2.98,
       3.26,
       3.52
      ]
@@ -127,7 +141,7 @@
      "lama_ucap": 3.52,
      "kata": [
       0.1,
-      0.35,
+      0.33,
       0.67,
       1.09,
       1.79,
@@ -142,16 +156,16 @@
      "kata": [
       0.1,
       0.55,
-      1.03,
+      1.05,
       1.21,
       1.59,
-      2.67,
+      2.77,
       2.99,
       3.21,
       3.57,
       3.77,
-      4.61,
-      4.91
+      4.59,
+      4.89
      ]
     },
     {
@@ -161,9 +175,9 @@
      "lama_ucap": 5.29,
      "kata": [
       0.1,
-      0.94,
-      1.14,
-      1.43,
+      0.96,
+      1.16,
+      1.44,
       1.72,
       2.12,
       2.3,
@@ -171,60 +185,93 @@
       3.36,
       3.64,
       3.94,
-      4.3,
+      4.32,
       4.56
      ]
     },
     {
      "mulai": 22.13,
-     "selesai": 25.28,
+     "selesai": 25.32,
      "isi": "Mereka masuk dari arah *belakang* rumah.",
      "lama_ucap": 2.07,
      "kata": [
       0.1,
       0.55,
-      0.89,
+      0.91,
       1.19,
       1.49,
       1.83
      ]
     },
     {
-     "mulai": 25.28,
-     "selesai": 30.39,
+     "mulai": 25.32,
+     "selesai": 31.34,
+     "isi": "Kebiasaan ini sudah ada sejak *zaman jahiliyah*, ketika mereka sedang *berihram*.",
+     "lama_ucap": 4.9,
+     "kata": [
+      0.1,
+      0.6,
+      0.92,
+      1.24,
+      1.66,
+      2.0,
+      2.47,
+      2.94,
+      3.64,
+      3.96,
+      4.26
+     ]
+    },
+    {
+     "mulai": 31.34,
+     "selesai": 35.18,
+     "isi": "Mereka menganggap cara itu sebagai *kebajikan*.",
+     "lama_ucap": 2.76,
+     "kata": [
+      0.1,
+      0.44,
+      0.96,
+      1.22,
+      1.62,
+      1.98
+     ]
+    },
+    {
+     "mulai": 35.18,
+     "selesai": 40.29,
      "isi": "Lalu, seorang lelaki Anshar pulang, dan masuk dari *pintu rumahnya*.",
      "lama_ucap": 4.03,
      "kata": [
       0.1,
-      0.8,
-      1.12,
-      1.48,
-      1.84,
+      0.76,
+      1.127,
+      1.493,
+      1.86,
       2.3,
       2.76,
       3.16,
-      3.4,
+      3.42,
       3.7
      ]
     },
     {
-     "mulai": 30.39,
-     "selesai": 33.95,
+     "mulai": 40.29,
+     "selesai": 43.85,
      "isi": "Orang-orang pun seakan *mencelanya* karena hal itu.",
      "lama_ucap": 2.48,
      "kata": [
-      0.35,
+      0.33,
       0.49,
       0.75,
-      1.17,
+      1.19,
       1.73,
       2.03,
       2.27
      ]
     },
     {
-     "mulai": 33.95,
-     "selesai": 38.13,
+     "mulai": 43.85,
+     "selesai": 48.03,
      "isi": "Bagaimana Allah menjawabnya? Simak di *part 2*.",
      "lama_ucap": 2.84,
      "kata": [
@@ -233,7 +280,7 @@
       0.79,
       1.83,
       2.27,
-      2.43,
+      2.45,
       2.59
      ]
     }

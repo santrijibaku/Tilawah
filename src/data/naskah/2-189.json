@@ -1,5 +1,5 @@
 {
-  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Al-Bara' bin 'Azib (HR Bukhari no. 1803 & 4512; Muslim no. 3026; Al-Wahidi, Asbab al-Nuzul): 'Ayat ini turun tentang kami. Dahulu kaum Anshar, apabila berhaji lalu pulang, tidak masuk rumah dari arah pintunya, tetapi dari arah belakangnya. Lalu datang seorang lelaki Anshar dan masuk dari arah pintunya, maka seakan-akan ia dicela karenanya. Lalu turunlah: Wa laisal birru...' Riwayat ini sahih untuk potongan 'bukanlah kebajikan memasuki rumah dari belakangnya'. Riwayat tentang pertanyaan bulan sabit (Mu'adz & Tsa'labah) lemah, maka tidak dikisahkan; bagian itu hanya dibacakan terjemahnya. Nama lelaki Anshar tidak disebut di riwayat Bukhari, maka narasi: 'seorang lelaki Anshar'. Adab: Nabi ﷺ hanya cahaya; tokoh tanpa wajah.",
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Al-Bara' bin 'Azib (HR Bukhari no. 1803 & 4512; Muslim no. 3026; Al-Wahidi, Asbab al-Nuzul): 'Ayat ini turun tentang kami. Dahulu kaum Anshar, apabila berhaji lalu pulang, tidak masuk rumah dari arah pintunya, tetapi dari arah belakangnya. Lalu datang seorang lelaki Anshar dan masuk dari arah pintunya, maka seakan-akan ia dicela karenanya. Lalu turunlah: Wa laisal birru...' Riwayat ini sahih untuk potongan 'bukanlah kebajikan memasuki rumah dari belakangnya'. Riwayat tentang pertanyaan bulan sabit (Mu'adz & Tsa'labah) lemah, maka tidak dikisahkan; bagian itu hanya dibacakan terjemahnya. Nama lelaki Anshar tidak disebut di riwayat Bukhari, maka narasi: 'seorang lelaki Anshar'. Adab: Nabi ﷺ hanya cahaya; tokoh tanpa wajah. Tambahan Part 1: 'sejak zaman jahiliyah, ketika berihram' dari HR Bukhari 4512 (kānū idzā aḥramū fil-jāhiliyyah atawul-bayta min ẓahrihi); 'menganggapnya kebajikan' disimpulkan dari bunyi ayat 'wa laisal birru...'.",
   "perlu_diperiksa": true,
   "surah": 2,
   "ayat": 189,
@@ -56,6 +56,8 @@
         "Sahabat *Al-Bara' bin 'Azib* berkata: \"Ayat ini turun tentang kami, kaum *Anshar*.\"",
         "Dahulu, bila kaum Anshar *pulang dari haji*, mereka tidak masuk rumah dari *pintunya*.",
         "Mereka masuk dari arah *belakang* rumah.",
+        "Kebiasaan ini sudah ada sejak *zaman jahiliyah*, ketika mereka sedang *berihram*.",
+        "Mereka menganggap cara itu sebagai *kebajikan*.",
         "Lalu, seorang lelaki Anshar pulang, dan masuk dari *pintu rumahnya*.",
         "Orang-orang pun seakan *mencelanya* karena hal itu.",
         "Bagaimana Allah menjawabnya? Simak di *part 2*."
@@ -88,18 +90,30 @@
         {
           "jenis": "ilustrasi",
           "dari": 5,
+          "latar": "lukis_k_rombongan_ihram",
+          "badge": "SAAT BERIHRAM"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 6,
+          "latar": "lukis_k_lorong_warga",
+          "badge": "DIANGGAP KEBAJIKAN"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 7,
           "latar": "lukis_k_masuk_pintu",
           "badge": "LEWAT PINTU"
         },
         {
           "jenis": "ilustrasi",
-          "dari": 6,
+          "dari": 8,
           "latar": "lukis_k_dicela",
           "badge": "DICELA"
         },
         {
           "jenis": "bersambung",
-          "dari": 7,
+          "dari": 9,
           "latar": "lukis_masjid",
           "badge": "ASBABUN NUZUL · PART 1",
           "judul": "PART 2",
