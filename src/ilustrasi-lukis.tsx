@@ -2074,8 +2074,8 @@ const AdeganLorongBelakang: React.FC<{durasi: number; redup?: boolean; warga?: b
         <Pejalan l={JALAN} x0={x0} y={1240} skala={0.55} mulai={0} selesai={selesai} warna={WARNA_PAKAIAN[1]} />
       </div>
       {/* warga melihat dan mengangguk: menganggap cara itu kebajikan */}
-      {warga ? <TokohUrutan urutan={[{g: {l: BISIK, i: 3}, mulai: 0}]} x={110} y={1225} skala={0.47} jangkar="tengah" goyang={0.9} /> : null}
-      {warga ? <TokohUrutan urutan={[{g: {l: BISIK, i: 0}, mulai: 0}]} x={260} y={1235} skala={0.48} jangkar="tengah" goyang={0.9} tunda={25} /> : null}
+      {warga ? <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={110} y={1290} skala={0.44} goyang={0.9} /> : null}
+      {warga ? <TokohUrutan urutan={[{g: {l: WARGA, i: 2}, mulai: 0}]} x={270} y={1295} skala={0.44} goyang={0.9} tunda={25} /> : null}
       <Butiran jumlah={14} atas={600} bawah={1250} ukuran={4} />
     </Panggung>
   );
