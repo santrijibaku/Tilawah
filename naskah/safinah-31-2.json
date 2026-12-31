@@ -15,8 +15,7 @@
    "لِلَّهِ: عَلَى لَامِ الْجَلَالَةِ",
    "السَّلَامُ: عَلَى السِّينِ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "",
@@ -40,10 +39,8 @@
   "Nomor ganda (mis. 1 & 2) mengikuti penomoran PDF; satu baris Arab memuat beberapa tasydid/anggota, jadi terjemah penerjemah untuk nomor-nomor itu digabung dalam satu baris (kata-katanya tetap).",
   "Kalimat pembuka (21 tasydid) hanya di bagian 1 agar durasi < 59 detik; bagian ini langsung ke daftar."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": true,
  "catatan_periksa": "Dua salah ketik Arab PDF diperbaiki (التاء->الياء, السنن->السين). Mohon dicek.",
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh satu: Tasydid pada Tasyahhud Akhir. [short pause] Bagian dua. [long pause] Tiga. Almubarakatush-shalawat: di huruf Shad. [long pause] Empat dan lima. Ath-thayyibat: di huruf Tha’ dan di huruf Ya’. [long pause] Enam. Lillah: di Lam jalalah. [long pause] Tujuh. Assalam: di huruf Sin. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. الْمُبَارَكَاتُ الصَّلَوَاتُ: عَلَى الصَّادِ. الطَّيِّبَاتُ: عَلَى الطَّاءِ وَالْيَاءِ. لِلَّهِ: عَلَى لَامِ الْجَلَالَةِ. السَّلَامُ: عَلَى السِّينِ."
+ "prompt_arab": "فَصْلٌ. الْمُبَارَكَاتُ الصَّلَوَاتُ: عَلَى الصَّادِ. الطَّيِّبَاتُ: عَلَى الطَّاءِ وَالْيَاءِ. لِلَّهِ: عَلَى لَامِ الْجَلَالَةِ. السَّلَامُ: عَلَى السِّينِ.",
+ "sudah_diperiksa": true
 }

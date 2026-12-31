@@ -12,8 +12,7 @@
   "poin": [
    "التَّحِيَّاتُ: عَلَى التَّاءِ وَالْيَاءِ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima di antaranya ada pada bacaan tasyahhud yang sempurna (termasuk bacaan sunnah) dan enam belas di antaranya ada pada bacaan tasyahhud yang minimal harus dibaca (wajib), yaitu:",
@@ -30,10 +29,8 @@
   "Ejaan Latin lafal tasyahud dirapikan (mis. 'A’laika ayyuhannabiyyu' -> '‘Alaika ayyuhan-nabiyyu').",
   "Nomor ganda (mis. 1 & 2) mengikuti penomoran PDF; satu baris Arab memuat beberapa tasydid/anggota, jadi terjemah penerjemah untuk nomor-nomor itu digabung dalam satu baris (kata-katanya tetap)."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": true,
  "catatan_periksa": "Dua salah ketik Arab PDF diperbaiki (التاء->الياء, السنن->السين). Mohon dicek.",
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh satu: Tasydid pada Tasyahhud Akhir. [short pause] Bagian satu. [long pause] Dalam kalimat tasyahud terdapat dua puluh satu tasydid, lima di antaranya ada pada bacaan tasyahhud yang sempurna (termasuk bacaan sunnah) dan enam belas di antaranya ada pada bacaan tasyahhud yang minimal harus dibaca (wajib), yaitu: [long pause] Satu dan dua. Attahiyyat: tasydid terletak di huruf Ta’ dan di huruf Ya’. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. تَشْدِيدَاتُ التَّشَهُّدِ إِحْدَى وَعِشْرُونَ: خَمْسٌ فِي أَكْمَلِهِ، وَسِتَّ عَشْرَةَ فِي أَقَلِّهِ: التَّحِيَّاتُ: عَلَى التَّاءِ وَالْيَاءِ."
+ "prompt_arab": "فَصْلٌ. تَشْدِيدَاتُ التَّشَهُّدِ إِحْدَى وَعِشْرُونَ: خَمْسٌ فِي أَكْمَلِهِ، وَسِتَّ عَشْرَةَ فِي أَقَلِّهِ: التَّحِيَّاتُ: عَلَى التَّاءِ وَالْيَاءِ.",
+ "sudah_diperiksa": true
 }

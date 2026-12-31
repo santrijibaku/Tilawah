@@ -13,8 +13,7 @@
    "وَأَنْ لَا يَعْتَقِدَ وُجُوبَ قَضَائِهَا عَلَيْهِ",
    "وَأَنْ لَا يَكُونَ مَأْمُومًا"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Syarat-syarat makmum mengikuti imam ada sebelas, yaitu:",
@@ -28,9 +27,7 @@
   "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
   "Ejaan 'ma`mum', 'juma`t' dsb. diseragamkan (makmum, Jum’at)."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false,
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh dua: Syarat Makmum Mengikuti Imam. [short pause] Bagian satu. [long pause] Syarat-syarat makmum mengikuti imam ada sebelas, yaitu: [long pause] Satu. Tidak mengetahui batalnya shalat imam dengan sebab hadats atau yang lainnya. [long pause] Dua. Tidak meyakini bahwa imam wajib mengqadha’ (mengganti) shalat tersebut. [long pause] Tiga. Seorang imam tidak sedang menjadi makmum. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ: أَنْ لَا يَعْلَمَ بُطْلَانَ صَلَاةِ إِمَامِهِ بِحَدَثٍ أَوْ غَيْرِهِ. وَأَنْ لَا يَعْتَقِدَ وُجُوبَ قَضَائِهَا عَلَيْهِ. وَأَنْ لَا يَكُونَ مَأْمُومًا."
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْقُدْوَةِ أَحَدَ عَشَرَ: أَنْ لَا يَعْلَمَ بُطْلَانَ صَلَاةِ إِمَامِهِ بِحَدَثٍ أَوْ غَيْرِهِ. وَأَنْ لَا يَعْتَقِدَ وُجُوبَ قَضَائِهَا عَلَيْهِ. وَأَنْ لَا يَكُونَ مَأْمُومًا.",
+ "sudah_diperiksa": true
 }

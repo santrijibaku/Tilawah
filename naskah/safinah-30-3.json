@@ -15,8 +15,7 @@
    "وَالرُّكْبَتَانِ",
    "وَبُطُونُ أَصَابِعِ الرِّجْلَيْنِ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu:",
@@ -38,10 +37,8 @@
   "Judul PDF 'Penutup (Masalah Sujud)'. Sampah teks '[TERJEMAH MATAN ...]' (kepala halaman PDF) dibuang.",
   "Nomor ganda (mis. 1 & 2) mengikuti penomoran PDF; satu baris Arab memuat beberapa tasydid/anggota, jadi terjemah penerjemah untuk nomor-nomor itu digabung dalam satu baris (kata-katanya tetap)."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": true,
  "catatan_periksa": "Baris Arab 2 & 3: PDF tertulis 'بطون أصابع الكفين', terjemah 'telapak tangan'. Ditulis 'وَبُطُونُ الْكَفَّيْنِ' (lafal yang umum). Mohon dicek.",
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga puluh: Penutup: Anggota Sujud. [short pause] Bagian tiga. [long pause] Anggota tubuh yang wajib diletakkan di tempat sujud ada tujuh, yaitu: [long pause] Satu. Dahi. [long pause] Dua dan tiga. Telapak tangan kanan. Telapak tangan kiri. [long pause] Empat dan lima. Lutut kaki kanan. Lutut kaki kiri. [long pause] Enam dan tujuh. Telapak jari-jari kaki kanan. Telapak jari-jari kaki kiri. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. خَاتِمَةٌ: أَعْضَاءُ السُّجُودِ سَبْعَةٌ: الْجَبْهَةُ. وَبُطُونُ الْكَفَّيْنِ. وَالرُّكْبَتَانِ. وَبُطُونُ أَصَابِعِ الرِّجْلَيْنِ."
+ "prompt_arab": "فَصْلٌ. خَاتِمَةٌ: أَعْضَاءُ السُّجُودِ سَبْعَةٌ: الْجَبْهَةُ. وَبُطُونُ الْكَفَّيْنِ. وَالرُّكْبَتَانِ. وَبُطُونُ أَصَابِعِ الرِّجْلَيْنِ.",
+ "sudah_diperiksa": true
 }

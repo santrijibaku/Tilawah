@@ -13,8 +13,7 @@
   "poin": [
    "الثَّانِي: زَوَالُ الْعَقْلِ بِنَوْمٍ أَوْ غَيْرِهِ، إِلَّا نَوْمَ قَاعِدٍ مُمَكِّنٍ مَقْعَدَهُ مِنَ الْأَرْضِ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Perkara yang membatalkan wudhu ada empat, yaitu:",
@@ -26,9 +25,7 @@
   "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
   "Poin 2 Arab: PDF tertulis 'إلا قاعد ممكن مقعدته من الأرض'; ditulis 'إِلَّا نَوْمَ قَاعِدٍ مُمَكِّنٍ مَقْعَدَهُ' (lafal yang umum). Perlu dicek."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false,
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua belas: Pembatal Wudhu. [short pause] Bagian dua. [long pause] Perkara yang membatalkan wudhu ada empat, yaitu: [long pause] Dua. Hilang akal seperti tidur dan lain-lain, kecuali tidur dalam keadaan duduk yang mantap dengan merapatkan duduknya ke tanah. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. نَوَاقِضُ الْوُضُوءِ أَرْبَعَةُ أَشْيَاءَ: الثَّانِي: زَوَالُ الْعَقْلِ بِنَوْمٍ أَوْ غَيْرِهِ، إِلَّا نَوْمَ قَاعِدٍ مُمَكِّنٍ مَقْعَدَهُ مِنَ الْأَرْضِ."
+ "prompt_arab": "فَصْلٌ. نَوَاقِضُ الْوُضُوءِ أَرْبَعَةُ أَشْيَاءَ: الثَّانِي: زَوَالُ الْعَقْلِ بِنَوْمٍ أَوْ غَيْرِهِ، إِلَّا نَوْمَ قَاعِدٍ مُمَكِّنٍ مَقْعَدَهُ مِنَ الْأَرْضِ.",
+ "sudah_diperiksa": true
 }

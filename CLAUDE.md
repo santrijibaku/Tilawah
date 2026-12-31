@@ -90,4 +90,6 @@ Penayangan (Buffer, dll.) diurus di **sesi lain**. Di sini Buffer hanya boleh di
 - 122 video selesai: pengantar 2, Bab I Pendahuluan (3), Bab II Thaharah (39), Bab III Shalat (78)
   = pembahasan 1–49 dari 65. Durasi 26–60 dtk (rata-rata 46 dtk).
 - **Belum dibuat:** pembahasan 50–65 — Bab IV Jenazah (50–56), Bab V Zakat (57), Bab VI Puasa (58–65).
-- 21 video `perlu_diperiksa: true`; semua `terjemah_perlu_diperiksa` (menunggu cek ustadz).
+- Teks semua 122 video sudah dinyatakan OK oleh pemilik (31 Des 2026): tanda `perlu_diperiksa`
+  dihapus dan naskahnya diberi `"sudah_diperiksa": true` (agar `tambah_safinah.py` tidak menandai ulang).
+  Naskah baru (pembahasan 50–65) tetap ditandai sampai diperiksa.

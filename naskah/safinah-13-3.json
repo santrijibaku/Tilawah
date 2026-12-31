@@ -14,8 +14,7 @@
    "وَمَسُّ الْمُصْحَفِ",
    "وَحَمْلُهُ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Wanita yang sedang haid tidak boleh melakukan sepuluh hal berikut:",
@@ -29,9 +28,7 @@
  "catatan_naskah": [
   "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false,
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga belas: Perbuatan yang Tidak Boleh Dilakukan dalam Keadaan Berhadats. [short pause] Bagian tiga. [long pause] Wanita yang sedang haid tidak boleh melakukan sepuluh hal berikut: [long pause] Satu. Sholat. [long pause] Dua. Thowaaf. [long pause] Tiga. Menyentuh Mushaf Al-Qur’an. [long pause] Empat. Membawa Mushaf Al-Qur’an. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. وَيَحْرُمُ بِالْحَيْضِ عَشَرَةُ أَشْيَاءَ: الصَّلَاةُ. وَالطَّوَافُ. وَمَسُّ الْمُصْحَفِ. وَحَمْلُهُ."
+ "prompt_arab": "فَصْلٌ. وَيَحْرُمُ بِالْحَيْضِ عَشَرَةُ أَشْيَاءَ: الصَّلَاةُ. وَالطَّوَافُ. وَمَسُّ الْمُصْحَفِ. وَحَمْلُهُ.",
+ "sudah_diperiksa": true
 }

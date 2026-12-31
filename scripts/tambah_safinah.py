@@ -190,11 +190,13 @@ def buat(spec, jeda=None):
              "isi": "dan *bagikan* ke orang yang kamu sayang.", "lama_ucap": round(waktu["bagikan"]["selesai"] - waktu["bagikan"]["mulai"], 2)},
         ],
         "suara": {"narasi": w["sumber_narasi"], "arab": w["sumber_arab"]},
-        "terjemah_perlu_diperiksa": True,
-        "naskah_perlu_diperiksa": spec.get("naskah_perlu_diperiksa", True),
-        "perlu_diperiksa": spec.get("perlu_diperiksa", False),
         "catatan_naskah": spec.get("catatan_naskah", []),
     }
+    # Naskah yang sudah dinyatakan OK ("sudah_diperiksa": true) tidak diberi tanda periksa lagi.
+    if not spec.get("sudah_diperiksa"):
+        v["terjemah_perlu_diperiksa"] = True
+        v["naskah_perlu_diperiksa"] = spec.get("naskah_perlu_diperiksa", True)
+        v["perlu_diperiksa"] = spec.get("perlu_diperiksa", False)
     if spec.get("catatan_periksa"):
         v["catatan_periksa"] = spec["catatan_periksa"]
     # video pengantar seri (bukan teks matan): label kartu & tampilan khusus
@@ -218,7 +220,7 @@ def main():
             v["bab"], v["nama_bab"], v["nomor_bab"] = "", "Pengantar", 0
         else:
             v["bab"], v["nama_bab"], v["nomor_bab"] = p["bab"], p["nama_bab"], p["nomor_bab"]
-        if p and p.get("perlu_diperiksa"):
+        if p and p.get("perlu_diperiksa") and not spec.get("sudah_diperiksa"):
             v["perlu_diperiksa"] = True
             v.setdefault("catatan_periksa", p["catatan_periksa"])
         d["video"] = [x for x in d["video"] if x["id"] != v["id"]] + [v]

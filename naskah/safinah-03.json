@@ -11,8 +11,7 @@
   "poin": [
    "لَا مَعْبُودَ بِحَقٍّ فِي الْوُجُودِ إِلَّا اللهُ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin hlm. 3.",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin hlm. 3."
  },
  "terjemah": {
   "pembuka": "Adapun arti “Laa ilaaha illallah”, yaitu:",
@@ -25,9 +24,7 @@
   "Pembahasan ini satu kalimat, tanpa daftar poin: kalimat makna ditampilkan tanpa nomor.",
   "Video lebih pendek dari 45 detik karena matannya hanya satu kalimat; pemilik kanal memilih tetap dibuat terpisah."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false,
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan ketiga: Makna Laa Ilaaha Illallah. [long pause] Adapun arti Laa ilaaha illallah, yaitu: [long pause] Tidak ada Tuhan yang berhak disembah dalam kenyataan selain Allah. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. وَمَعْنَى لَا إِلَهَ إِلَّا اللهُ: لَا مَعْبُودَ بِحَقٍّ فِي الْوُجُودِ إِلَّا اللهُ."
+ "prompt_arab": "فَصْلٌ. وَمَعْنَى لَا إِلَهَ إِلَّا اللهُ: لَا مَعْبُودَ بِحَقٍّ فِي الْوُجُودِ إِلَّا اللهُ.",
+ "sudah_diperiksa": true
 }

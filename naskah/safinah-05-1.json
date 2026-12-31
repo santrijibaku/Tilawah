@@ -13,8 +13,7 @@
    "وَأَنْ يُنْقِيَ الْمَحَلَّ",
    "وَأَنْ لَا يَجِفَّ النَّجِسُ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu:",
@@ -28,9 +27,7 @@
   "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
   "Salah ketik PDF 'dipebolehkannya' ditulis 'diperbolehkannya'."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false,
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kelima: Syarat Menggunakan Batu untuk Beristinja. [short pause] Bagian satu. [long pause] Syarat diperbolehkannya menggunakan batu untuk beristinja ada delapan, yaitu: [long pause] Satu. Menggunakan tiga batu. [long pause] Dua. Mensucikan tempat keluar najis dengan batu tersebut. [long pause] Tiga. Najis tersebut tidak kering. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. شُرُوطُ إِجْزَاءِ الْحَجَرِ ثَمَانِيَةٌ: أَنْ يَكُونَ بِثَلَاثَةِ أَحْجَارٍ. وَأَنْ يُنْقِيَ الْمَحَلَّ. وَأَنْ لَا يَجِفَّ النَّجِسُ."
+ "prompt_arab": "فَصْلٌ. شُرُوطُ إِجْزَاءِ الْحَجَرِ ثَمَانِيَةٌ: أَنْ يَكُونَ بِثَلَاثَةِ أَحْجَارٍ. وَأَنْ يُنْقِيَ الْمَحَلَّ. وَأَنْ لَا يَجِفَّ النَّجِسُ.",
+ "sudah_diperiksa": true
 }

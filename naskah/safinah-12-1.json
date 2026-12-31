@@ -12,8 +12,7 @@
   "poin": [
    "الْأَوَّلُ: الْخَارِجُ مِنْ أَحَدِ السَّبِيلَيْنِ مِنْ قُبُلٍ أَوْ دُبُرٍ، رِيحٌ أَوْ غَيْرُهُ، إِلَّا الْمَنِيَّ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Perkara yang membatalkan wudhu ada empat, yaitu:",
@@ -25,9 +24,7 @@
   "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
   "Poin 2 Arab: PDF tertulis 'إلا قاعد ممكن مقعدته من الأرض'; ditulis 'إِلَّا نَوْمَ قَاعِدٍ مُمَكِّنٍ مَقْعَدَهُ' (lafal yang umum). Perlu dicek."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false,
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua belas: Pembatal Wudhu. [short pause] Bagian satu. [long pause] Perkara yang membatalkan wudhu ada empat, yaitu: [long pause] Satu. Apabila keluar sesuatu dari salah satu dari dua alat kelamin; depan (qubul), belakang (dubur), seperti angin dan lainnya, kecuali air mani. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. نَوَاقِضُ الْوُضُوءِ أَرْبَعَةُ أَشْيَاءَ: الْأَوَّلُ: الْخَارِجُ مِنْ أَحَدِ السَّبِيلَيْنِ مِنْ قُبُلٍ أَوْ دُبُرٍ، رِيحٌ أَوْ غَيْرُهُ، إِلَّا الْمَنِيَّ."
+ "prompt_arab": "فَصْلٌ. نَوَاقِضُ الْوُضُوءِ أَرْبَعَةُ أَشْيَاءَ: الْأَوَّلُ: الْخَارِجُ مِنْ أَحَدِ السَّبِيلَيْنِ مِنْ قُبُلٍ أَوْ دُبُرٍ، رِيحٌ أَوْ غَيْرُهُ، إِلَّا الْمَنِيَّ.",
+ "sudah_diperiksa": true
 }

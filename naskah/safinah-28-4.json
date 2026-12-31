@@ -14,8 +14,7 @@
    "صِرَاطَ الَّذِينَ: فَوْقَ اللَّامِ",
    "أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ: فَوْقَ الضَّادِ وَاللَّامِ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Tasydid pada surat Al Fatihah ada empat belas:",
@@ -34,10 +33,8 @@
   "PDF terjemah tidak punya kalimat pembuka; 'Tasydid pada surat Al Fatihah ada empat belas:' adalah terjemah langsung baris Arab تشديدات الفاتحة أربع عشرة (perlu dicek).",
   "Nomor ganda (mis. 1 & 2) mengikuti penomoran PDF; satu baris Arab memuat beberapa tasydid/anggota, jadi terjemah penerjemah untuk nomor-nomor itu digabung dalam satu baris (kata-katanya tetap)."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": true,
  "catatan_periksa": "Pembuka terjemah ditambahkan (PDF terjemah tanpa pembuka) dan lafal dalam kurung ditulis Latin. Mohon dicek ustadz.",
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh delapan: Tasydid pada Surat Al Fatihah. [short pause] Bagian empat. [long pause] Tasydid pada surat Al Fatihah ada empat belas: [long pause] Dua belas. Tasydid huruf Lam pada kalimat (Shirathal-ladzina). [long pause] Tiga belas dan empat belas. Tasydid Dhad dan Lam pada kalimat (An’amta ‘alaihim ghairil maghdhubi ‘alaihim waladh-dhallin). [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ: صِرَاطَ الَّذِينَ: فَوْقَ اللَّامِ. أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ: فَوْقَ الضَّادِ وَاللَّامِ."
+ "prompt_arab": "فَصْلٌ. تَشْدِيدَاتُ الْفَاتِحَةِ أَرْبَعَ عَشْرَةَ: صِرَاطَ الَّذِينَ: فَوْقَ اللَّامِ. أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ: فَوْقَ الضَّادِ وَاللَّامِ.",
+ "sudah_diperiksa": true
 }

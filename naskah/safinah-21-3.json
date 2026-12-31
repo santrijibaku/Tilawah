@@ -12,8 +12,7 @@
   "poin": [
    "أَقَلُّ النِّفَاسِ مَجَّةٌ، وَغَالِبُهُ أَرْبَعُونَ يَوْمًا، وَأَكْثَرُهُ سِتُّونَ يَوْمًا"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "",
@@ -25,9 +24,7 @@
   "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
   "Judul PDF: 'Darah Haid (menstruasi)'. Salah ketik PDF 'menstruari' ditulis 'menstruasi'."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false,
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kedua puluh satu: Darah Haid. [short pause] Bagian tiga. [long pause] Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. أَقَلُّ النِّفَاسِ مَجَّةٌ، وَغَالِبُهُ أَرْبَعُونَ يَوْمًا، وَأَكْثَرُهُ سِتُّونَ يَوْمًا."
+ "prompt_arab": "فَصْلٌ. أَقَلُّ النِّفَاسِ مَجَّةٌ، وَغَالِبُهُ أَرْبَعُونَ يَوْمًا، وَأَكْثَرُهُ سِتُّونَ يَوْمًا.",
+ "sudah_diperiksa": true
 }

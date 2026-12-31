@@ -13,8 +13,7 @@
    "وَأَنْ لَا تَسْبِقَهَا وَلَا تُقَارِنَهَا جُمُعَةٌ فِي تِلْكَ الْبَلَدِ",
    "وَأَنْ يَتَقَدَّمَهَا خُطْبَتَانِ"
   ],
-  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya).",
-  "perlu_diperiksa": true
+  "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Syarat sah shalat Jum’at ada enam, yaitu:",
@@ -26,9 +25,7 @@
  "catatan_naskah": [
   "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
  ],
- "terjemah_perlu_diperiksa": true,
- "naskah_perlu_diperiksa": true,
- "perlu_diperiksa": false,
  "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan keempat puluh tujuh: Syarat Sah Shalat Jum’at. [short pause] Bagian tiga. [long pause] Syarat sah shalat Jum’at ada enam, yaitu: [long pause] Lima. Tidak ada jamaah Jum’at lain yang mendahului dan menandingi pada satu wilayah yang sama. [long pause] Enam. Shalat Jum’at dilaksanakan setelah dua khutbah Jum’at. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. شُرُوطُ الْجُمُعَةِ سِتَّةٌ: وَأَنْ لَا تَسْبِقَهَا وَلَا تُقَارِنَهَا جُمُعَةٌ فِي تِلْكَ الْبَلَدِ. وَأَنْ يَتَقَدَّمَهَا خُطْبَتَانِ."
+ "prompt_arab": "فَصْلٌ. شُرُوطُ الْجُمُعَةِ سِتَّةٌ: وَأَنْ لَا تَسْبِقَهَا وَلَا تُقَارِنَهَا جُمُعَةٌ فِي تِلْكَ الْبَلَدِ. وَأَنْ يَتَقَدَّمَهَا خُطْبَتَانِ.",
+ "sudah_diperiksa": true
 }
