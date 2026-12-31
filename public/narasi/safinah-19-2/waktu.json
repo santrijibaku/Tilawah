@@ -1,7 +1,7 @@
 {
  "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
  "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
- "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing. Disusun dari potongan suara bagian lama 19-2, 19-3 (scripts/gabung_safinah.py).",
  "kalimat": [
   {
    "id": "judul",
@@ -200,72 +200,144 @@
    ]
   },
   {
+   "id": "poin2",
+   "mulai": 22.99,
+   "selesai": 30.55,
+   "kata": [
+    [
+     "Tiga.",
+     22.99,
+     23.67
+    ],
+    [
+     "Najis",
+     23.95,
+     24.27
+    ],
+    [
+     "sedang",
+     24.35,
+     24.75
+    ],
+    [
+     "(mutawassithah),",
+     25.15,
+     26.59
+    ],
+    [
+     "yaitu",
+     26.75,
+     27.15
+    ],
+    [
+     "semua",
+     27.55,
+     27.87
+    ],
+    [
+     "najis",
+     27.95,
+     28.35
+    ],
+    [
+     "selain",
+     28.43,
+     28.67
+    ],
+    [
+     "dua",
+     28.75,
+     28.95
+    ],
+    [
+     "najis",
+     28.99,
+     29.39
+    ],
+    [
+     "yang",
+     29.47,
+     29.55
+    ],
+    [
+     "telah",
+     29.63,
+     29.79
+    ],
+    [
+     "disebutkan.",
+     29.87,
+     30.55
+    ]
+   ]
+  },
+  {
    "id": "simpan",
-   "mulai": 23.24,
-   "selesai": 24.4,
+   "mulai": 31.895,
+   "selesai": 33.055,
    "kata": [
     [
      "Simpan",
-     23.24,
-     23.52
+     31.895,
+     32.175
     ],
     [
      "video",
-     23.6,
-     23.84
+     32.255,
+     32.495
     ],
     [
      "ini,",
-     23.92,
-     24.4
+     32.575,
+     33.055
     ]
    ]
   },
   {
    "id": "bagikan",
-   "mulai": 25.52,
-   "selesai": 27.68,
+   "mulai": 34.175,
+   "selesai": 36.335,
    "kata": [
     [
      "dan",
-     25.52,
-     25.6
+     34.175,
+     34.255
     ],
     [
      "bagikan",
-     25.72,
-     26.16
+     34.375,
+     34.815
     ],
     [
      "ke",
-     26.24,
-     26.32
+     34.895,
+     34.975
     ],
     [
      "orang",
-     26.44,
-     26.56
+     35.095,
+     35.215
     ],
     [
      "yang",
-     26.64,
-     26.72
+     35.295,
+     35.375
     ],
     [
      "kamu",
-     26.76,
-     26.96
+     35.415,
+     35.615
     ],
     [
      "sayang.",
-     27.04,
-     27.68
+     35.695,
+     36.335
     ]
    ]
   }
  ],
  "arab": {
-  "selesai": 13.84,
+  "selesai": 17.498,
   "kata": [
    [
     "فَصْلٌ.",
@@ -351,6 +423,21 @@
     "الْحَوْلَيْنِ.",
     12.92,
     13.84
+   ],
+   [
+    "وَالْمُتَوَسِّطَةُ:",
+    14.485,
+    15.898
+   ],
+   [
+    "سَائِرُ",
+    15.938,
+    16.378
+   ],
+   [
+    "النَّجَاسَاتِ.",
+    16.418,
+    17.498
    ]
   ]
  }

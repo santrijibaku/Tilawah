@@ -5870,7 +5870,7 @@
      "Najis besar (mughallazhah), yaitu anjing, babi atau yang lahir dari salah satunya."
     ]
    },
-   "jumlah_bagian": 3,
+   "jumlah_bagian": 2,
    "nomor_poin_awal": 1,
    "tanpa_nomor": false,
    "arab_tanpa_angka": true,
@@ -5958,21 +5958,23 @@
     "fasal": "فَصْلٌ",
     "pembuka": "النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.",
     "poin": [
-     "وَالْمُخَفَّفَةُ: بَوْلُ الصَّبِيِّ الَّذِي لَمْ يَطْعَمْ غَيْرَ اللَّبَنِ وَلَمْ يَبْلُغِ الْحَوْلَيْنِ"
+     "وَالْمُخَفَّفَةُ: بَوْلُ الصَّبِيِّ الَّذِي لَمْ يَطْعَمْ غَيْرَ اللَّبَنِ وَلَمْ يَبْلُغِ الْحَوْلَيْنِ",
+     "وَالْمُتَوَسِّطَةُ: سَائِرُ النَّجَاسَاتِ"
     ],
     "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
    },
    "terjemah": {
     "pembuka": "Najis ada tiga, yaitu:",
     "poin": [
-     "Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun."
+     "Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun.",
+     "Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan."
     ]
    },
-   "jumlah_bagian": 3,
+   "jumlah_bagian": 2,
    "nomor_poin_awal": 2,
    "tanpa_nomor": false,
    "arab_tanpa_angka": true,
-   "durasi": 43.12,
+   "durasi": 55.21,
    "rekaman": "narasi/safinah-19-2/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -5981,21 +5983,21 @@
     ],
     "matan": [
      7.4,
-     22.19
+     25.82
     ],
     "daftar": [
-     22.19,
-     36.87
+     25.82,
+     48.97
     ],
     "penutup": [
-     36.87,
-     43.12
+     48.97,
+     55.21
     ]
    },
-   "follow_mulai": 39.06,
+   "follow_mulai": 51.15,
    "bacaan_arab": {
     "mulai": 7.65,
-    "selesai": 21.49,
+    "selesai": 25.15,
     "kata": [
      7.65,
      8.85,
@@ -6013,126 +6015,38 @@
      19.01,
      19.81,
      20.13,
-     20.57
+     20.57,
+     22.13,
+     23.59,
+     24.07
     ]
    },
    "waktu_pembuka": [
-    22.29,
-    24.39
+    25.92,
+    28.02
    ],
    "waktu_poin": [
     [
-     25.4,
-     36.04
+     29.03,
+     39.67
+    ],
+    [
+     40.56,
+     48.12
     ]
    ],
    "teks": [
     {
-     "mulai": 36.87,
-     "selesai": 39.06,
+     "mulai": 48.97,
+     "selesai": 51.15,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.16
     },
     {
-     "mulai": 39.06,
-     "selesai": 43.12,
+     "mulai": 51.15,
+     "selesai": 55.21,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.16
-    }
-   ],
-   "suara": {
-    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
-    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
-   },
-   "catatan_naskah": [
-    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
-   ],
-   "bab": "II",
-   "nama_bab": "Thaharah",
-   "nomor_bab": 16
-  },
-  {
-   "id": "19-3",
-   "nomor": 19,
-   "bagian": 3,
-   "judul": "Jenis-jenis Najis",
-   "judul_arab": "النَّجَاسَاتُ",
-   "arab": {
-    "fasal": "فَصْلٌ",
-    "pembuka": "النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.",
-    "poin": [
-     "وَالْمُتَوَسِّطَةُ: سَائِرُ النَّجَاسَاتِ"
-    ],
-    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
-   },
-   "terjemah": {
-    "pembuka": "Najis ada tiga, yaitu:",
-    "poin": [
-     "Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan."
-    ]
-   },
-   "jumlah_bagian": 3,
-   "nomor_poin_awal": 3,
-   "tanpa_nomor": false,
-   "arab_tanpa_angka": true,
-   "durasi": 36.73,
-   "rekaman": "narasi/safinah-19-3/narasi-lengkap.mp3",
-   "adegan": {
-    "judul": [
-     0.0,
-     7.75
-    ],
-    "matan": [
-     7.75,
-     18.95
-    ],
-    "daftar": [
-     18.95,
-     30.53
-    ],
-    "penutup": [
-     30.53,
-     36.73
-    ]
-   },
-   "follow_mulai": 32.51,
-   "bacaan_arab": {
-    "mulai": 8.0,
-    "selesai": 18.24,
-    "kata": [
-     8.0,
-     9.2,
-     10.08,
-     11.16,
-     12.37,
-     13.64,
-     15.23,
-     16.68,
-     17.16
-    ]
-   },
-   "waktu_pembuka": [
-    19.05,
-    21.17
-   ],
-   "waktu_poin": [
-    [
-     22.16,
-     29.72
-    ]
-   ],
-   "teks": [
-    {
-     "mulai": 30.53,
-     "selesai": 32.51,
-     "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.22
-    },
-    {
-     "mulai": 32.51,
-     "selesai": 36.73,
-     "isi": "dan *bagikan* ke orang yang kamu sayang.",
-     "lama_ucap": 2.32
     }
    ],
    "suara": {
@@ -6486,7 +6400,7 @@
      "Masa menstruasi yang paling cepat adalah sehari semalam, namun pada umumnya selama enam atau tujuh hari, dan paling lama adalah 15 hari."
     ]
    },
-   "jumlah_bagian": 3,
+   "jumlah_bagian": 2,
    "nomor_poin_awal": 1,
    "tanpa_nomor": true,
    "arab_tanpa_angka": false,
@@ -6574,21 +6488,23 @@
     "fasal": "فَصْلٌ",
     "pembuka": "",
     "poin": [
-     "أَقَلُّ الطُّهْرِ بَيْنَ الْحَيْضَتَيْنِ خَمْسَةَ عَشَرَ يَوْمًا، وَغَالِبُهُ أَرْبَعَةٌ وَعِشْرُونَ يَوْمًا أَوْ ثَلَاثَةٌ وَعِشْرُونَ يَوْمًا، وَلَا حَدَّ لِأَكْثَرِهِ"
+     "أَقَلُّ الطُّهْرِ بَيْنَ الْحَيْضَتَيْنِ خَمْسَةَ عَشَرَ يَوْمًا، وَغَالِبُهُ أَرْبَعَةٌ وَعِشْرُونَ يَوْمًا أَوْ ثَلَاثَةٌ وَعِشْرُونَ يَوْمًا، وَلَا حَدَّ لِأَكْثَرِهِ",
+     "أَقَلُّ النِّفَاسِ مَجَّةٌ، وَغَالِبُهُ أَرْبَعُونَ يَوْمًا، وَأَكْثَرُهُ سِتُّونَ يَوْمًا"
     ],
     "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
    },
    "terjemah": {
     "pembuka": "",
     "poin": [
-     "Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 atau 23 hari, dan tidak ada batasan masa paling lamanya."
+     "Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 atau 23 hari, dan tidak ada batasan masa paling lamanya.",
+     "Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari."
     ]
    },
-   "jumlah_bagian": 3,
+   "jumlah_bagian": 2,
    "nomor_poin_awal": 1,
    "tanpa_nomor": true,
    "arab_tanpa_angka": false,
-   "durasi": 39.42,
+   "durasi": 55.49,
    "rekaman": "narasi/safinah-21-2/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -6597,21 +6513,21 @@
     ],
     "matan": [
      7.3,
-     20.93
+     28.92
     ],
     "daftar": [
-     20.93,
-     32.4
+     28.92,
+     48.47
     ],
     "penutup": [
-     32.4,
-     39.42
+     48.47,
+     55.49
     ]
    },
-   "follow_mulai": 35.28,
+   "follow_mulai": 51.35,
    "bacaan_arab": {
     "mulai": 7.55,
-    "selesai": 20.19,
+    "selesai": 28.2,
     "kata": [
      7.55,
      8.75,
@@ -6631,120 +6547,39 @@
      17.63,
      18.47,
      18.87,
-     19.27
+     19.27,
+     20.92,
+     21.4,
+     22.12,
+     23.28,
+     24.2,
+     24.92,
+     25.92,
+     26.84,
+     27.48
     ]
    },
    "waktu_pembuka": null,
    "waktu_poin": [
     [
-     21.03,
-     31.54
+     29.02,
+     39.53
+    ],
+    [
+     40.47,
+     47.61
     ]
    ],
    "teks": [
     {
-     "mulai": 32.4,
-     "selesai": 35.28,
+     "mulai": 48.47,
+     "selesai": 51.35,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.24
     },
     {
-     "mulai": 35.28,
-     "selesai": 39.42,
-     "isi": "dan *bagikan* ke orang yang kamu sayang.",
-     "lama_ucap": 2.24
-    }
-   ],
-   "suara": {
-    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
-    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
-   },
-   "catatan_naskah": [
-    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
-    "Judul PDF: 'Darah Haid (menstruasi)'. Salah ketik PDF 'menstruari' ditulis 'menstruasi'."
-   ],
-   "bab": "II",
-   "nama_bab": "Thaharah",
-   "nomor_bab": 18
-  },
-  {
-   "id": "21-3",
-   "nomor": 21,
-   "bagian": 3,
-   "judul": "Darah Haid",
-   "judul_arab": "الْحَيْضُ وَالنِّفَاسُ",
-   "arab": {
-    "fasal": "فَصْلٌ",
-    "pembuka": "",
-    "poin": [
-     "أَقَلُّ النِّفَاسِ مَجَّةٌ، وَغَالِبُهُ أَرْبَعُونَ يَوْمًا، وَأَكْثَرُهُ سِتُّونَ يَوْمًا"
-    ],
-    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
-   },
-   "terjemah": {
-    "pembuka": "",
-    "poin": [
-     "Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari."
-    ]
-   },
-   "jumlah_bagian": 3,
-   "nomor_poin_awal": 1,
-   "tanpa_nomor": true,
-   "arab_tanpa_angka": false,
-   "durasi": 32.1,
-   "rekaman": "narasi/safinah-21-3/narasi-lengkap.mp3",
-   "adegan": {
-    "judul": [
-     0.0,
-     7.5
-    ],
-    "matan": [
-     7.5,
-     16.92
-    ],
-    "daftar": [
-     16.92,
-     25.04
-    ],
-    "penutup": [
-     25.04,
-     32.1
-    ]
-   },
-   "follow_mulai": 27.96,
-   "bacaan_arab": {
-    "mulai": 7.75,
-    "selesai": 16.23,
-    "kata": [
-     7.75,
-     8.95,
-     9.43,
-     10.15,
-     11.31,
-     12.23,
-     12.95,
-     13.95,
-     14.87,
-     15.51
-    ]
-   },
-   "waktu_pembuka": null,
-   "waktu_poin": [
-    [
-     17.02,
-     24.16
-    ]
-   ],
-   "teks": [
-    {
-     "mulai": 25.04,
-     "selesai": 27.96,
-     "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.1
-    },
-    {
-     "mulai": 27.96,
-     "selesai": 32.1,
+     "mulai": 51.35,
+     "selesai": 55.49,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.24
     }
@@ -7940,21 +7775,23 @@
     "fasal": "فَصْلٌ",
     "pembuka": "النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:",
     "poin": [
-     "إِنْ كَانَتِ الصَّلَاةُ فَرْضًا وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ، وَالْفَرْضِيَّةِ"
+     "إِنْ كَانَتِ الصَّلَاةُ فَرْضًا وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ، وَالْفَرْضِيَّةِ",
+     "وَإِنْ كَانَتْ نَافِلَةً مُؤَقَّتَةً كَرَاتِبَةٍ، أَوْ ذَاتَ سَبَبٍ، وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ"
     ],
     "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
    },
    "terjemah": {
     "pembuka": "Niat itu ada tiga derajat, yaitu:",
     "poin": [
-     "Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah."
+     "Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.",
+     "Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja."
     ]
    },
-   "jumlah_bagian": 4,
+   "jumlah_bagian": 3,
    "nomor_poin_awal": 1,
    "tanpa_nomor": false,
    "arab_tanpa_angka": false,
-   "durasi": 37.7,
+   "durasi": 59.79,
    "rekaman": "narasi/safinah-25-1/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -7963,21 +7800,21 @@
     ],
     "matan": [
      7.49,
-     18.37
+     27.02
     ],
     "daftar": [
-     18.37,
-     31.39
+     27.02,
+     53.46
     ],
     "penutup": [
-     31.39,
-     37.7
+     53.46,
+     59.79
     ]
    },
-   "follow_mulai": 33.64,
+   "follow_mulai": 55.73,
    "bacaan_arab": {
     "mulai": 7.74,
-    "selesai": 17.66,
+    "selesai": 26.32,
     "kata": [
      7.74,
      8.46,
@@ -7991,29 +7828,45 @@
      14.14,
      14.5,
      15.37,
-     16.58
+     16.58,
+     18.28,
+     18.64,
+     19.04,
+     19.76,
+     20.64,
+     21.88,
+     22.12,
+     22.48,
+     23.48,
+     23.92,
+     24.32,
+     25.24
     ]
    },
    "waktu_pembuka": [
-    18.47,
-    21.27
+    27.12,
+    29.92
    ],
    "waktu_poin": [
     [
-     22.43,
-     30.5
+     31.08,
+     39.15
+    ],
+    [
+     40.2,
+     52.58
     ]
    ],
    "teks": [
     {
-     "mulai": 31.39,
-     "selesai": 33.64,
+     "mulai": 53.46,
+     "selesai": 55.73,
      "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.11
+     "lama_ucap": 1.1
     },
     {
-     "mulai": 33.64,
-     "selesai": 37.7,
+     "mulai": 55.73,
+     "selesai": 59.79,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.16
     }
@@ -8039,85 +7892,81 @@
     "fasal": "فَصْلٌ",
     "pembuka": "النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:",
     "poin": [
-     "وَإِنْ كَانَتْ نَافِلَةً مُؤَقَّتَةً كَرَاتِبَةٍ، أَوْ ذَاتَ سَبَبٍ، وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ"
+     "وَإِنْ كَانَتْ نَافِلَةً مُطْلَقَةً وَجَبَ قَصْدُ الْفِعْلِ فَقَطْ"
     ],
     "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
    },
    "terjemah": {
     "pembuka": "Niat itu ada tiga derajat, yaitu:",
     "poin": [
-     "Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja."
+     "Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja."
     ]
    },
-   "jumlah_bagian": 4,
-   "nomor_poin_awal": 2,
+   "jumlah_bagian": 3,
+   "nomor_poin_awal": 3,
    "tanpa_nomor": false,
    "arab_tanpa_angka": false,
-   "durasi": 43.88,
+   "durasi": 37.4,
    "rekaman": "narasi/safinah-25-2/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
      0.0,
-     7.6
+     7.33
     ],
     "matan": [
-     7.6,
-     20.29
+     7.33,
+     17.62
     ],
     "daftar": [
-     20.29,
-     37.46
+     17.62,
+     30.91
     ],
     "penutup": [
-     37.46,
-     43.88
+     30.91,
+     37.4
     ]
    },
-   "follow_mulai": 39.74,
+   "follow_mulai": 33.02,
    "bacaan_arab": {
-    "mulai": 7.85,
-    "selesai": 19.53,
+    "mulai": 7.58,
+    "selesai": 16.14,
     "kata": [
-     7.85,
-     8.57,
-     9.73,
-     10.17,
-     11.49,
-     11.85,
-     12.25,
-     12.97,
-     13.85,
-     15.09,
-     15.33,
-     15.69,
-     16.69,
-     17.13,
-     17.53,
-     18.45
+     7.58,
+     8.3,
+     9.46,
+     9.98,
+     11.22,
+     11.58,
+     11.98,
+     12.74,
+     13.9,
+     14.46,
+     14.86,
+     15.42
     ]
    },
    "waktu_pembuka": [
-    20.39,
-    23.1
+    17.72,
+    20.48
    ],
    "waktu_poin": [
     [
-     24.2,
-     36.58
+     21.5,
+     30.06
     ]
    ],
    "teks": [
     {
-     "mulai": 37.46,
-     "selesai": 39.74,
+     "mulai": 30.91,
+     "selesai": 33.02,
      "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.16
+     "lama_ucap": 1.28
     },
     {
-     "mulai": 39.74,
-     "selesai": 43.88,
+     "mulai": 33.02,
+     "selesai": 37.4,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
-     "lama_ucap": 2.24
+     "lama_ucap": 2.48
     }
    ],
    "suara": {
@@ -8139,104 +7988,6 @@
    "judul_arab": "دَرَجَاتُ النِّيَّةِ",
    "arab": {
     "fasal": "فَصْلٌ",
-    "pembuka": "النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:",
-    "poin": [
-     "وَإِنْ كَانَتْ نَافِلَةً مُطْلَقَةً وَجَبَ قَصْدُ الْفِعْلِ فَقَطْ"
-    ],
-    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
-   },
-   "terjemah": {
-    "pembuka": "Niat itu ada tiga derajat, yaitu:",
-    "poin": [
-     "Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja."
-    ]
-   },
-   "jumlah_bagian": 4,
-   "nomor_poin_awal": 3,
-   "tanpa_nomor": false,
-   "arab_tanpa_angka": false,
-   "durasi": 37.57,
-   "rekaman": "narasi/safinah-25-3/narasi-lengkap.mp3",
-   "adegan": {
-    "judul": [
-     0.0,
-     7.52
-    ],
-    "matan": [
-     7.52,
-     17.79
-    ],
-    "daftar": [
-     17.79,
-     31.07
-    ],
-    "penutup": [
-     31.07,
-     37.57
-    ]
-   },
-   "follow_mulai": 33.19,
-   "bacaan_arab": {
-    "mulai": 7.77,
-    "selesai": 16.33,
-    "kata": [
-     7.77,
-     8.49,
-     9.65,
-     10.17,
-     11.41,
-     11.77,
-     12.17,
-     12.93,
-     14.09,
-     14.65,
-     15.05,
-     15.61
-    ]
-   },
-   "waktu_pembuka": [
-    17.89,
-    20.65
-   ],
-   "waktu_poin": [
-    [
-     21.66,
-     30.22
-    ]
-   ],
-   "teks": [
-    {
-     "mulai": 31.07,
-     "selesai": 33.19,
-     "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.28
-    },
-    {
-     "mulai": 33.19,
-     "selesai": 37.57,
-     "isi": "dan *bagikan* ke orang yang kamu sayang.",
-     "lama_ucap": 2.48
-    }
-   ],
-   "suara": {
-    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
-    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
-   },
-   "catatan_naskah": [
-    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
-   ],
-   "bab": "III",
-   "nama_bab": "Shalat",
-   "nomor_bab": 4
-  },
-  {
-   "id": "25-4",
-   "nomor": 25,
-   "bagian": 4,
-   "judul": "Tata Cara Niat",
-   "judul_arab": "دَرَجَاتُ النِّيَّةِ",
-   "arab": {
-    "fasal": "فَصْلٌ",
     "pembuka": "",
     "poin": [
      "الْفِعْلُ: أُصَلِّي، وَالتَّعْيِينُ: ظُهْرًا أَوْ عَصْرًا، وَالْفَرْضِيَّةُ: فَرْضًا"
@@ -8249,63 +8000,63 @@
      "Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib)."
     ]
    },
-   "jumlah_bagian": 4,
+   "jumlah_bagian": 3,
    "nomor_poin_awal": 1,
    "tanpa_nomor": true,
    "arab_tanpa_angka": false,
-   "durasi": 40.37,
-   "rekaman": "narasi/safinah-25-4/narasi-lengkap.mp3",
+   "durasi": 40.89,
+   "rekaman": "narasi/safinah-25-3/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
      0.0,
-     7.77
+     8.09
     ],
     "matan": [
-     7.77,
-     17.41
+     8.09,
+     17.73
     ],
     "daftar": [
-     17.41,
-     33.72
+     17.73,
+     34.03
     ],
     "penutup": [
-     33.72,
-     40.37
+     34.03,
+     40.89
     ]
    },
-   "follow_mulai": 36.23,
+   "follow_mulai": 36.75,
    "bacaan_arab": {
-    "mulai": 8.02,
-    "selesai": 16.74,
+    "mulai": 8.34,
+    "selesai": 17.06,
     "kata": [
-     8.02,
-     8.74,
-     10.26,
-     11.42,
-     12.78,
-     13.46,
-     13.7,
-     14.69,
-     15.98
+     8.34,
+     9.06,
+     10.58,
+     11.74,
+     13.1,
+     13.78,
+     14.02,
+     15.01,
+     16.3
     ]
    },
    "waktu_pembuka": null,
    "waktu_poin": [
     [
-     17.51,
-     33.27
+     17.83,
+     33.59
     ]
    ],
    "teks": [
     {
-     "mulai": 33.72,
-     "selesai": 36.23,
+     "mulai": 34.03,
+     "selesai": 36.75,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.16
     },
     {
-     "mulai": 36.23,
-     "selesai": 40.37,
+     "mulai": 36.75,
+     "selesai": 40.89,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.24
     }
@@ -11217,7 +10968,7 @@
      "Waktu shalat Dzuhur: dimulai dari tergelincirnya matahari (dari tengah-tengah langit ke arah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut."
     ]
    },
-   "jumlah_bagian": 5,
+   "jumlah_bagian": 4,
    "nomor_poin_awal": 1,
    "tanpa_nomor": false,
    "arab_tanpa_angka": false,
@@ -11312,21 +11063,23 @@
     "fasal": "فَصْلٌ",
     "pembuka": "أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:",
     "poin": [
-     "وَأَوَّلُ وَقْتِ الْعَصْرِ: إِذَا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلَهُ وَزَادَ قَلِيلًا، وَآخِرُهُ: عِنْدَ غُرُوبِ الشَّمْسِ"
+     "وَأَوَّلُ وَقْتِ الْعَصْرِ: إِذَا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلَهُ وَزَادَ قَلِيلًا، وَآخِرُهُ: عِنْدَ غُرُوبِ الشَّمْسِ",
+     "وَأَوَّلُ وَقْتِ الْمَغْرِبِ: غُرُوبُ الشَّمْسِ، وَآخِرُهُ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ"
     ],
     "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
    },
    "terjemah": {
     "pembuka": "Waktu-waktu shalat wajib ada lima:",
     "poin": [
-     "Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam."
+     "Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.",
+     "Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah."
     ]
    },
-   "jumlah_bagian": 5,
+   "jumlah_bagian": 4,
    "nomor_poin_awal": 2,
    "tanpa_nomor": false,
    "arab_tanpa_angka": false,
-   "durasi": 42.94,
+   "durasi": 60.11,
    "rekaman": "narasi/safinah-34-2/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -11335,21 +11088,21 @@
     ],
     "matan": [
      8.15,
-     21.81
+     28.97
     ],
     "daftar": [
-     21.81,
-     36.46
+     28.97,
+     53.63
     ],
     "penutup": [
-     36.46,
-     42.94
+     53.63,
+     60.11
     ]
    },
-   "follow_mulai": 38.72,
+   "follow_mulai": 55.89,
    "bacaan_arab": {
     "mulai": 8.4,
-    "selesai": 21.12,
+    "selesai": 28.29,
     "kata": [
      8.4,
      9.6,
@@ -11369,29 +11122,42 @@
      18.16,
      19.52,
      19.88,
-     20.32
+     20.32,
+     21.79,
+     22.37,
+     22.69,
+     23.69,
+     24.13,
+     25.21,
+     26.49,
+     26.93,
+     27.45
     ]
    },
    "waktu_pembuka": [
-    21.91,
-    24.11
+    29.07,
+    31.27
    ],
    "waktu_poin": [
     [
-     25.26,
-     35.58
+     32.42,
+     42.74
+    ],
+    [
+     43.71,
+     52.79
     ]
    ],
    "teks": [
     {
-     "mulai": 36.46,
-     "selesai": 38.72,
+     "mulai": 53.63,
+     "selesai": 55.89,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.16
     },
     {
-     "mulai": 38.72,
-     "selesai": 42.94,
+     "mulai": 55.89,
+     "selesai": 60.11,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.32
     }
@@ -11418,82 +11184,98 @@
     "fasal": "فَصْلٌ",
     "pembuka": "أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:",
     "poin": [
-     "وَأَوَّلُ وَقْتِ الْمَغْرِبِ: غُرُوبُ الشَّمْسِ، وَآخِرُهُ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ"
+     "وَأَوَّلُ وَقْتِ الْعِشَاءِ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ، وَآخِرُهُ: طُلُوعُ الْفَجْرِ الصَّادِقِ",
+     "وَأَوَّلُ وَقْتِ الصُّبْحِ: طُلُوعُ الْفَجْرِ الصَّادِقِ، وَآخِرُهُ: طُلُوعُ الشَّمْسِ"
     ],
     "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
    },
    "terjemah": {
     "pembuka": "Waktu-waktu shalat wajib ada lima:",
     "poin": [
-     "Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah."
+     "Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.",
+     "Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari."
     ]
    },
-   "jumlah_bagian": 5,
-   "nomor_poin_awal": 3,
+   "jumlah_bagian": 4,
+   "nomor_poin_awal": 4,
    "tanpa_nomor": false,
    "arab_tanpa_angka": false,
-   "durasi": 39.31,
+   "durasi": 51.81,
    "rekaman": "narasi/safinah-34-3/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
      0.0,
-     8.19
+     8.09
     ],
     "matan": [
-     8.19,
-     19.77
+     8.09,
+     26.39
     ],
     "daftar": [
-     19.77,
-     32.95
+     26.39,
+     45.49
     ],
     "penutup": [
-     32.95,
-     39.31
+     45.49,
+     51.81
     ]
    },
-   "follow_mulai": 35.01,
+   "follow_mulai": 47.43,
    "bacaan_arab": {
-    "mulai": 8.44,
-    "selesai": 18.52,
+    "mulai": 8.34,
+    "selesai": 25.7,
     "kata": [
-     8.44,
-     9.76,
-     10.28,
-     10.88,
-     12.01,
-     12.6,
-     12.92,
-     13.92,
-     14.36,
-     15.44,
-     16.72,
-     17.16,
-     17.68
+     8.34,
+     9.62,
+     10.18,
+     10.82,
+     12.06,
+     12.66,
+     12.94,
+     13.98,
+     14.5,
+     15.02,
+     16.1,
+     17.43,
+     17.9,
+     18.42,
+     19.59,
+     20.1,
+     20.42,
+     21.33,
+     21.78,
+     22.29,
+     23.18,
+     24.38,
+     24.82
     ]
    },
    "waktu_pembuka": [
-    19.87,
-    22.07
+    26.49,
+    29.09
    ],
    "waktu_poin": [
     [
-     23.05,
-     32.13
+     29.86,
+     37.13
+    ],
+    [
+     37.7,
+     45.07
     ]
    ],
    "teks": [
     {
-     "mulai": 32.95,
-     "selesai": 35.01,
+     "mulai": 45.49,
+     "selesai": 47.43,
      "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.31
+     "lama_ucap": 1.23
     },
     {
-     "mulai": 35.01,
-     "selesai": 39.31,
+     "mulai": 47.43,
+     "selesai": 51.81,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
-     "lama_ucap": 2.4
+     "lama_ucap": 2.48
     }
    ],
    "suara": {
@@ -11512,122 +11294,6 @@
    "id": "34-4",
    "nomor": 34,
    "bagian": 4,
-   "judul": "Waktu-waktu Shalat Wajib",
-   "judul_arab": "أَوْقَاتُ الصَّلَاةِ",
-   "arab": {
-    "fasal": "فَصْلٌ",
-    "pembuka": "أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:",
-    "poin": [
-     "وَأَوَّلُ وَقْتِ الْعِشَاءِ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ، وَآخِرُهُ: طُلُوعُ الْفَجْرِ الصَّادِقِ",
-     "وَأَوَّلُ وَقْتِ الصُّبْحِ: طُلُوعُ الْفَجْرِ الصَّادِقِ، وَآخِرُهُ: طُلُوعُ الشَّمْسِ"
-    ],
-    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
-   },
-   "terjemah": {
-    "pembuka": "Waktu-waktu shalat wajib ada lima:",
-    "poin": [
-     "Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.",
-     "Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari."
-    ]
-   },
-   "jumlah_bagian": 5,
-   "nomor_poin_awal": 4,
-   "tanpa_nomor": false,
-   "arab_tanpa_angka": false,
-   "durasi": 51.69,
-   "rekaman": "narasi/safinah-34-4/narasi-lengkap.mp3",
-   "adegan": {
-    "judul": [
-     0.0,
-     7.98
-    ],
-    "matan": [
-     7.98,
-     26.29
-    ],
-    "daftar": [
-     26.29,
-     45.37
-    ],
-    "penutup": [
-     45.37,
-     51.69
-    ]
-   },
-   "follow_mulai": 47.31,
-   "bacaan_arab": {
-    "mulai": 8.23,
-    "selesai": 25.59,
-    "kata": [
-     8.23,
-     9.51,
-     10.07,
-     10.71,
-     11.95,
-     12.55,
-     12.83,
-     13.87,
-     14.39,
-     14.91,
-     15.99,
-     17.32,
-     17.79,
-     18.31,
-     19.48,
-     19.99,
-     20.31,
-     21.22,
-     21.67,
-     22.18,
-     23.07,
-     24.27,
-     24.71
-    ]
-   },
-   "waktu_pembuka": [
-    26.39,
-    28.99
-   ],
-   "waktu_poin": [
-    [
-     29.76,
-     37.03
-    ],
-    [
-     37.59,
-     44.96
-    ]
-   ],
-   "teks": [
-    {
-     "mulai": 45.37,
-     "selesai": 47.31,
-     "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.23
-    },
-    {
-     "mulai": 47.31,
-     "selesai": 51.69,
-     "isi": "dan *bagikan* ke orang yang kamu sayang.",
-     "lama_ucap": 2.48
-    }
-   ],
-   "suara": {
-    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
-    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
-   },
-   "catatan_naskah": [
-    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang.",
-    "Poin 5 (Shubuh) diambil ulang dari PDF (data lama terpotong)."
-   ],
-   "bab": "III",
-   "nama_bab": "Shalat",
-   "nomor_bab": 13
-  },
-  {
-   "id": "34-5",
-   "nomor": 34,
-   "bagian": 5,
    "judul": "Warna Mega (Syafaq)",
    "judul_arab": "الْأَشْفَاقُ",
    "arab": {
@@ -11644,80 +11310,80 @@
      "Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih."
     ]
    },
-   "jumlah_bagian": 5,
+   "jumlah_bagian": 4,
    "nomor_poin_awal": 1,
    "tanpa_nomor": true,
    "arab_tanpa_angka": false,
-   "durasi": 54.4,
-   "rekaman": "narasi/safinah-34-5/narasi-lengkap.mp3",
+   "durasi": 54.36,
+   "rekaman": "narasi/safinah-34-4/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
      0.0,
-     8.43
+     8.31
     ],
     "matan": [
-     8.43,
-     25.91
+     8.31,
+     25.78
     ],
     "daftar": [
-     25.91,
-     47.76
+     25.78,
+     47.63
     ],
     "penutup": [
-     47.76,
-     54.4
+     47.63,
+     54.36
     ]
    },
-   "follow_mulai": 50.21,
+   "follow_mulai": 50.18,
    "bacaan_arab": {
-    "mulai": 8.68,
-    "selesai": 25.24,
+    "mulai": 8.56,
+    "selesai": 25.12,
     "kata": [
-     8.68,
-     9.96,
-     10.68,
-     11.84,
-     12.72,
-     13.69,
-     14.92,
-     16.07,
-     17.03,
-     17.72,
-     18.72,
-     19.91,
-     20.44,
-     21.0,
-     21.44,
-     22.12,
-     22.44,
-     22.68,
-     23.16,
-     23.72,
-     24.32
+     8.56,
+     9.84,
+     10.56,
+     11.72,
+     12.6,
+     13.57,
+     14.8,
+     15.95,
+     16.91,
+     17.6,
+     18.6,
+     19.79,
+     20.32,
+     20.88,
+     21.32,
+     22.0,
+     22.32,
+     22.56,
+     23.04,
+     23.6,
+     24.2
     ]
    },
    "waktu_pembuka": [
-    26.01,
-    30.56
+    25.88,
+    30.43
    ],
    "waktu_poin": [
     [
-     31.4,
-     46.87
+     31.27,
+     46.74
     ]
    ],
    "teks": [
     {
-     "mulai": 47.76,
-     "selesai": 50.21,
+     "mulai": 47.63,
+     "selesai": 50.18,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.08
     },
     {
-     "mulai": 50.21,
-     "selesai": 54.4,
+     "mulai": 50.18,
+     "selesai": 54.36,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
-     "lama_ucap": 2.29
+     "lama_ucap": 2.28
     }
    ],
    "suara": {
@@ -14885,7 +14551,9 @@
     "pembuka": "شُرُوطُ الْجُمُعَةِ سِتَّةٌ:",
     "poin": [
      "أَنْ تَكُونَ كُلُّهَا فِي وَقْتِ الظُّهْرِ",
-     "وَأَنْ تُقَامَ فِي خِطَّةِ الْبَلَدِ"
+     "وَأَنْ تُقَامَ فِي خِطَّةِ الْبَلَدِ",
+     "وَأَنْ تُصَلَّى جَمَاعَةً",
+     "وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ"
     ],
     "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
    },
@@ -14893,14 +14561,16 @@
     "pembuka": "Syarat sah shalat Jum’at ada enam, yaitu:",
     "poin": [
      "Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.",
-     "Shalat Jum’at dilaksanakan dalam batasan wilayah."
+     "Shalat Jum’at dilaksanakan dalam batasan wilayah.",
+     "Dilaksanakan secara berjamaah.",
+     "Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut."
     ]
    },
-   "jumlah_bagian": 3,
+   "jumlah_bagian": 2,
    "nomor_poin_awal": 1,
    "tanpa_nomor": false,
    "arab_tanpa_angka": false,
-   "durasi": 39.4,
+   "durasi": 60.3,
    "rekaman": "narasi/safinah-47-1/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
@@ -14909,21 +14579,21 @@
     ],
     "matan": [
      8.48,
-     18.4
+     26.99
     ],
     "daftar": [
-     18.4,
-     33.17
+     26.99,
+     54.07
     ],
     "penutup": [
-     33.17,
-     39.4
+     54.07,
+     60.3
     ]
    },
-   "follow_mulai": 35.18,
+   "follow_mulai": 56.08,
    "bacaan_arab": {
     "mulai": 8.73,
-    "selesai": 17.69,
+    "selesai": 26.3,
     "kata": [
      8.73,
      10.09,
@@ -14939,33 +14609,51 @@
      15.61,
      16.17,
      16.41,
-     16.89
+     16.89,
+     18.36,
+     18.62,
+     19.26,
+     20.5,
+     20.78,
+     21.42,
+     22.06,
+     23.14,
+     24.1,
+     25.16
     ]
    },
    "waktu_pembuka": [
-    18.5,
-    21.48
+    27.09,
+    30.07
    ],
    "waktu_poin": [
     [
-     22.61,
-     27.45
+     31.2,
+     36.04
     ],
     [
-     28.41,
-     32.27
+     37.0,
+     40.87
+    ],
+    [
+     41.83,
+     44.79
+    ],
+    [
+     45.65,
+     53.33
     ]
    ],
    "teks": [
     {
-     "mulai": 33.17,
-     "selesai": 35.18,
+     "mulai": 54.07,
+     "selesai": 56.08,
      "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.18
+     "lama_ucap": 1.19
     },
     {
-     "mulai": 35.18,
-     "selesai": 39.4,
+     "mulai": 56.08,
+     "selesai": 60.3,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.32
     }
@@ -14991,112 +14679,6 @@
     "fasal": "فَصْلٌ",
     "pembuka": "شُرُوطُ الْجُمُعَةِ سِتَّةٌ:",
     "poin": [
-     "وَأَنْ تُصَلَّى جَمَاعَةً",
-     "وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ"
-    ],
-    "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
-   },
-   "terjemah": {
-    "pembuka": "Syarat sah shalat Jum’at ada enam, yaitu:",
-    "poin": [
-     "Dilaksanakan secara berjamaah.",
-     "Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut."
-    ]
-   },
-   "jumlah_bagian": 3,
-   "nomor_poin_awal": 3,
-   "tanpa_nomor": false,
-   "arab_tanpa_angka": false,
-   "durasi": 43.02,
-   "rekaman": "narasi/safinah-47-2/narasi-lengkap.mp3",
-   "adegan": {
-    "judul": [
-     0.0,
-     8.04
-    ],
-    "matan": [
-     8.04,
-     20.58
-    ],
-    "daftar": [
-     20.58,
-     36.9
-    ],
-    "penutup": [
-     36.9,
-     43.02
-    ]
-   },
-   "follow_mulai": 38.84,
-   "bacaan_arab": {
-    "mulai": 8.29,
-    "selesai": 19.81,
-    "kata": [
-     8.29,
-     9.57,
-     10.09,
-     10.77,
-     11.86,
-     12.13,
-     12.77,
-     14.01,
-     14.29,
-     14.93,
-     15.57,
-     16.65,
-     17.61,
-     18.66
-    ]
-   },
-   "waktu_pembuka": [
-    20.68,
-    23.66
-   ],
-   "waktu_poin": [
-    [
-     24.66,
-     27.62
-    ],
-    [
-     28.48,
-     36.16
-    ]
-   ],
-   "teks": [
-    {
-     "mulai": 36.9,
-     "selesai": 38.84,
-     "isi": "*Simpan* video ini,",
-     "lama_ucap": 1.08
-    },
-    {
-     "mulai": 38.84,
-     "selesai": 43.02,
-     "isi": "dan *bagikan* ke orang yang kamu sayang.",
-     "lama_ucap": 2.28
-    }
-   ],
-   "suara": {
-    "narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
-    "arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya."
-   },
-   "catatan_naskah": [
-    "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
-   ],
-   "bab": "III",
-   "nama_bab": "Shalat",
-   "nomor_bab": 26
-  },
-  {
-   "id": "47-3",
-   "nomor": 47,
-   "bagian": 3,
-   "judul": "Syarat Sah Shalat Jum’at",
-   "judul_arab": "شُرُوطُ الْجُمُعَةِ",
-   "arab": {
-    "fasal": "فَصْلٌ",
-    "pembuka": "شُرُوطُ الْجُمُعَةِ سِتَّةٌ:",
-    "poin": [
      "وَأَنْ لَا تَسْبِقَهَا وَلَا تُقَارِنَهَا جُمُعَةٌ فِي تِلْكَ الْبَلَدِ",
      "وَأَنْ يَتَقَدَّمَهَا خُطْبَتَانِ"
     ],
@@ -15109,77 +14691,77 @@
      "Shalat Jum’at dilaksanakan setelah dua khutbah Jum’at."
     ]
    },
-   "jumlah_bagian": 3,
+   "jumlah_bagian": 2,
    "nomor_poin_awal": 5,
    "tanpa_nomor": false,
    "arab_tanpa_angka": false,
-   "durasi": 43.04,
-   "rekaman": "narasi/safinah-47-3/narasi-lengkap.mp3",
+   "durasi": 42.92,
+   "rekaman": "narasi/safinah-47-2/narasi-lengkap.mp3",
    "adegan": {
     "judul": [
      0.0,
-     8.38
+     8.28
     ],
     "matan": [
-     8.38,
-     20.76
+     8.28,
+     20.66
     ],
     "daftar": [
-     20.76,
-     36.88
+     20.66,
+     36.76
     ],
     "penutup": [
-     36.88,
-     43.04
+     36.76,
+     42.92
     ]
    },
-   "follow_mulai": 38.82,
+   "follow_mulai": 38.7,
    "bacaan_arab": {
-    "mulai": 8.63,
-    "selesai": 20.07,
+    "mulai": 8.53,
+    "selesai": 19.97,
     "kata": [
-     8.63,
-     9.91,
-     10.43,
-     11.15,
-     12.27,
-     12.55,
-     12.79,
-     13.75,
-     14.07,
-     15.11,
-     15.91,
-     16.15,
-     16.47,
-     17.63,
-     17.91,
-     19.03
+     8.53,
+     9.81,
+     10.33,
+     11.05,
+     12.17,
+     12.45,
+     12.69,
+     13.65,
+     13.97,
+     15.01,
+     15.81,
+     16.05,
+     16.37,
+     17.53,
+     17.81,
+     18.93
     ]
    },
    "waktu_pembuka": [
-    20.86,
-    23.86
+    20.76,
+    23.76
    ],
    "waktu_poin": [
     [
-     24.88,
-     31.04
+     24.77,
+     30.93
     ],
     [
-     31.97,
-     36.16
+     31.85,
+     36.04
     ]
    ],
    "teks": [
     {
-     "mulai": 36.88,
-     "selesai": 38.82,
+     "mulai": 36.76,
+     "selesai": 38.7,
      "isi": "*Simpan* video ini,",
      "lama_ucap": 1.15
     },
     {
-     "mulai": 38.82,
-     "selesai": 43.04,
+     "mulai": 38.7,
+     "selesai": 42.92,
      "isi": "dan *bagikan* ke orang yang kamu sayang.",
      "lama_ucap": 2.32
     }

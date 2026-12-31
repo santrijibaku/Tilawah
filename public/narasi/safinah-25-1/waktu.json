@@ -1,7 +1,7 @@
 {
  "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
  "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
- "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing. Disusun dari potongan suara bagian lama 25-1, 25-2 (scripts/gabung_safinah.py).",
  "kalimat": [
   {
    "id": "judul",
@@ -190,72 +190,214 @@
    ]
   },
   {
+   "id": "poin2",
+   "mulai": 21.073,
+   "selesai": 33.447,
+   "kata": [
+    [
+     "Dua.",
+     21.073,
+     21.98
+    ],
+    [
+     "Jika",
+     22.02,
+     22.22
+    ],
+    [
+     "sholat",
+     22.3,
+     22.54
+    ],
+    [
+     "yang",
+     22.62,
+     22.7
+    ],
+    [
+     "dikerjakan",
+     22.78,
+     23.34
+    ],
+    [
+     "adalah",
+     23.42,
+     23.66
+    ],
+    [
+     "shalat",
+     23.74,
+     23.98
+    ],
+    [
+     "sunnah",
+     24.06,
+     24.46
+    ],
+    [
+     "yang",
+     24.54,
+     24.62
+    ],
+    [
+     "memiliki",
+     24.7,
+     25.1
+    ],
+    [
+     "waktu",
+     25.14,
+     25.42
+    ],
+    [
+     "tertentu,",
+     25.5,
+     26.38
+    ],
+    [
+     "seperti",
+     26.46,
+     26.78
+    ],
+    [
+     "shalat",
+     26.86,
+     27.1
+    ],
+    [
+     "sunnah",
+     27.14,
+     27.34
+    ],
+    [
+     "rawatib,",
+     27.42,
+     28.3
+    ],
+    [
+     "atau",
+     28.42,
+     28.58
+    ],
+    [
+     "sebab",
+     28.62,
+     28.86
+    ],
+    [
+     "tertentu,",
+     28.94,
+     29.9
+    ],
+    [
+     "maka",
+     29.98,
+     30.3
+    ],
+    [
+     "diwajibkan",
+     30.34,
+     31.02
+    ],
+    [
+     "untuk",
+     31.1,
+     31.26
+    ],
+    [
+     "memaksudkan",
+     31.34,
+     31.9
+    ],
+    [
+     "fi’il",
+     31.98,
+     32.38
+    ],
+    [
+     "dan",
+     32.46,
+     32.54
+    ],
+    [
+     "ta’yin",
+     32.62,
+     32.94
+    ],
+    [
+     "saja.",
+     33.02,
+     33.447
+    ]
+   ]
+  },
+  {
    "id": "simpan",
-   "mulai": 21.16,
-   "selesai": 22.267,
+   "mulai": 34.705,
+   "selesai": 35.812,
    "kata": [
     [
      "Simpan",
-     21.16,
-     21.44
+     34.705,
+     34.985
     ],
     [
      "video",
-     21.52,
-     21.76
+     35.065,
+     35.305
     ],
     [
      "ini,",
-     21.84,
-     22.267
+     35.385,
+     35.812
     ]
    ]
   },
   {
    "id": "bagikan",
-   "mulai": 23.36,
-   "selesai": 25.52,
+   "mulai": 36.905,
+   "selesai": 39.065,
    "kata": [
     [
      "dan",
-     23.36,
-     23.44
+     36.905,
+     36.985
     ],
     [
      "bagikan",
-     23.56,
-     24.0
+     37.105,
+     37.545
     ],
     [
      "ke",
-     24.08,
-     24.16
+     37.625,
+     37.705
     ],
     [
      "orang",
-     24.28,
-     24.4
+     37.825,
+     37.945
     ],
     [
      "yang",
-     24.48,
-     24.56
+     38.025,
+     38.105
     ],
     [
      "kamu",
-     24.6,
-     24.8
+     38.145,
+     38.345
     ],
     [
      "sayang.",
-     24.92,
-     25.52
+     38.465,
+     39.065
     ]
    ]
   }
  ],
  "arab": {
-  "selesai": 9.92,
+  "selesai": 18.584,
   "kata": [
    [
     "فَصْلٌ.",
@@ -321,6 +463,66 @@
     "وَالْفَرْضِيَّةِ.",
     8.84,
     9.92
+   ],
+   [
+    "وَإِنْ",
+    10.544,
+    10.824
+   ],
+   [
+    "كَانَتْ",
+    10.904,
+    11.277
+   ],
+   [
+    "نَافِلَةً",
+    11.304,
+    11.944
+   ],
+   [
+    "مُؤَقَّتَةً",
+    12.024,
+    12.864
+   ],
+   [
+    "كَرَاتِبَةٍ،",
+    12.904,
+    14.104
+   ],
+   [
+    "أَوْ",
+    14.144,
+    14.344
+   ],
+   [
+    "ذَاتَ",
+    14.384,
+    14.664
+   ],
+   [
+    "سَبَبٍ،",
+    14.744,
+    15.704
+   ],
+   [
+    "وَجَبَ",
+    15.744,
+    16.104
+   ],
+   [
+    "قَصْدُ",
+    16.184,
+    16.544
+   ],
+   [
+    "الْفِعْلِ،",
+    16.584,
+    17.464
+   ],
+   [
+    "وَالتَّعْيِينِ.",
+    17.504,
+    18.584
    ]
   ]
  }

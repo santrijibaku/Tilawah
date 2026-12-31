@@ -1,7 +1,7 @@
 {
  "sumber_narasi": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
  "sumber_arab": "ElevenLabs eleven_v4, suara 'Abu Hassan - Calm Classical Arabic' (SHXfKgpWwouxyIJc3chp). PERLU DIDENGAR & DIPERIKSA pelafalannya.",
- "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing.",
+ "keterangan": "Detik dari timestamp kata ElevenLabs. 'kalimat' untuk narasi.mp3 (tag [pause] dibuang), 'arab' untuk arab.mp3. Waktu relatif terhadap awal file masing-masing. Disusun dari potongan suara bagian lama 34-2, 34-3 (scripts/gabung_safinah.py).",
  "kalimat": [
   {
    "id": "judul",
@@ -215,72 +215,164 @@
    ]
   },
   {
+   "id": "poin2",
+   "mulai": 23.804,
+   "selesai": 32.882,
+   "kata": [
+    [
+     "Tiga.",
+     23.804,
+     24.415
+    ],
+    [
+     "Waktu",
+     24.695,
+     25.015
+    ],
+    [
+     "shalat",
+     25.095,
+     25.335
+    ],
+    [
+     "Maghrib:",
+     25.415,
+     26.455
+    ],
+    [
+     "dimulai",
+     26.535,
+     27.015
+    ],
+    [
+     "ketika",
+     27.095,
+     27.335
+    ],
+    [
+     "matahari",
+     27.375,
+     27.815
+    ],
+    [
+     "terbenam",
+     27.895,
+     28.375
+    ],
+    [
+     "dan",
+     28.615,
+     28.695
+    ],
+    [
+     "berakhir",
+     28.775,
+     29.335
+    ],
+    [
+     "dengan",
+     29.415,
+     29.575
+    ],
+    [
+     "hilangnya",
+     29.695,
+     30.055
+    ],
+    [
+     "mega",
+     30.215,
+     30.615
+    ],
+    [
+     "(sinar",
+     30.935,
+     31.255
+    ],
+    [
+     "matahari",
+     31.295,
+     31.655
+    ],
+    [
+     "senja)",
+     31.775,
+     32.375
+    ],
+    [
+     "merah.",
+     32.495,
+     32.882
+    ]
+   ]
+  },
+  {
    "id": "simpan",
-   "mulai": 24.04,
-   "selesai": 25.2,
+   "mulai": 34.17,
+   "selesai": 35.33,
    "kata": [
     [
      "Simpan",
-     24.04,
-     24.32
+     34.17,
+     34.45
     ],
     [
      "video",
-     24.4,
-     24.64
+     34.53,
+     34.77
     ],
     [
      "ini,",
-     24.72,
-     25.2
+     34.85,
+     35.33
     ]
    ]
   },
   {
    "id": "bagikan",
-   "mulai": 26.32,
-   "selesai": 28.64,
+   "mulai": 36.45,
+   "selesai": 38.77,
    "kata": [
     [
      "dan",
-     26.32,
-     26.4
+     36.45,
+     36.53
     ],
     [
      "bagikan",
-     26.48,
-     27.04
+     36.61,
+     37.17
     ],
     [
      "ke",
-     27.12,
-     27.2
+     37.25,
+     37.33
     ],
     [
      "orang",
-     27.28,
-     27.52
+     37.41,
+     37.65
     ],
     [
      "yang",
-     27.6,
-     27.68
+     37.73,
+     37.81
     ],
     [
      "kamu",
-     27.72,
-     27.92
+     37.85,
+     38.05
     ],
     [
      "sayang.",
-     28.0,
-     28.64
+     38.13,
+     38.77
     ]
    ]
   }
  ],
  "arab": {
-  "selesai": 12.72,
+  "selesai": 19.894,
   "kata": [
    [
     "فَصْلٌ.",
@@ -376,6 +468,51 @@
     "الشَّمْسِ.",
     11.92,
     12.72
+   ],
+   [
+    "وَأَوَّلُ",
+    13.387,
+    13.894
+   ],
+   [
+    "وَقْتِ",
+    13.974,
+    14.254
+   ],
+   [
+    "الْمَغْرِبِ:",
+    14.294,
+    15.254
+   ],
+   [
+    "غُرُوبُ",
+    15.294,
+    15.694
+   ],
+   [
+    "الشَّمْسِ،",
+    15.734,
+    16.774
+   ],
+   [
+    "وَآخِرُهُ:",
+    16.814,
+    18.054
+   ],
+   [
+    "غُرُوبُ",
+    18.094,
+    18.494
+   ],
+   [
+    "الشَّفَقِ",
+    18.534,
+    19.014
+   ],
+   [
+    "الْأَحْمَرِ.",
+    19.054,
+    19.894
    ]
   ]
  }

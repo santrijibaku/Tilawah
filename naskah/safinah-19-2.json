@@ -2,7 +2,7 @@
  "id": "19-2",
  "nomor": 19,
  "bagian": 2,
- "jumlah_bagian": 3,
+ "jumlah_bagian": 2,
  "nomor_poin_awal": 2,
  "judul": "Jenis-jenis Najis",
  "judul_arab": "النَّجَاسَاتُ",
@@ -11,20 +11,24 @@
   "fasal": "فَصْلٌ",
   "pembuka": "النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.",
   "poin": [
-   "وَالْمُخَفَّفَةُ: بَوْلُ الصَّبِيِّ الَّذِي لَمْ يَطْعَمْ غَيْرَ اللَّبَنِ وَلَمْ يَبْلُغِ الْحَوْلَيْنِ"
+   "وَالْمُخَفَّفَةُ: بَوْلُ الصَّبِيِّ الَّذِي لَمْ يَطْعَمْ غَيْرَ اللَّبَنِ وَلَمْ يَبْلُغِ الْحَوْلَيْنِ",
+   "وَالْمُتَوَسِّطَةُ: سَائِرُ النَّجَاسَاتِ"
   ],
   "sumber": "Folder bahan-safinah/ belum ada. Teks Arab ditulis ulang (berharakat) dan dicocokkan kata per kata dengan teks Arab PDF Maktabah Ar Razin (teks PDF rusak hurufnya)."
  },
  "terjemah": {
   "pembuka": "Najis ada tiga, yaitu:",
   "poin": [
-   "Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun."
+   "Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun.",
+   "Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan."
   ]
  },
  "catatan_naskah": [
   "Terjemah dari Abu Razin Al Batawi. Keterangan dalam kurung yang menerjemahkan istilah matan dipertahankan; catatan & tambahan penerjemah yang tidak ada di matan dibuang."
  ],
- "prompt_narasi": "[warmly] Safinatun Najah. [short pause] Pembahasan kesembilan belas: Jenis-jenis Najis. [short pause] Bagian dua. [long pause] Najis ada tiga, yaitu: [long pause] Dua. Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun. [long pause] Simpan video ini, [long pause] dan bagikan ke orang yang kamu sayang.",
- "prompt_arab": "فَصْلٌ. النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ. وَالْمُخَفَّفَةُ: بَوْلُ الصَّبِيِّ الَّذِي لَمْ يَطْعَمْ غَيْرَ اللَّبَنِ وَلَمْ يَبْلُغِ الْحَوْلَيْنِ.",
- "sudah_diperiksa": true
+ "sudah_diperiksa": true,
+ "digabung_dari": [
+  "19-2",
+  "19-3"
+ ]
 }

@@ -85,11 +85,19 @@ Satu file per video berisi bagian IG, FB, TikTok, Threads, YouTube Shorts:
 Penayangan (Buffer, dll.) diurus di **sesi lain**. Di sini Buffer hanya boleh dibaca
 (mis. untuk tahu video mana yang tayang besok); jangan membuat/mengubah/menghapus jadwal kecuali diminta.
 
+## Menggabung bagian yang terlalu pendek
+
+`python3 scripts/gabung_safinah.py <nomor>` (rencana di `RENCANA`) menyusun bagian baru dari potongan
+suara bagian lama, tanpa kredit ElevenLabs. Hanya untuk bagian yang kalimat pembukanya (terjemah & Arab) sama.
+Lalu jalankan `tambah_safinah.py` untuk SEMUA bagian pembahasan itu, render semuanya (label "BAGIAN x/y"
+berubah), dan buat ulang caption. 31 Des 2026: no. 19 (3→2), 21 (3→2), 25 (4→3), 34 (5→4), 47 (3→2).
+Jangan menggabung bagian yang sudah dijadwalkan di Buffer tanpa memberi tahu pemilik.
+
 ## Status (31 Des 2026)
 
-- 122 video selesai: pengantar 2, Bab I Pendahuluan (3), Bab II Thaharah (39), Bab III Shalat (78)
+- 117 video selesai: pengantar 2, Bab I Pendahuluan (3), Bab II Thaharah (37), Bab III Shalat (75)
   = pembahasan 1–49 dari 65. Durasi 26–60 dtk (rata-rata 46 dtk).
 - **Belum dibuat:** pembahasan 50–65 — Bab IV Jenazah (50–56), Bab V Zakat (57), Bab VI Puasa (58–65).
-- Teks semua 122 video sudah dinyatakan OK oleh pemilik (31 Des 2026): tanda `perlu_diperiksa`
+- Teks semua video sudah dinyatakan OK oleh pemilik (31 Des 2026): tanda `perlu_diperiksa`
   dihapus dan naskahnya diberi `"sudah_diperiksa": true` (agar `tambah_safinah.py` tidak menandai ulang).
   Naskah baru (pembahasan 50–65) tetap ditandai sampai diperiksa.

@@ -4025,13 +4025,13 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-19-1: Jenis-jenis Najis (bagian 1/3)
+## Video safinah-19-1: Jenis-jenis Najis (bagian 1/2)
 
 ### Instagram
 ```
 Najis ada tiga macam 📖
 
-📖 Safinatun Najah no. 19 (bagian 1/3): Jenis-jenis Najis
+📖 Safinatun Najah no. 19 (bagian 1/2): Jenis-jenis Najis
 
 النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.
 1. الْمُغَلَّظَةُ: نَجَاسَةُ الْكَلْبِ وَالْخِنْزِيرِ وَفَرْعِ أَحَدِهِمَا
@@ -4050,7 +4050,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Najis ada tiga macam 📖
 
-📖 Safinatun Najah no. 19 (bagian 1/3): Jenis-jenis Najis
+📖 Safinatun Najah no. 19 (bagian 1/2): Jenis-jenis Najis
 
 Najis ada tiga, yaitu:
 1. Najis besar (mughallazhah), yaitu anjing, babi atau yang lahir dari salah satunya.
@@ -4065,7 +4065,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Najis ada tiga macam 📖
-📖 Safinatun Najah no. 19 (bagian 1/3): Jenis-jenis Najis
+📖 Safinatun Najah no. 19 (bagian 1/2): Jenis-jenis Najis
 
 Najis ada tiga, yaitu:
 1. Najis besar (mughallazhah), yaitu anjing, babi atau yang lahir dari salah satunya.
@@ -4082,7 +4082,7 @@ Najis ada tiga macam 📖
 Najis ada tiga, yaitu:
 1. Najis besar (mughallazhah), yaitu anjing, babi atau yang lahir dari salah satunya.
 
-📖 Safinatun Najah no. 19 (bagian 1/3): Jenis-jenis Najis
+📖 Safinatun Najah no. 19 (bagian 1/2): Jenis-jenis Najis
 
 #najis
 ```
@@ -4090,12 +4090,12 @@ Najis ada tiga, yaitu:
 ### YouTube Shorts
 ```
 JUDUL:
-Jenis-jenis Najis (bagian 1/3) | Safinatun Najah no. 19 | Teks Arab & Terjemah #Shorts
+Jenis-jenis Najis (bagian 1/2) | Safinatun Najah no. 19 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Najis ada tiga macam 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 19 (bagian 1/3): Jenis-jenis Najis.
+Matan Safinatun Najah (سفينة النجاة) no. 19 (bagian 1/2): Jenis-jenis Najis.
 Bab II · Thaharah · pembahasan 16. Hanya teks matan: Arab & terjemah.
 
 النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.
@@ -4125,19 +4125,21 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-19-2: Jenis-jenis Najis (bagian 2/3)
+## Video safinah-19-2: Jenis-jenis Najis (bagian 2/2)
 
 ### Instagram
 ```
 Najis ada tiga macam 📖
 
-📖 Safinatun Najah no. 19 (bagian 2/3): Jenis-jenis Najis
+📖 Safinatun Najah no. 19 (bagian 2/2): Jenis-jenis Najis
 
 النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.
 2. وَالْمُخَفَّفَةُ: بَوْلُ الصَّبِيِّ الَّذِي لَمْ يَطْعَمْ غَيْرَ اللَّبَنِ وَلَمْ يَبْلُغِ الْحَوْلَيْنِ
+3. وَالْمُتَوَسِّطَةُ: سَائِرُ النَّجَاسَاتِ
 
 Najis ada tiga, yaitu:
 2. Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun.
+3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -4150,10 +4152,11 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Najis ada tiga macam 📖
 
-📖 Safinatun Najah no. 19 (bagian 2/3): Jenis-jenis Najis
+📖 Safinatun Najah no. 19 (bagian 2/2): Jenis-jenis Najis
 
 Najis ada tiga, yaitu:
 2. Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun.
+3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -4165,24 +4168,26 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Najis ada tiga macam 📖
-📖 Safinatun Najah no. 19 (bagian 2/3): Jenis-jenis Najis
+📖 Safinatun Najah no. 19 (bagian 2/2): Jenis-jenis Najis
 
 Najis ada tiga, yaitu:
 2. Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun.
+3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
 
 Simpan & bagikan 🤍
 
 #najis #thaharah #safinatunnajah #kitabkuning #fyp
 ```
 
-### Threads (maks. 500 huruf, 1 tagar; 252 huruf)
+### Threads (maks. 500 huruf, 1 tagar; 343 huruf)
 ```
 Najis ada tiga macam 📖
 
 Najis ada tiga, yaitu:
 2. Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun.
+3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
 
-📖 Safinatun Najah no. 19 (bagian 2/3): Jenis-jenis Najis
+📖 Safinatun Najah no. 19 (bagian 2/2): Jenis-jenis Najis
 
 #najis
 ```
@@ -4190,19 +4195,21 @@ Najis ada tiga, yaitu:
 ### YouTube Shorts
 ```
 JUDUL:
-Jenis-jenis Najis (bagian 2/3) | Safinatun Najah no. 19 | Teks Arab & Terjemah #Shorts
+Jenis-jenis Najis (bagian 2/2) | Safinatun Najah no. 19 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Najis ada tiga macam 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 19 (bagian 2/3): Jenis-jenis Najis.
+Matan Safinatun Najah (سفينة النجاة) no. 19 (bagian 2/2): Jenis-jenis Najis.
 Bab II · Thaharah · pembahasan 16. Hanya teks matan: Arab & terjemah.
 
 النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.
 2. وَالْمُخَفَّفَةُ: بَوْلُ الصَّبِيِّ الَّذِي لَمْ يَطْعَمْ غَيْرَ اللَّبَنِ وَلَمْ يَبْلُغِ الْحَوْلَيْنِ
+3. وَالْمُتَوَسِّطَةُ: سَائِرُ النَّجَاسَاتِ
 
 Najis ada tiga, yaitu:
 2. Najis ringan (mukhaffafah), yaitu air kencing bayi laki-laki yang tidak makan selain air susu ibunya dan umurnya belum sampai dua tahun.
+3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
@@ -4218,106 +4225,6 @@ macam macam najis, najis mughalladzah, najis mukhaffafah, najis mutawassithah, �
 
 PENGATURAN UPLOAD:
 • Thumbnail        → caption/safinah/safinah-19-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
-• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
-• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
-• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
-• Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
-```
-
-## Video safinah-19-3: Jenis-jenis Najis (bagian 3/3)
-
-### Instagram
-```
-Najis ada tiga macam 📖
-
-📖 Safinatun Najah no. 19 (bagian 3/3): Jenis-jenis Najis
-
-النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.
-3. وَالْمُتَوَسِّطَةُ: سَائِرُ النَّجَاسَاتِ
-
-Najis ada tiga, yaitu:
-3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
-
-Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#najis #thaharah #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### Facebook
-```
-Najis ada tiga macam 📖
-
-📖 Safinatun Najah no. 19 (bagian 3/3): Jenis-jenis Najis
-
-Najis ada tiga, yaitu:
-3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
-
-Bagikan, semoga jadi amal jariyah 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#najis #thaharah #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### TikTok
-```
-Najis ada tiga macam 📖
-📖 Safinatun Najah no. 19 (bagian 3/3): Jenis-jenis Najis
-
-Najis ada tiga, yaitu:
-3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
-
-Simpan & bagikan 🤍
-
-#najis #thaharah #safinatunnajah #kitabkuning #fyp
-```
-
-### Threads (maks. 500 huruf, 1 tagar; 203 huruf)
-```
-Najis ada tiga macam 📖
-
-Najis ada tiga, yaitu:
-3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
-
-📖 Safinatun Najah no. 19 (bagian 3/3): Jenis-jenis Najis
-
-#najis
-```
-
-### YouTube Shorts
-```
-JUDUL:
-Jenis-jenis Najis (bagian 3/3) | Safinatun Najah no. 19 | Teks Arab & Terjemah #Shorts
-
-DESKRIPSI:
-Najis ada tiga macam 📖
-
-Matan Safinatun Najah (سفينة النجاة) no. 19 (bagian 3/3): Jenis-jenis Najis.
-Bab II · Thaharah · pembahasan 16. Hanya teks matan: Arab & terjemah.
-
-النَّجَاسَاتُ ثَلَاثٌ: مُغَلَّظَةٌ، وَمُخَفَّفَةٌ، وَمُتَوَسِّطَةٌ.
-3. وَالْمُتَوَسِّطَةُ: سَائِرُ النَّجَاسَاتِ
-
-Najis ada tiga, yaitu:
-3. Najis sedang (mutawassithah), yaitu semua najis selain dua najis yang telah disebutkan.
-
-📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
-🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
-🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
-
-Simpan & bagikan ke orang yang kamu sayang 🤍
-Ikuti channel ini untuk pembahasan berikutnya.
-
-#SafinatunNajah #FiqihSyafii #KitabKuning #najis
-
-TAG:
-macam macam najis, najis mughalladzah, najis mukhaffafah, najis mutawassithah, أقسام النجاسة, thaharah, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
-
-PENGATURAN UPLOAD:
-• Thumbnail        → caption/safinah/safinah-19-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
 • Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
@@ -4625,13 +4532,13 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-21-1: Darah Haid (bagian 1/3)
+## Video safinah-21-1: Darah Haid (bagian 1/2)
 
 ### Instagram
 ```
 Haid: paling sedikit, umumnya, paling lama 📖
 
-📖 Safinatun Najah no. 21 (bagian 1/3): Darah Haid
+📖 Safinatun Najah no. 21 (bagian 1/2): Darah Haid
 
 أَقَلُّ الْحَيْضِ يَوْمٌ وَلَيْلَةٌ، وَغَالِبُهُ سِتٌّ أَوْ سَبْعٌ، وَأَكْثَرُهُ خَمْسَةَ عَشَرَ يَوْمًا بِلَيَالِيهَا
 
@@ -4648,7 +4555,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Haid: paling sedikit, umumnya, paling lama 📖
 
-📖 Safinatun Najah no. 21 (bagian 1/3): Darah Haid
+📖 Safinatun Najah no. 21 (bagian 1/2): Darah Haid
 
 Masa menstruasi yang paling cepat adalah sehari semalam, namun pada umumnya selama enam atau tujuh hari, dan paling lama adalah 15 hari.
 
@@ -4662,7 +4569,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Haid: paling sedikit, umumnya, paling lama 📖
-📖 Safinatun Najah no. 21 (bagian 1/3): Darah Haid
+📖 Safinatun Najah no. 21 (bagian 1/2): Darah Haid
 
 Masa menstruasi yang paling cepat adalah sehari semalam, namun pada umumnya selama enam atau tujuh hari, dan paling lama adalah 15 hari.
 
@@ -4677,7 +4584,7 @@ Haid: paling sedikit, umumnya, paling lama 📖
 
 Masa menstruasi yang paling cepat adalah sehari semalam, namun pada umumnya selama enam atau tujuh hari, dan paling lama adalah 15 hari.
 
-📖 Safinatun Najah no. 21 (bagian 1/3): Darah Haid
+📖 Safinatun Najah no. 21 (bagian 1/2): Darah Haid
 
 #haid
 ```
@@ -4685,12 +4592,12 @@ Masa menstruasi yang paling cepat adalah sehari semalam, namun pada umumnya sela
 ### YouTube Shorts
 ```
 JUDUL:
-Darah Haid (bagian 1/3) | Safinatun Najah no. 21 | Teks Arab & Terjemah #Shorts
+Darah Haid (bagian 1/2) | Safinatun Najah no. 21 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Haid: paling sedikit, umumnya, paling lama 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 21 (bagian 1/3): Darah Haid.
+Matan Safinatun Najah (سفينة النجاة) no. 21 (bagian 1/2): Darah Haid.
 Bab II · Thaharah · pembahasan 18. Hanya teks matan: Arab & terjemah.
 
 أَقَلُّ الْحَيْضِ يَوْمٌ وَلَيْلَةٌ، وَغَالِبُهُ سِتٌّ أَوْ سَبْعٌ، وَأَكْثَرُهُ خَمْسَةَ عَشَرَ يَوْمًا بِلَيَالِيهَا
@@ -4718,17 +4625,19 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-21-2: Darah Haid (bagian 2/3)
+## Video safinah-21-2: Darah Haid (bagian 2/2)
 
 ### Instagram
 ```
 Haid: paling sedikit, umumnya, paling lama 📖
 
-📖 Safinatun Najah no. 21 (bagian 2/3): Darah Haid
+📖 Safinatun Najah no. 21 (bagian 2/2): Darah Haid
 
 أَقَلُّ الطُّهْرِ بَيْنَ الْحَيْضَتَيْنِ خَمْسَةَ عَشَرَ يَوْمًا، وَغَالِبُهُ أَرْبَعَةٌ وَعِشْرُونَ يَوْمًا أَوْ ثَلَاثَةٌ وَعِشْرُونَ يَوْمًا، وَلَا حَدَّ لِأَكْثَرِهِ
+أَقَلُّ النِّفَاسِ مَجَّةٌ، وَغَالِبُهُ أَرْبَعُونَ يَوْمًا، وَأَكْثَرُهُ سِتُّونَ يَوْمًا
 
 Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 atau 23 hari, dan tidak ada batasan masa paling lamanya.
+Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -4741,9 +4650,10 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Haid: paling sedikit, umumnya, paling lama 📖
 
-📖 Safinatun Najah no. 21 (bagian 2/3): Darah Haid
+📖 Safinatun Najah no. 21 (bagian 2/2): Darah Haid
 
 Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 atau 23 hari, dan tidak ada batasan masa paling lamanya.
+Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -4755,22 +4665,24 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Haid: paling sedikit, umumnya, paling lama 📖
-📖 Safinatun Najah no. 21 (bagian 2/3): Darah Haid
+📖 Safinatun Najah no. 21 (bagian 2/2): Darah Haid
 
 Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 atau 23 hari, dan tidak ada batasan masa paling lamanya.
+Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
 
 Simpan & bagikan 🤍
 
 #haid #fikihwanita #safinatunnajah #kitabkuning #fyp
 ```
 
-### Threads (maks. 500 huruf, 1 tagar; 237 huruf)
+### Threads (maks. 500 huruf, 1 tagar; 331 huruf)
 ```
 Haid: paling sedikit, umumnya, paling lama 📖
 
 Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 atau 23 hari, dan tidak ada batasan masa paling lamanya.
+Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
 
-📖 Safinatun Najah no. 21 (bagian 2/3): Darah Haid
+📖 Safinatun Najah no. 21 (bagian 2/2): Darah Haid
 
 #haid
 ```
@@ -4778,17 +4690,19 @@ Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 ata
 ### YouTube Shorts
 ```
 JUDUL:
-Darah Haid (bagian 2/3) | Safinatun Najah no. 21 | Teks Arab & Terjemah #Shorts
+Darah Haid (bagian 2/2) | Safinatun Najah no. 21 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Haid: paling sedikit, umumnya, paling lama 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 21 (bagian 2/3): Darah Haid.
+Matan Safinatun Najah (سفينة النجاة) no. 21 (bagian 2/2): Darah Haid.
 Bab II · Thaharah · pembahasan 18. Hanya teks matan: Arab & terjemah.
 
 أَقَلُّ الطُّهْرِ بَيْنَ الْحَيْضَتَيْنِ خَمْسَةَ عَشَرَ يَوْمًا، وَغَالِبُهُ أَرْبَعَةٌ وَعِشْرُونَ يَوْمًا أَوْ ثَلَاثَةٌ وَعِشْرُونَ يَوْمًا، وَلَا حَدَّ لِأَكْثَرِهِ
+أَقَلُّ النِّفَاسِ مَجَّةٌ، وَغَالِبُهُ أَرْبَعُونَ يَوْمًا، وَأَكْثَرُهُ سِتُّونَ يَوْمًا
 
 Masa suci antara dua haid paling cepat adalah 15 hari, namun pada umumnya 24 atau 23 hari, dan tidak ada batasan masa paling lamanya.
+Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
@@ -4804,99 +4718,6 @@ darah haid, masa haid, lama haid, fiqih wanita, الحيض, thaharah, safinatun 
 
 PENGATURAN UPLOAD:
 • Thumbnail        → caption/safinah/safinah-21-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
-• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
-• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
-• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
-• Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
-```
-
-## Video safinah-21-3: Darah Haid (bagian 3/3)
-
-### Instagram
-```
-Haid: paling sedikit, umumnya, paling lama 📖
-
-📖 Safinatun Najah no. 21 (bagian 3/3): Darah Haid
-
-أَقَلُّ النِّفَاسِ مَجَّةٌ، وَغَالِبُهُ أَرْبَعُونَ يَوْمًا، وَأَكْثَرُهُ سِتُّونَ يَوْمًا
-
-Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
-
-Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#haid #fikihwanita #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### Facebook
-```
-Haid: paling sedikit, umumnya, paling lama 📖
-
-📖 Safinatun Najah no. 21 (bagian 3/3): Darah Haid
-
-Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
-
-Bagikan, semoga jadi amal jariyah 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#haid #fikihwanita #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### TikTok
-```
-Haid: paling sedikit, umumnya, paling lama 📖
-📖 Safinatun Najah no. 21 (bagian 3/3): Darah Haid
-
-Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
-
-Simpan & bagikan 🤍
-
-#haid #fikihwanita #safinatunnajah #kitabkuning #fyp
-```
-
-### Threads (maks. 500 huruf, 1 tagar; 197 huruf)
-```
-Haid: paling sedikit, umumnya, paling lama 📖
-
-Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
-
-📖 Safinatun Najah no. 21 (bagian 3/3): Darah Haid
-
-#haid
-```
-
-### YouTube Shorts
-```
-JUDUL:
-Darah Haid (bagian 3/3) | Safinatun Najah no. 21 | Teks Arab & Terjemah #Shorts
-
-DESKRIPSI:
-Haid: paling sedikit, umumnya, paling lama 📖
-
-Matan Safinatun Najah (سفينة النجاة) no. 21 (bagian 3/3): Darah Haid.
-Bab II · Thaharah · pembahasan 18. Hanya teks matan: Arab & terjemah.
-
-أَقَلُّ النِّفَاسِ مَجَّةٌ، وَغَالِبُهُ أَرْبَعُونَ يَوْمًا، وَأَكْثَرُهُ سِتُّونَ يَوْمًا
-
-Masa nifas paling cepat adalah sekejap, pada umumnya 40 hari, dan paling lama adalah 60 hari.
-
-📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
-🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
-🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
-
-Simpan & bagikan ke orang yang kamu sayang 🤍
-Ikuti channel ini untuk pembahasan berikutnya.
-
-#SafinatunNajah #FiqihSyafii #KitabKuning #haid
-
-TAG:
-darah haid, masa haid, lama haid, fiqih wanita, الحيض, thaharah, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
-
-PENGATURAN UPLOAD:
-• Thumbnail        → caption/safinah/safinah-21-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
 • Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
@@ -6058,19 +5879,21 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-25-1: Tata Cara Niat (bagian 1/4)
+## Video safinah-25-1: Tata Cara Niat (bagian 1/3)
 
 ### Instagram
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-📖 Safinatun Najah no. 25 (bagian 1/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 1/3): Tata Cara Niat
 
 النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
 1. إِنْ كَانَتِ الصَّلَاةُ فَرْضًا وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ، وَالْفَرْضِيَّةِ
+2. وَإِنْ كَانَتْ نَافِلَةً مُؤَقَّتَةً كَرَاتِبَةٍ، أَوْ ذَاتَ سَبَبٍ، وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ
 
 Niat itu ada tiga derajat, yaitu:
 1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -6083,10 +5906,11 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-📖 Safinatun Najah no. 25 (bagian 1/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 1/3): Tata Cara Niat
 
 Niat itu ada tiga derajat, yaitu:
 1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -6098,24 +5922,26 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
-📖 Safinatun Najah no. 25 (bagian 1/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 1/3): Tata Cara Niat
 
 Niat itu ada tiga derajat, yaitu:
 1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
 
 Simpan & bagikan 🤍
 
 #niatshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
-### Threads (maks. 500 huruf, 1 tagar; 268 huruf)
+### Threads (maks. 500 huruf, 1 tagar; 459 huruf)
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
 Niat itu ada tiga derajat, yaitu:
 1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
 
-📖 Safinatun Najah no. 25 (bagian 1/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 1/3): Tata Cara Niat
 
 #niatshalat
 ```
@@ -6123,19 +5949,21 @@ Niat itu ada tiga derajat, yaitu:
 ### YouTube Shorts
 ```
 JUDUL:
-Tata Cara Niat (bagian 1/4) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
+Tata Cara Niat (bagian 1/3) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 1/4): Tata Cara Niat.
+Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 1/3): Tata Cara Niat.
 Bab III · Shalat · pembahasan 4. Hanya teks matan: Arab & terjemah.
 
 النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
 1. إِنْ كَانَتِ الصَّلَاةُ فَرْضًا وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ، وَالْفَرْضِيَّةِ
+2. وَإِنْ كَانَتْ نَافِلَةً مُؤَقَّتَةً كَرَاتِبَةٍ، أَوْ ذَاتَ سَبَبٍ، وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ
 
 Niat itu ada tiga derajat, yaitu:
 1. Jika sholat yang dikerjakan adalah shalat fardhu, maka diwajibkan untuk memaksudkan fi’il, ta’yin dan fardhiyah.
+2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
@@ -6158,19 +5986,19 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-25-2: Tata Cara Niat (bagian 2/4)
+## Video safinah-25-2: Tata Cara Niat (bagian 2/3)
 
 ### Instagram
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-📖 Safinatun Najah no. 25 (bagian 2/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 2/3): Tata Cara Niat
 
 النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
-2. وَإِنْ كَانَتْ نَافِلَةً مُؤَقَّتَةً كَرَاتِبَةٍ، أَوْ ذَاتَ سَبَبٍ، وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ
+3. وَإِنْ كَانَتْ نَافِلَةً مُطْلَقَةً وَجَبَ قَصْدُ الْفِعْلِ فَقَطْ
 
 Niat itu ada tiga derajat, yaitu:
-2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -6183,10 +6011,10 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-📖 Safinatun Najah no. 25 (bagian 2/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 2/3): Tata Cara Niat
 
 Niat itu ada tiga derajat, yaitu:
-2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -6198,24 +6026,24 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
-📖 Safinatun Najah no. 25 (bagian 2/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 2/3): Tata Cara Niat
 
 Niat itu ada tiga derajat, yaitu:
-2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
 
 Simpan & bagikan 🤍
 
 #niatshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
-### Threads (maks. 500 huruf, 1 tagar; 343 huruf)
+### Threads (maks. 500 huruf, 1 tagar; 268 huruf)
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
 Niat itu ada tiga derajat, yaitu:
-2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
 
-📖 Safinatun Najah no. 25 (bagian 2/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 2/3): Tata Cara Niat
 
 #niatshalat
 ```
@@ -6223,19 +6051,19 @@ Niat itu ada tiga derajat, yaitu:
 ### YouTube Shorts
 ```
 JUDUL:
-Tata Cara Niat (bagian 2/4) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
+Tata Cara Niat (bagian 2/3) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 2/4): Tata Cara Niat.
+Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 2/3): Tata Cara Niat.
 Bab III · Shalat · pembahasan 4. Hanya teks matan: Arab & terjemah.
 
 النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
-2. وَإِنْ كَانَتْ نَافِلَةً مُؤَقَّتَةً كَرَاتِبَةٍ، أَوْ ذَاتَ سَبَبٍ، وَجَبَ قَصْدُ الْفِعْلِ، وَالتَّعْيِينِ
+3. وَإِنْ كَانَتْ نَافِلَةً مُطْلَقَةً وَجَبَ قَصْدُ الْفِعْلِ فَقَطْ
 
 Niat itu ada tiga derajat, yaitu:
-2. Jika sholat yang dikerjakan adalah shalat sunnah yang memiliki waktu tertentu, seperti shalat sunnah rawatib, atau sebab tertentu, maka diwajibkan untuk memaksudkan fi’il dan ta’yin saja.
+3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
@@ -6258,19 +6086,17 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-25-3: Tata Cara Niat (bagian 3/4)
+## Video safinah-25-3: Tata Cara Niat (bagian 3/3)
 
 ### Instagram
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-📖 Safinatun Najah no. 25 (bagian 3/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 3/3): Tata Cara Niat
 
-النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
-3. وَإِنْ كَانَتْ نَافِلَةً مُطْلَقَةً وَجَبَ قَصْدُ الْفِعْلِ فَقَطْ
+الْفِعْلُ: أُصَلِّي، وَالتَّعْيِينُ: ظُهْرًا أَوْ عَصْرًا، وَالْفَرْضِيَّةُ: فَرْضًا
 
-Niat itu ada tiga derajat, yaitu:
-3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -6283,10 +6109,9 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-📖 Safinatun Najah no. 25 (bagian 3/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 3/3): Tata Cara Niat
 
-Niat itu ada tiga derajat, yaitu:
-3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -6298,24 +6123,22 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
-📖 Safinatun Najah no. 25 (bagian 3/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 3/3): Tata Cara Niat
 
-Niat itu ada tiga derajat, yaitu:
-3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
 
 Simpan & bagikan 🤍
 
 #niatshalat #shalat #safinatunnajah #kitabkuning #fyp
 ```
 
-### Threads (maks. 500 huruf, 1 tagar; 268 huruf)
+### Threads (maks. 500 huruf, 1 tagar; 312 huruf)
 ```
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-Niat itu ada tiga derajat, yaitu:
-3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
 
-📖 Safinatun Najah no. 25 (bagian 3/4): Tata Cara Niat
+📖 Safinatun Najah no. 25 (bagian 3/3): Tata Cara Niat
 
 #niatshalat
 ```
@@ -6323,19 +6146,17 @@ Niat itu ada tiga derajat, yaitu:
 ### YouTube Shorts
 ```
 JUDUL:
-Tata Cara Niat (bagian 3/4) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
+Tata Cara Niat (bagian 3/3) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Niat shalat ada tiga derajat. Ini teks matannya 🤍
 
-Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 3/4): Tata Cara Niat.
+Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 3/3): Tata Cara Niat.
 Bab III · Shalat · pembahasan 4. Hanya teks matan: Arab & terjemah.
 
-النِّيَّةُ ثَلَاثُ دَرَجَاتٍ:
-3. وَإِنْ كَانَتْ نَافِلَةً مُطْلَقَةً وَجَبَ قَصْدُ الْفِعْلِ فَقَطْ
+الْفِعْلُ: أُصَلِّي، وَالتَّعْيِينُ: ظُهْرًا أَوْ عَصْرًا، وَالْفَرْضِيَّةُ: فَرْضًا
 
-Niat itu ada tiga derajat, yaitu:
-3. Jika sholat yang dikerjakan adalah shalat sunnah (muthlaq: tanpa sebab), maka diwajibkan memaksudkan fi’il saja.
+Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
@@ -6351,99 +6172,6 @@ niat shalat, tata cara niat, fiqih shalat, النية في الصلاة, shalat,
 
 PENGATURAN UPLOAD:
 • Thumbnail        → caption/safinah/safinah-25-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
-• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
-• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
-• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
-• Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
-```
-
-## Video safinah-25-4: Tata Cara Niat (bagian 4/4)
-
-### Instagram
-```
-Niat shalat ada tiga derajat. Ini teks matannya 🤍
-
-📖 Safinatun Najah no. 25 (bagian 4/4): Tata Cara Niat
-
-الْفِعْلُ: أُصَلِّي، وَالتَّعْيِينُ: ظُهْرًا أَوْ عَصْرًا، وَالْفَرْضِيَّةُ: فَرْضًا
-
-Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
-
-Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### Facebook
-```
-Niat shalat ada tiga derajat. Ini teks matannya 🤍
-
-📖 Safinatun Najah no. 25 (bagian 4/4): Tata Cara Niat
-
-Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
-
-Bagikan, semoga jadi amal jariyah 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#niatshalat #shalat #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### TikTok
-```
-Niat shalat ada tiga derajat. Ini teks matannya 🤍
-📖 Safinatun Najah no. 25 (bagian 4/4): Tata Cara Niat
-
-Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
-
-Simpan & bagikan 🤍
-
-#niatshalat #shalat #safinatunnajah #kitabkuning #fyp
-```
-
-### Threads (maks. 500 huruf, 1 tagar; 312 huruf)
-```
-Niat shalat ada tiga derajat. Ini teks matannya 🤍
-
-Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
-
-📖 Safinatun Najah no. 25 (bagian 4/4): Tata Cara Niat
-
-#niatshalat
-```
-
-### YouTube Shorts
-```
-JUDUL:
-Tata Cara Niat (bagian 4/4) | Safinatun Najah no. 25 | Teks Arab & Terjemah #Shorts
-
-DESKRIPSI:
-Niat shalat ada tiga derajat. Ini teks matannya 🤍
-
-Matan Safinatun Najah (سفينة النجاة) no. 25 (bagian 4/4): Tata Cara Niat.
-Bab III · Shalat · pembahasan 4. Hanya teks matan: Arab & terjemah.
-
-الْفِعْلُ: أُصَلِّي، وَالتَّعْيِينُ: ظُهْرًا أَوْ عَصْرًا، وَالْفَرْضِيَّةُ: فَرْضًا
-
-Maksud dari fi’il adalah lafal “ushalli” (aku niat shalat), ta’yin adalah seperti “zhuhran” (dzuhur) atau “ashran” (ashar). Adapun yang dimaksud dengan fardhiyah adalah lafal “fardhan” (wajib).
-
-📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
-🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
-🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
-
-Simpan & bagikan ke orang yang kamu sayang 🤍
-Ikuti channel ini untuk pembahasan berikutnya.
-
-#SafinatunNajah #FiqihSyafii #KitabKuning #niatshalat
-
-TAG:
-niat shalat, tata cara niat, fiqih shalat, النية في الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
-
-PENGATURAN UPLOAD:
-• Thumbnail        → caption/safinah/safinah-25-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
 • Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
@@ -9152,13 +8880,13 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-34-1: Waktu-waktu Shalat Wajib (bagian 1/5)
+## Video safinah-34-1: Waktu-waktu Shalat Wajib (bagian 1/4)
 
 ### Instagram
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
-📖 Safinatun Najah no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 1/4): Waktu-waktu Shalat Wajib
 
 أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
 1. أَوَّلُ وَقْتِ الظُّهْرِ: زَوَالُ الشَّمْسِ، وَآخِرُهُ: مَصِيرُ ظِلِّ الشَّيْءِ مِثْلَهُ، غَيْرَ ظِلِّ الِاسْتِوَاءِ
@@ -9177,7 +8905,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
-📖 Safinatun Najah no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 1/4): Waktu-waktu Shalat Wajib
 
 Waktu-waktu shalat wajib ada lima:
 1. Waktu shalat Dzuhur: dimulai dari tergelincirnya matahari (dari tengah-tengah langit ke arah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.
@@ -9192,7 +8920,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Waktu-waktu shalat wajib ada lima 📖
-📖 Safinatun Najah no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 1/4): Waktu-waktu Shalat Wajib
 
 Waktu-waktu shalat wajib ada lima:
 1. Waktu shalat Dzuhur: dimulai dari tergelincirnya matahari (dari tengah-tengah langit ke arah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.
@@ -9209,7 +8937,7 @@ Waktu-waktu shalat wajib ada lima 📖
 Waktu-waktu shalat wajib ada lima:
 1. Waktu shalat Dzuhur: dimulai dari tergelincirnya matahari (dari tengah-tengah langit ke arah barat) dan berakhir ketika panjang bayangan suatu benda sama dengan panjang benda tersebut.
 
-📖 Safinatun Najah no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 1/4): Waktu-waktu Shalat Wajib
 
 #waktushalat
 ```
@@ -9217,12 +8945,12 @@ Waktu-waktu shalat wajib ada lima:
 ### YouTube Shorts
 ```
 JUDUL:
-Waktu-waktu Shalat Wajib (bagian 1/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
+Waktu-waktu Shalat Wajib (bagian 1/4) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Waktu-waktu shalat wajib ada lima 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 1/5): Waktu-waktu Shalat Wajib.
+Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 1/4): Waktu-waktu Shalat Wajib.
 Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
 
 أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
@@ -9252,19 +8980,21 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-34-2: Waktu-waktu Shalat Wajib (bagian 2/5)
+## Video safinah-34-2: Waktu-waktu Shalat Wajib (bagian 2/4)
 
 ### Instagram
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
-📖 Safinatun Najah no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 2/4): Waktu-waktu Shalat Wajib
 
 أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
 2. وَأَوَّلُ وَقْتِ الْعَصْرِ: إِذَا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلَهُ وَزَادَ قَلِيلًا، وَآخِرُهُ: عِنْدَ غُرُوبِ الشَّمْسِ
+3. وَأَوَّلُ وَقْتِ الْمَغْرِبِ: غُرُوبُ الشَّمْسِ، وَآخِرُهُ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ
 
 Waktu-waktu shalat wajib ada lima:
 2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -9277,10 +9007,11 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
-📖 Safinatun Najah no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 2/4): Waktu-waktu Shalat Wajib
 
 Waktu-waktu shalat wajib ada lima:
 2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -9292,24 +9023,26 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Waktu-waktu shalat wajib ada lima 📖
-📖 Safinatun Najah no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 2/4): Waktu-waktu Shalat Wajib
 
 Waktu-waktu shalat wajib ada lima:
 2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
 
 Simpan & bagikan 🤍
 
 #waktushalat #shalatwajib #safinatunnajah #kitabkuning #fyp
 ```
 
-### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
+### Threads (maks. 500 huruf, 1 tagar; 427 huruf)
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
 Waktu-waktu shalat wajib ada lima:
 2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
 
-📖 Safinatun Najah no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 2/4): Waktu-waktu Shalat Wajib
 
 #waktushalat
 ```
@@ -9317,19 +9050,21 @@ Waktu-waktu shalat wajib ada lima:
 ### YouTube Shorts
 ```
 JUDUL:
-Waktu-waktu Shalat Wajib (bagian 2/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
+Waktu-waktu Shalat Wajib (bagian 2/4) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Waktu-waktu shalat wajib ada lima 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 2/5): Waktu-waktu Shalat Wajib.
+Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 2/4): Waktu-waktu Shalat Wajib.
 Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
 
 أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
 2. وَأَوَّلُ وَقْتِ الْعَصْرِ: إِذَا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلَهُ وَزَادَ قَلِيلًا، وَآخِرُهُ: عِنْدَ غُرُوبِ الشَّمْسِ
+3. وَأَوَّلُ وَقْتِ الْمَغْرِبِ: غُرُوبُ الشَّمْسِ، وَآخِرُهُ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ
 
 Waktu-waktu shalat wajib ada lima:
 2. Waktu shalat Ashar: dimulai ketika panjang bayangan suatu benda sedikit lebih besar dari panjang benda tersebut dan berakhir ketika matahari terbenam.
+3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
@@ -9352,19 +9087,21 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-34-3: Waktu-waktu Shalat Wajib (bagian 3/5)
+## Video safinah-34-3: Waktu-waktu Shalat Wajib (bagian 3/4)
 
 ### Instagram
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
-📖 Safinatun Najah no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 3/4): Waktu-waktu Shalat Wajib
 
 أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
-3. وَأَوَّلُ وَقْتِ الْمَغْرِبِ: غُرُوبُ الشَّمْسِ، وَآخِرُهُ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ
+4. وَأَوَّلُ وَقْتِ الْعِشَاءِ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ، وَآخِرُهُ: طُلُوعُ الْفَجْرِ الصَّادِقِ
+5. وَأَوَّلُ وَقْتِ الصُّبْحِ: طُلُوعُ الْفَجْرِ الصَّادِقِ، وَآخِرُهُ: طُلُوعُ الشَّمْسِ
 
 Waktu-waktu shalat wajib ada lima:
-3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -9377,10 +9114,11 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
-📖 Safinatun Najah no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 3/4): Waktu-waktu Shalat Wajib
 
 Waktu-waktu shalat wajib ada lima:
-3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -9392,24 +9130,26 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Waktu-waktu shalat wajib ada lima 📖
-📖 Safinatun Najah no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 3/4): Waktu-waktu Shalat Wajib
 
 Waktu-waktu shalat wajib ada lima:
-3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
 
 Simpan & bagikan 🤍
 
 #waktushalat #shalatwajib #safinatunnajah #kitabkuning #fyp
 ```
 
-### Threads (maks. 500 huruf, 1 tagar; 273 huruf)
+### Threads (maks. 500 huruf, 1 tagar; 349 huruf)
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
 Waktu-waktu shalat wajib ada lima:
-3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
 
-📖 Safinatun Najah no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib
+📖 Safinatun Najah no. 34 (bagian 3/4): Waktu-waktu Shalat Wajib
 
 #waktushalat
 ```
@@ -9417,19 +9157,21 @@ Waktu-waktu shalat wajib ada lima:
 ### YouTube Shorts
 ```
 JUDUL:
-Waktu-waktu Shalat Wajib (bagian 3/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
+Waktu-waktu Shalat Wajib (bagian 3/4) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Waktu-waktu shalat wajib ada lima 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 3/5): Waktu-waktu Shalat Wajib.
+Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 3/4): Waktu-waktu Shalat Wajib.
 Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
 
 أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
-3. وَأَوَّلُ وَقْتِ الْمَغْرِبِ: غُرُوبُ الشَّمْسِ، وَآخِرُهُ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ
+4. وَأَوَّلُ وَقْتِ الْعِشَاءِ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ، وَآخِرُهُ: طُلُوعُ الْفَجْرِ الصَّادِقِ
+5. وَأَوَّلُ وَقْتِ الصُّبْحِ: طُلُوعُ الْفَجْرِ الصَّادِقِ، وَآخِرُهُ: طُلُوعُ الشَّمْسِ
 
 Waktu-waktu shalat wajib ada lima:
-3. Waktu shalat Maghrib: dimulai ketika matahari terbenam dan berakhir dengan hilangnya mega (sinar matahari senja) merah.
+4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
+5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
@@ -9452,120 +9194,13 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-34-4: Waktu-waktu Shalat Wajib (bagian 4/5)
+## Video safinah-34-4: Warna Mega (Syafaq) (bagian 4/4)
 
 ### Instagram
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
-📖 Safinatun Najah no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib
-
-أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
-4. وَأَوَّلُ وَقْتِ الْعِشَاءِ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ، وَآخِرُهُ: طُلُوعُ الْفَجْرِ الصَّادِقِ
-5. وَأَوَّلُ وَقْتِ الصُّبْحِ: طُلُوعُ الْفَجْرِ الصَّادِقِ، وَآخِرُهُ: طُلُوعُ الشَّمْسِ
-
-Waktu-waktu shalat wajib ada lima:
-4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
-5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
-
-Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### Facebook
-```
-Waktu-waktu shalat wajib ada lima 📖
-
-📖 Safinatun Najah no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib
-
-Waktu-waktu shalat wajib ada lima:
-4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
-5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
-
-Bagikan, semoga jadi amal jariyah 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#waktushalat #shalatwajib #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### TikTok
-```
-Waktu-waktu shalat wajib ada lima 📖
-📖 Safinatun Najah no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib
-
-Waktu-waktu shalat wajib ada lima:
-4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
-5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
-
-Simpan & bagikan 🤍
-
-#waktushalat #shalatwajib #safinatunnajah #kitabkuning #fyp
-```
-
-### Threads (maks. 500 huruf, 1 tagar; 349 huruf)
-```
-Waktu-waktu shalat wajib ada lima 📖
-
-Waktu-waktu shalat wajib ada lima:
-4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
-5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
-
-📖 Safinatun Najah no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib
-
-#waktushalat
-```
-
-### YouTube Shorts
-```
-JUDUL:
-Waktu-waktu Shalat Wajib (bagian 4/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
-
-DESKRIPSI:
-Waktu-waktu shalat wajib ada lima 📖
-
-Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 4/5): Waktu-waktu Shalat Wajib.
-Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
-
-أَوْقَاتُ الصَّلَاةِ خَمْسَةٌ:
-4. وَأَوَّلُ وَقْتِ الْعِشَاءِ: غُرُوبُ الشَّفَقِ الْأَحْمَرِ، وَآخِرُهُ: طُلُوعُ الْفَجْرِ الصَّادِقِ
-5. وَأَوَّلُ وَقْتِ الصُّبْحِ: طُلُوعُ الْفَجْرِ الصَّادِقِ، وَآخِرُهُ: طُلُوعُ الشَّمْسِ
-
-Waktu-waktu shalat wajib ada lima:
-4. Waktu shalat Isya: dimulai dengan hilangnya mega merah, berakhir dengan terbitnya fajar shadiq.
-5. Waktu shalat Shubuh: dimulai dari terbitnya fajar shadiq dan berakhir dengan terbitnya matahari.
-
-📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
-🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
-🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
-
-Simpan & bagikan ke orang yang kamu sayang 🤍
-Ikuti channel ini untuk pembahasan berikutnya.
-
-#SafinatunNajah #FiqihSyafii #KitabKuning #waktushalat
-
-TAG:
-waktu shalat, waktu shalat wajib, fiqih shalat, أوقات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
-
-PENGATURAN UPLOAD:
-• Thumbnail        → caption/safinah/safinah-34-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
-• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
-• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
-• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
-• Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
-```
-
-## Video safinah-34-5: Warna Mega (Syafaq) (bagian 5/5)
-
-### Instagram
-```
-Waktu-waktu shalat wajib ada lima 📖
-
-📖 Safinatun Najah no. 34 (bagian 5/5): Warna Mega (Syafaq)
+📖 Safinatun Najah no. 34 (bagian 4/4): Warna Mega (Syafaq)
 
 الْأَشْفَاقُ ثَلَاثَةٌ:
 أَحْمَرُ، وَأَصْفَرُ، وَأَبْيَضُ. الْأَحْمَرُ: مَغْرِبٌ، وَالْأَصْفَرُ وَالْأَبْيَضُ: عِشَاءٌ. وَيُنْدَبُ تَأْخِيرُ صَلَاةِ الْعِشَاءِ إِلَى أَنْ يَغِيبَ الشَّفَقُ الْأَصْفَرُ وَالْأَبْيَضُ
@@ -9584,7 +9219,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Waktu-waktu shalat wajib ada lima 📖
 
-📖 Safinatun Najah no. 34 (bagian 5/5): Warna Mega (Syafaq)
+📖 Safinatun Najah no. 34 (bagian 4/4): Warna Mega (Syafaq)
 
 Warna sinar matahari senja (mega) ada tiga, yaitu:
 Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih.
@@ -9599,7 +9234,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Waktu-waktu shalat wajib ada lima 📖
-📖 Safinatun Najah no. 34 (bagian 5/5): Warna Mega (Syafaq)
+📖 Safinatun Najah no. 34 (bagian 4/4): Warna Mega (Syafaq)
 
 Warna sinar matahari senja (mega) ada tiga, yaitu:
 Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih.
@@ -9616,7 +9251,7 @@ Waktu-waktu shalat wajib ada lima 📖
 Warna sinar matahari senja (mega) ada tiga, yaitu:
 Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega kuning dan putih muncul di waktu Isya. Disunnahkan untuk menunda (mengakhirkan) shalat Isya sampai hilangnya sinar kuning dan putih.
 
-📖 Safinatun Najah no. 34 (bagian 5/5): Warna Mega (Syafaq)
+📖 Safinatun Najah no. 34 (bagian 4/4): Warna Mega (Syafaq)
 
 #waktushalat
 ```
@@ -9624,12 +9259,12 @@ Mega merah, kuning dan putih. Mega merah muncul ketika maghrib, sedangkan mega k
 ### YouTube Shorts
 ```
 JUDUL:
-Warna Mega (Syafaq) (bagian 5/5) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
+Warna Mega (Syafaq) (bagian 4/4) | Safinatun Najah no. 34 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Waktu-waktu shalat wajib ada lima 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 5/5): Warna Mega (Syafaq).
+Matan Safinatun Najah (سفينة النجاة) no. 34 (bagian 4/4): Warna Mega (Syafaq).
 Bab III · Shalat · pembahasan 13. Hanya teks matan: Arab & terjemah.
 
 الْأَشْفَاقُ ثَلَاثَةٌ:
@@ -9651,7 +9286,7 @@ TAG:
 waktu shalat, waktu shalat wajib, fiqih shalat, أوقات الصلاة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
 
 PENGATURAN UPLOAD:
-• Thumbnail        → caption/safinah/safinah-34-5-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Thumbnail        → caption/safinah/safinah-34-4-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
 • Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
@@ -12709,21 +12344,25 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-47-1: Syarat Sah Shalat Jum’at (bagian 1/3)
+## Video safinah-47-1: Syarat Sah Shalat Jum’at (bagian 1/2)
 
 ### Instagram
 ```
 Syarat sah shalat Jum'at ada enam 📖
 
-📖 Safinatun Najah no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at
+📖 Safinatun Najah no. 47 (bagian 1/2): Syarat Sah Shalat Jum’at
 
 شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
 1. أَنْ تَكُونَ كُلُّهَا فِي وَقْتِ الظُّهْرِ
 2. وَأَنْ تُقَامَ فِي خِطَّةِ الْبَلَدِ
+3. وَأَنْ تُصَلَّى جَمَاعَةً
+4. وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ
 
 Syarat sah shalat Jum’at ada enam, yaitu:
 1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
 2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
 
 Simpan video ini & bagikan ke orang yang kamu sayang 🤍
 
@@ -12736,11 +12375,13 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Syarat sah shalat Jum'at ada enam 📖
 
-📖 Safinatun Najah no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at
+📖 Safinatun Najah no. 47 (bagian 1/2): Syarat Sah Shalat Jum’at
 
 Syarat sah shalat Jum’at ada enam, yaitu:
 1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
 2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
 
 Bagikan, semoga jadi amal jariyah 🤍
 
@@ -12752,26 +12393,30 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Syarat sah shalat Jum'at ada enam 📖
-📖 Safinatun Najah no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at
+📖 Safinatun Najah no. 47 (bagian 1/2): Syarat Sah Shalat Jum’at
 
 Syarat sah shalat Jum’at ada enam, yaitu:
 1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
 2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
 
 Simpan & bagikan 🤍
 
 #shalatjumat #jumat #safinatunnajah #kitabkuning #fyp
 ```
 
-### Threads (maks. 500 huruf, 1 tagar; 280 huruf)
+### Threads (maks. 500 huruf, 1 tagar; 427 huruf)
 ```
 Syarat sah shalat Jum'at ada enam 📖
 
 Syarat sah shalat Jum’at ada enam, yaitu:
 1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
 2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
 
-📖 Safinatun Najah no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at
+📖 Safinatun Najah no. 47 (bagian 1/2): Syarat Sah Shalat Jum’at
 
 #shalatjumat
 ```
@@ -12779,21 +12424,25 @@ Syarat sah shalat Jum’at ada enam, yaitu:
 ### YouTube Shorts
 ```
 JUDUL:
-Syarat Sah Shalat Jum’at (bagian 1/3) | Safinatun Najah no. 47 | Teks Arab & Terjemah #Shorts
+Syarat Sah Shalat Jum’at (bagian 1/2) | Safinatun Najah no. 47 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Syarat sah shalat Jum'at ada enam 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 47 (bagian 1/3): Syarat Sah Shalat Jum’at.
+Matan Safinatun Najah (سفينة النجاة) no. 47 (bagian 1/2): Syarat Sah Shalat Jum’at.
 Bab III · Shalat · pembahasan 26. Hanya teks matan: Arab & terjemah.
 
 شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
 1. أَنْ تَكُونَ كُلُّهَا فِي وَقْتِ الظُّهْرِ
 2. وَأَنْ تُقَامَ فِي خِطَّةِ الْبَلَدِ
+3. وَأَنْ تُصَلَّى جَمَاعَةً
+4. وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ
 
 Syarat sah shalat Jum’at ada enam, yaitu:
 1. Khutbah dan shalat Jum’at dilaksanakan setelah masuk waktu Dzuhur.
 2. Shalat Jum’at dilaksanakan dalam batasan wilayah.
+3. Dilaksanakan secara berjamaah.
+4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
 
 📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
 🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
@@ -12816,120 +12465,13 @@ PENGATURAN UPLOAD:
 • Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
 ```
 
-## Video safinah-47-2: Syarat Sah Shalat Jum’at (bagian 2/3)
+## Video safinah-47-2: Syarat Sah Shalat Jum’at (bagian 2/2)
 
 ### Instagram
 ```
 Syarat sah shalat Jum'at ada enam 📖
 
-📖 Safinatun Najah no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at
-
-شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
-3. وَأَنْ تُصَلَّى جَمَاعَةً
-4. وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ
-
-Syarat sah shalat Jum’at ada enam, yaitu:
-3. Dilaksanakan secara berjamaah.
-4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
-
-Simpan video ini & bagikan ke orang yang kamu sayang 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#shalatjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### Facebook
-```
-Syarat sah shalat Jum'at ada enam 📖
-
-📖 Safinatun Najah no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at
-
-Syarat sah shalat Jum’at ada enam, yaitu:
-3. Dilaksanakan secara berjamaah.
-4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
-
-Bagikan, semoga jadi amal jariyah 🤍
-
-Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin)
-
-#shalatjumat #jumat #safinatunnajah #fiqihsyafii #santrilangit
-```
-
-### TikTok
-```
-Syarat sah shalat Jum'at ada enam 📖
-📖 Safinatun Najah no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at
-
-Syarat sah shalat Jum’at ada enam, yaitu:
-3. Dilaksanakan secara berjamaah.
-4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
-
-Simpan & bagikan 🤍
-
-#shalatjumat #jumat #safinatunnajah #kitabkuning #fyp
-```
-
-### Threads (maks. 500 huruf, 1 tagar; 304 huruf)
-```
-Syarat sah shalat Jum'at ada enam 📖
-
-Syarat sah shalat Jum’at ada enam, yaitu:
-3. Dilaksanakan secara berjamaah.
-4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
-
-📖 Safinatun Najah no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at
-
-#shalatjumat
-```
-
-### YouTube Shorts
-```
-JUDUL:
-Syarat Sah Shalat Jum’at (bagian 2/3) | Safinatun Najah no. 47 | Teks Arab & Terjemah #Shorts
-
-DESKRIPSI:
-Syarat sah shalat Jum'at ada enam 📖
-
-Matan Safinatun Najah (سفينة النجاة) no. 47 (bagian 2/3): Syarat Sah Shalat Jum’at.
-Bab III · Shalat · pembahasan 26. Hanya teks matan: Arab & terjemah.
-
-شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
-3. وَأَنْ تُصَلَّى جَمَاعَةً
-4. وَأَنْ يَكُونُوا أَرْبَعِينَ أَحْرَارًا، ذُكُورًا، بَالِغِينَ، مُسْتَوْطِنِينَ
-
-Syarat sah shalat Jum’at ada enam, yaitu:
-3. Dilaksanakan secara berjamaah.
-4. Jamaah Jum’at minimal berjumlah empat puluh (40) laki-laki merdeka, baligh dan penduduk asli daerah tersebut.
-
-📜 Kitab: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami
-🇮🇩 Terjemah: Abu Razin Al Batawi (Maktabah Ar Razin, 2011)
-🎙️ Suara narasi & bacaan Arab: AI (ElevenLabs)
-
-Simpan & bagikan ke orang yang kamu sayang 🤍
-Ikuti channel ini untuk pembahasan berikutnya.
-
-#SafinatunNajah #FiqihSyafii #KitabKuning #shalatjumat
-
-TAG:
-syarat sah shalat jumat, shalat jumat, fiqih shalat, شروط الجمعة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
-
-PENGATURAN UPLOAD:
-• Thumbnail        → caption/safinah/safinah-47-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
-• Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
-• Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
-• Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
-• Kategori         → Pendidikan;  Bahasa video → Indonesia
-• Visibilitas      → Jadwalkan, 1 video per hari, urut nomor pembahasan
-```
-
-## Video safinah-47-3: Syarat Sah Shalat Jum’at (bagian 3/3)
-
-### Instagram
-```
-Syarat sah shalat Jum'at ada enam 📖
-
-📖 Safinatun Najah no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at
+📖 Safinatun Najah no. 47 (bagian 2/2): Syarat Sah Shalat Jum’at
 
 شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
 5. وَأَنْ لَا تَسْبِقَهَا وَلَا تُقَارِنَهَا جُمُعَةٌ فِي تِلْكَ الْبَلَدِ
@@ -12950,7 +12492,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ```
 Syarat sah shalat Jum'at ada enam 📖
 
-📖 Safinatun Najah no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at
+📖 Safinatun Najah no. 47 (bagian 2/2): Syarat Sah Shalat Jum’at
 
 Syarat sah shalat Jum’at ada enam, yaitu:
 5. Tidak ada jamaah Jum’at lain yang mendahului dan menandingi pada satu wilayah yang sama.
@@ -12966,7 +12508,7 @@ Sumber: Safinatun Najah, Syekh Salim bin Sumair al-Hadhrami. Terjemah: Abu Razin
 ### TikTok
 ```
 Syarat sah shalat Jum'at ada enam 📖
-📖 Safinatun Najah no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at
+📖 Safinatun Najah no. 47 (bagian 2/2): Syarat Sah Shalat Jum’at
 
 Syarat sah shalat Jum’at ada enam, yaitu:
 5. Tidak ada jamaah Jum’at lain yang mendahului dan menandingi pada satu wilayah yang sama.
@@ -12985,7 +12527,7 @@ Syarat sah shalat Jum’at ada enam, yaitu:
 5. Tidak ada jamaah Jum’at lain yang mendahului dan menandingi pada satu wilayah yang sama.
 6. Shalat Jum’at dilaksanakan setelah dua khutbah Jum’at.
 
-📖 Safinatun Najah no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at
+📖 Safinatun Najah no. 47 (bagian 2/2): Syarat Sah Shalat Jum’at
 
 #shalatjumat
 ```
@@ -12993,12 +12535,12 @@ Syarat sah shalat Jum’at ada enam, yaitu:
 ### YouTube Shorts
 ```
 JUDUL:
-Syarat Sah Shalat Jum’at (bagian 3/3) | Safinatun Najah no. 47 | Teks Arab & Terjemah #Shorts
+Syarat Sah Shalat Jum’at (bagian 2/2) | Safinatun Najah no. 47 | Teks Arab & Terjemah #Shorts
 
 DESKRIPSI:
 Syarat sah shalat Jum'at ada enam 📖
 
-Matan Safinatun Najah (سفينة النجاة) no. 47 (bagian 3/3): Syarat Sah Shalat Jum’at.
+Matan Safinatun Najah (سفينة النجاة) no. 47 (bagian 2/2): Syarat Sah Shalat Jum’at.
 Bab III · Shalat · pembahasan 26. Hanya teks matan: Arab & terjemah.
 
 شُرُوطُ الْجُمُعَةِ سِتَّةٌ:
@@ -13022,7 +12564,7 @@ TAG:
 syarat sah shalat jumat, shalat jumat, fiqih shalat, شروط الجمعة, shalat, safinatun najah, safinah, kitab safinah, matan safinatun najah, سفينة النجاة, terjemah safinatun najah, fiqih syafii, kitab kuning, ngaji kitab, belajar fiqih, santri, kajian islam
 
 PENGATURAN UPLOAD:
-• Thumbnail        → caption/safinah/safinah-47-3-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
+• Thumbnail        → caption/safinah/safinah-47-2-sampul.jpg (Shorts: pilih bingkai/sampul di aplikasi YouTube)
 • Playlist         → "Safinatun Najah" (buat sekali, lalu pakai terus)
 • Audiens          → Tidak, video ini tidak dibuat untuk anak-anak
 • Konten diubah/sintetis → Tidak wajib (suara AI tidak meniru orang nyata); sudah disebut di deskripsi
