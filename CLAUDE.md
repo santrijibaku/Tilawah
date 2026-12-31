@@ -82,6 +82,10 @@ Satu file per video berisi bagian IG, FB, TikTok, Threads, YouTube Shorts:
 
 ## Penjadwalan
 
+Jadwal tayang (file saja): `python3 scripts/buat_jadwal_safinah.py [id_awal] [tanggal_awal]`
+→ `jadwal/JADWAL-SAFINAH.md` + `jadwal/safinah.json` (1 video/hari, urut kitab, caption per platform).
+Buat ulang setiap kali video/caption berubah.
+
 Penayangan (Buffer, dll.) diurus di **sesi lain**. Di sini Buffer hanya boleh dibaca
 (mis. untuk tahu video mana yang tayang besok); jangan membuat/mengubah/menghapus jadwal kecuali diminta.
 
