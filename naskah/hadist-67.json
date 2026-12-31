@@ -1,0 +1,78 @@
+{
+  "nomor": 67,
+  "bab_file": 0,
+  "bab_singkat": "Bab Sabar",
+  "id_dataset": 32,
+  "perawi": "Abu Hurairah radhiyallahu 'anhu",
+  "sumber": "HR. Bukhari",
+  "terjemah_id_perlu_diperiksa": true,
+  "terjemah_id": "Dari Abu Hurairah radhiyallahu 'anhu, bahwa Rasulullah ﷺ bersabda: \"Allah Ta'ala berfirman: Tidak ada balasan di sisi-Ku bagi hamba-Ku yang beriman, apabila Aku mengambil orang yang dicintainya dari penduduk dunia, lalu ia bersabar mengharap pahala, kecuali surga.\" (HR. Bukhari)",
+  "makna": "Orang beriman yang bersabar dan mengharap pahala saat ditinggal orang yang dicintainya, balasannya adalah surga.",
+  "sabda_arab": "مَا لِعَبْدِي الْمُؤْمِنِ عِنْدِي جَزَاءٌ إِذَا قَبَضْتُ صَفِيَّهُ مِنْ أَهْلِ الدُّنْيَا ثُمَّ احْتَسَبَهُ إِلَّا الْجَنَّةُ",
+  "sabda_arti": "\"Tidak ada balasan di sisi-Ku bagi hamba-Ku yang beriman, apabila Aku mengambil orang yang dicintainya dari penduduk dunia, lalu ia bersabar mengharap pahala, kecuali surga.\"",
+  "sabda_penutup": "إِلَّا الْجَنَّةُ",
+  "pelajaran": [
+    "Kehilangan adalah ujian dari Allah",
+    "Sabar dan ikhlas saat ditinggal",
+    "Balasannya surga"
+  ],
+  "kisah": {
+    "ada": false,
+    "catatan": "Hadist qudsi. Allah tidak digambarkan dalam bentuk apa pun. Rasulullah ﷺ hanya cahaya nur. Ilustrasi: orang yang ditinggal, bersabar, dan cahaya surga sebagai label."
+  },
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_v67_sendiri",
+      "latar_per_kalimat": [
+        "iso_v67_sendiri@dekat",
+        "iso_v67_tanya@samping"
+      ],
+      "kalimat": [
+        "Ditinggal orang yang dicintai, lalu *bersabar.*",
+        "Apa *balasannya?*"
+      ],
+      "badge": "HADIST HARI INI"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_majelis_nur@dolly",
+      "kalimat": [
+        "Abu Hurairah meriwayatkan, Rasulullah ﷺ *bersabda:*"
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_v67_sendiri",
+      "latar_per_kalimat": [
+        "iso_v67_sendiri@samping",
+        "iso_v67_sabar@dolly",
+        "iso_v67_surga@geser"
+      ],
+      "kalimat": [
+        "Allah Ta'ala *berfirman:*",
+        "\"Tidak ada balasan di sisi-Ku bagi hamba-Ku yang beriman, apabila Aku mengambil orang yang *dicintainya* di dunia,\"",
+        "\"lalu ia bersabar mengharap pahala, *kecuali surga.*\""
+      ],
+      "badge": "HR. Bukhari",
+      "label_kartu": "HADIST QUDSI",
+      "sisip": 1
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_v67_sabar",
+      "latar_per_kalimat": [
+        "iso_v67_sabar@samping",
+        "iso_v67_sendiri@dolly",
+        "iso_v67_surga@geser"
+      ],
+      "kalimat": [
+        "Kehilangan adalah *ujian* dari Allah.",
+        "Sabar dan *ikhlas* saat ditinggal.",
+        "Balasannya *surga.*"
+      ],
+      "badge": "Riyadus Shalihin No. 32",
+      "label_kartu": "DARI SATU HADIST"
+    }
+  ]
+}

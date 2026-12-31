@@ -1,0 +1,101 @@
+{
+  "nomor": 64,
+  "bab_file": 0,
+  "bab_singkat": "Bab Sabar",
+  "id_dataset": 29,
+  "perawi": "Usamah bin Zaid radhiyallahu 'anhuma",
+  "sumber": "Muttafaq 'alaih",
+  "terjemah_id_perlu_diperiksa": true,
+  "terjemah_id": "Dari Abu Zaid Usamah bin Zaid bin Haritsah, maula Rasulullah ﷺ, kesayangan beliau dan putra kesayangan beliau, radhiyallahu 'anhuma, ia berkata: Putri Nabi ﷺ mengutus seseorang kepada beliau: \"Sesungguhnya putraku menjelang wafat, maka datanglah kepada kami.\" Beliau mengutus kembali, menyampaikan salam, dan bersabda: \"Sesungguhnya milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia beri. Segala sesuatu di sisi-Nya ada ajal yang telah ditentukan. Maka hendaklah ia bersabar dan mengharap pahala.\" Lalu putri beliau mengutus lagi, bersumpah agar beliau benar-benar datang. Maka beliau berangkat bersama Sa'd bin 'Ubadah, Mu'adz bin Jabal, Ubay bin Ka'b, Zaid bin Tsabit, dan beberapa orang lainnya radhiyallahu 'anhum. Anak itu diangkat kepada Rasulullah ﷺ, lalu beliau mendudukkannya di pangkuan beliau, sementara napasnya tersengal-sengal. Maka berlinanglah kedua mata beliau. Sa'd berkata: \"Wahai Rasulullah, apa ini?\" Beliau bersabda: \"Ini adalah rahmat yang Allah Ta'ala jadikan di hati hamba-hamba-Nya.\" Dalam riwayat lain: \"di hati hamba-hamba yang Dia kehendaki. Dan sesungguhnya Allah hanya menyayangi hamba-hamba-Nya yang penyayang.\" (Muttafaq 'alaih)",
+  "makna": "Semua milik Allah dan ada ajalnya, maka bersabar dan mengharap pahala. Air mata karena kasih sayang adalah rahmat, bukan tanda tidak sabar.",
+  "sabda_arab": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+  "sabda_arti": "\"Milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia beri. Segala sesuatu di sisi-Nya ada ajalnya. Hendaklah ia bersabar dan mengharap pahala.\"",
+  "sabda_penutup": "فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+  "pelajaran": [
+    "Semua milik Allah, kembali kepada-Nya",
+    "Air mata kasih sayang adalah rahmat",
+    "Sayangilah sesama, agar disayang Allah"
+  ],
+  "kisah": {
+    "ada": true,
+    "catatan": "Seluruh kisah dari teks hadist. Rasulullah ﷺ hanya cahaya nur; air mata ditunjukkan dengan label, bukan wajah. Anak tidak digambarkan wafat. Para sahabat tanpa nama di layar kecuali label."
+  },
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_v64_pangku",
+      "latar_per_kalimat": [
+        "iso_v64_pangku@dekat",
+        "iso_v64_saad@samping"
+      ],
+      "kalimat": [
+        "Air mata Nabi ﷺ *berlinang.*",
+        "Sa'd bertanya: *apa ini*, wahai Rasulullah?"
+      ],
+      "badge": "KISAH DALAM HADIST"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_v64_utusan",
+      "latar_per_kalimat": [
+        "iso_v64_utusan@samping"
+      ],
+      "kalimat": [
+        "Usamah bin Zaid meriwayatkan, putri Nabi ﷺ mengirim kabar: putraku *menjelang wafat*, datanglah."
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_majelis_nur",
+      "latar_per_kalimat": [
+        "iso_majelis_nur@dekat",
+        "iso_v64_utusan@dolly",
+        "iso_v64_utusan@geser"
+      ],
+      "kalimat": [
+        "Beliau mengirim salam dan *pesan:*",
+        "\"Milik Allah apa yang Dia ambil, dan milik-Nya apa yang Dia *beri.*\"",
+        "\"Semua ada *ajalnya.* Hendaklah ia bersabar dan mengharap pahala.\""
+      ],
+      "badge": "Muttafaq 'alaih",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 1
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_v64_berangkat",
+      "latar_per_kalimat": [
+        "iso_v64_utusan@rendah",
+        "iso_v64_berangkat@putar",
+        "iso_v64_pangku@dekat",
+        "iso_v64_saad@samping",
+        "iso_v64_pangku@dolly",
+        "iso_v64_rahmat@geser"
+      ],
+      "kalimat": [
+        "Putrinya mengutus lagi, *bersumpah* agar beliau datang.",
+        "Beliau berangkat bersama Sa'd bin 'Ubadah, Mu'adz bin Jabal, Ubay bin Ka'b, Zaid bin Tsabit, dan *lainnya.*",
+        "Anak itu dipangku beliau, napasnya *tersengal.* Mata beliau pun berlinang.",
+        "Sa'd bertanya: wahai Rasulullah, *apa ini?*",
+        "Beliau bersabda: ini adalah *rahmat* yang Allah jadikan di hati hamba-hamba-Nya.",
+        "Dan Allah hanya menyayangi hamba-Nya yang *penyayang.*"
+      ]
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_v64_rahmat",
+      "latar_per_kalimat": [
+        "iso_v64_rahmat@samping",
+        "iso_v64_pangku@dolly",
+        "iso_v64_rahmat@geser"
+      ],
+      "kalimat": [
+        "Semua milik Allah, *kembali* kepada-Nya.",
+        "Air mata kasih sayang adalah *rahmat.*",
+        "*Sayangilah* sesama, agar disayang Allah."
+      ],
+      "badge": "Riyadus Shalihin No. 29",
+      "label_kartu": "DARI SATU KISAH"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "nomor": 63,
+  "bab_file": 0,
+  "bab_singkat": "Bab Sabar",
+  "id_dataset": 28,
+  "perawi": "Anas bin Malik radhiyallahu 'anhu",
+  "sumber": "HR. Bukhari",
+  "terjemah_id_perlu_diperiksa": true,
+  "terjemah_id": "Dari Anas radhiyallahu 'anhu, ia berkata: Ketika sakit Nabi ﷺ semakin berat, beliau mulai diliputi kepayahan. Maka Fathimah radhiyallahu 'anha berkata: \"Aduhai, beratnya penderitaan ayahku.\" Beliau bersabda: \"Tidak ada lagi penderitaan atas ayahmu setelah hari ini.\" Ketika beliau wafat, Fathimah berkata: \"Wahai ayahku, engkau telah memenuhi panggilan Rabb yang memanggilmu. Wahai ayahku, surga Firdaus tempat kembalimu. Wahai ayahku, kepada Jibril kami sampaikan kabar wafatmu.\" Ketika beliau telah dimakamkan, Fathimah radhiyallahu 'anha berkata: \"Relakah hati kalian menaburkan tanah ke atas Rasulullah ﷺ?\" (HR. Bukhari)",
+  "makna": "Nabi ﷺ pun merasakan beratnya sakit menjelang wafat. Sedih karena kehilangan itu wajar, dan bagi beliau tidak ada lagi penderitaan setelah itu.",
+  "sabda_arab": "لَيْسَ عَلَى أَبِيكِ كَرْبٌ بَعْدَ الْيَوْمِ",
+  "sabda_arti": "\"Tidak ada lagi penderitaan atas ayahmu setelah hari ini.\"",
+  "sabda_penutup": "بَعْدَ الْيَوْمِ",
+  "pelajaran": [
+    "Nabi ﷺ pun merasakan beratnya sakit",
+    "Sedih saat kehilangan itu wajar",
+    "Kematian adalah kembali kepada Allah"
+  ],
+  "kisah": {
+    "ada": true,
+    "catatan": "Seluruh kisah dari teks hadist. Rasulullah ﷺ hanya cahaya nur (redup saat sakit). Wafat dan pemakaman tidak digambarkan, hanya label dan suasana. Fathimah tampak dari belakang, berkerudung."
+  },
+  "adegan": [
+    {
+      "jenis": "pembuka",
+      "latar": "iso_v63_kamar",
+      "latar_per_kalimat": [
+        "iso_v63_kamar@dekat",
+        "iso_v63_fathimah@samping"
+      ],
+      "kalimat": [
+        "Fathimah sedih melihat ayahnya *kesakitan.*",
+        "Apa jawaban *Nabi ﷺ?*"
+      ],
+      "badge": "KISAH DALAM HADIST"
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_v63_kamar",
+      "latar_per_kalimat": [
+        "iso_v63_kamar@samping",
+        "iso_v63_fathimah@dekat"
+      ],
+      "kalimat": [
+        "Anas meriwayatkan, ketika sakit Nabi ﷺ semakin *berat*, beliau merasakan kepayahan.",
+        "Fathimah berkata: *aduhai, beratnya* penderitaan ayahku."
+      ]
+    },
+    {
+      "jenis": "sabda",
+      "latar": "iso_v63_kamar",
+      "latar_per_kalimat": [
+        "iso_v63_kamar@dekat",
+        "iso_v63_tenang@dolly"
+      ],
+      "kalimat": [
+        "Beliau ﷺ *bersabda:*",
+        "\"Tidak ada lagi *penderitaan* atas ayahmu setelah hari ini.\""
+      ],
+      "badge": "HR. Bukhari",
+      "label_kartu": "SABDA RASULULLAH ﷺ",
+      "sisip": 1
+    },
+    {
+      "jenis": "ilustrasi",
+      "latar": "iso_v63_sunyi",
+      "latar_per_kalimat": [
+        "iso_v63_sunyi@samping",
+        "iso_v63_firdaus@dolly",
+        "iso_v63_sunyi@geser",
+        "iso_v63_makam@samping"
+      ],
+      "kalimat": [
+        "Ketika beliau wafat, Fathimah berkata: wahai ayahku, engkau telah *memenuhi panggilan* Rabbmu.",
+        "Wahai ayahku, *surga Firdaus* tempat kembalimu. Kepada *Jibril* kami sampaikan kabar wafatmu.",
+        "Setelah beliau dimakamkan, Fathimah berkata:",
+        "*Relakah* hati kalian menaburkan tanah ke atas Rasulullah ﷺ?"
+      ]
+    },
+    {
+      "jenis": "pelajaran",
+      "latar": "iso_v63_tenang",
+      "latar_per_kalimat": [
+        "iso_v63_tenang@samping",
+        "iso_v63_sunyi@dolly",
+        "iso_v63_firdaus@geser"
+      ],
+      "kalimat": [
+        "Nabi ﷺ pun merasakan *beratnya* sakit.",
+        "Sedih saat kehilangan itu *wajar.*",
+        "Kematian adalah *kembali* kepada Allah."
+      ],
+      "badge": "Riyadus Shalihin No. 28",
+      "label_kartu": "DARI SATU KISAH"
+    }
+  ]
+}
