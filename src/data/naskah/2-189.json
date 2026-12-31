@@ -180,7 +180,7 @@
         {
           "jenis": "pelajaran",
           "dari": 2,
-          "latar": "lukis_seri:lukis_k_masuk_pintu,lukis_kabah_tawaf,lukis_kampung_senja",
+          "latar": "lukis_seri:lukis_k_masuk_pintu,lukis_kabah_tawaf,lukis_kabah_tawaf,lukis_kampung_senja",
           "badge": "QS AL-BAQARAH : 189",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
