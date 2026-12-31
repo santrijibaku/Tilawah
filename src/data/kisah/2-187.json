@@ -601,7 +601,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 54.23,
+   "durasi": 54.15,
    "rekaman": "narasi/asbab-2-187/part-3.mp3",
    "bacaan": {
     "mulai": 6.99,
@@ -670,19 +670,19 @@
      "badge": "QS AL-BAQARAH : 187",
      "label_kartu": "TIGA PELAJARAN",
      "mulai": 24.28,
-     "selesai": 41.19,
+     "selesai": 41.11,
      "ceklis_mulai": [
       24.28,
-      30.36,
-      36.07
+      30.27,
+      35.98
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_madinah_malam",
-     "mulai": 41.19,
-     "selesai": 54.23,
-     "follow_mulai": 49.06
+     "mulai": 41.11,
+     "selesai": 54.15,
+     "follow_mulai": 48.98
     }
    ],
    "teks": [
@@ -724,7 +724,7 @@
       2.54,
       3.32,
       3.68,
-      4.2,
+      4.02,
       4.72,
       5.02
      ]
@@ -737,8 +737,8 @@
      "kata": [
       0.1,
       0.5,
-      0.82,
-      1.82,
+      0.8,
+      1.8,
       2.26,
       2.9,
       3.28
@@ -752,7 +752,7 @@
      "kata": [
       0.1,
       0.68,
-      1.06,
+      1.04,
       1.68,
       2.48,
       2.74,
@@ -763,86 +763,86 @@
     },
     {
      "mulai": 24.28,
-     "selesai": 30.36,
+     "selesai": 30.27,
      "isi": "*Pertama*: Allah *tidak memberatkan* hamba-Nya; aturan-Nya penuh *kasih sayang*.",
-     "lama_ucap": 5.34,
+     "lama_ucap": 5.25,
      "kata": [
       0.1,
       0.98,
-      1.26,
-      1.68,
-      2.46,
-      3.24,
-      4.02,
-      4.62,
-      4.9
+      1.22,
+      1.6,
+      2.373,
+      3.147,
+      3.92,
+      4.54,
+      4.82
      ]
     },
     {
-     "mulai": 30.36,
-     "selesai": 36.07,
+     "mulai": 30.27,
+     "selesai": 35.98,
      "isi": "*Kedua*: makan dan minum dibolehkan sepanjang malam, hingga *terbit fajar*.",
      "lama_ucap": 4.97,
      "kata": [
       0.1,
-      0.9,
-      1.3,
-      1.56,
-      1.96,
-      2.62,
-      3.16,
-      3.56,
-      4.2,
-      4.48
+      0.91,
+      1.31,
+      1.57,
+      1.95,
+      2.61,
+      3.15,
+      3.77,
+      4.21,
+      4.47
      ]
     },
     {
-     "mulai": 36.07,
-     "selesai": 41.19,
+     "mulai": 35.98,
+     "selesai": 41.11,
      "isi": "*Ketiga*: jagalah *batas-batas Allah*, agar kita *bertakwa*.",
-     "lama_ucap": 4.38,
+     "lama_ucap": 4.39,
      "kata": [
       0.1,
-      1.07,
-      1.57,
-      2.31,
-      2.61,
-      3.39,
-      3.69
+      1.08,
+      1.58,
+      2.3,
+      3.06,
+      3.4,
+      3.7
      ]
     },
     {
-     "mulai": 41.19,
-     "selesai": 49.06,
+     "mulai": 41.11,
+     "selesai": 48.98,
      "isi": "Kisah ini diriwayatkan *Al-Bara' bin 'Azib* dalam *Shahih Bukhari*, dan disebutkan *Al-Wahidi* dalam kitab *Asbabun Nuzul*.",
      "lama_ucap": 7.13,
      "kata": [
       0.1,
       0.35,
-      0.82,
-      1.29,
+      0.57,
+      1.27,
       1.87,
       2.03,
       2.45,
-      2.95,
-      3.45,
-      3.95,
+      2.93,
+      3.41,
+      3.89,
       4.19,
       4.69,
       5.27,
-      5.61,
+      5.63,
       6.11,
       6.75
      ]
     },
     {
-     "mulai": 49.06,
-     "selesai": 54.23,
+     "mulai": 48.98,
+     "selesai": 54.15,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
      "lama_ucap": 2.82,
      "kata": [
       0.1,
-      0.7,
+      0.68,
       1.04,
       1.24,
       1.82,
