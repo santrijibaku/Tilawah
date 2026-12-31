@@ -60,7 +60,52 @@
         "Orang-orang pun seakan *mencelanya* karena hal itu.",
         "Bagaimana Allah menjawabnya? Simak di *part 2*."
       ],
-      "adegan": []
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_k_lewat_belakang",
+          "badge": "ASBABUN NUZUL · PART 1"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 2,
+          "latar": "lukis_halaman_duduk",
+          "badge": "RIWAYAT AL-BARA'"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 3,
+          "latar": "lukis_jalan_kafilah",
+          "badge": "PULANG HAJI"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 4,
+          "latar": "lukis_k_lorong_belakang",
+          "badge": "DARI BELAKANG"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 5,
+          "latar": "lukis_k_masuk_pintu",
+          "badge": "LEWAT PINTU"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 6,
+          "latar": "lukis_k_dicela",
+          "badge": "DICELA"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 7,
+          "latar": "lukis_masjid",
+          "badge": "ASBABUN NUZUL · PART 1",
+          "judul": "PART 2",
+          "isi": "Jawaban dari Allah"
+        }
+      ]
     },
     {
       "nomor": 2,
@@ -76,7 +121,35 @@
         "Kebajikan itu bukan soal arah masuk rumah, tetapi *takwa* kepada Allah.",
         "Apa pelajarannya untuk kita? Simak di *part 3*."
       ],
-      "adegan": []
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_wahyu_masjid",
+          "badge": "ASBABUN NUZUL · PART 2"
+        },
+        {
+          "jenis": "ayat",
+          "dari": "bacaan",
+          "latar": "lukis_seri:lukis_kampung_senja,lukis_kabah_tawaf,lukis_k_lorong_belakang,lukis_halaman_duduk,lukis_k_masuk_pintu,lukis_masjid",
+          "badge": "QS AL-BAQARAH : 189",
+          "label_kartu": "QS AL-BAQARAH · AYAT 189"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "lukis_k_masuk_pintu",
+          "badge": "KEBAJIKAN ITU TAKWA"
+        },
+        {
+          "jenis": "bersambung",
+          "dari": 2,
+          "latar": "lukis_kampung_senja",
+          "badge": "ASBABUN NUZUL · PART 2",
+          "judul": "PART 3",
+          "isi": "Pelajaran untuk kita"
+        }
+      ]
     },
     {
       "nomor": 3,
@@ -91,7 +164,38 @@
         "Kisah ini diriwayatkan *Al-Bara' bin 'Azib* dalam *Shahih Bukhari* dan *Muslim*.",
         "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
       ],
-      "adegan": []
+      "adegan": [
+        {
+          "jenis": "pembuka",
+          "dari": 0,
+          "latar": "lukis_majelis_tanya",
+          "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "lukis_k_lewat_belakang",
+          "badge": "INGAT KISAHNYA"
+        },
+        {
+          "jenis": "pelajaran",
+          "dari": 2,
+          "latar": "lukis_seri:lukis_k_masuk_pintu,lukis_kabah_tawaf,lukis_kampung_senja",
+          "badge": "QS AL-BAQARAH : 189",
+          "label_kartu": "TIGA PELAJARAN",
+          "ceklis_dari": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "jenis": "penutup",
+          "dari": 5,
+          "latar": "lukis_madinah_malam",
+          "follow_dari": 6
+        }
+      ]
     }
   ]
 }

@@ -2032,6 +2032,62 @@ const AdeganPulangRumah: React.FC<{durasi: number; redup?: boolean}> = ({durasi:
     </Panggung>
   );
 };
+/* ---------- 2:189: masuk rumah dari belakang / dari pintu ---------- */
+// Pulang (haji) lalu berjalan MELEWATI pintu rumahnya, terus ke arah belakang rumah (keluar kanan)
+const AdeganLewatBelakang: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+  const f = useCurrentFrame();
+  return (
+    <Panggung latar="depan-rumah" durasi={d} redup={redup} zoom={[1.0, 1.05]} titik="60% 60%" geser={[0, 0]}>
+      <Cahaya x={720} y={900} r={260} warna="#FFC070" kuat={0.45 + 0.06 * Math.sin(f / 5)} />
+      <Cahaya x={360} y={560} r={420} warna="#FFB070" kuat={0.4} />
+      <Pejalan l={JALAN} x0={-40} y={1290} skala={0.6} mulai={0} warna={WARNA_PAKAIAN[1]} />
+    </Panggung>
+  );
+};
+// Lelaki Anshar pulang lalu masuk lewat pintu rumahnya (berhenti di depan pintu, lalu masuk = memudar)
+const AdeganMasukPintu: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+  const f = useCurrentFrame();
+  const mulai = Math.round(d * 0.05);
+  let selesai = 10;
+  while (selesai < 400 && xHentiPejalan(JALAN, 150, 0.6, selesai) < 730) selesai++;
+  const tiba = mulai + selesai;
+  return (
+    <Panggung latar="depan-rumah" durasi={d} redup={redup} zoom={[1.0, 1.08]} titik="62% 58%" geser={[0, 0]}>
+      <Cahaya x={720} y={900} r={280} warna="#FFC070" kuat={0.5 + 0.08 * Math.sin(f / 5)} />
+      <Cahaya x={360} y={560} r={420} warna="#FFB070" kuat={0.4} />
+      <div style={{position: 'absolute', inset: 0, opacity: interpolate(f, [tiba + 18, tiba + 34], [1, 0], klem)}}>
+        <Pejalan l={JALAN} x0={150} y={1290} skala={0.6} mulai={mulai} selesai={selesai} warna={WARNA_PAKAIAN[1]} />
+      </div>
+    </Panggung>
+  );
+};
+// Masuk dari arah belakang: berjalan di lorong belakang rumah-rumah, lalu masuk lewat celah di sisi kanan (memudar)
+const AdeganLorongBelakang: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => {
+  const f = useCurrentFrame();
+  let selesai = 10;
+  while (selesai < 400 && xHentiPejalan(JALAN, 260, 0.55, selesai) < 780) selesai++;
+  return (
+    <Panggung latar="lorong" durasi={d} redup={redup} zoom={[1.03, 1.08]} titik="60% 60%" geser={[0, 0]}>
+      <Cahaya x={760} y={180} r={380} warna="#FFD89A" kuat={0.4} />
+      <div style={{position: 'absolute', inset: 0, opacity: interpolate(f, [selesai + 14, selesai + 30], [1, 0], klem)}}>
+        <Pejalan l={JALAN} x0={260} y={1240} skala={0.55} mulai={0} selesai={selesai} warna={WARNA_PAKAIAN[1]} />
+      </div>
+      <Butiran jumlah={14} atas={600} bawah={1250} ukuran={4} />
+    </Panggung>
+  );
+};
+// Beberapa orang di gang seakan mencela lelaki yang masuk lewat pintu (tanpa wajah)
+const AdeganDicela: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
+  <Panggung latar="kampung-gang" durasi={d} redup={redup} zoom={[1.0, 1.06]} titik="50% 62%" geser={[0, 0]}>
+    <Cahaya x={540} y={300} r={460} warna="#FFE6B0" kuat={0.35} />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 0}, mulai: 0}]} x={200} y={1330} skala={0.5} goyang={0.6} bicara />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 2}, mulai: 0}]} x={370} y={1300} skala={0.46} goyang={0.5} tunda={20} />
+    <TokohUrutan urutan={[{g: {l: WARGA, i: 1}, mulai: 0}]} x={520} y={1275} skala={0.43} goyang={0.5} tunda={40} bicara />
+    {/* lelaki yang sama (baju & warna sama dengan adegan masuk pintu), berdiri menghadap orang-orang */}
+    <Pejalan l={JALAN} x0={800} y={1335} skala={0.6} arah={-1} mulai={-600} selesai={1} warna={WARNA_PAKAIAN[1]} debu={false} />
+  </Panggung>
+);
+
 const xPulang = (d: number) => xHentiPejalan(JALAN, PULANG.x0, PULANG.skala, Math.round(d * PULANG.selesai) - Math.round(d * PULANG.mulai));
 
 // "Tidak ada (makanan)": zoom ekstrem ke periuk & mangkuk kosong, lalu istri pergi mencarikan makanan
@@ -2299,6 +2355,10 @@ const RAGAM: Record<string, (d: number, r?: boolean) => React.ReactNode> = {
   lukis_k_pingsan_kebun: (d, r) => <AdeganPingsan durasi={d} redup={r} />,
   lukis_k_buka: (d, r) => <AdeganBuka durasi={d} redup={r} />,
   lukis_k_makan_nabi: (d, r) => <AdeganMakanNabi durasi={d} redup={r} />,
+  lukis_k_lewat_belakang: (d, r) => <AdeganLewatBelakang durasi={d} redup={r} />,
+  lukis_k_masuk_pintu: (d, r) => <AdeganMasukPintu durasi={d} redup={r} />,
+  lukis_k_dicela: (d, r) => <AdeganDicela durasi={d} redup={r} />,
+  lukis_k_lorong_belakang: (d, r) => <AdeganLorongBelakang durasi={d} redup={r} />,
   lukis_k_sahur: (d, r) => <AdeganSahur durasi={d} redup={r} />,
   lukis_k_gembira: (d, r) => <AdeganGembira durasi={d} redup={r} />,
   lukis_wahyu_gurun: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="gurun-malam" x={620} tanah={1080} malam titik="50% 55%" />,

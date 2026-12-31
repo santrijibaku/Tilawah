@@ -1,0 +1,407 @@
+{
+ "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Al-Bara' bin 'Azib (HR Bukhari no. 1803 & 4512; Muslim no. 3026; Al-Wahidi, Asbab al-Nuzul): 'Ayat ini turun tentang kami. Dahulu kaum Anshar, apabila berhaji lalu pulang, tidak masuk rumah dari arah pintunya, tetapi dari arah belakangnya. Lalu datang seorang lelaki Anshar dan masuk dari arah pintunya, maka seakan-akan ia dicela karenanya. Lalu turunlah: Wa laisal birru...' Riwayat ini sahih untuk potongan 'bukanlah kebajikan memasuki rumah dari belakangnya'. Riwayat tentang pertanyaan bulan sabit (Mu'adz & Tsa'labah) lemah, maka tidak dikisahkan; bagian itu hanya dibacakan terjemahnya. Nama lelaki Anshar tidak disebut di riwayat Bukhari, maka narasi: 'seorang lelaki Anshar'. Adab: Nabi ﷺ hanya cahaya; tokoh tanpa wajah.",
+ "perlu_diperiksa": true,
+ "surah": 2,
+ "ayat": 189,
+ "nama_surah": "Al-Baqarah",
+ "sumber_kisah": "Al-Bara' bin 'Azib; Shahih Bukhari & Muslim; Al-Wahidi, Asbab al-Nuzul",
+ "qari": "",
+ "arab": "يَسْـَٔلُونَكَ عَنِ ٱلْأَهِلَّةِ ۖ قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ ۗ وَلَيْسَ ٱلْبِرُّ بِأَن تَأْتُوا۟ ٱلْبُيُوتَ مِن ظُهُورِهَا وَلَٰكِنَّ ٱلْبِرَّ مَنِ ٱتَّقَىٰ ۗ وَأْتُوا۟ ٱلْبُيُوتَ مِنْ أَبْوَٰبِهَا ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
+ "arti": [
+  {
+   "kata": 0,
+   "isi": "Mereka bertanya kepadamu tentang *bulan sabit*."
+  },
+  {
+   "kata": 3,
+   "isi": "Katakanlah: \"Bulan sabit itu adalah *tanda-tanda waktu* bagi manusia dan (bagi ibadat) haji;"
+  },
+  {
+   "kata": 8,
+   "isi": "Dan *bukanlah kebajikan* memasuki rumah-rumah dari belakangnya,"
+  },
+  {
+   "kata": 15,
+   "isi": "akan tetapi kebajikan itu ialah kebajikan *orang yang bertakwa*."
+  },
+  {
+   "kata": 19,
+   "isi": "Dan masuklah ke rumah-rumah itu *dari pintu-pintunya*;"
+  },
+  {
+   "kata": 23,
+   "isi": "dan *bertakwalah kepada Allah* agar kamu beruntung."
+  }
+ ],
+ "pelajaran": [
+  "Kebajikan itu takwa",
+  "Ibadah ikut tuntunan",
+  "Bulan sabit tanda waktu"
+ ],
+ "arab_penutup": "وَلَٰكِنَّ ٱلْبِرَّ مَنِ ٱتَّقَىٰ",
+ "mode_bacaan": "terjemah",
+ "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)",
+ "part": [
+  {
+   "nomor": 1,
+   "durasi": 38.13,
+   "rekaman": "narasi/asbab-2-189/part-1.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_k_lewat_belakang",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "mulai": 0.0,
+     "selesai": 9.53
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_halaman_duduk",
+     "badge": "RIWAYAT AL-BARA'",
+     "mulai": 9.53,
+     "selesai": 15.76
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_jalan_kafilah",
+     "badge": "PULANG HAJI",
+     "mulai": 15.76,
+     "selesai": 22.13
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_k_lorong_belakang",
+     "badge": "DARI BELAKANG",
+     "mulai": 22.13,
+     "selesai": 25.28
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_k_masuk_pintu",
+     "badge": "LEWAT PINTU",
+     "mulai": 25.28,
+     "selesai": 30.39
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_k_dicela",
+     "badge": "DICELA",
+     "mulai": 30.39,
+     "selesai": 33.95
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_masjid",
+     "badge": "ASBABUN NUZUL · PART 1",
+     "judul": "PART 2",
+     "isi": "Jawaban dari Allah",
+     "mulai": 33.95,
+     "selesai": 38.13
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.93,
+     "isi": "Dulu, ada yang pulang haji tapi *tidak masuk* lewat pintu rumahnya.",
+     "lama_ucap": 3.91
+    },
+    {
+     "mulai": 4.93,
+     "selesai": 9.53,
+     "isi": "Ini kisah turunnya Al-Baqarah *ayat 189*.",
+     "lama_ucap": 3.52
+    },
+    {
+     "mulai": 9.53,
+     "selesai": 15.76,
+     "isi": "Sahabat *Al-Bara' bin 'Azib* berkata: \"Ayat ini turun tentang kami, kaum *Anshar*.\"",
+     "lama_ucap": 5.15
+    },
+    {
+     "mulai": 15.76,
+     "selesai": 22.13,
+     "isi": "Dahulu, bila kaum Anshar *pulang dari haji*, mereka tidak masuk rumah dari *pintunya*.",
+     "lama_ucap": 5.29
+    },
+    {
+     "mulai": 22.13,
+     "selesai": 25.28,
+     "isi": "Mereka masuk dari arah *belakang* rumah.",
+     "lama_ucap": 2.07
+    },
+    {
+     "mulai": 25.28,
+     "selesai": 30.39,
+     "isi": "Lalu, seorang lelaki Anshar pulang, dan masuk dari *pintu rumahnya*.",
+     "lama_ucap": 4.03
+    },
+    {
+     "mulai": 30.39,
+     "selesai": 33.95,
+     "isi": "Orang-orang pun seakan *mencelanya* karena hal itu.",
+     "lama_ucap": 2.48
+    },
+    {
+     "mulai": 33.95,
+     "selesai": 38.13,
+     "isi": "Bagaimana Allah menjawabnya? Simak di *part 2*.",
+     "lama_ucap": 2.84
+    }
+   ]
+  },
+  {
+   "nomor": 2,
+   "durasi": 48.28,
+   "rekaman": "narasi/asbab-2-189/part-2.mp3",
+   "bacaan": {
+    "mulai": 9.81,
+    "selesai": 36.83,
+    "kata": [
+     9.86,
+     10.77,
+     11.68,
+     13.21,
+     14.59,
+     15.96,
+     17.33,
+     18.7,
+     20.71,
+     21.21,
+     21.72,
+     22.23,
+     22.73,
+     23.24,
+     23.74,
+     24.88,
+     25.97,
+     27.07,
+     28.16,
+     29.89,
+     30.71,
+     31.53,
+     32.34,
+     33.79,
+     34.55,
+     35.31,
+     36.07
+    ],
+    "dari_kata": 0,
+    "sampai_kata": 26,
+    "adegan_mulai": 6.161,
+    "terjemah": [
+     [
+      6.6,
+      9.23
+     ],
+     [
+      9.86,
+      12.58
+     ],
+     [
+      13.21,
+      20.08
+     ],
+     [
+      20.71,
+      24.25
+     ],
+     [
+      24.88,
+      29.26
+     ],
+     [
+      29.89,
+      33.16
+     ],
+     [
+      33.79,
+      36.83
+     ]
+    ]
+   },
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_wahyu_masjid",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "mulai": 0.0,
+     "selesai": 6.161
+    },
+    {
+     "jenis": "ayat",
+     "latar": "lukis_seri:lukis_kampung_senja,lukis_kabah_tawaf,lukis_k_lorong_belakang,lukis_halaman_duduk,lukis_k_masuk_pintu,lukis_masjid",
+     "badge": "QS AL-BAQARAH : 189",
+     "label_kartu": "QS AL-BAQARAH · AYAT 189",
+     "mulai": 6.161,
+     "selesai": 37.99
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_k_masuk_pintu",
+     "badge": "KEBAJIKAN ITU TAKWA",
+     "mulai": 37.99,
+     "selesai": 43.75
+    },
+    {
+     "jenis": "bersambung",
+     "latar": "lukis_kampung_senja",
+     "badge": "ASBABUN NUZUL · PART 2",
+     "judul": "PART 3",
+     "isi": "Pelajaran untuk kita",
+     "mulai": 43.75,
+     "selesai": 48.28
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 6.161,
+     "isi": "Seorang Anshar *dicela* karena masuk rumah lewat pintunya. Lalu turunlah *ayat ini*.",
+     "lama_ucap": 5.66
+    },
+    {
+     "mulai": 6.5,
+     "selesai": 9.76,
+     "isi": "Allah berfirman, yang artinya:",
+     "lama_ucap": 2.63
+    },
+    {
+     "mulai": 9.76,
+     "selesai": 13.11,
+     "isi": "Mereka bertanya kepadamu tentang *bulan sabit*.",
+     "lama_ucap": 2.72
+    },
+    {
+     "mulai": 13.11,
+     "selesai": 20.61,
+     "isi": "Katakanlah: \"Bulan sabit itu adalah *tanda-tanda waktu* bagi manusia dan (bagi ibadat) haji;",
+     "lama_ucap": 6.87
+    },
+    {
+     "mulai": 20.61,
+     "selesai": 24.78,
+     "isi": "Dan *bukanlah kebajikan* memasuki rumah-rumah dari belakangnya,",
+     "lama_ucap": 3.54
+    },
+    {
+     "mulai": 24.78,
+     "selesai": 29.79,
+     "isi": "akan tetapi kebajikan itu ialah kebajikan *orang yang bertakwa*.",
+     "lama_ucap": 4.38
+    },
+    {
+     "mulai": 29.79,
+     "selesai": 33.69,
+     "isi": "Dan masuklah ke rumah-rumah itu *dari pintu-pintunya*;",
+     "lama_ucap": 3.27
+    },
+    {
+     "mulai": 33.69,
+     "selesai": 37.43,
+     "isi": "dan *bertakwalah kepada Allah* agar kamu beruntung.",
+     "lama_ucap": 3.04
+    },
+    {
+     "mulai": 37.99,
+     "selesai": 43.75,
+     "isi": "Kebajikan itu bukan soal arah masuk rumah, tetapi *takwa* kepada Allah.",
+     "lama_ucap": 4.93
+    },
+    {
+     "mulai": 43.75,
+     "selesai": 48.28,
+     "isi": "Apa pelajarannya untuk kita? Simak di *part 3*.",
+     "lama_ucap": 3.18
+    }
+   ]
+  },
+  {
+   "nomor": 3,
+   "durasi": 39.25,
+   "rekaman": "narasi/asbab-2-189/part-3.mp3",
+   "bacaan": null,
+   "adegan": [
+    {
+     "jenis": "pembuka",
+     "latar": "lukis_majelis_tanya",
+     "badge": "ASBABUN NUZUL · PART 3",
+     "mulai": 0.0,
+     "selesai": 4.09
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_k_lewat_belakang",
+     "badge": "INGAT KISAHNYA",
+     "mulai": 4.09,
+     "selesai": 10.67
+    },
+    {
+     "jenis": "pelajaran",
+     "latar": "lukis_seri:lukis_k_masuk_pintu,lukis_kabah_tawaf,lukis_kampung_senja",
+     "badge": "QS AL-BAQARAH : 189",
+     "label_kartu": "TIGA PELAJARAN",
+     "mulai": 10.67,
+     "selesai": 28.71,
+     "ceklis_mulai": [
+      10.67,
+      16.96,
+      22.57
+     ]
+    },
+    {
+     "jenis": "penutup",
+     "latar": "lukis_madinah_malam",
+     "mulai": 28.71,
+     "selesai": 39.25,
+     "follow_mulai": 34.05
+    }
+   ],
+   "teks": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.09,
+     "isi": "Apa pelajaran dari *ayat 189*?",
+     "lama_ucap": 3.07
+    },
+    {
+     "mulai": 4.09,
+     "selesai": 10.67,
+     "isi": "Ingat kisahnya: kaum Anshar masuk rumah *dari belakang*, lalu Allah *meluruskannya*.",
+     "lama_ucap": 5.5
+    },
+    {
+     "mulai": 10.67,
+     "selesai": 16.96,
+     "isi": "*Pertama*: kebajikan sejati adalah *takwa*, bukan kebiasaan yang dibuat-buat.",
+     "lama_ucap": 5.21
+    },
+    {
+     "mulai": 16.96,
+     "selesai": 22.57,
+     "isi": "*Kedua*: ibadah mengikuti *tuntunan*, jangan menambah aturan sendiri.",
+     "lama_ucap": 4.53
+    },
+    {
+     "mulai": 22.57,
+     "selesai": 28.71,
+     "isi": "*Ketiga*: bulan sabit adalah *tanda waktu*, bagi manusia dan ibadah haji.",
+     "lama_ucap": 5.06
+    },
+    {
+     "mulai": 28.71,
+     "selesai": 34.05,
+     "isi": "Kisah ini diriwayatkan *Al-Bara' bin 'Azib* dalam *Shahih Bukhari* dan *Muslim*.",
+     "lama_ucap": 4.26
+    },
+    {
+     "mulai": 34.05,
+     "selesai": 39.25,
+     "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
+     "lama_ucap": 2.85
+    }
+   ]
+  }
+ ]
+}
