@@ -25,7 +25,7 @@
       "jenis": "pembuka",
       "latar": "iso_v66_gunung",
       "latar_per_kalimat": [
-        "iso_v66_gunung@dekat",
+        "iso_v66_guncang@dekat",
         "iso_v66_perahu@samping"
       ],
       "kalimat": [
@@ -55,7 +55,7 @@
       "latar": "iso_v66_gunung",
       "latar_per_kalimat": [
         "iso_v66_gunung@dekat",
-        "iso_v66_guncang@samping",
+        "iso_v66_guncang",
         "iso_v66_perahu@dolly",
         "iso_v66_kembali@samping"
       ],

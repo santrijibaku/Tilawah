@@ -284,11 +284,15 @@ type IsoProps = {
   gua?: {x: number; y: number; batu?: boolean; geser?: number; jatuh?: number; potong?: boolean; celah?: number};
   // dalam gua: dinding batu belakang dengan celah cahaya (0 tertutup .. 1 terbuka)
   celah?: number;
+  // gunung tinggi berbatu (video 66): puncak di (x, y) setinggi h; guncang 0..1 = getaran
+  gunungBesar?: {x: number; y: number; r: number; h: number; guncang?: number};
+  // perahu kayu di laut (video 66): terbalik 0..1
+  perahu?: {x: number; y: number; terbalik?: number};
 };
 
 const PINTU_X = -2050, PINTU_Y0 = -760, PINTU_Y1 = 560, PINTU_H = 720;
 
-const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1, 0.2], [1, 0, 0, 1, 0.2]], ikut, jalur: jalurProp, jalan, diam, utama, tanpaUtama, jejak, jamaah, jamaahDi, malam: malamProp, waktu = 'siang', matahari, arahMata, hati, wudhu, nur, figur = [], label = [], garis = [], ukur, pintuBarat, sorot, cahayaDoa = [], pulau, benda = [], pohonD = [], tendaD = [], lampu = [], gua, celah}) => {
+const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1, 0.2], [1, 0, 0, 1, 0.2]], ikut, jalur: jalurProp, jalan, diam, utama, tanpaUtama, jejak, jamaah, jamaahDi, malam: malamProp, waktu = 'siang', matahari, arahMata, hati, wudhu, nur, figur = [], label = [], garis = [], ukur, pintuBarat, sorot, cahayaDoa = [], pulau, benda = [], pohonD = [], tendaD = [], lampu = [], gua, celah, gunungBesar, perahu}) => {
   const f = useCurrentFrame();
   const D0 = DUNIA[pulau ? 'kosong' : peta];
   const D: Dunia = pulau ? {...D0, pohon: pohonD, isi: tendaD.map((t) => ({jenis: 'tenda' as const, ...t}))} : D0;
@@ -305,7 +309,8 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
   let yaw = 0;
   if (gaya) {
     const u = Easing.inOut(Easing.cubic)(t);
-    const fk: Titik = figur[0] && nur ? [(figur[0].x + nur[0]) / 2, (figur[0].y + nur[1]) / 2] : figur[0] ? [figur[0].x, figur[0].y] : !tanpaUtama ? [wx, wy] : nur ?? [cx, cy];
+    const fz = (figur[0]?.z ?? 0) * 0.6; // tokoh di ketinggian (puncak gunung): titik fokus ikut naik
+    const fk: Titik = figur[0] && nur ? [(figur[0].x + nur[0]) / 2, (figur[0].y + nur[1]) / 2] : figur[0] ? [figur[0].x - fz, figur[0].y - fz] : !tanpaUtama ? [wx, wy] : nur ?? [cx, cy];
     const dekati = (r: number) => { cx += (fk[0] - cx) * r; cy += (fk[1] - cy) * r; };
     if (gaya === 'dekat') { dekati(0.85); zoom *= 2.7 + 0.35 * u; tilt = Math.min(tilt, 0.05); }
     else if (gaya === 'samping') { dekati(0.4); zoom *= 1.7 + 0.15 * u; tilt = -0.5 + 0.12 * u; }
@@ -432,7 +437,7 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
       const [ax, ay] = P(x + Math.sin(f / 40 + x) * 6, y, z);
       const tubuh = fg.warna ?? (sapi ? '#8A5A3A' : '#F0E8DA');
       return (
-        <g key={kunci} opacity={op} transform={`translate(${ax} ${ay}) scale(${(fg.balik ? -1 : 1) * (sapi ? 2.6 : 1.9)} ${sapi ? 2.6 : 1.9})`}>
+        <g key={kunci} opacity={op} transform={`translate(${ax} ${ay}) scale(${(fg.balik ? -1 : 1) * (sapi ? 2.6 : 1.9) * (fg.tinggi ? fg.tinggi / 100 : 1)} ${(sapi ? 2.6 : 1.9) * (fg.tinggi ? fg.tinggi / 100 : 1)})`}>
           <ellipse cx={0} cy={1} rx={17} ry={4} fill="#000" opacity={0.15} />
           {[-9, -3, 4, 9].map((lx, j) => <rect key={j} x={lx} y={-14} width={3} height={14} fill={sapi ? '#4A3020' : '#3A2A1A'} />)}
           <ellipse cx={0} cy={-18} rx={14} ry={sapi ? 9 : 8} fill={tubuh} />
@@ -723,6 +728,78 @@ const Kota: React.FC<IsoProps> = ({durasi, peta = 'madinah', kam = [[0, 0, 0, 1,
     // dinding batu belakang (dua sisi)
     [{x: -w / 2, y: -d / 2, w, d: 30, h: 210, warna: '#7E7060'}, {x: -w / 2, y: -d / 2, w: 30, d, h: 210, warna: '#706352'}].forEach((k, i) =>
       objek.push({kunci: -1000 - i, el: kotak(k, `dg${i}`)}));
+  }
+  if (gunungBesar) {
+    const {x: gx, y: gy, r, h} = gunungBesar;
+    const g = gunungBesar.guncang ?? 0;
+    const dx = g * Math.sin(f * 0.9) * 7, dy = g * Math.cos(f * 1.1) * 3;
+    // jalan setapak melingkar menuju puncak
+    const jalurNaik = Array.from({length: 60}).map((_, q) => {
+      const u = q / 59;
+      const a = 1.2 + u * Math.PI * 2.2;
+      const rr = r * (1 - u * 0.86) * 0.98;
+      return P(gx + Math.cos(a) * rr, gy + Math.sin(a) * rr * 0.95, h * (1 - Math.pow(1 - u, 1.6)) + 4);
+    });
+    objek.push({kunci: gx + gy, el: (
+      <g key="gunungBesar" transform={`translate(${dx} ${dy})`}>
+        {bukitBatu(gx, gy, r, h, 2, 'gb0')}
+        <polyline points={poli(jalurNaik)} fill="none" stroke={malam ? '#6A5C4C' : '#C9B48E'} strokeWidth={7} strokeDasharray="16 10" opacity={0.85} />
+        {g > 0 && [0.3, 0.55, 0.8].map((k, q) => {
+          const [bx, by] = P(gx + r * k * 0.7, gy + r * (1 - k) * 0.6, h * (1 - k) * 0.5);
+          return <path key={q} d={`M ${bx - 18} ${by} l 8 -14 l 8 12 l 8 -16 l 8 14`} stroke="#4A3A2A" strokeWidth={3} fill="none" opacity={g} />;
+        })}
+      </g>
+    )});
+  }
+  if (perahu) {
+    const {x: bx0, y: by0} = perahu;
+    const t = klem01(perahu.terbalik ?? 0);
+    const ayun = Math.sin(f / 14) * 4;
+    // garis gelombang di permukaan laut
+    const ombak = Array.from({length: 14}).map((_, q) => {
+      const ox = -300 + acak(q * 5) * 600, oy = -260 + acak(q * 11) * 520;
+      const [sx, sy] = P(ox + Math.sin(f / 30 + q) * 12, oy);
+      return <path key={`om${q}`} d={`M ${sx - 26} ${sy} q 13 -8 26 0 q 13 8 26 0`} stroke="#DCEEF7" strokeWidth={3} fill="none" opacity={0.55} />;
+    });
+    const L = 170, B = 52;
+    const tepi = (z: number, kecil: number) => Array.from({length: 24}).map((_, q) => {
+      const a = (q / 24) * Math.PI * 2;
+      const ujung = Math.pow(Math.abs(Math.sin(a)), 0.7);
+      return P(bx0 + Math.cos(a) * L * kecil, by0 + Math.sin(a) * B * kecil * ujung, z);
+    });
+    const dek = tepi(46, 1), lunas = tepi(0, 0.78);
+    const sisi: [number, number][] = [...dek.slice(0, 13), ...lunas.slice(0, 13).reverse()];
+    const [mx, my] = P(bx0 - 10, by0, 46), [tx, ty] = P(bx0 - 10, by0, 300);
+    const [lx, ly] = P(bx0 + 120, by0, 70);
+    const [cx0, cy0] = P(bx0, by0, 20);
+    objek.push({kunci: bx0 + by0 - 1, el: (
+      <g key="perahu">
+        {ombak}
+        <ellipse cx={cx0} cy={cy0 + 26} rx={L * 1.25 + t * 60} ry={B * 1.1 + t * 30} fill="#2E5A78" opacity={0.35} />
+        <g transform={`translate(0 ${ayun + t * 30}) rotate(${t * 28} ${cx0} ${cy0})`} opacity={1 - klem01(t * 1.6)}>
+          <polygon points={poli(sisi)} fill={malam ? '#4A3020' : '#7A5634'} stroke="#4A3020" strokeWidth={3} />
+          <polygon points={poli(dek)} fill={malam ? '#6A4A30' : '#A87A4A'} stroke="#5A3A22" strokeWidth={3} />
+          {[-80, -20, 40, 100].map((k, q) => { const [a1, b1] = P(bx0 + k, by0 - B * 0.8, 46), [a2, b2] = P(bx0 + k, by0 + B * 0.8, 46); return <line key={q} x1={a1} y1={b1} x2={a2} y2={b2} stroke="#7A5634" strokeWidth={3} />; })}
+          <line x1={mx} y1={my} x2={tx} y2={ty} stroke="#5A3A22" strokeWidth={7} />
+          <polygon points={poli([[tx + 4, ty + 6], [lx, ly], [mx + 4, my - 14]])} fill="#F2EBDD" stroke="#C9B79A" strokeWidth={3} opacity={1 - t} />
+        </g>
+        {t > 0.3 && (() => {
+          // perahu terbalik: lambung di atas air, lunas menghadap ke langit
+          const op = klem01((t - 0.3) / 0.5);
+          const atas = tepi(18, 0.95), bawah = tepi(-6, 1);
+          const sisi2: [number, number][] = [...atas.slice(0, 13), ...bawah.slice(0, 13).reverse()];
+          const [k1x, k1y] = P(bx0 - L * 0.8, by0, 22), [k2x, k2y] = P(bx0 + L * 0.8, by0, 22);
+          return (
+            <g opacity={op} transform={`translate(0 ${ayun * 0.6})`}>
+              <polygon points={poli(sisi2)} fill="#4A3020" />
+              <polygon points={poli(atas)} fill={malam ? '#5A3A26' : '#6E4A2C'} stroke="#3A2416" strokeWidth={3} />
+              <line x1={k1x} y1={k1y} x2={k2x} y2={k2y} stroke="#3A2416" strokeWidth={6} />
+            </g>
+          );
+        })()}
+        {t > 0 && [0, 1, 2].map((q) => <ellipse key={`cp${q}`} cx={cx0} cy={cy0 + 30} rx={(L + q * 50) * (0.6 + t * 0.6)} ry={(B + q * 18) * (0.6 + t * 0.6)} fill="none" stroke="#EAF6FB" strokeWidth={4} opacity={t * (0.6 - q * 0.15)} />)}
+      </g>
+    )});
   }
   // tokoh tambahan
   figur.forEach((fg, i) => {
@@ -1191,6 +1268,7 @@ const SIHIR_65: Partial<Figur> = {warna: '#2A2A30', kain: '#4A2A5A', uban: true,
 const RAHIB_65: Partial<Figur> = {warna: '#5C4434', kain: '#5C4434', uban: true, tinggi: 350};
 const PEMUDA_65: Partial<Figur> = {warna: '#3F6A6A', gaya: 'peci', tinggi: 310};
 const TEMAN_65: Partial<Figur> = {warna: '#7A4A4A', kain: '#C9A271', tinggi: 340};
+const JALAN_65: Kotak[] = [{x: -340, y: -60, w: 680, d: 120, h: 2, warna: '#CDB07A'}];
 const PERABOT: Kotak[] = [
   {x: -240, y: -210, w: 120, d: 40, h: 70, warna: '#7A5634'}, // rak
   {x: -232, y: -206, w: 30, d: 30, h: 22, z0: 70, warna: '#8A3A32'}, // kitab
@@ -1443,31 +1521,52 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
         benda={[{x: -260, y: -230, w: 170, d: 140, h: 100, warna: '#A89070', pintu: -190, jendela: true}]} pohonD={[[220, -190], [-270, 170], [240, 150]]}
         figur={[{...RAHIB_65, x: -90, y: -10, pose: 'duduk', gerak: 'tegur'}, {...PEMUDA_65, x: 70, y: 60, pose: 'duduk', balik: true}]}
         label={[{x: -90, y: -10, z: 40, isi: 'SEORANG RAHIB', mulai: 8, tinggi: 200}, {x: 70, y: 60, z: 40, isi: 'PEMUDA ITU KAGUM', jenis: 'naik', mulai: fr(0.45), tinggi: 190}]} />;
+    case 'iso_v65_jalan':
+      // pemuda berjalan di jalan menuju rumah tukang sihir, lalu berhenti di dekat rahib yang duduk di tepi jalan
+      return <Kota durasi={durasi} kam={[[0, 120, 0, 2.3, 0.25], [1, -10, -40, 2.6, 0.3]]} pulau={{...PASIR, w: 700, d: 620}}
+        benda={[...JALAN_65, {x: -340, y: -250, w: 150, d: 130, h: 100, warna: '#8A7A6A', pintu: -270, jendela: true}, {x: -90, y: -270, w: 120, d: 100, h: 80, warna: '#A89070', pintu: -40}]}
+        pohonD={[[-300, 230], [300, 200], [200, -250]]}
+        jalur={[[320, 10], [160, 10], [10, 10], [-20, 10]]} jalan={[0, 330]} utama={{...PEMUDA_65}}
+        figur={[{...RAHIB_65, x: -40, y: -110, pose: 'duduk', gerak: 'tegur'}]}
+        label={[{x: -270, y: -190, z: 120, isi: 'RUMAH TUKANG SIHIR', mulai: 6, tinggi: 120}, {x: 0, y: 0, isi: 'DI JALAN', ikutJalan: true, mulai: 6, tinggi: 150, sampai: fr(0.55)},
+          {x: -40, y: -110, z: 40, isi: 'BERTEMU SEORANG RAHIB', jenis: 'naik', mulai: fr(0.6), tinggi: 210}]} />;
     case 'iso_v65_hadang':
     case 'iso_v65_lempar': {
       const lempar = latar === 'iso_v65_lempar';
-      const orang: Figur[] = [{x: 190, y: 120, warna: '#6B5A3A', balik: true}, {x: 250, y: 30, warna: '#4E5B7A', balik: true}, {x: 120, y: 190, warna: '#7A4A4A', balik: true}];
-      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.75, 0.25], [1, 0, 0, 2.05, 0.32]]} tanpaUtama pulau={{...PASIR, w: 640, d: 560}} pohonD={[[260, -230], [-290, 190]]}
-        benda={[{x: -300, y: -40, w: 600, d: 80, h: 3, warna: '#CDB07A'}]}
-        figur={[{x: -60, y: -10, pose: 'sapi', warna: '#3A2A20', hilang: lempar ? fr(0.55) : undefined}, ...orang, ...(lempar ? [{...PEMUDA_65, x: 80, y: 80, balik: true, gerak: 'angkat' as const}] : [])]}
-        label={lempar ? [{x: 80, y: 80, z: 40, isi: '"YA ALLAH..."', jenis: 'emas', mulai: 8, tinggi: 220}, {x: -60, y: -10, z: 20, isi: 'JALAN TERBUKA', jenis: 'naik', mulai: fr(0.6), tinggi: 170}]
-          : [{x: -60, y: -10, z: 20, isi: 'BINATANG BESAR MENGHALANGI', jenis: 'turun', mulai: 8, tinggi: 200}]} />;
+      const antre: Figur[] = [{x: 230, y: 20, warna: '#6B5A3A', balik: true}, {x: 300, y: -20, warna: '#4E5B7A', balik: true}, {x: -200, y: 0, warna: '#7A4A4A'}, {x: -270, y: 30, warna: '#5C6B3A'}];
+      return <Kota durasi={durasi} kam={[[0, 40, 10, 2.2, 0.25], [1, 40, 10, 2.45, 0.32]]} tanpaUtama pulau={{...PASIR, w: 700, d: 620}} pohonD={[[290, -230], [-300, 220], [180, -290]]}
+        benda={JALAN_65}
+        figur={[{x: 0, y: 0, pose: 'sapi', warna: '#3A2A20', tinggi: 175, hilang: lempar ? fr(0.55) : undefined}, ...antre,
+          ...(lempar ? [{...PEMUDA_65, x: 150, y: 50, balik: true, gerak: 'angkat' as const}] : [{...PEMUDA_65, x: 160, y: 50, balik: true}])]}
+        label={lempar ? [{x: 150, y: 50, z: 40, isi: 'MELEMPAR BATU SAMBIL BERDOA', jenis: 'emas', mulai: 8, tinggi: 230, sampai: fr(0.55)}, {x: 0, y: 0, z: 20, isi: 'BINATANG ITU MATI, JALAN TERBUKA', jenis: 'naik', mulai: fr(0.6), tinggi: 200}]
+          : [{x: 0, y: 0, z: 20, isi: 'BINATANG BESAR MENGHALANGI JALAN', jenis: 'turun', mulai: 8, tinggi: 260}]} />;
     }
+    case 'iso_v65_diuji':
+      // pemuda melapor kepada rahib; lalu orang-orang sakit datang berobat
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.05, 0.32]]} tanpaUtama pulau={{...PASIR, w: 620, d: 540}}
+        benda={[{x: -270, y: -240, w: 170, d: 140, h: 100, warna: '#A89070', pintu: -200, jendela: true}]} pohonD={[[230, -200], [-270, 180]]}
+        figur={[{...RAHIB_65, x: -110, y: -40, pose: 'duduk', gerak: 'tegur'}, {...PEMUDA_65, x: 30, y: 20, balik: true},
+          {x: 150, y: 100, warna: '#6B5A3A', menunduk: true, balik: true, muncul: fr(0.5)}, {x: 60, y: 170, warna: '#4E5B7A', pose: 'duduk', menunduk: true, balik: true, muncul: fr(0.55)}, {x: 210, y: 10, warna: '#5C6B3A', menunduk: true, balik: true, muncul: fr(0.6)}]}
+        cahayaDoa={[]}
+        label={[{x: -110, y: -40, z: 40, isi: '"ENGKAU AKAN DIUJI"', mulai: 8, tinggi: 210, sampai: fr(0.5)}, {x: 120, y: 90, z: 40, isi: 'MENGOBATI ORANG SAKIT', jenis: 'naik', mulai: fr(0.55), tinggi: 240}]} />;
     case 'iso_v65_obati':
       return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.1, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}} pohonD={[[230, -200], [-260, 170]]}
         figur={[{...PEMUDA_65, x: -40, y: -30}, {x: 120, y: 40, warna: '#6B5A3A', pose: 'duduk', balik: true, menunduk: true}, {x: -170, y: 110, warna: '#4E5B7A', menunduk: true}, {x: 60, y: 160, warna: '#5C6B3A', pose: 'duduk', balik: true}]}
         cahayaDoa={[[120, 40], [-170, 110], [60, 160]]}
         label={[{x: -40, y: -30, z: 40, isi: 'BERDOA KEPADA ALLAH', jenis: 'emas', mulai: 8, tinggi: 230}]} />;
     case 'iso_v65_hadiah':
-    case 'iso_v65_sembuh': {
-      const sembuh = latar === 'iso_v65_sembuh';
-      return <Kota durasi={durasi} waktu={sembuh ? 'fajar' : 'siang'} kam={[[0, 0, 0, 1.9, 0.25], [1, 0, 0, 2.2, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}} pohonD={[[230, -200], [-260, 170]]}
+      // teman raja yang buta datang dituntun pelayan yang membawa hadiah
+      return <Kota durasi={durasi} kam={[[0, 60, 40, 2.3, 0.25], [1, 0, -10, 2.5, 0.32]]} pulau={{...PASIR, w: 640, d: 560}} pohonD={[[240, -220], [-280, 190]]}
+        jalur={[[330, 50], [180, 50], [60, 50]]} jalan={[0, 270]} utama={{...TEMAN_65, menunduk: true, balik: true}}
+        figur={[{...PEMUDA_65, x: -120, y: -60}, {x: 0, y: 0, ikutJalur: -80, warna: '#5C4434', tinggi: 300, gerak: 'tegur', langkah: true}, {x: 0, y: 0, ikutJalur: 90, warna: '#5C4434', tinggi: 300, gerak: 'angkat', langkah: true}]}
+        benda={[{x: -20, y: -10, w: 44, d: 36, h: 28, warna: '#D9A520'}, {x: 30, y: -40, w: 36, d: 32, h: 22, warna: '#B5473A'}]}
+        label={[{x: 0, y: 0, isi: 'TEMAN RAJA YANG BUTA', ikutJalan: true, mulai: 8, tinggi: 160, sampai: fr(0.55)}, {x: 10, y: -20, z: 30, isi: 'MEMBAWA BANYAK HADIAH', jenis: 'emas', mulai: fr(0.6), tinggi: 160}]} />;
+    case 'iso_v65_sembuh':
+      return <Kota durasi={durasi} waktu="fajar" kam={[[0, 0, 0, 1.9, 0.25], [1, 0, 0, 2.2, 0.32]]} tanpaUtama pulau={{...PASIR, w: 600, d: 520}} pohonD={[[230, -200], [-260, 170]]}
         benda={[{x: 30, y: 10, w: 50, d: 40, h: 30, warna: '#D9A520'}, {x: 90, y: -20, w: 40, d: 36, h: 24, warna: '#B5473A'}, {x: 40, y: -40, w: 34, d: 30, h: 22, warna: '#E8B830'}]}
-        figur={[{...PEMUDA_65, x: -110, y: -30, gerak: sembuh ? 'angkat' : 'tegur'}, {...TEMAN_65, x: 130, y: 70, balik: true, menunduk: !sembuh}]}
-        cahayaDoa={sembuh ? [[130, 70]] : []} sorot={sembuh ? {x: 130, y: 70, mulai: fr(0.3)} : undefined}
-        label={sembuh ? [{x: 130, y: 70, z: 40, isi: 'IA BERIMAN, ALLAH MENYEMBUHKANNYA', jenis: 'naik', mulai: fr(0.35), tinggi: 230}]
-          : [{x: 130, y: 70, z: 40, isi: 'TEMAN RAJA YANG BUTA', mulai: 8, tinggi: 220}, {x: 60, y: -10, z: 30, isi: 'BANYAK HADIAH', jenis: 'emas', mulai: fr(0.45), tinggi: 140}]} />;
-    }
+        figur={[{...PEMUDA_65, x: -110, y: -30, gerak: 'angkat'}, {...TEMAN_65, x: 130, y: 70, balik: true}]}
+        cahayaDoa={[[130, 70]]} sorot={{x: 130, y: 70, mulai: fr(0.3)}}
+        label={[{x: 130, y: 70, z: 40, isi: 'IA BERIMAN, ALLAH MENYEMBUHKANNYA', jenis: 'naik', mulai: fr(0.35), tinggi: 230}]} />;
     case 'iso_v66_teguh':
       return <Kota durasi={durasi} waktu="merah" kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 1.6, 0.3]]} tanpaUtama pulau={{...KAMAR, w: 620, d: 540, lantai: '#CDB48A', dinding: '#E8D8B8'}}
         benda={[{x: 200, y: -250, w: 16, d: 16, h: 260, warna: '#C9A271'}, {x: -290, y: 160, w: 16, d: 16, h: 260, warna: '#C9A271'}]} lampu={[[-100, -80, 0]]}
@@ -1477,19 +1576,20 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
     case 'iso_v66_guncang': {
       const guncang = latar === 'iso_v66_guncang';
       const fNow = useCurrentFrame();
-      const g = guncang ? interpolate(fNow, [fr(0.25), fr(0.35), fr(0.6), fr(0.7)], [0, 1, 1, 0], klem) * Math.sin(fNow * 0.8) * 6 : 0;
-      const pasukan: Figur[] = [{x: -40, y: -10, warna: '#5A4A40'}, {x: 60, y: 30, warna: '#5A4A40', balik: true}, {x: -10, y: 70, warna: '#5A4A40'}].map((p) => ({...p, z: 210, kain: '#8A3A32', tinggi: 300, hilang: guncang ? fr(0.45) : undefined}));
-      return <Kota durasi={durasi} waktu={guncang ? 'merah' : 'siang'} kam={[[0, -20 + g, -20 - g, 1.6, 0.25], [1, -10 + g, -10 - g, 1.9, 0.32]]} tanpaUtama pulau={{...PASIR_GUA, w: 660, d: 580}}
-        benda={[{x: -200, y: -190, w: 380, d: 340, h: 90, warna: '#9C7A55'}, {x: -150, y: -140, w: 280, d: 250, h: 70, z0: 90, warna: '#A8875F'}, {x: -100, y: -90, w: 190, d: 170, h: 50, z0: 160, warna: '#B4946A'}]}
-        figur={[{...PEMUDA_65, x: 10, y: 0, z: 210, gerak: guncang ? 'angkat' : 'diam'}, ...pasukan]}
-        label={guncang ? [{x: 10, y: 0, z: 240, isi: 'GUNUNG BERGUNCANG', jenis: 'turun', mulai: fr(0.3), tinggi: 220}] : [{x: 10, y: 0, z: 240, isi: 'DIBAWA KE PUNCAK GUNUNG', mulai: 8, tinggi: 220}]} />;
+      const g = guncang ? interpolate(fNow, [fr(0.25), fr(0.35), fr(0.6), fr(0.7)], [0, 1, 1, 0], klem) : 0;
+      const [gx, gy, gh] = [-40, -40, 360];
+      const pasukan: Figur[] = [{x: gx - 30, y: gy + 5}, {x: gx + 25, y: gy + 20, balik: true}, {x: gx - 5, y: gy + 35}].map((p) => ({...p, z: gh, warna: '#5A4A40', kain: '#8A3A32', tinggi: 290, hilang: guncang ? fr(0.42) : undefined}));
+      return <Kota durasi={durasi} waktu={guncang ? 'merah' : 'siang'} kam={[[0, gx - 120, gy - 120, 1.35, 0.25], [1, gx - 110, gy - 110, 1.5, 0.3]]} tanpaUtama pulau={{...PASIR_GUA, w: 680, d: 600}}
+        gunungBesar={{x: gx, y: gy, r: 250, h: gh, guncang: g}} pohonD={[[250, 230], [-300, 220]]}
+        figur={[{...PEMUDA_65, x: gx, y: gy - 10, z: gh, gerak: guncang ? 'angkat' : 'diam'}, ...pasukan]}
+        label={guncang ? [{x: gx, y: gy, z: gh + 20, isi: 'GUNUNG BERGUNCANG', jenis: 'turun', mulai: fr(0.3), tinggi: 220}] : [{x: gx, y: gy, z: gh + 20, isi: 'DIBAWA KE PUNCAK GUNUNG', mulai: 8, tinggi: 220}]} />;
     }
     case 'iso_v66_perahu': {
-      const pasukan: Figur[] = [{x: -60, y: -20}, {x: 60, y: 20}].map((p, i) => ({...p, z: 40, warna: '#5A4A40', kain: '#8A3A32', tinggi: 290, balik: i > 0, hilang: fr(0.5)}));
-      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.8, 0.25], [1, 0, 0, 2.1, 0.32]]} tanpaUtama pulau={{w: 680, d: 600, lantai: '#4F86A8', sisi: '#2E5A78'}}
-        benda={[{x: -150, y: -60, w: 300, d: 110, h: 40, warna: '#7A5634'}]}
-        figur={[{...PEMUDA_65, x: 0, y: 0, z: 40}, ...pasukan]}
-        label={[{x: 0, y: 0, z: 60, isi: 'DIBAWA KE TENGAH LAUT', mulai: 8, tinggi: 220}, {x: 0, y: 0, z: 60, isi: 'PERAHU MEREKA TERBALIK', jenis: 'turun', mulai: fr(0.5), tinggi: 330}]} />;
+      const t = interpolate(useCurrentFrame(), [fr(0.5), fr(0.75)], [0, 1], klem);
+      const naik: Figur[] = [{...PEMUDA_65, x: -10, y: 0}, {x: -80, y: -10, warna: '#5A4A40', kain: '#8A3A32', tinggi: 290}, {x: 70, y: 10, warna: '#5A4A40', kain: '#8A3A32', tinggi: 290, balik: true}];
+      return <Kota durasi={durasi} kam={[[0, 0, 0, 1.7, 0.25], [1, 0, 0, 1.95, 0.32]]} tanpaUtama pulau={{w: 700, d: 620, lantai: '#4F86A8', sisi: '#2E5A78'}}
+        perahu={{x: 0, y: 0, terbalik: t}} figur={naik.map((n) => ({...n, z: 46, hilang: fr(0.45)}))}
+        label={[{x: 0, y: 0, z: 60, isi: 'DIBAWA KE TENGAH LAUT', mulai: 8, tinggi: 330, sampai: fr(0.48)}, {x: 0, y: 0, z: 30, isi: 'PERAHU MEREKA TERBALIK', jenis: 'turun', mulai: fr(0.55), tinggi: 300}]} />;
     }
     case 'iso_v67_lapangan':
     case 'iso_v67_beriman': {

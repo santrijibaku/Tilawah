@@ -12076,7 +12076,7 @@
             "latar": "iso_v64_pangku",
             "latar_per_kalimat": [
               "iso_v64_pangku@dekat",
-              "iso_v64_saad@samping"
+              "iso_v64_saad"
             ],
             "badge": "KISAH DALAM HADIST"
           },
@@ -12086,7 +12086,7 @@
             "selesai": 18.35,
             "latar": "iso_v64_utusan",
             "latar_per_kalimat": [
-              "iso_v64_utusan@samping"
+              "iso_v64_utusan"
             ]
           },
           {
@@ -12097,7 +12097,7 @@
             "latar_per_kalimat": [
               "iso_majelis_nur@dekat",
               "iso_v64_utusan@dolly",
-              "iso_v64_utusan@geser"
+              "iso_v64_utusan"
             ],
             "badge": "Muttafaq 'alaih",
             "label_kartu": "SABDA RASULULLAH ﷺ"
@@ -12108,12 +12108,12 @@
             "selesai": 75.04,
             "latar": "iso_v64_berangkat",
             "latar_per_kalimat": [
-              "iso_v64_utusan@rendah",
-              "iso_v64_berangkat@putar",
+              "iso_v64_utusan",
+              "iso_v64_berangkat",
               "iso_v64_pangku@dekat",
-              "iso_v64_saad@samping",
+              "iso_v64_saad",
               "iso_v64_pangku@dolly",
-              "iso_v64_rahmat@geser"
+              "iso_v64_rahmat"
             ]
           },
           {
@@ -12122,9 +12122,9 @@
             "selesai": 86.02,
             "latar": "iso_v64_rahmat",
             "latar_per_kalimat": [
-              "iso_v64_rahmat@samping",
+              "iso_v64_rahmat",
               "iso_v64_pangku@dolly",
-              "iso_v64_rahmat@geser"
+              "iso_v64_rahmat"
             ],
             "badge": "Riyadus Shalihin No. 29",
             "label_kartu": "DARI SATU KISAH"
@@ -12319,11 +12319,11 @@
             "latar": "iso_v65_istana",
             "latar_per_kalimat": [
               "iso_v65_istana@samping",
-              "iso_v65_rahib@geser",
-              "iso_v65_hadang@dolly",
-              "iso_v65_lempar@dekat",
-              "iso_v65_obati@samping",
-              "iso_v65_hadiah@rendah"
+              "iso_v65_jalan",
+              "iso_v65_hadang",
+              "iso_v65_lempar",
+              "iso_v65_diuji",
+              "iso_v65_hadiah"
             ]
           },
           {
@@ -12511,7 +12511,7 @@
             "selesai": 9.26,
             "latar": "iso_v66_gunung",
             "latar_per_kalimat": [
-              "iso_v66_gunung@dekat",
+              "iso_v66_guncang@dekat",
               "iso_v66_perahu@samping"
             ],
             "badge": "KISAH DALAM HADIST (2/3)"
@@ -12535,7 +12535,7 @@
             "latar": "iso_v66_gunung",
             "latar_per_kalimat": [
               "iso_v66_gunung@dekat",
-              "iso_v66_guncang@samping",
+              "iso_v66_guncang",
               "iso_v66_perahu@dolly",
               "iso_v66_kembali@samping"
             ],

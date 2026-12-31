@@ -26,7 +26,7 @@
       "latar": "iso_v64_pangku",
       "latar_per_kalimat": [
         "iso_v64_pangku@dekat",
-        "iso_v64_saad@samping"
+        "iso_v64_saad"
       ],
       "kalimat": [
         "Air mata Nabi ﷺ *berlinang.*",
@@ -38,7 +38,7 @@
       "jenis": "ilustrasi",
       "latar": "iso_v64_utusan",
       "latar_per_kalimat": [
-        "iso_v64_utusan@samping"
+        "iso_v64_utusan"
       ],
       "kalimat": [
         "Usamah bin Zaid meriwayatkan, putri Nabi ﷺ mengirim kabar: putraku *menjelang wafat*, datanglah."
@@ -50,7 +50,7 @@
       "latar_per_kalimat": [
         "iso_majelis_nur@dekat",
         "iso_v64_utusan@dolly",
-        "iso_v64_utusan@geser"
+        "iso_v64_utusan"
       ],
       "kalimat": [
         "Beliau mengirim salam dan *pesan:*",
@@ -65,12 +65,12 @@
       "jenis": "ilustrasi",
       "latar": "iso_v64_berangkat",
       "latar_per_kalimat": [
-        "iso_v64_utusan@rendah",
-        "iso_v64_berangkat@putar",
+        "iso_v64_utusan",
+        "iso_v64_berangkat",
         "iso_v64_pangku@dekat",
-        "iso_v64_saad@samping",
+        "iso_v64_saad",
         "iso_v64_pangku@dolly",
-        "iso_v64_rahmat@geser"
+        "iso_v64_rahmat"
       ],
       "kalimat": [
         "Putrinya mengutus lagi, *bersumpah* agar beliau datang.",
@@ -85,9 +85,9 @@
       "jenis": "pelajaran",
       "latar": "iso_v64_rahmat",
       "latar_per_kalimat": [
-        "iso_v64_rahmat@samping",
+        "iso_v64_rahmat",
         "iso_v64_pangku@dolly",
-        "iso_v64_rahmat@geser"
+        "iso_v64_rahmat"
       ],
       "kalimat": [
         "Semua milik Allah, *kembali* kepada-Nya.",

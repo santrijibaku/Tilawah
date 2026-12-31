@@ -39,11 +39,11 @@
       "latar": "iso_v65_istana",
       "latar_per_kalimat": [
         "iso_v65_istana@samping",
-        "iso_v65_rahib@geser",
-        "iso_v65_hadang@dolly",
-        "iso_v65_lempar@dekat",
-        "iso_v65_obati@samping",
-        "iso_v65_hadiah@rendah"
+        "iso_v65_jalan",
+        "iso_v65_hadang",
+        "iso_v65_lempar",
+        "iso_v65_diuji",
+        "iso_v65_hadiah"
       ],
       "kalimat": [
         "Rasulullah ﷺ bercerita: dahulu ada seorang *raja* dengan tukang sihirnya. Tukang sihir itu meminta seorang pemuda untuk diajari sihir.",
