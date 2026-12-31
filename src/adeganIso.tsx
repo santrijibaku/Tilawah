@@ -1403,14 +1403,14 @@ const latarIsoDasar = (latar: string, durasi: number): React.ReactNode | null =>
       const pohon: Titik[] = [[-120, -120]];
       const L: LabelDunia[] = {
         hilang: [{x: 0, y: 0, isi: 'UNTANYA LEPAS', ikutJalan: true, mulai: 10, tinggi: 170}],
-        sendiri: [{x: 60, y: 60, z: 40, isi: 'BEKAL IKUT HILANG', jenis: 'turun', mulai: 10, tinggi: 220}],
+        sendiri: [{x: -20, y: -20, z: 40, isi: 'BEKAL IKUT HILANG', jenis: 'turun', mulai: 10, tinggi: 220}],
         pohon: [{x: -60, y: -40, z: 20, isi: 'PUTUS ASA', jenis: 'turun', mulai: 10, tinggi: 170}],
         kembali: [{x: 40, y: -70, z: 60, isi: 'UNTANYA KEMBALI', jenis: 'naik', mulai: fr(0.35), tinggi: 230}],
         gembira: [{x: 0, y: 0, z: 60, isi: 'SANGAT GEMBIRA', jenis: 'emas', mulai: 10, tinggi: 260}],
       }[j] as LabelDunia[];
       const unta: Figur = {x: 110, y: -40, pose: 'unta', tanpaPenunggang: true, balik: true};
       const fig: Figur[] = j === 'hilang' ? [{...MUSAFIR_50, x: -90, y: 60, gerak: 'angkat'}]
-        : j === 'sendiri' ? [{...MUSAFIR_50, x: 60, y: 60, menunduk: true}]
+        : j === 'sendiri' ? [{...MUSAFIR_50, x: -20, y: -20, menunduk: true}]
         : j === 'pohon' ? [{...MUSAFIR_50, x: -60, y: -40, pose: 'baring'}]
         : j === 'kembali' ? [{...MUSAFIR_50, x: -50, y: 10, pose: 'baring'}, {...unta, x: 40, y: -70, muncul: fr(0.25)}]
         : [{...MUSAFIR_50, x: -10, y: -10, gerak: 'angkat', balik: true}, {...unta, x: 100, y: -20}];
