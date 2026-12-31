@@ -1679,7 +1679,7 @@ const AdeganWahyuDi: React.FC<{
         }}
       />
       <Cahaya x={x} y={40} r={420} warna={warna} kuat={turun} />
-      {nabi ? <HadirNabi x={x} tanah={tanah} duduk={!berdiri} kuat={0.9} /> : <Cahaya x={x} y={tanah} r={300 * turun + 1} warna={warna} kuat={turun * 0.85} />}
+      {nabi ? <HadirNabi x={x} tanah={tanah} duduk={!berdiri} {...(berdiri ? {} : {bentuk: {l: MAKAN, i: 2, t: 235}, tinggiP: 340, lebarP: 270})} kuat={0.9} /> : <Cahaya x={x} y={tanah} r={300 * turun + 1} warna={warna} kuat={turun * 0.85} />}
       <Butiran jumlah={26} warna={malam ? '#E6F4FF' : '#FFF4D8'} atas={0} bawah={tanah} ukuran={5} />
     </Panggung>
   );
@@ -1740,15 +1740,26 @@ const kepalaMenunduk = (f: number): Bagian[] => {
     {cx: 445, cy: 315, rx: 110, ry: 90, px: 352, py: 360, sudut: aktif * (5 * Math.sin(f / 6.5) - 2)},
   ];
 };
-const AdeganLaporNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
-  <Panggung latar="masjid-luar" durasi={d} redup={redup} zoom={[1.02, 1.06]} titik="50% 70%" geser={[0, 0]}>
-    <HadirNabi x={560} tanah={1245} duduk kuat={1.2} />
-    <TokohUrutan urutan={[{g: {l: MAJELIS, i: 3}, mulai: 0}]} x={930} y={1290} skala={0.42} goyang={0.6} tunda={30} cermin hormatKe={560} />
-    <Peran babak={[{g: {l: MAJELIS, i: 1}, dari: 0, x: 210, y: 1335, s: 0.5, bicara: true, bagian: kepalaMenunduk}]} />
-    <TokohUrutan urutan={[{g: {l: MAJELIS, i: 4}, mulai: 0}]} x={760} y={1420} skala={0.5} goyang={0.5} tunda={50} cermin />
-    <Butiran jumlah={14} atas={600} bawah={1250} warna="#FFEBC0" />
-  </Panggung>
-);
+// wahyu: kabar disampaikan, lalu sinar wahyu turun di majelis yang sama (bukan di tempat lain)
+const AdeganLaporNabi: React.FC<{durasi: number; redup?: boolean; wahyu?: boolean}> = ({durasi: d, redup, wahyu}) => {
+  const f = useCurrentFrame();
+  const t0 = d * 0.7;
+  const turun = wahyu ? interpolate(f, [t0, t0 + 40], [0, 1], {...klem, easing: Easing.out(Easing.cubic)}) : 0;
+  const diam = wahyu && f > t0;
+  return (
+    <Panggung latar="masjid-luar" durasi={d} redup={redup} zoom={[1.02, 1.06]} titik="50% 70%" geser={[0, 0]}>
+      {wahyu ? (
+        <div style={{position: 'absolute', left: 560 - 90, top: -200, width: 180, height: (1245 + 200) * turun, mixBlendMode: 'screen', filter: 'blur(10px)',
+          background: 'linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(255,236,190,.45) 35%, rgba(255,250,232,.8) 50%, rgba(255,236,190,.45) 65%, rgba(0,0,0,0) 100%)'}} />
+      ) : null}
+      <HadirNabi x={560} tanah={1240} duduk bentuk={{l: MAKAN, i: 2, t: 245}} tinggiP={350} lebarP={280} kuat={1.1} />
+      <TokohUrutan urutan={[{g: {l: MAJELIS, i: 3}, mulai: 0}]} x={930} y={1290} skala={0.42} goyang={diam ? 0.25 : 0.6} tunda={30} cermin hormatKe={560} />
+      <Peran babak={[{g: {l: MAJELIS, i: 1}, dari: 0, x: 210, y: 1335, s: 0.5, bicara: !diam, bagian: kepalaMenunduk}]} />
+      <TokohUrutan urutan={[{g: {l: MAJELIS, i: 4}, mulai: 0}]} x={760} y={1420} skala={0.5} goyang={diam ? 0.2 : 0.5} tunda={50} cermin />
+      <Butiran jumlah={14} atas={600} bawah={1250} warna="#FFEBC0" />
+    </Panggung>
+  );
+};
 
 // Halaman rumah yang teduh: dua-tiga orang duduk berbincang di bawah pohon
 const AdeganHalamanDuduk: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => (
@@ -2332,6 +2343,7 @@ const RAGAM: Record<string, (d: number, r?: boolean) => React.ReactNode> = {
   lukis_salam_gang: (d, r) => <AdeganSalamGang durasi={d} redup={r} />,
   lukis_menuju_masjid: (d, r) => <AdeganMenujuMasjid durasi={d} redup={r} />,
   lukis_k_lapor_nabi: (d, r) => <AdeganLaporNabi durasi={d} redup={r} />,
+  lukis_k_lapor_wahyu: (d, r) => <AdeganLaporNabi durasi={d} redup={r} wahyu />,
 };
 
 // Gaya lukis-3D: daftar gambar AI ('lukis3d:a,b,c'); tiap shot kamera (+-5 dtk) ganti gambar berikutnya
