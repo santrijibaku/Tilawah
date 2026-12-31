@@ -1631,7 +1631,8 @@ const AdeganSaiCahaya: React.FC<{durasi: number; redup?: boolean}> = ({durasi, r
 const AdeganMajelisTanya: React.FC<{durasi: number; redup?: boolean; wahyu?: boolean}> = ({durasi, redup, wahyu}) => {
   const f = useCurrentFrame();
   const pov = !wahyu && durasi > 120 && f >= Math.round(durasi * 0.55);
-  const turun = wahyu ? interpolate(f, [8, 48], [0, 1], {...klem, easing: Easing.out(Easing.cubic)}) : 0;
+  const t0 = durasi * 0.72; // sinar turun saat "Maka turunlah ayat ini"; sebelumnya sahabat masih bertanya
+  const turun = wahyu ? interpolate(f, [t0, t0 + 40], [0, 1], {...klem, easing: Easing.out(Easing.cubic)}) : 0;
   // majelis melingkar: Nabi ﷺ di tengah belakang menghadap depan; sahabat di kiri-kanan menghadap beliau,
   // dua sahabat di depan terlihat dari belakang (menghadap beliau). [i, x, y, skala, bicara, cermin]
   const posisi: [number, number, number, number, boolean, boolean][] = [
@@ -1648,7 +1649,7 @@ const AdeganMajelisTanya: React.FC<{durasi: number; redup?: boolean; wahyu?: boo
       ) : null}
       <HadirNabi x={555} tanah={1115} duduk bentuk={{l: MAKAN, i: 2, t: 228}} tinggiP={330} lebarP={260} kuat={pov ? 0.8 : 1} />
       {posisi.map(([i, x, y, sk, b, c], k) => (
-        <TokohUrutan key={k} urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} goyang={wahyu ? 0.25 : 0.7} tunda={k * 23} bicara={b && !wahyu} cermin={c} hormatKe={b || i === 4 ? undefined : 555} />
+        <TokohUrutan key={k} urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} goyang={wahyu && f > t0 ? 0.25 : 0.7} tunda={k * 23} bicara={b && !(wahyu && f > t0)} cermin={c} hormatKe={b || i === 4 ? undefined : 555} />
       ))}
       <Butiran jumlah={24} atas={600} bawah={1250} warna="#FFEBC0" />
       {pov ? <CahayaDepan sisi="kanan" /> : null}

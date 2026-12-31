@@ -93,9 +93,8 @@
       ],
       "ekor": 1.2,
       "kalimat": [
-        "Maka, Allah menurunkan *ayat ini*.",
-        "*Aisyah* radhiyallahu 'anha menjelaskan: ayat ini turun tentang mereka yang *merasa berat* itu.",
-        "Beliau juga berkata: Rasulullah ﷺ telah *mencontohkan sa'i* antara keduanya, maka *tidak boleh* seorang pun meninggalkannya.",
+        "Sebagian sahabat Anshar *merasa berat* berjalan antara Shafa dan Marwah, lalu *bertanya* kepada Rasulullah ﷺ. Maka turunlah *ayat ini*.",
+        "*Aisyah* radhiyallahu 'anha berkata: Rasulullah ﷺ telah *mencontohkan sa'i* antara keduanya, maka *tidak boleh* seorang pun meninggalkannya.",
         "Apa pelajarannya untuk kita? Simak di *part 3*."
       ],
       "adegan": [
@@ -115,18 +114,12 @@
         {
           "jenis": "ilustrasi",
           "dari": 1,
-          "latar": "lukis_halaman_pohon",
-          "badge": "PENJELASAN AISYAH"
-        },
-        {
-          "jenis": "ilustrasi",
-          "dari": 2,
           "latar": "lukis_sai_cahaya",
           "badge": "SA'I"
         },
         {
           "jenis": "bersambung",
-          "dari": 3,
+          "dari": 2,
           "latar": "lukis_kebun_kurma",
           "badge": "ASBABUN NUZUL · PART 2",
           "judul": "PART 3",
