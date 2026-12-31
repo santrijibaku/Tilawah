@@ -31,3 +31,8 @@ Sudah disetujui (acc). Tayangkan berurutan dari atas.
 | 25 | 25 | Bersuci itu separuh iman. Ini lanjutannya ✨ | `out/hadist-60-lengkap.mp4` | `caption/video-60.txt` |
 | 26 | 26 | Pemberian terbaik bukan harta, tapi ini 🎁 | `out/hadist-61-lengkap.mp4` | `caption/video-61.txt` |
 | 27 | 27 | Semua urusan orang beriman itu baik. Kok bisa? 🌤️ | `out/hadist-62-lengkap.mp4` | `caption/video-62.txt` |
+| 28 | 28 | Fathimah menangis melihat ayahnya sakit. Apa jawaban Nabi ﷺ? 🤍 | `out/hadist-63-lengkap.mp4` | `caption/video-63.txt` |
+| 29 | 29 | Air mata Nabi ﷺ menetes. Sa'd bertanya: apa ini? 💧 | `out/hadist-64-lengkap.mp4` | `caption/video-64.txt` |
+| 30 | 30 | Disuruh belajar sihir, ia justru memilih iman (1/3) ✨ | `out/hadist-65-lengkap.mp4` | `caption/video-65.txt` |
+| 31 | 30 | Gunung berguncang, perahu terbalik, ia tetap selamat (2/3) 🌊 | `out/hadist-66-lengkap.mp4` | `caption/video-66.txt` |
+| 32 | 30 | Wafatnya membuat seluruh rakyat beriman (3/3) 🔥 | `out/hadist-67-lengkap.mp4` | `caption/video-67.txt` |
