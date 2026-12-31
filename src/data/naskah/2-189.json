@@ -1,0 +1,97 @@
+{
+  "_catatan": "PERLU DIPERIKSA: ringkasan kisah dan pelajaran ditulis oleh AI (Claude) dengan kalimat sendiri. Arti ayat memakai terjemah Kemenag RI persis (api.alquran.cloud id.indonesian). Riwayat Al-Bara' bin 'Azib (HR Bukhari no. 1803 & 4512; Muslim no. 3026; Al-Wahidi, Asbab al-Nuzul): 'Ayat ini turun tentang kami. Dahulu kaum Anshar, apabila berhaji lalu pulang, tidak masuk rumah dari arah pintunya, tetapi dari arah belakangnya. Lalu datang seorang lelaki Anshar dan masuk dari arah pintunya, maka seakan-akan ia dicela karenanya. Lalu turunlah: Wa laisal birru...' Riwayat ini sahih untuk potongan 'bukanlah kebajikan memasuki rumah dari belakangnya'. Riwayat tentang pertanyaan bulan sabit (Mu'adz & Tsa'labah) lemah, maka tidak dikisahkan; bagian itu hanya dibacakan terjemahnya. Nama lelaki Anshar tidak disebut di riwayat Bukhari, maka narasi: 'seorang lelaki Anshar'. Adab: Nabi ﷺ hanya cahaya; tokoh tanpa wajah.",
+  "perlu_diperiksa": true,
+  "surah": 2,
+  "ayat": 189,
+  "nama_surah": "Al-Baqarah",
+  "sumber_kisah": "Al-Bara' bin 'Azib; Shahih Bukhari & Muslim; Al-Wahidi, Asbab al-Nuzul",
+  "qari": "",
+  "arab": "يَسْـَٔلُونَكَ عَنِ ٱلْأَهِلَّةِ ۖ قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ ۗ وَلَيْسَ ٱلْبِرُّ بِأَن تَأْتُوا۟ ٱلْبُيُوتَ مِن ظُهُورِهَا وَلَٰكِنَّ ٱلْبِرَّ مَنِ ٱتَّقَىٰ ۗ وَأْتُوا۟ ٱلْبُيُوتَ مِنْ أَبْوَٰبِهَا ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
+  "bacaan": {
+    "folder": "narasi/asbab-2-189",
+    "mode": "terjemah",
+    "pembuka_terjemah": "Allah berfirman, yang artinya:",
+    "keterangan_bacaan": "Dibacakan terjemahnya (Kemenag RI)"
+  },
+  "arti": [
+    {
+      "kata": 0,
+      "isi": "Mereka bertanya kepadamu tentang *bulan sabit*."
+    },
+    {
+      "kata": 3,
+      "isi": "Katakanlah: \"Bulan sabit itu adalah *tanda-tanda waktu* bagi manusia dan (bagi ibadat) haji;"
+    },
+    {
+      "kata": 8,
+      "isi": "Dan *bukanlah kebajikan* memasuki rumah-rumah dari belakangnya,"
+    },
+    {
+      "kata": 15,
+      "isi": "akan tetapi kebajikan itu ialah kebajikan *orang yang bertakwa*."
+    },
+    {
+      "kata": 19,
+      "isi": "Dan masuklah ke rumah-rumah itu *dari pintu-pintunya*;"
+    },
+    {
+      "kata": 23,
+      "isi": "dan *bertakwalah kepada Allah* agar kamu beruntung."
+    }
+  ],
+  "pelajaran": [
+    "Kebajikan itu takwa",
+    "Ibadah ikut tuntunan",
+    "Bulan sabit tanda waktu"
+  ],
+  "arab_penutup": "وَلَٰكِنَّ ٱلْبِرَّ مَنِ ٱتَّقَىٰ",
+  "part": [
+    {
+      "nomor": 1,
+      "narasi": "narasi/asbab-2-189/part-1.mp3",
+      "ekor": 1.2,
+      "kalimat": [
+        "Dulu, ada yang pulang haji tapi *tidak masuk* lewat pintu rumahnya.",
+        "Ini kisah turunnya Al-Baqarah *ayat 189*.",
+        "Sahabat *Al-Bara' bin 'Azib* berkata: \"Ayat ini turun tentang kami, kaum *Anshar*.\"",
+        "Dahulu, bila kaum Anshar *pulang dari haji*, mereka tidak masuk rumah dari *pintunya*.",
+        "Mereka masuk dari arah *belakang* rumah.",
+        "Lalu, seorang lelaki Anshar pulang, dan masuk dari *pintu rumahnya*.",
+        "Orang-orang pun seakan *mencelanya* karena hal itu.",
+        "Bagaimana Allah menjawabnya? Simak di *part 2*."
+      ],
+      "adegan": []
+    },
+    {
+      "nomor": 2,
+      "narasi": "narasi/asbab-2-189/part-2-narasi.mp3",
+      "sisip_bacaan_setelah": 0,
+      "bacaan_kata": [
+        0,
+        26
+      ],
+      "ekor": 1.2,
+      "kalimat": [
+        "Seorang Anshar *dicela* karena masuk rumah lewat pintunya. Lalu turunlah *ayat ini*.",
+        "Kebajikan itu bukan soal arah masuk rumah, tetapi *takwa* kepada Allah.",
+        "Apa pelajarannya untuk kita? Simak di *part 3*."
+      ],
+      "adegan": []
+    },
+    {
+      "nomor": 3,
+      "narasi": "narasi/asbab-2-189/part-3.mp3",
+      "ekor": 2.2,
+      "kalimat": [
+        "Apa pelajaran dari *ayat 189*?",
+        "Ingat kisahnya: kaum Anshar masuk rumah *dari belakang*, lalu Allah *meluruskannya*.",
+        "*Pertama*: kebajikan sejati adalah *takwa*, bukan kebiasaan yang dibuat-buat.",
+        "*Kedua*: ibadah mengikuti *tuntunan*, jangan menambah aturan sendiri.",
+        "*Ketiga*: bulan sabit adalah *tanda waktu*, bagi manusia dan ibadah haji.",
+        "Kisah ini diriwayatkan *Al-Bara' bin 'Azib* dalam *Shahih Bukhari* dan *Muslim*.",
+        "*Follow*, supaya tidak ketinggalan *kisah berikutnya*."
+      ],
+      "adegan": []
+    }
+  ]
+}
