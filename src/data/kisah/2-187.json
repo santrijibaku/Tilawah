@@ -127,61 +127,177 @@
      "mulai": 0.0,
      "selesai": 4.64,
      "isi": "Dulu, waktu berbuka bisa *hilang*, hanya karena *tertidur*.",
-     "lama_ucap": 3.98
+     "lama_ucap": 3.98,
+     "kata": [
+      0.1,
+      0.76,
+      1.0,
+      1.48,
+      1.76,
+      2.56,
+      3.0,
+      3.3
+     ]
     },
     {
      "mulai": 4.64,
      "selesai": 8.99,
      "isi": "Ini kisah turunnya Al-Baqarah *ayat 187*.",
-     "lama_ucap": 3.6
+     "lama_ucap": 3.6,
+     "kata": [
+      0.1,
+      0.22,
+      0.68,
+      1.1,
+      1.82,
+      2.18
+     ]
     },
     {
      "mulai": 8.99,
      "selesai": 17.19,
      "isi": "Di awal diwajibkannya puasa, siapa yang *tertidur* sebelum berbuka, tidak boleh makan malam itu, hingga *sore berikutnya*.",
-     "lama_ucap": 7.45
+     "lama_ucap": 7.45,
+     "kata": [
+      0.1,
+      0.17,
+      0.47,
+      1.09,
+      2.13,
+      2.53,
+      2.69,
+      3.17,
+      3.55,
+      4.45,
+      4.63,
+      4.97,
+      5.29,
+      5.61,
+      6.23,
+      6.58,
+      6.93
+     ]
     },
     {
      "mulai": 17.19,
      "selesai": 21.91,
      "isi": "Seorang sahabat Anshar sedang berpuasa, sambil *bekerja* seharian.",
-     "lama_ucap": 3.97
+     "lama_ucap": 3.97,
+     "kata": [
+      0.1,
+      0.37,
+      0.81,
+      1.25,
+      1.59,
+      2.59,
+      2.95,
+      3.41
+     ]
     },
     {
      "mulai": 21.91,
      "selesai": 28.02,
      "isi": "Saat waktu berbuka tiba, ia pulang dan bertanya kepada istrinya: \"Adakah *makanan*?\"",
-     "lama_ucap": 5.36
+     "lama_ucap": 5.36,
+     "kata": [
+      0.1,
+      0.37,
+      0.59,
+      0.97,
+      1.95,
+      2.07,
+      2.53,
+      2.71,
+      3.15,
+      3.41,
+      4.43,
+      4.85
+     ]
     },
     {
      "mulai": 28.02,
      "selesai": 33.61,
      "isi": "Istrinya menjawab: \"Tidak ada, tapi aku akan pergi *mencarikannya*.\"",
-     "lama_ucap": 4.84
+     "lama_ucap": 4.84,
+     "kata": [
+      0.1,
+      0.48,
+      1.32,
+      1.58,
+      2.38,
+      2.82,
+      3.24,
+      3.44,
+      3.7
+     ]
     },
     {
      "mulai": 33.61,
      "selesai": 36.69,
      "isi": "Karena sangat lelah, ia pun *tertidur*.",
-     "lama_ucap": 2.33
+     "lama_ucap": 2.33,
+     "kata": [
+      0.1,
+      0.27,
+      0.55,
+      1.49,
+      1.59,
+      1.79
+     ]
     },
     {
      "mulai": 36.69,
      "selesai": 42.16,
      "isi": "Saat istrinya kembali dan melihatnya, ia berkata: \"*Rugilah engkau*.\"",
-     "lama_ucap": 4.72
+     "lama_ucap": 4.72,
+     "kata": [
+      0.1,
+      0.39,
+      0.77,
+      1.19,
+      1.37,
+      2.45,
+      2.57,
+      3.61,
+      3.91
+     ]
     },
     {
      "mulai": 42.16,
      "selesai": 46.3,
      "isi": "Esok harinya, saat *tengah hari*, ia *jatuh pingsan*.",
-     "lama_ucap": 3.38
+     "lama_ucap": 3.38,
+     "kata": [
+      0.24,
+      0.24,
+      1.08,
+      1.22,
+      1.52,
+      2.34,
+      2.46,
+      2.92
+     ]
     },
     {
      "mulai": 46.3,
      "selesai": 54.53,
      "isi": "Kejadian ini disampaikan kepada Nabi ﷺ. Apa yang turun? Simak di *part 2*.",
-     "lama_ucap": 6.88
+     "lama_ucap": 6.88,
+     "kata": [
+      0.1,
+      0.42,
+      0.74,
+      1.42,
+      1.68,
+      3.0,
+      4.32,
+      4.52,
+      4.68,
+      5.52,
+      5.94,
+      6.1,
+      6.32
+     ]
     }
    ]
   },
@@ -309,103 +425,225 @@
      "mulai": 0.0,
      "selesai": 6.288,
      "isi": "Sahabat Anshar yang *tertidur* itu, esoknya *jatuh pingsan*. Maka turunlah *ayat ini*.",
-     "lama_ucap": 5.92
+     "lama_ucap": 5.92,
+     "kata": [
+      0.1,
+      0.47,
+      0.84,
+      0.98,
+      1.42,
+      2.18,
+      2.72,
+      3.18,
+      4.18,
+      4.6,
+      5.4,
+      5.72
+     ]
     },
     {
      "mulai": 6.6,
      "selesai": 9.42,
      "isi": "Allah berfirman, yang artinya:",
-     "lama_ucap": 2.15
+     "lama_ucap": 2.15,
+     "kata": [
+      0.1,
+      0.86,
+      1.62,
+      1.68
+     ]
     },
     {
      "mulai": 9.42,
      "selesai": 20.52,
      "isi": "Dihalalkan bagi kamu pada *malam hari bulan puasa* bercampur dengan isteri-isteri kamu; mereka adalah *pakaian bagimu*, dan kamupun adalah pakaian bagi mereka.",
-     "lama_ucap": 10.43
+     "lama_ucap": 10.43,
+     "kata": [
+      0.1,
+      0.68,
+      0.96,
+      1.26,
+      1.56,
+      1.88,
+      2.18,
+      2.5,
+      2.98,
+      3.9,
+      4.35,
+      4.8,
+      5.72,
+      6.18,
+      6.48,
+      7.1,
+      7.92,
+      8.3,
+      8.68,
+      9.14,
+      9.8,
+      10.1
+     ]
     },
     {
      "mulai": 20.52,
      "selesai": 29.27,
      "isi": "Allah mengetahui bahwasanya kamu tidak dapat menahan nafsumu, karena itu Allah *mengampuni kamu* dan *memberi maaf* kepadamu.",
-     "lama_ucap": 8.08
+     "lama_ucap": 8.08,
+     "kata": [
+      0.1,
+      0.34,
+      1.06,
+      1.72,
+      2.1,
+      2.4,
+      2.98,
+      3.56,
+      4.14,
+      4.4,
+      5.14,
+      5.44,
+      5.94,
+      6.34,
+      6.76,
+      7.16,
+      7.5
+     ]
     },
     {
      "mulai": 29.27,
      "selesai": 35.64,
      "isi": "Maka sekarang campurilah mereka dan ikutilah apa yang telah *ditetapkan Allah* untukmu,",
-     "lama_ucap": 5.7
+     "lama_ucap": 5.7,
+     "kata": [
+      0.1,
+      0.27,
+      1.11,
+      1.63,
+      1.95,
+      2.57,
+      3.17,
+      3.63,
+      3.83,
+      4.09,
+      4.63,
+      4.97
+     ]
     },
     {
      "mulai": 35.64,
      "selesai": 41.91,
      "isi": "dan *makan minumlah* hingga terang bagimu *benang putih* dari benang hitam, yaitu *fajar*.",
-     "lama_ucap": 5.6
+     "lama_ucap": 5.6,
+     "kata": [
+      0.1,
+      0.16,
+      1.0,
+      1.52,
+      1.94,
+      2.3,
+      2.8,
+      3.08,
+      3.5,
+      3.7,
+      3.98,
+      4.82,
+      5.08
+     ]
     },
     {
      "mulai": 41.91,
      "selesai": 46.27,
      "isi": "Kemudian *sempurnakanlah puasa* itu sampai (datang) *malam*,",
-     "lama_ucap": 3.66
+     "lama_ucap": 3.66,
+     "kata": [
+      0.1,
+      0.87,
+      1.59,
+      1.93,
+      2.25,
+      2.81,
+      3.21
+     ]
     },
     {
      "mulai": 46.63,
      "selesai": 50.57,
      "isi": "Para sahabat pun *sangat gembira* dengan turunnya ayat ini.",
-     "lama_ucap": 3.32
+     "lama_ucap": 3.32,
+     "kata": [
+      0.1,
+      0.29,
+      0.71,
+      0.89,
+      1.43,
+      1.97,
+      2.23,
+      2.83,
+      3.09
+     ]
     },
     {
      "mulai": 50.57,
      "selesai": 54.9,
      "isi": "Lanjutan ayat dan pelajarannya? Simak di *part 3*.",
-     "lama_ucap": 2.98
+     "lama_ucap": 2.98,
+     "kata": [
+      0.1,
+      0.39,
+      0.77,
+      0.89,
+      1.6,
+      2.31,
+      2.47,
+      2.65
+     ]
     }
    ]
   },
   {
    "nomor": 3,
-   "durasi": 54.62,
+   "durasi": 54.23,
    "rekaman": "narasi/asbab-2-187/part-3.mp3",
    "bacaan": {
-    "mulai": 7.0,
+    "mulai": 6.99,
     "selesai": 23.5,
     "kata": [
      7.04,
-     7.95,
+     7.94,
      8.84,
      9.74,
      10.64,
      11.54,
-     13.25,
-     14.05,
+     13.24,
+     14.04,
      14.85,
-     15.66,
+     15.65,
      16.46,
-     18.07,
+     18.06,
      18.84,
-     19.62,
-     20.4,
+     19.61,
+     20.39,
      21.17,
      21.95,
-     22.73
+     22.72
     ],
     "dari_kata": 47,
     "sampai_kata": 64,
-    "adegan_mulai": 3.315,
+    "adegan_mulai": 3.31,
     "terjemah": [
      [
-      3.73,
-      6.25
+      3.72,
+      6.24
      ],
      [
       7.04,
-      12.45
+      12.44
      ],
      [
-      13.25,
-      17.27
+      13.24,
+      17.26
      ],
      [
-      18.07,
+      18.06,
       23.5
      ]
     ]
@@ -416,97 +654,200 @@
      "latar": "lukis_k_lapor_nabi",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
-     "selesai": 3.315
+     "selesai": 3.31
     },
     {
      "jenis": "ayat",
      "latar": "lukis_seri:lukis_masjid_shaf,lukis_jalan_lurus,lukis_bintang_gurun,lukis_wahyu_masjid,lukis_garis_pagi",
      "badge": "QS AL-BAQARAH : 187",
      "label_kartu": "QS AL-BAQARAH · AYAT 187 (2)",
-     "mulai": 3.315,
-     "selesai": 24.29
+     "mulai": 3.31,
+     "selesai": 24.28
     },
     {
      "jenis": "pelajaran",
      "latar": "lukis_seri:lukis_k_buka,lukis_k_sahur,lukis_k_makan_nabi",
      "badge": "QS AL-BAQARAH : 187",
      "label_kartu": "TIGA PELAJARAN",
-     "mulai": 24.29,
-     "selesai": 41.43,
+     "mulai": 24.28,
+     "selesai": 41.19,
      "ceklis_mulai": [
-      24.29,
-      30.64,
-      36.36
+      24.28,
+      30.36,
+      36.07
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_madinah_malam",
-     "mulai": 41.43,
-     "selesai": 54.62,
-     "follow_mulai": 49.31
+     "mulai": 41.19,
+     "selesai": 54.23,
+     "follow_mulai": 49.06
     }
    ],
    "teks": [
     {
      "mulai": 0.0,
-     "selesai": 3.315,
+     "selesai": 3.31,
      "isi": "Inilah *lanjutan* ayat 187.",
-     "lama_ucap": 2.88
+     "lama_ucap": 2.88,
+     "kata": [
+      0.1,
+      0.42,
+      0.88,
+      1.3
+     ]
     },
     {
-     "mulai": 3.63,
+     "mulai": 3.62,
      "selesai": 6.94,
      "isi": "Allah berfirman, yang artinya:",
-     "lama_ucap": 2.52
+     "lama_ucap": 2.52,
+     "kata": [
+      0.1,
+      0.4,
+      1.78,
+      1.96
+     ]
     },
     {
      "mulai": 6.94,
-     "selesai": 13.15,
+     "selesai": 13.14,
      "isi": "(tetapi) janganlah kamu campuri mereka itu, sedang kamu *beri'tikaf* dalam mesjid.",
-     "lama_ucap": 5.41
+     "lama_ucap": 5.4,
+     "kata": [
+      0.1,
+      0.6,
+      1.48,
+      1.84,
+      2.32,
+      2.54,
+      3.32,
+      3.68,
+      4.2,
+      4.72,
+      5.02
+     ]
     },
     {
-     "mulai": 13.15,
-     "selesai": 17.97,
+     "mulai": 13.14,
+     "selesai": 17.96,
      "isi": "Itulah *larangan Allah*, maka *janganlah kamu mendekatinya*.",
-     "lama_ucap": 4.02
+     "lama_ucap": 4.02,
+     "kata": [
+      0.1,
+      0.5,
+      0.82,
+      1.82,
+      2.26,
+      2.9,
+      3.28
+     ]
     },
     {
-     "mulai": 17.97,
+     "mulai": 17.96,
      "selesai": 24.1,
      "isi": "Demikianlah Allah menerangkan ayat-ayat-Nya kepada manusia, supaya mereka *bertakwa*.",
-     "lama_ucap": 5.43
+     "lama_ucap": 5.44,
+     "kata": [
+      0.1,
+      0.68,
+      1.06,
+      1.68,
+      2.48,
+      2.74,
+      3.76,
+      4.22,
+      4.56
+     ]
     },
     {
-     "mulai": 24.29,
-     "selesai": 30.64,
+     "mulai": 24.28,
+     "selesai": 30.36,
      "isi": "*Pertama*: Allah *tidak memberatkan* hamba-Nya; aturan-Nya penuh *kasih sayang*.",
-     "lama_ucap": 5.6
+     "lama_ucap": 5.34,
+     "kata": [
+      0.1,
+      0.98,
+      1.26,
+      1.68,
+      2.46,
+      3.24,
+      4.02,
+      4.62,
+      4.9
+     ]
     },
     {
-     "mulai": 30.64,
-     "selesai": 36.36,
+     "mulai": 30.36,
+     "selesai": 36.07,
      "isi": "*Kedua*: makan dan minum dibolehkan sepanjang malam, hingga *terbit fajar*.",
-     "lama_ucap": 4.97
+     "lama_ucap": 4.97,
+     "kata": [
+      0.1,
+      0.9,
+      1.3,
+      1.56,
+      1.96,
+      2.62,
+      3.16,
+      3.56,
+      4.2,
+      4.48
+     ]
     },
     {
-     "mulai": 36.36,
-     "selesai": 41.43,
+     "mulai": 36.07,
+     "selesai": 41.19,
      "isi": "*Ketiga*: jagalah *batas-batas Allah*, agar kita *bertakwa*.",
-     "lama_ucap": 4.32
+     "lama_ucap": 4.38,
+     "kata": [
+      0.1,
+      1.07,
+      1.57,
+      2.31,
+      2.61,
+      3.39,
+      3.69
+     ]
     },
     {
-     "mulai": 41.43,
-     "selesai": 49.31,
+     "mulai": 41.19,
+     "selesai": 49.06,
      "isi": "Kisah ini diriwayatkan *Al-Bara' bin 'Azib* dalam *Shahih Bukhari*, dan disebutkan *Al-Wahidi* dalam kitab *Asbabun Nuzul*.",
-     "lama_ucap": 7.13
+     "lama_ucap": 7.13,
+     "kata": [
+      0.1,
+      0.35,
+      0.82,
+      1.29,
+      1.87,
+      2.03,
+      2.45,
+      2.95,
+      3.45,
+      3.95,
+      4.19,
+      4.69,
+      5.27,
+      5.61,
+      6.11,
+      6.75
+     ]
     },
     {
-     "mulai": 49.31,
-     "selesai": 54.62,
+     "mulai": 49.06,
+     "selesai": 54.23,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
-     "lama_ucap": 2.96
+     "lama_ucap": 2.82,
+     "kata": [
+      0.1,
+      0.7,
+      1.04,
+      1.24,
+      1.82,
+      2.2
+     ]
     }
    ]
   }
