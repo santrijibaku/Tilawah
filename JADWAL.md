@@ -18,7 +18,7 @@ Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, 
 | 2:143 | tayang | tayang | tayang |
 | 2:144 | tayang | tayang | tayang |
 | 2:158 | siap (final 31 Des) | siap | siap |
-| 2:187 | belum | belum | belum |
+| 2:187 | siap (final 31 Des) | siap | siap |
 
 ## Jadwal tayang per tanggal
 
