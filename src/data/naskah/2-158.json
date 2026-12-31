@@ -102,7 +102,7 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_wahyu_turun",
+          "latar": "lukis_majelis_wahyu",
           "badge": "ASBABUN NUZUL · PART 2"
         },
         {
@@ -153,6 +153,12 @@
           "dari": 0,
           "latar": "lukis_shafa_marwah",
           "badge": "ASBABUN NUZUL · PART 3"
+        },
+        {
+          "jenis": "ilustrasi",
+          "dari": 1,
+          "latar": "lukis_majelis_tanya",
+          "badge": "INGAT KISAHNYA"
         },
         {
           "jenis": "pelajaran",

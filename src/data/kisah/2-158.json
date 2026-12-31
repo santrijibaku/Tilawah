@@ -183,7 +183,7 @@
    "adegan": [
     {
      "jenis": "pembuka",
-     "latar": "lukis_wahyu_turun",
+     "latar": "lukis_majelis_wahyu",
      "badge": "ASBABUN NUZUL · PART 2",
      "mulai": 0.0,
      "selesai": 3.62
@@ -282,6 +282,13 @@
      "latar": "lukis_shafa_marwah",
      "badge": "ASBABUN NUZUL · PART 3",
      "mulai": 0.0,
+     "selesai": 4.34
+    },
+    {
+     "jenis": "ilustrasi",
+     "latar": "lukis_majelis_tanya",
+     "badge": "INGAT KISAHNYA",
+     "mulai": 4.34,
      "selesai": 13.58
     },
     {

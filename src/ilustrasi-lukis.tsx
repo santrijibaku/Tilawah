@@ -1590,6 +1590,13 @@ const AdeganShafaMarwah: React.FC<{durasi: number; redup?: boolean; berat?: bool
   const isi = (
     <Panggung latar="shafa-marwah" durasi={durasi} redup={redup} zoom={berat ? [1.1, 1.04] : [1.0, 1.08]} titik="50% 50%" geser={berat ? [0, 0] : [-10, 10]}>
       {halus && !berat ? <Keramaian lajur={LAJUR_SAI} durasi={durasi} kunci="sai" l={IHRAM_SAI} warna={[undefined, 'brightness(0.93)', 'sepia(0.15) brightness(0.97)']} /> : null}
+      {berat ? (
+        // sebagian Anshar: datang lalu berhenti di tepi lembah, ragu untuk berjalan di antara kedua bukit
+        <>
+          <Pejalan l={IHRAM_SAI} x0={-80} y={1150} skala={0.85} mulai={8} selesai={70} fase={2} debu={false} />
+          <Pejalan l={IHRAM_SAI} x0={1160} y={1165} skala={0.9} arah={-1} mulai={20} selesai={64} fase={5} debu={false} />
+        </>
+      ) : null}
       <Cahaya x={1060} y={560} r={420} warna="#FFD58A" kuat={berat ? 0.2 : 0.55} />
       <Butiran jumlah={berat ? 10 : 20} atas={650} bawah={1250} />
     </Panggung>
@@ -1621,9 +1628,10 @@ const AdeganSaiCahaya: React.FC<{durasi: number; redup?: boolean}> = ({durasi, r
 };
 
 // Sebagian kaum Anshar (tanpa nama, wajah gelap) bertanya di majelis; Nabi ﷺ hanya cahaya
-const AdeganMajelisTanya: React.FC<{durasi: number; redup?: boolean}> = ({durasi, redup}) => {
+const AdeganMajelisTanya: React.FC<{durasi: number; redup?: boolean; wahyu?: boolean}> = ({durasi, redup, wahyu}) => {
   const f = useCurrentFrame();
-  const pov = durasi > 120 && f >= Math.round(durasi * 0.55);
+  const pov = !wahyu && durasi > 120 && f >= Math.round(durasi * 0.55);
+  const turun = wahyu ? interpolate(f, [8, 48], [0, 1], {...klem, easing: Easing.out(Easing.cubic)}) : 0;
   // majelis melingkar: Nabi ﷺ di tengah belakang menghadap depan; sahabat di kiri-kanan menghadap beliau,
   // dua sahabat di depan terlihat dari belakang (menghadap beliau). [i, x, y, skala, bicara, cermin]
   const posisi: [number, number, number, number, boolean, boolean][] = [
@@ -1634,9 +1642,13 @@ const AdeganMajelisTanya: React.FC<{durasi: number; redup?: boolean}> = ({durasi
   ];
   return (
     <Panggung latar="masjid-luar" durasi={durasi} redup={redup} zoom={pov ? [1.45, 1.5] : [1.06, 1.0]} titik={pov ? '30% 64%' : '50% 62%'} geser={pov ? [0, 0] : [-10, 10]}>
-      <HadirNabi x={555} tanah={1120} duduk kuat={pov ? 0.55 : 1} />
+      {wahyu ? (
+        <div style={{position: 'absolute', left: 555 - 90, top: -200, width: 180, height: (1120 + 200) * turun, mixBlendMode: 'screen', filter: 'blur(10px)',
+          background: 'linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(255,236,190,.45) 35%, rgba(255,250,232,.8) 50%, rgba(255,236,190,.45) 65%, rgba(0,0,0,0) 100%)'}} />
+      ) : null}
+      <HadirNabi x={555} tanah={1115} duduk bentuk={{l: MAKAN, i: 2, t: 228}} tinggiP={330} lebarP={260} kuat={pov ? 0.8 : 1} />
       {posisi.map(([i, x, y, sk, b, c], k) => (
-        <TokohUrutan key={k} urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} goyang={0.7} tunda={k * 23} bicara={b} cermin={c} hormatKe={b || i === 4 ? undefined : 555} />
+        <TokohUrutan key={k} urutan={[{g: {l: MAJELIS, i}, mulai: 0}]} x={x} y={y} skala={sk} goyang={wahyu ? 0.25 : 0.7} tunda={k * 23} bicara={b && !wahyu} cermin={c} hormatKe={b || i === 4 ? undefined : 555} />
       ))}
       <Butiran jumlah={24} atas={600} bawah={1250} warna="#FFEBC0" />
       {pov ? <CahayaDepan sisi="kanan" /> : null}
@@ -2455,6 +2467,8 @@ export const latarLukis = (latar: string | undefined, durasi: number, redup?: bo
       return <AdeganSaiCahaya durasi={durasi} redup={redup} />;
     case 'lukis_majelis_tanya':
       return <AdeganMajelisTanya durasi={durasi} redup={redup} />;
+    case 'lukis_majelis_wahyu':
+      return <AdeganMajelisTanya durasi={durasi} redup={redup} wahyu />;
     case 'lukis_usul_umar':
       return <AdeganUsulUmar durasi={durasi} redup={redup} />;
     case 'lukis_usul_umar_wahyu':
