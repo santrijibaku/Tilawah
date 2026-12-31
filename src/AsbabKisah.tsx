@@ -1323,7 +1323,9 @@ export const AsbabKisah: React.FC<AsbabKisahProps> = (props) => {
   if (!data.sampul) return <AsbabKisahIsi {...props} />;
   return (
     <AbsoluteFill style={{background: '#140F0B'}}>
-      <Sequence durationInFrames={SAMPUL}><Sampul data={data} part={props.part} /></Sequence>
+      <Sequence durationInFrames={SAMPUL}>
+        <ModeHalus.Provider value={!!props.halus || !!props.komik}><Sampul data={data} part={props.part} /></ModeHalus.Provider>
+      </Sequence>
       <Sequence from={SAMPUL}><AsbabKisahIsi {...props} /></Sequence>
     </AbsoluteFill>
   );

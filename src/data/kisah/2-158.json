@@ -653,5 +653,10 @@
     }
    ]
   }
- ]
+ ],
+ "sampul": {
+  "judul": "Ragu Sa'i di Shafa dan Marwah",
+  "latar": "lukis_shafa_marwah",
+  "frame": 90
+ }
 }

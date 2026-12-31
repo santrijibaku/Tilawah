@@ -627,5 +627,10 @@
     }
    ]
   }
- ]
+ ],
+ "sampul": {
+  "judul": "Ajakan Masuk Agama Mereka",
+  "latar": "lukis_ajakan_lebar",
+  "frame": 90
+ }
 }

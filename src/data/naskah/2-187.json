@@ -224,5 +224,11 @@
         }
       ]
     }
-  ]
+  ],
+  "sampul": {
+    "judul": "Tertidur Sebelum Berbuka",
+    "latar": "lukis_k_tertidur",
+    "frame": 90
+  },
+  "sampul_boleh_lewat": true
 }

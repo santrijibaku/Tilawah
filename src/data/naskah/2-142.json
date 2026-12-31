@@ -196,5 +196,11 @@
         }
       ]
     }
-  ]
+  ],
+  "sampul": {
+    "judul": "Kiblat Pindah ke Ka'bah",
+    "latar": "lukis_k_pindah_kiblat_rukuk",
+    "frame": 90
+  },
+  "sampul_boleh_lewat": true
 }

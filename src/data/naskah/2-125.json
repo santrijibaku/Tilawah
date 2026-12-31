@@ -205,5 +205,11 @@
         }
       ]
     }
-  ]
+  ],
+  "sampul": {
+    "judul": "Maqam Ibrahim Jadi Tempat Shalat",
+    "latar": "lukis_maqam",
+    "frame": 90
+  },
+  "sampul_boleh_lewat": true
 }

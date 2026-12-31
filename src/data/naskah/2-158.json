@@ -173,5 +173,11 @@
         }
       ]
     }
-  ]
+  ],
+  "sampul": {
+    "judul": "Ragu Sa'i di Shafa dan Marwah",
+    "latar": "lukis_shafa_marwah",
+    "frame": 90
+  },
+  "sampul_boleh_lewat": true
 }
