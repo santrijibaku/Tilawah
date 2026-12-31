@@ -1,6 +1,6 @@
 {
  "sumber": "ElevenLabs eleven_v4, suara 'Maulana - Calm & Friendly' (yrmrmhgh9V5mddyvgc1B)",
- "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs; jeda antar kalimat dirapatkan). File terjemah: segmen pertama = 'Allah berfirman, yang artinya:', lalu satu segmen per potongan arti (terjemah Kemenag).",
+ "keterangan": "Detik mulai & selesai ucapan tiap kalimat (dari timestamp kata ElevenLabs; jeda antar kalimat dirapatkan). File terjemah: segmen pertama = 'Allah berfirman, yang artinya:', lalu satu segmen per potongan arti (terjemah Kemenag). 31 Des 2026: part 2 kalimat 1 diganti pengantar cuplikan part 1. 31 Des 2026: part 2 kalimat 1 diganti pengantar cuplikan part 1.",
  "part-1.mp3": [
   [
    0.06,
@@ -46,15 +46,15 @@
  "part-2-narasi.mp3": [
   [
    0.06,
-   2.74
+   5.978
   ],
   [
-   3.69,
-   7.01
+   6.598,
+   9.918
   ],
   [
-   7.96,
-   11.08
+   10.538,
+   13.518
   ]
  ],
  "part-2-terjemah.mp3": [
@@ -63,24 +63,24 @@
    2.214
   ],
   [
-   3.164,
-   13.591
+   2.884,
+   13.311
   ],
   [
-   14.541,
-   22.621
+   13.981,
+   22.061
   ],
   [
-   23.571,
-   29.268
+   22.731,
+   28.428
   ],
   [
-   30.218,
-   35.818
+   29.098,
+   34.698
   ],
   [
-   36.768,
-   40.568
+   35.368,
+   39.028
   ]
  ],
  "part-3-narasi.mp3": [
