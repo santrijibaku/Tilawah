@@ -2230,6 +2230,19 @@ const AdeganBuka: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, red
   </Panggung>
 );
 
+// Rasulullah ﷺ (siluet cahaya duduk) makan bersama para sahabat di halaman masjid
+const AdeganMakanNabi: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
+  <Panggung latar="masjid-luar" durasi={d} redup={redup} zoom={[1.02, 1.07]} titik="50% 68%" geser={[0, 0]}>
+    <div style={{position: 'absolute', left: 120, top: 1268, width: 840, height: 120, borderRadius: '50%', background: 'rgba(120,78,38,0.5)', filter: 'blur(3px)'}} />
+    <HadirNabi x={545} tanah={1240} duduk bentuk={{l: MAKAN, i: 2, t: 240}} tinggiP={340} lebarP={270} kuat={1.0} />
+    <Peran babak={[{g: {l: MAKAN, i: 0}, dari: 0, x: 175, y: 1335, s: 0.42}]} />
+    <Peran babak={[{g: {l: MAKAN, i: 3}, dari: 0, x: 395, y: 1350, s: 0.42}]} />
+    <Peran babak={[{g: {l: MAKAN, i: 1}, dari: 0, x: 700, y: 1350, s: 0.42, cermin: true}]} />
+    <Peran babak={[{g: {l: MAKAN, i: 4}, dari: 0, x: 915, y: 1335, s: 0.42, bicara: true}]} />
+    <Butiran jumlah={12} atas={500} bawah={1250} warna="#FFEBC0" />
+  </Panggung>
+);
+
 // Makan sahur di kamar, diterangi lampu minyak
 const AdeganSahur: React.FC<{durasi: number; redup?: boolean}> = ({durasi: d, redup}) => (
   <Panggung latar="kamar-malam" durasi={d} redup={redup} jalur={[[0, 1.12, 540, 1120], [d, 1.0, 540, 1000]]}>
@@ -2285,6 +2298,7 @@ const RAGAM: Record<string, (d: number, r?: boolean) => React.ReactNode> = {
   lukis_k_rugilah: (d, r) => <AdeganRugilah durasi={d} redup={r} />,
   lukis_k_pingsan_kebun: (d, r) => <AdeganPingsan durasi={d} redup={r} />,
   lukis_k_buka: (d, r) => <AdeganBuka durasi={d} redup={r} />,
+  lukis_k_makan_nabi: (d, r) => <AdeganMakanNabi durasi={d} redup={r} />,
   lukis_k_sahur: (d, r) => <AdeganSahur durasi={d} redup={r} />,
   lukis_k_gembira: (d, r) => <AdeganGembira durasi={d} redup={r} />,
   lukis_wahyu_gurun: (d, r) => <AdeganWahyuDi durasi={d} redup={r} latar="gurun-malam" x={620} tanah={1080} malam titik="50% 55%" />,

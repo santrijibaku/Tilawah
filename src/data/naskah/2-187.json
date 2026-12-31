@@ -194,20 +194,20 @@
         {
           "jenis": "pembuka",
           "dari": 0,
-          "latar": "lukis_masjid_shaf",
+          "latar": "lukis_k_lapor_nabi",
           "badge": "ASBABUN NUZUL · PART 3"
         },
         {
           "jenis": "ayat",
           "dari": "bacaan",
-          "latar": "lukis_seri:lukis_masjid_shaf,lukis_jalan_lurus,lukis_bintang_gurun,lukis_wahyu_hujrah,lukis_garis_pagi",
+          "latar": "lukis_seri:lukis_masjid_shaf,lukis_jalan_lurus,lukis_bintang_gurun,lukis_wahyu_masjid,lukis_garis_pagi",
           "badge": "QS AL-BAQARAH : 187",
           "label_kartu": "QS AL-BAQARAH · AYAT 187 (2)"
         },
         {
           "jenis": "pelajaran",
           "dari": 1,
-          "latar": "lukis_seri:lukis_k_buka,lukis_k_sahur,lukis_garis_pagi,lukis_jalan_lurus",
+          "latar": "lukis_seri:lukis_k_buka,lukis_k_sahur,lukis_k_makan_nabi",
           "badge": "QS AL-BAQARAH : 187",
           "label_kartu": "TIGA PELAJARAN",
           "ceklis_dari": [
