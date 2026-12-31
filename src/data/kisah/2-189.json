@@ -558,7 +558,7 @@
   },
   {
    "nomor": 3,
-   "durasi": 43.08,
+   "durasi": 42.97,
    "rekaman": "narasi/asbab-2-189/part-3.mp3",
    "bacaan": null,
    "adegan": [
@@ -582,19 +582,19 @@
      "badge": "QS AL-BAQARAH : 189",
      "label_kartu": "TIGA PELAJARAN",
      "mulai": 10.67,
-     "selesai": 32.55,
+     "selesai": 32.44,
      "ceklis_mulai": [
       10.67,
       19.12,
-      26.41
+      26.3
      ]
     },
     {
      "jenis": "penutup",
      "latar": "lukis_madinah_malam",
-     "mulai": 32.55,
-     "selesai": 43.08,
-     "follow_mulai": 37.89
+     "mulai": 32.44,
+     "selesai": 42.97,
+     "follow_mulai": 37.78
     }
    ],
    "teks": [
@@ -619,15 +619,15 @@
      "kata": [
       0.1,
       0.35,
-      1.25,
-      1.69,
-      2.13,
+      1.27,
+      1.71,
+      2.15,
       2.47,
-      2.85,
+      2.83,
       3.09,
       3.87,
       4.29,
-      4.77
+      4.79
      ]
     },
     {
@@ -641,86 +641,86 @@
       1.57,
       2.07,
       2.45,
-      3.41,
-      3.75,
+      3.43,
+      3.76,
       4.09,
       4.67,
       5.41,
       5.71,
       6.07,
-      6.67,
+      6.65,
       6.91
      ]
     },
     {
      "mulai": 19.12,
-     "selesai": 26.41,
+     "selesai": 26.3,
      "isi": "*Kedua*: ibadah mengikuti *tuntunan Allah dan Rasul-Nya*, sebagaimana dijelaskan para ulama.",
-     "lama_ucap": 6.21,
+     "lama_ucap": 6.1,
      "kata": [
       0.1,
-      1.12,
-      1.6,
-      2.1,
+      1.14,
+      1.64,
+      2.12,
       2.62,
-      3.02,
-      3.673,
-      4.327,
-      4.98,
-      5.7,
-      5.88
+      2.96,
+      3.607,
+      4.253,
+      4.9,
+      5.54,
+      5.74
      ]
     },
     {
-     "mulai": 26.41,
-     "selesai": 32.55,
+     "mulai": 26.3,
+     "selesai": 32.44,
      "isi": "*Ketiga*: bulan sabit adalah *tanda waktu*, bagi manusia dan ibadah haji.",
      "lama_ucap": 5.06,
      "kata": [
-      1.03,
-      1.03,
-      1.33,
-      1.73,
-      1.97,
-      2.33,
-      3.19,
-      3.47,
-      3.97,
-      4.43,
-      4.85
+      1.0,
+      1.0,
+      1.34,
+      1.74,
+      1.98,
+      2.34,
+      3.2,
+      3.48,
+      4.0,
+      4.42,
+      4.86
      ]
     },
     {
-     "mulai": 32.55,
-     "selesai": 37.89,
+     "mulai": 32.44,
+     "selesai": 37.78,
      "isi": "Kisah ini diriwayatkan *Al-Bara' bin 'Azib* dalam *Shahih Bukhari* dan *Muslim*.",
      "lama_ucap": 4.26,
      "kata": [
       0.1,
-      0.41,
-      0.59,
-      1.31,
-      1.85,
-      2.09,
-      2.51,
-      2.877,
-      3.243,
-      3.61,
-      3.93
+      0.42,
+      0.58,
+      1.32,
+      1.94,
+      2.08,
+      2.5,
+      2.873,
+      3.247,
+      3.62,
+      3.92
      ]
     },
     {
-     "mulai": 37.89,
-     "selesai": 43.08,
+     "mulai": 37.78,
+     "selesai": 42.97,
      "isi": "*Follow*, supaya tidak ketinggalan *kisah berikutnya*.",
      "lama_ucap": 2.85,
      "kata": [
       0.1,
-      0.85,
-      1.17,
-      1.39,
-      1.99,
-      2.39
+      0.86,
+      1.18,
+      1.4,
+      1.98,
+      2.4
      ]
     }
    ]
