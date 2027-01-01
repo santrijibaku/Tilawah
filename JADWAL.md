@@ -12,13 +12,13 @@ Diperbarui: 21 Des 2026. Kisah 2:104–2:158: gaya lukis + kamera 3D (parallax, 
 | 2:104 | belum | belum | belum |
 | 2:113 | belum | belum | belum |
 | 2:115 | belum | belum | belum |
-| 2:125 | siap (final 27 Des) | siap | siap |
-| 2:135 | siap (final 27 Des) | siap | siap |
-| 2:142 | siap (final 31 Des) | siap | siap |
+| 2:125 | siap (final 27 Des, dengan sampul 31 Des) | siap | siap |
+| 2:135 | siap (final 27 Des, dengan sampul 31 Des) | siap | siap |
+| 2:142 | siap (final 31 Des, dengan sampul 31 Des) | siap | siap |
 | 2:143 | tayang | tayang | tayang |
 | 2:144 | tayang | tayang | tayang |
-| 2:158 | siap (final 31 Des) | siap | siap |
-| 2:187 | siap (final 31 Des) | siap | siap |
+| 2:158 | siap (final 31 Des, dengan sampul 31 Des) | siap | siap |
+| 2:187 | siap (final 31 Des, dengan sampul 31 Des) | siap | siap |
 | 2:189 | siap (final 31 Des, dengan sampul) | siap | siap |
 
 ## Jadwal tayang per tanggal
